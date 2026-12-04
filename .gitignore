@@ -1,0 +1,30 @@
+# Scan PDFs live in the Oratio Press OneDrive project folder.
+# The only PDF in git is the small 2022 sample under reference/gitlab/.
+*.pdf
+!reference/gitlab/sample/sample.pdf
+
+# Images other than that sample.
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.tif
+*.tiff
+*.webp
+*.bmp
+!reference/gitlab/sample.jpg
+
+# OCR scratch. Diplomatic text that belongs in the edition is text/ocr/**/*.md.
+text/ocr/**/*.hocr
+text/ocr/**/*.html
+text/ocr/**/*.xml
+text/ocr/**/*.alto
+text/ocr/**/*.json
+text/ocr/**/*.tsv
+text/ocr/**/*.txt
+text/ocr/**/*.box
+text/ocr/**/pages/
+text/ocr/**/scratch/
+
+.DS_Store
+Thumbs.db
