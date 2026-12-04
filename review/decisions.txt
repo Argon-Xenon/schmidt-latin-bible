@@ -1,0 +1,242 @@
+# ID|D(F/C/U)|before|after|note     (F=fix, C=confirm as printed, U=uncertain)
+G1-001|U|hyghe||engraved Hebrew/Latin text on the frontispiece book; not legible
+G1-002|F|reserta|referta|printed 'referta' with a crossed f (zoom); Gemini was right, guard had blocked it
+G1-003|C|peperunt||printed peperunt
+G1-004|F|discer pendo|discerpendo|printed discerpendo, one word
+G1-005|F|maflam|massam|printed maſſam
+G1-006|F|merati|metati|printed metati (castra metati sunt); 3rd letter is t
+G1-007|F|finsin||printer's catchword 'ſin' at foot of page + OCR junk; catchword deleted
+G1-008|F|discerpending|discerpendo|printed diſcerpendo
+G1-009|F|reata tamen|rea tamen|printed 'rea ta-/men'; 'reata' is a duplicated syllable
+G1-010|F|com-edenedetis|comedetis|printed 'com-' at foot of page, catchword 'eden-' (junk), next page starts 'edetis'
+G1-011|F|claufum|clausum|(hyphenated clau-/ſum) f for ſ  [verify below]
+G1-012|F|veneneruntque|veneruntque|'ve-' at line end + catchword 'ne-' duplicated by OCR
+G1-013|F|&amp;|&|spurious 'amp;' from an HTML entity; printed '&'
+G1-014|F|audiviffent|audivissent|printed audiviſſent
+G1-015|F|assurrerxit|assurrexit|printed aſſurrexit
+G1-016|F|abiite|abite|printed 'ab-' at page foot + catchword 'ite,' ; Gemini's 'abiit' is wrong
+G1-017|F|dixeruntxeruntque|dixeruntque|printed di-/xerunt-/que; OCR duplicated 'xerunt'
+G1-018|C|filis||printed 'lis' at start of line after 'fi-' (Schmidt's typo for filius, kept; Gemini said filius)
+G1-019|C|adsit||printed (adſit!); Gemini's 'absit' is wrong
+G1-020|F|sifit|si sit|printed (ſi ſit), two words
+G1-021|C|revivificasset||printed revivificaſſet; text already right
+G1-022|U|imundum||printed with a tilde/macron over the first letters (abbreviation of imm-); cannot tell exactly where; reads imundum/immundum
+G1-023|F|stabiliffet|stabilisset|printed ſtabiliſſet
+G1-024|F|bffo|bysso|printed byſſo
+G1-025|F|faciencientibus|facientibus|printed 'fa-' at line end + catchword 'cien-'; OCR duplicated
+G1-026|F|temtus|contemtus|printed 'con-/temtus'; 'con-' lost by OCR
+G1-027|C|clamori||printed clamo-ri; real word
+G1-028|F|derunt|dederunt|printed '& de-' at column foot, catchword/next page 'derunt'; 'de' lost
+G1-029|F|oppreffione|oppressione|printed oppreſſione
+G1-030|F|redueo|reduco|printed 'redu-' + catchword 'co'
+G1-031|C|secundes||printed ſecundes (long s, no right-hand crossbar); Gemini read f
+G1-032|C|orium||printed orium
+G1-033|C|ossi||printed oſſi (zoom)
+G1-034|F|exfarieris|exsatieris|printed exſatie-ris
+G1-035|C|sugens||printed ſugens (same long s as in ſuper); Gemini read f
+G1-036|C|fecum||printed fecum (dregs); Gemini's 'tecum' is wrong
+G1-037|C|fecum||printed fecum (dregs)
+G1-038|F|siliæ|filiæ|printed fi-/liæ with a true f
+G1-039|F|statata|stata|printed 'ſta-/ta tempora'; OCR doubled 'ta'
+G1-040|F|exibilations|exibilationes|printed exibilationes
+G1-041|F|descenderuntad|descenderunt|catchword 'ad' at foot of page merged into the word (next page begins 'ad')
+G1-042|C|gena||printed gena
+G1-043|C|ossi||printed oſſi
+G1-044|C|vestr's||printed 'ſtr's' (faint/damaged i after r); kept as printed
+G1-045|F|coramram|coram|printed 'co-' at line end + catchword 'ram'; OCR duplicated
+G1-046|F|cœciderunt|cæciderunt|printed cæciderunt (æ, zoom)
+G1-047|F|promtitudini-nis|promtitudinis|printed promtitudi-/nis
+G1-048|F|ambulanbulantibus|ambulantibus|printed 'am-' + catchword 'bulan-' at foot of page; word is ambulantibus
+G1-049|C|selecti||printed ſelecti (long s)
+G1-050|C|castrametata||printed ca-/ſtrametata = castrametata
+G1-051|F|fexcentos|sexcentos|printed ſexcen-tos
+G1-052|F|parabolisave rimus|parabolisaverimus|printed paraboliſaveri-/mus
+G1-053|C|dississum||printed 'diſ-/ſiſſum' (= dississum, Schmidt's form for disscissum); kept
+G1-054|F|benefacenefacere|benefacere|printed be-/neface-/re; OCR duplicated 'nefac'
+G1-055|F|cœpi|cepi|printed 'cepi' with plain e (zoom); transcribed as printed
+G1-056|C|æde||printed (æde idoli) in italic
+G1-057|C|nominator||printed nominator (future imperative passive); Gemini's 'nominetur' is wrong
+G1-058|F|cæni|cœni|printed cœni (œ ligature, zoom)
+G1-059|C|adoraverant||printed ad-/oraverant
+G2-060|C|seminificantem||printed ſeminificantem
+G2-061|C|seminificantem||printed ſeminificantem
+G2-062|C|seminificantem||printed ſeminificantem
+G2-063|C|seminificans||printed ſeminificans
+G2-064|C|seorsim||printed ſeorſim
+G2-065|C|seorsim||printed ſeorſim
+G2-066|C|seorsim||printed ſeorſim
+G2-067|C|manipulationem||printed manipulatio-/nem
+G2-068|C|quintuplùm||printed quintu-/plùm
+G2-069|C|fœtuit||printed fœtuit
+G2-070|C|mactræ||printed mactræ
+G2-071|C|nissi||printed niſſi (Hebrew name, italic)
+G2-072|C|seorsim||printed ſeorſim
+G2-073|C|seorsim||printed ſeorſim
+G2-074|C|decinerandum||printed decine-/randum
+G2-075|C|motitationem||printed moti-/tationem
+G2-076|C|seorsim||printed ſeorſim
+G2-077|C|seorsim||printed ſeorſim
+G2-078|C|Pharmacopœi||printed Pharmacopœi (end of word partly beyond crop; reading as Gemini)
+G2-080|C|fartagine||printed ſartagi-/ne
+G2-081|C|motitationem||printed motitatio-/nem
+G2-082|C|santalos||printed ſantalos
+G2-083|C|mactræ||printed mactræ
+G2-084|C|distinctim||printed (diſtinctim) in italic
+G2-085|C|distinctim||printed (diſtinctim) in italic
+G2-086|C|fortalitii||printed fortali-/tii
+G2-087|C|seorsim||printed ſeorſim
+G2-088|C|myrothecidia||printed myro-/thecidia
+G2-080|C|fartagine||seen on scan as printed
+G2-081|C|motitationem||seen on scan as printed
+G2-083|C|mactræ||seen on scan as printed
+G2-071|C|nissi||printed niſſi (seen in first crop)
+G2-079|C|abscerpet||reading kept; could not locate the line on the scan (verse spans pages)
+G2-079|U|abscerpet||could not locate the word on the scan; abscerpet (long s) not verified
+G2-089|C|antrorsum||printed (antrorſum,) italic
+G2-090|C|antrorsum||printed antror-/ſum
+G2-091|C|ha-merchak||printed Beth ha-merchak
+G2-092|C|clanxit||printed clan-/xit
+G2-093|C|kesch||printed keſch
+G2-094|C|clanxerunt||printed clanxerunt(-que), same form as neighbours
+G2-097|C|clanxeruntque||printed clanxerunt(-que), same form as neighbours
+G2-095|C|octuagesimo||printed octuagesi-/mo
+G2-096|C|filiū||printed filiū with macron
+G2-098|U|tha||scan shows 'Sab ha' with a faint mark where a t would be; text has 'Sab tha'; left unchanged
+G2-099|C|genealogizati||printed genealo-/gizati
+G2-100|C|antrorsum||printed antror-/ſum
+G2-101|C|seorsim||printed ſeorſim
+G2-102|C|pharmacopœorum||printed pharmacopœo-/rum
+G2-103|C|pharmacopœi||printed pharmacopœi
+G2-104|C|antrorsum||printed antrorſum
+G2-105|C|antrorsum||printed antrorſum
+G2-106|C|pertigerunt||printed pertigerunt
+G2-107|C|myrothecidiorum||printed myrothecidiorum
+G2-108|F|tens)||'(me-/tens)' printed once; previous line already ends '(metens)'; duplicated fragment deleted|prev=metens
+G2-109|C|hypocrisin||printed hypocriſin
+G2-112|C|hypocrisin||printed hypocriſin
+G2-110|C|antrorsum||printed antrorſum
+G2-111|C|stultescunt||printed ſtulteſcunt/ſtulteſcant
+G2-117|C|stultescant||printed ſtulteſcunt/ſtulteſcant
+G2-113|C|matutinando||printed matutinando (hyphenated across lines)
+G2-114|C|matutinando||printed matutinando (hyphenated across lines)
+G2-115|C|matutinando||printed matutinando (hyphenated across lines)
+G2-116|C|deossavit||printed deoſ-/ſavit
+G2-118|C|octingintæ||printed octingintæ
+G2-119|C|Clanxerunt||printed Clanxerunt
+G2-120|C|ænigmatiza||printed ænigmati-/za
+G2-121|U|parabolizantes||could not locate verse 2 on the scan (only v.3 'parabolizare' seen); text unchanged
+G2-122|U|volendo||could not locate the word on the scan; text unchanged
+G2-123|C|deastros||printed deaſtros
+G2-124|C|atrabo||printed '& atrabo'
+G2-125|C|pertigerit||printed pertigerit
+G2-126|C|upharsin||printed upharſin
+G2-127|C|profundarunt||printed pro-/fundarunt / Profundarunt
+G2-128|C|Profundarunt||printed pro-/fundarunt / Profundarunt
+G2-129|C|melolonthæ||printed melo-/lonthæ, melolontha
+G2-130|C|melolontha||printed melo-/lonthæ, melolontha
+G2-131|C|pertigit||printed pertigit
+G2-132|F|consofforum|confossorum|printed 'confoſſorum' (true f, then ſſ); text had long s read as f in the wrong places
+G2-133|C|seorsim||printed ſeorſim
+G2-134|C|seorsim||printed ſeorſim
+G2-135|C|seorsim||printed ſeorſim
+G2-136|C|seorsim||printed ſeorſim
+G2-137|C|seorsim||printed ſeorſim
+G2-138|C|seorsim||printed ſeorſim
+G2-139|C|seorsim||printed ſeorſim
+G2-140|C|seorsim||printed ſeorſim
+G2-141|C|seorsim||printed ſeorſim
+G2-142|C|seorsim||printed ſeorſim
+G2-143|C|seorsim||printed ſeorſim
+G2-145|C|seorsim||printed ſeorſim
+G2-144|C|hexaplis||printed hexaplis (italic)
+G2-146|C|immarcessibilis||printed immarceſſibilis
+G2-147|C|rubrificans||printed ru-/brificans (seen)
+G2-148|F|jura runt|jurarunt|printed ju-/rarunt; OCR inserted a space (jura runt)
+G2-149|C|corruscans||printed corruſcans
+G2-150|C|perspersum||printed perſperſum
+G2-151|C|matutùm||printed matu-/tùm
+G2-152|C|clanxerunt||printed clanxerunt
+G2-153|C|clanxerunt||printed clanxerunt
+G2-154|C|suppellectilem||printed ſuppellectilem (long s)
+G2-155|C|seorsim||printed ſeorſim
+G2-158|C|seorsim||printed ſeorſim
+G2-156|C|octuagesimo||printed octuageſimo
+G2-157|F|Nomina runt|Nominarunt|'Nomina-/runt' line-end split; OCR left a space (location on scan not re-found; same pattern as jura runt)
+G2-159|C|seorsim||printed ſeorſim
+G2-163|C|Seorsim||printed ſeorſim
+G2-160|C|hypocrisin||printed hypocri-/ſin
+G2-161|C|proæresin||printed proæreſin
+G2-162|C|transpositione||printed transpoſitione
+G2-164|C|intronavigasse||printed in-/tronavigaſſe
+G2-165|C|stratagemati||printed ſtratagemati / ſtratagemate (long s)
+G2-166|C|stratagemate||printed ſtratagemati / ſtratagemate (long s)
+G2-167|F|indefinenter|indesinenter|printed indeſinen-/ter (long s misread as f; Gemini had confirmed the f)
+G2-168|F|indefinente|indesinente|printed indeſinente (long s misread as f; Gemini had confirmed the f)
+G2-169|C|exemplificatione||printed exemplificatione
+G2-170|C|sexagecuplum||printed ſexagecuplum
+G2-171|C|sexagecuplum||printed ſexagecuplum
+G2-172|C|seorsim||printed ſeorſim
+G2-173|C|seorsim||printed ſeorſim
+G2-174|C|seorsim||printed ſeorſim
+G2-175|C|seorsim||printed ſeorſim
+G2-176|C|seorsim||printed ſeorſim
+G2-178|C|seorsim||printed ſeorſim
+G2-177|C|sequuta||printed ſequuta
+G2-179|C|seorsim||printed ſeorſim
+G2-181|C|seorsim||printed ſeorſim
+G2-182|C|seorsim||printed ſeorſim
+G2-184|C|seorsim||printed ſeorſim
+G2-186|C|seorsim||printed ſeorſim
+G2-180|C|seorsim||same form as the neighbouring ſeorſim (not located on scan)
+G2-183|C|disquisivistis||printed diſquiſiviſtis
+G2-185|C|hypocrisin||printed hypocriſin
+G2-187|C|fugiunto||printed fugiun-/to
+G2-188|C|seorsim||printed ſeorſim
+G2-189|C|seorsim||printed ſeorſim
+G2-190|C|seorsim||printed ſeorſim
+G2-196|C|seorsim||printed ſeorſim
+G2-191|C|antrorsum||printed antrorſum
+G2-192|C|stoas||printed ſtoas
+G2-193|U|verbũ||could not locate John 10:37 on the scan (location search landed on John 8:43); verbũ not verified
+G2-194|C|stoâ||printed ſtoâ
+G2-195|F|titas||'veri-/tâs' at column top: the printed fragment is already part of 'veritâs' in the text; OCR repeated it|prev=veritâs
+G2-197|F|utimmanerent|ut immanerent|printed 'ut immane-/rent' with a space after ut
+G2-198|C|abnavigarunt||printed abnavigarunt
+G2-199|C|circnmcidamini||printed 'circnmcidamini' (printer's inverted u); kept as printed
+G2-200|C|subsequuta||printed ſubſequuta
+G2-201|C|introsiliit||printed introſiliit
+G2-202|C|promtitudine||same form as promtitudi-nis elsewhere; word not located on this crop
+G2-203|C|seorsim||printed ſeorſim
+G2-206|C|seorsim||printed ſeorſim
+G2-204|C|admorsit||printed admorſit
+G2-205|F|indefinens|indesinens|printed indeſinens (long s misread as f; Gemini had confirmed the f)
+G2-207|C|hypocrisin||printed hypocriſin
+G2-208|C|hypocrisin||printed hypocriſin
+G2-217|C|hypocrisin||printed hypocriſin
+G2-209|C|promtitudine||printed prom-/titudine
+G2-210|C|octiduana||printed octidua-/na
+G2-211|C|antrorsum||printed antrorſum
+G2-212|C|depræmiet||printed depræmiet
+G2-213|F|indefinenter|indesinenter|printed indeſinen-/ter (long s misread as f)
+G2-214|C|confidentiloquentiam||printed confidentiloquentiam
+G2-215|C|insubordinati||printed inſubordi-/nati
+G2-216|C|transpositionem||printed tranſpoſitionem
+G2-218|C|immarcessibilem||printed immar-/ceſſibilem (Schmidt's spelling)
+G2-219|C|confidentiloquentiam||printed confidentiloquentiam
+G2-220|C|confidentiloquentiam||printed confidentiloquentiam
+G2-221|C|clanxit||printed clan-/xit: (verified on page)
+G3-222|F|fin;|sin;|printed (ſin;) italic long s
+G3-223|C|cũ||printed cũ (tilde) at line start/end
+G3-224|C|cũ||printed cũ (tilde) at line start/end
+G3-225|C|quâve||printed quâve
+G3-226|C|inquã||printed inquã
+G3-227|C|amplus||printed amplus
+G3-228|C|vestrū||printed vestrū
+G3-229|C|acuâs||printed acuâs
+G3-230|C|invenite||printed invenite
+G3-231|C|risitque||printed riſitque
+G3-232|C|ajens||printed ajens
+G3-233|C|custoditæ||printed cuſtoditæ
+G3-234|C|amaris||printed amaris
+G3-235|U|imundum||printed 'im̃undum' (tilde over m = immundum); text keeps imundum, no tilde glyph to transcribe
+G3-236|C|castrametata||printed caſtrametata

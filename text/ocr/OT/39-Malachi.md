@@ -62,7 +62,7 @@ vos per spiritum vestrum, nec agite perfidè.
 13. Dura sunt contra Me verba vestra, dixit JEHOVAH: sed dicitis; quid (ergò) oblocuti sumus contra Te?
 14. Dixistis; vanitas (est) servire DEO; & quid lucri, si custodiamus custodiam ejus? & si ambulemus atrati coram JEHOVAH Zebaoth?
 15. Quare nos beatos prædicamus insolenter peccantes: (nam) etiam ædificantur facientes malitiam; etiam tentarunt DEUM, & tamen evaserunt.
-16. Tunc (illis) oblocuti sunt timentes JEHOVÆ, vir ad socium suum: verùm attendit JEHOVAH, audivitque, & scribetur liber memoriæ coramram
+16. Tunc (illis) oblocuti sunt timentes JEHOVÆ, vir ad socium suum: verùm attendit JEHOVAH, audivitque, & scribetur liber memoriæ coram
 <!-- p. 298 | phys 1194 | good -->
 Ipso, propter timentes JEHOVÆ, & recordantes Nominis Ejus:
 17. Ut sint Mihi, dixit JEHOVAH Zebaoth, in diem, quem Ego faciens, peculium: parcam enim illis, quemadmodum parcit vir filio suo, qui colit ipsum.

@@ -97,7 +97,7 @@ Puer itaque Schemuel ministrabat JEHOVÆ coràm Eli. Verbum autem JEHOVÆ fuit r
 11. Tunc dixit JEHOVAH ad Schemuelem; Ecce Ego faciens (sum) verbum in Jisraële, quòd quisquis audiverit, tinnient ambæ aures ejus.
 12. In die illo confirmabo super Eli omne, quod locutus sum contra domum ejus; incipiendo & consummando.
 13. Et demonstrabo illi, quòd judicans (sim) Ego domum ejus in seculum; propter iniquitatem, quòd scivit, quòd maledicerent sibi filii ejus, nec tamen corrugavit frontem contra hos.
-14. Ideóque juravi domui Eli; si expiabitur iniquitas domus Eli, per sacrificium, aut per Minchàm usque in seculum.
+14. Ideóque juravi domui Eli; si expiabitur iniquitas domus Eli, per sacrificium, aut per Mincham usque in seculum.
 15. Posteà cubuit Schemuel usque ad auroram, & aperuit januas domus JEHOVÆ: timuit namque Schemuel indicare visionem erga Eli.
 16. Sed vocavit Eli Schemuelem, dixitque; Schemuel, fili mi: dixitque (hîc;) Ecce me!
 17. Tùm dixit; quodnàm (est) verbum, quod locutus est ad te (Jehovah?) ne, quæso, celes me: sic faciet tibi DEUS, & sic addet; si celabis me verbum de omni verbo, quod locutus est ad te.
@@ -187,7 +187,7 @@ Venerunt itaque viri Kirjath-Jearim, & ascendere fecerunt Arcam JEHOVÆ, & intro
 6. Quare congregati sunt Mizpam; hauseruntque aquas, & effuderunt coràm JEHOVAH, ac jejunarunt in die isto, atque dixerunt ibi; peccavimus JEHOVÆ: judicavit deinde Schemuel filios JIsraëlis in Mizpah.
 7. Quum verò audiverunt Philisthæi, quòd congregassent se filii JIsraëlis Mizpam; ascenderunt Satrapæ Philisthæorum adversus Jisraëlem:
 <!-- p. 380 | phys 404 | good -->
-quod cum audiviffent filii Jisraëlis, timuerunt sibi coràm Philisthæis.
+quod cum audivissent filii Jisraëlis, timuerunt sibi coràm Philisthæis.
 8. Ideò dixerunt filii Jisraëlis ad
 Schemuelem; ne desistas à nobis, quo
 minus clames ad JEHOVAM DEUM nostrum, ut liberet nos è manu Philisthæorum.
@@ -301,7 +301,7 @@ da partem, quam dedi tibi: de qua dixi tibi; depone eam apud te:
 
 ## CAP. X.
 {summary omitted}
-Um accepit Schemuel lenticulam olei, effuditque super caput ejus, & osculatus est eum, ac dixit; Nonne (ita est,) [a] quod unxit Te JEHOVAH super hæreditatem Suam in ducem?
+Tum accepit Schemuel lenticulam olei, effuditque super caput ejus, & osculatus est eum, ac dixit; Nonne (ita est,) [a] quod unxit Te JEHOVAH super hæreditatem Suam in ducem?
 2. Quum abiveris hodiè à me, invenies duos viros juxta sepulchrum Rachelis [b] in termino Binjaminis in Zelzach; qui dicent ad te; inventæ sunt asinæ, ad quas ivisti quærendas: ecce verò, destitit pater tuus à rebus asinarum, & solicitus est de vobis, dicendo; quid faciam filio meo?
 3. Quumque præterieris inde, & ultra, venerisque ad planitiem Taboris, invenient te ibi tres viri, ascendentes ad DEUM Bethelem: unus, portans tres hædos; & unus, portans tres tortas panis; unus autem, portans utrem vini.
 4. Interrogabunt verò te de pace; dabuntque tibi duos panes; quos accipito de manu eorum.
@@ -908,7 +908,7 @@ nisi festinasses, & venisses obviam mihi, si relictus fuisset Nabali usque ad lu
 38. Elapsis autem quasi decem diebus; percussit JEHOVAH Nabalem, mortuusque est.
 39. Quum verò audivit David, quòd mortuus Nabal, dixit; benedictus JEHOVAH, qui ultus est ultionem ignominiæ meæ à manu Nabalis; servum autem suum prohibuit à malo, ut tamen malum Nabalis retribuerit JEHOVAH super caput ejus. Pòst misit David, & locutus est cum Abigajile, ad accipiendum eam sibi in uxorem.
 40. Venerunt ergò servi Davidis ad Abigajilem in Carmel, locutique sunt ad eam, dicendo; David misit nos ad te, ad accipiendum te sibi in uxórem.
-41. Quæ assurrerxit, & incurvavit se (in) facies versùs terram: ac dixit; Ecce famulam tuam in ancillam, ad lavandum pedes servorum Domini mei.
+41. Quæ assurrexit, & incurvavit se (in) facies versùs terram: ac dixit; Ecce famulam tuam in ancillam, ad lavandum pedes servorum Domini mei.
 42. Festinavit itaque, & surrexit Abigajil: vecta autem est super asino, & quinque puellæ ejus euntes ad pedem ejus. Ita abiit post legatos Davidis, fuitque huic in uxorem.
 43. Insuper Achinoam accepit David è Jisreel: fueruntque etiam ambæ illæ ipsi in uxores.
 44. Schaul enim dederat Michalem, filiam suam, uxorem Davidis, Paltio, filio Lajisch, qui è Gallim (erat.)

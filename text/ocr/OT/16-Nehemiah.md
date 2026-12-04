@@ -125,7 +125,7 @@ Actus posteà est clamor populi & uxorum eorum magnus: contra fratres eorum Jud�
 13. Simul sinum meum excussi, & dixi; Sic excutiat DEUS omnem virum, qui non stabiliverit verbum hoc, è domo ejus, & è labore ejus, sic ut sit excussus & vacuus. Tùm dixerunt omnis cœtus, Amen; laudaruntque
 <!-- p. 662 | phys 686 | good -->
 JEHOVAM. Fecit itaque populus juxta verbum hoc.
-14. Quin etiam à die, quo præcepit mihi (Rex,) ut essem præfectus eorum in terra Jehudah, ab anno (scil.) vigesimo, usque ad annum trigesimum secundum Arthachschassthæ Regis, (h.e.) annis duodecim, ego & fratres mei panem præfecti non comedi:
+14. Quin etiam à die, quo præcepit mihi (Rex,) ut essem præfectus eorum in terra Jehudah, ab anno (scil.) vigesimo, usque ad annum trigesimum secundum Arthachschasthæ Regis, (h.e.) annis duodecim, ego & fratres mei panem præfecti non comedi:
 15. Cùm tamen præfecti priores, qui ante me (fuerunt,) gravia imposuissent populo, & accepissent ab iis de pane & vino præter argentum siclorum quadraginta: etiam pueri eorum dominati essent populo: ego verò non ita feci ex timore DEI.
 16. Sed & in opere muri hoc confirmavi, & agrum non emimus: omnes enim pueri mei congregati ibi (erant) super opere.
 17. Insuper Judæi & antistites, centum & quinquaginta viri, & qui veniebant ad nos ex gentibus, quæ circa nos (erant,) ad mensam meam (fuerunt.)
@@ -367,7 +367,7 @@ CÆterùm habitarunt Principes populi in Hierosolyma: reliquus autem populus jec
 14. Et fratres eorum, fortes robore, centum viginti & octo. Præfectus autem super eos, Sabdiel, filius Gedolim.
 15. Porrò de Levitis: Schemajah, filius Chaschub, filii Asrikam, filii Chaschabjæ, filii Bunni.
 16. Et Schabbethaj, & Josabad super opus exterius domus DEI, de Capitibus Levitarum.
-17. Et Mattanjah, filius Michæ, filii Sabdi, filii Asaph, Caput, (qui) primus confitebatur in precibus: & Bakbukjah, secundus ex fratribus ejus: & Abda, filius Schammuæ, filii Galal, filii Jeduthun.
+17. Et Matthanjah, filius Michæ, filii Sabdi, filii Asaph, Caput, (qui) primus confitebatur in precibus: & Bakbukjah, secundus ex fratribus ejus: & Abda, filius Schammuæ, filii Galal, filii Jeduthun.
 <!-- p. 672 | phys 696 | good -->
 18. Omnes Levitæ in urbe sancta, ducenti octoginta & quatuor.
 19. Janitores verò: Akkub, Talmon, & fratres eorum, custodientes portas, centum septuaginta & duo.

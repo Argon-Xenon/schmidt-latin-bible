@@ -317,7 +317,7 @@ suam: juxta familias suas in gentibus suis.
 19. Ita ut esset terminus Canaanitarum, à Zidone, pergendo versùs Gerar, usque ad Assam; pergendo (inde) versùs Sodomam, & Amóram, & Admam, & Zebojim, usque ad Lascham.
 20. Hi (ergò sunt) filii Chami, secundùm familias eorum, juxta linguas eorum: in terris eorum, in gentibus eorum.
 21. Sed & ipsi Schemo [b] soboles nata est: (qui fuit inprimis) pater omnium filiorum Eberi; frater Jepheth majoris.
-22. Filii (itaque) Schemi; Elam, & Asschur: & Arphachschad, & Lud, & Aram.
+22. Filii (itaque) Schemi; Elam, & Aschur: & Arphachschad, & Lud, & Aram.
 23. Filii autem Arami; Uz, & Chul, & Gether, & Masch.
 24. Arphachschad porrò genuit Schelachum; Schelach autem genuit Eberum.
 25. Ebero verò nati sunt duo filii: nomen prioris fuit Peleg (h. e. divisio:) quia in diebus ejus divisa est terra: nomen autem fratris ejus Joktan.
@@ -822,7 +822,7 @@ peperit Hagar Ægyptia, ancilla Saræ, Abrahamo.
 15. (Posteà) Chadar, & Thema; Jetur, Naphisch, & Kedma.
 16. Hi (sunt) filii Jischmaëlis, & hæc nomina eorum, in villis eorum, & in castellis eorum: duodecim principes juxta gentes eorum.
 17. Et hi (sunt) anni vitæ Jischmaëlis; centum anni & triginta anni, & septem anni; cùm expiravit, & mortuus est, collectusque ad populos suos.
-18. Habitaverunt autem (Jischmaëlite) à Chavilah usque ad Schur, quod (est) juxta facies Ægypti, quà venitur in Aschur: ante facies omnium fratrum suorum cecidit (habitatio ipsi.)
+18. Habitaverunt autem (Jischmaëlitæ) à Chavilah usque ad Schur, quod (est) juxta facies Ægypti, quà venitur in Aschur: ante facies omnium fratrum suorum cecidit (habitatio ipsi.)
 
 19. (Hactenus generationes Abrahami.) Porrò hæ (sunt) generationes Jizchaki, filii Abrahami (& historia.) [e] Abrahamus genuit Jizchakum.
 20. Jizchakus verò fuit filius quadraginta annorum, quando accepit Rebeccam, filiam Bethuelis Aramæi, ex Paddan-Aram, sororem Labanis Aramæi, sibi in uxorem.
@@ -1337,7 +1337,7 @@ in Dothan. Hinc secutus est Josephus fratres suos, invenitque eos in Dothan.
 30. Reversusq; est ad fratres suos, dixitque; Puer non adest; ego verò quorsum abivero?
 31. Qui sumserunt tunicam Josephi, mactaruntq; hircum caprarum, & intinxerunt tunicam in sanguinem.
 32. Dein miserunt tunicam variarum specierum, adduxeruntque ad patrem suum, & dixerunt; Hanc invenimus: recognosce, quæso; num tunica filii tui illa (sit;) necne?
-33. Qui agnovit eam, dixitque; Tunica filii mei (est,) [d] fera mala devoravit eum: discer pendo discerptus est Josephus.
+33. Qui agnovit eam, dixitque; Tunica filii mei (est,) [d] fera mala devoravit eum: discerpendo discerptus est Josephus.
 34. Ideoque discidit Jacobus vestes suas, posuitque saccum in lumbis suis; & luxit super filio suo multis diebus.
 35. Et quanquam surrexerunt omnes filii ejus, & omnes filiæ ejus ad consolandum eum: renuit tamen consolationem admittere, sed dixit; quia descendam ad filium meum lugens in Scheol (h.e. locum mortuorum.) Atque sic flevit eum pater ejus.
 36. Midjanitæ autem [e] vendiderunt eum in Ægyptum, Potiphari, Eunucho Pharaonis, principi satellitum.
@@ -1521,7 +1521,7 @@ sephus fratres suos, agnovit eos: sed alienum se gessit erga eos, locutusque est
 19. Si integri estis; frater vester unus vinciatur in custodia vestra: vos autem abite, adducite frumentum emtum (remedium) famis domuum vestrarum:
 20. Fratrem verò vestrum minimum adducite ad me, ut verificentur verba vestra, nec moriamini. Fecerunt itaque ita.
 21. Postquàm (nimirum) dixissent vir ad fratrem suum; Profectò rei peragimur nos, super fratre nostro, cujus vidimus angustiam animæ, quum deprecaretur nos, nec audiremus: unde venit super nos angustia hæc:
-22. Respondissetq; Reubin ipsis, dicendo; nonne [d] dicebam ad vos, dicendo; ne peccetis contra puerum; sed non audiebatis? quare etiam sanguis ejus, ecce, quæritur:
+22. Respondissetq; Rëuben ipsis, dicendo; nonne [d] dicebam ad vos, dicendo; ne peccetis contra puerum; sed non audiebatis? quare etiam sanguis ejus, ecce, quæritur:
 23. Neque ipsi scivissent, quòd audiret Josephus; nam interpres (erat) inter ipsos:
 24. Convertisset verò se (Josephus) à-cum illis, plorassetque, sed rediisset ad eos, locutusq; ad eos, accepisset à-cum ipsis Schimeonem, ac vinxisset eum coram oculis eorum;
 25. Deinde verò præcepisset Josephus, ut implerent saccos eorum frumento, reponerentq; argentum eorum, cujuslibet in saccum ejus, darentque ipsis panem viatici in iter; fecissetque ipsis sic.

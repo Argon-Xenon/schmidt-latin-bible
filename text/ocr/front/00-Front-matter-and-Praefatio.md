@@ -72,7 +72,7 @@ isto Apostoli, omnium Gentium linguis, viva voce, fuere elocuti, ea, tempore sub
 linguis, cum sacræ Scripturæ verterentur in Linguas, singulis
 Gentibus vulgatas, exposita sunt. Plurimarum Gentium nomina Lucas exposuit. Theodoretus idem fecit, cum Versiones
 exponeret sacri Codicis. Scripta ab eo est, Græcarum Affectionum curatio, seu Evangelicæ veritatis ex Gentilium Philosophia
-cognitio. Libr. V. p. m. 555. 556. πᾶσα ἡ ὑφήλιος τῶνδε τῶν λόγων ἀνάπλεως, Universa, quæ sub Sole est, terra, his sermonibus reserta est.
+cognitio. Libr. V. p. m. 555. 556. πᾶσα ἡ ὑφήλιος τῶνδε τῶν λόγων ἀνάπλεως, Universa, quæ sub Sole est, terra, his sermonibus referta est.
 Καὶ ἡ Ἑβραίων φωνὴ ὀυ μόνον εἰς τὴν ἑλλήνων μετεβλήθη, Et Hebraica Lingua, non
 in Græcorum modò linguam versa est, sed etiam in Romanorum, &
 Ægyptiorum, & Persarum, & Indorum, & Armeniorum, & Scytharum, & Sauromatarum, καὶ συλλήβδην εἰπεῖν, εἰς πάσας τὰς γλώττας, αἷς

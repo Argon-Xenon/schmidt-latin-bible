@@ -90,7 +90,7 @@ HÆ autem (sunt) [a] gentes, quas reliquit JEHOVAH, ad tentandum per eas JIsraë
 12. Deinde addiderunt filii JIsraëlis facere malum in oculis JEHOVÆ: itaque corroboravit JEHOVAH Eglonem, Regem Moabi, supra JIsraëlem; proptereà quòd fecerunt malum in oculis JEHOVÆ.
 13. Et congregavit ad se filios Ammonis, & Amalekum: ivitque & percussit JIsraëlem; & possederunt urbem palmarum.
 14. Et serviverunt filii JIsraëlis Egloni, Regi Moabi, octodecim annis.
-15. Tandem clamaverunt filii JIsraëlis ad JEHOVAM: excitavitque JEHOVAH eis servatorem, Ehudem, filium Geræ, Benjaminitam, virum claufum manu dextræ suæ. Miserunt enim filii Jisraëlis per manum ejus munus Egloni, Regi Moabi.
+15. Tandem clamaverunt filii JIsraëlis ad JEHOVAM: excitavitque JEHOVAH eis servatorem, Ehudem, filium Geræ, Benjaminitam, virum clausum manu dextræ suæ. Miserunt enim filii Jisraëlis per manum ejus munus Egloni, Regi Moabi.
 <!-- p. 335 | phys 359 | good -->
 16. Tùm fecit sibi Ehud gladium, cui binæ acies, longitudo cubitus: accinxitque eum subter vestibus suis, super femur dextræ suæ.
 17. Attulit itaque munus Egloni, Regi Moabi [Eglon autem (erat) vir obesus valdè.]
@@ -182,7 +182,7 @@ Fecerunt autem (porrò) filii JIsraëlis malum in oculis JEHOVÆ: ideò dedit eo
 2. Et invaluit manus Midjanis super JIsraëlem: (ideò) propter Midjanem fecerunt sibi filii JIsraëlis speluncas, quæ in montibus, & antra, & munitiones.
 3. Factum enim est; quando sementim fecit JIsraël; mox ascendit Midjan, & Amalek, & filii Orientis, ascenderunt, inquam, adversus illum.
 4. Et castra posuerunt adversus illos, & corruperunt proventum terræ, usque dum veneris ad Gazam: neque residuum fecerunt victum in JIsraële, aut pecudem, aut bovem, aut asinum.
-5. Nam ipsi & pecora ipsorum ascenderunt, & tentoria eorum; veneneruntque
+5. Nam ipsi & pecora ipsorum ascenderunt, & tentoria eorum; veneruntque
 <!-- p. 339 | phys 363 | good -->
 instar locustarum, quoad multitudinem, ita ut ipsis & camelis ipsorum non (esset) numerus: venerunt, inquam, in terram ad perdendum eam.
 6. Cùm ergò attritus esset JIsraël valdè coràm Midjanitis; clamaverunt filii JIsraëlis ad JEHOVAM.
@@ -378,7 +378,7 @@ vocarunt villas Jairi usque ad diem hunc; quæ (sunt) in terra Gileadis.
 9. Transiverunt verò filii Ammonis Jordanem, ad pugnandum etiam contra Jehudam, & contra Binjaminem, & contra domum Ephrajimi, ita ut angustia illata sit Jisraëli valdè.
 10. Tùm clamaverunt filii Jisraëlis ad JEHOVAM, dicendo; peccavimus Tibi: & quia deseruimus DEUM nostrum, & (quia) servivimus Bealim.
 11. Sed dixit JEHOVAH ad filios Jisraëlis; Nonne de Ægyptiis, & de Emoræo; de filiis Amonis, & de Philisthæis;
-12. Item Zidonii, & Amalek, &amp; Maon, oppresserunt vos; & clamavistis ad Me, & servavi vos è manu eorum:
+12. Item Zidonii, & Amalek, & Maon, oppresserunt vos; & clamavistis ad Me, & servavi vos è manu eorum:
 13. Vos autem deseruistis Me, & servivistis Diis aliis: proptereà non addam servare vos.
 14. Ite, & clamate ad [a] Deos, quos elegistis: illi servent vos in tempore angustiæ vestræ.
 15. Sed dixerunt filii Jisraëlis ad JEHOVAM; peccavimus: fac Tu nobis secundùm omne bonum in oculis Tuis: tantummodò eripe nos, quæsumus, hoc die.

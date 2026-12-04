@@ -601,7 +601,7 @@ Factum verò est in Iconio similiter, ut ingrederentur illi in Synagogam Judæor
 19. Supervenerunt autem ab Antiochia & Iconio Judæi, qui persuadentes turbis, & lapidantes Paulum, traxerunt extra urbem, putantes, illum mortuum esse.
 20. Circumdantibus autem illum discipulis, surgens ingressus est in urbem, & postridie exivit cum Barnaba in Derben.
 21. Cumque Evangelizassent urbi isti, & discipulos fecissent plurimos, reversi sunt in Lystram, & Iconium, & Antiochiam:
-22. Confirmantes animas discipulorum, (&) admonentes, utimmanerent in fide, & quòd per multas afflictiones oporteat nos ingredi in regnum DEI.
+22. Confirmantes animas discipulorum, (&) admonentes, ut immanerent in fide, & quòd per multas afflictiones oporteat nos ingredi in regnum DEI.
 23. Postquam deinde eligere fecerunt ipsis presbyteros per Ecclesiam, orantes cum jejuniis, commendarunt illos Domino, in quem crediderant.
 <!-- p. 185 | phys 1589 | good -->
 24. Et transeuntes Pisidiam, venerunt in Pamphyliam.

@@ -1264,7 +1264,7 @@ Porrò [a] in mense septimo, in primo (die) mensis, convocatio sanctitatis erit 
 16. Item hircum caprarum unum, (in) Peccatum (sacrificium pro peccato :) præter holocaustum Jugis, Mincham ejus, & libamen ejus.
 17. In die autem secundo; Juvencos, filios bovis, duodecim, arietes duos, agnos, filios anni, quatuordecim, integros.
 18. Mincham item eorum, & libamina eorum, in Juvencos, in arietes, & in agnos, pro numero eorum, juxtà morem.
-19. Hircum denique caprarum unum, (in) Peccatum (sacrificium pro peccato:) præter holocaustum Jugis, Minchamq; ejus: & libamina eorum.
+19. Hircum denique caprarum unum, (in) Peccatum (sacrificium pro peccato:) præter holocaustum Jugis, Mincham; ejus: & libamina eorum.
 20. In die tertio; Juvencos undecim, arietes duos; agnos, filios anni, quatuordecim, integros.
 21. Et Mincham eorum, ac libamina eorum, in Juvencos, in arietes, & in agnos, pro numero eorum, juxtà morem.
 22. Item hircum Peccati (sacrificij pro peccato) unum: præter holocaustum Jugis, Minchamque ejus, & libamen ejus.
@@ -1529,7 +1529,7 @@ Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 12. Porrò descendet terminus ad Jordanem, ut exitus ejus sint (ad) mare salis. Hæc vobis erit terra juxta terminos ejus circumcirca.
 13. Præcepit itaque Moses filiis Jisraëlis, dicendo; Hæc (est) terra, quam in hæreditatem accipietis per sortem, quam præcepit JEHOVAH dare novem tribubus, & dimidiæ tribui.
 <!-- p. 240 | phys 264 | good -->
-14. Quia acceperunt [b] tribus filiorum Rëubenitæ juxta domum Patrum eorum, & tribus filiorum Gaditæ juxta domum Patrum eorum: item dimidium tribus Menasctheh acceperunt (jam) hæreditatem suam.
+14. Quia acceperunt [b] tribus filiorum Rëubenitæ juxta domum Patrum eorum, & tribus filiorum Gaditæ juxta domum Patrum eorum: item dimidium tribus Menascheh acceperunt (jam) hæreditatem suam.
 15. Duæ (inquam) tribus, & dimidium tribus acceperunt hæreditatem suam trans Jordanem Jerichuntis ab oriente versùs ortum.
 
 16. Prætereà locutus est JEHOVAH ad Mosen, dicendo;

@@ -46,7 +46,7 @@ Posteà in anno secundo regni Nebucadnezaris somniavit Nebucadnezar somnia: quib
 14. Tunc Danijel dedit consilium, & rationem (ejus) Arjocho, principi satellitum Regis, qui exiverat ad occidendum sapientes Babelis:
 15. Respondit & dixit Arjocho, præfecto Regis; quare edictum festinatum (est) à-coram Rege? Tum verbum notum fecit Arjochus Danijeli.
 16. Ideò Danijel intrāvit, & petiit à Rege, ut tempus daret sibi; interpretationem enim indicaturum esse Regi.
-17. Posteà Danijel domum suam abiit, & Chnanjæ, Mischaëli, & Asarjæ, sociis suis verbum notum fecit;
+17. Posteà Danijel domum suam abiit, & Chananjæ, Mischaëli, & Asarjæ, sociis suis verbum notum fecit;
 18. Ut misericordias peterent à-coram DEO cœlorum super arcano hoc; ut non perderent Danijelem & socios ejus, cum reliquis sapientibus Babelis.
 19. Tunc (ergò) Danijeli in visione noctis arcanum revelatum est: ideò Danijel benedixit DEO cœlorum.
 20. Respondit (enim) Danijel, & dixit; Esto Nomen Ejus, DEI, benedictum, à seculo in seculum; quia sapientia & potentia est Ipsius:
@@ -177,7 +177,7 @@ BElschazar Rex fecit convivium magnum Magnatibus suis mille, & coram mille (his)
 11. Est vir in regno tuo, in quo Spiritus Deorum sanctorum (est;) & in diebus Patris tui lux, & intelligentia, & sapientia, sicut sapientia Deorum, inventa est in eo: ideò Rex Nebucadnezar Pater tuus principem Astrologorum, divinatorum, Chaldæorum, decisorum, constituit eum, Pater (inquam) tuus Rex.
 12. Proptereà quòd Spiritus excellens, & scientiæ, & intelligentiæ, interpretans somnia, & indicationem arcanorum, & solvens nodos, inventus in eo; in Danijele (inquam,) cujus nomen Rex posuit Belteschazar: nunc (ergò) Danijel vocetur; nam interpretationem indicabit.
 <!-- p. 228 | phys 1124 | good -->
-13. Tunc Danijel introductus est ante Regem: respondens (autem fuit) Rex, & dixit Danijeli; Tu (ne) es Danijel, qui de filiis migrationis Jehudææ, quam adduxit Rex Pater meus ex Jehudæa?
+13. Tunc Danijel introductus est ante Regem: respondens (autem fuit) Rex, & dixit Danijeli; Tu (ne) es Danijel, qui de filiis migrationis Jehudæa, quam adduxit Rex Pater meus ex Jehudæa?
 14. Audivi autem de te, quòd Spiritus Deorum in te (sit,) & lux, & intelligentia, & sapientia excellens inveniatur in te.
 15. Jam verò introducti sunt ante me sapientes (&) divinatores, ut scripturam hanc legerent, & interpretationem ejus notam facerent mihi; sed non potuerunt interpretationem verbi indicare.
 16. Ego ergò audivi de te, quòd possis interpretationes interpretando dare, & nodos solvere: Jam si poteris scripturam legere, & interpretationem ejus indicare mihi: purpura vestieris, & torques auri (erit) super collo tuo, tertiusque in regno dominaberis.

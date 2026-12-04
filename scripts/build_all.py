@@ -368,6 +368,10 @@ def main():
         import validation_patches as VP
         vlog=VP.apply_patches(books); VP.write_log(vlog,BASE/"notes/validation_patches_applied.md",BASE/"notes/validation_patches_applied.tsv")
         for k_ in ("APPLIED","CONFIRMED","UNCERTAIN","NOT APPLIED"): stats["validation_patches_"+k_.lower().replace(" ","_")]=sum(1 for r in vlog if r["status"].startswith(k_))
+    if os.environ.get("APPLY_REVIEW_PATCHES","1")=="1":
+        import review_patches as RP
+        rlog=RP.apply_patches(books); RP.write_log(rlog,BASE/"notes/review_patches_applied.md",BASE/"notes/review_patches_applied.tsv")
+        for k_ in ("APPLIED","NOT APPLIED"): stats["review_patches_"+k_.lower().replace(" ","_")]=sum(1 for r in rlog if r["status"].startswith(k_))
     report=collections.OrderedDict(); rows=[]
     for d_ in ("front","OT","Apocrypha","NT"): (BASE/"ocr"/d_).mkdir(parents=True,exist_ok=True)
     sumdir=BASE/"ocr/work/summaries"; sumdir.mkdir(parents=True,exist_ok=True)

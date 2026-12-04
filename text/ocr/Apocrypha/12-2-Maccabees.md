@@ -39,7 +39,7 @@ FRatribus, qui in Ægypto, Judæis gaudere. Fratres, qui in Hierosolymis, Judæi
 33. Cùm verò manifesta facta est res, & renuntiata Regi Persarum, quòd in loco, ubi ignem absconderant translati Sacerdotes, aqua apparuerit, ex qua & qui circa Nehemiam (erant,) mundaverint sacrificia.
 34. Circumsepiens verò Rex templum effecit, approbans rem.
 35. Et quibus gratificatus est Rex, multa (&) varia accepit & tradidit.
-36. Nomina runt autem qui circa Nehemiam (erant) hoc, Nepthar, cujus interpretatio est mundatio: vocatur verò à multis Nepthai.
+36. Nominarunt autem qui circa Nehemiam (erant) hoc, Nepthar, cujus interpretatio est mundatio: vocatur verò à multis Nepthai.
 
 ## CAP. II.
 INvenitur verò in scripturis Hieremias Propheta, quòd jusserit eos, qui transportandi erant accipere ignem, quemadmodum significatum est.
@@ -428,7 +428,7 @@ Post paucum verò omninò tempus Lysias tutor Regis, & cognatus, & qui super res
 8. Cùm verò ibidem etiam apud Hierosolymam essent, apparuit præcedens ipsos equo insidens in alba veste, auream armaturam commovens.
 9. Simul verò omnes benedixerunt misericordi DEO, & confirmati sunt animis, parati existentes non tantùm homines, sed & bestias ferissimas, & muros ferreos ferire.
 10. Processerunt (verò) in ordine eum, qui de cœlo, socium pugnæ habentes, miserante eos Domino.
-11. Leonum verò more irruentes in hostes, prostraverunt eorum mille supra myriadem, equites verò fexcentos supra mille: omnes verò coëgerunt fugere.
+11. Leonum verò more irruentes in hostes, prostraverunt eorum mille supra myriadem, equites verò sexcentos supra mille: omnes verò coëgerunt fugere.
 12. Plures verò eorum sauciati nudi servarunt se: ipse verò etiam Lysias turpiter fugiens servatus est.
 13. Cùm verò non amens esset, apud seipsum considerans quod factum esset circa seipsum damnum, & intelligens, invictos esse Hebræos, eo, qui omnia potest, DEO propugnante pro ipsis, mittens,
 14. Persuasit, se consensurum in omnia æqua, & proptereà etiam Regi persuasurum se esse, ut oporteat eum illis amicum fieri.
@@ -601,7 +601,7 @@ NIcanor verò percipiens eos, qui apud Judam (essent,) in iis, qui juxta Samaria
 4. Illis verò affirmantibus; est Dominus vivens Ipse in cœlis Dominator, qui jussit observare hebdomadem (sabbatum;)
 5. Hic verò alter, & ego, inquit, Dominator super terra (sum,) mandans sumere arma, & regia officia perficere: attamen non obtinuit efficere miserum consilium suum.
 6. Et Nicanor quidem cum omni arrogantia cervices exaltans, decrevit commune de iis, qui circa Judam, statuere trophæum.
-7. Maccabæus verò erat indefinenter confisus cum omni spe consequendi auxilium à Domino.
+7. Maccabæus verò erat indesinenter confisus cum omni spe consequendi auxilium à Domino.
 8. Et hortatus est eos, qui cum ipso, ut non timerent gentilium adventum, haberent verò in animo, quæ priùs facta ipsis, de cœlo auxilia, & nunc etiam expectarent ab Omnipotente futuram ipsis victoriam & auxilium.
 9. Et consolans ipsos ex lege, & Prophetis, commonefaciens verò insuper eos etiam certaminum, quæ confecissent, animosiores eos fecit.
 10. Et eos ad iras excitans, annuntiavit, simul demonstrans ethnicorum prævaricationem & juramentorum transgressionem.

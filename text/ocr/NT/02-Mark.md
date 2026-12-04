@@ -162,7 +162,7 @@ at omnis turba juxta mare super terra erat.
 27. Dormiat dein & surgat noctu & die: semen verò germinet & crescat, dum nesciat ipse.
 28. Ultronea enim terra fructum fert, primò gramen, deinde spicam, deinde plenum frumentum in spica.
 29. Quum autem productus fuerit fructus, statim immittit (homo) falcem, quia institit messis. (Sic in regno cœlorum qui seminat homo prædicans sermonem, hoc solum facere potest; deinde quasi dormit, nullam verbo efficaciam conferendo: ipsum autem verbum in se virtutem habet, ut radicem agat, germinet, crescat, fructum ferat usq; ad messem vitæ æternæ.)
-30. Porrò dixit (in concione istâ;) Cui comparaverimus regnum DEI? aut quali parabola parabolisave rimus illud?
+30. Porrò dixit (in concione istâ;) Cui comparaverimus regnum DEI? aut quali parabola parabolisaverimus illud?
 31. Sicut [h] grano sinapis (comparabimus,) quod quando seminatur super terram, minus est omnibus seminibus, quæ (sunt) super terra.
 32. Postquam autem seminatum est, ascendit, & fit omnibus oleribus majus, facitque ramos magnos, ut possint sub umbra ejus volatilia cœli habitare (Tale nimirum est Verbum DEI in regno cœlorum: initio parvum & contemtum, sed virtute sua magnum, ut crescat, & alios etiam erudiat.)
 33. Et talibus parabolis multis loquebatur illis sermonem, sicut poterant audire.

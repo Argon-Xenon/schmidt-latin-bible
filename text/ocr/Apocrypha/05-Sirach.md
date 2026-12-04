@@ -1374,7 +1374,7 @@ omnis carnis, dilectum à DEO & hominibus, Mosen, cujus memoria in benedictionib
 22. Attamen in terra populi non habebit hæreditatem, & portio non erit ipsi in populo: Ipse enim pars tua (est,) hæreditas.
 23. Et Phinees filius Eleazari tertius in gloria, quod zelavit ille in timore
 <!-- p. 100 | phys 1296 | good -->
-Domini, & stetit ipse in aver-sione populi in bonitate promtitudini-nis animæ suæ, & expiavit pro Israële.
+Domini, & stetit ipse in aver-sione populi in bonitate promtitudinis animæ suæ, & expiavit pro Israële.
 24. Ideò statutum est ipsi fœdus pa-cis, præsidem sanctorum (fecit) etiam populo Suo, ut ipsi esset & semini ejus majestas sacerdotii in secula.
 25. Et (sicut dedit) fœdus Davidi, filio è tribu Judæ: (ut sit) hæreditas regis filii ex filio solo: (ita) hæreditas Aaroni & semini ejus.
 26. Det vobis sapientiam in corde vestro ad judicandum populum Ipsius in justitia, ut non dispareant bona eo-rum, & gloriam eorum in generatio-nes eorum.

@@ -45,7 +45,7 @@ Rege, factum est verbum hoc; & non notum fecisti servo tuo, quis sessurus esset 
 34. Unget autem eum ibi Zadok, Sacerdos, & Nathan, Propheta, in Regem super JIsraëlem: clangetisq; buccinâ, ac dicetis; Vivat Rex Schelomoh!
 35. Deinde ascendetis post ipsum, venietque, ac sedebit super throno meo; idemque regnabit pro me: ipsi enim præcepi, ut sit Princeps super JIsraëlem, & super Jehudam.
 36. Respondit autem Benajahu, filius Jehojadæ, Regi, dixitque; Amen: sic dicat JEHOVAH, DEUS Domini mei, Regis.
-37. Quemadmodum fuit JEHOVAH cum Domino meo, Rege, ita sit cum Schelemone; ut magnum faciat thronum ejus præ throno Domini mei, Regis Davidis.
+37. Quemadmodum fuit JEHOVAH cum Domino meo, Rege, ita sit cum Schelomone; ut magnum faciat thronum ejus præ throno Domini mei, Regis Davidis.
 38. Descendit ergò Zadokus, Sacerdos, & Nathan Propheta, & Benajahu, filius Jehojadæ, & Crethæi ac Plethæi; equitareque fecerunt Schelomonem super mula Regis Davidis, ac deduxerunt eum ad Gichonem.
 39. Sumsit autem [a] Zadokus, Sacerdos, cornu olei è tabernaculo, unxitque Schelomonem: ac clanxerunt buccinâ, dixeruntque universus populus; Vivat Rex Schelomoh!
 40. Deinde ascenderunt omnis populus post eum. Quum verò tibiis canentes (essent) populus, & lætantes gaudio magno, ita ut rumperetur terra præ voce eorum:
@@ -1000,7 +1000,7 @@ te; non prophetat de me bonum, sed malum ?
 46. Reliquum verò verborum Jehoschaphati, & potentiam ejus, quam acquisivit, & quâ bella gessit, (quod attinet;) nonne hæc scripta (sunt) super [f] libro verborum dierum, (qui est) Regibus Jehudæ?
 47. Reliquum tamen cinædorum, quod relictum est in diebus Asæ, Patris ejus, expurgavit è terra.
 48. Tunc Rex non (erat) in Edomo; (sed) vicarius Regis.
-49. Jehoschaphatus (insuper) fecit naves Tharschischî, ut abirent in Ophirem ob aurum: sed non abierunt; fractæ enim sunt naves in Ezjon-Geber.
+49. Jehoschaphatus (insuper) fecit naves Tharschischi, ut abirent in Ophirem ob aurum: sed non abierunt; fractæ enim sunt naves in Ezjon-Geber.
 50. Tunc dixit Achasjah, filius Achabi, ad Jehoschaphatum; eant servi mei cum servis tuis in navibus: sed noluit Jehoschaphatus.
 51. Posteà cubuit Jehoschaphatus cum Patribus suis, sepultusq; est cum Patribus suis, in urbe Davidis Patris sui: [g] regnavit autem Jehoramus filius ejus, loco ejus.
 52. Achasjahu, filius Achabi, regnavit super JIsraëlem in Samaria, in anno septimo decimo, (qui) Jehoschaphato, Regi Jehudæ: regnavitq; super JIsraëlem biennium.

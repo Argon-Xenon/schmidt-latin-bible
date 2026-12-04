@@ -44,7 +44,7 @@ sicut aurora expansa super montes : populus magnus & validus; qualis ille, non f
 
 12. Sed tamen etiam nunc, dictum JEHOVÆ, convertimini ad Me in toto corde vestro, & in jejunio, & in fletu ac in planctu:
 13. Ita ut scindatis cor vestrum, & non vestes vestras: Sic, (inquam,) convertimini ad JEHOVAM DEUM vestrum: quia [c] gratiosus & misericors est; longanimis, & magnus miseratione, & quem pœnitere solet mali.
-14. Quis [d] scit? revertetur, & pœnitebit Eum, & relinquet post Se benedictionem, Minchám & libamen JEHOVÆ DEO vestro.
+14. Quis [d] scit? revertetur, & pœnitebit Eum, & relinquet post Se benedictionem, Mincham & libamen JEHOVÆ DEO vestro.
 15. (Quare) clangite buccina in Zijone: sanctificate jejunium; proclamate cessationem.
 16. Congregate populum, sanctificate congregationem, colligite senes, congregate infantes, & sugentes ubera: exeat sponsus è thalamo suo, & sponsa è conclavi suo.
 17. Inter atrium & altare fleant Sacerdotes, ministri JEHOVÆ, dicantque; Parce, ô JEHOVAH, populo Tuo, nec des hæreditatem Tuam in opprobrium, ut dicterium de iis faciant gentes: quare (enim) dixerint in populis; ubi (est) Deus eorum?
@@ -72,7 +72,7 @@ Fiet etiam posteà: Effundam [a] Spiritum Meum super omnem carnem, ita ut (etiam
 ## CAP. IV.
 {summary omitted}
 Ecce enim in diebus istis, & in tempore isto (fiet,) quibus reducam captivitatem Jehudæ & Hierosolymæ:
-2. Congregabo omnes gentes, & descendere faciam eas ad vallem Jehoschlaphati; ut disceptem cum illis ibi super populo Meo, & super hæreditate Mea, Jisraële, quem disperserunt inter gentes, & terram Meam diviserunt.
+2. Congregabo omnes gentes, & descendere faciam eas ad vallem Jehoschaphati; ut disceptem cum illis ibi super populo Meo, & super hæreditate Mea, Jisraële, quem disperserunt inter gentes, & terram Meam diviserunt.
 3. Super autem populum Meum jecerunt sortem, quin dederunt puerum pro scorto, & puellam vendiderunt vino, quod biberunt.
 4. Quin etiam, quid vobis Mecum, ô Tyre & Zidon, & omnes termini Philistææ? num retributionem vos rependentes (estis) Mihi? & num retribuentes vos (estis) Mihi? (Atqui) citò valdè reducam retributionem vestram, in caput vestrum.
 5. Proptereà quod argentum Meum, & aurum Meum sumsistis, & desiderabilia Mea bonorum intulistis in templa vestra.

@@ -131,7 +131,7 @@ caprarum, in Peccatum (in sacrificium pro peccato: ) quo expiabit ipsum Sacerdos
 14. Insuper locutus est JEHOVAH ad Mosen, dicendo:
 15. Quando anima (aliqua) prævaricata fuerit prævaricationem, & peccaverit per errorem (in aliquo) de sanctis JEHOVÆ; tùm adducet (in) reatum suum JEHOVÆ arietem integrum de grege; juxta æstimationem tuam (in) argento siclorum, juxta siclum sanctitatis, in Reatum (sacrificium pro reatu.)
 16. (Id) autem, (circa) quod peccavit de sancto, restituet, ita ut quintam ejus (partem) addat super illud; detque illud Sacerdoti. Tùm Sacerdos expiabit illum per arietem reatus; condonabiturque illi.
-17. Item si anima (aliqua) peccaverit, feceritque unum de omnibus præceptis JEHOVÆ, quæ non fieri debent, etiamsi non noverit, reata tamen erit, & portabit iniquitatem suam.
+17. Item si anima (aliqua) peccaverit, feceritque unum de omnibus præceptis JEHOVÆ, quæ non fieri debent, etiamsi non noverit, rea tamen erit, & portabit iniquitatem suam.
 18. Ideò adducet arietem integrum de grege, juxta æstimationem tuam, in Reatum (sacrificium pro reatu) ad Sacerdotem: expiabitque eum Sacerdos super errore ejus, quem erravit, ita ut non nosset: tùm condonabitur illi.
 19. Reatus (sacrificium pro reatu) hoc (erit:) reatum enim contraxit JEHOVÆ.
 
@@ -728,7 +728,7 @@ scortando post Molechum, è medio populi ipsorum.
 16. Sic (quod ad) mulierem, quæ appropinquaverit ad ullam bestiam, ad ineundum (more quadrupedum) eam; occides mulierem, & bestiam: occidendo (inquam) occidentur, (ita ut) sanguines eorum (sint) super illis.
 17. (Quod ad) virum etiam, qui acceperit [i] sororem suam, filiam patris sui (simul,) aut filiam matris suæ (tantùm,) ita ut viderit nuditaté ejus, & illa viderit nuditatem ipsius: probrum hoc (est;) ideò excindentur coràm oculis filiorum populi sui: nuditatem (enim) sororis suæ revelavit, (ideò) iniquitatem suam portabit.
 18. (Quod) porrò (ad) virum, qui concubuerit cum muliere [k] languente, & revelaverit nuditatem ejus; (quia) fontem ejus nudavit, & ipsa revelavit fontem sanguinum suorum: (ideò) excindentur ambo è medio populi sui.
-19. Insuper nuditatem [l] sororis matris tuæ, & sororis patris tui non revelabis: (fin;) quia reliquias (carnis) suas revelavit, iniquitatem suam portabunt.
+19. Insuper nuditatem [l] sororis matris tuæ, & sororis patris tui non revelabis: (sin;) quia reliquias (carnis) suas revelavit, iniquitatem suam portabunt.
 20. (Quod) porrò (ad) virum, qui concubuerit cum uxore patrui sui; (quia) nuditatem patrui sui nudavit, peccatum suum portabunt, (&) solitarii morientur.
 21. (Quod) denique (ad) virum, qui acceperit uxorem fratris sui; (quia) separatio hæc, (eò quòd) nuditatem fratris sui revelavit, solitarii erunt.
 22. Observabitis ergò (in his) omnia statuta Mea, & omnia judicia Mea, ut faciatis ea: ne evomat vos terra; in quam introducens (sum) Ego vos, ut habitetis in eâ.

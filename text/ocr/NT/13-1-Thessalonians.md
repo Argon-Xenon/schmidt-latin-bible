@@ -7,7 +7,7 @@
 {summary omitted}
 Paulus, & Silvanus, & Timotheus Ecclesiæ Thessalonicensium, in DEO Patre, & Domino JESU CHRISTO, Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
 
-2. Gratias agimus DEO semper pro omnibus vobis, mentionem vestri facientes in precibus nostris indefinenter.
+2. Gratias agimus DEO semper pro omnibus vobis, mentionem vestri facientes in precibus nostris indesinenter.
 3. Recordantes vestri operis fidei, & laboris dilectionis, & patientiæ spei Domini nostri JESU CHRISTI coram DEO & Patre nostro;
 4. Scientes, fratres dilecti, à DEO electionem vestri:
 5. Quia Evangelium nostrum non fuit tantùm apud vos in verbo, sed etiam cum virtute, & in Spiritu Sancto, & in confidentiloquentia multa, sicut scitis, quales fuerimus apud vos propter vos.

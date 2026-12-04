@@ -1243,7 +1243,7 @@ ET respondit Ijobus JEHOVÆ, & dixit;
 8. Nunc ergò sumite vobis septem juvencos, & septem arietes, & ite ad servum Meum, Ijobum, & offerte holocaustum pro vobis: & Ijobus, servus Meus, orabit pro vobis; quia, si facies ejus (aderunt,) accipiam, ut non faciam vobiscum (juxta) stultitiam (vestram:) quia non locuti estis de Me rectum, sicut servus Meus, Ijobus.
 9. Et iverunt Eliphasus Themanita, & Bildadus Schuchita, Zophar Naamathita, & fecerunt, quemadmodum locutus est ad eos JEHOVAH: & accepit JEHOVAH facies Ijobi.
 10. Et reduxit JEHOVAH captivitatem Ijobi, dum oravit pro socio suo: & addidit JEHOVAH omnia, quæ (erant) Ijobo, in duplum.
-11. Et venerunt ad eum omnes fratres ejus, & omnes sorores ejus, & omnes noscentes eum prius, & comederunt cum eo panem in domo ejus, & condoluerunt ei, & consolati sunt eum, super omni malo., quod adduxerat JEHOVAH super eum: & derunt
+11. Et venerunt ad eum omnes fratres ejus, & omnes sorores ejus, & omnes noscentes eum prius, & comederunt cum eo panem in domo ejus, & condoluerunt ei, & consolati sunt eum, super omni malo., quod adduxerat JEHOVAH super eum: & dederunt
 <!-- p. 727 | phys 751 | good -->
 ei vir Keschitam unam, & vir inaurem auri unam.
 12. Et JEHOVAH benedixit postremo Ijobi præ principio ejus: & fuit (fuerunt) ipsi quatuordecim millia gregis, & sex millia camelorum, & mille juga boum, & mille asinæ.

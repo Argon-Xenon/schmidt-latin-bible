@@ -5,7 +5,7 @@
 ## CAPUT I.
 {summary omitted}
 
-Verbum JEHOVÆ, quod fa-ctum est ad Zephanjam, filium Kuschii, filii Gedal-jæ, filii Amarjæ, filii Chis-kijæ; in diebus Joschijæ, filii Amo-nis, Regis Jehudæ.
+Verbum JEHOVÆ, quod fa-ctum est ad Zephanjam, filium Kuschii, filii Gedaljæ, filii Amarjæ, filii Chis-kijæ; in diebus Joschijæ, filii Amo-nis, Regis Jehudæ.
 2. Consumendo consumam omnia de-super superficiebus terræ, dictum JEHOVÆ.
 3. Consumam hominem, & be-stiam: consumam avem cœlorum & pisces maris; & offendicula cum im-piis: excindam, inquam, hominem à superficiebus terræ, dictum JEHO-VÆ.
 4. Inprimis extendam manum Me-am super Jehudam, & super omnes habitatores Hierosolymæ: ut excin-dam de loco hoc reliquias Baalis; nomen Kemarim cum Sacerdotibus:

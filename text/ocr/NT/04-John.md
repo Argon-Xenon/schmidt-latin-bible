@@ -468,7 +468,7 @@ fecit lutum ex sputo, inunxitque lutum super oculos cœci.
 8. Vicini ergò & qui viderant illum priùs, quòd cœcus fuisset, dicebant; nonne hic est, qui sedebat, & mendicabat?
 9. Alii dicebant, quia hic est: alii verò; quia similis illi est, ipse dicebat; quia ego sum.
 10. Dixerant ergò illi; quomodo aperti sunt tibi oculi?
-11. Respondit ille, & dixit; Homo, qui dicitur JESUS, lutum fecit, & inunxit meos oculos, dixitque mihi; Abi ad lacum Siloam, & lava te. Abiens itaque, & me lavans, videre cœpi.
+11. Respondit ille, & dixit; Homo, qui dicitur JESUS, lutum fecit, & inunxit meos oculos, dixitque mihi; Abi ad lacum Siloam, & lava te. Abiens itaque, & me lavans, videre cepi.
 12. Dixerunt ergò illi; Ubi est Ille? dixit; non novi.
 13. Ducunt illum ad Pharisæos, cœcum quondam.
 14. Erat autem Sabbatum, quando lutum fecit JESUS, & aperuit illius oculos.
@@ -896,7 +896,7 @@ Hæc cùm dixisset JESUS, [a] exivit cum discipulis Suis ultra torrentem Cedroru
 37. Dixit ergò Ipsi Pilatus; nonne ergò Rex es Tu? Respondit JESUS; tu dicis: quia Rex sum Ego. Ego (enim) in hoc natus sum, & in hoc veni in mundum, ut testimonium dem veritati. Omnis, qui est ex veritate, audit Meam vocem.
 38. Dicit Ipsi Pilatus; Quid est veritâs?
 <!-- p. 157 | phys 1561 | good -->
-titas? cumque hoc dixisset : rursus egressus est ad Judæos, & dicit illis; Ego [g] nullam causam invenio in Ipso.
+? cumque hoc dixisset : rursus egressus est ad Judæos, & dicit illis; Ego [g] nullam causam invenio in Ipso.
 39. Est verò consuetudo vobis, ut unum vobis dimittam in Paschate. Vultis ne ergò, dimittam vobis Regem Judæorum?
 40. Clamarunt ergò rursum omnes, dicentes; non Hunc, sed Barabbam. Erat autem Barabbas latro.
 

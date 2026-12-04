@@ -52,7 +52,7 @@ FUerunt verò etiam (jam olim) Pseudoprophetæ in populo (DEI:) quemadmodum etia
 19. Dum libertatem eis pollicentur, cùm ipsi servi existant corruptionis: à quo enim [e] quis vincitur, illius etiam servus factus est.
 20. Si enim qui effugerant pollutiones mundi per cognitionem Domini & Salvatoris JESU CHRISTI, his verò rursus impliciti vincuntur, facta sunt illis [f] postrema pejora primis.
 21. Melius enim esset illis, non agnovisse viam justitiæ, quàm (est) postquam agnoverant, relapsos esse ex tradito illis sancto præcepto.
-22. Contigit illis, quod [g] vero proverbio dicitur; Canis reversus ad proprium vomitum: &, sus lota ad volutabrum cæni.
+22. Contigit illis, quod [g] vero proverbio dicitur; Canis reversus ad proprium vomitum: &, sus lota ad volutabrum cœni.
 
 ## CAP. III.
 {summary omitted}

@@ -853,7 +853,7 @@ Filiorum [a] Korahi.
 7. DEUS mi, super me anima mea incurvat se: proptereà meminero Tui è terra Jordanis; & (ex) Chermonim, ex monte exiguitatis.
 8. Abyssus ad abyssum (est) clamans ad vocem canalium Tuorum: omnes confractiones Tuæ & fluctus Tui super me transiverunt.
 9. Interdiu (tamen) præcipit JEHOVAH misericordiæ Suæ, & noctu canticum Ejus mecum (est;) preces (meæ fiunt) DEO vitæ meæ.
-10. Dico DEO, petræ meæ, quare oblitus es mei? quare atratus incedam in oppreffione hostis?
+10. Dico DEO, petræ meæ, quare oblitus es mei? quare atratus incedam in oppressione hostis?
 11. Quum cædes (est) in ossibus meis, opprobrio afficiunt me hostes mei; dum dicunt ad me toto die; Ubi (est) DEUS tuus?
 12. Quid [b] incurvas te, anima mea, & quid tumultuaris super me? Expecta DEUM, quia adhuc confitebor Illi; salutes facierum mearum (Ille,) & DEUS meus.
 
@@ -956,7 +956,7 @@ CAnticum, Psalmus, Filiorum Korachi.
 5. Ecce namque Reges se congregarunt; præteriverunt unà.
 6. Hi (cùm) viderunt, statim admirati sunt, confusi sunt, festinarunt (etiam, ut aufugerent.)
 7. Terror (enim) arripuit eos ibi; dolor sicut parturientis.
-8. Per ventum Orientalem confringes (DEUS) naves Tharschïschi.
+8. Per ventum Orientalem confringes (DEUS) naves Tharschischi.
 9. Quemadmodum audivimus, ita vidimus in urbe JEHOVÆ Zebaoth, in urbe DEI nostri, (quod) DEUS stabiliat eam in æternum. Selah.
 10. Consideravimus, ô DEUS, misericordiam Tuam, in medio Templi Tui.
 11. Quemadmodum Nomen Tuum (est) DEUS, sic laus Tua (est) usq; ad fines terræ: justitia plena est dextra Tua.
@@ -1454,7 +1454,7 @@ IN Te, JEHOVAH, confisus sum: (ideò) ne pudefiam in æternum.
 
 ## PSALM. LXXII.
 {summary omitted}
-Schelemonis: DEUS, judicia Tua Regi da: & justitiam Tuam filio Regis.
+Schelomonis: DEUS, judicia Tua Regi da: & justitiam Tuam filio Regis.
 2. Judicabit populum Tuum in justitia: & miseros Tuos in judicio.
 3. Ferent montes pacem populo; & colles in justitia.
 4. Judicabit miseros populi: servabit filios egeni: conteret autem oppressorem (eorum.)
@@ -2657,7 +2657,7 @@ Beati integri viâ; ambulantes in lege JEHOVÆ.
 56. Hoc factum est mihi, quòd mandata Tua servavi.
 57. Pars mea (est) JEHOVAH: (ideò) dixi custoditurum verba Tua.
 58. Precatus sum facies Tuas in toto corde: (ideò) miserere mei juxta verbum Tuum.
-59. Expendi vias meas, & redueo
+59. Expendi vias meas, & reduco
 <!-- p. 806 | phys 830 | good -->
 pedes meos ad testimonia Tua.
 60. Festinavi, & non moratus sum, ad custodiendum præcepta Tua.

@@ -1,0 +1,104 @@
+N-001|F|Afajah|Asajah|printed Aſajah
+N-002|F|Ufsijah|Ussijah|printed Uſ-/ſijah (ſ read as f)
+N-003|F|Uffiel|Ussiel|printed Uſ-/ſiel
+N-004|F|Uffiel|Ussiel|printed Uſſiel
+N-005|F|Jehove|Jehovæ|printed Jehovæ (italic, æ)
+N-006|F|Jehove|Jehovæ|printed Jehovæ (italic, æ)
+N-008|F|JEHO-VAM|JEHOVAM|printed JEHO-/VAM across a line break; hyphen left in
+N-009|F|JEHO-VAM|JEHOVAM|printed JEHO-/VAM across a line break; hyphen left in
+N-018|F|Menasctheh|Menascheh|printed Menaſcheh
+N-019|F|Menasheh|Menascheh|printed Menaſcheh
+N-020|F|Menasscheh|Menascheh|printed Menaſcheh
+N-021|F|Jehoshchua|Jehoschua|printed Jeho-/ſchua
+N-022|F|Jehóschuæ|Jehoschua|printed Jehoſchua; (no accent, no æ)
+N-027|F|Minchamq|Mincham|printed 'Mincham ejus'; the q is not in the print
+N-029|F|Schelemonis|Schelomonis|printed Schelom- (drop cap S + CHELOM...)
+N-036|F|Minchàm|Mincham|no accent printed (zoom)
+N-037|F|Minchám|Mincham|no accent printed (zoom)
+N-047|U|Hiskijah||not located on the scan (crop landed on Zedekijam)
+N-051|F|Achazus|Achasus|printed Achaſus (long s), though the other occurrence is printed chazus with z
+N-055|F|Tharschischî|Tharschischi|no circumflex printed
+N-058|F|Tharschïschi|Tharschischi|no diaeresis printed
+N-059|F|Tharschïschi|Tharschischi|printed Tharſchi-/ſchi; no diaeresis in the other two prints of this form
+N-062|U|Beer-schebam||crop landed on 'Schelo-' at line end; word not located
+N-066|U|Gibex||printed 'Gi-' at line end; the continuation line on the scan does not read as 'bex'; not resolved
+N-074|U|Schemarjah||crop landed on the neighbouring word Schelemjahu; target not read
+N-080|U|Chezronem||not located on the scan
+N-082|U|Gedaljah||crop landed on a different line (Adajah); not located
+N-085|F|Jehoshcua|Jehoschua|printed Jehoſchua
+N-086|F|Jehoshcua|Jehoschua|printed Jehoſchua
+N-087|U|Kehatho||not located on the scan
+N-088|U|Kehatho||crop shows the next word Kehathitæ; target not read
+N-098|U|Joschibjah||crop landed on Schemajah; target not read
+N-108|U|Schallumo||not located on the scan
+N-110|U|Achikamo||crop shows Chilkijah; target not read
+N-118|F|Reubin|Rëuben|printed Rëuben (diaeresis, e)
+N-134|F|Jeholschuæ|Jehoschuæ|printed Jehoſchuæ
+N-139|F|Chilkija|Chilkijæ|printed 'filii Chilkijæ,'
+N-144|U|Gilgali||not located on the scan
+N-147|F|Kuschî|Kuschi|printed Kuſchi, no circumflex
+N-149|U|Schelæ||crop landed on Aſchbeli; target not read
+N-174|U|Ascheri||crop landed on Schedeuris; target not read
+N-183|U|Hiskijæ||crop landed on 'Hie-/rusalem' (wrong line); not located
+N-187|F|Jehoschlaphati|Jehoschaphati|printed Jehoſchaphati
+N-192|F|Jehoshaphati|Jehoschaphati|printed Jehoſchaphati
+N-193|F|Jehoshaphati|Jehoschaphati|printed Jehoſchaphati
+N-201|F|JEHO-VA|JEHOVÆ|printed JEHO-/VÆ (small-cap V + Æ); hyphen and Æ lost
+N-206|U|Kitronis||crop landed on Zidonis; target not read
+N-217|U|Kaleb||not located on the scan
+N-227|U|Elieseri||crop landed on a number line; not located
+N-241|F|Mattanjah|Matthanjah|printed Matthanjah (th)
+N-248|F|Um|Tum|printed with a large drop-cap T before 'um accepit'; the initial was lost
+N-253|U|Chazer||printed 'Cha-' at line end; continuation not on the next line of the crop; not resolved
+N-256|F|Idcò|Ideò|printed Ideò
+N-264|F|Reübenita|Reübenitæ|printed Reübenitæ,
+N-266|F|Réubenita|Rëubenita|printed Rëubenita (diaeresis, not acute)
+N-278|U|Aminadabum||crop shows the following word Aminadabus; target not read
+N-289|F|Jehoshcuam|Jehoschuam|line printed '...Jehoſchu-/am, filium Jehoza-'; same form as Jehoſchua elsewhere
+N-291|F|Menasschen|Menaschen|printed Menaſchen
+N-294|F|Rizpæ|Rizpah|printed Rizpah,
+N-297|F|Schelemone|Schelomone|printed Schelomone;
+N-310|F|Chnanjæ|Chananjæ|printed Chananjæ
+N-315|U|Ezjen-Geber||not located on the scan
+N-318|U|Ischboscheti||crop duplicated the line of N-317 (Iſchboſchetho); target not read
+N-320|F|Jehoshcuæ|Jehoschuæ|printed Jehoſchuæ,
+N-330|U|Pischon||crop landed on the Gichon line (Gen 2:13); the Pischon line (2:11) not read
+N-344|U|Chuschajum||crop shows 'Chuſchajus (i-' on a neighbouring line; target not read
+N-358|U|Jerocham||crop landed on Joach; target not read
+N-362|U|Barakum||crop shows 'Barakus Se-' (not the target line); not resolved
+N-374|U|Schadrachi||print reads 'Schadrach' at line end (no i visible) but the neighbouring words are not on the crop; not resolved
+N-375|U|Schadrachi||same as N-374
+N-376|U|Zalmunæ||crop shows 'Zalmunam' (the other occurrence); target not read
+N-388|F|Jehoshaphato|Jehoschaphato|printed Jehoſchaphato:
+N-389|F|Jehoshaphato|Jehoschaphato|printed Jehoſchaphato.
+N-407|F|Arthachschaschtha|Arthachschastha|printed Arthachſchaſtha (zoom: ſchaſ-tha, one ch); Ezra 7:12
+N-408|U|Arthachschaschtæ||crop duplicated the N-407 line; target not read
+N-409|U|Aseka||crop landed on Scheba; target not read
+N-414|U|Chivvæis||not located on the scan
+N-425|U|Jisreelitam||crop landed on a different line; target not read
+N-450|F|Thirshatha|Thirschatha|printed Thirſchatha
+N-453|U|Zophaj||crop landed on 'ſaph'; target not read
+N-458|U|Amozî||printed 'Amo-' at line end; continuation not on the next line of the crop; not resolved
+N-464|F|Arthachschassthæ|Arthachschasthæ|printed Arthachſchaſthæ (one long s before th)
+N-485|F|Jehudææ|Jehudæa|printed 'ex Jehudæa?'
+N-487|F|Jirnejahu|Jirmejahu|printed Jirmejahu
+N-489|F|Jischeï|Jischëi|printed Jiſchëi: (zoom; diaeresis over the e)
+N-535|U|Jehudæos||printed 'Jehu-' at line end; continuation not on the crop's next line; not resolved
+N-536|U|JEHOviti||not located on the scan (probably JEHOVIH; unverified)
+N-555|U|Gileaditis||crop shows 'terra Gileadis.' which does not match the context (cum ipsis ... cum Kenath); not resolved
+N-562|U|Schélomoh||crop shows 'Schelomone Iſra...' which does not match the context; not resolved
+N-563|F|Elisckua|Elischua|printed Eliſchua
+N-568|F|Jesud|Jehud|printed '(eſt) Jehud]'
+N-581|F|Tharschitscho|Tharschischo|printed Thar-/ſchiſcho
+N-587|U|Zeruah||crop shows 'mina vidua ]' (the line after the target); not read
+N-606|F|Gedal-jæ|Gedaljæ|printed Gedal-/jæ across a line break; hyphen left in
+N-625|F|Sifah|Sina|printed 'Sina,' (zoom)
+N-663|F|Reubenis|Rëubenis|printed Rëubenis, (zoom; diaeresis over e)
+N-670|F|Rachàb|Rachab|no accent printed
+N-682|U|Ummam||crop landed on the line above; verse 30 reads 'Et (ad) Um...' but the rest is cut; not resolved
+N-688|F|Asschur|Aschur|printed Aſchur:
+N-701|U|Elischebam||crop shows no matching word; not located
+N-704|U|Jischmaëlita||crop landed on 'Jiſchmaël.'; target not read
+N-705|F|Jischmaëlite|Jischmaëlitæ|printed '...maëlitæ)'
+N-730|U|Machloni||crop shows Machlonis (verse 10), not the dative in verse 9; target not read (dative is grammatical)
+N-731|U|Mischeal||crop landed on 'Kiſch-'; target not read

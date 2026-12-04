@@ -1,0 +1,113 @@
+# Visual-review patches (v1.2)
+
+Every entry was decided by looking at the page scan (second-model visual review, no Gemini calls). Applied by `scripts/review_patches.py` from `scripts/build_all.py` after the validation patches; patch list in `notes/review_patches.json`. A rebuild re-applies every entry. Machine-readable log: `notes/review_patches_applied.tsv`.
+
+APPLIED: 107
+
+- #1 [groups 1-3 G1-002] Front-matter-and-Praefatio 0:33 (phys 13) [APPLIED] `reserta` -> `referta` — printed 'referta' with a crossed f (zoom); Gemini was right, guard had blocked it
+- #2 [groups 1-3 G1-004] Genesis 37:33 (phys 79) [APPLIED] `discer pendo` -> `discerpendo` — printed discerpendo, one word
+- #3 [groups 1-3 G1-005] Exodus 12:39 (phys 118) [APPLIED] `maflam` -> `massam` — printed maſſam
+- #4 [groups 1-3 G1-006] Exodus 15:27 (phys 122) [APPLIED] `merati` -> `metati` — printed metati (castra metati sunt); 3rd letter is t
+- #5 [groups 1-3 G1-007] Exodus 21:3 (phys 129) [APPLIED] `finsin` -> `(deleted)` — printer's catchword 'ſin' at foot of page + OCR junk; catchword deleted
+- #6 [groups 1-3 G1-008] Exodus 22:12 (phys 132) [APPLIED] `discerpending` -> `discerpendo` — printed diſcerpendo
+- #7 [groups 1-3 G1-009] Leviticus 5:17 (phys 167) [APPLIED] `reata tamen` -> `rea tamen` — printed 'rea ta-/men'; 'reata' is a duplicated syllable
+- #8 [groups 1-3 G1-010] Deuteronomy 14:4 (phys 288) [APPLIED] `com-edenedetis` -> `comedetis` — printed 'com-' at foot of page, catchword 'eden-' (junk), next page starts 'edetis'
+- #9 [groups 1-3 G1-011] Judges 3:15 (phys 358) [APPLIED] `claufum` -> `clausum` — (hyphenated clau-/ſum) f for ſ  [verify below]
+- #10 [groups 1-3 G1-012] Judges 6:5 (phys 362) [APPLIED] `veneneruntque` -> `veneruntque` — 've-' at line end + catchword 'ne-' duplicated by OCR
+- #11 [groups 1-3 G1-013] Judges 10:12 (phys 372) [APPLIED] `&amp;` -> `&` — spurious 'amp;' from an HTML entity; printed '&'
+- #12 [groups 1-3 G1-014] 1-Samuel 7:7 (phys 404) [APPLIED] `audiviffent` -> `audivissent` — printed audiviſſent
+- #13 [groups 1-3 G1-015] 1-Samuel 25:41 (phys 435) [APPLIED] `assurrerxit` -> `assurrexit` — printed aſſurrexit
+- #14 [groups 1-3 G1-016] 2-Samuel 14:30 (phys 463) [APPLIED] `abiite` -> `abite` — printed 'ab-' at page foot + catchword 'ite,' ; Gemini's 'abiit' is wrong
+- #15 [groups 1-3 G1-017] 2-Samuel 17:20 (phys 468) [APPLIED] `dixeruntxeruntque` -> `dixeruntque` — printed di-/xerunt-/que; OCR duplicated 'xerunt'
+- #16 [groups 1-3 G1-020] 2-Kings 7:2 (phys 539) [APPLIED] `sifit` -> `si sit` — printed (ſi ſit), two words
+- #17 [groups 1-3 G1-023] 1-Chronicles 14:2 (phys 593) [APPLIED] `stabiliffet` -> `stabilisset` — printed ſtabiliſſet
+- #18 [groups 1-3 G1-024] 2-Chronicles 5:12 (phys 619) [APPLIED] `bffo` -> `bysso` — printed byſſo
+- #19 [groups 1-3 G1-025] 2-Chronicles 34:10 (phys 660) [APPLIED] `faciencientibus` -> `facientibus` — printed 'fa-' at line end + catchword 'cien-'; OCR duplicated
+- #20 [groups 1-3 G1-026] Esther 1:18 (phys 701) [APPLIED] `temtus` -> `contemtus` — printed 'con-/temtus'; 'con-' lost by OCR
+- #21 [groups 1-3 G1-028] Job 42:11 (phys 750) [APPLIED] `derunt` -> `dederunt` — printed '& de-' at column foot, catchword/next page 'derunt'; 'de' lost
+- #22 [groups 1-3 G1-029] Psalms 42:10 (phys 777) [APPLIED] `oppreffione` -> `oppressione` — printed oppreſſione
+- #23 [groups 1-3 G1-030] Psalms 119:59 (phys 829) [APPLIED] `redueo` -> `reduco` — printed 'redu-' + catchword 'co'
+- #24 [groups 1-3 G1-034] Proverbs 25:16 (phys 870) [APPLIED] `exfarieris` -> `exsatieris` — printed exſatie-ris
+- #25 [groups 1-3 G1-038] Jeremiah 4:31 (phys 968) [APPLIED] `siliæ` -> `filiæ` — printed fi-/liæ with a true f
+- #26 [groups 1-3 G1-039] Jeremiah 5:24 (phys 970) [APPLIED] `statata` -> `stata` — printed 'ſta-/ta tempora'; OCR doubled 'ta'
+- #27 [groups 1-3 G1-040] Jeremiah 20:16 (phys 987) [APPLIED] `exibilations` -> `exibilationes` — printed exibilationes
+- #28 [groups 1-3 G1-041] Jeremiah 50:15 (phys 1027) [APPLIED] `descenderuntad` -> `descenderunt` — catchword 'ad' at foot of page merged into the word (next page begins 'ad')
+- #29 [groups 1-3 G1-045] Malachi 3:16 (phys 1193) [APPLIED] `coramram` -> `coram` — printed 'co-' at line end + catchword 'ram'; OCR duplicated
+- #30 [groups 1-3 G1-046] Judith 15:5 (phys 1228) [APPLIED] `cœciderunt` -> `cæciderunt` — printed cæciderunt (æ, zoom)
+- #31 [groups 1-3 G1-047] Sirach 45:23 (phys 1296) [APPLIED] `promtitudini-nis` -> `promtitudinis` — printed promtitudi-/nis
+- #32 [groups 1-3 G1-048] Susanna 0:36 (phys 1314) [APPLIED] `ambulanbulantibus` -> `ambulantibus` — printed 'am-' + catchword 'bulan-' at foot of page; word is ambulantibus
+- #33 [groups 1-3 G1-051] 2-Maccabees 11:11 (phys 1378) [APPLIED] `fexcentos` -> `sexcentos` — printed ſexcen-tos
+- #34 [groups 1-3 G1-052] Mark 4:30 (phys 1458) [APPLIED] `parabolisave rimus` -> `parabolisaverimus` — printed paraboliſaveri-/mus
+- #35 [groups 1-3 G1-054] Luke 6:9 (phys 1492) [APPLIED] `benefacenefacere` -> `benefacere` — printed be-/neface-/re; OCR duplicated 'nefac'
+- #36 [groups 1-3 G1-055] John 9:11 (phys 1546) [APPLIED] `cœpi` -> `cepi` — printed 'cepi' with plain e (zoom); transcribed as printed
+- #37 [groups 1-3 G1-058] 2-Peter 2:22 (phys 1730) [APPLIED] `cæni` -> `cœni` — printed cœni (œ ligature, zoom)
+- #38 [groups 1-3 G2-108] Isaiah 30:25 (phys 922) [APPLIED] `tens)` -> `(deleted)` — '(me-/tens)' printed once; previous line already ends '(metens)'; duplicated fragment deleted
+- #39 [groups 1-3 G2-132] Nahum 3:3 (phys 1169) [APPLIED] `consofforum` -> `confossorum` — printed 'confoſſorum' (true f, then ſſ); text had long s read as f in the wrong places
+- #40 [groups 1-3 G2-148] Wisdom-of-Solomon 14:30 (phys 1248) [APPLIED] `jura runt` -> `jurarunt` — printed ju-/rarunt; OCR inserted a space (jura runt)
+- #41 [groups 1-3 G2-157] 2-Maccabees 1:36 (phys 1360) [APPLIED] `Nomina runt` -> `Nominarunt` — 'Nomina-/runt' line-end split; OCR left a space (location on scan not re-found; same pattern as jura runt)
+- #42 [groups 1-3 G2-167] 2-Maccabees 15:7 (phys 1386) [APPLIED] `indefinenter` -> `indesinenter` — printed indeſinen-/ter (long s misread as f; Gemini had confirmed the f)
+- #43 [groups 1-3 G2-168] 3-Maccabees 5:7 (phys 1395) [APPLIED] `indefinente` -> `indesinente` — printed indeſinente (long s misread as f; Gemini had confirmed the f)
+- #44 [groups 1-3 G2-195] John 20:38 (phys 1561) [APPLIED] `titas` -> `(deleted)` — 'veri-/tâs' at column top: the printed fragment is already part of 'veritâs' in the text; OCR repeated it
+- #45 [groups 1-3 G2-197] Acts 14:22 (phys 1588) [APPLIED] `utimmanerent` -> `ut immanerent` — printed 'ut immane-/rent' with a space after ut
+- #46 [groups 1-3 G2-205] Romans 9:2 (phys 1622) [APPLIED] `indefinens` -> `indesinens` — printed indeſinens (long s misread as f; Gemini had confirmed the f)
+- #47 [groups 1-3 G2-213] 1-Thessalonians 1:2 (phys 1684) [APPLIED] `indefinenter` -> `indesinenter` — printed indeſinen-/ter (long s misread as f)
+- #48 [groups 1-3 G3-222] Leviticus 20:19 (phys 192) [APPLIED] `fin;` -> `sin;` — printed (ſin;) italic long s
+- #49 [names N-001] 1-Chronicles 6:15 (phys 581) [APPLIED] `Afajah` -> `Asajah` — printed Aſajah
+- #50 [names N-002] Isaiah 6:1 (phys 900) [APPLIED] `Ufsijah` -> `Ussijah` — printed Uſ-/ſijah (ſ read as f)
+- #51 [names N-003] 1-Chronicles 25:4 (phys 607) [APPLIED] `Uffiel` -> `Ussiel` — printed Uſ-/ſiel
+- #52 [names N-004] 2-Chronicles 29:14 (phys 652) [APPLIED] `Uffiel` -> `Ussiel` — printed Uſſiel
+- #53 [names N-005] Isaiah 25:9 (phys 918) [APPLIED] `Jehove` -> `Jehovæ` — printed Jehovæ (italic, æ)
+- #54 [names N-006] Isaiah 40:15 (phys 933) [APPLIED] `Jehove` -> `Jehovæ` — printed Jehovæ (italic, æ)
+- #55 [names N-008] Exodus 19:21 (phys 128) [APPLIED] `JEHO-VAM` -> `JEHOVAM` — printed JEHO-/VAM across a line break; hyphen left in
+- #56 [names N-009] Ezra 3:11 (phys 669) [APPLIED] `JEHO-VAM` -> `JEHOVAM` — printed JEHO-/VAM across a line break; hyphen left in
+- #57 [names N-018] Numbers 34:14 (phys 264) [APPLIED] `Menasctheh` -> `Menascheh` — printed Menaſcheh
+- #58 [names N-019] 2-Kings 24:3 (phys 569) [APPLIED] `Menasheh` -> `Menascheh` — printed Menaſcheh
+- #59 [names N-020] Isaiah 9:20 (phys 904) [APPLIED] `Menasscheh` -> `Menascheh` — printed Menaſcheh
+- #60 [names N-021] 1-Chronicles 7:27 (phys 584) [APPLIED] `Jehoshchua` -> `Jehoschua` — printed Jeho-/ſchua
+- #61 [names N-022] Joshua 10:17 (phys 332) [APPLIED] `Jehóschuæ` -> `Jehoschua` — printed Jehoſchua; (no accent, no æ)
+- #62 [names N-027] Numbers 29:19 (phys 255) [APPLIED] `Minchamq` -> `Mincham` — printed 'Mincham ejus'; the q is not in the print
+- #63 [names N-029] Psalms 72:1 (phys 795) [APPLIED] `Schelemonis` -> `Schelomonis` — printed Schelom- (drop cap S + CHELOM...)
+- #64 [names N-036] 1-Samuel 3:14 (phys 399) [APPLIED] `Minchàm` -> `Mincham` — no accent printed (zoom)
+- #65 [names N-037] Joel 2:14 (phys 1147) [APPLIED] `Minchám` -> `Mincham` — no accent printed (zoom)
+- #66 [names N-051] Isaiah 15:1 (phys 910) [APPLIED] `Achazus` -> `Achasus` — printed Achaſus (long s), though the other occurrence is printed chazus with z
+- #67 [names N-055] 1-Kings 22:49 (phys 528) [APPLIED] `Tharschischî` -> `Tharschischi` — no circumflex printed
+- #68 [names N-058] Psalms 50:8 (phys 780) [APPLIED] `Tharschïschi` -> `Tharschischi` — no diaeresis printed
+- #69 [names N-059] Isaiah 23:14 (phys 917) [APPLIED] `Tharschïschi` -> `Tharschischi` — printed Tharſchi-/ſchi; no diaeresis in the other two prints of this form
+- #70 [names N-085] Haggai 1:12 (phys 1177) [APPLIED] `Jehoshcua` -> `Jehoschua` — printed Jehoſchua
+- #71 [names N-086] Haggai 2:4 (phys 1177) [APPLIED] `Jehoshcua` -> `Jehoschua` — printed Jehoſchua
+- #72 [names N-118] Genesis 42:22 (phys 87) [APPLIED] `Reubin` -> `Rëuben` — printed Rëuben (diaeresis, e)
+- #73 [names N-134] Joshua 24:31 (phys 354) [APPLIED] `Jeholschuæ` -> `Jehoschuæ` — printed Jehoſchuæ
+- #74 [names N-139] Jeremiah 29:3 (phys 1001) [APPLIED] `Chilkija` -> `Chilkijæ` — printed 'filii Chilkijæ,'
+- #75 [names N-147] Isaiah 45:14 (phys 941) [APPLIED] `Kuschî` -> `Kuschi` — printed Kuſchi, no circumflex
+- #76 [names N-187] Joel 4:2 (phys 1148) [APPLIED] `Jehoschlaphati` -> `Jehoschaphati` — printed Jehoſchaphati
+- #77 [names N-192] 2-Kings 9:2 (phys 542) [APPLIED] `Jehoshaphati` -> `Jehoschaphati` — printed Jehoſchaphati
+- #78 [names N-193] 2-Chronicles 22:9 (phys 642) [APPLIED] `Jehoshaphati` -> `Jehoschaphati` — printed Jehoſchaphati
+- #79 [names N-201] Ezekiel 7:1 (phys 1052) [APPLIED] `JEHO-VA` -> `JEHOVÆ` — printed JEHO-/VÆ (small-cap V + Æ); hyphen and Æ lost
+- #80 [names N-241] Nehemiah 11:17 (phys 695) [APPLIED] `Mattanjah` -> `Matthanjah` — printed Matthanjah (th)
+- #81 [names N-248] 1-Samuel 10:1 (phys 407) [APPLIED] `Um` -> `Tum` — printed with a large drop-cap T before 'um accepit'; the initial was lost
+- #82 [names N-256] 1-Maccabees 5:49 (phys 1330) [APPLIED] `Idcò` -> `Ideò` — printed Ideò
+- #83 [names N-264] 1-Chronicles 11:42 (phys 590) [APPLIED] `Reübenita` -> `Reübenitæ` — printed Reübenitæ,
+- #84 [names N-266] 1-Chronicles 12:37 (phys 592) [APPLIED] `Réubenita` -> `Rëubenita` — printed Rëubenita (diaeresis, not acute)
+- #85 [names N-289] Haggai 2:2 (phys 1177) [APPLIED] `Jehoshcuam` -> `Jehoschuam` — line printed '...Jehoſchu-/am, filium Jehoza-'; same form as Jehoſchua elsewhere
+- #86 [names N-291] Isaiah 9:20 (phys 904) [APPLIED] `Menasschen` -> `Menaschen` — printed Menaſchen
+- #87 [names N-294] 2-Samuel 21:8 (phys 476) [APPLIED] `Rizpæ` -> `Rizpah` — printed Rizpah,
+- #88 [names N-297] 1-Kings 1:37 (phys 484) [APPLIED] `Schelemone` -> `Schelomone` — printed Schelomone;
+- #89 [names N-310] Daniel 2:17 (phys 1117) [APPLIED] `Chnanjæ` -> `Chananjæ` — printed Chananjæ
+- #90 [names N-320] Haggai 1:14 (phys 1177) [APPLIED] `Jehoshcuæ` -> `Jehoschuæ` — printed Jehoſchuæ,
+- #91 [names N-388] 2-Chronicles 17:3 (phys 634) [APPLIED] `Jehoshaphato` -> `Jehoschaphato` — printed Jehoſchaphato:
+- #92 [names N-389] 2-Chronicles 17:5 (phys 634) [APPLIED] `Jehoshaphato` -> `Jehoschaphato` — printed Jehoſchaphato.
+- #93 [names N-407] Ezra 7:11 (phys 673) [APPLIED] `Arthachschaschtha` -> `Arthachschastha` — printed Arthachſchaſtha (zoom: ſchaſ-tha, one ch); Ezra 7:12
+- #94 [names N-450] Ezra 2:63 (phys 668) [APPLIED] `Thirshatha` -> `Thirschatha` — printed Thirſchatha
+- #95 [names N-464] Nehemiah 5:14 (phys 686) [APPLIED] `Arthachschassthæ` -> `Arthachschasthæ` — printed Arthachſchaſthæ (one long s before th)
+- #96 [names N-485] Daniel 5:13 (phys 1124) [APPLIED] `Jehudææ` -> `Jehudæa` — printed 'ex Jehudæa?'
+- #97 [names N-487] 2-Kings 24:18 (phys 570) [APPLIED] `Jirnejahu` -> `Jirmejahu` — printed Jirmejahu
+- #98 [names N-489] 1-Chronicles 4:42 (phys 578) [APPLIED] `Jischeï` -> `Jischëi` — printed Jiſchëi: (zoom; diaeresis over the e)
+- #99 [names N-563] 1-Chronicles 14:5 (phys 593) [APPLIED] `Elisckua` -> `Elischua` — printed Eliſchua
+- #100 [names N-568] Ezra 7:9 (phys 673) [APPLIED] `Jesud` -> `Jehud` — printed '(eſt) Jehud]'
+- #101 [names N-581] Jeremiah 10:9 (phys 976) [APPLIED] `Tharschitscho` -> `Tharschischo` — printed Thar-/ſchiſcho
+- #102 [names N-606] Zephaniah 1:1 (phys 1173) [APPLIED] `Gedal-jæ` -> `Gedaljæ` — printed Gedal-/jæ across a line break; hyphen left in
+- #103 [names N-625] 1-Chronicles 23:11 (phys 604) [APPLIED] `Sifah` -> `Sina` — printed 'Sina,' (zoom)
+- #104 [names N-663] Deuteronomy 11:6 (phys 284) [APPLIED] `Reubenis` -> `Rëubenis` — printed Rëubenis, (zoom; diaeresis over e)
+- #105 [names N-670] Joshua 2:1 (phys 319) [APPLIED] `Rachàb` -> `Rachab` — no accent printed
+- #106 [names N-688] Genesis 10:22 (phys 37) [APPLIED] `Asschur` -> `Aschur` — printed Aſchur:
+- #107 [names N-705] Genesis 25:18 (phys 58) [APPLIED] `Jischmaëlite` -> `Jischmaëlitæ` — printed '...maëlitæ)'

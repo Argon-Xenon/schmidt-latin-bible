@@ -273,7 +273,7 @@ an persecutio? an fames? an nuditas? an periculum? an machæra?
 ## CAP. IX.
 {summary omitted}
 VEritatem dico in CHRISTO, non mentior, testante mecum conscientia mea in Spiritu Sancto:
-2. Quòd tristitia mihi sit magna, & indefinens cruciatus cordi meo.
+2. Quòd tristitia mihi sit magna, & indesinens cruciatus cordi meo.
 3 Optarim enim ipse ego anathema esse à CHRISTO pro fratribus meis, cognatis meis juxta carnem.
 4 Qui sunt Israëlitæ, quorum (est) adoptio, & gloria, & testamenta, & legislatio, & cultus, & promissiones:
 5. Quorum (sunt) Patres, & ex quibus (est) CHRISTUS, quantum ad carnem, qui est super omnia DEUS benedictus in secula, Amen.

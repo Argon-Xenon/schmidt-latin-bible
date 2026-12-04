@@ -392,7 +392,7 @@ CAeterùm (quod ipsum exitum jam attinet) dixerat (etiam ante aliquot dies) JEHO
 37. Profecti itaque sunt filii Jisraël è Rameses in Succoth, quasi sexcenta millia peditum, virorum, præter minorennes.
 <!-- p. 94 | phys 118 | good -->
 38. Sed & mixtura (hominum) magna ascendit cum ipsis: grex autem & armentum, possessio magna valdè.
-39. Coxerunt verò maflam, quam exportarunt ex Ægypto, placentas azymas, quia non fermentata erat: quandoquidem expulsi sunt ex Ægypto, ut non potuerint commorari, adeò ut viaticum etiam non fecerint sibi.
+39. Coxerunt verò massam, quam exportarunt ex Ægypto, placentas azymas, quia non fermentata erat: quandoquidem expulsi sunt ex Ægypto, ut non potuerint commorari, adeò ut viaticum etiam non fecerint sibi.
 40. Habitatio autem filiorum Jisraël, qua habitarunt in Ægypto; (fuerunt [f] triginta anni & quadringenti anni:
 41. Factumque est à fine triginta annorum & quadringentorum annorum; factum, inquam, est in ipso die hoc, (ut) exirent omnes exercitus JEHOVÆ è terra Ægypti.
 42. (Hinc) nox custodiarum hæc (est) JEHOVÆ, proptereà quòd (ea) eduxit eos è terra Ægypti: (nox inquam) custodiarum est nox hæc JEHOVÆ omnibus filiis Jisraël, in generationes eorum.
@@ -504,7 +504,7 @@ Meum: expellet eos manus Mea.
 24. Murmuravit itaque populus contra Mosen, dicendo; quid bibemus?
 25. Qui cùm clamaret ad JEHOVAM, monstravit ipsi JEHOVAH lignum, quod projecit in aquas, & [d] dulces factæ sunt aquæ. Ibi posuit illi statutum & judicium, dum ibi tentavit illum.
 26. Dixit enim; si audiendo audies vocem JEHOVÆ DEI tui, & bonum in oculis Ejus facies, & aures dabis præceptis Ejus, & custodies omnia statuta Ejus: omnem morbum, quem posui super Ægyptios, non ponam super te; quia Ego JEHOVAH (sum) medicus tuus: (sicut aquarum harum.)
-27. Inde venerunt in [e] Elim; ubi duodecim fontes aquarum, & septuaginta palmæ: castra merati itaque sunt ibi juxta aquas.
+27. Inde venerunt in [e] Elim; ubi duodecim fontes aquarum, & septuaginta palmæ: castra metati itaque sunt ibi juxta aquas.
 
 <!-- p. 99 | phys 123 | good -->
 ## CAP. XVI.
@@ -626,7 +626,7 @@ circumcirca, dicendo (simul;) cavete vobis ab ascendendo in montem, & tangendo (
 18. Mons autem Sinaj totus fumabat, proptereà quòd descendit super eum JEHOVAH in igne: adeò ut ascenderet fumus ejus, sicut fumus fornacis, contremisceretq; totus mons valdè.
 19. Fuit etiam vox buccinæ pergens & invalescens valdè: Moses loquebatur, & DEUS respondebat ei voce.
 20. Cæterùm quum descendisset JEHOVAH super montem Sinaj, super caput montis, vocavit JEHOVAH Mosen ad caput montis: ascenditque Moses.
-21. Tùm dixit JEHOVAH ad Mosen; descende, obtestare populum; ne fortè proripiant se ad JEHO-VAM, ad videndum, cadantque de eo multi.
+21. Tùm dixit JEHOVAH ad Mosen; descende, obtestare populum; ne fortè proripiant se ad JEHOVAM, ad videndum, cadantque de eo multi.
 22. Quinetiam Sacerdotes, appropinquantes ad JEHOVAM, sanctificabunt se, ne rupturam in iis faciat JEHOVAH.
 23. Dixit quidem Moses ad JE-HOVAM; non poterit populus ascendere ad montem Sinaj, quia Tu testatus es contra nos, dicendo; circumsepi montem, & sanctifica eum:
 24. Sed dixit ad eum JEHOVAH; I, descende (denuò:) posteà ascende tu, & Aharon tecum, sacerdotes autem & populus ne proripiant se ad ascendendum ad JEHOVAM, ne rupturam faciam in iis.
@@ -665,7 +665,7 @@ mille generationes, quantum ad amantes Me, & observantes præcepta Mea.
 {summary omitted}
 Porrò, hæc (sunt) judicia (politica,) quæ pones ante eos.
 2. Quum emeris [a] servum Hebræum, sex annis serviet: sed in septimo exibit tanquam liber gratis.
-3. Si cum corpore suo (solo) venit, cum corpore suo (solo) exibit: finsin
+3. Si cum corpore suo (solo) venit, cum corpore suo (solo) exibit:
 <!-- p. 106 | phys 130 | good -->
 maritus mulieris (venit,) exibit uxor ejus cum ipso.
 4. Sin Dominus ejus dederit ei uxorem, pepereritq; ei filios aut filias: uxor & liberi hujus erunt Domini sui: ille autem exibit cum corpore suo (solo.)
@@ -720,7 +720,7 @@ quod (suum) hoc (vel) illud (fit,) usq; ad DEUM veniet verbum utriusque: quem co
 9. Si quando dederit vir ad socium suum asinum, aut bovem, aut pecudem, vel quamcunque bestiam ad custodiendum: mortuumque fuerit (istud,) aut fractum, aut captivum abductum, nec viderit quisquam:
 10. Juramentum JEHOVÆ erit inter ambos; annon miserit manum suam in opus socii sui? tùm sumet (reliquum) dominus ejus, nec (alter) restituet.
 11. Si furto ablatum fuerit à-cum ipso, [a] rependet Domino ejus.
-12. Si discerpending discerptum fuerit, adducet de eo testem: (tùm) discerptum non restituet.
+12. Si discerpendo discerptum fuerit, adducet de eo testem: (tùm) discerptum non restituet.
 13. Si quando commodato acceperit vir à-cum socio suo (quid,) fractum verò vel mortuum fuerit: (si) Dominus ejus non (sit) cum eo, restituendo restituet.
 14. Sin dominus ejus cum ipso (sit,) non restituet. Si mercede conductum sit: veniet pro mercede sua.
 15. Si persuaserit vir [b] virgini, quæ non desponsata, ut cubet cum ea: dote dotabit eam sibi in uxorem.

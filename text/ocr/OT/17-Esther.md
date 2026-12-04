@@ -24,7 +24,7 @@ Factum est in diebus Achaschveroschi [hic Achaschveroschus erat Rex ab India usq
 15. Secundùm jus, quid faciendum (est) circa Reginam Vasthi: proptereà quòd non fecit verbum Regis Achaschveroschi, per manum Eunuchorum (indicatum?)
 16. Tùm dixit Memuchan coràm Rege & Principibus; Non contra Regem solum prævaricata est Vasthi Regina; sed contra omnes Principes, & contra omnes populos, qui in omnibus provinciis Regis Achaschveroschi (sunt.)
 17. Exibit namque causa (factum) Reginæ ad omnes mulieres; ut contemnant maritos suos in oculis suis: dum dicent; Rex Achaschveroschus dixit, ut adducerent Vasthi Reginam ante se: sed non venit.
-18. Die itaq; hoc si dixerint Principes (mulieres) Persiæ & Mediæ, quæ audiverint factum Reginæ, omnibus Principibus Regis (tale quid:) sat temtus & indignationis (erit.)
+18. Die itaq; hoc si dixerint Principes (mulieres) Persiæ & Mediæ, quæ audiverint factum Reginæ, omnibus Principibus Regis (tale quid:) sat contemtus & indignationis (erit.)
 19. (Quare) si super Rege bonum, exeat verbum (edictum) regni à-coràm ipso, & scribatur inter jura Persiæ & Mediæ, quod transgredi non liceat; quod non venire debeat (amplius) Vasthi, ante Regem Achaschveroschum: & regnum ejus daturus sit Rex sociæ ejus, quæ bona præ eâ (sit.)
 20. Ita cùm audietur verbum (factum) Regis, quod facturus est, in toto regno ipsius [quia magnum est:] omnes mulieres dabunt honorem maritis suis, à magno usque ad parvum.
 21. Bonum autem fuit verbum in oculis Regis, & Principum: ideò fecit Rex secundùm verbum Memuchanis:

@@ -42,7 +42,7 @@ aurum: nec (sit) finis apparatus; (finis) gloriæ ex omni vase (omnibus vasis) d
 {summary omitted}
 VÆ [a] urbi sanguinum: tota (enim) mendacio (&) rapina plena (est;) nec recedet præda (inde.)
 2. Vox scuticæ (ibi est,) & vox sonitus rotæ: & equus hinniens, & currus saltitans.
-3. Eques ascendere faciens, & splendor gladii, & fulgor hastæ, & multitudo consofforum, & acervus cadaveris; nec finis (est) corporis, (ut) impingant in corpore eorum:
+3. Eques ascendere faciens, & splendor gladii, & fulgor hastæ, & multitudo confossorum, & acervus cadaveris; nec finis (est) corporis, (ut) impingant in corpore eorum:
 4. Præ multitudine scortationum scorti, boni gratiâ, magistræ præstigiarum; vendentis gentes per scortationes suas, & familias per præstigias suas.
 5. (Ideò) ecce, [b] Ego contra te, dictum JEHOVÆ Zebaoth; & retegam fimbrias tuas super facies tuas, & ostendam gentibus nuditatem tuam, & regnis ignominiam tuam:
 6. Projiciamque super te abominationes, & vilem faciam te; ac ponam te sicut stercus.

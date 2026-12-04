@@ -1,0 +1,108 @@
+n	status	group	id	book	ref	phys	before	after	note
+1	APPLIED	groups 1-3	G1-002	Front-matter-and-Praefatio	0:33	13	reserta	referta	printed 'referta' with a crossed f (zoom); Gemini was right, guard had blocked it
+2	APPLIED	groups 1-3	G1-004	Genesis	37:33	79	discer pendo	discerpendo	printed discerpendo, one word
+3	APPLIED	groups 1-3	G1-005	Exodus	12:39	118	maflam	massam	printed maſſam
+4	APPLIED	groups 1-3	G1-006	Exodus	15:27	122	merati	metati	printed metati (castra metati sunt); 3rd letter is t
+5	APPLIED	groups 1-3	G1-007	Exodus	21:3	129	finsin		printer's catchword 'ſin' at foot of page + OCR junk; catchword deleted
+6	APPLIED	groups 1-3	G1-008	Exodus	22:12	132	discerpending	discerpendo	printed diſcerpendo
+7	APPLIED	groups 1-3	G1-009	Leviticus	5:17	167	reata tamen	rea tamen	printed 'rea ta-/men'; 'reata' is a duplicated syllable
+8	APPLIED	groups 1-3	G1-010	Deuteronomy	14:4	288	com-edenedetis	comedetis	printed 'com-' at foot of page, catchword 'eden-' (junk), next page starts 'edetis'
+9	APPLIED	groups 1-3	G1-011	Judges	3:15	358	claufum	clausum	(hyphenated clau-/ſum) f for ſ  [verify below]
+10	APPLIED	groups 1-3	G1-012	Judges	6:5	362	veneneruntque	veneruntque	've-' at line end + catchword 'ne-' duplicated by OCR
+11	APPLIED	groups 1-3	G1-013	Judges	10:12	372	&amp;	&	spurious 'amp;' from an HTML entity; printed '&'
+12	APPLIED	groups 1-3	G1-014	1-Samuel	7:7	404	audiviffent	audivissent	printed audiviſſent
+13	APPLIED	groups 1-3	G1-015	1-Samuel	25:41	435	assurrerxit	assurrexit	printed aſſurrexit
+14	APPLIED	groups 1-3	G1-016	2-Samuel	14:30	463	abiite	abite	printed 'ab-' at page foot + catchword 'ite,' ; Gemini's 'abiit' is wrong
+15	APPLIED	groups 1-3	G1-017	2-Samuel	17:20	468	dixeruntxeruntque	dixeruntque	printed di-/xerunt-/que; OCR duplicated 'xerunt'
+16	APPLIED	groups 1-3	G1-020	2-Kings	7:2	539	sifit	si sit	printed (ſi ſit), two words
+17	APPLIED	groups 1-3	G1-023	1-Chronicles	14:2	593	stabiliffet	stabilisset	printed ſtabiliſſet
+18	APPLIED	groups 1-3	G1-024	2-Chronicles	5:12	619	bffo	bysso	printed byſſo
+19	APPLIED	groups 1-3	G1-025	2-Chronicles	34:10	660	faciencientibus	facientibus	printed 'fa-' at line end + catchword 'cien-'; OCR duplicated
+20	APPLIED	groups 1-3	G1-026	Esther	1:18	701	temtus	contemtus	printed 'con-/temtus'; 'con-' lost by OCR
+21	APPLIED	groups 1-3	G1-028	Job	42:11	750	derunt	dederunt	printed '& de-' at column foot, catchword/next page 'derunt'; 'de' lost
+22	APPLIED	groups 1-3	G1-029	Psalms	42:10	777	oppreffione	oppressione	printed oppreſſione
+23	APPLIED	groups 1-3	G1-030	Psalms	119:59	829	redueo	reduco	printed 'redu-' + catchword 'co'
+24	APPLIED	groups 1-3	G1-034	Proverbs	25:16	870	exfarieris	exsatieris	printed exſatie-ris
+25	APPLIED	groups 1-3	G1-038	Jeremiah	4:31	968	siliæ	filiæ	printed fi-/liæ with a true f
+26	APPLIED	groups 1-3	G1-039	Jeremiah	5:24	970	statata	stata	printed 'ſta-/ta tempora'; OCR doubled 'ta'
+27	APPLIED	groups 1-3	G1-040	Jeremiah	20:16	987	exibilations	exibilationes	printed exibilationes
+28	APPLIED	groups 1-3	G1-041	Jeremiah	50:15	1027	descenderuntad	descenderunt	catchword 'ad' at foot of page merged into the word (next page begins 'ad')
+29	APPLIED	groups 1-3	G1-045	Malachi	3:16	1193	coramram	coram	printed 'co-' at line end + catchword 'ram'; OCR duplicated
+30	APPLIED	groups 1-3	G1-046	Judith	15:5	1228	cœciderunt	cæciderunt	printed cæciderunt (æ, zoom)
+31	APPLIED	groups 1-3	G1-047	Sirach	45:23	1296	promtitudini-nis	promtitudinis	printed promtitudi-/nis
+32	APPLIED	groups 1-3	G1-048	Susanna	0:36	1314	ambulanbulantibus	ambulantibus	printed 'am-' + catchword 'bulan-' at foot of page; word is ambulantibus
+33	APPLIED	groups 1-3	G1-051	2-Maccabees	11:11	1378	fexcentos	sexcentos	printed ſexcen-tos
+34	APPLIED	groups 1-3	G1-052	Mark	4:30	1458	parabolisave rimus	parabolisaverimus	printed paraboliſaveri-/mus
+35	APPLIED	groups 1-3	G1-054	Luke	6:9	1492	benefacenefacere	benefacere	printed be-/neface-/re; OCR duplicated 'nefac'
+36	APPLIED	groups 1-3	G1-055	John	9:11	1546	cœpi	cepi	printed 'cepi' with plain e (zoom); transcribed as printed
+37	APPLIED	groups 1-3	G1-058	2-Peter	2:22	1730	cæni	cœni	printed cœni (œ ligature, zoom)
+38	APPLIED	groups 1-3	G2-108	Isaiah	30:25	922	tens)		'(me-/tens)' printed once; previous line already ends '(metens)'; duplicated fragment deleted
+39	APPLIED	groups 1-3	G2-132	Nahum	3:3	1169	consofforum	confossorum	printed 'confoſſorum' (true f, then ſſ); text had long s read as f in the wrong places
+40	APPLIED	groups 1-3	G2-148	Wisdom-of-Solomon	14:30	1248	jura runt	jurarunt	printed ju-/rarunt; OCR inserted a space (jura runt)
+41	APPLIED	groups 1-3	G2-157	2-Maccabees	1:36	1360	Nomina runt	Nominarunt	'Nomina-/runt' line-end split; OCR left a space (location on scan not re-found; same pattern as jura runt)
+42	APPLIED	groups 1-3	G2-167	2-Maccabees	15:7	1386	indefinenter	indesinenter	printed indeſinen-/ter (long s misread as f; Gemini had confirmed the f)
+43	APPLIED	groups 1-3	G2-168	3-Maccabees	5:7	1395	indefinente	indesinente	printed indeſinente (long s misread as f; Gemini had confirmed the f)
+44	APPLIED	groups 1-3	G2-195	John	20:38	1561	titas		'veri-/tâs' at column top: the printed fragment is already part of 'veritâs' in the text; OCR repeated it
+45	APPLIED	groups 1-3	G2-197	Acts	14:22	1588	utimmanerent	ut immanerent	printed 'ut immane-/rent' with a space after ut
+46	APPLIED	groups 1-3	G2-205	Romans	9:2	1622	indefinens	indesinens	printed indeſinens (long s misread as f; Gemini had confirmed the f)
+47	APPLIED	groups 1-3	G2-213	1-Thessalonians	1:2	1684	indefinenter	indesinenter	printed indeſinen-/ter (long s misread as f)
+48	APPLIED	groups 1-3	G3-222	Leviticus	20:19	192	fin;	sin;	printed (ſin;) italic long s
+49	APPLIED	names	N-001	1-Chronicles	6:15	581	Afajah	Asajah	printed Aſajah
+50	APPLIED	names	N-002	Isaiah	6:1	900	Ufsijah	Ussijah	printed Uſ-/ſijah (ſ read as f)
+51	APPLIED	names	N-003	1-Chronicles	25:4	607	Uffiel	Ussiel	printed Uſ-/ſiel
+52	APPLIED	names	N-004	2-Chronicles	29:14	652	Uffiel	Ussiel	printed Uſſiel
+53	APPLIED	names	N-005	Isaiah	25:9	918	Jehove	Jehovæ	printed Jehovæ (italic, æ)
+54	APPLIED	names	N-006	Isaiah	40:15	933	Jehove	Jehovæ	printed Jehovæ (italic, æ)
+55	APPLIED	names	N-008	Exodus	19:21	128	JEHO-VAM	JEHOVAM	printed JEHO-/VAM across a line break; hyphen left in
+56	APPLIED	names	N-009	Ezra	3:11	669	JEHO-VAM	JEHOVAM	printed JEHO-/VAM across a line break; hyphen left in
+57	APPLIED	names	N-018	Numbers	34:14	264	Menasctheh	Menascheh	printed Menaſcheh
+58	APPLIED	names	N-019	2-Kings	24:3	569	Menasheh	Menascheh	printed Menaſcheh
+59	APPLIED	names	N-020	Isaiah	9:20	904	Menasscheh	Menascheh	printed Menaſcheh
+60	APPLIED	names	N-021	1-Chronicles	7:27	584	Jehoshchua	Jehoschua	printed Jeho-/ſchua
+61	APPLIED	names	N-022	Joshua	10:17	332	Jehóschuæ	Jehoschua	printed Jehoſchua; (no accent, no æ)
+62	APPLIED	names	N-027	Numbers	29:19	255	Minchamq	Mincham	printed 'Mincham ejus'; the q is not in the print
+63	APPLIED	names	N-029	Psalms	72:1	795	Schelemonis	Schelomonis	printed Schelom- (drop cap S + CHELOM...)
+64	APPLIED	names	N-036	1-Samuel	3:14	399	Minchàm	Mincham	no accent printed (zoom)
+65	APPLIED	names	N-037	Joel	2:14	1147	Minchám	Mincham	no accent printed (zoom)
+66	APPLIED	names	N-051	Isaiah	15:1	910	Achazus	Achasus	printed Achaſus (long s), though the other occurrence is printed chazus with z
+67	APPLIED	names	N-055	1-Kings	22:49	528	Tharschischî	Tharschischi	no circumflex printed
+68	APPLIED	names	N-058	Psalms	50:8	780	Tharschïschi	Tharschischi	no diaeresis printed
+69	APPLIED	names	N-059	Isaiah	23:14	917	Tharschïschi	Tharschischi	printed Tharſchi-/ſchi; no diaeresis in the other two prints of this form
+70	APPLIED	names	N-085	Haggai	1:12	1177	Jehoshcua	Jehoschua	printed Jehoſchua
+71	APPLIED	names	N-086	Haggai	2:4	1177	Jehoshcua	Jehoschua	printed Jehoſchua
+72	APPLIED	names	N-118	Genesis	42:22	87	Reubin	Rëuben	printed Rëuben (diaeresis, e)
+73	APPLIED	names	N-134	Joshua	24:31	354	Jeholschuæ	Jehoschuæ	printed Jehoſchuæ
+74	APPLIED	names	N-139	Jeremiah	29:3	1001	Chilkija	Chilkijæ	printed 'filii Chilkijæ,'
+75	APPLIED	names	N-147	Isaiah	45:14	941	Kuschî	Kuschi	printed Kuſchi, no circumflex
+76	APPLIED	names	N-187	Joel	4:2	1148	Jehoschlaphati	Jehoschaphati	printed Jehoſchaphati
+77	APPLIED	names	N-192	2-Kings	9:2	542	Jehoshaphati	Jehoschaphati	printed Jehoſchaphati
+78	APPLIED	names	N-193	2-Chronicles	22:9	642	Jehoshaphati	Jehoschaphati	printed Jehoſchaphati
+79	APPLIED	names	N-201	Ezekiel	7:1	1052	JEHO-VA	JEHOVÆ	printed JEHO-/VÆ (small-cap V + Æ); hyphen and Æ lost
+80	APPLIED	names	N-241	Nehemiah	11:17	695	Mattanjah	Matthanjah	printed Matthanjah (th)
+81	APPLIED	names	N-248	1-Samuel	10:1	407	Um	Tum	printed with a large drop-cap T before 'um accepit'; the initial was lost
+82	APPLIED	names	N-256	1-Maccabees	5:49	1330	Idcò	Ideò	printed Ideò
+83	APPLIED	names	N-264	1-Chronicles	11:42	590	Reübenita	Reübenitæ	printed Reübenitæ,
+84	APPLIED	names	N-266	1-Chronicles	12:37	592	Réubenita	Rëubenita	printed Rëubenita (diaeresis, not acute)
+85	APPLIED	names	N-289	Haggai	2:2	1177	Jehoshcuam	Jehoschuam	line printed '...Jehoſchu-/am, filium Jehoza-'; same form as Jehoſchua elsewhere
+86	APPLIED	names	N-291	Isaiah	9:20	904	Menasschen	Menaschen	printed Menaſchen
+87	APPLIED	names	N-294	2-Samuel	21:8	476	Rizpæ	Rizpah	printed Rizpah,
+88	APPLIED	names	N-297	1-Kings	1:37	484	Schelemone	Schelomone	printed Schelomone;
+89	APPLIED	names	N-310	Daniel	2:17	1117	Chnanjæ	Chananjæ	printed Chananjæ
+90	APPLIED	names	N-320	Haggai	1:14	1177	Jehoshcuæ	Jehoschuæ	printed Jehoſchuæ,
+91	APPLIED	names	N-388	2-Chronicles	17:3	634	Jehoshaphato	Jehoschaphato	printed Jehoſchaphato:
+92	APPLIED	names	N-389	2-Chronicles	17:5	634	Jehoshaphato	Jehoschaphato	printed Jehoſchaphato.
+93	APPLIED	names	N-407	Ezra	7:11	673	Arthachschaschtha	Arthachschastha	printed Arthachſchaſtha (zoom: ſchaſ-tha, one ch); Ezra 7:12
+94	APPLIED	names	N-450	Ezra	2:63	668	Thirshatha	Thirschatha	printed Thirſchatha
+95	APPLIED	names	N-464	Nehemiah	5:14	686	Arthachschassthæ	Arthachschasthæ	printed Arthachſchaſthæ (one long s before th)
+96	APPLIED	names	N-485	Daniel	5:13	1124	Jehudææ	Jehudæa	printed 'ex Jehudæa?'
+97	APPLIED	names	N-487	2-Kings	24:18	570	Jirnejahu	Jirmejahu	printed Jirmejahu
+98	APPLIED	names	N-489	1-Chronicles	4:42	578	Jischeï	Jischëi	printed Jiſchëi: (zoom; diaeresis over the e)
+99	APPLIED	names	N-563	1-Chronicles	14:5	593	Elisckua	Elischua	printed Eliſchua
+100	APPLIED	names	N-568	Ezra	7:9	673	Jesud	Jehud	printed '(eſt) Jehud]'
+101	APPLIED	names	N-581	Jeremiah	10:9	976	Tharschitscho	Tharschischo	printed Thar-/ſchiſcho
+102	APPLIED	names	N-606	Zephaniah	1:1	1173	Gedal-jæ	Gedaljæ	printed Gedal-/jæ across a line break; hyphen left in
+103	APPLIED	names	N-625	1-Chronicles	23:11	604	Sifah	Sina	printed 'Sina,' (zoom)
+104	APPLIED	names	N-663	Deuteronomy	11:6	284	Reubenis	Rëubenis	printed Rëubenis, (zoom; diaeresis over e)
+105	APPLIED	names	N-670	Joshua	2:1	319	Rachàb	Rachab	no accent printed
+106	APPLIED	names	N-688	Genesis	10:22	37	Asschur	Aschur	printed Aſchur:
+107	APPLIED	names	N-705	Genesis	25:18	58	Jischmaëlite	Jischmaëlitæ	printed '...maëlitæ)'

@@ -1,35 +1,11 @@
 token	count	class	priority	n_books	books	refs_and_pages	normalized_key	suggestion	sugg_edit_dist	sugg_freq	sugg_method
-ambulanbulantibus	1	unknown	P2-unknown	1	Susanna	Susanna §36 [p.118/phys 1314]	ambulanbulantibus				
-amp	1	unknown	P2-unknown	1	Judges	Judges 10:12 [p.348/phys 372]	amp	ad	2	13972.0	edit-distance
-assurrerxit	1	unknown	P2-unknown	1	1-Samuel	1-Samuel 25:41 [p.411/phys 435]	assurrerxit				
-audiviffent	1	unknown	P1-likely-error	1	1-Samuel	1-Samuel 7:7 [p.380/phys 404]	audiuiffent	audivissent	1	8	f->s
-benefacenefacere	1	unknown	P2-unknown	1	Luke	Luke 6:9 [p.88/phys 1492]	benefacenefacere				
-bffo	1	unknown	P2-unknown	1	2-Chronicles	2-Chronicles 5:12 [p.595/phys 619]	bffo	bono	2	109.0	edit-distance
-claufum	1	unknown	P1-likely-error	1	Judges	Judges 3:15 [p.334/phys 358]	claufum	clausum	1	15.0	f->s
-com-edenedetis	1	unknown	P2-unknown	1	Deuteronomy	Deuteronomy 14:4 [p.264/phys 288]	com-edenedetis				
-coramram	1	unknown	P2-unknown	1	Malachi	Malachi 3:16 [p.297/phys 1193]	coramram				
-descenderuntad	1	unknown	P1-likely-error	1	Jeremiah	Jeremiah 50:15 [p.133/phys 1027]	descenderuntad	descenderunt ad	0	56.0	split-2-words
-discer	1	unknown	P1-likely-error	1	Genesis	Genesis 37:33 [p.55/phys 79]	discer	discet	1	0.5	edit-distance
-discerpending	1	unknown	P2-unknown	1	Exodus	Exodus 22:12 [p.108/phys 132]	discerpending				
 dississum	1	unknown	P1-likely-error	1	Mark	Mark 15:38 [p.76/phys 1480]	dississum	discissum	1	1	edit-distance
-dixeruntxeruntque	1	unknown	P2-unknown	1	2-Samuel	2-Samuel 17:20 [p.444/phys 468]	dixeruntxeruntque				
 dominiũ	1	unknown	P1-likely-error	1	Daniel	Daniel 3:33 [p.225/phys 1121]	dominiu	dominium	1	21.5	tilde-abbrev
-exfarieris	1	unknown	P2-unknown	1	Proverbs	Proverbs 25:16 [p.846/phys 870]	exfarieris	experieris	2	0.5	edit-distance
-exibilations	1	unknown	P2-unknown	1	Jeremiah	Jeremiah 20:16 [p.93/phys 987]	exibilations				
-faciencientibus	1	unknown	P2-unknown	1	2-Chronicles	2-Chronicles 34:10 [p.636/phys 660]	faciencientibus				
-fexcentos	1	unknown	P1-likely-error	1	2-Maccabees	2-Maccabees 11:11 [p.182/phys 1378]	fexcentos	sexcentos	1	10.0	f->s
-fin	1	unknown	P1-likely-error	1	Leviticus	Leviticus 20:19 [p.168/phys 192]	fin	sin	1	110.5	f->s
-finsin	1	unknown	P2-unknown	1	Exodus	Exodus 21:3 [p.105/phys 129]	finsin	finis	2	102.5	edit-distance
+exibilationes	1	unknown	P2-unknown	1	Jeremiah	Jeremiah 20:16 [p.93/phys 987]	exibilationes				
 hyghe	1	unknown	P2-unknown	1	Front-matter-and-Praefatio	Front-matter-and-Praefatio §1 [p./phys 7]	hyghe	hyeme	2	3	edit-distance
-maflam	1	unknown	P1-likely-error	1	Exodus	Exodus 12:39 [p.94/phys 118]	maflam	malam	1	18.0	edit-distance
-oppreffione	1	unknown	P1-likely-error	1	Psalms	Psalms 42:10 [p.753/phys 777]	oppreffione	oppressione	1	8	f->s
+parabolisaverimus	1	unknown	P2-unknown	1	Mark	Mark 4:30 [p.54/phys 1458]	parabolisauerimus				
 peperunt	1	unknown	P1-likely-error	1	Genesis	Genesis 6:4 [p.8/phys 32]	peperunt	ceperunt	1	40.5	edit-distance
-promtitudini-nis	1	unknown	P2-unknown	1	Sirach	Sirach 45:23 [p.100/phys 1296]	promtitudini-nis				
-redueo	1	unknown	P2-unknown	1	Psalms	Psalms 119:59 [p.805/phys 829]	redueo	reduc	2	17.5	edit-distance
 revivificasset	1	unknown	P2-unknown	1	2-Kings	2-Kings 10:5 [p.516/phys 540]	reuiuificasset				
-sifit	1	unknown	P2-unknown	1	2-Kings	2-Kings 7:2 [p.515/phys 539]	sifit	misit	2	652.5	edit-distance
-stabiliffet	1	unknown	P2-unknown	1	1-Chronicles	1-Chronicles 14:2 [p.569/phys 593]	stabiliffet	stabiliet	2	6	edit-distance
-veneneruntque	1	unknown	P2-unknown	1	Judges	Judges 6:5 [p.338/phys 362]	ueneneruntque	veneruntque	2	73.5	edit-distance
 vestr's	1	unknown	P1-likely-error	1	Ezekiel	Ezekiel 13:20 [p.166/phys 1060]	uestr's	vestra	1	427.0	edit-distance
 Abagthæ	1	rare_capitalized	P4-rare-name	1	Esther	Esther 1:10 [p.677/phys 701]	abagthae	bigthæ	2	1	edit-distance
 Abdeelis	1	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 36:26 [p.120/phys 1014]	abdeelis	abelis	2	2	edit-distance
@@ -55,6 +31,7 @@ Achasbaj	1	rare_capitalized	P4-rare-name	1	2-Samuel	2-Samuel 23:34 [p.456/phys 4
 Achaschthari	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:6 [p.553/phys 577]	achaschthari				
 Achasjahu	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 22:52 [p.504/phys 528]	achasiahu	achasiah	1	18	edit-distance
 Achazum	1	rare_capitalized	P3-rare-name-near-match	1	Matthew	Matthew 1:9 [p.(1.)/phys 1405]	achazum	achabum	1	11	edit-distance
+Achazus	1	rare_capitalized	P3-rare-name-near-match	1	Matthew	Matthew 1:9 [p.(1.)/phys 1405]	achazus	achabus	1	30	edit-distance
 Achbanem	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:29 [p.551/phys 575]	achbanem	achimanem	2	2	edit-distance
 Achbori	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 22:12 [p.542/phys 566]	achbori	achbor	1	3	edit-distance
 Achihud	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 34:27 [p.240/phys 264]	achihud	achichud	1	1	edit-distance
@@ -89,7 +66,6 @@ Adullamitæ	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 40:20 [p.56/phys 8
 Adullamæ	1	rare_capitalized	P4-rare-name	1	Joshua	Joshua 12:15 [p.312/phys 336]	adullamae	adullam	2	7.5	edit-distance
 Adummim	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 20:17 [p.320/phys 344]	adummim	adommim	1	1.0	edit-distance
 Adümmim	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 15:7 [p.315/phys 339]	adummim	adommim	1	1.0	edit-distance
-Afajah	1	rare_capitalized	P1-likely-error	1	1-Chronicles	1-Chronicles 6:15 [p.557/phys 581]	afaiah	asaiah	1	4	f->s
 Afrikamum	1	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 30:7 [p.626/phys 650]	afrikamum				
 Ahaloth	1	rare_capitalized	P4-rare-name	1	Song-of-Songs	Song-of-Songs 4:14 [p.865/phys 889]	ahaloth	phaleth	2	0.5	edit-distance
 Ajisch	1	rare_capitalized	P3-rare-name-near-match	1	Job	Job 40:32 [p.723/phys 747]	aiisch	laiisch	1	7	edit-distance
@@ -148,9 +124,7 @@ Arkitæ	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 17:14 [p.
 Arkæi	1	rare_capitalized	P4-rare-name	1	Joshua	Joshua 16:2 [p.317/phys 341]	arkaei	arcæ	2	30.0	edit-distance
 Arkæum	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 1:15 [p.548/phys 572]	arkaeum	arcanum	2	18.5	edit-distance
 Arphachschadus	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 11:13 [p.14/phys 38]	arphachschadus	arphachschad	2	6	edit-distance
-Arthachschaschtha	1	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 7:11 [p.649/phys 673]	arthachschaschtha	arthachschaschthae	1	4	edit-distance
 Arthachschaschtæ	1	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 10:1 [p.651/phys 675]	arthachschaschtae	arthachschaschthae	1	4	edit-distance
-Arthachschassthæ	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 5:14 [p.662/phys 686]	arthachschassthae	arthachschasthae	1	3	edit-distance
 Arubboth	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 4:10 [p.466/phys 490]	arubboth	aruboth	1	0.5	edit-distance
 Aruma	1	rare_capitalized	P3-rare-name-near-match	1	Judges	Judges 9:41 [p.346/phys 370]	aruma	arma	1	97.5	edit-distance
 Arvadi	1	rare_capitalized	P3-rare-name-near-match	1	Ezekiel	Ezekiel 27:8 [p.185/phys 1081]	aruadi	aradi	1	1	edit-distance
@@ -188,7 +162,6 @@ Asielis	1	rare_capitalized	P3-rare-name-near-match	1	Tobit	Tobit 1:1 [p.(3.)/phy
 Asnoth-Thabor	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 19:34 [p.322/phys 346]	asnoth-thabor	asoth	1	0.5	edit-distance
 Asrielitæ	1	rare_capitalized	P4-rare-name	1	Numbers	Numbers 26:31 [p.226/phys 250]	asrielitae	israëlitæ	2	14.0	edit-distance
 Asrikami	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 9:14 [p.562/phys 586]	asrikami	asrikam	1	4	edit-distance
-Asschur	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 10:22 [p.13/phys 37]	asschur	aschur	1	15	edit-distance
 Atarah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 2:26 [p.551/phys 575]	atarah	atara	1	0.5	edit-distance
 Atargateum	1	rare_capitalized	P4-rare-name	1	2-Maccabees	2-Maccabees 12:26 [p.185/phys 1381]	atargateum				
 Athajah	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 11:4 [p.671/phys 695]	athaiah	athaliah	1	14	edit-distance
@@ -318,7 +291,7 @@ Canaanitide	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:3 [p.5
 Canaanitidis	1	rare_capitalized	P3-rare-name-near-match	1	Exodus	Exodus 6:15 [p.84/phys 108]	canaanitidis	chanaanitidis	1	0.5	edit-distance
 Canaanæa	1	rare_capitalized	P3-rare-name-near-match	1	Matthew	Matthew 15:22 [p.23/phys 1427]	canaanaea	canaanaei	1	15	edit-distance
 Canaanæis	1	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 9:1 [p.652/phys 676]	canaanaeis	canaanaei	1	15	edit-distance
-Cananjæ	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 31:13 [p.632/phys 656]	cananiae	chananiae	1	5	edit-distance
+Cananjæ	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 31:13 [p.632/phys 656]	cananiae	chananiae	1	6	edit-distance
 Canneh	1	rare_capitalized	P4-rare-name	1	Ezekiel	Ezekiel 27:23 [p.186/phys 1082]	canneh	carnem	2	223.5	edit-distance
 Caphthoræi	1	rare_capitalized	P4-rare-name	1	Deuteronomy	Deuteronomy 2:23 [p.246/phys 270]	caphthoraei				
 Carchemisch	1	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 46:2 [p.131/phys 1025]	carchemisch				
@@ -421,9 +394,8 @@ Chezro	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 11
 Chiddekel	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 2:14 [p.3/phys 27]	chiddekel				
 Chiddékel	1	rare_capitalized	P4-rare-name	1	Daniel	Daniel 10:4 [p.235/phys 1131]	chiddekel				
 Chielus	1	rare_capitalized	P4-rare-name	1	1-Kings	1-Kings 16:34 [p.492/phys 516]	chielus	camelus	2	0.5	edit-distance
-Chilkija	1	rare_capitalized	P3-rare-name-near-match	1	Jeremiah	Jeremiah 29:3 [p.107/phys 1001]	chilkiia	chilkiiae	1	14	edit-distance
 Chilkijahu	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 26:11 [p.584/phys 608]	chilkiiahu	chilkiiah	1	14	edit-distance
-Chilkjæ	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 20:37 [p.536/phys 560]	chilkiae	chilkiiae	1	14	edit-distance
+Chilkjæ	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 20:37 [p.536/phys 560]	chilkiae	chilkiiae	1	15	edit-distance
 Chiram	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 5:11 [p.426/phys 450]	chiram	hiram	1	17.0	edit-distance
 Chiromi	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 5:32 [p.468/phys 492]	chiromi	chirami	1	2	edit-distance
 Chiromus	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 7:40 [p.472/phys 496]	chiromus	chiramus	1	11	edit-distance
@@ -438,7 +410,6 @@ Chivvitarum	1	rare_capitalized	P4-rare-name	1	2-Samuel	2-Samuel 24:7 [p.457/phys
 Chivvæis	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 10:7 [p.600/phys 624]	chiuuaeis	chiuuaei	1	4	edit-distance
 Chivvæo	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 9:20 [p.478/phys 502]	chiuuaeo	chiuuaei	1	4	edit-distance
 Chivvæos	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 11:3 [p.310/phys 334]	chiuuaeos	chiuuaeus	1	3	edit-distance
-Chnanjæ	1	rare_capitalized	P3-rare-name-near-match	1	Daniel	Daniel 2:17 [p.221/phys 1117]	chnaniae	chananiae	1	5	edit-distance
 Chobabi	1	rare_capitalized	P3-rare-name-near-match	1	Judges	Judges 4:11 [p.336/phys 360]	chobabi	chobabo	1	1	edit-distance
 Chodschi	1	rare_capitalized	P4-rare-name	1	2-Samuel	2-Samuel 24:6 [p.457/phys 481]	chodschi	chodesch	2	1	edit-distance
 Chophram	1	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 44:30 [p.130/phys 1024]	chophram	choleram	2	1.5	edit-distance
@@ -543,8 +514,6 @@ Elischah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 
 Elischamam	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 2:41 [p.551/phys 575]	elischamam	elischama	1	11	edit-distance
 Elischaphatum	1	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 23:1 [p.618/phys 642]	elischaphatum				
 Elischebam	1	rare_capitalized	P4-rare-name	1	Exodus	Exodus 6:23 [p.84/phys 108]	elischebam	elischam	2	11	edit-distance
-Elischua	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 5:15 [p.426/phys 450]	elischua	elischa	1	43	edit-distance
-Elisckua	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 14:5 [p.569/phys 593]	elisckua	elischa	2	43	edit-distance
 Elizuris	1	rare_capitalized	P4-rare-name	1	Numbers	Numbers 7:35 [p.195/phys 219]	elizuris	elizur	2	4	edit-distance
 Eljachba	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 11:33 [p.566/phys 590]	eliachba	elischa	2	43	edit-distance
 Eljasaphi	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 7:47 [p.195/phys 219]	eliasaphi	eli asaphi	0	31	split-2-words
@@ -634,12 +603,11 @@ Gamlielis	1	rare_capitalized	P4-rare-name	1	Numbers	Numbers 7:59 [p.196/phys 220
 Gammadæi	1	rare_capitalized	P4-rare-name	1	Ezekiel	Ezekiel 27:11 [p.185/phys 1081]	gammadaei				
 Gamuli	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 24:17 [p.582/phys 606]	gamuli	famuli	1	4.5	edit-distance
 Gaschemu	1	rare_capitalized	P4-rare-name	1	Nehemiah	Nehemiah 6:6 [p.662/phys 686]	gaschemu				
-Gassam	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 7:51 [p.665/phys 689]	gassam	massam	1	11.0	edit-distance
+Gassam	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 7:51 [p.665/phys 689]	gassam	massam	1	12.0	edit-distance
 Gazeronem	1	rare_capitalized	P4-rare-name	1	1-Maccabees	1-Maccabees 4:15 [p.130/phys 1326]	gazeronem				
 Gebalis	1	rare_capitalized	P4-rare-name	1	Ezekiel	Ezekiel 27:9 [p.185/phys 1081]	gebalis	gabatis	2	1	edit-distance
 Geber	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 4:19 [p.466/phys 490]	geber	gener	1	15.0	edit-distance
 Gebim	1	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 10:31 [p.12/phys 906]	gebim	gebam	1	3	edit-distance
-Gedal-jæ	1	rare_capitalized	P3-rare-name-near-match	1	Zephaniah	Zephaniah 1:1 [p.277/phys 1173]	gedal-iae	gebal	1	1.5	edit-distance
 Gedaljahu	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 25:3 [p.582/phys 606]	gedaliahu	gedaliam	2	20	edit-distance
 Gederah	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 15:36 [p.316/phys 340]	gederah	gedera	1	0.5	edit-distance
 Gederathita	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 12:4 [p.566/phys 590]	gederathita				
@@ -737,7 +705,6 @@ Hothiro	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 2
 Hydaspen	1	rare_capitalized	P4-rare-name	1	Judith	Judith 1:6 [p.(15.)/phys 1211]	hydaspen				
 I-cabod	1	rare_capitalized	P4-rare-name	1	1-Samuel	1-Samuel 4:21 [p.377/phys 401]	i-cabod	dabo	2	334.5	edit-distance
 Icabod	1	rare_capitalized	P3-rare-name-near-match	1	1-Samuel	1-Samuel 14:3 [p.389/phys 413]	icabod	ichabod	1	1.0	edit-distance
-Idcò	1	rare_capitalized	P3-rare-name-near-match	1	1-Maccabees	1-Maccabees 5:49 [p.134/phys 1330]	idco	ideò	1	1093.0	edit-distance
 Ik	1	rare_capitalized	P4-rare-name	1	2-Samuel	2-Samuel 23:26 [p.456/phys 480]	ik				
 Ikkesch	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 11:28 [p.565/phys 589]	ikkesch	iabesch	2	20	edit-distance
 Ikkeschi	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 27:9 [p.585/phys 609]	ikkeschi	iabeschi	2	3	edit-distance
@@ -834,7 +801,6 @@ Jegar	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 31:47 [p.46/p
 Jehalelelis	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:16 [p.553/phys 577]	iehalelelis				
 Jehallelelis	1	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 29:12 [p.627/phys 651]	iehallelelis				
 Jehdaji	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:47 [p.551/phys 575]	iehdaii	iedaia	2	1.0	edit-distance
-JEHO-VA	1	rare_capitalized	P3-rare-name-near-match	1	Ezekiel	Ezekiel 7:1 [p.158/phys 1052]	ieho-ua	jehu	1	86.5	edit-distance
 Jehoachahoachasum	1	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 23:34 [p.544/phys 568]	iehoachahoachasum				
 Jehoachas	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 21:17 [p.617/phys 641]	iehoachas	iehoachasi	1	10	edit-distance
 Jehoachaso	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 13:7 [p.525/phys 549]	iehoachaso	iehoachasi	1	10	edit-distance
@@ -847,24 +813,15 @@ Jehojachinum	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 24:15 
 Jehojakimum	1	rare_capitalized	P3-rare-name-near-match	1	Daniel	Daniel 1:2 [p.219./phys 1115]	iehoiakimum	iehoiakimus	1	6	edit-distance
 Jehojarib	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 9:10 [p.562/phys 586]	iehoiarib	jojarib	2	6.0	edit-distance
 Jehojaribo	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 24:7 [p.582/phys 606]	iehoiaribo				
-Jeholschuæ	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 24:31 [p.330/phys 354]	ieholschuae	iehoschuae	1	15	edit-distance
-Jehoram	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 17:8 [p.610/phys 634]	iehoram	iehouam	1	549	edit-distance
+Jehoram	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 17:8 [p.610/phys 634]	iehoram	iehouam	1	551	edit-distance
 Jehosabadus	1	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 12:22 [p.525/phys 549]	iehosabadus	iehosabad	2	3	edit-distance
-Jehoschaphat	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 20:15 [p.615/phys 639]	iehoschaphat	iehoschaphati	1	11	edit-distance
+Jehoschaphat	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 20:15 [p.615/phys 639]	iehoschaphat	iehoschaphati	1	14	edit-distance
 Jehoscheba	1	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 11:2 [p.522/phys 546]	iehoscheba	iehoschua	2	9	edit-distance
-Jehoschlaphati	1	rare_capitalized	P3-rare-name-near-match	1	Joel	Joel 4:2 [p.252/phys 1148]	iehoschlaphati	iehoschaphati	1	11	edit-distance
-Jehoshchua	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 7:27 [p.560/phys 584]	iehoshchua	iehoschua	1	9	edit-distance
-Jehoshcuam	1	rare_capitalized	P3-rare-name-near-match	1	Haggai	Haggai 2:2 [p.281/phys 1177]	iehoshcuam	iehoshuam	1	6	edit-distance
-Jehoshcuæ	1	rare_capitalized	P3-rare-name-near-match	1	Haggai	Haggai 1:14 [p.281/phys 1177]	iehoshcuae	iehoshuae	1	5	edit-distance
 JEHOviti	1	rare_capitalized	P4-rare-name	1	1-Kings	1-Kings 2:26 [p.462/phys 486]	iehouiti	iehouih	2	298	edit-distance
 Jehozadakum	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 5:40 [p.556/phys 580]	iehozadakum	iehozadaki	2	5	edit-distance
 Jehuchalem	1	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 37:3 [p.120/phys 1014]	iehuchalem				
-Jehud	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 19:45 [p.322/phys 346]	iehud	jehu	1	86.5	edit-distance
 Jehudith	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 26:34 [p.36/phys 60]	iehudith	iehudah	2	157	edit-distance
-Jehudæa	1	rare_capitalized	P3-rare-name-near-match	1	Daniel	Daniel 5:13 [p.228/phys 1124]	iehudaea	iehudae	1	524	edit-distance
 Jehudæos	1	rare_capitalized	P3-rare-name-near-match	1	Jeremiah	Jeremiah 52:30 [p.144/phys 1038]	iehudaeos	iehudae os	0	449.5	split-2-words
-Jehudææ	1	rare_capitalized	P3-rare-name-near-match	1	Daniel	Daniel 5:13 [p.228/phys 1124]	iehudaeae	iehudaae	1	3	edit-distance
-Jehóschuæ	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 10:17 [p.308/phys 332]	iehoschuae	iehoschua	1	9	edit-distance
 Jeiel	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 29:13 [p.628/phys 652]	ieiel	iehiel	1	7.5	edit-distance
 Jeielis	1	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 20:14 [p.615/phys 639]	ieielis	ioelis	2	4	edit-distance
 Jeiël	1	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 10:13 [p.651/phys 675]	ieiel	iehiel	1	7.5	edit-distance
@@ -890,7 +847,6 @@ Jescher	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:18 [p.550/
 Jeschimiel	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:36 [p.554/phys 578]	ieschimiel				
 Jeschischaj	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 5:14 [p.555/phys 579]	ieschischai				
 Jeschochajah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:36 [p.554/phys 578]	ieschochaiah				
-Jesud	1	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 7:9 [p.649/phys 673]	iesud	jesus	1	791.5	edit-distance
 Jeusch	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 1:35 [p.549/phys 573]	ieusch	ioasch	2	4	edit-distance
 Jeuschum	1	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 11:19 [p.604/phys 628]	ieuschum	ioaschum	2	7	edit-distance
 Jezero	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 26:49 [p.227/phys 251]	iezero	jezer	1	3.0	edit-distance
@@ -911,21 +867,18 @@ Jimnitæ	1	rare_capitalized	P4-rare-name	1	Numbers	Numbers 26:44 [p.226/phys 250
 Jimrah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 7:36 [p.560/phys 584]	iimrah	jimna	2	2	edit-distance
 Jiphdejah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:25 [p.561/phys 585]	iiphdeiah				
 Jiphthach	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 15:43 [p.316/phys 340]	iiphthach	iiphthacho	1	3	edit-distance
-Jirnejahu	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 24:18 [p.546/phys 570]	iirneiahu	iirmeiahu	1	3	edit-distance
 Jirpeel	1	rare_capitalized	P4-rare-name	1	Joshua	Joshua 20:27 [p.320/phys 344]	iirpeel	iisreel	2	9	edit-distance
 Jischbachum	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:17 [p.553/phys 577]	iischbachum				
 Jischbak	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 1:32 [p.549/phys 573]	iischbak	jischai	2	8	edit-distance
 Jischbakum	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 25:2 [p.33/phys 57]	iischbakum	iizchakum	2	17	edit-distance
 Jischbi	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 21:16 [p.452/phys 476]	iischbi	jischai	1	8	edit-distance
-Jischeï	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 4:42 [p.554/phys 578]	iischei	jischai	1	8	edit-distance
 Jischijahu	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 12:6 [p.566/phys 590]	iischiiahu	jischijah	1	3	edit-distance
 Jischma	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:3 [p.553/phys 577]	iischma	ieschua	2	17	edit-distance
 Jischmajah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 12:4 [p.566/phys 590]	iischmaiah	ieschaiah	2	17	edit-distance
 Jischmajahu	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 27:19 [p.586/phys 610]	iischmaiahu				
 Jischmaële	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 17:20 [p.21/phys 45]	iischmaele	iischmaelem	1	4	edit-distance
-Jischmaëlita	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:17 [p.550/phys 574]	iischmaelita	iischmaelis	2	11	edit-distance
-Jischmaëlite	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 25:18 [p.34/phys 58]	iischmaelite	iischmaelis	2	11	edit-distance
-Jischmeelita	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 27:30 [p.586/phys 610]	iischmeelita				
+Jischmaëlita	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 2:17 [p.550/phys 574]	iischmaelita	iischmaelitae	1	3	edit-distance
+Jischmeelita	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 27:30 [p.586/phys 610]	iischmeelita	iischmaelitae	2	3	edit-distance
 Jischmerai	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:18 [p.561/phys 585]	iischmerai				
 Jischpah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:16 [p.561/phys 585]	iischpah	jischai	2	8	edit-distance
 Jischpan	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:22 [p.561/phys 585]	iischpan	jischai	2	8	edit-distance
@@ -933,6 +886,7 @@ Jischschijah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 7:3 [p.
 Jischva	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 46:17 [p.70/phys 94]	iischua	ieschua	1	17	edit-distance
 Jischvah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 7:30 [p.560/phys 584]	iischuah	ieschua	2	17	edit-distance
 Jischvitæ	1	rare_capitalized	P4-rare-name	1	Numbers	Numbers 26:44 [p.226/phys 250]	iischuitae	jischijæ	2	1	edit-distance
+Jischëi	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 4:42 [p.554/phys 578]	iischei	jischai	1	8	edit-distance
 Jisfachar	1	rare_capitalized	P1-likely-error	1	Deuteronomy	Deuteronomy 33:18 [p.293/phys 317]	iisfachar	jissachar	1	11	f->s
 Jisliah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:18 [p.561/phys 585]	iisliah				
 Jismachjah	1	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 31:13 [p.632/phys 656]	iismachiah	iesmachias	2	0.5	edit-distance
@@ -949,7 +903,7 @@ Jisreële	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 4:4 [p.
 Jisreëlem	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 2:9 [p.421/phys 445]	iisreelem	jisraëlem	1	303	edit-distance
 JIsreëlitis	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 2:2 [p.420/phys 444]	iisreelitis	jisraëlitis	1	1	edit-distance
 Jisschijah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 23:20 [p.580/phys 604]	iisschiiah	jischijah	1	3	edit-distance
-Jissijah	1	rare_capitalized	P4-rare-name	1	Ezra	Ezra 10:25 [p.655/phys 679]	iissiiah	ussiiah	2	12	edit-distance
+Jissijah	1	rare_capitalized	P4-rare-name	1	Ezra	Ezra 10:25 [p.655/phys 679]	iissiiah	ussiiah	2	13	edit-distance
 Jithlah	1	rare_capitalized	P4-rare-name	1	Joshua	Joshua 19:42 [p.322/phys 346]	iithlah	iithran	2	3	edit-distance
 Jithmah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 11:46 [p.566/phys 590]	iithmah	iithran	2	3	edit-distance
 Jithnan	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 15:23 [p.316/phys 340]	iithnan	iithran	1	3	edit-distance
@@ -1114,7 +1068,6 @@ Kun	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 20:8 [p.575/phys
 Kuschanis	1	rare_capitalized	P4-rare-name	1	Habakkuk	Habakkuk 3:7 [p.276/phys 1172]	kuschanis	kischonis	2	3	edit-distance
 Kuscho	1	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 20:3 [p.20/phys 914]	kuscho	kusch	1	14	edit-distance
 Kuschum	1	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 20:5 [p.20/phys 914]	kuschum	kuschium	1	3	edit-distance
-Kuschî	1	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 45:14 [p.47/phys 941]	kuschi	kusch	1	14	edit-distance
 Kydia	1	rare_capitalized	P3-rare-name-near-match	1	Tobit	Tobit 1:2 [p.(3.)/phys 1199]	kydia	lydia	1	1.5	edit-distance
 Kæræn-haphuch	1	rare_capitalized	P4-rare-name	1	Job	Job 42:14 [p.727/phys 751]	kaeraen-haphuch				
 Laadah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 4:21 [p.553/phys 577]	laadah	laadan	1	1.5	edit-distance
@@ -1193,10 +1146,9 @@ Masiculum	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 5:2 [p.6/
 Maspham	1	rare_capitalized	P3-rare-name-near-match	1	1-Maccabees	1-Maccabees 5:35 [p.134/phys 1330]	maspham	maspha	1	11.0	edit-distance
 Massaroth	1	rare_capitalized	P4-rare-name	1	Job	Job 40:32 [p.723/phys 747]	massaroth	astaroth	2	7.0	edit-distance
 Mathnaj	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 12:19 [p.673/phys 697]	mathnai	mathanai	1	1.5	edit-distance
-Mattanjah	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 11:17 [p.671/phys 695]	mattaniah	matthaniah	1	8	edit-distance
 Mattathiam	1	rare_capitalized	P3-rare-name-near-match	1	2-Maccabees	2-Maccabees 14:19 [p.188/phys 1384]	mattathiam	mattathias	1	10	edit-distance
 Matthan	1	rare_capitalized	P3-rare-name-near-match	1	Matthew	Matthew 1:15 [p.2/phys 1406]	matthan	mathan	1	2.5	edit-distance
-Matthanjahu	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 25:4 [p.583/phys 607]	matthaniahu	matthaniah	1	8	edit-distance
+Matthanjahu	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 25:4 [p.583/phys 607]	matthaniahu	matthaniah	1	9	edit-distance
 Matthatthah	1	rare_capitalized	P4-rare-name	1	Ezra	Ezra 10:33 [p.655/phys 679]	matthatthah				
 Matthithja	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 9:31 [p.565/phys 587]	matthithia	matthithiah	1	4	edit-distance
 Matthithjahu	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 25:21 [p.583/phys 607]	matthithiahu	matthithiah	1	4	edit-distance
@@ -1219,10 +1171,6 @@ Melzar	1	rare_capitalized	P4-rare-name	1	Daniel	Daniel 1:16 [p.220/phys 1116]	me
 Melzarem	1	rare_capitalized	P4-rare-name	1	Daniel	Daniel 1:11 [p.219./phys 1115]	melzarem	meliorem	2	7.5	edit-distance
 Memphim	1	rare_capitalized	P3-rare-name-near-match	1	Judith	Judith 1:10 [p.(15.)/phys 1211]	memphim	memphis	1	3.0	edit-distance
 Memuchanis	1	rare_capitalized	P4-rare-name	1	Esther	Esther 1:21 [p.677/phys 701]	memuchanis				
-Menasctheh	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 34:14 [p.240/phys 264]	menasctheh	menascheh	1	123	edit-distance
-Menasheh	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 24:3 [p.545/phys 569]	menasheh	menascheh	1	123	edit-distance
-Menasscheh	1	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 9:20 [p.10/phys 904]	menasscheh	menascheh	1	123	edit-distance
-Menasschen	1	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 9:20 [p.10/phys 904]	menasschen	menaschen	1	6	edit-distance
 Menfi	1	rare_capitalized	P1-likely-error	1	Exodus	Exodus 16:18 [p.100/phys 124]	menfi	mensi	1	7.0	f->s
 Mephaatham	1	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 50:21 [p.134/phys 1028]	mephaatham	mephaath	2	3.5	edit-distance
 Mephiboschethi	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 16:1 [p.442/phys 466]	mephiboschethi	mephiboschetho	1	4	edit-distance
@@ -1262,10 +1210,7 @@ Migron	1	rare_capitalized	P3-rare-name-near-match	1	1-Samuel	1-Samuel 14:2 [p.38
 Miknejah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 15:21 [p.570/phys 594]	mikneiah				
 Miknejam	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 15:18 [p.570/phys 594]	mikneiam				
 Milkomo	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 11:33 [p.482/phys 506]	milkomo	milcomo	1	1	edit-distance
-Minchamq	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 29:19 [p.231/phys 255]	minchamq	mincham	1	89	edit-distance
-Minchà	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 23:29 [p.581/phys 605]	mincha	mincham	1	89	edit-distance
-Minchàm	1	rare_capitalized	P3-rare-name-near-match	1	1-Samuel	1-Samuel 3:14 [p.375/phys 399]	mincham	minchah	1	41	edit-distance
-Minchám	1	rare_capitalized	P3-rare-name-near-match	1	Joel	Joel 2:14 [p.251/phys 1147]	mincham	minchah	1	41	edit-distance
+Minchà	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 23:29 [p.581/phys 605]	mincha	mincham	1	92	edit-distance
 Minni	1	rare_capitalized	P3-rare-name-near-match	1	Jeremiah	Jeremiah 51:27 [p.141/phys 1035]	minni	minui	1	1.0	edit-distance
 Miphkad	1	rare_capitalized	P4-rare-name	1	Nehemiah	Nehemiah 3:31 [p.659/phys 683]	miphkad				
 Mirmam	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 10:10 [p.560/phys 584]	mirmam	firmam	1	12.5	edit-distance
@@ -1450,9 +1395,9 @@ Quòddigitur	1	rare_capitalized	P4-rare-name	1	1-Thessalonians	1-Thessalonians 4
 Raamjah	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 7:7 [p.663/phys 687]	raamiah	raamah	1	3	edit-distance
 Rabbah	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 17:27 [p.445/phys 469]	rabbah	rabbath	1	7.5	edit-distance
 Rabbamin	1	rare_capitalized	P4-rare-name	1	Ezekiel	Ezekiel 25:5 [p.183/phys 1079]	rabbamin	rabbam	2	6	edit-distance
+Rachab	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 2:1 [p.295/phys 319]	rachab	achab	1	43.5	edit-distance
 Rachaba	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 6:17 [p.301/phys 325]	rachaba	rachabam	1	3	edit-distance
 Racham	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 2:44 [p.551/phys 575]	racham	rachal	1	1.5	edit-distance
-Rachàb	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 2:1 [p.295/phys 319]	rachab	achab	1	43.5	edit-distance
 Raddajum	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:14 [p.550/phys 574]	raddaium	raddai	2	0.5	edit-distance
 Ragavi	1	rare_capitalized	P3-rare-name-near-match	1	Luke	Luke 3:35 [p.84/phys 1488]	ragaui	rogavi	1	7.5	edit-distance
 Rainoldi	1	rare_capitalized	P4-rare-name	1	Prooemium-and-Contents	Prooemium-and-Contents §1 [p.(2.)/phys 1198]	rainoldi				
@@ -1481,11 +1426,8 @@ Renanim	1	rare_capitalized	P4-rare-name	1	Job	Job 39:16 [p.723/phys 747]	renanim
 Rephaimos	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 14:5 [p.17/phys 41]	rephaimos	rephaim	2	5	edit-distance
 Rephajæ	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 3:21 [p.552/phys 576]	rephaiae	rephaiah	1	4	edit-distance
 Rescheph	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 7:25 [p.559/phys 583]	rescheph	meschech	2	6	edit-distance
-Reubenis	1	rare_capitalized	P3-rare-name-near-match	1	Deuteronomy	Deuteronomy 11:6 [p.260/phys 284]	reubenis	rubenis	1	2	edit-distance
-Reubin	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 42:22 [p.63/phys 87]	reubin	reuben	1	16	edit-distance
 Rezinus	1	rare_capitalized	P4-rare-name	1	Isaiah	Isaiah 7:1 [p.7/phys 901]	rezinus	regibus	2	113.5	edit-distance
-Reübenita	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 11:42 [p.566/phys 590]	reubenita	reubenitae	1	7	edit-distance
-Reübenitam	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 5:26 [p.556/phys 580]	reubenitam	reubenitae	1	7	edit-distance
+Reübenitam	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 5:26 [p.556/phys 580]	reubenitam	reubenitae	1	3	edit-distance
 Reümah	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 22:24 [p.29/phys 53]	reumah	ramah	2	16	edit-distance
 Rhodophorum	1	rare_capitalized	P4-rare-name	1	3-Maccabees	3-Maccabees 7:17 [p.204/phys 1400]	rhodophorum				
 Riblâ	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 25:21 [p.547/phys 571]	ribla	riblam	1	6	edit-distance
@@ -1495,7 +1437,6 @@ Rimmonem	1	rare_capitalized	P4-rare-name	1	Zechariah	Zechariah 14:10 [p.294/phys
 Rimmono	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 6:62 [p.558/phys 582]	rimmono	rimmon	1	8	edit-distance
 Rimon-Perez	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 33:19 [p.238/phys 262]	rimon-perez	simon	1	118.5	edit-distance
 Rinnah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 4:20 [p.553/phys 577]	rinnah	pinnah	1	2	edit-distance
-Rizpæ	1	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 21:8 [p.452/phys 476]	rizpae	mizpae	1	6	edit-distance
 Roboamus	1	rare_capitalized	P3-rare-name-near-match	1	Matthew	Matthew 1:7 [p.(1.)/phys 1405]	roboamus	roboamum	1	2	edit-distance
 Romamthi-Eser	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 25:4 [p.583/phys 607]	romamthi-eser				
 Romamthi-Eseri	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 25:31 [p.583/phys 607]	romamthi-eseri				
@@ -1503,7 +1444,7 @@ Rosch	1	rare_capitalized	P4-rare-name	1	Genesis	Genesis 46:21 [p.70/phys 94]	ros
 Rovhgah	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 7:34 [p.560/phys 584]	rouhgah				
 Rubenita	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 13:8 [p.313/phys 337]	rubenita	ruben ita	0	39.0	split-2-words
 Rutharn	1	rare_capitalized	P4-rare-name	1	Ruth	Ruth 4:13 [p.370/phys 394]	rutharn	rutham	2	1	edit-distance
-Réubenita	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 12:37 [p.568/phys 592]	reubenita	reubenitae	1	7	edit-distance
+Rëubenita	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 12:37 [p.568/phys 592]	reubenita	reubenitae	1	3	edit-distance
 Sabadus	1	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 24:26 [p.621/phys 645]	sabadus	hadadus	2	9	edit-distance
 Sabbat	1	rare_capitalized	P3-rare-name-near-match	1	Matthew	Matthew 28:1 [p.46/phys 1450]	sabbat	sabbati	1	42.5	edit-distance
 Sabbud	1	rare_capitalized	P4-rare-name	1	Ezra	Ezra 10:13 [p.651/phys 675]	sabbud	sabad	2	6	edit-distance
@@ -1582,8 +1523,6 @@ Schelam	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 40:26 [p.57
 Schelemjah	1	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 10:39 [p.655/phys 679]	schelemiah	schelemiae	1	7	edit-distance
 Schelemjahu	1	rare_capitalized	P4-rare-name	1	Ezra	Ezra 10:41 [p.655/phys 679]	schelemiahu	schelemiae	2	7	edit-distance
 Schelemjam	1	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 13:13 [p.675/phys 699]	schelemiam	schelemiae	1	7	edit-distance
-Schelemone	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 1:37 [p.460/phys 484]	schelemone	schelomone	1	6	edit-distance
-Schelemonis	1	rare_capitalized	P3-rare-name-near-match	1	Psalms	Psalms 72:1 [p.771/phys 795]	schelemonis	schelomonis	1	64	edit-distance
 Scheleph	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 1:20 [p.549/phys 573]	scheleph	schelach	2	3	edit-distance
 Schelesch	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 7:35 [p.560/phys 584]	schelesch	schelach	2	3	edit-distance
 Schelomii	1	rare_capitalized	P4-rare-name	1	Numbers	Numbers 34:27 [p.240/phys 264]	schelomii	schelomoh	2	135	edit-distance
@@ -1731,7 +1670,6 @@ Sibmam	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 32:38 [p.237
 Sibrajim	1	rare_capitalized	P4-rare-name	1	Ezekiel	Ezekiel 47:16 [p.216/phys 1112]	sibraiim	mizraiim	2	5	edit-distance
 Siccuth	1	rare_capitalized	P4-rare-name	1	Amos	Amos 5:26 [p.258/phys 1154]	siccuth	sicut	2	3104.5	edit-distance
 Sichrii	1	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 23:1 [p.618/phys 642]	sichrii	sichri	1	11	edit-distance
-Sifah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 23:11 [p.580/phys 604]	sifah	simah	1	1	edit-distance
 Simmah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 6:5 [p.556/phys 580]	simmah	simmæ	1	1	edit-distance
 Simona	1	rare_capitalized	P3-rare-name-near-match	1	Luke	Luke 6:15 [p.89/phys 1493]	simona	simon	1	118.5	edit-distance
 Simrius	1	rare_capitalized	P4-rare-name	1	1-Kings	1-Kings 16:18 [p.491/phys 515]	simrius	impius	2	77.5	edit-distance
@@ -1782,8 +1720,7 @@ Thalmaji	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 3:2 [p.552/
 Thalmajus	1	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 13:22 [p.205/phys 229]	thalmaius	thalmaium	1	3	edit-distance
 Thappuachæ	1	rare_capitalized	P4-rare-name	1	Joshua	Joshua 12:17 [p.312/phys 336]	thappuachae	thappuach	2	5	edit-distance
 Tharra	1	rare_capitalized	P4-rare-name	1	Additions-to-Esther	Additions-to-Esther 12:1 [p.35/phys 1231]	tharra	terra	2	2058.0	edit-distance
-Tharschischî	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 22:49 [p.504/phys 528]	tharschischi	tharschisch	1	27	edit-distance
-Tharschitscho	1	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 10:9 [p.82/phys 976]	tharschitscho	tharschisch	2	27	edit-distance
+Tharschischo	1	rare_capitalized	P3-rare-name-near-match	1	Jeremiah	Jeremiah 10:9 [p.82/phys 976]	tharschischo	tharschisch	1	27	edit-distance
 Tharthakum	1	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 17:31 [p.533/phys 557]	tharthakum				
 Tharthanem	1	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 20:17 [p.535/phys 559]	tharthanem	tharthan	2	2.0	edit-distance
 Thebach	1	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 22:24 [p.29/phys 53]	thebach	thebath	1	0.5	edit-distance
@@ -1808,7 +1745,6 @@ Thiphsacham	1	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 15:16 [p.529/phys 
 Thirathæi	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:55 [p.551/phys 575]	thirathaei				
 Thirchanam	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:48 [p.551/phys 575]	thirchanam				
 Thirjah	1	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 4:16 [p.553/phys 577]	thiriah	thirzah	1	13	edit-distance
-Thirshatha	1	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 2:63 [p.644/phys 668]	thirshatha	thirschatha	1	4	edit-distance
 Thirzæ	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 12:24 [p.312/phys 336]	thirzae	thirzah	1	13	edit-distance
 Thisbita	1	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 17:1 [p.492/phys 516]	thisbita	thisbitæ	1	1	edit-distance
 Thischbita	1	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 1:8 [p.505/phys 529]	thischbita	thischbitam	1	3	edit-distance
@@ -1834,9 +1770,7 @@ Topasius	1	rare_capitalized	P3-rare-name-near-match	1	Ezekiel	Ezekiel 30:13 [p.1
 Tripolin	1	rare_capitalized	P3-rare-name-near-match	1	2-Maccabees	2-Maccabees 14:1 [p.187/phys 1383]	tripolin	tripolis	1	0.5	edit-distance
 Trogyllio	1	rare_capitalized	P4-rare-name	1	Acts	Acts 20:15 [p.194/phys 1598]	trogyllio				
 Tubieni	1	rare_capitalized	P4-rare-name	1	2-Maccabees	2-Maccabees 12:17 [p.184/phys 1380]	tubieni	rubeni	2	1	edit-distance
-Ufsijah	1	rare_capitalized	P1-likely-error	1	Isaiah	Isaiah 6:1 [p.6/phys 900]	ufsiiah	ussiiah	1	12	f->s
 Uid	1	rare_capitalized	P3-rare-name-near-match	1	Romans	Romans 6:1 [p.214/phys 1618]	uid	via	1	509.5	edit-distance
-Um	1	rare_capitalized	P4-rare-name	1	1-Samuel	1-Samuel 10:1 [p.385/phys 407]	um				
 Ummam	1	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 19:30 [p.322/phys 346]	ummam	summam	1	20.5	edit-distance
 Unnium	1	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 15:18 [p.570/phys 594]	unnium	omnium	2	321.5	edit-distance
 Uphasi	1	rare_capitalized	P4-rare-name	1	Daniel	Daniel 10:5 [p.235/phys 1131]	uphasi	phase	2	20.5	edit-distance
@@ -2093,7 +2027,6 @@ circnmcidamini	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Acts	Act
 clanxero	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Judges	Judges 7:18 [p.342/phys 366]	clanxero				
 collurio	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Revelation	Revelation 3:18 [p.341/phys 1743]	collurio				
 confererent	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Maccabees	2-Maccabees 12:34 [p.185/phys 1381]	confererent				
-consofforum	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Nahum	Nahum 3:3 [p.273/phys 1169]	consofforum				
 corrigians	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Jeremiah	Jeremiah 2:23 [p.71/phys 965]	corrigians				
 corruscans	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Wisdom-of-Solomon	Wisdom-of-Solomon 16:22 [p.54/phys 1250]	corruscans				
 cranium	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Judges	Judges 9:53 [p.347/phys 371]	cranium				
@@ -2123,8 +2056,6 @@ ignotarunt	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Luke	Luke 9:
 immarcessibilem	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	1-Peter	1-Peter 5:4 [p.325/phys 1727]	immarcessibilem				
 immarcessibilis	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Wisdom-of-Solomon	Wisdom-of-Solomon 6:12 [p.43/phys 1239]	immarcessibilis				
 improlem	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Sirach	Sirach 16:3 [p.70/phys 1266]	improlem				
-indefinens	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Romans	Romans 9:2 [p.218/phys 1622]	indefinens				
-indefinente	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	3-Maccabees	3-Maccabees 5:7 [p.199/phys 1395]	indefinente				
 insubordinati	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Titus	Titus 1:10 [p.(296.)/phys 1700]	insubordinati				
 intronavigasse	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Maccabees	2-Maccabees 14:1 [p.187/phys 1383]	intronauigasse				
 introsiliit	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Acts	Acts 16:29 [p.188/phys 1592]	introsiliit				
@@ -2154,7 +2085,6 @@ pertigerintque	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Psalms	P
 pharmacopœorum	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Nehemiah	Nehemiah 3:31 [p.659/phys 683]	pharmacopoeorum				
 pipivi	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Isaiah	Isaiah 40:14 [p.39/phys 933]	pipiui				
 poteit	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Isaiah	Isaiah 59:14 [p.61/phys 955]	poteit				
-promtitudinis	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Genesis	Genesis 47:6 [p.71/phys 95]	promtitudinis				
 promtitudinum	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Psalms	Psalms 110:3 [p.800/phys 824]	promtitudinum				
 proæresin	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Maccabees	2-Maccabees 9:27 [p.180/phys 1376]	proaeresin				
 qu	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Timothy	2-Timothy 4:1 [p.295/phys 1699]	qu				
@@ -2176,14 +2106,11 @@ stultescunt	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Jeremiah	Je
 subsequuta	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Acts	Acts 16:17 [p.187/phys 1591]	subsequuta				
 suppellectilem	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	1-Maccabees	1-Maccabees 9:35 [p.145/phys 1339]	suppellectilem				
 teguntnr	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Isaiah	Isaiah 59:6 [p.60/phys 954]	teguntnr				
-tens	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Isaiah	Isaiah 30:25 [p.28/phys 922]	tens				
 tha	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	1-Chronicles	1-Chronicles 1:9 [p.548/phys 572]	tha				
-titas	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	John	John 20:38 [p.157/phys 1561]	titas				
 transpositione	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Maccabees	2-Maccabees 11:24 [p.183/phys 1379]	transpositione				
 transpositionem	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Hebrews	Hebrews 12:27 [p.312/phys 1716]	transpositionem				
 ullibi	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	1-Samuel	1-Samuel 10:14 [p.384/phys 408]	ullibi				
 upharsin	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Daniel	Daniel 5:25 [p.228/phys 1124]	upharsin				
-utimmanerent	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Acts	Acts 14:22 [p.184/phys 1588]	utimmanerent				
 variegationis	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Sirach	Sirach 45:10 [p.99/phys 1295]	uariegationis				
 verbũ	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	John	John 10:37 [p.140/phys 1544]	uerbu				
 verbū	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Daniel	Daniel 10:11 [p.236/phys 1132]	uerbu				
@@ -2191,8 +2118,6 @@ volendo	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Ezekiel	Ezekiel
 zelotem	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Maccabees	2-Maccabees 4:2 [p.168/phys 1364]	zelotem				
 ænigmatiza	1	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Ezekiel	Ezekiel 17:2 [p.169/phys 1065]	aenigmatiza				
 cũ	2	unknown	P1-likely-error	2	1-Maccabees,Judith	Judith 15:13 [p.32/phys 1228]; 1-Maccabees 12:47 [p.154/phys 1350]	cu	cum	1	6487.0	tilde-abbrev
-indefinenter	2	unknown	P1-likely-error	2	1-Thessalonians,2-Maccabees	2-Maccabees 15:7 [p.190/phys 1386]; 1-Thessalonians 1:2 [p.280/phys 1684]	indefinenter	indesinenter	1	9.5	f->s
-runt	2	unknown	P1-likely-error	2	2-Maccabees,Wisdom-of-Solomon	Wisdom-of-Solomon 14:30 [p.52/phys 1248]; 2-Maccabees 1:36 [p.164/phys 1360]	runt	sunt	1	5028.5	edit-distance
 Abel-Mecholah	2	rare_capitalized	P4-rare-name	1	1-Kings	1-Kings 4:12 [p.466/phys 490]; 1-Kings 19:16 [p.497/phys 521]	abel-mecholah	machlah	2	4	edit-distance
 Abi-Gibeon	2	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 10:29 [p.561/phys 585]; 1-Chronicles 9:35 [p.565/phys 587]	abi-gibeon	gideon	1	29	edit-distance
 Abichajil	2	rare_capitalized	P4-rare-name	2	1-Chronicles,Numbers	Numbers 3:35 [p.187/phys 211]; 1-Chronicles 2:29 [p.551/phys 575]	abichaiil	abigajil	2	10	edit-distance
@@ -2204,7 +2129,6 @@ Abschalom	2	rare_capitalized	P3-rare-name-near-match	1	2-Samuel	2-Samuel 3:3 [p.
 Achanem	2	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 7:19 [p.303/phys 327]; Joshua 7:24 [p.303/phys 327]	achanem	aschanem	1	1	edit-distance
 Achaschtheranim	2	rare_capitalized	P4-rare-name	1	Esther	Esther 10:10 [p.685/phys 709]; Esther 10:14 [p.685/phys 709]	achaschtheranim				
 Achaschverosch	2	rare_capitalized	P3-rare-name-near-match	1	Esther	Esther 10:1 [p.684/phys 708]; Esther 10:7 [p.684/phys 708]	achaschuerosch	achaschueroschi	1	13	edit-distance
-Achazus	2	rare_capitalized	P3-rare-name-near-match	2	Isaiah,Matthew	Isaiah 15:1 [p.16/phys 910]; Matthew 1:9 [p.(1.)/phys 1405]	achazus	achabus	1	30	edit-distance
 Achikamo	2	rare_capitalized	P3-rare-name-near-match	2	2-Chronicles,2-Kings	2-Kings 22:12 [p.542/phys 566]; 2-Chronicles 34:20 [p.637/phys 661]	achikamo	achikami	1	17	edit-distance
 Achimaazi	2	rare_capitalized	P3-rare-name-near-match	2	1-Samuel,2-Samuel	1-Samuel 14:50 [p.391/phys 415]; 2-Samuel 20:27 [p.447/phys 471]	achimaazi	achimaaz	1	9	edit-distance
 Adielis	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 9:12 [p.562/phys 586]; 1-Chronicles 27:25 [p.586/phys 610]	adielis	arietis	2	8.5	edit-distance
@@ -2220,14 +2144,13 @@ Alusch	2	rare_capitalized	P4-rare-name	1	Numbers	Numbers 33:13 [p.237/phys 261];
 Ammihud	2	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 7:26 [p.560/phys 584]; 1-Chronicles 9:4 [p.562/phys 586]	ammihud	ammiud	1	5.0	edit-distance
 Amminadabus	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Ruth	Ruth 4:20 [p.370/phys 394]; 1-Chronicles 2:10 [p.550/phys 574]	amminadabus	amminadabum	1	3	edit-distance
 Ammischaddaji	2	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 7:66 [p.196/phys 220]; Numbers 7:71 [p.196/phys 220]	ammischaddaii	ammi-schaddaii	1	3	edit-distance
-Anajah	2	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 10:4 [p.666/phys 690]; Nehemiah 10:23 [p.670/phys 694]	anaiah	adaiah	1	5	edit-distance
+Anajah	2	rare_capitalized	P3-rare-name-near-match	1	Nehemiah	Nehemiah 10:4 [p.666/phys 690]; Nehemiah 10:23 [p.670/phys 694]	anaiah	asaiah	1	5	edit-distance
 Appajim	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:30 [p.551/phys 575]; 1-Chronicles 2:31 [p.551/phys 575]	appaiim	appium	2	1	edit-distance
 Arbathita	2	rare_capitalized	P4-rare-name	2	1-Chronicles,2-Samuel	2-Samuel 23:31 [p.456/phys 480]; 1-Chronicles 11:32 [p.566/phys 590]	arbathita	arbathites	2	1.0	edit-distance
 Arjochus	2	rare_capitalized	P3-rare-name-near-match	1	Daniel	Daniel 2:15 [p.221/phys 1117]; Daniel 2:25 [p.221/phys 1117]	ariochus	arjochum	1	1	edit-distance
 Arpad	2	rare_capitalized	P3-rare-name-near-match	2	Isaiah,Jeremiah	Isaiah 10:9 [p.11/phys 905]; Jeremiah 49:23 [p.137/phys 1030]	arpad	arad	1	4.5	edit-distance
 Arphachschadum	2	rare_capitalized	P4-rare-name	1	Genesis	Genesis 11:10 [p.14/phys 38]; Genesis 11:11 [p.14/phys 38]	arphachschadum	arphachschad	2	6	edit-distance
 Arphaxadum	2	rare_capitalized	P4-rare-name	1	Judith	Judith 1:13 [p.(15.)/phys 1211]; Judith 1:15 [p.16/phys 1212]	arphaxadum	arphaxad	2	7.0	edit-distance
-Arthachschastha	2	rare_capitalized	P3-rare-name-near-match	1	Ezra	Ezra 7:12 [p.650/phys 674]; Ezra 7:21 [p.650/phys 674]	arthachschastha	arthachschasthae	1	3	edit-distance
 Asarjahu	2	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 4:2 [p.465/phys 489]; 1-Kings 4:5 [p.466/phys 490]	asariahu	asariah	1	24	edit-distance
 Asasele	2	rare_capitalized	P3-rare-name-near-match	1	Leviticus	Leviticus 16:8 [p.162/phys 186]; Leviticus 16:10 [p.162/phys 186]	asasele	asaele	1	0.5	edit-distance
 Asaselem	2	rare_capitalized	P3-rare-name-near-match	1	Leviticus	Leviticus 16:10 [p.162/phys 186]; Leviticus 16:26 [p.163/phys 187]	asaselem	asahelem	1	3	edit-distance
@@ -2303,7 +2226,7 @@ Chalach	2	rare_capitalized	P4-rare-name	2	1-Chronicles,2-Kings	2-Kings 17:6 [p.5
 Chalcolibano	2	rare_capitalized	P4-rare-name	1	Revelation	Revelation 1:15 [p.(338.)/phys 1740]; Revelation 2:18 [p.340/phys 1742]	chalcolibano				
 Chammon	2	rare_capitalized	P4-rare-name	2	1-Chronicles,Joshua	Joshua 19:28 [p.321/phys 345]; 1-Chronicles 6:61 [p.558/phys 582]	chammon	chamor	2	4	edit-distance
 Chanameel	2	rare_capitalized	P3-rare-name-near-match	1	Jeremiah	Jeremiah 32:7 [p.112/phys 1006]; Jeremiah 32:8 [p.112/phys 1006]	chanameel	chananeel	1	4	edit-distance
-Chananijæ	2	rare_capitalized	P3-rare-name-near-match	2	Jeremiah,Nehemiah	Nehemiah 7:2 [p.663/phys 687]; Jeremiah 36:12 [p.119/phys 1013]	chananiiae	chananiae	1	5	edit-distance
+Chananijæ	2	rare_capitalized	P3-rare-name-near-match	2	Jeremiah,Nehemiah	Nehemiah 7:2 [p.663/phys 687]; Jeremiah 36:12 [p.119/phys 1013]	chananiiae	chananiae	1	6	edit-distance
 Channiel	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Numbers	Numbers 34:23 [p.240/phys 264]; 1-Chronicles 7:39 [p.560/phys 584]	channiel	hanniel	1	0.5	edit-distance
 Chanocho	2	rare_capitalized	P3-rare-name-near-match	2	Genesis,Numbers	Genesis 4:18 [p.6/phys 30]; Numbers 26:5 [p.225/phys 249]	chanocho	chanoch	1	7	edit-distance
 Chanunem	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,2-Samuel	2-Samuel 10:3 [p.431/phys 455]; 1-Chronicles 19:2 [p.575/phys 599]	chanunem	chanune	1	2	edit-distance
@@ -2351,6 +2274,7 @@ Elieserem	2	rare_capitalized	P4-rare-name	2	1-Chronicles,Ezra	1-Chronicles 26:25
 Elimelechi	2	rare_capitalized	P3-rare-name-near-match	1	Ruth	Ruth 2:1 [p.367/phys 391]; Ruth 2:3 [p.367/phys 391]	elimelechi	elimelech	1	5.0	edit-distance
 Elimelecho	2	rare_capitalized	P3-rare-name-near-match	1	Ruth	Ruth 4:3 [p.369/phys 393]; Ruth 4:9 [p.370/phys 394]	elimelecho	elimelech	1	5.0	edit-distance
 Eliphasum	2	rare_capitalized	P3-rare-name-near-match	2	Genesis,Job	Genesis 36:4 [p.52/phys 76]; Job 42:7 [p.716/phys 750]	eliphasum	eliphasus	1	3	edit-distance
+Elischua	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,2-Samuel	2-Samuel 5:15 [p.426/phys 450]; 1-Chronicles 14:5 [p.569/phys 593]	elischua	elischa	1	43	edit-distance
 Elizaphan	2	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 3:30 [p.187/phys 211]; Numbers 34:25 [p.240/phys 264]	elizaphan	elisaphan	1	3.0	edit-distance
 Elizaphanis	2	rare_capitalized	P4-rare-name	2	1-Chronicles,2-Chronicles	1-Chronicles 15:8 [p.570/phys 594]; 2-Chronicles 29:13 [p.628/phys 652]	elizaphanis				
 Ellasar	2	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 14:1 [p.17/phys 41]; Genesis 14:9 [p.17/phys 41]	ellasar	eleasar	1	34	edit-distance
@@ -2377,7 +2301,6 @@ Gath-Rimmonem	2	rare_capitalized	P4-rare-name	1	Joshua	Joshua 21:24 [p.324/phys 
 Gaëtham	2	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 36:11 [p.52/phys 76]; Genesis 36:16 [p.53/phys 77]	gaetham	gatham	1	0.5	edit-distance
 Gechasio	2	rare_capitalized	P3-rare-name-near-match	1	2-Kings	2-Kings 4:29 [p.510/phys 534]; 2-Kings 10:4 [p.516/phys 540]	gechasio	gechasi	1	3	edit-distance
 Gedaljah	2	rare_capitalized	P3-rare-name-near-match	2	2-Kings,Ezra	2-Kings 25:24 [p.547/phys 571]; Ezra 10:18 [p.655/phys 679]	gedaliah	gedaliam	1	20	edit-distance
-Gedaljæ	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Jeremiah	1-Chronicles 25:9 [p.583/phys 607]; Jeremiah 39:14 [p.124/phys 1018]	gedaliae	gedaliam	1	20	edit-distance
 Gederoth	2	rare_capitalized	P3-rare-name-near-match	2	2-Chronicles,Joshua	Joshua 15:41 [p.316/phys 340]; 2-Chronicles 30:18 [p.626/phys 650]	gederoth	gaderoth	1	0.5	edit-distance
 Gedoris	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:4 [p.553/phys 577]; 1-Chronicles 4:18 [p.553/phys 577]	gedoris	generis	2	45.5	edit-distance
 Gereschunnitæ	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 26:21 [p.584/phys 608]; 1-Chronicles 29:8 [p.589/phys 613]	gereschunnitae				
@@ -2433,22 +2356,19 @@ Jebusi	2	rare_capitalized	P3-rare-name-near-match	2	Genesis,Joshua	Genesis 10:16
 Jechdejahu	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 24:20 [p.582/phys 606]; 1-Chronicles 27:30 [p.586/phys 610]	iechdeiahu				
 Jecholjah	2	rare_capitalized	P4-rare-name	2	2-Chronicles,2-Kings	2-Kings 15:2 [p.528/phys 552]; 2-Chronicles 26:3 [p.623/phys 647]	iecholiah	iechelia	2	1.0	edit-distance
 Jediaëlis	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 7:10 [p.559/phys 583]; 1-Chronicles 7:11 [p.559/phys 583]	iediaelis	jediaël	2	4	edit-distance
-JEHO-VAM	2	rare_capitalized	P3-rare-name-near-match	2	Exodus,Ezra	Exodus 19:21 [p.104/phys 128]; Ezra 3:11 [p.645/phys 669]	ieho-uam	jehu	1	86.5	edit-distance
 Jehoachasum	2	rare_capitalized	P3-rare-name-near-match	2	2-Chronicles,2-Kings	2-Kings 23:30 [p.544/phys 568]; 2-Chronicles 36:1 [p.640/phys 664]	iehoachasum	iehoachasus	1	6	edit-distance
 Jehoaddan	2	rare_capitalized	P4-rare-name	2	2-Chronicles,2-Kings	2-Kings 14:2 [p.527/phys 551]; 2-Chronicles 25:1 [p.622/phys 646]	iehoaddan				
 Jehojachini	2	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 25:27 [p.548/phys 572]	iehoiachini	iehoiachinus	2	4	edit-distance
 Jehonathanem	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:33 [p.561/phys 585]; 1-Chronicles 9:39 [p.565/phys 587]	iehonathanem	ionathanem	2	29	edit-distance
 Jehonathanis	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:34 [p.561/phys 585]; 1-Chronicles 9:40 [p.565/phys 587]	iehonathanis	ionathanis	2	18	edit-distance
 Jehoschabeath	2	rare_capitalized	P4-rare-name	1	2-Chronicles	2-Chronicles 22:11 [p.618/phys 642]	iehoschabeath				
-Jehoschuah	2	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 3:5 [p.297/phys 321]; Joshua 3:10 [p.297/phys 321]	iehoschuah	iehoschuae	1	15	edit-distance
-Jehoshaphat	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 3:10 [p.552/phys 576]; 1-Chronicles 20:15 [p.575/phys 599]	iehoshaphat	iehoschaphati	2	11	edit-distance
-Jehoshaphati	2	rare_capitalized	P3-rare-name-near-match	2	2-Chronicles,2-Kings	2-Kings 9:2 [p.518/phys 542]; 2-Chronicles 22:9 [p.618/phys 642]	iehoshaphati	iehoschaphati	1	11	edit-distance
-Jehoshaphato	2	rare_capitalized	P3-rare-name-near-match	1	2-Chronicles	2-Chronicles 17:3 [p.610/phys 634]; 2-Chronicles 17:5 [p.610/phys 634]	iehoshaphato	iehoschaphato	1	6	edit-distance
-Jehoshcua	2	rare_capitalized	P3-rare-name-near-match	1	Haggai	Haggai 1:12 [p.281/phys 1177]; Haggai 2:4 [p.281/phys 1177]	iehoshcua	iehoshua	1	20	edit-distance
-Jehove	2	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 25:9 [p.24/phys 918]; Isaiah 40:15 [p.39/phys 933]	iehoue	iehouae	1	2508	edit-distance
+Jehoschuah	2	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 3:5 [p.297/phys 321]; Joshua 3:10 [p.297/phys 321]	iehoschuah	iehoschuae	1	17	edit-distance
+Jehoshaphat	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 3:10 [p.552/phys 576]; 1-Chronicles 20:15 [p.575/phys 599]	iehoshaphat	iehoschaphati	2	14	edit-distance
 Jehozadak	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Haggai	1-Chronicles 5:41 [p.556/phys 580]; Haggai 1:1 [p.280/phys 1176]	iehozadak	iehozadaki	1	5	edit-distance
+Jehud	2	rare_capitalized	P3-rare-name-near-match	2	Ezra,Joshua	Joshua 19:45 [p.322/phys 346]; Ezra 7:9 [p.649/phys 673]	iehud	jehu	1	86.5	edit-distance
 Jehudium	2	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 36:14 [p.119/phys 1013]; Jeremiah 36:21 [p.119/phys 1013]	iehudium	iehudam	2	91	edit-distance
 Jehudius	2	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 36:21 [p.119/phys 1013]; Jeremiah 36:23 [p.120/phys 1014]	iehudius				
+Jehudæa	2	rare_capitalized	P3-rare-name-near-match	1	Daniel	Daniel 5:13 [p.228/phys 1124]	iehudaea	iehudae	1	524	edit-distance
 Jehudæi	2	rare_capitalized	P3-rare-name-near-match	2	Jeremiah,Zechariah	Jeremiah 52:28 [p.144/phys 1038]; Zechariah 10:23 [p.289/phys 1185]	iehudaei	iehudae	1	524	edit-distance
 Jekameam	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 23:19 [p.580/phys 604]; 1-Chronicles 24:23 [p.582/phys 606]	iekameam				
 Jekamjah	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 2:41 [p.551/phys 575]; 1-Chronicles 3:18 [p.552/phys 576]	iekamiah	iedaiah	2	7	edit-distance
@@ -2464,7 +2384,6 @@ Jibleam	2	rare_capitalized	P4-rare-name	2	2-Kings,Joshua	Joshua 17:11 [p.318/phy
 Jiphthach-El	2	rare_capitalized	P3-rare-name-near-match	1	Joshua	Joshua 19:14 [p.321/phys 345]; Joshua 19:27 [p.321/phys 345]	iiphthach-el	iiphthacho	1	3	edit-distance
 Jirijah	2	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 37:13 [p.121/phys 1015]; Jeremiah 37:14 [p.121/phys 1015]	iiriiah	uriiah	2	16	edit-distance
 Jischei	2	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 2:31 [p.551/phys 575]	iischei	jischai	1	8	edit-distance
-Jischmaëlitæ	2	rare_capitalized	P4-rare-name	2	Judges,Psalms	Judges 10:24 [p.344/phys 368]; Psalms 103:7 [p.780/phys 804]	iischmaelitae				
 Jisrachjah	2	rare_capitalized	P4-rare-name	2	1-Chronicles,Nehemiah	1-Chronicles 7:3 [p.558/phys 582]; Nehemiah 12:42 [p.674/phys 698]	iisrachiah				
 Jisreëlitæ	2	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 21:15 [p.501/phys 525]; 1-Kings 21:16 [p.501/phys 525]	iisreelitae	jisraëlitæ	1	7	edit-distance
 Jissacharem	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Joshua	Joshua 17:10 [p.318/phys 342]; 1-Chronicles 12:40 [p.568/phys 592]	iissacharem	jissachare	1	2	edit-distance
@@ -2522,7 +2441,7 @@ Kolajæ	2	rare_capitalized	P4-rare-name	2	Jeremiah,Nehemiah	Nehemiah 11:7 [p.671
 Korachitarum	2	rare_capitalized	P4-rare-name	2	2-Chronicles,Exodus	Exodus 6:24 [p.84/phys 108]; 2-Chronicles 20:19 [p.615/phys 639]	korachitarum				
 Korachitæ	2	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 9:19 [p.562/phys 586]; 1-Chronicles 9:31 [p.565/phys 587]	korachitae	korchitae	1	3	edit-distance
 Kosbi	2	rare_capitalized	P4-rare-name	1	Numbers	Numbers 25:15 [p.225/phys 249]; Numbers 25:18 [p.225/phys 249]	kosbi	moabi	2	107	edit-distance
-Kuschii	2	rare_capitalized	P3-rare-name-near-match	2	Jeremiah,Zephaniah	Jeremiah 36:14 [p.119/phys 1013]; Zephaniah 1:1 [p.277/phys 1173]	kuschii	kuschi	1	3	edit-distance
+Kuschii	2	rare_capitalized	P3-rare-name-near-match	2	Jeremiah,Zephaniah	Jeremiah 36:14 [p.119/phys 1013]; Zephaniah 1:1 [p.277/phys 1173]	kuschii	kuschi	1	4	edit-distance
 Kuschæo	2	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 40:10 [p.122/phys 1016]; Jeremiah 39:16 [p.124/phys 1018]	kuschaeo				
 Kuschæus	2	rare_capitalized	P4-rare-name	1	Jeremiah	Jeremiah 40:7 [p.122/phys 1016]; Jeremiah 40:12 [p.122/phys 1016]	kuschaeus	kuschius	2	4	edit-distance
 Laadanis	2	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 23:8 [p.580/phys 604]; 1-Chronicles 26:21 [p.584/phys 608]	laadanis	laadani	1	3	edit-distance
@@ -2638,7 +2557,7 @@ Raamæ	2	rare_capitalized	P3-rare-name-near-match	2	Ezekiel,Genesis	Genesis 10:7
 Rabschaken	2	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 36:2 [p.35/phys 929]; Isaiah 36:11 [p.35/phys 929]	rabschaken	rabschakeh	1	4	edit-distance
 Rabschakes	2	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 36:22 [p.36/phys 930]; Isaiah 37:4 [p.36/phys 930]	rabschakes	rabschakeh	1	4	edit-distance
 Ragos	2	rare_capitalized	P3-rare-name-near-match	1	Tobit	Tobit 5:5 [p.7/phys 1203]; Tobit 9:2 [p.10/phys 1206]	ragos	rages	1	4.0	edit-distance
-Reajah	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:2 [p.553/phys 577]; 1-Chronicles 5:5 [p.554/phys 578]	reaiah	reata	2	1	edit-distance
+Reajah	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 4:2 [p.553/phys 577]; 1-Chronicles 5:5 [p.554/phys 578]	reaiah	benaiah	2	18	edit-distance
 Reajæ	2	rare_capitalized	P3-rare-name-near-match	2	Ezra,Nehemiah	Ezra 2:47 [p.643/phys 667]; Nehemiah 7:50 [p.665/phys 689]	reaiae	regiae	1	5.5	edit-distance
 Rechobam	2	rare_capitalized	P4-rare-name	2	Judges,Numbers	Numbers 13:21 [p.205/phys 229]; Judges 1:31 [p.332/phys 356]	rechobam	rechabeam	2	3	edit-distance
 Rekemumque	2	rare_capitalized	P4-rare-name	2	Joshua,Numbers	Numbers 31:8 [p.233/phys 257]; Joshua 13:21 [p.313/phys 337]	rekemumque				
@@ -2647,9 +2566,8 @@ Rezinem	2	rare_capitalized	P4-rare-name	1	2-Kings	2-Kings 15:37 [p.550/phys 554]
 Rezini	2	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 7:4 [p.7/phys 901]; Isaiah 9:10 [p.10/phys 904]	rezini	rezin	1	4	edit-distance
 Rezino	2	rare_capitalized	P3-rare-name-near-match	1	Isaiah	Isaiah 7:8 [p.7/phys 901]; Isaiah 10:6 [p.8/phys 902]	rezino	rezin	1	4	edit-distance
 Reüben	2	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 35:22 [p.52/phys 76]; Genesis 35:23 [p.52/phys 76]	reuben	ruben	1	39.0	edit-distance
-Reübenitæ	2	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 5:6 [p.555/phys 579]; 1-Chronicles 11:42 [p.566/phys 590]	reubenitae	rubenitæ	1	2	edit-distance
 Rithmah	2	rare_capitalized	P4-rare-name	1	Numbers	Numbers 33:18 [p.238/phys 262]; Numbers 33:19 [p.238/phys 262]	rithmah	rethma	2	1.0	edit-distance
-Rëubenitam	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Joshua	Joshua 22:1 [p.325/phys 349]; 1-Chronicles 26:32 [p.585/phys 609]	reubenitam	reubenitae	1	7	edit-distance
+Rëubenitam	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Joshua	Joshua 22:1 [p.325/phys 349]; 1-Chronicles 26:32 [p.585/phys 609]	reubenitam	reubenitae	1	3	edit-distance
 Saavan	2	rare_capitalized	P4-rare-name	2	1-Chronicles,Genesis	Genesis 36:27 [p.53/phys 77]; 1-Chronicles 1:42 [p.549/phys 573]	saauan	salvam	2	11.0	edit-distance
 Sabbaj	2	rare_capitalized	P3-rare-name-near-match	2	Ezra,Nehemiah	Ezra 10:28 [p.655/phys 679]; Nehemiah 3:20 [p.659/phys 683]	sabbai	sabbati	1	42.5	edit-distance
 Sabthecha	2	rare_capitalized	P4-rare-name	2	1-Chronicles,Genesis	Genesis 10:7 [p.13/phys 37]; 1-Chronicles 1:9 [p.548/phys 572]	sabthecha	sabathacha	2	0.5	edit-distance
@@ -2714,14 +2632,13 @@ Serugus	2	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 11:22 [p.14
 Silpa	2	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 30:10 [p.42/phys 66]; Genesis 30:12 [p.42/phys 66]	silpa	silva	1	15.5	edit-distance
 Silpam	2	rare_capitalized	P3-rare-name-near-match	1	Genesis	Genesis 29:24 [p.41/phys 65]; Genesis 30:9 [p.42/phys 66]	silpam	silvam	1	12.0	edit-distance
 Simranem	2	rare_capitalized	P4-rare-name	2	1-Chronicles,Genesis	Genesis 25:2 [p.33/phys 57]; 1-Chronicles 1:32 [p.549/phys 573]	simranem	simonem	2	41.5	edit-distance
-Siv	2	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 6:1 [p.468/phys 492]; 1-Kings 6:37 [p.470/phys 494]	siu	si	1	2780.0	edit-distance
+Siv	2	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 6:1 [p.468/phys 492]; 1-Kings 6:37 [p.470/phys 494]	siu	si	1	2781.0	edit-distance
 Sosannam	2	rare_capitalized	P3-rare-name-near-match	1	Susanna	Susanna §28 [p.118/phys 1314]; Susanna §29 [p.118/phys 1314]	sosannam	sosanna	1	8	edit-distance
-Tarschifschi	2	rare_capitalized	P4-rare-name	1	Isaiah	Isaiah 23:1 [p.22/phys 916]; Isaiah 23:10 [p.22/phys 916]	tarschifschi				
+Tarschifschi	2	rare_capitalized	P4-rare-name	1	Isaiah	Isaiah 23:1 [p.22/phys 916]; Isaiah 23:10 [p.22/phys 916]	tarschifschi	tharschischi	2	3	edit-distance
 Thaavah	2	rare_capitalized	P4-rare-name	2	Deuteronomy,Numbers	Numbers 33:16 [p.237/phys 261]; Deuteronomy 9:22 [p.258/phys 282]	thaauah	thaanach	2	5	edit-distance
 Thachpenesæ	2	rare_capitalized	P4-rare-name	1	1-Kings	1-Kings 11:19 [p.481/phys 505]; 1-Kings 11:20 [p.481/phys 505]	thachpenesae				
 Thanchumeth	2	rare_capitalized	P3-rare-name-near-match	2	2-Kings,Jeremiah	2-Kings 25:23 [p.547/phys 571]; Jeremiah 40:8 [p.125/phys 1019]	thanchumeth	thanehumeth	1	1.0	edit-distance
 Tharach	2	rare_capitalized	P3-rare-name-near-match	1	Numbers	Numbers 33:27 [p.238/phys 262]; Numbers 33:28 [p.238/phys 262]	tharach	thanach	1	1.5	edit-distance
-Tharschïschi	2	rare_capitalized	P3-rare-name-near-match	2	Isaiah,Psalms	Psalms 50:8 [p.756/phys 780]; Isaiah 23:14 [p.23/phys 917]	tharschischi	tharschisch	1	27	edit-distance
 Thebezum	2	rare_capitalized	P4-rare-name	1	Judges	Judges 9:50 [p.347/phys 371]	thebezum	thebez	2	1	edit-distance
 Thekel	2	rare_capitalized	P3-rare-name-near-match	1	Daniel	Daniel 5:25 [p.228/phys 1124]; Daniel 5:27 [p.228/phys 1124]	thekel	thecel	1	1.0	edit-distance
 Thekoa	2	rare_capitalized	P3-rare-name-near-match	2	Amos,Jeremiah	Jeremiah 6:1 [p.76/phys 970]; Amos 1:1 [p.253/phys 1149]	thekoa	thekoae	1	3	edit-distance
@@ -2743,7 +2660,6 @@ Thirhaka	2	rare_capitalized	P4-rare-name	2	2-Kings,Isaiah	2-Kings 19:9 [p.537/ph
 Thirza	2	rare_capitalized	P3-rare-name-near-match	2	1-Kings,Song-of-Songs	1-Kings 15:21 [p.489/phys 513]; Song-of-Songs 6:4 [p.866/phys 890]	thirza	thirzah	1	13	edit-distance
 Thirzam	2	rare_capitalized	P3-rare-name-near-match	1	1-Kings	1-Kings 14:17 [p.487/phys 511]; 1-Kings 16:17 [p.491/phys 515]	thirzam	thirzah	1	13	edit-distance
 Troada	2	rare_capitalized	P3-rare-name-near-match	2	2-Corinthians,Acts	Acts 16:8 [p.187/phys 1591]; 2-Corinthians 2:12 [p.247/phys 1651]	troada	troade	1	4.5	edit-distance
-Uffiel	2	rare_capitalized	P1-likely-error	2	1-Chronicles,2-Chronicles	1-Chronicles 25:4 [p.583/phys 607]; 2-Chronicles 29:14 [p.628/phys 652]	uffiel	ussiel	1	9	f->s
 Unni	2	rare_capitalized	P3-rare-name-near-match	2	1-Chronicles,Nehemiah	1-Chronicles 15:20 [p.570/phys 594]; Nehemiah 12:9 [p.672/phys 696]	unni	anni	1	237.5	edit-distance
 Ussam	2	rare_capitalized	P3-rare-name-near-match	1	1-Chronicles	1-Chronicles 10:7 [p.560/phys 584]; 1-Chronicles 13:10 [p.568/phys 592]	ussam	ussae	1	5	edit-distance
 Zacchæus	2	rare_capitalized	P3-rare-name-near-match	1	Luke	Luke 19:2 [p.114/phys 1518]; Luke 19:8 [p.114/phys 1518]	zacchaeus	zachaeus	1	1.0	edit-distance
@@ -2763,9 +2679,9 @@ Zion	2	rare_capitalized	P3-rare-name-near-match	2	Matthew,Sirach	Sirach 50:24 [p
 Zipporam	2	rare_capitalized	P4-rare-name	1	Exodus	Exodus 2:21 [p.78/phys 102]; Exodus 20:2 [p.102/phys 126]	zipporam	zipporis	2	6	edit-distance
 Zophim	2	rare_capitalized	P3-rare-name-near-match	2	1-Samuel,Numbers	Numbers 23:14 [p.211/phys 246]; 1-Samuel 1:1 [p.371/phys 395]	zophim	mophim	1	0.5	edit-distance
 Zorobabelem	2	rare_capitalized	P4-rare-name	2	Matthew,Sirach	Sirach 49:11 [p.103/phys 1299]; Matthew 1:12 [p.2/phys 1406]	zorobabelem	zorobabel	2	14.0	edit-distance
-Zorpam	2	rare_capitalized	P4-rare-name	1	1-Kings	1-Kings 17:9 [p.492/phys 516]; 1-Kings 17:10 [p.492/phys 516]	zorpam	coràm	2	1721.0	edit-distance
+Zorpam	2	rare_capitalized	P4-rare-name	1	1-Kings	1-Kings 17:9 [p.492/phys 516]; 1-Kings 17:10 [p.492/phys 516]	zorpam	coràm	2	1722.0	edit-distance
 Zuph	2	rare_capitalized	P3-rare-name-near-match	1	1-Samuel	1-Samuel 1:1 [p.371/phys 395]; 1-Samuel 9:5 [p.381/phys 405]	zuph	suph	1	26.5	edit-distance
-Zur	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:30 [p.561/phys 585]; 1-Chronicles 9:36 [p.565/phys 587]	zur	ut	2	7775.5	edit-distance
+Zur	2	rare_capitalized	P4-rare-name	1	1-Chronicles	1-Chronicles 10:30 [p.561/phys 585]; 1-Chronicles 9:36 [p.565/phys 587]	zur	ut	2	7776.5	edit-distance
 Zurem	2	rare_capitalized	P4-rare-name	2	Joshua,Numbers	Numbers 31:8 [p.233/phys 257]; Joshua 13:21 [p.313/phys 337]	zurem	autem	2	6233.0	edit-distance
 Annot	2	abbrev_candidate	P5-abbrev?	1	Front-matter-and-Praefatio	Front-matter-and-Praefatio §33 [p./phys 23]	annot				
 ARGENT	2	abbrev_candidate	P5-abbrev?	1	Front-matter-and-Praefatio	Front-matter-and-Praefatio §1 [p./phys 6]; Front-matter-and-Praefatio §1 [p./phys 9]	argent				
@@ -2805,6 +2721,7 @@ Pharmacopœi	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	2	Exodus,Neh
 profundarunt	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Hosea	Hosea 5:2 [p.243/phys 1139]; Hosea 9:9 [p.246/phys 1142]	profundarunt				
 promtitudine	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	2	Acts,Ephesians	Acts 17:11 [p.189/phys 1593]; Ephesians 6:15 [p.270/phys 1674]	promtitudine				
 promtitudinem	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Corinthians	2-Corinthians 10:19 [p.253/phys 1657]; 2-Corinthians 9:2 [p.253/phys 1657]	promtitudinem				
+promtitudinis	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	2	Genesis,Sirach	Genesis 47:6 [p.71/phys 95]; Sirach 45:23 [p.100/phys 1296]	promtitudinis				
 promtitudo	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	2-Corinthians	2-Corinthians 10:11 [p.253/phys 1657]; 2-Corinthians 10:12 [p.253/phys 1657]	promtitudo				
 sexagecuplum	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Matthew	Matthew 13:8 [p.19/phys 1423]; Matthew 13:23 [p.19/phys 1423]	sexagecuplum				
 trigecuplum	2	confirmed_schmidt_spelling	P7-confirmed-own-spelling	1	Matthew	Matthew 13:8 [p.19/phys 1423]; Matthew 13:23 [p.19/phys 1423]	trigecuplum				

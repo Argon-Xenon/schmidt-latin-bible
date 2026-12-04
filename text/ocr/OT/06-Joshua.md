@@ -28,7 +28,7 @@ trés dies vos (eritis) transeuntes Jordanem hunc, ut veniatis hæreditaturi ter
 
 ## CAP. II.
 {summary omitted}
-Deinde misit Jehoschua, filius Nunis, ex Schittim duos viros exploratores clàm, dicendo; Ite, videte terram; inprimis Jerichuntem; qui iverunt, veneruntque (ibi in) domum mulieris [a] meretricis, cujus nomen Rachàb; cubueruntque ibi.
+Deinde misit Jehoschua, filius Nunis, ex Schittim duos viros exploratores clàm, dicendo; Ite, videte terram; inprimis Jerichuntem; qui iverunt, veneruntque (ibi in) domum mulieris [a] meretricis, cujus nomen Rachab; cubueruntque ibi.
 2. Sed dictum est Regi Jerichuntis, dicendo; Ecce viri venerunt huc sub noctem de filiis Jisraëlis, ad perscrutandum terram.
 3. Quare misit Rex Jerichuntis ad Rachabam, dicendo; Produc viros, qui venerunt ad te, qui (etiam) ingressi sunt in domum tuam: venerunt enim ad perscrutandum terram universam.
 4. Verùm postquàm accepit mulier ambos viros, absconditque singulos, dixit: Ita (est,) venerunt ad me viri, nec sciveram, unde illi (essent;)
@@ -287,7 +287,7 @@ VERùm factum est: ubi audivit Adoni-Zedek, Rex Hierosolymæ, quod cepisset Jeho
 15. Deinde reversus est Jehóschua, & universus JIsraël cum ipso, ad castra in Gilgalem.
 
 16. Verùm fugerunt quinque Reges illi, & absconderunt se in spelunca in Makkeda.
-17. Quod ubi nuntiatum est Jehóschuæ, dicendo; inventi sunt quinque Reges absconditi in spelunca in Makkeda:
+17. Quod ubi nuntiatum est Jehoschua, dicendo; inventi sunt quinque Reges absconditi in spelunca in Makkeda:
 18. Dixit Jehóschua; Volvite lapides magnos ad os speluncæ, & constituite juxta eam viros ad custodiendum eos.
 19. Vos intereà ne subsistite, (sed) persequimini post hostes vestros, ut decaudetis eos; nec date eos intrare in urbes eorum; dedit enim eos JEHOVAH, DEUS vester, in manum vestram.
 20. Posteà autem factum est: cum absolvisset Jehóschua & filii JIsraëlis percutere eos clade magna valdè, usque dum consumserunt eos; nisi quòd residui de illis facti (pauci) sunt, intraruntque in urbes munitionis:
@@ -800,7 +800,7 @@ Deus Zelotes Ille; non condonabit prævaricationem vestram, & peccata vestra;
 
 29. Cæterùm factum est post verba hæc; ut mortuus sit Jeholschua, filius Nunis, servus JEHOVÆ; filius centum & decem annorum.
 30. Quem sepeliverunt in termino hæreditatis ejus, in Thimnath-Serach, quæ in monte Ephrajim (est,) à septentrione montis Gaasch.
-31. [o] Servivit autem JIsraël JEHOVÆ omnibus diebus Jeholschuæ, & omnibus diebus Seniorum, qui prolongarunt dies post Jeholschuam, & qui noverunt omne opus JEHOVÆ, quod fecit JIsraëli.
+31. [o] Servivit autem JIsraël JEHOVÆ omnibus diebus Jehoschuæ, & omnibus diebus Seniorum, qui prolongarunt dies post Jeholschuam, & qui noverunt omne opus JEHOVÆ, quod fecit JIsraëli.
 32. Ossa etiam [p] Josephi, quæ ascendere fecerunt filii JIsraëlis ex Ægypto, sepeliverunt in Schechemo, in parte agri, quem emit [q] Jacobus à filiis Chamoris, Patris Schechemi, centum nummis; factaque fuerunt (ista) filiis Josephi in hæreditatem.
 33. Eleasar quoque, filius Aharonis, mortuus est: quem sepeliverunt in Gibea Pinchasi, filii ejus, quæ data fuit illi in monte Ephrajim.
 

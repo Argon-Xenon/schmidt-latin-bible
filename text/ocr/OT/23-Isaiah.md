@@ -145,7 +145,7 @@ Cantabo (ergò) age, dilecto meo, canticum amici mei [a] de vinea ejus. Vinea fu
 
 ## CAP. VI.
 {summary omitted}
-IN anno, quo mortuus est Rex Ufsijah, vidi ADONAI, sedentem super throno alto & elato: ut fimbriæ ejus implentes (essent) templum.
+IN anno, quo mortuus est Rex Ussijah, vidi ADONAI, sedentem super throno alto & elato: ut fimbriæ ejus implentes (essent) templum.
 2. Seraphim stantes (erant) desuper Illo; senæ alæ unicuique; duabus tegebat facies suas, & duabus tegebat pedes suos, & duabus volabat.
 3. Clamavit autem hic ad illum, dixitque; [a] Sanctus, Sanctus, Sanctus, JEHOVAH Zebaoth; plenitudo omnis terræ (est) gloria Ejus.
 4. Commoti verò sunt postes liminum à voce clamantis; & domus impleta est fumo.
@@ -244,7 +244,7 @@ sanguinibus; eritque in combustionem, (in) cibum ignis.
 17. Eò quòd ardeat sicut ignis malitia; senticetum & vepretum comedat; & incendat implexa silvæ, ut elevent se elatione fumi.
 18. (Ideò) in excandescentia JEHOVÆ Zebaoth obscurata est terra, factusque est populus sicut cibus ignis: vir fratri suo non parcent.
 19. Si etiam deciderit (panem raptum) ad dextram esuriet tamen: & si comedet ad sinistram, non saturabuntur: (unde etiam) vir carnem brachii sui comedent.
-20. Menasscheh (nimirum) Ephrajimum, & Ephrajimus Menasschen; unà (enim) illi (sunt) contra Jehudam. (Sed tamen) per omne hoc non revertetur ira Ejus, sed adhuc manus Ejus extensa (est.)
+20. Menascheh (nimirum) Ephrajimum, & Ephrajimus Menaschen; unà (enim) illi (sunt) contra Jehudam. (Sed tamen) per omne hoc non revertetur ira Ejus, sed adhuc manus Ejus extensa (est.)
 
 ## CAP. X.
 {summary omitted}
@@ -378,7 +378,7 @@ decrevit; quis ergò irritum reddet? Et manus Ejus extensa (est;) & quis reprime
 
 ## CAP. XV.
 {summary omitted}
-IN anno, quo mortuus est [a] Rex Achazus, facta est prophetia hæc:
+IN anno, quo mortuus est [a] Rex Achasus, facta est prophetia hæc:
 2. Ne læteris Philisthæa tota, quòd fracta sit [b] virga percutiens te: nam è radice serpentis exibit basiliscus; cujus fructus (erit) prester volans.
 3. Tum pascent primogeniti pauperum, & egeni confidenter cubabunt: occidam enim fame radicem tuam, & residuos tuos occidet.
 4. Ejula (ergò) porta, clama urbs: liquefacta est Philisthæa; tu (inquam) tota; quia à Septentrione fumus venit, nec (est) solitarius in conventibus ejus.
@@ -550,7 +550,7 @@ ONus [a] Tyri. Ejulate naves Tarschifschi; quia devastata est (Tyrus,) ut non si
 13. En, ô terra Chaldæorum! populus hic non est (amplius,) ô Aschur;
 fundavit (DEUS) eam in acervos: erigent (quidem) speculatorias turres suas, excitabunt palatia sua (Tyrij scilicet; tamen) ponet eam in ruinam.
 <!-- p. 23 | phys 917 | good -->
-14. (Quare) ejulate naves Tharschïschi; quia devastatum est munimentum vestrum.
+14. (Quare) ejulate naves Tharschischi; quia devastatum est munimentum vestrum.
 
 15. Fiet itaque in die illo: oblivioni tradetur Tyrus septuaginta annos, juxta dies Regis unius: à fine (autem) septuaginta annorum, erit Tyro juxta canticum meretricis:
 16. Accipe citharam, circumambula (in) urbe, ô meretrix oblivioni tradita: eleganter pulsa, multiplica cantum, ut in memoriam revoceris.
@@ -595,7 +595,7 @@ JEHOVAH DEUS meus (es) Tu: (ideò) exaltabo Te; confitebor Nomini Tuo: quia feci
 6. Faciet enim JEHOVAH Zebaoth omnibus populis in monte hoc [a] convivium pinguedinum, convivium fecum; pinguedinum medullatarum, fecum defecatarum.
 7. Et [b] absorbebit in monte hoc facies obvolutionis, obvolutionis super omnibus populis; & velamen obvelatum super omnes gentes.
 8. Absorbebit (inquam) mortem in æternum, & absterget ADONAI JEHOVIH [c] lachrymam desuper omnibus faciebus, & ignominiam populi Sui removebit desuper omni terra: nam JEHOVAH locutus est.
-9. Tum dicet (populus Jehove) in die illo: Ecce, DEUS noster Hic, quem expectavimus, ut liberet nos: Hic (est) JEHOVAH, quem expectavimus: exultemus (ergò) & lætemur in salute Ejus!
+9. Tum dicet (populus Jehovæ) in die illo: Ecce, DEUS noster Hic, quem expectavimus, ut liberet nos: Hic (est) JEHOVAH, quem expectavimus: exultemus (ergò) & lætemur in salute Ejus!
 10. Requiescet enim manus JEHOVÆ in monte hoc: ideò triturabitur Moabus sub Eum, sicut conculcatur palea in sterquilinio.
 11. Unde expandet manus suas in medio sui; sicut expandit natans ad natandum; humiliabit enim superbiam ejus cum obicibus manuum ejus.
 12. Et munimentum refugii murorum tuorum deprimet, dejiciet, prosternet in terram, usque in pulverem.
@@ -670,7 +670,7 @@ decoris reliquiis populi Sui.
 24. Num toto die arabit arator ad serendum? aperiet & occabit terram suam?
 25. Nonne quando complanavit facies ejus, dispergit nigellam, & cuminum disseminat: ita reponit (metens)
 <!-- p. 28 | phys 922 | good -->
-tens) triticum mensuratum, & hordeum designatum; & zea (est) determinata ejus.
+triticum mensuratum, & hordeum designatum; & zea (est) determinata ejus.
 26. Ita castigat eum ad judicium; DEUS ejus docet eum.
 27. Non enim per tribulam trituratur nigella, aut rota currus super cuminum circumagitur: sed baculo excutitur nigella, & cuminum scipione.
 28. Post (in) panem comminuitur: Non enim in perpetuum triturando triturabit ipsum, & (qui) quatiet rotam currus sui & equitum suorum, non comminuet ipsum.
@@ -936,7 +936,7 @@ Non spectabo hominem amplius cum habitatoribus mundi.
 12. Tempus meum profectum est, abiit à me, sicut tentorium pastoris: abscidi sicut textor vitam meam; à stamine abscindet me, à die usque ad noctem consummabis me.
 13. Disposui (tamen) me usque ad matutam, (sed) sicut leo, ita confringit omnia ossa mea, à die usque ad noctem consummabis me.
 14. Sicut (itaque) grus (&) hirundo, ita pipivi; gemui sicut columba: sublati sunt oculi mei in altum, (dixi;) ô JEHOVAH, opprimit (peccatum) me, sponde pro me.
-15. Quid (ergò) loquar? cùm dixerit mihi, idemque fecerit: Abibo (itaque in domum Jehove) omnibus annis meis pro amaritudine animæ meæ.
+15. Quid (ergò) loquar? cùm dixerit mihi, idemque fecerit: Abibo (itaque in domum Jehovæ) omnibus annis meis pro amaritudine animæ meæ.
 16. (Dicamque;) ADONAI, per illa (verba Tua) vivent; & unicuique de illis (est) vita spiritus mei; & sanum servabis me, & vivificaturus es me.
 17. Ecce pro pace solicitudo amara (erat) mihi, solicitudo (inquam) amara: sed Tu amplexus es animam meam præ fovea, (ubi) nihil; nam abjecisti post tergum Tuum omnia peccata mea.
 18. Non enim infernus confitebitur Tibi, (nec) mors laudabit Te; non sperabunt descendentes (in) foveam super veritate Tua:
@@ -1139,7 +1139,7 @@ DEUS Jisraëlis:
 11. Sic dixit JEHOVAH, Sanctus Jisraëlis, & Formator Ejus; signa petite à Me; super filiis Meis, & super opere manuum Mearum præcipite Mihi.
 12. (Atqui) Ego feci terram, & hominem super ea creavi; Ego (sum;) manus Meæ expanderunt cœlos, & omni exercitui eorum præcepi, (ut esset.
 13. Ego excitavi eum in justitia, & omnes vias ejus rectificabo: ille ædificabit urbem Meam, & captivitatem Meam dimittet, non pretio, neque munere; dixit JEHOVAH Zebaoth.
-14. (Imò) sic dixit JEHOVAH; labor Ægypti, & merces Kuschî (Æthiopiæ) & Sabæorum, virorum longitudinis, apud te præteribunt, & tibi erunt; post te ibunt; in vinculis præteribunt: ita ut erga te incurvent se, erga te orent (dicentes;) Tantummodo inter te (est) DEUS, & non (est ullus) prætereà; non (est alius) DEUS.
+14. (Imò) sic dixit JEHOVAH; labor Ægypti, & merces Kuschi (Æthiopiæ) & Sabæorum, virorum longitudinis, apud te præteribunt, & tibi erunt; post te ibunt; in vinculis præteribunt: ita ut erga te incurvent se, erga te orent (dicentes;) Tantummodo inter te (est) DEUS, & non (est ullus) prætereà; non (est alius) DEUS.
 15. Profectò Tu (es) DEUS occultus: DEUS Jisraëlis, Salvator.
 16. Erubescite (ergò,) & pudore afficiantur omnes: unà abeant in ignominiam, fabri dolorum (idolorum;)
 17. Jisraël (enim) salvatus est per JEHOVAM salute æternitatum: non erubescent, nec pudore afficientur usque in æternitates æternitatis.

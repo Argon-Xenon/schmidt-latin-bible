@@ -136,7 +136,7 @@ Dane; & audiri facientis iniquitatem è monte Ephrajimi :
 28. Propter hoc lugebit terra, & atrati erunt cœli desuper : proptereà (inquam,) quia locutus sum, (&) cogitavi ; neque pœnitebit Me, neque avertar ab illo.
 29. Præ voce equitis, & sagittariorum fugiens (est) tota urbs : intrarunt nubes, & in petras ascenderunt : tota urbs deserta (est,) neque habitans (est) in iis vir.
 30. Tu ergò vastata quid facies ? si indueris te dibapho ; si ornabis te ornatu auri; si rumpes stibio oculos tuos, frustrà pulchram reddes te : abhorrebunt à te amatores, animam tuam quærent.
-31. Vocem namque quasi ægrotantis audivi; angustiam, quasi primogenitum parturientis; vocem siliæ Zijonis, (quæ) suspirat, expandit manus suas; Væ jam mihi; quia delassata est anima mea occisoribus.
+31. Vocem namque quasi ægrotantis audivi; angustiam, quasi primogenitum parturientis; vocem filiæ Zijonis, (quæ) suspirat, expandit manus suas; Væ jam mihi; quia delassata est anima mea occisoribus.
 
 ## CAP. V.
 {summary omitted}
@@ -167,7 +167,7 @@ Discurrite per plateas Hierosolymæ, & videte, quæso, ac cognoscite, quæriteq;
 23. Sed populo huic est cor refractarium & rebelle, recesserunt, & perrexerunt:
 24. Neque dixerunt in corde suo;
 <!-- p. 76 | phys 970 | good -->
-timeamus, agite, JEHOVAM DEUM nostrum, dantem [g] pluviam, & imbrem tempestivum atque serotinum in tempore suo; septimanas, statata tempora messis servat nobis.
+timeamus, agite, JEHOVAM DEUM nostrum, dantem [g] pluviam, & imbrem tempestivum atque serotinum in tempore suo; septimanas, stata tempora messis servat nobis.
 25. Iniquitates vestræ declinare fecerunt hæc; & peccata vestra prohibuerunt bonum à vobis.
 26. Inveniuntur namque in populo Meo impii; speculantur, sicut tendunt aucupes; constituunt perdentem (laqueum, ut) homines capiant.
 27. Sicut cavea plena avibus, ita domus eorum plenæ (sunt) dolo: ideò magni fiunt & ditescunt.
@@ -319,7 +319,7 @@ Audite verbum, quod locutus est JEHOVAH super vobis, ô domus JIsraëlis.
 6. Ut [c] non sit par Tibi, JEHOVAH (es:) maximus Tu (es,) & maximum Nomen Tuum potentia.
 7. Quis non timuerit Te, Rex gentium? quia Tibi annuit: quin inter omnes sapientes gentium, & in omni regno earum non (est) sicut Tu.
 8. Simul autem infatuantur, & stultescunt: disciplina vanitatum lignum est.
-9. Argentum extensum à Tharschitscho adfertur, & aurum ex Uphaso; opus fabri & manuum conflatoris; hyacinthinum & purpura vestis eorum, opus sapientum tota (sunt.)
+9. Argentum extensum à Tharschischo adfertur, & aurum ex Uphaso; opus fabri & manuum conflatoris; hyacinthinum & purpura vestis eorum, opus sapientum tota (sunt.)
 10. Contrà JEHOVAH (est) DEUS (in) veritate; Ille DEUS vivus, & Rex seculi; ab ira Eius contremiscit terra, neque sustinere possunt gentes indignationem Ejus.
 11. Sic dicetis istis; Dii, qui cœlum & terram non fecerunt, pereant de terra, & de-sub cœlis his.
 12. [d] Factor terræ (Jehovah) per virtutem Suam, præparans orbem per sapientiam Suam: & per intelligentiam Suam extendit cœlos.
@@ -554,7 +554,7 @@ aut contra regnum, ad evellendum, & ad destruendum, & ad perdendum.
 13. Proptereà sic dixit JEHOVAH; quærite, agite, inter gentes: quis audivit, sicut hæc (sunt?) rem fœdam fecit valdè virgo JIsraëlis.
 14. Num deseret è petra agros meos nix Libani? num abripientur (inde) aquæ alienæ, frigidæ, defluentes?
 15. Quòd obliti sunt Mei populus Meus; vanitati suffiverunt. Impingere fecerunt eos (vanitates istæ) in viis eorum, (in) tramitibus seculi, ut abirent (in) semitas, viam non stratam:
-16. Ut ponerent terram eorum in vastitatem, exibilations seculi, (ita ut) omnis transiens præter eam obstupescat, moveatque caput suum.
+16. Ut ponerent terram eorum in vastitatem, exibilationes seculi, (ita ut) omnis transiens præter eam obstupescat, moveatque caput suum.
 17. (Nam) sicut ventus orientalis dispergam eos coram hoste: cervice, & non faciebus respiciam eos in die exitii eorum.
 18. Sed dixerunt; exite, excogitemus contra Jeremiam excogitationes: non enim peribit lex à Sacerdote, aut consilium à sapiente, aut verbum à Propheta: ite, & percutiemus eum lingua, neque attendamus ad ulla verba ejus.
 19. Attende JEHOVAH ad me, & audi vocem litigatorum meorum.
@@ -849,7 +849,7 @@ CÆterùm factum est in eodem anno, in principio regni Zedekijæ, Regis Jehudæ,
 {summary omitted}
 Porrò hæc (sunt) verba epistolæ, quam misit Jeremias Propheta ex Hierosolyma, ad residuum Seniorum migrationis, & ad Sacerdotes, & ad Prophetas, & ad universum populum, quem transportavit Nebucadnezar ex Hierosolyma Babelem:
 2. Postquam exivit Jechonja Rex, & Domina & Eunuchi, Principes Jehuda & Hierosolyma, & faber, & claustrarius ex Hierosolyma:
-3. Per manum Elasa, filii Schaphanis, & Gemarja, filii Chilkija, quos misit Zedekija, Rex Jehuda, ad Nebucadnezarem, Regem Babelis, Babelem, dicendo;
+3. Per manum Elasa, filii Schaphanis, & Gemarja, filii Chilkijæ, quos misit Zedekija, Rex Jehuda, ad Nebucadnezarem, Regem Babelis, Babelem, dicendo;
 4. Sic dixit JEHOVAH Zebaoth, DEUS Jisraëlis, universæ migrationi, quam migrare feci ex Hierosolyma Babelem;
 5. Ædificate domos, & inhabitate; & plantate hortos, ac comedite fructum eorum.
 6. Accipite uxores, ac generate filios ac filias: accipite etiam filiis vestris uxores, & filias vestras date viris, ut pariant filios & filias: quò multiplicemini ibi, nec diminuamini.
@@ -1411,7 +1411,7 @@ Contra Moabum. Sic [a] dixit JEHOVAH Zebaoth, DEUS Jisraëlis; Væ super Nebo; q
 12. Quare, ecce, dies (sunt) venturi, [dictum JEHOVÆ] quibus mittam illi extractores, qui extrahent eum; & vasa ejus evacuabunt, utresque ejus dispergent.
 13. Tum pudebit Moabum à Kemoscho: sicut pudefacti sunt [d] domus Jisraëlis à Bethele, refugio suo.
 14. Quomodo dicitis; fortes nos (sumus;) & viri roboris ad bellum?
-15. (Atqui) devastatus est Moabus, & urbes ejus, (in quas) ascendit; at electio juvenum ejus descenderuntad 
+15. (Atqui) devastatus est Moabus, & urbes ejus, (in quas) ascendit; at electio juvenum ejus descenderunt 
 <!-- p. 134 | phys 1028 | good -->
 ad mactationem; dictum Regis, JEHOVAH Zebaoth (est) nomen Ejus.
 16. Propinquum (est) exitium Moabi, ad veniendum: & malum ejus festinavit valdè.

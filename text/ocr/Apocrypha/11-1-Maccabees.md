@@ -337,7 +337,7 @@ post ipsos, & clanxerunt tubis, & clamaverunt in precibus.
 46. Ita venerunt usque ad Ephron, & hæc urbs magna (erat) ad introitum munita valde: non licebat declinare ab ea (ad) dextram, aut sinistram, sed per medium ejus transeundum erat.
 47. Sed excluserant ipsos, qui ex urbe, & obstruxerunt portas lapidibus.
 48. Misit quidem ad eos Judas verbis pacificis, dicens; transibimus per terram tuam, ut abeamus in terram nostram, & nemo malum faciet vobis, nisi quòd pedibus transibimus: Sed non voluerunt aperire ipsi.
-49. Idcò ordinavit Judas proclamare in castris, ut castra haberet quilibet, in quo est loco.
+49. Ideò ordinavit Judas proclamare in castris, ut castra haberet quilibet, in quo est loco.
 50. Posuerunt itaque castra viri exercitus, & oppugnarunt urbem tota die illa, & tota nocte, & tradita est urbs in manus ejus.
 51. Et perdidit omne masculinum ore gladii, & eradicavit illam, & sumsit spolia ejus, & transivit per urbem supra occisos.
 52. Et transiverunt Jordanem in campum magnum erga faciem Bæthsan.

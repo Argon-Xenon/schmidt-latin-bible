@@ -1,48 +1,48 @@
 {
  "files": 83,
- "tokens_analysed": 623693,
+ "tokens_analysed": 623687,
  "greek_hebrew_tokens_skipped": 158,
  "roman_numeral_tokens_skipped": 1503,
- "unique_forms_lowercase_raw": 50598,
- "unique_forms_folded": 49844,
+ "unique_forms_lowercase_raw": 50517,
+ "unique_forms_folded": 49770,
  "accepted_occurrences_by_source": {
-  "whitaker": 595601,
+  "whitaker": 595633,
   "collatinus": 1206,
   "clementine": 4635
  },
  "accepted_occurrences_by_rule": {
   "0:lig-alt": 3300,
-  "0:lig": 593427,
+  "0:lig": 593458,
   "3:collatinus": 1206,
-  "2:orth": 2396,
+  "2:orth": 2397,
   "1:q-abbrev": 1097,
   "1:enclitic": 16
  },
  "unknown_unique_forms_by_class": {
-  "unknown": 35,
-  "rare_capitalized": 2468,
+  "unknown": 9,
+  "rare_capitalized": 2417,
   "abbrev_candidate": 198,
-  "confirmed_schmidt_spelling": 145,
-  "probable_name": 1014
+  "confirmed_schmidt_spelling": 139,
+  "probable_name": 1019
  },
  "unknown_occurrences_by_class": {
-  "unknown": 38,
-  "rare_capitalized": 3042,
+  "unknown": 10,
+  "rare_capitalized": 2982,
   "abbrev_candidate": 2005,
-  "confirmed_schmidt_spelling": 286,
-  "probable_name": 16880
+  "confirmed_schmidt_spelling": 281,
+  "probable_name": 16935
  },
  "unknown_hapaxes_by_class": {
-  "unknown": 32,
-  "rare_capitalized": 1894,
+  "unknown": 8,
+  "rare_capitalized": 1852,
   "abbrev_candidate": 158,
-  "confirmed_schmidt_spelling": 107
+  "confirmed_schmidt_spelling": 100
  },
- "flagged_for_review_unique_forms": 2503,
- "flagged_for_review_occurrences": 3080,
- "flagged_hapaxes": 1926,
- "accepted_but_suspicious_forms": 37,
- "accepted_but_suspicious_occurrences": 42,
- "unknown_forms_exempt_only_if_tesseract_agreed": 120,
- "flagged_occurrence_rate": 0.494
+ "flagged_for_review_unique_forms": 2426,
+ "flagged_for_review_occurrences": 2992,
+ "flagged_hapaxes": 1860,
+ "accepted_but_suspicious_forms": 27,
+ "accepted_but_suspicious_occurrences": 32,
+ "unknown_forms_exempt_only_if_tesseract_agreed": 88,
+ "flagged_occurrence_rate": 0.48
 }

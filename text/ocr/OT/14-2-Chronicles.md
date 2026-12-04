@@ -108,7 +108,7 @@ QUum ergò absolutum fuit [a] omne opus, quod fecit Schelomoh, domui JEHOVÆ: in
 9. Protenderunt tamen se vectes, & apparuerunt capita vectium de Arca ultra facies adyti quidem: sed non apparuerunt foris. Ita fuit ibi usque ad diem hunc.
 10. Non (erat) [c] in Arca (quicquam,) nisi duæ tabulæ, quas dedit Moses in Chorebo; quas (tùm) inciderat JEHOVAH, cum filiis JIsraëlis, quum hi exirent ex Ægypto.
 11. Factum deinde est: cùm exirent Sacerdotes è Sancto: nam omnes Sacerdotes inventi sanctificati fuerunt, ut non attenderentur classes:
-12. Levitæ verò Cantores quoad omnes, quoad Asaphum, quoad Hemanem, quoad Jeduthunem, & quoad filios eorum, & quoad fratres eorum, amicti (erant) bffo, cum cymbalis & cum nabliis, & citharis, stantes (versùs) ortum respectu altaris, & cum iis Sacerdotes ad centum & viginti, canentes tubis.
+12. Levitæ verò Cantores quoad omnes, quoad Asaphum, quoad Hemanem, quoad Jeduthunem, & quoad filios eorum, & quoad fratres eorum, amicti (erant) bysso, cum cymbalis & cum nabliis, & citharis, stantes (versùs) ortum respectu altaris, & cum iis Sacerdotes ad centum & viginti, canentes tubis.
 13. Factum, inquam, est: cum unà (contingeret) tubâ canentibus, & cantoribus edere vocem unam, laudando, & confitendo JEHOVÆ, & cùm extollerent vocem tubarum & cymbalorum, & instrumentorum cantus, & cùm laudarent JEHOVAM, quòd bonus, quòd in æternum misericordia ejus: domus impleta est nube; domus (inquam) JEHOVÆ:
 14. Ita ut non potuerint Sacerdotes stare ad ministrandum propter nubem: implevit enim gloria JEHOVÆ domum DEI.
 
@@ -422,9 +422,9 @@ dixitque ad illum: Proptereà quòd nixus fuisti super Rege Syriæ, & non nixus 
 {summary omitted}
 Deinde regnavit [a] Jehoshaphatus, filius ejus, loco ejus; confirmavitque se contra Jisraëlem.
 2. Posuit enim exercitum in omnibus urbibus Jehudæ munitis; posuitque stationes in terrâ Jehudæ, & in urbibus Ephrajim, quas ceperat Asa, Pater ejus.
-3. Erat namque JEHOVAH cum Jehoshaphato: quia ambulavit in viis Davidis Patris sui, prioribus; neque quæsivit Baales:
+3. Erat namque JEHOVAH cum Jehoschaphato: quia ambulavit in viis Davidis Patris sui, prioribus; neque quæsivit Baales:
 4. Sed DEUM Patris sui quæsivit, & in præceptis Ejus ambulavit; non autem juxta opus Jisraëlis.
-5. Quare stabilivit JEHOVAH regnum in manu ejus; ut omnis Jehudah darent munus Jehoshaphato. Insuper fuerunt illi divitiæ, & gloria juxta multitudinem.
+5. Quare stabilivit JEHOVAH regnum in manu ejus; ut omnis Jehudah darent munus Jehoschaphato. Insuper fuerunt illi divitiæ, & gloria juxta multitudinem.
 6. Unde erectum est cor ejus in viis JEHOVÆ, ut ampliùs removerit excelsa, & lucos ex Jehudah.
 7. Porrò in anno tertio, ex quo regnavit, misit Principes suos, Ben-chajelem (scil.) & Obadjam, & Secharjam, & Nathaneelem, & Michajam, ad docendum in urbibus Jehudæ.
 8. Cum quibus (erant) Levitæ; Schemajah, & Nethanjah, & Sebadjah, & Asahel, & Schemiramoth, & Jehonathan, & Adonijah, & Tobijah, & Tob- Adonijah: Levitæ, (inquam,) & cum his Elischama, & Jehoram, Sacerdotes.
@@ -577,7 +577,7 @@ Constituerunt [a] ergò Regem habitatores Hierosolymæ Achasjam, filium ejus min
 6. Cumque rediret, ut sanaretur in Jisreele; nam percussores (fuerant,) qui percusserant eum in Ramah, cum pugnaret cum Chasaële, Rege Syriæ; Asarjah, filius Jehorami, Rex Jehudæ, descendit ad videndum Jehoramum, filium Achabi, in Jisreele, eò quòd ægrè haberet.
 7. Sed à DEO facta est proculcatio Achasjæ, ut veniret ad Joramum: nam cum venisset (eò,) exivit cum Jehoramo contra Jehu, filium Nimschii, quem unxerat JEHOVAH, ad excindendum domum Achabi.
 8. Factum itáque est: cum judicium exerceret Jehu cum domo Achabi; invenit Principes Jehudæ, & filios fratrum Achasjæ, ministrantes Achasjæ, occiditque illos;
-9. Quæsivit etiam Achasjam, ceperuntque eum, cum se ille occultasset in Samaria: cumque adduxissent eum ad Jehu, [c] occiderunt eum; sepeliverunt tamen eum, quia dixerunt; filius Jehoshaphati ille, qui quæsivit JEHOVAM in toto corde suo. Non autem (erat) domui Achasjæ, qui valeret viribus ad regnum.
+9. Quæsivit etiam Achasjam, ceperuntque eum, cum se ille occultasset in Samaria: cumque adduxissent eum ad Jehu, [c] occiderunt eum; sepeliverunt tamen eum, quia dixerunt; filius Jehoschaphati ille, qui quæsivit JEHOVAM in toto corde suo. Non autem (erat) domui Achasjæ, qui valeret viribus ad regnum.
 
 10. Unde cum [d] Athaljah, mater Achasjæ, videret, quòd mortuus esset filius suus; surrexit, & perdidit omne semen regni, (quod erat) domui Jehudæ.
 11. Sed sumsit Jehoschabeath, filia Regis, Joaschum, filium Achasjæ, & suffurata est eum è medio filiorum Regis occisorum, deditque eum, & nutricem ejus in conclavi lectorum: ita abscondit eum Jehoschabeath, filia Regis Jehorami, uxor Jehojadæ Sacerdotis: ipsa enim erat soror Achasjæ; coràm Athaljah, ut non occiderit eum.
@@ -767,7 +767,7 @@ Jechiskijah [a] regnavit, (cum esset) filius viginti & quinque annorum; & vigint
 12. Surrexerunt ergò Levitæ, (scil.) Machath, filius Amasaj, & Joël, filius Asarjæ, de filiis Kehathitæ: de filiis autem Merari, Kisch, filius Abdii, & Asarjah, filius Jehallelelis; ac de filiis Gerschunnitæ, Joachus, filius Simah, & Eden, filius Joachi:
 <!-- p. 628 | phys 652 | good -->
 13. Item de filiis Elizaphanis, Schimri & Jeiel; & de filiis Asaphi, Secharjah, & Matthanjah.
-14. At de filiis Hemanis, Jechiel, & Schimei: denique de filiis Jeduthunis, Schemajah & Uffiel.
+14. At de filiis Hemanis, Jechiel, & Schimei: denique de filiis Jeduthunis, Schemajah & Ussiel.
 15. Qui congregarunt fratres suos, sanctificaruntque se, ac venerunt juxta mandatum Regis, ex verbis JEHOVÆ, ad purgandum domum JEHOVÆ:
 16. Et intrarunt quidem Sacerdotes in interiora domus JEHOVÆ, ad mundandum, ac exportarunt omnem immunditiem, quam invenerunt in templo JEHOVÆ, in atrium domus JEHOVÆ; ubi acceperunt Levitæ ad exportandum in torrentem Kidronis foràs.
 17. Inceperunt autem in primo, (qui) mensi primo, sanctificare: ac in die octavo, (qui) mensi, intrarunt in vestibulum JEHOVÆ, sanctificaruntque domum JEHOVÆ ad dies octo: in die verò decimo sexto, (qui) mensi primo, absolverunt.
@@ -968,7 +968,7 @@ Filius [a] octo annorum (fuit) Joschijah, cùm Rex fieret: ac triginta & unum an
 7. Destruxitque altaria, & lucos, & sculptilia contudit comminuendo; & omnes statuas subdiales excîdit in totâ terra JIsraëlis: sicque reversus est Hierosolymam.
 8. Posteà in anno octavo decimo, ex quo Rex factus est, postquam mundavit terram & domum (DEI,) misit Schaphanem, filium Azaljæ, & Maasejam, Principem urbis, & Joachum, filium Joachasi, Commentatorem, ad restaurandum domum JEHOVÆ, DEI sui.
 9. Venerunt ergò ad Chilkijam, Sacerdotem magnum, dederuntque (illi) argentum allatum (in) domum DEI; quod collegerant Levitæ, custodes liminis, è manu Menascheh & Ephrajim, & àb omnibus reliquiis JIsraëlis, & ab universo Jehudah, & Binjamine; reversique erant Hierosolymam:
-10. Ut darent super manum facientis opus; præfectorum in domo JEHOVÆ. Dederunt ergò illud faciencientibus
+10. Ut darent super manum facientis opus; præfectorum in domo JEHOVÆ. Dederunt ergò illud facientibus
 <!-- p. 637 | phys 661 | good -->
 opus, qui (erant) facientes in domo JEHOVÆ, rimando & restaurando domum.
 11. Dederunt etiam fabris & Architectis, ad emendum lapides excisionis, & ligna pro juncturis, & ad contignandum domos, quas corruperant Reges Jehudæ.

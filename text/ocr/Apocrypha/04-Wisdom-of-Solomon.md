@@ -370,7 +370,7 @@ mutatio, nuptiarum inordinatio, adulterium & impudicitia.
 27. Cultus enim non nominandorum idolorum omnis principium mali, & causa, & finis est.
 28. Aut enim qui lætantur, furunt, aut prophetant mendacia, aut vivunt injustè, aut pejerant facilè.
 29. Non animatis enim confidentes idolis, malè jurantes, damno affici non expectant.
-30. Sed ambo ipsis simul venient pòst jura, quòd malè senserint de DEO attendentes idolis, & injustè jura runt per dolum contemnentes sanctitatem.
+30. Sed ambo ipsis simul venient pòst jura, quòd malè senserint de DEO attendentes idolis, & injustè jurarunt per dolum contemnentes sanctitatem.
 31. Non enim jurantium potentia, sed peccantium jus eveniet perpetuò injustorum transgressioni.
 
 ## CAP. XV.

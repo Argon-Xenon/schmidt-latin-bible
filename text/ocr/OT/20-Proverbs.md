@@ -840,7 +840,7 @@ ETiam hæ (sunt) sententiæ Schelomonis: quas congesserunt viri Chiskijæ, Regis
 <!-- p. 846 | phys 870 | good -->
 14. Vapores, & ventus, & pluvia, quæ nihili, (est) vir glorians ob donum mendacii.
 15. Per longanimitatem persuadebitur princeps: sed lingua blanda frangit os.
-16. (Si) mel inveneris, comede sufficientiam tuam: ne fortè exfarieris eo, & evomas illud.
+16. (Si) mel inveneris, comede sufficientiam tuam: ne fortè exsatieris eo, & evomas illud.
 17. (Sic) rarum fac pedem tuum à domo socii tui: ne exsatietur ex te, & oderit te.
 18. Malleus, & gladius, & telum acutum (est) vir respondens contra socium suum, (ut) testis [b] mendacii.
 19. Dens malus, & pes titubans (est) fiducia perfidi in die angustiæ.

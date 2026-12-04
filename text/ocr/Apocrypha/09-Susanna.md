@@ -38,7 +38,7 @@ ut non viderent in cœlum, neque recordarentur judiciorum justorum.
 33. Plorarunt verò ii, qui cum ipsa, & omnes qui videbant eam.
 34. Surgentes verò duo seniores in medio populo, posuerunt manus (suas) super caput ejus.
 35. Ipsa verò clamans suspexit in cœlum, quia erat cor illius confisum in Domino.
-36. Dixerunt verò Seniores; ambulanbulantibus
+36. Dixerunt verò Seniores; ambulantibus
 <!-- p. 119 | phys 1315 | good -->
 nobis in horto solis, ingressa est ista cum duabus ancillis, & occlusit januas horti, & dimisit ancillas.
 37. Tum venit ad illam juvenis, qui erat occultatus, & concubuit cum ea.

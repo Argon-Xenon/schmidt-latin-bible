@@ -442,7 +442,7 @@ Quum itaque cognovit Joabus, filius Zerujæ, quòd cor Regis (esset) erga Abscha
 27. Nati verò sunt Abschalomo tres filii; & filia una, cujus nomen Thamar; hæc fuit mulier pulchra aspectu.
 28. Postquàm verò sedit Abschalomus Hierosolymis biennium dierum (numero,) nec facies Regis vidit:
 29. Misit Abschalomus ad Joabum, ut mitteret eum ad Regem: sed noluit venire ad eum; & licet miserit iterùm secundùm; noluit tamen venire.
-30. Quare dixit ad servos suos; videte agrum Joabi, juxta manum meam; (sunt)que illi ibi hordea: abiite,
+30. Quare dixit ad servos suos; videte agrum Joabi, juxta manum meam; (sunt)que illi ibi hordea: abite,
 <!-- p. 440 | phys 464 | good -->
 & incendite eum igne: incenderunt ergò servi Abschalomi agrum igne.
 31. Tùm verò surrexit Joabus, venitque ad Abschalomum domum, ac dixit ad eum; Quare incenderunt servi tui agrum, qui mihi (est,) igne?
@@ -544,7 +544,7 @@ ad te. Cùm (verò) reversus fuerit omnis vir, quem tu quærens, universus popul
 17. Jonathan autem & Achimaaz subsistentes (erant) ad fontem Rogel: ivit itaque ancilla, & indicavit illis; illi verò abiverunt, & nuntiarunt Regi Davidi; non enim poterant apparere, ad veniendum in urbem.
 18. Vidit tamen eos puer, indicavitque Abschalomo. Verùm iverunt ambo ocyus, veneruntque in domum viri in Bachurim; cui puteus in atrio ejus, quò descenderunt:
 19. Sumsitque mulier, & expandit tegumentum super facies putei, & diffudit super illud molam fractam: unde non cognitum est verbum.
-20. Cùm enim venerunt servi Abschalomi ad mulierem in domum, dixeruntxeruntque;
+20. Cùm enim venerunt servi Abschalomi ad mulierem in domum, dixeruntque;
 <!-- p. 445 | phys 469 | good -->
 ubi Achimaaz & Jonathan? dixit iis mulier; transiverunt rivum aquarum: unde quæsiverunt, & non invenerunt, sed reversi sunt Hierosolymam.
 21. Factum itaque est: postquam abiverunt illi, ascenderunt è puteo, iveruntque, & indicarunt Regi Davidi; dixeruntque ad Davidem; surgite, & transite ocyus aquas: ita namque consuluit contra vos Achithophel.
@@ -690,7 +690,7 @@ FUit etiam fames in diebus Davidis tribus annis, anno post annum. Cumque quærer
 5. Tùm dixerunt ad Regem; Vir ille (est,) qui consumsit nos, & qui machinatus est contra nos; (ut) perderemur à consistendo in omni termino JIsraëlis:
 6. Dentur nobis septem viri de filiis ejus, quos suspendamus JEHOVÆ, in Gibea Schaulis, electi JEHOVÆ. Dixit ergò Rex; Ego dabo.
 7. Pepercit autem Rex Mephiboschetho, filio Jonathanis, filii Schaulis; ob [b] juramentum JEHOVÆ, quod inter eos; inter (inquam) Davidem & inter Jonathanem; filium Schaulis.
-8. Sumsit verò Rex duos filios Rizpæ, filiæ Ajæ, quos pepererat Schauli, Armonium & Mephiboschethum; & quinque filios Michalis, filiæ Schaulis, quos pepererat Adrieli, filio Barsillaji Mecholathitæ:
+8. Sumsit verò Rex duos filios Rizpah, filiæ Ajæ, quos pepererat Schauli, Armonium & Mephiboschethum; & quinque filios Michalis, filiæ Schaulis, quos pepererat Adrieli, filio Barsillaji Mecholathitæ:
 9. Deditque eos in manum Gibeonitarum; qui suspenderunt eos in monte coràm JEHOVAH. Ita ceciderunt septem (hi) simul. Occisi autem hi sunt in diebus messis, in(que iis) primis; ab initio (nimirum) messis hordeorum.
 10. Sumsit itaque Rizpah, filia Ajæ, saccum, expanditque eum sibi super petram, ab initio messis, usq; dum effusæ sunt aquæ (pluviæ) super eos de cœlis; nec permisit avi cœlorum considere super eos interdiu, aut feræ agri noctu.
 11. Cùm verò nuntiatum est Davidi de eo, quod fecit Rizpah, filia Ajæ, pellex Schaulis:

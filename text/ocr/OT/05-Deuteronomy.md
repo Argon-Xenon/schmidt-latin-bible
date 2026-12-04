@@ -378,7 +378,7 @@ Diliges itaque JEHOVAM, DEUM tuum, & custodies custodiam Ejus, & statuta Ejus & 
 3. Et signa Ejus, & opera Ejus, quæ fecit in medio Ægypti, Pharaoni Regi Ægypti, & toti terræ ejus :
 4. Et quæ fecit [a] exercitui Ægypti, equis ejus, & currui ejus, super quorum facies defluere fecit aquas maris Suph, quum persequerentur vos, sed perdidit eos JEHOVAH usque ad diem hunc :
 5. Et quæ fecit vobis in deserto, usque dum pervenistis in locum hunc.
-6. Et quæ fecit [b] Dathani, Abiramoque, filiis Eliabi, filii Reubenis, cum aperuit terra os suum, & absorpsit eos, & domos eorum, & tentoria eorum, & omnem substantiam, quæ in potestate eorum, in medio omnis Israëlis :
+6. Et quæ fecit [b] Dathani, Abiramoque, filiis Eliabi, filii Rëubenis, cum aperuit terra os suum, & absorpsit eos, & domos eorum, & tentoria eorum, & omnem substantiam, quæ in potestate eorum, in medio omnis Israëlis :
 7. Sed (quòd) oculi vestri viderint omne opus JEHOVÆ magnum, quod fecit.
 8. Ideò custodietis omne præceptum, quod Ego (sum) præcipiens tibi hodiè, ut corroboretis vos, veniatisque, & possideatis terram, ad quam vos (estis) transeuntes ad possidendum eam :
 9. Et ut prolongetis dies super terra, quam juravit JEHOVAH Patribus vestris ; daturum ipsis, & semini ipsorum, [c] terram fluentem lacte & melle.
@@ -476,7 +476,7 @@ Filii vos (estis) JEHOVÆ, DEI vestri: (ideò) non incidetis vos, neque [a] pone
 2. Populus namque [b] sanctus tu (es) JEHOVÆ, DEO tuo; teque elegit JEHOVAH, ut sis Ipsi in populum peculii ex omnibus populis; qui super faciebus terræ.
 
 3. Non (etiam) comedes ullam abominationem.
-4. Hæc (est) [c] bestia, quam com-edenedetis:
+4. Hæc (est) [c] bestia, quam comedetis:
 <!-- p. 265 | phys 289 | good -->
 bos, pecus ovium, & pecus caprarum:
 5. Cervus & caprea, & dama, & rupi-capra, & pygargus, & bubalus, & camelo-pardalis.

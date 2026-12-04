@@ -94,7 +94,7 @@ non potuerunt indicare domum Patrum suorum, & semen suum, num de Jisraële illi.
 60. (Item) filii Delajæ, filii Tobijæ, filii Nekodæ, sexcenti quinquaginta & duo.
 61. Et de filiis Sacerdotum: filii Chabajæ, filii Koz, filii Barsillaj, qui accepit de filiabus Barsillaj Gileaditæ uxorem, vocatusq; est de nomine eorum.
 62. Hi quæsiverunt scripturam suam, quum recenserentur genealogicè, nec invenerunt: ideò repudiati sunt à Sacerdotio.
-63. Dixit enim Thirshatha iis, ut non comederent de Sancto Sanctorum, donec surgeret Sacerdos [b] pro Urim & pro Thummim.
+63. Dixit enim Thirschatha iis, ut non comederent de Sancto Sanctorum, donec surgeret Sacerdos [b] pro Urim & pro Thummim.
 64. Totus cœtus, sicut unus, quatuor myriades, bis mille, trecenti, sexaginta.
 65. Præter servos eorum & ancillas eorum; hi (erant) septies mille, trecenti, triginta & septem: (erant-) que illis Cantores & Cantatrices ducenti.
 66. Equi eorum, septingenti, triginta & sex: muli eorum, ducenti, quadraginta & quinque.
@@ -117,7 +117,7 @@ ad mare Japho, juxta indulgentiam Cyri, Regis Persarum, super iis.
 8. In anno verò secundo, ex quo venerunt ad domum DEI Hierosolymam, in mense secundo, cœperunt Serubbabel, filius Schealthielis, & Jeschua, filius Jozadak, & reliqui fratres eorum, Sacerdotes & Levitæ, & omnes, qui venerunt de captivitate Hierosolymam, constitueruntq; Levitas, à filio viginti annorum & supra, præesse operi domus JEHOVÆ.
 9. Surrexit enim Jeschua, filii ejus, & fratres ejus; Kadmiel & filii ejus, filii Jehudæ, sicut unus, ut præessent facientibus opus in domo DEI: (item) filii Chenadad, filii eorum, & fratres eorum, Levitæ.
 10. Fundarunt itaque ædificantes Templum JEHOVÆ, ac constituerunt Sacerdotes vestitos cum tubis; Levitasque, filios Asaph, cum cymbalis, ad laudandum JEHOVAM, juxta manus (ordinationes) Davidis Regis Jisraëlis.
-11. Responderunt autem in laudando & confitendo JEHOVÆ, quòd bonus, quòd in æternum misericordia Ejus super Jisraëlem: ac omnis populus vociferabantur vociferatione magna, quum laudarent JEHO-VAM, super eo, quòd fundata esset domus JEHOVÆ.
+11. Responderunt autem in laudando & confitendo JEHOVÆ, quòd bonus, quòd in æternum misericordia Ejus super Jisraëlem: ac omnis populus vociferabantur vociferatione magna, quum laudarent JEHOVAM, super eo, quòd fundata esset domus JEHOVÆ.
 12. Sed multi de Sacerdotibus, & Levitis, & Capitibus Patrum Senibus, qui viderunt domum priorem in fundamento suo, hæc (autem) domus in oculis eorum (erat,) flebant voce magnâ: adeò ut licet multi (essent) in vociferatione, (&) in lætitiâ, ad extollendum vocem;
 13. Populus tamen non dignoscerent vocem vociferationis lætitiæ, à voce fletus populi; etiamsi populus vociferaretur vociferatione magnâ, ut vox audiretur usque in longinquum.
 
@@ -211,9 +211,9 @@ POst autem verba hæc (res has) in regno Arthachschaschthæ, Regis Persiæ, Esra
 6. Hic (inquam) Esra ascendit è Babel [ (erat) autem ille Scriba velox in lege Mosis, quam dedit JEHOVAH, DEUS Jisraëlis: ] Dedit verò ei Rex, juxta manum JEHOVÆ, DEI ejus, super eo, omnem petitionem ejus.
 7. Ascenderuntque de filiis Jisraëlis, & de Sacerdotibus, & Levitis, & Cantoribus, & Janitoribus, & Nethinæis in Hierosolymam, in anno septimo Arthachschaschthæ Regis.
 8. Venit autem Hierosolymam in mense quinto: [ hic (erat) idem annus septimus Regis. ]
-9. Nam in primo (die) mensis primi [ hic (est) Jesud ] ascensus (factus est) ex Babel: in (die) verò primo mensis quinti venit Hierosolymam, juxta manum DEI ipsius bonam super ipso.
+9. Nam in primo (die) mensis primi [ hic (est) Jehud ] ascensus (factus est) ex Babel: in (die) verò primo mensis quinti venit Hierosolymam, juxta manum DEI ipsius bonam super ipso.
 10. Quoniam Esra comparaverat cor suum, ad quærendum legem JEHOVÆ, & ad faciendum; & ad docendum in Jisraële statutum & judicium.
-11. Cæterùm hoc (est) exemplum epistolæ, quam dedit Rex Arthachschaschtha Esræ Sacerdoti, Scribæ; scribenti (scilicet) verba præceptorum
+11. Cæterùm hoc (est) exemplum epistolæ, quam dedit Rex Arthachschastha Esræ Sacerdoti, Scribæ; scribenti (scilicet) verba præceptorum
 <!-- p. 650 | phys 674 | good -->
 JEHOVÆ, & statuta Ejus super Jisraëlem.
 12. Arthachschastha Rex Regum Esræ Sacerdoti, Scribæ Legis DEI cœlorum perfecto, & cætera:

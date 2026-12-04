@@ -342,7 +342,7 @@ CÆterùm [a] factum est in Sabbatho secundo-primo, ut Ipse pertransiret per sat
 6. Factum [d] verò etiam est in alio Sabbato, ut intraret Ipse in Synagogam, & doceret: ubi erat homo, cujus manus dextra erat arida.
 7. Observarunt autem Ipsum Scribæ & Pharisæi, num in Sabbato sanaturus esset; ut invenirent accusationem Ipsius.
 8. Verùm Ipse videbat cogitationes eorum; ideoque dixit homini, qui aridam habebat manum; surge, & sta in medio: qui surrexit, & stetit (in medio.)
-9. Dixit ergò JESUS ad eos; Interrogabo vos: quid licet Sabbatis, benefacenefacere,
+9. Dixit ergò JESUS ad eos; Interrogabo vos: quid licet Sabbatis, benefacere,
 <!-- p. 89 | phys 1493 | good -->
 an malefacere? Animam servare, an perdere?
 10. Ac circumspiciens omnes Illos, dixit homini; Extende manum tuam: hic verò fecit ita. Tum restituta est manus ejus sana (facta) sicut altera.

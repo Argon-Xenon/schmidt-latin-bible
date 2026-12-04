@@ -198,7 +198,7 @@ sedecim, & filiæ sex; at fratribus ejus non (erant) filii multi: unde omnes fam
 39. Quare abiverunt ad introitum Gedor, usque ad orientem vallis; ad quærendum pascuum gregibus suis.
 40. Invenerunt autem pascuum pingue & bonum, terraque (erat) lata spatiis, & tranquilla ac secura: nam de Chamo (erant) habitantes ibi olim.
 41. Venerunt ergò isti supra scripti nominibus in diebus Jechiskiæ, Regis Jehudæ, & percusserunt tentoria illorum, & Mëunæos, qui inveniebantur ibi, ac devoverunt eos usque ad diem hunc; habitarunt autem loco illorum: nam pascuum pecoribus eorum (erat) ibi.
-42. Sic de illis, de filiis (inquam) Schimeonis, abiverunt in montem Seir, viri quingenti; quorum in principatu (erant) Pelatjah, & Nearjah, & Rephajah, & Ussiel, filii Jischeï:
+42. Sic de illis, de filiis (inquam) Schimeonis, abiverunt in montem Seir, viri quingenti; quorum in principatu (erant) Pelatjah, & Nearjah, & Rephajah, & Ussiel, filii Jischëi:
 43. Percusseruntque reliquias evasionis, (quæ) Amaleko; habitaveruntque ibi usque ad diem hunc.
 
 ## CAP. V.
@@ -266,7 +266,7 @@ Filii [a] Levi (fuerunt) Gerschom, Kehath, & Merari.
 14. Filii (verò) Merari: Machli; Libni, filius ejus; Schimei, filius hujus: Ussa, filius hujus:
 15. Schimea, filius hujus; Chaggijah,
 <!-- p. 557 | phys 581 | good -->
-filius hujus; Afajah, filius hujus.
+filius hujus; Asajah, filius hujus.
 16. Porrò hi (sunt,) quos constituit David super ministeria Cantus, (in) domo JEHOVÆ, ex quo quies data Arcæ.
 17. Fuerunt ergò ministrantes coràm Habitaculo Tentorii Conventus in cantu, usque dum ædificavit Schelomoh domum JEHOVÆ in Hierosolyma: qui steterunt juxta morem suum super ministerio suo.
 18. Hi, inquam, (sunt) stantes, & filii eorum: (nimirum) de filiis Kehathitæ; Heman, Cantor, filius Joëlis, filii Schemuelis;
@@ -352,7 +352,7 @@ eorum, turmæ exercitus belli, triginta & sex millia; multiplicarunt enim mulier
 25. Prætereà Rephach (fuit) filius ejus (Ephrajimi;) & Rescheph (filius hujus;) & Thelach, filius hujus; & Thachan, filius hujus;
 <!-- p. 560 | phys 584 | good -->
 26. Laadan, filius hujus; Ammihud, filius hujus; Elischama, filius hujus;
-27. Non (Nun,) filius hujus; Jehoshchua, filius hujus.
+27. Non (Nun,) filius hujus; Jehoschua, filius hujus.
 28. Possessio porrò eorum, & habitationes eorum (erant) Beth-El, & filiæ ejus; & versùs ortum, Naaran; at versùs occidentem, Geser & filiæ ejus, & Schechem, ac filiæ ejus, usque ad Gazam, ac filias ejus:
 29. Sed juxta latera filiorum Menascheh, Beth-Schean, ac filiæ ejus; Thaanach, ac filiæ ejus; Megiddo, ac filiæ ejus; Dor, ac filiæ ejus. In his habitarunt filii Josephi, filii Jisraëlis.
 30. Filii [d] Ascheris (fuerunt) Jimnah, & Jischvah, & Jischvi, & Beriah; at Serach, soror eorum.
@@ -527,7 +527,7 @@ filiorum Binjaminis; Benajah Pireathonita ;
 39. Zelek Ammonita ; Nachraj Berothita, armiger Joabi, filii Zerujæ ;
 40. Ira Jithrita; Gareb Jithrita ;
 41. Urijah Chitthita ; Sabad, filius Achlai;
-42. Adina, filius Schisæ, Reübenita, caput Reübenitæ, sed supra illum triginta (isti.)
+42. Adina, filius Schisæ, Reübenitæ, caput Reübenitæ, sed supra illum triginta (isti.)
 43. Chanan, filius Maachæ ; & Joschaphat Mithnita;
 44. Ussijah Aschtherothita ; Schama & Jeïel, filii Chothami, Aroëritæ ;
 45. Jediäel, filius Schimri, & Joha, frater ejus, Thizita.
@@ -577,7 +577,7 @@ unus super centum, (sit) minimus; magnus verò super mille.
 <!-- p. 568 | phys 592 | good -->
 35. De Danita autem, disponentes bellum, viginti & octo millia, & sexcenti.
 36. Et de Aschere, exeuntes in exercitum ad ordinandum bellum, quadraginta millia.
-37. Porrò à-trans Jordanem, de Réubenita & Gadita, & dimidio tribus Menascheh, cum omnibus armis exercitus belli, centum & viginti millia.
+37. Porrò à-trans Jordanem, de Rëubenita & Gadita, & dimidio tribus Menascheh, cum omnibus armis exercitus belli, centum & viginti millia.
 38. Omnes hi, viri belli, ordinantes aciem, ex corde integro venerunt Chebronem, ad constituendum Regem Davidem super universum Jisraëlem; sed & omne residuum Jisraëlis cor (habebat) unum ad constituendum Regem Davidem.
 39. Fuerunt autem ibi cum Davide dies tres, comedentes & bibentes: præpararunt enim illis fratres eorum:
 40. Etiamque vicini illis usque ad Jissacharem & Sebulunem, & Naphthali adduxerunt panem in asinis, & in camelis, & in mulis, & per boves; cibum farinæ, palathas, & uvas passas, & vinum, & oleum, & boves, & pecudes, juxta multitudinem: quia gaudium (magnum erat) in Jisraële.
@@ -604,10 +604,10 @@ Ussa (h. e. ruptura Ussæ,) usque ad diem hunc.
 ## CAP. XIV.
 {summary omitted}
 CÆterùm misit [a] Churamus, Rex Tyri, legatos ad Davidem, & ligna cedrorum, & fabros parietis, & fabros lignorum, ad ædificandum illi domum.
-2. Cognovit enim David, quòd stabiliffet ipsum JEHOVAH in Regem super JIsraëlem: quia exaltatum est altè regnum ejus propter populum ipsius JIsraëlem.
+2. Cognovit enim David, quòd stabilisset ipsum JEHOVAH in Regem super JIsraëlem: quia exaltatum est altè regnum ejus propter populum ipsius JIsraëlem.
 3. Accepit etiam David adhuc uxores in Hierosolyma; genuitq; David adhuc filios & filias.
 4. Hæc autem (sunt) nomina natorum, qui fuerunt (nati) illi [b] in Hierosolyma; Schammua, & Schobab; Nathan, & Schelomoh;
-5. Et Jibchar, & Elisckua, & Elpelet;
+5. Et Jibchar, & Elischua, & Elpelet;
 6. Et Nogah, & Nepheg, & Japhia;
 7. Et Elischama, & Beeljada, & Eliphelet.
 
@@ -869,7 +869,7 @@ CUm verò David consenuisset, & satur esset dierum: regnare fecit Schelomonem, f
 8. Filii Laadanis (erant;) Caput Jechiel, deinde Setham, & Joël, tres.
 9. Filii Schimei; Schelomith, & Chasiel, & Haran, tres. Hi capita Patrum (erant) Laadani.
 10. Sed filii Schimei (reliqui;) Jachath, Sina, & Jëusch, & Beriah: hi (sunt) filii Schimei, quatuor.
-11. Fuit autem Jachath caput, & Sifah secundus; Jëusch autem & Beriah non multos habuerunt filios; ideò fuerunt (additi) domui Patris in classem unam.
+11. Fuit autem Jachath caput, & Sina secundus; Jëusch autem & Beriah non multos habuerunt filios; ideò fuerunt (additi) domui Patris in classem unam.
 12. Filii Kehathi; Amram, Jizehar, Chebron, & Ussiel, quatuor.
 13. Filii [a] Amrami, Aharon, & Moses: separatus [b] autem est Aharon, ad sanctificandum illum (in) Sanctitatem Sanctitatum; ipsum & filios ejus, usque in æternum, ad adolendum coràm JEHOVAH; ad ministrandum Illi, & ad benedicendum in Nomine Illius usque in æternum.
 14. At Moses (quidem fuit) Vir DEI: filii (tamen) ejus vocabantur juxta tribum Levi.
@@ -936,7 +936,7 @@ Distribuit porrò David, & Principes exercitus ministerium filiis Asaphi, & Hema
 2. Filiis Asaphi; Saccur, & Joseph, & Nethanjah, & Ascharelah, filii Asaphi, ad manum Asaphi, prophetantis ad manum Regis.
 3. Quod ad Jeduthunem; filii Jeduthunis, Gedaljahu, & Zeri, & Jeschajahu, Chaschabjahu, & Mattithjahu, sex; ad manus Patris sui, Jeduthunis, in cithara; qui prophetabat super confitendo & laudando JEHOVAM.
 <!-- p. 583 | phys 607 | good -->
-4. Quod ad Hemanem; filii Hemanis, Bukkijahu, Matthanjahu, Uffiel, Schebuel, & Jerimoth, Chananjah, Chanani, Eliathah, Giddalthi, & Romamthi-Eser, Joschbekaschah, Mallothi, Hothir, Machasioth:
+4. Quod ad Hemanem; filii Hemanis, Bukkijahu, Matthanjahu, Ussiel, Schebuel, & Jerimoth, Chananjah, Chanani, Eliathah, Giddalthi, & Romamthi-Eser, Joschbekaschah, Mallothi, Hothir, Machasioth:
 5. Omnes hi filii Hemanis videntis Regis, in verbis DEI, ad extollendum cornu: dedit enim DEUS Hemani filios quatuordecim, & filias tres.
 6. Omnes isti ad manus Patris sui, in cantu domus JEHOVÆ, cum cymbalis, nabliis, & citharis ad ministerium domus DEI; ad manus Regis, Asaphi, & Jeduthunis, & Hemanis.
 7. Fuit autem numerus eorum cum fratribus eorum, peritis cantus JEHOVÆ; omnis (inquam) intelligens; ducenti octoginta & octo.

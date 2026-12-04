@@ -219,7 +219,7 @@ claudite januam, & reprimite eum januâ: nonne vox pedum Domini ejus post eum?
 ## CAP. VII.
 {summary omitted}
 VErùm dixit Elischa; audite verbum JEHOVÆ; sic dixit JEHOVAH; juxta tempus hoc cras Seah similæ pro siclo, & duæ Seæ hordeorum pro siclo (venibunt) in porta Samariæ.
-2. Contrà respondit Princeps tertianus, qui (erat) Regi, nitenti super manum ejus, viro DEI, dixitque; En! (sifit) JEHOVAH faciens fenestras in cœlis; num futurum fuerit verbum hoc? Cui dixit; Ecce, tu videns (eris) oculis tuis, sed inde non comedes.
+2. Contrà respondit Princeps tertianus, qui (erat) Regi, nitenti super manum ejus, viro DEI, dixitque; En! (si sit) JEHOVAH faciens fenestras in cœlis; num futurum fuerit verbum hoc? Cui dixit; Ecce, tu videns (eris) oculis tuis, sed inde non comedes.
 3. Quatuor autem viri fuerunt leprosi ante portam; dixeruntque vir ad socium suum; quid nos sedentes hîc usque dum morimur?
 4. Si dixerimus; Intrabimus in urbem, fames in urbe (est,) & moriemur ibi: quòd si manebimus hîc, moriemur etiam: quare ite, ut deficiamus ad castra Syrorum: si vitam nobis relinquent, vivamus; quòd si occident nos, moriamur.
 5. Surrexerunt ergò in crepusculo, ut venirent ad castra Syrorum. Venerunt autem ad extremitatem castrorum Syrorum: cùm, ecce, non ibi vir.
@@ -279,7 +279,7 @@ suis in urbe Davidis; regnavit autem [e] Achasjah, filius ejus, loco ejus.
 ## CAP. IX.
 {summary omitted}
 TUm Elischa Propheta vocavit unum de filiis Prophetarum, & dixit illi; Accinge lumbos tuos, & sume lenticulam olei hujus in manum tuam; ac abi (in) Ramoth Gileadis.
-2. Cúmq; veneris eò, circumspice ibi Jehu, filiū Jehoshaphati, filii Nimschii; ac veni, & surgere fac eum è medio fratrum ejus, ac introduc eum (è) conclavi in conclave (secretum.)
+2. Cúmq; veneris eò, circumspice ibi Jehu, filiū Jehoschaphati, filii Nimschii; ac veni, & surgere fac eum è medio fratrum ejus, ac introduc eum (è) conclavi in conclave (secretum.)
 3. Tùm sume lenticulam olei, & effunde super caput ejus, ac dic; sic dixit JEHOVAH; Unxi te in Regem super Jisraëlem: dein aperies januam, & fugies, nec moraberis.
 4. Ivit itaque puer, puer (inquam) Propheta, (in) Ramoth Gileadis.
 5. Cùm autem (eò) veniret, &, ecce, Principes exercitus sedentes; dixit; Verbum mihi ad te (est,) Princeps. Tùm Jehu dixit; ad quem de omnibus nobis? qui dixit; ad te, Princeps.
@@ -812,7 +812,7 @@ autem cepit, ac venit (in) Ægyptum, ubi mortuus est.
 {summary omitted}
 IN diebus ejus ascendit Nebucadnezar, Rex Babelis: cui quum factus esset Jehojakimus servus tribus annis; reversus est, & rebellavit contra eum.
 2. Tùm misit JEHOVAH contra eum turmas (prædatorias) Chaldæorum, & turmas Syrorum, & turmas Moabi, & turmas filiorum Ammonis; misit, inquam, eas in Jehudam, ad perdendum eum; juxta verbum JEHOVÆ, quod locutus erat per manum servorum Suorum, Prophetarum.
-3. Utique juxta [a] os JEHOVÆ factum est in Jehudah, ad removendum (eum) à-coràm faciebus Ipsius; ob peccata Menasheh, juxta omne, quod fecerat:
+3. Utique juxta [a] os JEHOVÆ factum est in Jehudah, ad removendum (eum) à-coràm faciebus Ipsius; ob peccata Menascheh, juxta omne, quod fecerat:
 4. Etiamque (ob) sanguinem innocentium, quem effudit, ut impleverit Hierosolymam sanguine innocenti: neque enim voluit JEHOVAH condonare.
 5. (Quod ad) reliquum autem verborum Jehojakimi, & omne, quod fecit; nonne hæc scripta (sunt) [b] super libro verborum dierum, (qui) Regibus Jehuda?
 6. Occubuit itaque Jehojakimus cum Patribus suis; regnavitque Jehojachinus, filius ejus, loco ejus.
@@ -830,7 +830,7 @@ thesauros domus Regis: amputavitque omnia vasa auri, quæ fecerat Schelomoh, Rex
 15. Transportavit, inquam, Jehojachinum in Babelem; & matrem Regis, & (omnes) uxores Regis, & Eunuchos ejus, & duces terræ duxit, captivitatem ex Hierosolyma in Babelem:
 16. Item omnes viros roboris, septem millia, & fabros atque claustrarios mille; omnes potentes, facientes bellum; quos duxit Rex Babelis captivitatem in Babelem.
 17. Contrà regnare fecit [e] Rex Babelis Matthanjam, patruum ejus, loco ejus: convertit autem nomen ejus Zidkijah.
-18. [f] Filius viginti & unius anni (erat) Zidkijah, cum Rex fieret; & undecim annos regnavit in Hierosolyma: nomenque matris ejus, Chamutal, filia Jirnejahu, de Libna.
+18. [f] Filius viginti & unius anni (erat) Zidkijah, cum Rex fieret; & undecim annos regnavit in Hierosolyma: nomenque matris ejus, Chamutal, filia Jirmejahu, de Libna.
 19. Fecit autem malum in oculis JEHOVÆ: juxta omne, quod fecerat Jehojakimus.
 20. Quia ob iram JEHOVÆ factum est in Hierosolyma, & in Jehudah, usque dum projecit eos à-coràm faciebus Ipsius: rebellavit autem Zidkijah contra Regem Babelis.
 

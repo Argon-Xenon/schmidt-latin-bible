@@ -17,17 +17,17 @@ Zebaoth; apponite cor vestrum ad vias vestras.
 9. (Est enim jam) spectare ad multum, sed ecce, parùm: & quum deduxistis domum, difflavi illud. Propter quid? dictum JEHOVÆ Zebaoth: Propter domum Meam, quæ est devastata: cum vos currentes (sitis,) quilibet ad domum suam.
 10. Proptereà super vobis clausi sunt cœli à rore, & terra clausa est (à) proventu suo.
 11. Advocavique siccitatem super terram, & super montes, & super frumentum, & super mustum, & super oleum, & super (omne,) quod educit terra, & super hominem, & super bestiam, & super omnem laborem manuum.
-12. Obedivit itaque Serubbabel, filius Schalthielis, & Jehoshcua, filius Jehozadaki, Sacerdos magnus, & omnes reliquiæ populi, voci JEHOVÆ, DEI sui, & verbis Chaggaji Prophetæ; sicut miserat ipsum JEHOVAH DEUS ipsorum: timuerunt enim sibi populus coram JEHOVAH.
+12. Obedivit itaque Serubbabel, filius Schalthielis, & Jehoschua, filius Jehozadaki, Sacerdos magnus, & omnes reliquiæ populi, voci JEHOVÆ, DEI sui, & verbis Chaggaji Prophetæ; sicut miserat ipsum JEHOVAH DEUS ipsorum: timuerunt enim sibi populus coram JEHOVAH.
 13. Cùm namque diceret Chaggajus Angelus JEHOVÆ in legatione JEHOVÆ populo, dicendo; Ego vobiscum, dictum JEHOVÆ:
-14. Excitavit JEHOVAH spiritum Serubbabelis, filii Schalthielis, ducis Jehudæ, & spiritum Jehoshcuæ, filii Jehozadaki, Sacerdotis magni, & spiritum omnium reliquiarum populi; veneruntque, & fecerunt opus in domo JEHOVÆ Zebaoth, DEI sui.
+14. Excitavit JEHOVAH spiritum Serubbabelis, filii Schalthielis, ducis Jehudæ, & spiritum Jehoschuæ, filii Jehozadaki, Sacerdotis magni, & spiritum omnium reliquiarum populi; veneruntque, & fecerunt opus in domo JEHOVÆ Zebaoth, DEI sui.
 15. In die vigesimo quarto mensis, in sexto (mense,) in anno secundo Darii Regis.
 
 ## CAP. II.
 {summary omitted}
 IN septimo (mense,) in vigesimo primo (die) mensis, factum est verbum JEHOVÆ per manum Chaggaji Prophetæ, dicendo;
-2. Dic, age, ad Serubbabelem, filium Schalthielis, ducem Jehudæ, & ad Jehoshcuam, filium Jehozadaki, Sacerdotem magnum, & ad reliquias populi, dicendo;
+2. Dic, age, ad Serubbabelem, filium Schalthielis, ducem Jehudæ, & ad Jehoschuam, filium Jehozadaki, Sacerdotem magnum, & ad reliquias populi, dicendo;
 3. Quis (est) in vobis relictus, qui vidit domum hanc in gloria sua priori? qualem verò vos (estis) videntes eam nunc? nonne respectu illius quasi nihil (est) in oculis vestris?
-4. Verumenimverò nunc, macte esto, ô Serubbabel, dictum JEHOVÆ; & macte esto Jehoshcua, fili Jehozadaki, Sacerdos magne; & macte esto universe popule terræ, dictum JEHOVÆ, & laborate; Ego enim vobiscum, dictum JEHOVÆ Zebaoth.
+4. Verumenimverò nunc, macte esto, ô Serubbabel, dictum JEHOVÆ; & macte esto Jehoschua, fili Jehozadaki, Sacerdos magne; & macte esto universe popule terræ, dictum JEHOVÆ, & laborate; Ego enim vobiscum, dictum JEHOVÆ Zebaoth.
 5. Cum verbo, quod pepigi vobiscum, quum exiretis ex Ægypto, Spiritus etiam Meus persistit in medio vestri: ne (ergò) timete.
 6. Sic enim dixit JEHOVAH Zebaoth; Adhuc semel, (&) brevi illud (erit,) quando Ego [a] commovens
 <!-- p. 282 | phys 1178 | good -->

@@ -140,7 +140,7 @@ TUnc advocans Hermonem, qui (constitutus erat) super curam elephantum, gravi imp
 4. Præpositus verò elephantibus, quod mandatum erat, apte Hermon perfecit.
 5. Et ministri ad hæc sub vesperam exeuntes miserorum vinxerunt manus, reliquamque moliebantur circa eos securitatem, nocturnum opinantes simul percepturam gentem terminum perditionis.
 6. Judæi verò ab omni protectione deserti esse ethnicis visi, propter undique circumdantem eos cum vinculis necessitatem,
-7. Omnipotentem Dominum & omni potestati dominantem, misericordem DEUM suum & Patrem, indefinente clamore omnes cum lachrymis invocarunt precantes;
+7. Omnipotentem Dominum & omni potestati dominantem, misericordem DEUM suum & Patrem, indesinente clamore omnes cum lachrymis invocarunt precantes;
 8. Ut id, quod contra ipsos (erat,) interverteret consilium impium, & eriperet ipsos cum magnifica apparitione ex ea, quæ ante pedes in parato (erat,) morte.
 9. Horum quidem igitur intensè litania ascendit in cœlum.
 10. Hermon verò immisericordes elephantos potans impletos multa vini suppeditatione, & thure saturatos, matutinus ad aulam aderat, ad annuntiandum de his Regi.

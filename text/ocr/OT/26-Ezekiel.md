@@ -184,7 +184,7 @@ eorum in medio idolorum eorum, circa altaria eorum; super omni colle alto, in om
 
 ## CAP. VII.
 {summary omitted}
-PRætereà factum est verbum JEHO-VA ad me, dicendo;
+PRætereà factum est verbum JEHOVÆ ad me, dicendo;
 2. Tu verò, fili hominis, (audi;) sic dixit ADONAI JEHOVIH terræ Jisraëlis; Finis venit, finis super quatuor plagas terræ.
 3. Nunc (venit, inquam,) finis super te: emittam enim iram Meam in te, & judicabo te juxta vias tuas; daboque super te omnes abominationes tuas.
 4. Neque parcet oculus Meus tibi, neque clementia utar: sed vias tuas super te dabo, & abominationes tuæ in medio tui erunt: ut cognoscatis, quòd Ego (sim) JEHOVAH.
