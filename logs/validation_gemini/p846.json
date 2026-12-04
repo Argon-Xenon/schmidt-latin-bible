@@ -1,0 +1,36 @@
+{
+ "results": [
+  {
+   "id": 522,
+   "found_on_page": true,
+   "printed_form": "oriorum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed 'orium' has 'oriorum' with 'ior' omitted in OCR? Wait: 'gladius oriorum in manu eorum' - let's check closely: 'gladius orium in ma- nu eorum:' - actually it says 'orium'!"
+  },
+  {
+   "id": 523,
+   "found_on_page": true,
+   "printed_form": "fidibus",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 846,
+ "items": [
+  522,
+  523
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2007,
+  "output_tokens": 127,
+  "thoughts_tokens": 0,
+  "usd": 0.0019815,
+  "credits": 0.39630000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:06.652949+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

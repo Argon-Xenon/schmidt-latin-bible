@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1265,
+   "found_on_page": true,
+   "printed_form": "convitium",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as convitium"
+  }
+ ],
+ "phys_page": 1726,
+ "items": [
+  1265
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1953,
+  "output_tokens": 45,
+  "thoughts_tokens": 0,
+  "usd": 0.0016335000000000002,
+  "credits": 0.32670000000000005,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:54.507407+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

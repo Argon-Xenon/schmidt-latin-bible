@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 89,
+   "found_on_page": true,
+   "printed_form": "pani",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 90,
+   "found_on_page": true,
+   "printed_form": "panges",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 91,
+   "found_on_page": true,
+   "printed_form": "proximè,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma inside parenthesis with proximè"
+  }
+ ],
+ "phys_page": 134,
+ "items": [
+  89,
+  90,
+  91
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2056,
+  "output_tokens": 112,
+  "thoughts_tokens": 0,
+  "usd": 0.001962,
+  "credits": 0.3924,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:55.309851+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

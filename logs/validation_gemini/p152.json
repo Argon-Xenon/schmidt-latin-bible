@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 104,
+   "found_on_page": true,
+   "printed_form": "motitationem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines as moti- / tationem"
+  }
+ ],
+ "phys_page": 152,
+ "items": [
+  104
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1959,
+  "output_tokens": 52,
+  "thoughts_tokens": 0,
+  "usd": 0.00166425,
+  "credits": 0.33285,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:52.046975+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

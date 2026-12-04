@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 65,
+   "found_on_page": true,
+   "printed_form": "filiolum,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with a comma immediately attached: 'filiolum,'"
+  }
+ ],
+ "phys_page": 101,
+ "items": [
+  65
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1943,
+  "output_tokens": 52,
+  "thoughts_tokens": 0,
+  "usd": 0.00165225,
+  "credits": 0.33045,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:51.164166+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

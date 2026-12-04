@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 496,
+   "found_on_page": true,
+   "printed_form": "phum:",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "top of column 1, continuing Jose- from previous page; includes colon"
+  }
+ ],
+ "phys_page": 803,
+ "items": [
+  496
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1988,
+  "output_tokens": 54,
+  "thoughts_tokens": 0,
+  "usd": 0.0016935000000000001,
+  "credits": 0.3387,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:59.841365+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

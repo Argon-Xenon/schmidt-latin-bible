@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 688,
+   "found_on_page": true,
+   "printed_form": "deossavit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines as deof- / favit (long s)"
+  }
+ ],
+ "phys_page": 1032,
+ "items": [
+  688
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1986,
+  "output_tokens": 54,
+  "thoughts_tokens": 0,
+  "usd": 0.001692,
+  "credits": 0.3384,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:33.407605+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

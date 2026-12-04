@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1207,
+   "found_on_page": true,
+   "printed_form": "cognitio-",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "broken across page/column boundary: cognitio- / ne,"
+  }
+ ],
+ "phys_page": 1656,
+ "items": [
+  1207
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2009,
+  "output_tokens": 52,
+  "thoughts_tokens": 0,
+  "usd": 0.00170175,
+  "credits": 0.34035,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:21.462162+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

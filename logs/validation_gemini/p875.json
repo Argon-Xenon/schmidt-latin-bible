@@ -1,0 +1,54 @@
+{
+ "results": [
+  {
+   "id": 553,
+   "found_on_page": true,
+   "printed_form": "inceſſum.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 554,
+   "found_on_page": true,
+   "printed_form": "ſtatuti:",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 555,
+   "found_on_page": true,
+   "printed_form": "amarîs",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "circumflex over i"
+  },
+  {
+   "id": 556,
+   "found_on_page": true,
+   "printed_form": "colum.",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 875,
+ "items": [
+  553,
+  554,
+  555,
+  556
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2079,
+  "output_tokens": 151,
+  "thoughts_tokens": 0,
+  "usd": 0.0021255000000000002,
+  "credits": 0.42510000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:17.131484+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

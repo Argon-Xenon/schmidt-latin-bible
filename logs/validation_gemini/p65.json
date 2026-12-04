@@ -1,0 +1,55 @@
+{
+ "results": [
+  {
+   "id": 49,
+   "found_on_page": true,
+   "printed_form": "servires",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 50,
+   "found_on_page": true,
+   "printed_form": "primogenitam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 51,
+   "found_on_page": true,
+   "printed_form": "cara",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 52,
+   "found_on_page": true,
+   "printed_form": "cara",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 65,
+ "items": [
+  49,
+  50,
+  51,
+  52
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2162,
+  "output_tokens": 138,
+  "thoughts_tokens": 0,
+  "usd": 0.002139,
+  "credits": 0.42779999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:46.152696+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

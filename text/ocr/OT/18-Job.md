@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 712-751 (40 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 712-751 (40 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (688) | phys 712 | good -->
 # IJOB.
@@ -281,7 +281,7 @@ Pertæsa est anima mea vitæ meæ: relinquam super me querelam meam: loquar in a
 18. Et quare ex utero extraxisti me? (sic) expirassem, & oculus non vidisset me.
 19. Quasi nunquam fuissem, essem: ex ventre in sepulchrum deductus fuissem.
 20. Nonne parùm dies mei? ideò cessa: & pone (positionem Tuam, qua te posuisti adversus me,) à me, ut refociller parùm.
-21. Antequam abeam, & non redeam; (& abeam quidem) ad terram tenebrarum & umbræ mortis:
+21. Antequam abeam, & non red eam; (& abeam quidem) ad terram tenebrarum & umbræ mortis:
 22. Terram obscuritatis, sicut caligo, (&) umbræ mortis, & sine ordinibus: & (quæ) illuminatur sicut tenebræ.
 
 ## CAP. XI.
@@ -1139,7 +1139,7 @@ Num venaris leoni prædam? & animam leunculorum exples?
 10. Ridet tumultum urbis: clamores exactoris non audit.
 11. Pervestigatio montium (est) pascuum ejus: & omnem herbam virentem sectatur.
 12. Num volet Monoceros servire tibi? num pernoctabit apud præsepe tuum?
-13. Num ligabis Monocerotem in fulco fune suo? num occabit valles post te?
+13. Num ligabis Monocerotem in sulco fune suo? num occabit valles post te?
 14. Num confides ei, quòd magnum robur ejus (sit,) ita ut relinquas ei laborem tuum?
 15. Num credes ei, quòd reverti facturus sit semen tuum, & aream tuam collecturus?
 16. (Num) ala (avis) Renanim gaudebit (h. e. prodest?) num penna (ejus) benigna (erit,) & pluma?

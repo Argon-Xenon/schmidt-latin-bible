@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1199-1210 (12 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1199-1210 (12 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (3.) | phys 1199 | good -->
 # LIBER TOBIT.
@@ -240,7 +240,7 @@ Postea vocavit Tobit Tobiam filium suum, & dixit illi; vide, fili, mercedem homi
 3. Quia me duxit tibi sanum, & uxorem meam curavit, & argentum meum attulit, & te etiam curavit.
 4. Tunc dixit senex, justum est (hoc) illi.
 5. Vocavit ergò Angelum, & dixit ipsi, accipe dimidium omnium, quæ adduxistis, & abi sanus.
-6. Tunc vocans illos duos occultè, dixit illis, benedicite DEO, & Ipsi confitemini, & magnificentiam date Illi, & confitemini Ipsi coram omnibus viventibus pro (iis,) quæ fecit vobiscum. Bonum (est) benedicere DEO, & exaltare Nomen Ejus, verba operum DEI gloriosè indicantes: ideò ne fegnes sitis confiteri Illi.
+6. Tunc vocans illos duos occultè, dixit illis, benedicite DEO, & Ipsi confitemini, & magnificentiam date Illi, & confitemini Ipsi coram omnibus viventibus pro (iis,) quæ fecit vobiscum. Bonum (est) benedicere DEO, & exaltare Nomen Ejus, verba operum DEI gloriosè indicantes: ideò ne segnes sitis confiteri Illi.
 7. Mysterium Regis pulchrum (est) occultare, opera verò DEI revelare gloriosè. Bonum facite, & malum non inveniet vos.
 8. Bona (est) oratio cum jejunio & eleemosyna & justitia. Melius (est) parùm cum justitia, quam multum cum injustitia: Melius facere eleemosynam, quam thesaurizare aurum.
 9. Eleemosyna enim ex morte eripit, & hæc mundat ab omni peccato. (Unde) qui faciunt eleemosynas & justitias, implebuntur vitâ.

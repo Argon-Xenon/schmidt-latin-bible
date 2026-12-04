@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 401,
+   "found_on_page": true,
+   "printed_form": "pertigerit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "verse is 2 Chronicles 28:9 on page"
+  }
+ ],
+ "phys_page": 650,
+ "items": [
+  401
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2060,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.0017362500000000002,
+  "credits": 0.34725,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:55.196671+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

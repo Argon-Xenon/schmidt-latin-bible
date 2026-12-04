@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 100-161 (62 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 100-161 (62 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 76 | phys 100 | good -->
 # EXODUS.
@@ -169,7 +169,7 @@ Sed dixit JEHOVAH ad Mosen; Mox videbis, quæ facturus sum Pharaoni: quoniam pro
 13. Ideò locutus est JEHOVAH ad Mosen, & ad Aharonem, & præcepta eis dedit (ut mox dicetur) ad filios Israël, & ad Pharaonem, Regem Ægypti; ad educendum filios Israël è terra Ægypti.
 14. Hæc (sunt) capita domus patrum eorum: [c] Filii Rëuben, primogeniti Israël, Chanoch, & Pallu,
 <!-- p. 84 | phys 108 | good -->
-lu, Chezron & Carmi: hæ (sunt) familiæ Rëubenis.
+Chezron & Carmi: hæ (sunt) familiæ Rëubenis.
 15. At filii [d] Schimeon; Jemuel, & Jamin, & Ohad, & Jachin, & Zochar, & Schäul, filius Canaanitidis: hæ (sunt) familiæ Schimeonis.
 16. Hæc verò (sunt) nomina filiorum [e] Levi juxta generationes eorum: Gerschon, & Kehath, & Merari. (Fuerunt)que anni vitæ Levi septem & triginta & centum anni.
 17. Filii [f] Gerschon; Libni & Schimei, juxta familias eorum.
@@ -359,7 +359,7 @@ CAeterùm (quod ipsum exitum jam attinet) dixerat (etiam ante aliquot dies) JEHO
 7. Sumentque de sanguine, & dabunt super duos postes, & super superliminare; super domibus, in quibus comedent eam.
 8. Carnem autem comedent nocte hâc; assam igne, & azyma super amaroribus, comedent eam.
 9. Ne comedatis de eâ crudum, aut coctile coctum in aquis: sed assum igne, caput ejus cum cruribus ejus, & cum intestinis ejus.
-10. Neq; relinquetis (quicquam) de eâ usq; manè: fin residuum (quid erit) de eâ usque manè, igne comburetis.
+10. Neq; relinquetis (quicquam) de eâ usq; manè: sin residuum (quid erit) de eâ usque manè, igne comburetis.
 11. Sic porrò comedetis eam: Lumbi vestri (sunto) accincti; calcei vestri in pedibus vestris; & baculus vester in manu vestra; comedetisque eam cum festinatione: (ita) Pæsach (h. e. sacrificium præterireficum) hoc (erit) JEHOVÆ.
 12. Transibo enim per terram Ægypti nocte hac, & percutiam [a] omne primogenitum in terra Ægypti, ab homine usque ad bestiam: & in omnibus Diis Ægyptiis faciam judicia; Ego JEHOVAH.
 13. Sed erit sanguis vobis in signum super domibus, ubi vos (eritis;) quumque videro sanguinem, præteribo præter vos, nec erit in vobis plaga perditori; quum percussero terram Ægypti.
@@ -423,7 +423,7 @@ Posteà locutus est JEHOVAH ad Mosen, dicendo:
 12. Transire facies (separando) omnem aperturam uteri, JEHOVÆ: itemq; omnis apertura fœtus bestiæ, quotquot erunt tibi masculi, JEHOVÆ (erunt.)
 13. Omnem autem aperturam asini redimes per pecudem: quòd si non redemeris, decollabis eam. Sed omnem primogenitum hominis inter filios tuos redimes (certò.)
 14. Quòd si fiat, ut interroget te filius tuus cras, dicendo; Quid hoc (sibi vult?) dices ad eum; Per fortitudinem manus eduxit nos JEHOVAH ex Ægypto, è domo servorum.
-15. Quumque indurasset Pharao (animum,) quo minus dimitteret nos: occidit JEHOVAH omnem primogenitum in tera Ægypti, à primogenito hominis usque ad primogenitum bestiæ: proptereà ego sacrifico JEHOVÆ omnem aperturam uteri, masculos; & omnem primogenitum filiorum meorum redimo.
+15. Quumque indurasset Pharao (animum,) quo minus dimitteret nos: occidit JEHOVAH omnem primogenitum in terra Ægypti, à primogenito hominis usque ad primogenitum bestiæ: proptereà ego sacrifico JEHOVÆ omnem aperturam uteri, masculos; & omnem primogenitum filiorum meorum redimo.
 16. Erit ergò in signum super manu tuâ, & in frontalia inter oculos tuos: quia in fortitudine manus, eduxit nos JEHOVAH ex Ægypto.
 
 17. Cæterùm factum est, quum dimitteret Pharao populum, ut non duxerit eos DEUS viâ terræ Philistææ, quia brevis ista (erat:) quoniam dixit DEUS; ne pœniteat populum, quum viderint bellum, & revertantur in Ægyptum.
@@ -527,7 +527,7 @@ Posteà profecti sunt ex Elim, veneruntque omnis cœtus filiorum Jisraëlis ad [
 16. Hoc (est) verbum, quod præcepit JEHOVAH; colligite de eo vir juxta cibum suum: Omerem in caput, (juxta) numerum animarum vestrarum; vir pro (iis,) qui in tentorio ejus, accipietis.
 17. Fecerunt itaque sic filii Jisraëlis:
 <!-- p. 100 | phys 124 | good -->
-lis: collegeruntque, qui numerofam habebat familiam, & qui exiguam.
+lis: collegeruntque, qui numerosam habebat familiam, & qui exiguam.
 18. Menfi autem sunt per Omerem: ita [g] ut non superfluum acciperet, qui numerosam habebat familiam, nec ei, qui exiguam, deesset: vir (nimirum) juxta cibum suum collegerunt.
 19. Tum dixit Moses ad eos; vir ne relinquat de eo usque manè.
 20. Sed non obediverunt Mosi; reliquum namque fecerunt homines (quidam) de eo usque manè; quod verò produxit vermes, & computruit: quare succensuit illis Moses.
@@ -828,8 +828,8 @@ Testimonium, quod daturus sum tibi.
 21. Denique dabis propitiatorium super arcam superiùs: in arcam autem dabis Testimonium, quod daturus sum tibi.
 22. Tùm conveniam te ibi, & loquar tecum [de-super propitiatorio, ab-inter duos Cherubos, qui (erunt) super arca Testimonii, omne quod præcepturus sum tibi ad filios JIsraël.
 23. Prætereà facies [h] mensam lignorum (cedrorum) Schittim: duo cubiti (erunt) longitudo ejus; & cubitus, latitudo ejus, & cubitus & dimidius, altitudo ejus.
-24. Obduces autem eam auro puro: faciesque ei limbum (fertum) auri, circumcirca.
-25. Facies etiam illi tæniam palmi circumcirca; faciesque limbum (fertum) auri tæniæ ejus circumcirca.
+24. Obduces autem eam auro puro: faciesque ei limbum (sertum) auri, circumcirca.
+25. Facies etiam illi tæniam palmi circumcirca; faciesque limbum (sertum) auri tæniæ ejus circumcirca.
 26. Facies quoque ei quatuor annulos auri: dabisque annulos super quatuor angulos, qui (erunt) quatuor pedibus ejus.
 27. Propè tæniam erunt annuli, ut intrent vectes, ad portandum mensam.
 28. Vectes verò hos facies ex lignis (cedrorum) Schittim; obducesq; eos auro: ut portetur iis mensa.
@@ -875,8 +875,8 @@ CAEterum [a] Habitaculum facies (esse) decem aulæa: Xylinum intertextum, & hyac
 23. Duos insuper facies asseres pro angulis Habitaculi in cruribus duobus:
 24. Ita ut sint geminati (seu invicem inserti) deorsum, simulque sint geminati super capite suo (quisq;) ad annulum unum: sic fiet ambobus; (atq;) in duos angulos erunt.
 25. Ita erunt octo asseres; & bases eorum (ex) argento, sedecim (scil.) bases: duæ bases sub assere uno, & duæ bases sub assere altero.
-26. Posteà facies vectes (longos ex) lignis (cedrorum) Schittim: quinque pro afferibus lateris Habitaculi unius:
-27. Et quinque vectes pro afferibus lateris Habitaculi alterius; & quinque vectes pro afferibus lateris Habitaculi, ad crura mare (occidentem) versùs:
+26. Posteà facies vectes (longos ex) lignis (cedrorum) Schittim: quinque pro asseribus lateris Habitaculi unius:
+27. Et quinque vectes pro asseribus lateris Habitaculi alterius; & quinque vectes pro asseribus lateris Habitaculi, ad crura mare (occidentem) versùs:
 28. Ita ut vectis medius in medio asserum penetret ab extremitate ad extremitatem.
 29. Asseres verò ipsos obduces auro: & annulos eorum facies (ex) auro, receptacula vectibus: etiamque obduces vectes auro.
 30. Tùm eriges Habitaculum; juxta modum ejus, quem [d] videre factus es in monte.
@@ -989,7 +989,7 @@ Hoc autem (est) verbum, [a] quod facies eis, ad sanctificandum eos, ut ministeri
 19. Pòst sumes arietem secundum: & quum imposuerint Aharon & filii ejus manus suas super caput arietis:
 20. Mactabis arietem, & sumes de sanguine ejus, dabisque super auriculam auris Aharonis, & super auriculam auris filiorum ejus dextræ; & super pollicem manus eorum dextræ,
 <!-- p. 119 | phys 143 | good -->
-træ, & super pollicem pedis eorum dextri: at sparges (reliquum) sanguinem super altare circumcirca.
+& super pollicem pedis eorum dextri: at sparges (reliquum) sanguinem super altare circumcirca.
 21. Mox sumes de sanguine, qui super altari, & de oleo unctionis, & sparges super Aharonem, & super vestes ejus, ac super filios ejus, & super vestes filiorum ejus cum eo: tùm sanctus erit ipse, & vestes ejus, & filii ejus, & vestes filiorum ejus cum eo.
 22. Denique sumes de ariete adipem, & caudam, & adipem tegentem intestina, & reticulum jecoris, & duos renes, adipemque, qui super iis, & armum dextrum: quia aries impletionum est.
 23. Item tractam panis unam, & placentam panis olei unam, & laganum unum, è corbe azymorum, quæ coràm JEHOVAH:
@@ -1245,7 +1245,7 @@ Fecit itaque Bezaleel, & Oholiab, & omnis vir sapiens corde, cui dedit JEHOVAH s
 3. Acceperuntque à-coram Mose omnem Therumam (sublationem,) quam adduxerunt filii JIsraëlis ad opus ministerii sanctitatis, ad faciendum hoc. Cùm autem illi adducerent ad ipsum adhuc spontaneum donum singulis manè:
 4. Venerunt omnes sapientes, facientes omne opus sanctitatis, vir, vir ab opere suo, quod ipsi facientes (erant;)
 5. Dixeruntque ad Mosen, dicendo; Multiplicant populus adducere, plus quàm sufficit ministerio ad opus, quod præcepit JEHOVAH facere illud.
-6. Ideò præcepit Moses, ut promulgarent vocem per castra, dicendo; Vir aut fœmina ne faciant amplùs
+6. Ideò præcepit Moses, ut promulgarent vocem per castra, dicendo; Vir aut fœmina ne faciant ampliùs
 <!-- p. 130 | phys 154 | good -->
 opus in Therumam (sublationem) sanctitatis. Tùm continuit se populus ab adducendo.
 7. Nam (quod ad) opus; Fuit sufficientia eorum pro omni opere, ad faciendum illud: quin abundantia erat (illis.)
@@ -1274,8 +1274,8 @@ opus in Therumam (sublationem) sanctitatis. Tùm continuit se populus ab adducen
 30. Atque sic erant octo asseres, & bases eorum (ex) argento; sedecim
 <!-- p. 131 | phys 155 | good -->
 bases: duæ bases, duæ bases sub affere quoque.
-31. Pòst fecit vectes lignorum (cedrorum) Schittim quinque, pro afferibus lateris Habitaculi primi.
-32. Et quinque vectes pro afferibus lateris Habitaculi secundi: & quinque vectes pro afferibus Habitaculi, (qui) cruribus (erant) versùs mare (occidentem.)
+31. Pòst fecit vectes lignorum (cedrorum) Schittim quinque, pro asseribus lateris Habitaculi primi.
+32. Et quinque vectes pro asseribus lateris Habitaculi secundi: & quinque vectes pro asseribus Habitaculi, (qui) cruribus (erant) versùs mare (occidentem.)
 33. Et fecit quidem vectem (quemque) medium: ita ut penetraret (quisque) per medium afferum ab extremitate ad extremitatem.
 34. Denique afferes obduxit auro; annulosque eorum fecit (ex) auro, receptacula pro vectibus: itemque obduxit vectes auro.
 35. Porrò fecit velum (ex) hyacinthino, & purpura, & coccineo dibapho,& xylino intertexto; opus excogitantis fecit illud, Cherubim (nimirum.)

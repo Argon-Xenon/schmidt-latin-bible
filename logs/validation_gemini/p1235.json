@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 846,
+   "found_on_page": true,
+   "printed_form": "salutares",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s: ſalutares"
+  }
+ ],
+ "phys_page": 1235,
+ "items": [
+  846
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1943,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.00163725,
+  "credits": 0.32745,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:19.003250+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

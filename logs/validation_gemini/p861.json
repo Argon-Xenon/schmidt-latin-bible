@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 539,
+   "found_on_page": true,
+   "printed_form": "loculi.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with period"
+  },
+  {
+   "id": 540,
+   "found_on_page": true,
+   "printed_form": "offi.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with ff, not ss; long s has no crossbar, but this has 'ff'"
+  }
+ ],
+ "phys_page": 861,
+ "items": [
+  539,
+  540
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1989,
+  "output_tokens": 97,
+  "thoughts_tokens": 0,
+  "usd": 0.0018555,
+  "credits": 0.3711,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:09.901770+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

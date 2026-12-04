@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1192,
+   "found_on_page": true,
+   "printed_form": "debete",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: debe- / te"
+  }
+ ],
+ "phys_page": 1627,
+ "items": [
+  1192
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1931,
+  "output_tokens": 49,
+  "thoughts_tokens": 0,
+  "usd": 0.0016319999999999998,
+  "credits": 0.32639999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:30.896080+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

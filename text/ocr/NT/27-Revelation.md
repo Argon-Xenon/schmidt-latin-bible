@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1740-1762 (23 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1740-1762 (23 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (338.) | phys 1740 | good -->
 # APOCALYPSIS JOANNIS THEOLOGI.
@@ -185,7 +185,7 @@ Cæterùm post hæc vidi quatuor Angelos stantes super quatuor angulis terræ, r
 Quando tandem aperuit sigillum septimum, factum est silentium in cœlo, tanquam semihoram.
 2. Tùm vidi septem Angelos, qui coràm DEO steterunt: quibus datæ sunt septem tubæ.
 3. Alius verò Angelus venit, & constitit ad altare, habens thuribulum aureum, & dati sunt illi suffitus multi, ut daret precibus Sanctorum omnium super altare aureum, quod (erat) coràm throno.
-4. Ascendit ergò fumus suffutuum precibus Sanctorum, è manu Angeli, coram DEO.
+4. Ascendit ergò fumus suffituum precibus Sanctorum, è manu Angeli, coram DEO.
 5. Posteà sumsit Angelus thuribulum, & implevit illud igne altaris, projecitque in terram: unde factæ sunt voces, & tonitrua, & fulgura, & terræmotus.
 6. Cæterùm septem Angeli, qui habebant septem tubas, pararunt seipsos, ut clangerent.
 7. Primus itaque Angelus clanxit, factaque est grando & ignis mixtus sanguine, ceciditque super terram, ita ut tertia pars arborum combusta sit, & omne gramen viride exustum.

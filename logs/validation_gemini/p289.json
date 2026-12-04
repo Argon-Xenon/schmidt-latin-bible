@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 181,
+   "found_on_page": true,
+   "printed_form": "dama",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 182,
+   "found_on_page": true,
+   "printed_form": "suem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'ſuem'"
+  },
+  {
+   "id": 183,
+   "found_on_page": true,
+   "printed_form": "attagen",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 289,
+ "items": [
+  181,
+  182,
+  183
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2071,
+  "output_tokens": 112,
+  "thoughts_tokens": 0,
+  "usd": 0.00197325,
+  "credits": 0.39465,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:21.927580+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

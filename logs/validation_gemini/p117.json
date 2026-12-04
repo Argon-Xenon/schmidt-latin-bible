@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 74,
+   "found_on_page": true,
+   "printed_form": "mactræ",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with æ ligature"
+  },
+  {
+   "id": 75,
+   "found_on_page": true,
+   "printed_form": "minorennes.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed minorennes."
+  }
+ ],
+ "phys_page": 117,
+ "items": [
+  74,
+  75
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2009,
+  "output_tokens": 81,
+  "thoughts_tokens": 0,
+  "usd": 0.0018104999999999998,
+  "credits": 0.3621,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:36.275359+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1164,
+   "found_on_page": true,
+   "printed_form": "idolorũ",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with tilde abbreviation for m"
+  },
+  {
+   "id": 1165,
+   "found_on_page": true,
+   "printed_form": "circnmcidamini",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "misprint in text: n instead of m"
+  },
+  {
+   "id": 1166,
+   "found_on_page": true,
+   "printed_form": "suasit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1590,
+ "items": [
+  1164,
+  1165,
+  1166
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2087,
+  "output_tokens": 129,
+  "thoughts_tokens": 0,
+  "usd": 0.0020489999999999996,
+  "credits": 0.4097999999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:11.476263+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

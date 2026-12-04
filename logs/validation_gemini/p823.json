@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 507,
+   "found_on_page": true,
+   "printed_form": "deseruisti",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with t, not l"
+  },
+  {
+   "id": 508,
+   "found_on_page": true,
+   "printed_form": "exis,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "includes comma"
+  },
+  {
+   "id": 509,
+   "found_on_page": true,
+   "printed_form": "precer",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 823,
+ "items": [
+  507,
+  508,
+  509
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2142,
+  "output_tokens": 116,
+  "thoughts_tokens": 0,
+  "usd": 0.0020415,
+  "credits": 0.4083,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:05.379059+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

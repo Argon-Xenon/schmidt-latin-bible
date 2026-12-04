@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 352,
+   "found_on_page": true,
+   "printed_form": "servem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s: ſervem"
+  }
+ ],
+ "phys_page": 538,
+ "items": [
+  352
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1935,
+  "output_tokens": 46,
+  "thoughts_tokens": 0,
+  "usd": 0.00162375,
+  "credits": 0.32475,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:04.910384+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

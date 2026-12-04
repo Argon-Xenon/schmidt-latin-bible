@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1019,
+   "found_on_page": true,
+   "printed_form": "finiam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1020,
+   "found_on_page": true,
+   "printed_form": "ablationem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1388,
+ "items": [
+  1019,
+  1020
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2083,
+  "output_tokens": 76,
+  "thoughts_tokens": 0,
+  "usd": 0.0018472500000000004,
+  "credits": 0.36945000000000006,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:45.425957+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

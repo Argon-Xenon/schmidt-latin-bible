@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 901,
+   "found_on_page": true,
+   "printed_form": "icto",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 902,
+   "found_on_page": true,
+   "printed_form": "sin",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s read as f"
+  },
+  {
+   "id": 903,
+   "found_on_page": true,
+   "printed_form": "afflictioni",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: affli-ctioni"
+  }
+ ],
+ "phys_page": 1264,
+ "items": [
+  901,
+  902,
+  903
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2037,
+  "output_tokens": 122,
+  "thoughts_tokens": 0,
+  "usd": 0.00198525,
+  "credits": 0.39705,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:06.794647+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

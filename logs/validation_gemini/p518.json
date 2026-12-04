@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 331,
+   "found_on_page": true,
+   "printed_form": "à- tecum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: à- / tecum"
+  }
+ ],
+ "phys_page": 518,
+ "items": [
+  331
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1998,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.0016897500000000003,
+  "credits": 0.33795000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:59.101409+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

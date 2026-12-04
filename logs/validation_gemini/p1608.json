@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1184,
+   "found_on_page": true,
+   "printed_form": "addidi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1185,
+   "found_on_page": true,
+   "printed_form": "coëgi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1608,
+ "items": [
+  1184,
+  1185
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2031,
+  "output_tokens": 76,
+  "thoughts_tokens": 0,
+  "usd": 0.00180825,
+  "credits": 0.36164999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:28.014588+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

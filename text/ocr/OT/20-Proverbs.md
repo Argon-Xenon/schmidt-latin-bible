@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 846-876 (31 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 846-876 (31 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 822 | phys 846 | good -->
 # PROVERBIA.
@@ -52,7 +52,7 @@ SI (ergò,) fili mi, acceperis sermones meos, & præcepta mea repones tecum:
 5. Tunc intelliges timorem JEHOVÆ; & scientiam DEI invenies.
 <!-- p. 824 | phys 848 | good -->
 6. Nam JEHOVAH dat scientiam: ex ore Ejus (est) scientia & intelligentia.
-7. Reponit rectis sapientiam; scuturn (est) ambulantibus in integritate:
+7. Reponit rectis sapientiam; scutum (est) ambulantibus in integritate:
 8. Ut servet vias judicii, & viam sanctorum Suorum custodiat.
 9. Tunc intelliges justitiam & judicium: & rectitudines (erit) omnis orbita boni.
 10. Veniet namque sapientia in cor tuum; & scientia animæ tuæ jucunda erit.
@@ -117,7 +117,7 @@ Audite, filii, disciplinam Patris; & attendite ad cognoscendum intelligentiam.
 5. Acquire sapientiam, acquire intelligentiam: ne obliviscere; nec declina à sermonibus oris mei.
 6. Ne desere eam, ut custodiat te: dilige eam, ut servet te.
 7. Principium sapientiæ, acquire sapientiam, & per omnem possessionem tuam acquire intelligentiam.
-8. Æstima eam, ut exaltette: honorabit te, si amplecteris eam.
+8. Æstima eam, ut exaltet te: honorabit te, si amplecteris eam.
 9. Dabit capiti tuo additamentum gratiæ: coronam ornatus tradet tibi.
 10. Audi (itaq,) fili mi, & accipe sermones meos, ut multiplicentur tibi anni vitæ.
 <!-- p. 826 | phys 850 | good -->
@@ -581,7 +581,7 @@ catinus pro auro (est:) sed probans corda (est) JEHOVAH.
 
 ## CAP. XIIX.
 {summary omitted}
-Desiderium (suum) quærit separans se: (&) in omnem sapientiam immiscabit se.
+Desiderium (suum) quærit separans se: (&) in omnem sapientiam immiscebit se.
 2. Non desiderabit stultus intelligentiam: sed ut se revelet cor suum.
 3. Cùm advenit impius, advenit contemtus etiam; & cum ignominia opprobrium.
 4. Aquæ profundæ (sunt) verba oris viri: fluvius scaturiens (est) fons sapientiæ.
@@ -691,7 +691,7 @@ Rivuli aquarum (est) cor Regis in manu JEHOVÆ: ad omne, quò voluerit, inclinab
 12. Erudit justus domum impii: pervertens impios in malum (abit.)
 13. Qui obturat aurem suam coràm clamore pauperis: etiam ipse clamabit, & non exaudietur.
 14. Donum in occulto extinguet iram; munusque in sinu, iram fortem.
-15. Gaudium (est) justo, facere judictum:
+15. Gaudium (est) justo, facere judicium:
 <!-- p. 842 | phys 866 | good -->
 sed terror (erit) operantibus iniquitatem.
 16. Homo aberrans à via intelligentiæ, in cœtu Rephaim quiescet.
@@ -717,7 +717,7 @@ Electum (est) nomen [a] præ divitiis multis: præ argento & auro gratia bona.
 2. Dives & pauper obviant: faciens omnes (est) JEHOVAH.
 3. Prudens prævidet malum, & occultat se: sed simplices transeunt, & puniuntur.
 4. Præmium mansuetudinis (est) timor JEHOVÆ, divitiæ, & gloria, & vita.
-5. Spinæ (&) laquei (funt) in via perversi: (ideò) custodiens animam suam procul aberit ab illis.
+5. Spinæ (&) laquei (sunt) in via perversi: (ideò) custodiens animam suam procul aberit ab illis.
 6. Initia [b] puerum de via ipsius: (tùm) etsi consenuerit, non recedet ab illa.
 7. Dives in pauperes dominabitur: & servus (erit) mutuo accipiens viro mutuo danti.
 8. Serens perversitatem metet iniquitatem: sed virga iræ ejus consumetur.
@@ -1034,7 +1034,7 @@ VErba Lemuelis Regis; doctrina, qua erudiit eum mater ejus.
 3. Ne des mulieribus vires tuas: & vias tuas ad extinguendum Reges.
 4. Ne Regibus, ô Lemuel, ne Regibus (mos sit) bibere vinum; & dominantibus sicera non (convenit.)
 5. Ne fortè bibat, & obliviscatur statuti: & mutet judicium omnium filiorum afflictionis.
-6. Date siceram pereunti, & vinum amaris anima.
+6. Date siceram pereunti, & vinum amarîs anima.
 7. Bibat & obliviscatur paupertatis suæ, & laboris sui non recordetur amplius.
 8. Aperi os tuum muto: ad judicium omnium filiorum transitus.
 9. Aperi os tuum judicando justitiam, & judicium miseri & egeni.

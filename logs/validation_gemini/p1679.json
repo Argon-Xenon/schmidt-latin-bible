@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1232,
+   "found_on_page": true,
+   "printed_form": "socie",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1233,
+   "found_on_page": true,
+   "printed_form": "excedit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1679,
+ "items": [
+  1232,
+  1233
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2013,
+  "output_tokens": 76,
+  "thoughts_tokens": 0,
+  "usd": 0.00179475,
+  "credits": 0.35895,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:41.936874+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

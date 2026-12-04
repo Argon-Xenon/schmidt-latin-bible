@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 236,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "spurious token from HTML entity encoding (&amp;) in OCR"
+  }
+ ],
+ "phys_page": 372,
+ "items": [
+  236
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1990,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.0016725,
+  "credits": 0.33449999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:12.919114+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

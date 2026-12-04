@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 265,
+   "found_on_page": true,
+   "printed_form": "mirè",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed in italics in parentheses as (mirè)"
+  }
+ ],
+ "phys_page": 417,
+ "items": [
+  265
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1936,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.001632,
+  "credits": 0.32639999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:43.695173+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

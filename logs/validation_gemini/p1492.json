@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1102,
+   "found_on_page": true,
+   "printed_form": "vesti",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "in parentheses: (vesti)"
+  },
+  {
+   "id": 1103,
+   "found_on_page": true,
+   "printed_form": "beneface-",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword/split across pages: line ends with 'beneface-'"
+  }
+ ],
+ "phys_page": 1492,
+ "items": [
+  1102,
+  1103
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2044,
+  "output_tokens": 94,
+  "thoughts_tokens": 0,
+  "usd": 0.0018854999999999998,
+  "credits": 0.37709999999999994,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:58.019765+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

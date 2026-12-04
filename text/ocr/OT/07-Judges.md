@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 354-389 (36 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 354-389 (36 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 330 | phys 354 | good -->
 # JUDICUM.
@@ -99,7 +99,7 @@ HÆ autem (sunt) [a] gentes, quas reliquit JEHOVAH, ad tentandum per eas JIsraë
 20. [Ehud autem ingressus fuerat ad ipsum, cum ipse sederet in cœnaculo refrigerii, quod ipsi soli (erat:)] dixit ergò Ehud; Verbum DEI mihi (est) ad te: tùm surrexit è throno.
 21. Et misit Ehud manum sinistræ suæ, accepitque gladium à-super femore dextræ suæ, & fixit illum in ventrem ejus.
 22. Intravitque etiam capulus post aciem, ac clausit adeps post aciem; quoniam non extraxit gladium è ventre ejus: exivit autem ab aversa parte.
-23. Exivit atem Ehud in conclave ordinum: clausitque januas cœnaculi super eo, & occlusit.
+23. Exivit autem Ehud in conclave ordinum: clausitque januas cœnaculi super eo, & occlusit.
 24. Vix ille egressus fuit, cum servi ejus venerunt, videruntque: sed, ecce, januæ cœnaculi occlusæ (erant:) dixerunt ergò; Utique tegens (est) ille pedes suos in conclavi cœnaculi æstivi.
 25. Itaque expectarunt, donéc puderet eos: sed, ecce, non (erat) ille aperiens januas cœnaculi: ideò sumserunt clavem, & aperuerunt; cùm, ecce, Dominus eorum jacens in terra erat mortuus.
 26. Ehud autem evaserat, dum illi morati sunt; cumque præterivisset Pesilim (locum,) evasit (inde porrò) in Seïram.
@@ -576,14 +576,14 @@ FUit autem vir de monte Ephrajim, nomenque ejus Michajehu.
 2. Ac dixit matri suæ; mille & centum (sicli) argenti, qui ablati tibi, & tu execrata es, etiamque dixisti in auribus meis; Ecce, hoc argentum mecum; ego abstuli id: dixit vero mater ejus; Benedictus (esto) fili mi, JEHOVÆ.
 3. Restituit itaque mille & centum
 <!-- p. 358 | phys 382 | good -->
-(ficlos) argenti matri suæ: sed dixit mater ejus; consecrando consecravi argentum JEHOVÆ è manu mea filio meo, ad faciendum sculptile & fusile: ideò restituo id tibi.
-4. Restituit, inquam, argentum matri suæ: tùm sumsit mater ejus ducentos (ficlos) argenti, deditque illud (argentum) conflatori, qui fecit (ex) eo sculptile & fusile: fuitque in domo Michajehu.
+(siclos) argenti matri suæ: sed dixit mater ejus; consecrando consecravi argentum JEHOVÆ è manu mea filio meo, ad faciendum sculptile & fusile: ideò restituo id tibi.
+4. Restituit, inquam, argentum matri suæ: tùm sumsit mater ejus ducentos (siclos) argenti, deditque illud (argentum) conflatori, qui fecit (ex) eo sculptile & fusile: fuitque in domo Michajehu.
 5. (Quod) verò (ad) virum Micham; (Erat) illi domus Dei, fecitque Ephodum, & Theraphim; ac implevit manum unius de filiis suis, ut esset ipsi in Sacerdotem.
 6. In diebus illis non (erat) Rex in Jisraël; vir, quod rectum in oculis ejus, faciebat.
 7. Fuit autem puer è Beth-lechem Jehudæ, de familia Jehudæ: sed Levita ipse (erat,) ibiq; is peregrinus erat.
 8. Abivit autem vir hic ex urbe, ex Beth-lechem Jehudæ, ad peregrinandum, ubi inveniret; ac venit (in) montem Ephrajim usque domum Michæ, ad faciendum iter suum.
 9. Cui dixit Michah; unde venis? dixit autem Levita ad eum; Ego è Beth lechem Jehudæ; ac ego eo ad peregrinandum, ubi invenero.
-10. Dixit ergò ei Michah; mane mecum; estoque mihi in patrem, & in Sacerdotem: ego verò dabo tibi decem (ficlos) argenti in annum, & pretium vestium, victumque tuum. Itaque ivit Levita.
+10. Dixit ergò ei Michah; mane mecum; estoque mihi in patrem, & in Sacerdotem: ego verò dabo tibi decem (siclos) argenti in annum, & pretium vestium, victumque tuum. Itaque ivit Levita.
 11. Et placuit Levitæ manere cum viro: fuitque puer illi, sicut unus de filiis ejus.
 12. Ideò implevit Michah manum Levitæ; ac fuit ei puer in Sacerdotem; fuitque in domo Michæ.
 13. Unde dixit Michah; nunc novi, quòd benefacturus sit JEHOVAH mihi; quia contigit mihi Levita in Sacerdotem.

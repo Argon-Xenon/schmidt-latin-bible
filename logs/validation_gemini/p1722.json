@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1261,
+   "found_on_page": true,
+   "printed_form": "hypocrisin",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s: hypocriſin"
+  }
+ ],
+ "phys_page": 1722,
+ "items": [
+  1261
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1958,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.0016560000000000001,
+  "credits": 0.3312,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:29.659200+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

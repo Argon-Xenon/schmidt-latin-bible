@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1451-1481 (31 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1451-1481 (31 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 47 | phys 1451 | good -->
 # Secundum MARCUM SANCTUM EVANGELIUM.
@@ -546,7 +546,7 @@ Deinde cœpit illis per parabolas dicere; [a] Vineam plantavit homo, & circumpos
 11. A domino factum est hoc, & est mirabile in oculis nostris.
 12. Tum quæsiverunt Ipsum comprehendere: sed timuerunt turbam: intellexerunt namque, quòd de illis parabolam dixisset. Relinquentes itaque Ipsum abiverunt (quidem.)
 13. Sed [c] mittunt ad Ipsum quosdam Pharisæorum & Herodianorum, ut Ipsum venarentur in verbo.
-14. Hi autem venerunt, & dixesunt
+14. Hi autem venerunt, & dixerunt
 <!-- p. 69 | phys 1473 | good -->
 Ipsi; Magister, scimus, quòd verax sis, & non curæ Tibi sit ullus: non enim respicis faciem hominum, sed in veritate viam DEI doces: Licetne censum Cæsari dare, annon? debemus dare, an non dare?
 15. At Ipse cognoscens illorum hypocrisin, dixit Illis; Quid Me tentatis? adferte Mihi denarium, ut videam.
@@ -756,7 +756,7 @@ locum, quod est, si interpreteris, Cranii locus.
 40. Erant verò etiam mulieres à longinquo spectantes, in quibus erat quoq; Maria Magdalena, & Maria Jacobi minoris, & Joses mater, & Salome.
 41. Quæ etiam, [l] quando in Galilæa erat, sequutæ erant Ipsum, & ministrabant Ipsi; aliæque multæ, quæ unà cum Ipso ascenderant in Hierosolymam.
 42. Deinde jamjam vespera facta [quoniam erat Parasceve, hoc est prosabbathum.]
-43. Venit [m] Josephus de Arimathæa, honestus Senator, qui & ipse erat expectans regnum DEI (qui) audens intravit ad Pilatum, petiitque corpus JESU.
+43. Venit [m] Josephus de Arimathæa, honestus Senator, qui & ipse erat expectans regnum DEI (qui) audiens intravit ad Pilatum, petiitque corpus JESU.
 44. Pilatus verò miratus est, num jam mortuus esset, ideoque ad se vocans Centurionem quæsivit eum, num pridem mortuus esset.
 45. Ac cognoscens à Centurione, donavit corpus Josepho.
 46. Qui postquam emit sindona, Ipsumque demisisset, involvit sindoni, deposuitque Ipsum in monumento, quod erat excisum in petra, ac advolvit lapidem ad ostium monumenti.
@@ -777,7 +777,7 @@ Posteà exacto Sabbatho [a] Maria Magdalena & Maria Jacobi, & Salome emerunt aro
 11. Hi verò audientes, quòd viveret, & visus esset ab illâ, non crediderunt.
 12. Post autem hæc [d] duobus ex iis ambulantibus manifestatus est in alia formâ, cùm abirent in agrum.
 13. Qui etiam abeuntes annunciarunt reliquis: neque his crediderunt.
-14. (Quare) tandem, cùm illi accumberent, Undecim (discipulis) manifestatus est, & reprehendit incredulitatem illorum, & duritiem cordis, quòd iis, qui viderant Ipsum resuscatatum non credidissent.
+14. (Quare) tandem, cùm illi accumberent, Undecim (discipulis) manifestatus est, & reprehendit incredulitatem illorum, & duritiem cordis, quòd iis, qui viderant Ipsum resuscitatum non credidissent.
 15. Dixit denique illis; [e] Euntes in mundum universum, prædicate Evangelium omni creaturæ.
 16. Qui crediderit & baptizatus fuerit, salvabitur: qui verò non crediderit, condemnabitur.
 17. Signa verò credentes hæc sequentur: [f] in Nomine Meo dæmonia ejicient; linguis [g] loquentur novis.

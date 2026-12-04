@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1200,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "top of col. 1 starts with 'gamur, ut non...'; the OCR duplicated it"
+  },
+  {
+   "id": 1201,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "split across line: 'seor- / sim'"
+  }
+ ],
+ "phys_page": 1643,
+ "items": [
+  1200,
+  1201
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2000,
+  "output_tokens": 102,
+  "thoughts_tokens": 0,
+  "usd": 0.0018825,
+  "credits": 0.3765,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:20.749278+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

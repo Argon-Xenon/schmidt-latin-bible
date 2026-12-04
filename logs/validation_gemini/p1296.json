@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 931,
+   "found_on_page": true,
+   "printed_form": "promtitudi-nis",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: promtitudi- / nis"
+  },
+  {
+   "id": 932,
+   "found_on_page": true,
+   "printed_form": "sono",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 1296,
+ "items": [
+  931,
+  932
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2021,
+  "output_tokens": 88,
+  "thoughts_tokens": 0,
+  "usd": 0.0018457499999999997,
+  "credits": 0.3691499999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:09.666978+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

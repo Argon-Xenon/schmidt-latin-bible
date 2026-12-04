@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1206,
+   "found_on_page": true,
+   "printed_form": "carneis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1652,
+ "items": [
+  1206
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1952,
+  "output_tokens": 39,
+  "thoughts_tokens": 0,
+  "usd": 0.0016102500000000001,
+  "credits": 0.32205,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:41.028141+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

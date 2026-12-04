@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1161,
+   "found_on_page": true,
+   "printed_form": "sivit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'ſivit'"
+  },
+  {
+   "id": 1162,
+   "found_on_page": true,
+   "printed_form": "utimmanerent",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed run together across line break 'utimmane-rent'"
+  }
+ ],
+ "phys_page": 1588,
+ "items": [
+  1161,
+  1162
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1993,
+  "output_tokens": 93,
+  "thoughts_tokens": 0,
+  "usd": 0.0018435,
+  "credits": 0.3687,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:15.941631+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

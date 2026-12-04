@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 531,
+   "found_on_page": true,
+   "printed_form": "robores",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 532,
+   "found_on_page": true,
+   "printed_form": "inquis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed in italics: (inquis)"
+  }
+ ],
+ "phys_page": 851,
+ "items": [
+  531,
+  532
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1993,
+  "output_tokens": 81,
+  "thoughts_tokens": 0,
+  "usd": 0.0017985,
+  "credits": 0.35969999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:05.044416+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

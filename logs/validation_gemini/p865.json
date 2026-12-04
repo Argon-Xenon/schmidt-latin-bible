@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 543,
+   "found_on_page": true,
+   "printed_form": "judicium",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated ju-dicium at end of column"
+  }
+ ],
+ "phys_page": 865,
+ "items": [
+  543
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1923,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.00162975,
+  "credits": 0.32594999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:11.399473+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

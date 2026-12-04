@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 382,
+   "found_on_page": true,
+   "printed_form": "vidis:",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "top left line begins 'vidis: sed'"
+  },
+  {
+   "id": 383,
+   "found_on_page": true,
+   "printed_form": "serram,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with long s and comma: serram,"
+  }
+ ],
+ "phys_page": 601,
+ "items": [
+  382,
+  383
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2135,
+  "output_tokens": 93,
+  "thoughts_tokens": 0,
+  "usd": 0.0019500000000000003,
+  "credits": 0.39000000000000007,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:17.801940+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

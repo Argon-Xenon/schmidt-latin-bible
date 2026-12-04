@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 743,
+   "found_on_page": true,
+   "printed_form": "tectorium",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 744,
+   "found_on_page": true,
+   "printed_form": "postis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1104,
+ "items": [
+  743,
+  744
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2005,
+  "output_tokens": 74,
+  "thoughts_tokens": 0,
+  "usd": 0.0017812499999999998,
+  "credits": 0.35624999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:54.876632+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

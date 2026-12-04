@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 784,
+   "found_on_page": true,
+   "printed_form": "melolontha",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: melo-lontha"
+  }
+ ],
+ "phys_page": 1148,
+ "items": [
+  784
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1940,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.0016425,
+  "credits": 0.3285,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:52.320641+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

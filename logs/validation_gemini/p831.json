@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 517,
+   "found_on_page": true,
+   "printed_form": "attendo",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with an accent or dot: attêndo or attendo."
+  }
+ ],
+ "phys_page": 831,
+ "items": [
+  517
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1919,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.0016305,
+  "credits": 0.3261,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:02.609399+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

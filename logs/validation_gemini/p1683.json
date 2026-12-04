@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1238,
+   "found_on_page": true,
+   "printed_form": "hereditatis.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1683,
+ "items": [
+  1238
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1924,
+  "output_tokens": 41,
+  "thoughts_tokens": 0,
+  "usd": 0.0015967499999999999,
+  "credits": 0.31934999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:45.197352+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

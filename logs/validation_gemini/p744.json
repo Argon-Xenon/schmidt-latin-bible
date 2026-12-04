@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 460,
+   "found_on_page": true,
+   "printed_form": "juventa",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: ju- / venta"
+  }
+ ],
+ "phys_page": 744,
+ "items": [
+  460
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1921,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.00162075,
+  "credits": 0.32415,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:43.469506+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 373,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "spurious repeat from preceding page (Jerachme-elis); top line begins 'elis, primogeniti'"
+  }
+ ],
+ "phys_page": 575,
+ "items": [
+  373
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1942,
+  "output_tokens": 57,
+  "thoughts_tokens": 0,
+  "usd": 0.0016702499999999999,
+  "credits": 0.33404999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:18.289508+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

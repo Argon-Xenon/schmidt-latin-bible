@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1650-1662 (13 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1650-1662 (13 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (246.) | phys 1650 | good -->
 # EPISTOLA II. AD CORINTHIOS.
@@ -173,7 +173,7 @@ Notam autem facimus vobis, fratres, gratiam DEI datam in Ecclesiis Macedoniæ.
 4. Adeò ut cum multa adhortatione precati sint nos, quò gratiam, & communicationem subministrationis, quæ in sanctos sit, nos acciperemus.
 5. Et non, sicut speraveramus, sed seipsos dederunt primo DOMINO, tum nobis per voluntatem DEI:
 6. Unde nos rogavimus Titum, ut, sicut prius cœperat, sic etiam perficeret apud vos eandem gratiam.
-7. Nimirum sicut in omni abundatis, (in) fide, (in) verbo, (in) cognitioste,
+7. Nimirum sicut in omni abundatis, (in) fide, (in) verbo, (in) cognitio,
 <!-- p. 253 | phys 1657 | good -->
 & omni studio, etiamque eo, qui ex vobis erga nos est, amore, ut etiam in hac gratia abundetis.
 8. Non (tamen) per mandatum dico, sed per aliorum studium, etiam ingenuitatem vestræ dilectionis probo.
@@ -224,9 +224,9 @@ IPse verò ego Paulus hortor vos per mansuetudinem & æquitatem CHRISTI, qui jux
 7. Num spectatis ea, quæ ante faciem (sunt?) Si quis confidit sibi ipsi quòd CHRISTI sit, hoc putato rursus à seipso, quòd sicut ipse CHRISTI, sic & nos CHRISTI (simus.)
 8. Quòd si verò etiam amplius quid gloriaturus essem de potestate nostra, quam dedit Dominus nobis ad ædificationem,
 <!-- p. 255 | phys 1659 | good -->
-cationem, & non ad destructionem vestram, non pudesierem.
+& non ad destructionem vestram, non pudefierem.
 9. Ne videar, quasi perterream vos per epistolas.
-10. Quia Epistolæ quidem, inquiunt, graves & validæ (sunt,) sed præsentia corporis infirma, & sermo comtemtilis.
+10. Quia Epistolæ quidem, inquiunt, graves & validæ (sunt,) sed præsentia corporis infirma, & sermo temtilis.
 11. Hoc existimato talis, quòd quales sumus sermone per epistolas absentes, tales etiam præsentes opere.
 12. Non enim audemus assimilare vel comparare nos ipsos quibusdam, qui seipsos commendant: sed isti in seipsis seipsos metientes & comparantes seipsos sibi ipsis, non prudentes sunt.
 13. Nos verò non de immensis gloriamur, sed juxta mensuram regulæ, quam nobis admensus est DEUS, mensuram (scilicet;) ut perveniremus etiam ad vos.
@@ -240,10 +240,10 @@ cationem, & non ad destructionem vestram, non pudesierem.
 UTinam sustineretis meam paululum stultitiam: sed sustinebitis etiam me.
 2. Nam æmulor propter vos zelo DEI. Desponsavi enim vos uni viro, virginem puram ut sisterem CHRISTO.
 3. Vereor autem, ne fortè, sicut [a] serpens Evam decepit per astutiam suam, sic corrumpantur sensus vestri à simplicitate, quæ in CHRISTO (aversi.)
-4. Si namque quidem aliquis veniret, & alium CHRISTUM prædicaret, quem non prædicassemus, aut Spiritum alium acciperetis, quem non accepiffetis, aut Evangelium aliud, quod non recepissetis, benè sustineretis.
+4. Si namque quidem aliquis veniret, & alium CHRISTUM prædicaret, quem non prædicassemus, aut Spiritum alium acciperetis, quem non accepissetis, aut Evangelium aliud, quod non recepissetis, benè sustineretis.
 5. Arbitror enim, nihil me minorem fuisse supremis Apostolis.
 6. Quòd si verò etiam idiota (sim) sermone, at non cognitione: sed in omni manifesti facti per omnia inter vos.
-7. Aut peccatumne feci, dum me ipsum humiliavi, ut vos exaltaremini? quòd gratis Evangelium DEI exangelizavi vobis?
+7. Aut peccatumne feci, dum me ipsum humiliavi, ut vos exaltaremini? quòd gratis Evangelium DEI evangelizavi vobis?
 8. Alias Ecclesias spoliavi, dum accepi stipendium ad vestrum ministerium.
 9. Etiam præsens apud vos, & defectum patiens, non tamen segnior factus sum erga quenquam. Nam defectum meum suppleverunt fratres, qui venerunt ex Macedonia: unde in omni (re) non gravem vobis meipsum conservavi, & conservabo.
 10. Est veritas CHRISTI in me, quòd non futurum sit, ut gloriatio hæc obstruatur

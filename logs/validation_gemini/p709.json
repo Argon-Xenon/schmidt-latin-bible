@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 425,
+   "found_on_page": true,
+   "printed_form": "genitis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 426,
+   "found_on_page": true,
+   "printed_form": "à-coràm",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines"
+  },
+  {
+   "id": 427,
+   "found_on_page": true,
+   "printed_form": "lætabatur",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 709,
+ "items": [
+  425,
+  426,
+  427
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2153,
+  "output_tokens": 115,
+  "thoughts_tokens": 0,
+  "usd": 0.002046,
+  "credits": 0.4092,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:26.284389+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

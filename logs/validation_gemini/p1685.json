@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1240,
+   "found_on_page": true,
+   "printed_form": "indesinenter",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with long s: indeſinenter"
+  }
+ ],
+ "phys_page": 1685,
+ "items": [
+  1240
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1982,
+  "output_tokens": 49,
+  "thoughts_tokens": 0,
+  "usd": 0.0016702499999999999,
+  "credits": 0.33404999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:30.661104+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

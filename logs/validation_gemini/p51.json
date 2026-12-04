@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 40,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s: ſeorſim"
+  },
+  {
+   "id": 41,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "italic, printed ſeorſim"
+  }
+ ],
+ "phys_page": 51,
+ "items": [
+  40,
+  41
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1984,
+  "output_tokens": 90,
+  "thoughts_tokens": 0,
+  "usd": 0.0018255000000000003,
+  "credits": 0.36510000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:25.290926+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

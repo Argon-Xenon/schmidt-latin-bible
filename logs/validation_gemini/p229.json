@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 163,
+   "found_on_page": true,
+   "printed_form": "adque",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as adque"
+  }
+ ],
+ "phys_page": 229,
+ "items": [
+  163
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1965,
+  "output_tokens": 42,
+  "thoughts_tokens": 0,
+  "usd": 0.0016312500000000003,
+  "credits": 0.32625000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:11.667779+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "results": [
+  {
+   "id": 855,
+   "found_on_page": true,
+   "printed_form": "puros",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 856,
+   "found_on_page": true,
+   "printed_form": "occultat",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with two c's, OCR has three"
+  },
+  {
+   "id": 857,
+   "found_on_page": true,
+   "printed_form": "entium",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 858,
+   "found_on_page": true,
+   "printed_form": "curarum",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 1241,
+ "items": [
+  855,
+  856,
+  857,
+  858
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2195,
+  "output_tokens": 142,
+  "thoughts_tokens": 0,
+  "usd": 0.00217875,
+  "credits": 0.43575,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:04.813343+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

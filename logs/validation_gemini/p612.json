@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 386,
+   "found_on_page": true,
+   "printed_form": "argenteo",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 387,
+   "found_on_page": true,
+   "printed_form": "per manum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed as two separate words"
+  }
+ ],
+ "phys_page": 612,
+ "items": [
+  386,
+  387
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2086,
+  "output_tokens": 80,
+  "thoughts_tokens": 0,
+  "usd": 0.0018645000000000003,
+  "credits": 0.37290000000000006,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:52.435572+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

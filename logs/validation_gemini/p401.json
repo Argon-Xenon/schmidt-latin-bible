@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 250,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "top of column 1 begins with 'divit', end of 'audivit' split from previous page; OCR duplicated 'divit'"
+  }
+ ],
+ "phys_page": 401,
+ "items": [
+  250
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1974,
+  "output_tokens": 62,
+  "thoughts_tokens": 0,
+  "usd": 0.0017130000000000001,
+  "credits": 0.3426,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:18.416631+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

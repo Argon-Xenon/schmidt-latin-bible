@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 206,
+   "found_on_page": true,
+   "printed_form": "feci te",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "split across line end: feci on next line after hyphen: Videre fe- / ci te"
+  }
+ ],
+ "phys_page": 317,
+ "items": [
+  206
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1961,
+  "output_tokens": 59,
+  "thoughts_tokens": 0,
+  "usd": 0.001692,
+  "credits": 0.3384,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:27.987407+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

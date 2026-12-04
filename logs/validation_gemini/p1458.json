@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1072,
+   "found_on_page": true,
+   "printed_form": "mus",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "word broken across line: paraboliſaveri- / mus"
+  },
+  {
+   "id": 1073,
+   "found_on_page": true,
+   "printed_form": "ſitam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 1458,
+ "items": [
+  1072,
+  1073
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1995,
+  "output_tokens": 88,
+  "thoughts_tokens": 0,
+  "usd": 0.0018262499999999997,
+  "credits": 0.36524999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:58.838882+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

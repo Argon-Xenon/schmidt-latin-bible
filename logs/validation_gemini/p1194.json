@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 828,
+   "found_on_page": true,
+   "printed_form": "volis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as shown (volis pedum)"
+  }
+ ],
+ "phys_page": 1194,
+ "items": [
+  828
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1946,
+  "output_tokens": 46,
+  "thoughts_tokens": 0,
+  "usd": 0.001632,
+  "credits": 0.32639999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:10.891175+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

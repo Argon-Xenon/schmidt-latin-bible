@@ -364,13 +364,17 @@ def main():
         import corrigenda_patches as CP
         clog=CP.apply_corrigenda(books); CP.write_log(clog,BASE/"notes/corrigenda_applied.md")
         stats["corrigenda_applied"]=sum(1 for r in clog if r["status"].startswith("APPLIED")); stats["corrigenda_flagged"]=sum(1 for r in clog if r["status"].startswith("FLAG")); stats["corrigenda_no_change"]=sum(1 for r in clog if r["status"].startswith("NO CHANGE"))
+    if os.environ.get("APPLY_VALIDATION_PATCHES","1")=="1":
+        import validation_patches as VP
+        vlog=VP.apply_patches(books); VP.write_log(vlog,BASE/"notes/validation_patches_applied.md",BASE/"notes/validation_patches_applied.tsv")
+        for k_ in ("APPLIED","CONFIRMED","UNCERTAIN","NOT APPLIED"): stats["validation_patches_"+k_.lower().replace(" ","_")]=sum(1 for r in vlog if r["status"].startswith(k_))
     report=collections.OrderedDict(); rows=[]
     for d_ in ("front","OT","Apocrypha","NT"): (BASE/"ocr"/d_).mkdir(parents=True,exist_ok=True)
     sumdir=BASE/"ocr/work/summaries"; sumdir.mkdir(parents=True,exist_ok=True)
     for b in books:
         fn=f"{b['num']:02d}-{b['name']}.md"; path=BASE/"ocr"/b["dir"]/fn
         pages=b["pages"]
-        hdr=f"<!-- Schmidt 1708 (SLUB id345528360), phys pages {pages[0]}-{pages[-1]} ({len(pages)} pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({{summary omitted}}), see ocr/work/summaries. -->\n\n"
+        hdr=f"<!-- Schmidt 1708 (SLUB id345528360), phys pages {pages[0]}-{pages[-1]} ({len(pages)} pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({{summary omitted}}), see ocr/work/summaries. -->\n\n"
         path.write_text(hdr+"\n".join(b["lines"])+"\n")
         if b["sum"]: (sumdir/f"{b['dir']}-{fn}").write_text("\n\n".join(f"phys {n}: {s}" for n,s in b["sum"])+"\n")
         an,diffs,unterm,merged,nch=verse_report(b["lines"],b["kjv"]) if b["dir"] in ("OT","NT","Apocrypha") and b["num"]>0 else ([],{},[],[],0)

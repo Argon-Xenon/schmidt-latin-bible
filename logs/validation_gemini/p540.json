@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 355,
+   "found_on_page": true,
+   "printed_form": "revivificaffet",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with double f (revivificaffet) instead of double long s"
+  }
+ ],
+ "phys_page": 540,
+ "items": [
+  355
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2005,
+  "output_tokens": 57,
+  "thoughts_tokens": 0,
+  "usd": 0.0017174999999999998,
+  "credits": 0.34349999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:41.173961+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

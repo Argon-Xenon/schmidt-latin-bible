@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1100,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "the top of col. 1 begins 'lius es DEI' continuing from previous page; 'lius' is not duplicated"
+  },
+  {
+   "id": 1101,
+   "found_on_page": true,
+   "printed_form": "cœcis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1489,
+ "items": [
+  1100,
+  1101
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2022,
+  "output_tokens": 97,
+  "thoughts_tokens": 0,
+  "usd": 0.00188025,
+  "credits": 0.37605,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:01.557671+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

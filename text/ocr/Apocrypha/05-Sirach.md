@@ -1,11 +1,11 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1253-1301 (49 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1253-1301 (49 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 57 | phys 1253 | good -->
 # SAPIENTIA SIRACH
 ## PRÆFATIO.
 Cum multa & magna nobis per legem, & Prophetas, & alios, qui post ipsos secuti sunt, tradita sint, propter quæ decens est laudare Israëlem (de) disciplina & sapientia, & quemadmodum non tantùm eos, qui legunt, decens est scientes fieri, sed etiam iis, qui foris (sunt,) posse, qui disciplinam amant, utiles esse, tum dicentes, tum scribentes: Avus meus Jesus plurimum seipsum dans in Legis & Prophetarum & aliorum paternórum librorum lectionem, & in his magnum habitum postquam sibi fecit, commotus est etiam ipse conscribere aliquid eorum, quæ ad disciplinam & sapientiam pertinent, ut discere cupientes & horum facti participes, multò magis augescant per legalem vitam. Moniti ergò sitis, cum benevolentia & attentione lectionem instituere, & veniam dare in (iis, in) quibus videmur, quantum ad interpretationem dum studemus, quibusdam verborum non satisfacere; non enim idem possunt ea, quando in seipsis Hebraicè dicuntur, & quando transferuntur in aliam linguam. Non tantùm verò hæc, sed etiam ipsa Lex, & Prophetiæ,
 <!-- p. 58 | phys 1254 | good -->
-tiæ, & alii librorum non exiguam habent differentiam, cum in seipsis dicuntur. In octavo enim & trigesimo anno sub Evergete Rege adveniens in Ægyptum, & per tempus commoratus, inveni non exiguæ disciplinæ viaticum. Maximè necessarium (ideò) proposui ipse adhibere aliquod studium & laboris diligentiam interpretandi hunc librum. Multam enim vigilantiam & scientiam adhibens in illo intervallo temporis, ut ad finem deductum librum ederemus, & ut iis, qui in peregrinatione cupiunt discere, præpararemus mores in lege vivendi.
+& alii librorum non exiguam habent differentiam, cum in seipsis dicuntur. In octavo enim & trigesimo anno sub Evergete Rege adveniens in Ægyptum, & per tempus commoratus, inveni non exiguæ disciplinæ viaticum. Maximè necessarium (ideò) proposui ipse adhibere aliquod studium & laboris diligentiam interpretandi hunc librum. Multam enim vigilantiam & scientiam adhibens in illo intervallo temporis, ut ad finem deductum librum ederemus, & ut iis, qui in peregrinatione cupiunt discere, præpararemus mores in lege vivendi.
 
 ## CAP. I.
 Omnis sapientia à DEO, & cum Ipso est in æternum.
@@ -360,7 +360,7 @@ SI benefacis, cognosce cui facias, tum erit gratia bonis tuis.
 Qui tangit picem, inquinabitur (ea,) & qui communionem habet cum superbo, assimilabitur ei.
 2. Onus super te ne tollas, cum fortiori te & ditiori ne communionem habe. Quam communionem habebit olla cum lebete? hæc (enim) allidetur, & hæc conteretur.
 3. Dives (si) injuriam facit, ipse etiam amplius comminatur: pauper (si) injuriam passus est, ipse amplius deprecabitur.
-4. Si utilis ei eris, utetur te; fin defeceris, deferet te.
+4. Si utilis ei eris, utetur te; sin defeceris, deferet te.
 5. Si habueris (cibum,) convivet tecum, & inanem faciet te; ipse tamen non laborabit.
 6. (Si) opus habuerit te, tum seducet te, & arridebit tibi, & faciet tibi spem: loquetur tibi bona, & dicet, quæ necessitas tua?
 7. Et pudefaciet te cibis suis, donec evacuabit te bis aut ter, & in extremo deridebit te: post hæc aspiciet te, sed derelinquet te, & caput suum movebit super te.
@@ -391,7 +391,7 @@ Beatus vir, qui non labitur ore suo, & non pungitur dolore peccati.
 4. Qui colligit ab anima sua, colligit aliis, & in bonis ipsius voluptatem habebunt alii.
 5. Qui sibi ipsi malus (est,) cuinam bonus erit? & non lætabitur pecuniis suis.
 6. Eo, qui invidet sibi ipsi, non est pejor: & hoc (est) retributio malitiæ ejus.
-7. Eteamsi benefaciat, in oblivione (ignoranler) facit, & in extremis manifestabit malitiam suam.
+7. Eteamsi benefaciat, in oblivione (ignoranter) facit, & in extremis manifestabit malitiam suam.
 8. Malus (est) invidens oculo, avertens faciem, & despiciens animas.
 9. Avari oculus non impletur portione, & injustitia prava exsiccat animam.
 10. Oculus malus invidens (est) super pane, & indigens (est) super mensa sua.
@@ -406,7 +406,7 @@ Beatus vir, qui non labitur ore suo, & non pungitur dolore peccati.
 19. Omne opus putrescens deficit, & qui operatur illud, cum eo commeabit.
 20. Beatus vir, qui in sapientia moritur,
 <!-- p. 70 | phys 1266 | good -->
-ritur, & qui in intelligentia sua disserit,
+& qui in intelligentia sua disserit,
 21. Qui expendit vias ejus cum corde suo, etiam in occultis ejus intelligetur.
 22. Exi post eam sicut investigator, & in introitibus ejus insidiare.
 23. Qui prospicit per fenestras ejus, etiam ad januas ejus auscultabit.
@@ -512,7 +512,7 @@ Qui vivit in seculum, creavit omnia unà.
 10. Proptereà longanimis fuit Dominus super illis, & effudit super illos misericordiam suam.
 11. Vidit & cognovit exitum eorum,
 <!-- p. 73 | phys 1269 | good -->
-rum, quòd malus, proptereà multiplicavit reconciliationem Suam.
+quòd malus, proptereà multiplicavit reconciliationem Suam.
 12. Misericordia hominis (est) super proximum suum, misericordia verò Domini super omnem carnem; redarguens (est) & erudiens & docens & convertens sicut pastor gregem suum.
 13. Admittentium disciplinam miseretur, & festinantium ad judicia Ipsius.
 14. Fili, in bonis ne des maculam, & in omni datione afflictionem sermonum.
@@ -636,7 +636,7 @@ onus, in labio verò intelligentis invenietur gratia.
 27. Quando execratur impius Satanam, ipse execratur animam suam.
 28. Inquinat suam ipsius animam susurro, & in vicinia odio habebitur.
 ## CAP. XXII.
-Lapidi conspurcato similis est piger, & omnis exsiblat ignominiam ejus.
+Lapidi conspurcato similis est piger, & omnis exsibilat ignominiam ejus.
 2. Acervo stercorum comparatur piger, omnis qui tollit eum, excutit manum.
 3. Pudor patris (est) in generatione ineruditi: filia verò in damno erit.
 4. Filia prudens hæreditabit virum suum: sed pudefaciens in dolorem generantis (erit.)
@@ -1144,7 +1144,7 @@ Honora medicum ad necessitatem honoribus ejus, nam etiam illum creavit Dominus.
 18. A dolore enim evenit mors, & dolor cordis inflectit robur.
 <!-- p. 92 | phys 1288 | good -->
 19. In abductione advenit etiam luctus,& vita pauperis juxta corda.
-20. Ne des in luctum cor tuum, defiste ab eo memor extremorum.
+20. Ne des in luctum cor tuum, desiste ab eo memor extremorum.
 21. Ne obliviscare, non enim est reditus: & illi non proderis, tibi ipsi verò nocebis.
 22. Memento judicii ejus, quod sic sicut etiam tuum: mihi heri & tibi hodie.
 23. In requie mortui requiem da memoriali ejus, & consolationem accipe super eo in exitu spiritus ejus.
@@ -1161,7 +1161,7 @@ Honora medicum ad necessitatem honoribus ejus, nam etiam illum creavit Dominus.
 34. Sed creaturam seculi firmabunt, & preces eorum (erunt) in operatione artis.
 
 ## CAP. XXXIX.
-NIsi qui tradiderit animam suam & meditabiturin lege Altissimi. Sapientiam omnium antiquorum exquiret, & in prophetiis occupabitur.
+NIsi qui tradiderit animam suam & meditabitur in lege Altissimi. Sapientiam omnium antiquorum exquiret, & in prophetiis occupabitur.
 2. Enarrationes virorum famosorum conservabit, & in strophis parabolarum simul incedet.
 3. Abscondita proverbiorum exquiret, & in ænigmatis parabolarum conversabitur.
 4. In medio magnatum ministrabit, ac coram duce videbitur: in terra alienarum gentium pertransibit, bona enim & mala inter homines tentavit.
@@ -1396,7 +1396,7 @@ Fortis in bellis (erat) Jesus Nave, & successor Mosis in Prophetiis: qui factus 
 14. In lege Domini judicavit Syn-agogam, & visitavit Dominus Jaco-bum.
 15. In fide sua inventus est accu-ratus Propheta, & cognitus est in fide sua fidelis visione.
 16. Et invocavit Dominum Do-minatorem, cum affligerent hostes ipsius circumcirca, per oblationem agni lactentis.
-17. Et tonuit de cœlo Dominus, & in fono magno auditam fecit vo-cem Suam.
+17. Et tonuit de cœlo Dominus, & in sono magno auditam fecit vo-cem Suam.
 18. Et contrivit duces Tyriorum, & omnes principes Philistæorum.
 19. Et ante tempus dormitionis seculi contestatus est coram Domino & Christo; pecunias & usque ad
 <!-- p. 101 | phys 1297 | good -->

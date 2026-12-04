@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 878,
+   "found_on_page": true,
+   "printed_form": "cavitatibus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 879,
+   "found_on_page": true,
+   "printed_form": "magias",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1251,
+ "items": [
+  878,
+  879
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2028,
+  "output_tokens": 74,
+  "thoughts_tokens": 0,
+  "usd": 0.0017984999999999998,
+  "credits": 0.35969999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:18.120335+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

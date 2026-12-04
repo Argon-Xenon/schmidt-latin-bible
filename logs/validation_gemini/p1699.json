@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1252,
+   "found_on_page": true,
+   "printed_form": "qu",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "broken line/word: 'qu' split before footnote marker '[a] judicaturus' or 'qui' with faint i"
+  }
+ ],
+ "phys_page": 1699,
+ "items": [
+  1252
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1940,
+  "output_tokens": 65,
+  "thoughts_tokens": 0,
+  "usd": 0.0016987500000000002,
+  "credits": 0.33975000000000005,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:28.665408+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

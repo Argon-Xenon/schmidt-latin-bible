@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 680,
+   "found_on_page": true,
+   "printed_form": "iens",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 681,
+   "found_on_page": true,
+   "printed_form": "ores",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1020,
+ "items": [
+  680,
+  681
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2059,
+  "output_tokens": 71,
+  "thoughts_tokens": 0,
+  "usd": 0.0018105,
+  "credits": 0.3621,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:44.783791+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

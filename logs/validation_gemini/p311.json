@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 195,
+   "found_on_page": true,
+   "printed_form": "ames",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 196,
+   "found_on_page": true,
+   "printed_form": "eligas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 197,
+   "found_on_page": true,
+   "printed_form": "ames",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 311,
+ "items": [
+  195,
+  196,
+  197
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2214,
+  "output_tokens": 106,
+  "thoughts_tokens": 0,
+  "usd": 0.002058,
+  "credits": 0.41159999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:36.194496+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

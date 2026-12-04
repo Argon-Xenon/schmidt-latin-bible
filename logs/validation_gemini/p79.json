@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 56,
+   "found_on_page": true,
+   "printed_form": "discerpendo",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ocr split discerpendo into discer pendo"
+  }
+ ],
+ "phys_page": 79,
+ "items": [
+  56
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1933,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.0016297500000000001,
+  "credits": 0.32595,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:27.100618+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

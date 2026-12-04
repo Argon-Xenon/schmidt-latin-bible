@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 443-482 (40 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 443-482 (40 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (419) | phys 443 | good -->
 # II. SAMUELIS.
@@ -145,7 +145,7 @@ Posteà venerunt omnes tribus Jisraëlis ad Davidem Chebronem, dixeruntque dicen
 8. Dixerat autem David in die istoc; Quisquis (erit) percussor Jebusæi, & attigerit canalem, ac cœcos atque claudos, invisos animæ Davidis (&c.) Proptereà dicunt; cœcus & claudus non veniet in domum.
 9. Tùm habitavit David in munimento, vocavitque illud urbem Davidis:
 <!-- p. 426 | phys 450 | good -->
-vidis: ac ædificavit David circumcirca, à Millo & introrsum usque.
+ac ædificavit David circumcirca, à Millo & introrsum usque.
 10. Ivit itaque David eundo & crescendo; quia JEHOVAH DEUS Zebaoth (erat) cum illo.
 11. Unde [e] Chiram, Rex Tyri, misit legatos ad Davidem, & ligna cedrorum, & fabros ligni, & fabros lapidis parietis: ut ædificarent domum Davidi.
 12. Agnovit autem David, quòd confirmasset ipsum JEHOVAH in Regem super Jisraëlem, & quòd evexisset regnum ipsius propter populum Suum Jisraëlem.
@@ -344,7 +344,7 @@ IDeò misit JEHOVAH Nathanem ad Davidem. Qui ubi venit ad eum, dixit ei; Duo vir
 è domo tua, accipiamque uxores tuas coràm oculis tuis, daboq; socio tuo; qui cubabit cum uxoribus tuis ante oculos solis hujus.
 12. Tu quidem enim fecisti in occulto: At Ego faciam verbum hoc coràm universo Jisraële, & coràm sole.
 13. Tunc dixit David ad Nathanem; Peccavi JEHOVÆ. Dixitergò Nathan ad Davidem; Etiam [c] JE-HOVAH præterire fecit peccatum tuum: non morieris:
-14. Nisi quòd, quia scandalisando scandalisasti inimicos JEHOVÆ verbo hoc, etiam filius, qui natus tibi, moriendo morietur.
+14. Nisi quòd, quia scandalizando scandalisasti inimicos JEHOVÆ verbo hoc, etiam filius, qui natus tibi, moriendo morietur.
 15. Ita ivit Nathan in domum suam. At JEHOVAH percussit puerum, quem pepererat uxor Urijæ Davidi, ut ægrotaret.
 16. Quæsivit quidem David DEUM pro puero: jejunavit enim David jejunium, venitque, & pernoctavit, & jacuit in terra:
 17. Et licet surrexerint Seniores domus ipsius juxta eum, ut erigerent eum de terra, non tamen voluit, nec comedit cum iis panem.
@@ -465,7 +465,7 @@ CÆterùm factum est postea, ut fecerit sibi Abschalomus currum, & equos, & quin
 12. Misit insuper Abschalomus Achithophelem Gilonitam, consiliarium Davidis, ex urbe ejus, è Gilunte, dum ipse sacrificavit sacrificia, tùm facta est conjuratio fortis, populusq; ivit, & multiplicavit se cum Abschalomo.
 13. Intereà venit nuntius ad Davidem,
 <!-- p. 441 | phys 465 | good -->
-videm, dicendo; factum est cor viri Israëlis post Abschalomum.
+dicendo; factum est cor viri Israëlis post Abschalomum.
 14. Quare dixit David omnibus servis suis, qui cum ipso in Hierosolyma; [c] surgite, ut fugiamus: quia non erit nobis effugium coràm Abschalomo: festinate ire; ne festinet fortè, & assequatur nos, impellatque super nos malum, ac percutiat urbem ore gladii.
 15. Dixerunt verò servi Regis ad Regem; juxta omne, quod elegerit Dominus meus, Rex, ecce servi tui (præstò sunt.)
 16. Exivit itaque Rex, & universa domus ejus post pedes ejus: reliquit tamen Rex decem uxores pellices, ad custodiendum domum.
@@ -671,7 +671,7 @@ FOrtè itaque ibi fuit vir Belialis, cujus nomen Scheba, filius Bichri, vir Jemi
 17. Cumque accessisset ad eam, dixit mulier; Nùm tu (es) Joabus? Qui dixit; Ego. Tùm dixit illi; Audi verba ancillæ tuæ: qui dixit; audiens ego.
 18. Dixit ergò (illa) dicendo; Loquendo loquebantur quondam, dicendo; Interrogando interrogabunt in Abel, & sic perfecti fient.
 19. Ego (sum, cives mei sunt) perfecti (inter perfectos) veritatum Jisraëlis: (ergone) tu (es) quærens occidere urbem & matrem in Jisraële? quare degluties hæreditatem JEHOVÆ?
-20. Respondit autem Joabus, dixitque; Absit, absit mihi (omnis salus;) si deglutiyero, & si perdidero.
+20. Respondit autem Joabus, dixitque; Absit, absit mihi (omnis salus;) si deglutivero, & si perdidero.
 21. Non ita (habet) verbum : sed vir de monte Ephrajimi [ Scheba, filis Bichri, nomen ejus ] sustulit manum suam contra Regem, contra Davidem: date eum solum; tunc discedam à-contra urbem. Dixit verò mulier ad Joabum; ecce, caput ejus projicietur ad te per murum.
 22. Venit itaque mulier ad universum populum in sapientia sua; excideruntque caput Schebæ, filii Bichri, ac projecerunt ad Joabum: qui clanxit buccina; dispersique sunt à-contra urbem, vir in tentoria sua: Joabus autem reversus est Hierosolymam ad Regem.
 

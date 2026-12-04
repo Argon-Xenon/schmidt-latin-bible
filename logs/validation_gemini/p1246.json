@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 863,
+   "found_on_page": true,
+   "printed_form": "pulchrè",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 864,
+   "found_on_page": true,
+   "printed_form": "rubrificans",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 865,
+   "found_on_page": true,
+   "printed_form": "gressu",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1246,
+ "items": [
+  863,
+  864,
+  865
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2139,
+  "output_tokens": 110,
+  "thoughts_tokens": 0,
+  "usd": 0.00201675,
+  "credits": 0.40335,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:04.398743+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

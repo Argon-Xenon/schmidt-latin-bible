@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 880,
+   "found_on_page": true,
+   "printed_form": "furori,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  },
+  {
+   "id": 881,
+   "found_on_page": true,
+   "printed_form": "fundus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 882,
+   "found_on_page": true,
+   "printed_form": "fluctu",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1252,
+ "items": [
+  880,
+  881,
+  882
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2126,
+  "output_tokens": 110,
+  "thoughts_tokens": 0,
+  "usd": 0.002007,
+  "credits": 0.40140000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:21.294857+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

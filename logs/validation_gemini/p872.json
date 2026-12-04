@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 550,
+   "found_on_page": true,
+   "printed_form": "preſſus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "verse 17 is from chapter 28 (numbered 17: 'Homo preſſus à ſanguine animæ')"
+  }
+ ],
+ "phys_page": 872,
+ "items": [
+  550
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1964,
+  "output_tokens": 66,
+  "thoughts_tokens": 0,
+  "usd": 0.0017204999999999998,
+  "credits": 0.34409999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:13.665757+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

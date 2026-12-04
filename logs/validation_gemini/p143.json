@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 102,
+   "found_on_page": true,
+   "printed_form": "træ",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "continuation of 'dex-' from previous page (dex-træ)"
+  }
+ ],
+ "phys_page": 143,
+ "items": [
+  102
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1979,
+  "output_tokens": 52,
+  "thoughts_tokens": 0,
+  "usd": 0.00167925,
+  "credits": 0.33585,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:59.667870+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

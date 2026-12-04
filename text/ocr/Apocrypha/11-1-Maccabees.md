@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1318-1358 (41 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1318-1358 (41 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 122 | phys 1318 | good -->
 # LIBER MACCABÆORUM PRIMUS.
@@ -107,7 +107,7 @@ hanc populi mei, & contritionem urbis sanctæ, & sedeam ibi, cùm data est illa 
 31. Sed annuntiatum est viris Regis & potestatibus, quæ erant in Hierosolyma, urbe Davidis, quòd descendissent viri, qui dissipassent mandatum Regis, in speluncas in deserto:
 32. Cucurrerunt ergò post illos multi, (&) assecuti eos castra posuerunt
 <!-- p. 126 | phys 1322 | good -->
-runt contra eos, & constituerunt contra eos bellum in die Sabbatorum.
+contra eos, & constituerunt contra eos bellum in die Sabbatorum.
 33. Et dixerunt ad eos, usque ad nunc sufficit: exite & facite secundùm verbum Regis, tum vivetis.
 34. Qui dixerunt, non exibimus, neque faciemus verbum Regis, ut profanemus diem Sabbatorum.
 35. Festinarunt ergò contra eos bellum.
@@ -249,8 +249,8 @@ Sumpsit verò Gorgias quinquies mille viros, & mille equites electos, & profecta
 27. Hic verò audiens confusus est, & exanimatus, quòd non qualia voluit, talia facta essent Israëli, & non qualia mandavit Ipsi Rex, talia evenissent.
 28. Porrò in sequente anno congregavit Lysias virorum selectorum sexaginta millia & quinque millia equitum, ut debellaret eos.
 29. Venerunt itaque in Idumæam, & castra posuerunt in Bethsuris: sed obviam venit ipsis Judas cum decem millibus virorum.
-30. Et vidit castra fortia, & oravit, & dixit: Benedictus es, ô Servator Israëlis, qui contrivisti impetum potentis per manum servi Tui Davidis, & tradidisti castra alienigenarum in manus Jonathanis, filii Saulis, & portantism arma ejus:
-31. Conclude castra hæc in manum populi Tui Israëlis, ut pudeffiant super exercitu, & equitatu suo.
+30. Et vidit castra fortia, & oravit, & dixit: Benedictus es, ô Servator Israëlis, qui contrivisti impetum potentis per manum servi Tui Davidis, & tradidisti castra alienigenarum in manus Jonathanis, filii Saulis, & portantis arma ejus:
+31. Conclude castra hæc in manum populi Tui Israëlis, ut pudefiant super exercitu, & equitatu suo.
 32. Da illis timorem, & liquefac audaciam roboris eorum, & commoveantur contritione sua.
 33. Dejice ipsos gladio amantium Te, ut laudent Te omnes, qui noverunt Nomen Tuum, per hymnos.
 34. Tunc conflixerunt invicem, & ceciderunt ex castris Lysiæ ad quinquies mille viros, & ceciderunt ex adverso eorum.
@@ -873,7 +873,7 @@ parasset se Jonathan, & qui cum ipso, ad prælium, ideò timuerunt & perculsi su
 44. Et dixit Jonathani, quare molestiam fecisti omni populo huic, cum bellum non instet nobis?
 45. Nunc igitur remitte eos in domos suas, elige verò tibi ipsi viros paucos, qui erunt tecum, & veni mecum in Ptolemaida, & tradam tibi eam, & munimenta reliqua, & exercitus reliquos, & omnes, qui rebus præsunt, & reversus abibo, hujus enim gratia adsum.
 46. Et credens ipsi fecit, quemadmodum dixit, & dimisit exercitus, qui abiverunt in terram Judæ.
-47. Reliquit verò secum viros ter mille, quorum duo millia dimisit in Galilæam, millia verò venerunt cū eo.
+47. Reliquit verò secum viros ter mille, quorum duo millia dimisit in Galilæam, millia verò venerunt cũ eo.
 48. Quum autem ingressus est Jonathan in Ptolemaida, concluserunt Ptolemaidæ portas, & comprehenderunt eum, & omnes, qui ingressi erant cum ipso, occiderunt gladio.
 49. Tum misit Tryphon exercitus, & equitatum in Galilæam, & campum magnum, ut perderent omnes, qui apud Jonathanem.
 50. Sed cognoverunt quòd captus esset Jonathan, & periisset, & qui cum ipso, & cohortati sunt seipsos, & abiverunt conversi parati in prælium.
@@ -1066,7 +1066,7 @@ ideoque transivit primus, quem cum viderent viri, etiam transiverunt post ipsum.
 16. Cum igitur inebriatus est Simon & filii ejus, exsurrexit Ptolemæus, & qui apud ipsum, & sumserunt arma sua, & ingressi sunt super Simonem in convivium, & occiderunt eum, & duos filios ipsius, & quosdam servorum ejus.
 17. Fecit itaque scelus magnum, & reddidit mala pro bonis.
 18. Scripsit etiam hæc Ptolemæus, & misit Regi, ut mitteret sibi exercitus in auxilium, & traderet sibi regionem illorum & urbes.
-19. Misit quoque alios in Gazara, ad tollendum Johannem, & chiliatchis misit epistolas, ut venirent ad se, ut daret ipsis argentum & aurum & munera.
+19. Misit quoque alios in Gazara, ad tollendum Johannem, & chiliarchis misit epistolas, ut venirent ad se, ut daret ipsis argentum & aurum & munera.
 20. Item alios misit ad occupandum Jerosolymam, & montem templi.
 21. Sed præcurrens aliquis renuntiavit Johanni in Gazara, quòd periisset pater ipsius, & fratres ipsius, & quòd miserit ad occidendum etiam te.
 22. Quod audiens obstupuit valdè: & comprehendit viros venientes ad perdendum ipsum, & occidit eos: cognovit enim, quòd quæsivissent ipsum perdere.

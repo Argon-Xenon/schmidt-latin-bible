@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 742,
+   "found_on_page": true,
+   "printed_form": "possessioni",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "v. 12 (Ezek. 38:12, mislabeled 40:12 in prompt)"
+  }
+ ],
+ "phys_page": 1098,
+ "items": [
+  742
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2003,
+  "output_tokens": 65,
+  "thoughts_tokens": 0,
+  "usd": 0.0017460000000000002,
+  "credits": 0.3492,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:53.335612+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

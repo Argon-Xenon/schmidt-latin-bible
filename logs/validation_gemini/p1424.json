@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1050,
+   "found_on_page": true,
+   "printed_form": "jactæ",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1424,
+ "items": [
+  1050
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1931,
+  "output_tokens": 40,
+  "thoughts_tokens": 181,
+  "usd": 0.002277,
+  "credits": 0.45539999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:52.970677+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

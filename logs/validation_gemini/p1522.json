@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1134,
+   "found_on_page": true,
+   "printed_form": "pestes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1135,
+   "found_on_page": true,
+   "printed_form": "fugiunto",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1136,
+   "found_on_page": true,
+   "printed_form": "astris,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma immediately attached"
+  }
+ ],
+ "phys_page": 1522,
+ "items": [
+  1134,
+  1135,
+  1136
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2090,
+  "output_tokens": 116,
+  "thoughts_tokens": 0,
+  "usd": 0.0020025,
+  "credits": 0.40049999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:04.776587+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

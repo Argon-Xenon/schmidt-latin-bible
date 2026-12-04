@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 659,
+   "found_on_page": true,
+   "printed_form": "hyperoa",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "Greek-derived neuter plural (hyperōa)"
+  },
+  {
+   "id": 660,
+   "found_on_page": true,
+   "printed_form": "hyperoa",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "broken across lines as hy-peroa"
+  }
+ ],
+ "phys_page": 991,
+ "items": [
+  659,
+  660
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2046,
+  "output_tokens": 91,
+  "thoughts_tokens": 0,
+  "usd": 0.00187575,
+  "credits": 0.37515,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:33.865957+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

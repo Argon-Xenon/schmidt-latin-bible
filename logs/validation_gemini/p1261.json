@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 894,
+   "found_on_page": true,
+   "printed_form": "erra.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with a period: erra."
+  },
+  {
+   "id": 895,
+   "found_on_page": true,
+   "printed_form": "loquax,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with a comma: loquax,"
+  }
+ ],
+ "phys_page": 1261,
+ "items": [
+  894,
+  895
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1979,
+  "output_tokens": 90,
+  "thoughts_tokens": 0,
+  "usd": 0.00182175,
+  "credits": 0.36435,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:25.894851+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

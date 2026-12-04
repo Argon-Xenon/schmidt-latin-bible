@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1173-1176 (4 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1173-1176 (4 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 277 | phys 1173 | good -->
 # ZEPHANJAH.
@@ -59,7 +59,7 @@ VÆ (tibi,) inquinata & polluta, urbs opprimens.
 10. Inde à transitu fluminum Æthiopiæ, adoratores Mei, ô filia dispersonum Meorum, adducent munus Meum.
 11. In die illo non pudefies ab omnibus operibus tuis, quibus prævaricata
 <!-- p. 280 | phys 1176 | good -->
-es contra Me : tunc enim removebo è medio tui lætabundos infolentiæ tuæ, ut non addas efferre te amplius in monte sanctitatis Meæ.
+es contra Me : tunc enim removebo è medio tui lætabundos insolentiæ tuæ, ut non addas efferre te amplius in monte sanctitatis Meæ.
 12. Relinquam verò in medio tui populum miserum & pauperem, qui sperabunt in nomine JEHOVÆ.
 13. Reliquiæ (enim) JIsraëlis non facient perversitatem, neque loquentur mendacium, neque invenietur in ore eorum lingua doli : hi enim pascent, & requiescent, nec (erit) terrefaciens.
 14. Jubila, filia Zijonis, clange JIsraël; lætare & exulta ex omni corde, filia Hierosolymæ.

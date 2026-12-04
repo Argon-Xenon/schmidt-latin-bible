@@ -1,0 +1,1290 @@
+n	status	source	book	ref	phys	before	after	confidence	note
+1	UNCERTAIN (not changed)	gemini-3.8-flash	Front-matter-and-Praefatio	0:1	7	hyghe		high	from 'huic obedietis' (split across lines as hu- / ic) | implausible change: huic
+2	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	13	elocuti		high	
+3	UNCERTAIN (not changed)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	13	reserta		high	printed with long s/f: referta, meaning filled/stuffed | change adds an f (long-s/f confusion risk)
+4	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	13	eloquentes		high	
+5	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	15	codicum		high	
+6	APPLIED	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	15	domestieos	domesticos	high	broken at line end: domesti- / cos
+7	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	17	meritus		high	
+8	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	17	beatas		high	
+9	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	17	tantus		high	
+10	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	17	necessariam		high	in italics: neceſſariam
+11	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	18	avidè		high	
+12	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	18	censura		high	
+13	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	18	tutius		high	
+14	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	18	avidè		high	
+15	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	18	gratam		high	
+16	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	18	tersam		high	
+17	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	18	planam		high	
+18	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	19	catharro		high	printed as catharro
+19	APPLIED	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	20	fimpliciore	simpliciore	high	long s
+20	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	20	scribi		high	
+21	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	22	paribus		high	
+22	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	23	latos		high	italicized as latos.
+23	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	24	menti		high	
+24	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Front-matter-and-Praefatio	0:33	24	honori		high	
+25	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	1:11	25	seminificantem		high	hyphenated seminifi-cantem with long s
+26	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	1:12	25	seminificantem		high	printed with long s
+27	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	1:29	26	seminificantem		high	printed with long s
+28	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	1:29	26	seminificans		high	printed with long s
+29	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	3:7	28	cingula		high	
+30	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	3:18	29	tribulum		high	
+31	UNCERTAIN (not changed)	gemini-3.8-flash	Genesis	6:4	32	peperunt		high	printed 'pepererunt' | single-source change (Gemini only; no dictionary/Tesseract support)
+32	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	9:9	35	erigo		high	
+33	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	11:2	38	planam		high	
+34	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	11:3	38	later		high	
+35	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	11:4	38	dispergi		high	long s
+36	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	15:2	42	improlis		high	
+37	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	15:9	42	trimum		high	
+38	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	16:4	43	hera		high	printed as hera
+39	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	16:8	43	hera		high	printed as hera
+40	APPLIED	gemini-3.8-flash	Genesis	20:21	46	consumationem	consummationem	high	printed with a macron over the m: consumātionem
+41	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	21:28	51	seorsim		high	printed with long s: ſeorſim
+42	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	21:29	51	seorsim		high	italic, printed ſeorſim
+43	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	22:5	52	istuc		high	long s
+44	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	24:31	55	verri		high	printed as shown (from verro)
+45	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	25:34	59	lentium		high	
+46	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	26:10	59	abfuit		high	
+47	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	26:18	60	eosdem		high	printed eoſdem
+48	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	27:33	62	venatus		high	
+49	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	27:37	62	herum		high	
+50	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	29:15	65	servires		high	
+51	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	29:26	65	primogenitam		high	
+52	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	29:31	65	cara		high	
+53	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	29:33	65	cara		high	
+54	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	31:27	69	dimitterem		high	
+55	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	32:17	71	seorsim		high	printed with long s: seorſim
+56	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	34:30	74	perdar		high	
+57	UNCERTAIN (not changed)	gemini-3.8-flash	Genesis	37:33	79	discer		high	ocr split discerpendo into discer pendo | implausible change: discerpendo
+58	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	41:47	86	manipulationem		high	hyphenated across lines
+59	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	42:36	88	orbum		high	
+60	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	43:11	89	nuces		high	
+61	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	43:34	90	quintuplùm		high	hyphenated across lines: quintu-plùm.
+62	APPLIED	gemini-3.8-flash	Genesis	44:28	91	discerpendod	discerpendo	high	ends with o, not od
+63	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	45:6	92	aratio		high	comma attached
+64	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	47:6	95	promtitudinis		high	
+65	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Genesis	47:14	95	emto		high	
+66	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	1:22	101	filiolum		high	printed with a comma immediately attached: 'filiolum,'
+67	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	2:5	102	ulvæ		high	printed with semicolon
+68	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	2:7	102	lactet		high	
+69	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	5:7	106	eunto		high	
+70	APPLIED	gemini-3.8-flash	Exodus	6:14	108	lu		high	top of column 1 starts with 'lu, Chezron & Carmi:', completing 'Pal-lu' from preceding page
+71	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	7:28	110	mactras		high	printed as shown
+72	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	10:10	110	fœtuit		high	in Cap. IIX verse 10; ligature œ
+73	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	12:5	116	mascula		high	long s
+74	APPLIED	gemini-3.8-flash	Exodus	12:10	116	fin	sin	high	long s
+75	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	12:34	117	mactræ		high	printed with æ ligature
+76	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	12:37	117	minorennes		high	printed minorennes.
+77	UNCERTAIN (not changed)	gemini-3.8-flash	Exodus	12:39	118	maflam		high	long s read as fl | single-source change (Gemini only; no dictionary/Tesseract support)
+78	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	13:4	118	exitis		high	
+79	APPLIED	gemini-3.8-flash	Exodus	13:15	119	tera	terra	high	printed with double r: terra
+80	UNCERTAIN (not changed)	gemini-3.8-flash	Exodus	15:27	122	merati		high	printed 'metati', with 't' not 'r' | single-source change (Gemini only; no dictionary/Tesseract support)
+81	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	16:5	123	attulerint		high	
+82	APPLIED	gemini-3.8-flash	Exodus	16:17	124	numerofam	numerosam	high	long s
+83	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	16:23	124	coquere		high	
+84	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	17:15	125	nissi		high	italicized Hebrew name
+85	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	19:13	128	trahetur		high	
+86	UNCERTAIN (not changed)	gemini-3.8-flash	Exodus	21:3	129	finsin		high	catchword 'sin' misread with 'f' | single-source change (Gemini only; no dictionary/Tesseract support)
+87	UNCERTAIN (not changed)	gemini-3.8-flash	Exodus	22:12	132	discerpending		high	ends with -do | single-source change (Gemini only; no dictionary/Tesseract support)
+88	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	22:20	132	premes		high	
+89	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	23:7	133	aberis		high	split across line end: ab- / eris
+90	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	23:25	134	pani		high	
+91	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	23:32	134	panges		high	
+92	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	24:2	134	proximè		high	comma inside parenthesis with proximè
+93	APPLIED	gemini-3.8-flash	Exodus	25:24	136	fertum	sertum	high	long s
+94	APPLIED	gemini-3.8-flash	Exodus	25:25	136	fertum	sertum	high	long s hyphenated across lines as ser- / tum
+95	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	26:9	137	seorsim		high	printed with long s: seorſim
+96	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	26:9	137	seorsim		high	printed with long s: seorſim
+97	APPLIED	gemini-3.8-flash	Exodus	26:26	138	afferibus	asseribus	high	long s
+98	APPLIED	gemini-3.8-flash	Exodus	26:27	138	afferibus	asseribus	high	long s
+99	APPLIED	gemini-3.8-flash	Exodus	26:27	138	afferibus	asseribus	high	long s
+100	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	27:3	139	decinerandum		high	split across lines as 'decine- / randum'
+101	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	29:3	142	corbem		high	
+102	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	29:5	142	amicies		high	
+103	APPLIED	gemini-3.8-flash	Exodus	29:20	143	træ		high	continuation of 'dex-' from previous page (dex-træ)
+104	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	33:5	149	ascenderem		high	
+105	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	35:22	152	motitationem		high	hyphenated across lines as moti- / tationem
+106	APPLIED	gemini-3.8-flash	Exodus	36:6	153	amplùs	ampliùs	high	printed 'am-' at line end, 'pliùs' at start of catchword/next line
+107	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	36:16	154	seorsim		high	long s
+108	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	36:16	154	seorsim		high	long s
+109	APPLIED	gemini-3.8-flash	Exodus	36:31	155	afferibus	asseribus	high	printed with long double s (ſſe)
+110	APPLIED	gemini-3.8-flash	Exodus	36:32	155	afferibus	asseribus	high	printed with long double s (ſſe)
+111	APPLIED	gemini-3.8-flash	Exodus	36:32	155	afferibus	asseribus	high	printed with long double s (ſſe)
+112	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	37:29	156	Pharmacopœi		high	
+113	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	40:27	158	veli		high	
+114	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Exodus	40:3	160	teges		high	
+115	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	1:6	162	dividi		high	
+116	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	1:12	162	dividi		high	
+117	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	1:15	162	abscerpet		high	long s
+118	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	2:4	163	azymarum		high	printed azymarum,
+119	UNCERTAIN (not changed)	gemini-3.8-flash	Leviticus	5:17	167	reata		high	hyphenated across lines: rea ta-/men | single-source change (Gemini only; no dictionary/Tesseract support)
+120	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	6:5	168	accendet		high	
+121	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	7:9	169	fartagine		high	hyphenated fartagi-ne
+122	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	7:30	170	motitationem		high	hyphenated across lines: motitationem co- / ràm
+123	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	7:34	171	motitationis		high	printed as shown
+124	APPLIED	gemini-3.8-flash	Leviticus	9:12	173	sanguiguinem	sanguinem	high	split across line/page break: san- / gui- (catchword)
+125	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	10:1	174	sumserant		high	
+126	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	11:14	176	picam		high	comma attached
+127	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	11:17	176	mergum		high	comma attached
+128	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	13:10	179	vivax		high	
+129	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	13:10	179	tumore		high	printed with colon
+130	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	13:52	180	stamen		high	comma attached
+131	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	13:52	180	tramam		high	comma attached
+132	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	13:58	181	stamen		high	printed 'ſtamen'
+133	APPLIED	gemini-3.8-flash	Leviticus	14:3	181	leprofo	leproso	high	long s read as f
+134	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	14:12	181	motitatione		high	
+135	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	14:15	182	logo		high	hyphenated across lines as lo-go
+136	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	14:24	182	motitatione		high	
+137	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	14:40	183	eruant		high	
+138	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	14:56	183	tumore		high	
+139	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	16:3	185	licitè		high	
+140	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	19:24	191	laudum		high	
+141	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	20:19	192	fin		high	in italics: (sin ;)
+142	APPLIED	gemini-3.8-flash	Leviticus	21:1	193	vestrû	vestrū	high	printed with macron/tilde over u (vestrū) | diacritic/accent-only difference
+143	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	22:15	195	sustulerint		high	
+144	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	23:15	196	motitationis		high	
+145	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	23:17	196	motitationis		high	
+146	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	23:20	197	motitationem		high	
+147	APPLIED	gemini-3.8-flash	Leviticus	23:39	198	ritis		high	top line starts with 'ritis fructum terræ', continuation of 'collegeritis' from previous page
+148	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	25:16	200	vendens		high	
+149	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	25:34	200	suburbii		high	
+150	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	26:13	202	erectè		high	
+151	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	26:15	202	sique		high	
+152	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Leviticus	26:26	203	fracturus		high	
+153	APPLIED	gemini-3.8-flash	Leviticus	26:40	203	quàve	quâve	high	circumflex over a | diacritic/accent-only difference
+154	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	1:18	206	genealogizati		high	
+155	APPLIED	tesseract-agreement	Numbers	1:31	207	quadringinti	quadringenti	tesseract+dictionary	Tesseract draft reads this word; strict bigram check against neighbours
+156	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	3:10	210	mandabis		high	
+157	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	4:13	213	decinerabunt		high	printed as decinerabunt
+158	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	5:24	216	maledictas		high	
+159	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	7:2	218	recensitis		high	ends with long s: recenſitis.
+160	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	7:86	221	deni		high	distributive numeral correctly printed
+161	APPLIED	gemini-3.8-flash	Numbers	10:20	225	rum		high	top left line continues previous page: [filio-]rum Gadis...
+162	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	11:5	226	porri		high	comma attached
+163	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	11:8	226	molis		high	comma attached
+164	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	13:26	229	adque		high	printed as adque
+165	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	15:25	233	adduxerint		high	
+166	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	17:2	235	horsum		high	printed as horsum
+167	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	17:27	237	emortui		high	
+168	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	20:18	238	dexteri		high	
+169	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	19:19	239	imundum		high	printed with single m as shown
+170	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	20:3	240	emortui		high	
+171	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	23:15	246	istuc		high	printed with long s (istuc)
+172	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	24:6	247	santalos		high	printed with long s: ſantalos
+173	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	24:16	247	scientis		high	printed with long s: ſcientis
+174	APPLIED	gemini-3.8-flash	Numbers	26:7	249	funt	sunt	high	printed in italics (funt = sunt with long s)
+175	APPLIED	gemini-3.8-flash	Numbers	26:41	250	fexcenti	sexcenti	high	long s read as f
+176	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	26:64	251	recensitis		high	printed 'recenſitis'
+177	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Numbers	29:39	255	minchas		high	printed as minchas
+178	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	4:3	273	iverat		high	hyphenated across lines: ive- / rat
+179	APPLIED	gemini-3.8-flash	Deuteronomy	6:7	277	acuás	acuâs	high	printed with circumflex: acuâs | diacritic/accent-only difference
+180	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	7:13	279	amet		high	
+181	UNCERTAIN (not changed)	gemini-3.8-flash	Deuteronomy	14:4	288	com-edenedetis		high	catchword / hyphenated line break at bottom of page | after ends with a hyphen (catchword/line-break fragment)
+182	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	14:5	289	dama		high	
+183	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	14:8	289	suem		high	printed 'ſuem'
+184	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	14:18	289	attagen		high	
+185	APPLIED	gemini-3.8-flash	Deuteronomy	19:9	295	omnibns	omnibus	high	printed with 'u', not 'n'
+186	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	21:4	297	rapidum		high	comma attached
+187	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	22:3	298	vesti		high	
+188	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	22:12	299	teges		high	
+189	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	24:2	301	eatque		high	
+190	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	24:20	302	vises		high	long s: viſes
+191	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	25:18	303	decaudaverit		high	printed as shown
+192	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	28:5	305	mactræ		high	
+193	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	28:17	306	mactra		high	printed as shown (mactra tuæ.)
+194	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	28:34	307	fies		high	
+195	APPLIED	gemini-3.8-flash	Deuteronomy	29:10	309	fiffóre	fissore	high	printed 'fissore' with double long s, no accent
+196	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	30:16	311	ames		high	
+197	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	30:19	311	eligas		high	
+198	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	30:20	311	ames		high	
+199	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	31:20	313	Meque		high	
+200	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	32:13	314	cibat		high	
+201	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	32:14	314	bibis		high	comma attached
+202	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	32:14	314	merum		high	period attached
+203	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	32:16	314	iratum		high	
+204	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	32:24	314	excidio		high	
+205	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	32:27	315	timerem		high	
+206	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Deuteronomy	33:17	316	honos		high	
+207	APPLIED	gemini-3.8-flash	Deuteronomy	34:4	317	fecite	feci te	high	split across line end: feci on next line after hyphen: Videre fe- / ci te
+208	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	6:8	324	clanxerunt		high	
+209	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	6:13	325	clanxerunt		high	
+210	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	6:16	325	clanxerunt		high	
+211	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	6:20	325	clanxeruntque		high	
+212	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	7:19	327	edas		high	printed as edas
+213	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	10:8	328	capiatis		high	
+214	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	9:26	331	occiderint		high	
+215	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	10:13	332	ulta		high	
+216	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	16:5	341	distinctim		high	italicized in original
+217	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joshua	17:1	342	distinctim		high	italic, long s rendered as s
+218	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	3:2	358	cognoverint		high	
+219	UNCERTAIN (not changed)	gemini-3.8-flash	Judges	3:15	358	claufum		high	catchword split across pages | corrected form 'clau' is not accepted by the dictionaries
+220	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	3:21	359	sinistræ		high	
+221	APPLIED	gemini-3.8-flash	Judges	3:23	359	atem	autem	high	
+222	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	3:27	359	clanxit		high	
+223	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	5:16	361	sederes		high	long s
+224	UNCERTAIN (not changed)	gemini-3.8-flash	Judges	6:5	362	veneneruntque		high	ends at line-break vene- (catchword ne-) | implausible change: vene
+225	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	6:26	364	fortalitii		high	
+226	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	6:34	364	clanxit		high	
+227	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	7:5	365	seorsim		high	printed 'seorsim' with long s
+228	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	7:13	365	tostus		high	printed 'tostus' with long s
+229	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	7:18	366	clanxero		high	
+230	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	7:19	366	clanxeruntque		high	
+231	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	10:15	367	fessis		high	long s printed: ſeſſis
+232	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	10:26	368	myrothecidia		high	hyphenated across lines: myro- thecidia
+233	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	9:9	369	vager		high	
+234	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	9:12	369	viti		high	printed with semicolon attached, or just 'viti'
+235	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	9:29	370	auge		high	
+236	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	9:53	371	cranium		high	
+237	UNCERTAIN (not changed)	gemini-3.8-flash	Judges	10:12	372	amp		high	spurious token from HTML entity encoding (&amp;) in OCR | deletion not accepted (not a clean repeated fragment)
+238	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	16:23	381	magnũ		high	printed with tilde for m
+239	APPLIED	gemini-3.8-flash	Judges	17:3	382	ficlos	siclos	high	long s
+240	APPLIED	gemini-3.8-flash	Judges	17:4	382	ficlos	siclos	high	long s
+241	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	17:9	382	lechem		high	
+242	APPLIED	gemini-3.8-flash	Judges	17:10	382	ficlos	siclos	high	long s
+243	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	20:6	382	itis		high	Judges 18:6 (col 2)
+244	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	19:22	385	herum		high	classical variant of erum
+245	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judges	20:48	388	inventas		high	
+246	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ruth	1:8	390	nuribus		high	
+247	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ruth	1:12	390	fierem		high	
+248	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ruth	2:14	392	bolum		high	
+249	APPLIED	gemini-3.8-flash	Ruth	4:13	394	intraffet	intrasset	high	long s
+250	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	1:14	395	ores		high	
+251	APPLIED	gemini-3.8-flash	1-Samuel	4:19	401	divit		high	top of column 1 begins with 'divit', end of 'audivit' split from previous page; OCR duplicated 'divit'
+252	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	6:8	402	capsa		high	printed with long s (capſa)
+253	UNCERTAIN (not changed)	gemini-3.8-flash	1-Samuel	7:7	404	audiviffent		high	long s | corrected form 'audivissent' is not accepted by the dictionaries
+254	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	10:15	405	sementes		high	printed 'ſementes'
+255	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	10:4	407	accipito		high	
+256	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	10:10	408	obvia		high	
+257	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	10:11	408	antrorsum		high	
+258	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	10:14	408	ullibi		high	
+259	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	11:1	409	pange		high	
+260	APPLIED	gemini-3.8-flash	1-Samuel	12:10	410	deseruinus	deseruimus	high	letter 'm' misread as 'n'
+261	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	13:3	411	clanxit		high	
+262	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	14:9	413	pertigerimus		high	
+263	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	14:19	413	augeretur		high	
+264	APPLIED	gemini-3.8-flash	1-Samuel	15:5	416	localset	locasset	high	printed with long s: locaf-set
+265	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	15:20	416	ivique		high	
+266	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	15:27	417	mirè		high	printed in italics in parentheses as (mirè)
+267	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	17:20	420	custode		high	hyphenated: cuſto- / de
+268	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	17:20	420	clanxerunt		high	
+269	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	20:21	426	horsum		high	long s
+270	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	20:22	426	illorsum		high	long s
+271	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	20:37	427	teli		high	comma attached
+272	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	21:6	427	exirem		high	colon attached
+273	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	25:18	434	seas		high	printed 'seas' (Hebrew measure seah, pl. seas)
+274	UNCERTAIN (not changed)	gemini-3.8-flash	1-Samuel	25:41	435	assurrerxit		high	printed with long ss (transcribed as s): assurrexit, not with rr | corrected form 'affurrexit' is not accepted by the dictionaries
+275	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	25:42	435	vecta		high	
+276	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	26:8	436	iterem		high	
+277	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	27:1	437	evadam		high	
+278	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Samuel	30:3	438	sepeliverant		high	long s printed as sepeliverant
+279	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	2:27	445	dixisses		high	printed with long s: dixiſſes
+280	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	2:28	446	Clanxit		high	
+281	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	2:30	446	àpost		high	printed with hyphen across line break: à- / post
+282	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	3:12	446	pange		high	hyphenated across lines: pan- / ge
+283	APPLIED	gemini-3.8-flash	2-Samuel	5:9	450	vidis		high	duplicate OCR token, page begins with 'vidis:' completing 'Da-' from previous page
+284	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	10:9	456	antrorsum		high	hyphenated across lines as antror- / sum
+285	APPLIED	gemini-3.8-flash	2-Samuel	12:14	459	scandalisando	scandalizando	high	printed with z
+286	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	12:23	459	iens		high	
+287	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	14:18	463	cela		high	
+288	UNCERTAIN (not changed)	gemini-3.8-flash	2-Samuel	14:30	463	abiite		high	catchword 'ite,' after 'ab-' | single-source change (Gemini only; no dictionary/Tesseract support)
+289	APPLIED	gemini-3.8-flash	2-Samuel	15:13	465	videm		high	top line fragment of Davidem, from preceding page
+290	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	15:17	465	ha-merchak		high	
+291	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	15:22	465	præteri		high	ends with period
+292	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	16:8	466	peris		high	colon is inside the parenthesis: (peris:)
+293	UNCERTAIN (not changed)	gemini-3.8-flash	2-Samuel	17:20	468	dixeruntxeruntque		high	split across line end: di- / xerunt- | implausible change: dixerunt
+294	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	17:28	469	lentes		high	
+295	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	20:16	470	clanxit		high	verse is 2 Samuel 18:16 on this page
+296	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	20:30	471	istic		high	long s
+297	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	20:1	474	clanxit		high	
+298	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	20:4	474	siste		high	
+299	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	20:19	475	veritatum		high	
+300	APPLIED	gemini-3.8-flash	2-Samuel	20:20	475	deglutiyero	deglutivero	high	v not y
+301	UNCERTAIN (not changed)	gemini-3.8-flash	2-Samuel	20:21	475	filis		high	printed filius, not filis | word was already a real Latin word; change not supported by the dictionary neighbour
+302	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	20:22	475	clanxit		high	
+303	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	22:11	477	volavitque		high	
+304	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	22:24	478	cavi		high	
+305	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	22:43	478	vicorum		high	hyphenated vico-rum across lines
+306	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	23:11	479	lentibus		high	
+307	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Samuel	23:26	480	kesch		high	printed 'kesch,' on new line after 'Ik-'
+308	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	1:39	484	clanxerunt		high	hyphenated across lines as clanxe- runt
+309	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	2:3	485	custodito		high	
+310	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	2:15	486	regnarem		high	printed with colon attached: regnarem:
+311	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	5:3	490	damam		high	hyphenated across lines as da- / mam
+312	APPLIED	gemini-3.8-flash	1-Kings	5:22	492	pter		high	top of column 1 begins with continuation 'pter' from 'prop-' on previous page
+313	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	6:1	492	octuagesimo		high	printed 'octuagesi- / mo'
+314	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	6:17	493	anterius		high	hyphenated across lines: ante- / rius.
+315	APPLIED	gemini-3.8-flash	1-Kings	7:21	495	inqua	inquã	high	has tilde over a, followed by comma | diacritic/accent-only difference
+316	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	7:26	495	labri		high	
+317	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	7:32	496	base		high	
+318	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	7:34	496	base		high	
+319	APPLIED	gemini-3.8-flash	1-Kings	10:33	498	populuslus	populus	high	catchword 'lus' repeated at page end
+320	APPLIED	gemini-3.8-flash	1-Kings	10:48	500	gisti		high	top of left column starts: 'gifti, & domum hanc' (continuation of elegisti from prev page)
+321	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	9:16	502	muneri		high	
+322	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	10:26	504	diduxit		high	
+323	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	11:18	505	addixit		high	
+324	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	11:37	506	regnes		high	
+325	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	13:8	509	biberem		high	
+326	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	13:15	509	comedito		high	
+327	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	13:25	510	elocuti		high	
+328	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	13:33	510	imis		high	
+329	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	13:33	510	ambivit		high	
+330	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	17:4	516	corvis		high	
+331	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	17:6	516	deque		high	
+332	APPLIED	gemini-3.8-flash	1-Kings	20:12	518	àtecum	à tecum	high	hyphenated across lines: à- / tecum
+333	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	20:32	519	searum		high	long s: ſearum
+334	APPLIED	gemini-3.8-flash	1-Kings	19:11	521	pens		high	first word on top left column, continuation of dirumpens from previous page
+335	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	20:12	522	potans		high	
+336	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	21:6	524	mavis		high	
+337	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	21:10	524	dicundo		high	printed with semicolon
+338	APPLIED	gemini-3.8-flash	1-Kings	21:19	525	possesdisti	possedisti	high	
+339	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Kings	22:13	526	iverat		high	
+340	APPLIED	gemini-3.8-flash	1-Kings	22:29	527	adscendit	ascendit	high	printed 'aſcendit'
+341	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	1:2	529	hyperoo		high	
+342	APPLIED	gemini-3.8-flash	2-Kings	1:17	530	lias		high	top of col 1 completes Elias from prev page: 'lias : regnavitque'
+343	UNCERTAIN (not changed)	gemini-3.8-flash	2-Kings	2:14	530	adsit		low	verse 14 ends with 'deci-' catchword at bottom of col 2; continuation on next page
+344	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	3:23	532	eversi		high	long s
+345	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	3:27	533	indignationi		high	split across lines indigna- tioni
+346	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	4:10	533	hyperoum		high	
+347	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	4:11	533	hyperoum		high	
+348	APPLIED	gemini-3.8-flash	2-Kings	5:6	535	venerintnerint	venerint	high	catchword 'nerint' repeated by OCR
+349	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	5:17	536	mulorum		high	
+350	APPLIED	gemini-3.8-flash	2-Kings	5:22	537	tarum		high	top of col. 1, end of Prophetarum from previous page
+351	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	6:8	537	castrametatio		high	split across lines as caftrame-tatio
+352	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	6:9	537	prætereas		high	
+353	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	6:27	538	servem		high	printed with long s: ſervem
+354	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	7:1	539	venibunt		high	
+355	UNCERTAIN (not changed)	gemini-3.8-flash	2-Kings	7:2	539	sifit		high	printed 'ſi ſit' (si sit) as two separate words: (ſi ſit) | corrected form 'sisit' is not accepted by the dictionaries
+356	UNCERTAIN (not changed)	gemini-3.8-flash	2-Kings	10:5	540	revivificasset		high	printed with double f (revivificaffet) instead of double long s | corrected form 'revivificaffet' is not accepted by the dictionaries
+357	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	9:2	542	filiū		high	printed with macron (abbreviation for filium)
+358	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	9:13	543	clanxeruntque		high	hyphenated across lines clanxerunt- / que
+359	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	9:28	544	vexerunt		high	
+360	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	10:16	545	videto		high	
+361	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	11:11	547	dextero		high	
+362	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	12:5	548	adferetur		high	
+363	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	12:6	548	noto		high	
+364	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	13:23	550	miseratus		high	
+365	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	16:8	555	muneri		high	
+366	APPLIED	gemini-3.8-flash	2-Kings	17:6	556	transsportavit	transportavit	high	printed with single s
+367	APPLIED	gemini-3.8-flash	2-Kings	17:29	557	excelForum	excelsorum	high	long s
+368	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	17:31	557	Avitæ		high	
+369	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	23:5	567	astris		high	
+370	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	23:12	567	hyperoi		high	
+371	UNCERTAIN (not changed)	gemini-3.8-flash	2-Kings	23:16	567	imundum		high	macron over u (imūdum) | implausible change: imūdum
+372	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Kings	23:24	568	invenerat		high	hyphenated across lines as in-venerat
+373	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	1:9	572	tha		high	printed with a space: 'Sab tha,'; comma attached
+374	APPLIED	gemini-3.8-flash	1-Chronicles	2:25	575	elis		high	spurious repeat from preceding page (Jerachme-elis); top line begins 'elis, primogeniti'
+375	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	9:1	585	genealogizati		high	hyphenated across lines: genealo-gizati
+376	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	9:27	586	clave		high	printed as shown
+377	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	11:19	589	biberem		high	
+378	APPLIED	gemini-3.8-flash	1-Chronicles	12:14	591	citus		high	top line starts 'citus ;' carrying over from preceding page; repeated word in OCR context
+379	APPLIED	gemini-3.8-flash	1-Chronicles	12:26	591	fexcenti	sexcenti	high	long s
+380	UNCERTAIN (not changed)	gemini-3.8-flash	1-Chronicles	14:2	593	stabiliffet		high	printed stabiliviſſet with long s | single-source change (Gemini only; no dictionary/Tesseract support)
+381	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	14:10	593	visque		high	printed viſque with long s
+382	APPLIED	gemini-3.8-flash	1-Chronicles	19:10	600	antrorsùm	antrorsum	high	no accent on u | diacritic/accent-only difference
+383	APPLIED	gemini-3.8-flash	1-Chronicles	20:2	601	vidis		high	top left line begins 'vidis: sed'
+384	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	20:3	601	serram		high	printed with long s and comma: serram,
+385	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	23:29	605	metrum		high	
+386	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	27:16	610	totas		high	printed as totas
+387	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Chronicles	29:2	612	argenteo		high	
+388	APPLIED	gemini-3.8-flash	1-Chronicles	29:5	612	permanum	per manum	high	printed as two separate words
+389	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	3:17	617	sinistræ		high	hyphenated across lines as sini-stræ,
+390	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	4:3	618	Formas		high	printed Formas
+391	APPLIED	gemini-3.8-flash	2-Chronicles	4:22	618	interioteriores	interiores	high	catchword 'terio-' repeated across page break as 'interiores'
+392	UNCERTAIN (not changed)	gemini-3.8-flash	2-Chronicles	5:12	619	bffo		high	long s's misread as f | single-source change (Gemini only; no dictionary/Tesseract support)
+393	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	9:8	625	amet		high	
+394	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	10:10	627	densus		high	long s
+395	APPLIED	gemini-3.8-flash	2-Chronicles	10:15	627	caussa	causa	high	single s with long s: cauſa
+396	APPLIED	gemini-3.8-flash	2-Chronicles	13:10	630	deseruinus	deseruimus	high	'm' misread as 'n'
+397	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	13:14	631	antrorsum		high	
+398	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	13:18	631	nixi		high	
+399	APPLIED	gemini-3.8-flash	2-Chronicles	20:5	635	adscende	ascende	high	printed without d
+400	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	21:17	641	inventam		high	
+401	APPLIED	gemini-3.8-flash	2-Chronicles	23:3	643	gis		high	catchword from previous page completing Re-gis
+402	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	30:9	650	pertigerit		high	verse is 2 Chronicles 28:9 on page
+403	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	30:15	654	abluerunt		high	
+404	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	31:19	656	suburbii		high	
+405	UNCERTAIN (not changed)	gemini-3.8-flash	2-Chronicles	34:10	660	faciencientibus		high	ends at 'fa-' with catchword 'cien-' | implausible change: fa
+406	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Chronicles	36:15	665	matutinando		high	
+407	APPLIED	gemini-3.8-flash	Ezra	3:7	669	bano		high	continuation of Li-bano from previous page
+408	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezra	4:3	669	seorsim		high	
+409	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezra	6:2	672	capsa		high	long s
+410	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezra	6:6	672	præfecte		high	
+411	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezra	6:10	672	quietifica		high	
+412	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezra	7:17	674	Minchas		high	Hebrew-derived technical term
+413	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezra	10:25	676	sustulerant		high	
+414	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	2:5	681	sique		high	printed as 'ſique'
+415	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	3:31	683	pharmacopœorum		high	hyphenated across lines: pharmacopœo- / rum
+416	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	3:32	683	pharmacopœi		high	
+417	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	4:15	685	ortæ		high	
+418	APPLIED	gemini-3.8-flash	Nehemiah	6:10	686	conveniaveniamus	conveniamus	high	split across line break: con- / venia- (catchword)
+419	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	6:13	687	timerem		high	
+420	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	10:35	694	jecimus		high	
+421	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	11:1	695	denis		high	split across lines as de- / nis
+422	APPLIED	gemini-3.8-flash	Nehemiah	12:28	697	càm	tàm	high	printed with t, not c
+423	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	12:37	697	antrorsum		high	printed antrorfum (antrorsum)
+424	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nehemiah	13:15	699	uvis		high	hyphenated across lines as u-vis
+425	UNCERTAIN (not changed)	gemini-3.8-flash	Esther	1:18	701	temtus		high	con- at end of previous line | single-source change (Gemini only; no dictionary/Tesseract support)
+426	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Esther	10:10	709	genitis		high	
+427	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Esther	10:15	709	àcoràm		high	hyphenated across lines
+428	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Esther	10:15	709	lætabatur		high	
+429	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Esther	9:19	710	suburbani		high	
+430	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Esther	9:25	710	edixit		high	
+431	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	2:10	713	stultarum		high	printed 'ſtultarum'
+432	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	3:20	714	amaris		high	
+433	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	4:18	715	fidet		high	
+434	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	6:5	716	rudit		high	
+435	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	6:5	716	mugit		high	
+436	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	6:16	717	atri		high	
+437	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	7:11	718	eloquar		high	
+438	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	7:21	718	jacebo		high	comma attached
+439	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	10:16	721	mirè		high	
+440	APPLIED	gemini-3.8-flash	Job	10:21	721	redeam	red eam	high	hyphenated across lines
+441	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	11:8	721	fini		high	
+442	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	14:16	724	numeras		high	
+443	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	14:20	724	premes		high	
+444	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	15:10	725	canus		high	comma attached
+445	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	15:33	725	omphacem		high	
+446	UNCERTAIN (not changed)	gemini-3.8-flash	Job	16:18	726	clamori		high	hyphenated at line break: clamo- / ri | word was already a real Latin word; change not supported by the dictionary neighbour
+447	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	17:14	727	vermi		high	printed as shown
+448	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	19:18	728	surgo		high	printed 'ſurgo'
+449	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	22:6	731	exuis		high	ends with period
+450	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	22:7	731	potas		high	has colon
+451	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	23:8	732	antrorsum		high	long s
+452	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	25:5	734	figit		high	
+453	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	27:6	735	omittam		high	
+454	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	30:6	736	pulveres		high	
+455	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	30:4	737	malvam		high	
+456	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	30:23	738	statuti		high	printed exactly as statuti
+457	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	31:7	739	labes		high	
+458	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	31:21	739	movi		high	
+459	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	32:21	740	addicam		high	in italics in text
+460	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	35:12	743	fastum		high	printed with long s: faſtum
+461	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	36:14	744	juventa		high	hyphenated across lines: ju- / venta
+462	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	36:27	745	nubi		high	
+463	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	36:32	745	volis		high	
+464	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	37:24	746	ullos		high	
+465	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	40:9	746	fasciam		high	
+466	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	40:31	747	solves		high	printed 'ſolves' with long s
+467	APPLIED	gemini-3.8-flash	Job	39:13	747	fulco	sulco	high	printed 'fulco' with long s read as f, but actually long s: 'ſulco'
+468	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	39:23	748	naris		high	
+469	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	40:6	748	excandescentias		high	
+470	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Job	40:16	749	fimi		high	printed as fimi (true f)
+471	UNCERTAIN (not changed)	gemini-3.8-flash	Job	42:11	750	derunt		high	catchword 'derunt' at page bottom, line has '& de-' | implausible change: de
+472	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	16:4	758	libabo		high	
+473	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	17:4	759	caveo		high	
+474	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	22:9	763	volvat		high	italicized
+475	APPLIED	gemini-3.8-flash	Psalms	22:32	764	tiam		high	top of left column starts with tiam (carried over from previous page)
+476	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	22:32	764	istac		high	printed (istac)
+477	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	29:6	767	saltare		high	printed with long s: ſaltare
+478	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	35:14	771	incurvavi		high	
+479	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	36:9	772	potas		high	
+480	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	37:35	773	laurum		high	
+481	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	40:6	775	eloquar		high	
+482	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	41:7	776	eloquitur		high	
+483	UNCERTAIN (not changed)	gemini-3.8-flash	Psalms	42:10	777	oppreffione		high	long s | corrected form 'oppressione' is not accepted by the dictionaries
+484	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	49:4	781	sapientias		high	hyphenated across lines: sa-pientias
+485	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	50:5	782	inquiet		high	
+486	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	50:18	782	curris		high	
+487	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	50:19	782	nectis		high	
+488	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	56:9	785	numeras		high	
+489	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	65:10	790	ditas		high	
+490	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	65:10	790	demitte		high	split across lines de- / mitte
+491	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	70:12	792	nuntias		high	
+492	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	69:8	793	fero		high	
+493	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	73:2	796	abfuit		high	printed with true f
+494	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	74:11	797	prome		high	
+495	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	74:15	797	fidisti		high	
+496	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	80:26	800	Eurum		high	
+497	APPLIED	gemini-3.8-flash	Psalms	100:2	803	phum		high	top of column 1, continuing Jose- from previous page; includes colon
+498	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	103:16	804	terre		high	printed as terre, from terrere
+499	APPLIED	gemini-3.8-flash	Psalms	106:8	806	funt	sunt	high	long s read as f
+500	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	110:4	807	pertigerunt		high	Psalm 88:4
+501	APPLIED	gemini-3.8-flash	Psalms	109:39	809	repudlasti	repudiasti	high	hyphenated across lines: re-pudiaſti
+502	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	91:4	810	parma		high	
+503	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	91:14	810	inquiet		high	italicized in text
+504	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	92:4	810	decachordio		high	
+505	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	106:15	820	maciem		high	
+506	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	106:43	821	atriti		high	
+507	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	107:18	821	pertigerintque		high	
+508	APPLIED	gemini-3.8-flash	Psalms	110:12	823	deseruisli	deseruisti	high	printed with t, not l
+509	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	110:12	823	exis		high	includes comma
+510	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	109:4	823	precer		high	
+511	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	110:3	824	promtitudinum		high	printed with mt
+512	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	114:2	825	dominia		high	
+513	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	114:5	825	fugis		high	
+514	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	116:7	826	quietes		high	
+515	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	119:21	829	maledictos		high	
+516	UNCERTAIN (not changed)	gemini-3.8-flash	Psalms	119:59	829	redueo		high	split across page boundary with hyphen; catchword 'co' | corrected form 'redu' is not accepted by the dictionaries
+517	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	119:62	830	surgo		high	printed with long s: ſurgo
+518	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	119:95	831	attendo		high	printed with an accent or dot: attêndo or attendo.
+519	APPLIED	gemini-3.8-flash	Psalms	124:2	834	insurrerxit	insurrexit	high	single r printed
+520	UNCERTAIN (not changed)	gemini-3.8-flash	Psalms	140:9	841	secundes		high	printed with an f (has crossbar): 'fecundes,' | change adds an f (long-s/f confusion risk)
+521	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	141:4	841	edam		high	
+522	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	144:9	843	decachordio		high	
+523	UNCERTAIN (not changed)	gemini-3.8-flash	Psalms	149:6	846	orium		high	printed 'orium' has 'oriorum' with 'ior' omitted in OCR? Wait: 'gladius oriorum in manu eorum' - let's check closely: 'gladius orium in ma- nu eorum:' - actually it says 'orium'! | single-source change (Gemini only; no dictionary/Tesseract support)
+524	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Psalms	150:4	846	fidibus		high	
+525	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	1:13	847	spolio		high	ends with period; OCR omitted period
+526	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	1:17	847	alitis		high	ends with period
+527	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	1:21	847	eloquitur		high	followed by colon
+528	APPLIED	gemini-3.8-flash	Proverbs	2:7	848	scuturn	scutum	high	printed with m, not rn
+529	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	2:13	848	deserunt		high	printed with long s
+530	APPLIED	gemini-3.8-flash	Proverbs	4:8	849	exaltette	exaltet te	high	space between words
+531	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	5:4	850	acierum		high	
+532	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	6:3	851	robores		high	
+533	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	6:10	851	inquis		high	printed in italics: (inquis)
+534	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	7:4	852	familiarem		high	
+535	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	10:26	854	pulverum		high	
+536	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	10:23	855	lusus		high	printed 'lufus'
+537	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	11:18	856	serens		high	printed 'ſerens'
+538	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	15:1	859	lene		high	
+539	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	15:18	860	sedabit		high	printed 'ſedabit'
+540	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	16:11	861	loculi		high	ends with period
+541	UNCERTAIN (not changed)	gemini-3.8-flash	Proverbs	16:24	861	ossi		high	printed with ff, not ss; long s has no crossbar, but this has 'ff' | change adds an f (long-s/f confusion risk)
+542	APPLIED	gemini-3.8-flash	Proverbs	20:1	862	immiscabit	immiscebit	high	Cap. XVIII, verse 1: immiscēbit with long s, printed 'immiscebit'
+543	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	20:7	863	terrori		high	Proverbs 18:7
+544	APPLIED	gemini-3.8-flash	Proverbs	21:15	865	judictum	judicium	high	hyphenated ju-dicium at end of column
+545	APPLIED	gemini-3.8-flash	Proverbs	22:5	866	funt	sunt	high	long s
+546	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	23:16	867	elocuta		high	
+547	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	24:10	868	angustæ		high	printed with long s: angustæ
+548	UNCERTAIN (not changed)	gemini-3.8-flash	Proverbs	25:16	870	exfarieris		high	long s read as f, hyphenated exſatie-ris | single-source change (Gemini only; no dictionary/Tesseract support)
+549	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	25:21	870	pota		high	
+550	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	26:9	870	hamus		high	
+551	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	30:17	872	pressus		high	verse 17 is from chapter 28 (numbered 17: 'Homo preſſus à ſanguine animæ')
+552	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	30:24	873	spoliat		high	printed 'ſpoliat'
+553	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	30:12	874	abluit		high	
+554	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	30:29	875	incessum		high	long s
+555	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	31:5	875	statuti		high	long s
+556	APPLIED	gemini-3.8-flash	Proverbs	31:6	875	amaris	amarîs	high	circumflex over i | diacritic/accent-only difference
+557	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	31:19	875	colum		high	
+558	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Proverbs	31:28	876	laudat		high	
+559	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ecclesiastes	1:16	877	auxi		high	
+560	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ecclesiastes	3:4	878	ridendum		high	
+561	APPLIED	gemini-3.8-flash	Ecclesiastes	3:7	878	diffuendum	dissuendum	high	long s printed as ss (diſſuendum)
+562	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ecclesiastes	5:8	880	culto		high	
+563	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ecclesiastes	5:11	880	finit		high	
+564	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ecclesiastes	9:3	884	itur		high	italicized in original
+565	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ecclesiastes	11:6	886	sere		high	printed with long s: ſere
+566	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Song-of-Songs	1:2	887	osculis		high	long s
+567	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Song-of-Songs	1:7	887	pascis		high	long s
+568	APPLIED	gemini-3.8-flash	Song-of-Songs	4:2	889	detonfarum	detonsarum	high	long s read as f
+569	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	1:22	896	merum		high	
+570	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	2:20	897	talpis		high	
+571	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	3:3	897	doctum		high	
+572	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	3:19	898	myrothecidiorum		high	
+573	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	3:24	898	tabes		high	
+574	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	3:24	898	cinguli		high	
+575	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	5:17	899	caulam		high	printed as shown
+576	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	5:24	900	tabes		high	
+577	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	6:13	901	ilex		high	
+578	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	10:6	902	gavifus		high	long s read as f: printed 'gavifus' with long s (gavifus -> gavisus)
+579	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	10:8	902	motitationes		high	printed as motitationes
+580	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	9:9	904	cæso		high	
+581	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	9:19	904	deciderit		high	
+582	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	10:16	905	maciem		high	hyphenated across lines: ma- / ciem
+583	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	10:17	905	accendet		high	
+584	UNCERTAIN (not changed)	gemini-3.8-flash	Isaiah	11:8	906	sugens		high	printed with true f: fugens (printer error for sugens) | change adds an f (long-s/f confusion risk)
+585	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	13:11	908	fastum		high	printed faſtum with long s
+586	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	13:20	908	moretur		high	
+587	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	16:5	910	trima		high	comma attached
+588	APPLIED	gemini-3.8-flash	Isaiah	16:7	910	salicuum	salicum	high	printed with single u
+589	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	16:17	911	pertigerunt		high	
+590	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	20:4	912	calet		high	
+591	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	19:24	913	trina		high	printed as shown
+592	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	22:4	915	geram		high	
+593	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	24:2	917	vendens		high	followed by semicolon
+594	UNCERTAIN (not changed)	gemini-3.8-flash	Isaiah	25:6	918	fecum		high	ligature æ | single-source change (Gemini only; no dictionary/Tesseract support)
+595	UNCERTAIN (not changed)	gemini-3.8-flash	Isaiah	25:6	918	fecum		high	ligature æ | single-source change (Gemini only; no dictionary/Tesseract support)
+596	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	26:10	919	discit		high	
+597	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:25	922	tens		high	continuation from previous page: reponit (me- / tens)
+598	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	29:13	922	doctum		high	
+599	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	29:18	923	èque		high	
+600	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:6	923	præster		high	
+601	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:13	924	casura		high	printed with long s
+602	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:14	924	utris		high	
+603	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:19	924	miserabitur		high	hyphenated mi-ſerabitur
+604	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:24	924	meram		high	
+605	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:24	924	comdent		high	printed comdent
+606	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	30:24	924	vanno		high	
+607	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	32:6	926	hypocrisin		high	printed with long s: hypocrifin
+608	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	33:11	927	parite		high	
+609	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	33:14	927	focis		high	
+610	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	33:21	927	remi		high	comma attached
+611	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	33:23	927	spolii		high	comma attached
+612	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	40:14	933	pipivi		high	followed by semicolon without space
+613	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	40:14	933	sponde		high	printed with long s: ſponde
+614	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	42:16	937	omittam		high	
+615	APPLIED	gemini-3.8-flash	Isaiah	43:2	938	incendette	incendet te	high	space between words
+616	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	43:6	938	septentrioni		high	long s
+617	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	43:12	938	salvo		high	long s
+618	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	44:14	940	ornum		high	
+619	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	44:16	940	heach		high	
+620	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	46:6	942	loculis		high	
+621	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	47:3	942	sinam		high	
+622	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	47:12	943	fies		high	ends with long-s: ſies
+623	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	53:7	949	ducitur		high	followed immediately by semicolon
+624	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	54:3	950	habitari		high	
+625	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	54:11	950	nacta		high	
+626	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	54:12	950	soles		high	
+627	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	57:8	952	ascendis		high	printed with long s: aſcendis
+628	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	57:17	953	percusserim		high	printed 'percusserim' split across lines as 'percusse-' / 'rim'
+629	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	59:6	954	teguntnr		high	misprint in text: u printed as n
+630	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	59:14	955	poteit		high	printed thus
+631	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Isaiah	66:9	961	generem		high	
+632	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	2:14	964	verna		high	
+633	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	2:23	965	corrigians		high	
+634	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	2:25	965	pedi		high	
+635	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	2:25	965	amabo		high	
+636	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	3:12	966	iratas		high	italic in parentheses: (iratas)
+637	APPLIED	gemini-3.8-flash	Jeremiah	3:21	967	dita		high	spurious repeat of syllable from previous page 'audita'
+638	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	4:10	967	pertigit		high	
+639	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	4:18	968	pertigit		high	
+640	UNCERTAIN (not changed)	gemini-3.8-flash	Jeremiah	4:31	968	siliæ		high	printed with true f, filiæ | change adds an f (long-s/f confusion risk)
+641	UNCERTAIN (not changed)	gemini-3.8-flash	Jeremiah	5:24	970	statata		high	hyphenated at line-break as sta-ta | word was already a real Latin word; change not supported by the dictionary neighbour
+642	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	5:27	970	cavea		high	
+643	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	6:1	970	accendite		high	
+644	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	6:24	971	parientem		high	
+645	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	6:29	971	eversi		high	printed in italics (everſi)
+646	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	7:13	972	matutinando		high	
+647	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	7:24	973	antrorsum		high	
+648	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	7:25	973	matutinando		high	
+649	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	7:33	973	abigens		high	
+650	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	9:12	975	deserunt		high	long s
+651	APPLIED	gemini-3.8-flash	Jeremiah	9:18	975	deseruinus	deseruimus	high	printed with m, not n
+652	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	10:8	976	stultescunt		high	long s
+653	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	11:7	977	matutinando		high	
+654	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	11:14	978	orabis		high	
+655	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	11:15	978	transferunt		high	
+656	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	12:16	979	discendo		high	printed with long s: discendo
+657	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	13:1	980	ponito		high	
+658	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	15:18	983	fidæ		high	printed with æ ligature
+659	UNCERTAIN (not changed)	gemini-3.8-flash	Jeremiah	20:16	987	exibilations		high	v. 16 has 'exibilationes feculi' | corrected form 'exibilationes' is not accepted by the dictionaries
+660	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	22:13	991	hyperoa		high	Greek-derived neuter plural (hyperōa)
+661	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	22:14	991	hyperoa		high	broken across lines as hy-peroa
+662	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	23:11	992	hypocrisin		high	long s
+663	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	24:2	994	corbis		high	
+664	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	24:2	994	corbis		high	
+665	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	25:3	995	matutinando		high	hyphenated across lines matutinan- / do
+666	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	25:4	995	matutinando		high	hyphenated across lines matu- / tinando
+667	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	25:30	996	edet		high	
+668	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	26:5	997	matutinando		high	
+669	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	29:19	1002	matutinando		high	
+670	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	30:24	1004	ardor		high	
+671	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	31:36	1005	recesserint		high	printed 'receſſerint'
+672	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	32:24	1007	valla		high	printed as valla
+673	APPLIED	gemini-3.8-flash	Jeremiah	32:32	1008	rum		high	top of column 1, end of word from previous page (eorum:)
+674	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	32:33	1008	matutinando		high	
+675	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	34:13	1010	ferii		high	printed as ferii
+676	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	35:2	1011	ducito		high	printed as shown
+677	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	35:14	1012	matutinando		high	
+678	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	35:15	1012	matutinando		high	
+679	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	37:5	1014	àcontra		high	hyphenated across lines: à- / contra
+680	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	40:25	1017	venerintque		high	hyphenated at line break: vene-rintque
+681	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	41:6	1020	iens		high	
+682	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	42:2	1020	ores		high	
+683	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	44:4	1023	matutinando		high	printed as shown
+684	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	50:4	1027	minorennes		high	printed as shown
+685	UNCERTAIN (not changed)	gemini-3.8-flash	Jeremiah	50:15	1027	descenderuntad		high	catchword 'ad' at bottom of page merged into word | single-source change (Gemini only; no dictionary/Tesseract support)
+686	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	50:24	1028	propinquas		high	v. 24 (left column)
+687	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	50:27	1028	ridens		high	v. 27 (left column)
+688	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	50:32	1028	pertigerunt		high	v. 32 (right column)
+689	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	50:17	1032	deossavit		high	hyphenated across lines as deof- / favit (long s)
+690	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	50:36	1033	stultescant		high	printed with long s: stultescant
+691	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	51:5	1034	orbus		high	
+692	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	51:9	1034	pertigit		high	
+693	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	51:21	1034	vectum		high	
+694	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	51:44	1036	bolum		high	
+695	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	51:55	1036	editus		high	
+696	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	51:61	1036	legas		high	
+697	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	52:21	1038	cavæ		high	
+698	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jeremiah	52:29	1038	octingintæ		high	
+699	UNCERTAIN (not changed)	gemini-3.8-flash	Lamentations	1:2	1039	gena		high	ends with long s: genas | single-source change (Gemini only; no dictionary/Tesseract support)
+700	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Lamentations	1:6	1039	cervi		high	cervi followed by comma
+701	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Lamentations	1:7	1039	riserunt		high	riſerunt
+702	APPLIED	gemini-3.8-flash	Lamentations	1:19	1040	deceperuut	deceperunt	high	printed with n, not u
+703	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Lamentations	2:18	1041	mure		high	vocative of murus
+704	UNCERTAIN (not changed)	gemini-3.8-flash	Lamentations	4:8	1044	ossi		high	printed with double long-s 'offi' (i.e. ossi), but long s transcribed as s gives ossi; looking closely at 'offi', the letters are ſſ (long s) | change adds an f (long-s/f confusion risk)
+705	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Lamentations	5:10	1045	procellas		high	
+706	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	1:7	1046	iique		high	printed as shown
+707	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	3:1	1047	invenis		high	has comma
+708	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	3:7	1048	volent		high	
+709	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	3:21	1048	peccaret		high	
+710	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	4:9	1049	lentes		high	
+711	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	4:9	1049	zeas		high	
+712	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	4:12	1049	fimi		high	
+713	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	5:15	1051	convitium		high	
+714	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	5:17	1051	orbam		high	
+715	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	7:14	1052	Clanxerunt		high	
+716	UNCERTAIN (not changed)	gemini-3.8-flash	Ezekiel	13:20	1060	vestr's		high	broken/faint 'i' hyphenated from previous line: ve-stris | single-source change (Gemini only; no dictionary/Tesseract support)
+717	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	16:37	1064	pacta		high	
+718	APPLIED	gemini-3.8-flash	Ezekiel	16:47	1064	corruptisti	corrupisti	high	
+719	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	16:57	1065	circuituum		high	
+720	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	17:2	1065	ænigmatiza		high	hyphenated across lines: ænigmati- / za,
+721	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	17:2	1065	paraboliza		high	
+722	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	20:2	1067	parabolizantes		high	
+723	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	20:3	1067	parabolizare		high	
+724	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	20:23	1068	volendo		high	verse 23 of chapter XVIII
+725	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	21:5	1072	parabolizat		high	
+726	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	21:21	1073	vertes		high	
+727	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	23:34	1077	testas		high	printed 'teſtas'
+728	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	24:3	1078	paraboliza		high	
+729	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	25:15	1079	sumserint		high	long s
+730	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	26:17	1081	habitata		high	
+731	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	26:17	1081	laudata		high	hyphenated across lines as lau-data,
+732	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	27:30	1082	volvent		high	
+733	APPLIED	gemini-3.8-flash	Ezekiel	29:10	1085	defolationis	desolationis	high	long s
+734	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	30:13	1086	deastros		high	
+735	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	30:21	1086	fasciam		high	
+736	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	31:15	1087	atrabo		high	printed as shown: & atrabo super eo
+737	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	32:7	1088	atrabo		high	printed as shown
+738	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	32:8	1088	atrabo		high	printed as shown
+739	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	33:3	1090	clanxerit		high	
+740	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	33:6	1090	clanxerit		high	
+741	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	34:20	1092	adero		high	comma attached to adero
+742	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	34:21	1092	feritis		high	
+743	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	40:12	1098	possessioni		high	v. 12 (Ezek. 38:12, mislabeled 40:12 in prompt)
+744	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	41:16	1104	tectorium		high	
+745	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	41:21	1104	postis		high	
+746	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	43:17	1106	quartas		high	
+747	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	43:20	1106	mundes		high	
+748	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	47:3	1111	talorum		high	
+749	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ezekiel	47:22	1112	jacient		high	
+750	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	1:3	1115	præcipuo		high	
+751	APPLIED	gemini-3.8-flash	Daniel	2:13	1117	funt	sunt	high	long s
+752	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	4:8	1121	pertigerit		high	
+753	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	4:33	1123	verunt		high	ends previous verse from prior page: 'verunt,'
+754	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	5:5	1123	tectorium		high	
+755	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	5:6	1123	ligamina		high	
+756	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	5:10	1123	vivito		high	followed immediately by exclamation mark
+757	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	5:25	1124	upharsin		high	printed 'upharſin' (long s), transcribed upharsin
+758	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	7:27	1128	dominia		high	
+759	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	10:5	1128	intentus		high	in Daniel 8:5
+760	APPLIED	gemini-3.8-flash	Daniel	9:18	1131	nimus		high	continuation of deponimus from previous page
+761	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	9:21	1131	pertigit		high	
+762	APPLIED	gemini-3.8-flash	Daniel	9:25	1131	unt	sunt	high	printed (funt) with long s
+763	APPLIED	gemini-3.8-flash	Daniel	10:8	1132	gloriaquemea	gloriaque mea	high	two words
+764	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Daniel	10:11	1132	verbū		high	printed with tilde/macron over u
+765	APPLIED	gemini-3.8-flash	Daniel	10:12	1132	cortuum	cor tuum	high	two words
+766	APPLIED	gemini-3.8-flash	Daniel	10:12	1132	venissemad	venissem ad	high	two words separated by line break
+767	APPLIED	gemini-3.8-flash	Daniel	10:13	1132	juvandumme	juvandum me	high	two words separated by line break
+768	APPLIED	gemini-3.8-flash	Daniel	10:14	1132	faciendumte	faciendum te	high	two words separated by line break
+769	APPLIED	gemini-3.8-flash	Daniel	11:38	1135	gento		high	spurious repeat of line-end hyphenated -gento from preceding page (ar-gento)
+770	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	2:3	1137	sistam		high	long s printed: ſiſtam
+771	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	5:2	1139	profundarunt		high	split across line break: pro-fundarunt
+772	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	9:9	1142	Profundarunt		high	
+773	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	9:12	1142	orbos		high	
+774	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	9:13	1142	pulchro		high	
+775	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	11:4	1143	densis		high	long s read correctly
+776	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	13:14	1145	pestes		high	printed peſtes
+777	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hosea	14:5	1145	amabo		high	hyphenated ama-bo across lines
+778	APPLIED	gemini-3.8-flash	Joel	1:3	1146	infequenti	insequenti	high	long s
+779	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joel	1:4	1146	melolontha		high	
+780	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joel	1:4	1146	melolonthæ		high	
+781	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joel	1:5	1146	potantes		high	
+782	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joel	1:8	1146	cincta		high	
+783	APPLIED	gemini-3.8-flash	Joel	1:13	1146	faccis	saccis	high	long s
+784	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joel	1:20	1146	glocitavit		high	
+785	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Joel	2:25	1148	melolontha		high	hyphenated across lines: melo-lontha
+786	APPLIED	gemini-3.8-flash	Amos	4:12	1153	fum	sum	high	long s
+787	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Amos	5:11	1153	rapitis		high	
+788	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Amos	5:19	1154	anguis		high	
+789	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Amos	5:22	1154	Minchas		high	
+790	APPLIED	gemini-3.8-flash	Amos	10:3	1156	file	sile	high	long s read as f
+791	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Amos	10:14	1156	dixerantque		high	
+792	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Amos	9:3	1156	fundo		high	
+793	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Obadiah	0:17	1158	hæreditatum		high	printed as hæreditatum
+794	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jonah	1:7	1159	jaciamus		high	
+795	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jonah	2:4	1160	undæ		high	
+796	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Jonah	2:6	1160	alga		high	
+797	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Micah	1:9	1162	pertigit		high	
+798	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Micah	2:11	1163	effutit		high	
+799	APPLIED	gemini-3.8-flash	Micah	3:10	1163	sanguiguinibus	sanguinibus	high	broken across lines as sangui- / guini- on page, continuing onto next page
+800	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Micah	3:11	1164	docent		high	comma attached
+801	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Micah	4:12	1164	mergetem		high	
+802	APPLIED	tesseract-agreement	Micah	6:13	1166	desatigatus	defatigatus	tesseract+dictionary	Tesseract draft reads this word; strict bigram check against neighbours
+803	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Micah	7:3	1166	eamque		high	
+804	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Micah	7:4	1166	dumus		high	colon attached without space
+805	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Nahum	3:3	1169	consofforum		high	printed with long s: conſoſſorum, Schmidt's rendering (con-fossorum, but printed conſoſſorum/conſofforum)
+806	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Habakkuk	1:8	1170	leves		high	
+807	APPLIED	gemini-3.8-flash	Habakkuk	2:13	1172	baoth		high	spurious repeat of 'baoth' (page starts top of col 1 with 'baoth')
+808	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Habakkuk	3:8	1172	equitas		high	printed as shown
+809	APPLIED	gemini-3.8-flash	Zephaniah	3:11	1176	infolentiæ	insolentiæ	high	long s
+810	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Haggai	2:4	1177	universe		high	printed 'univerſe'
+811	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	1:7	1179	vicesimo		high	printed with long s: viceſimo
+812	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	1:8	1179	balii		high	printed 'balii,' with comma immediately following
+813	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	3:4	1181	pollutas		high	
+814	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	4:12	1182	tuborum		high	
+815	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	10:10	1187	adque		high	printed as shown
+816	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	11:17	1188	pastori		high	long s printed (paſtori)
+817	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:12	1189	seorsim		high	
+818	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:12	1189	seorsim		high	
+819	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:12	1189	seorsim		high	
+820	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:12	1189	seorsim		high	
+821	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:12	1189	seorsim		high	
+822	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:13	1189	seorsim		high	
+823	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:13	1189	seorsim		high	
+824	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:13	1189	seorsim		high	
+825	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:13	1189	seorsim		high	
+826	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:14	1189	seorsim		high	
+827	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Zechariah	12:14	1189	seorsim		high	
+828	UNCERTAIN (not changed)	gemini-3.8-flash	Malachi	3:16	1193	coramram		high	end of line hyphenated 'co-' with catchword 'ram' | implausible change: co
+829	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Malachi	3:21	1194	volis		high	printed as shown (volis pedum)
+830	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Prooemium-and-Contents	0:1	1197	hexaplis		high	
+831	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Prooemium-and-Contents	0:1	1198	levibus		high	
+832	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Prooemium-and-Contents	0:1	1198	quacunque		high	
+833	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Tobit	4:5	1202	nolis		high	
+834	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Tobit	6:4	1204	seorsim		high	printed in italics: (seorsim)
+835	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Tobit	7:11	1205	gusto		high	
+836	APPLIED	gemini-3.8-flash	Tobit	12:6	1208	fegnes	segnes	high	long s
+837	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Tobit	12:19	1208	videbatis		high	
+838	APPLIED	gemini-3.8-flash	Judith	2:1	1212	ulciseretur	ulcisceretur	high	printed with sc
+839	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judith	2:3	1212	perdendam		high	
+840	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judith	7:18	1218	castrametata		high	
+841	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judith	7:26	1218	dedite		high	
+842	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judith	10:16	1220	minis		high	Latin ablative plural of minae
+843	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Judith	10:19	1223	relinqui		high	
+844	UNCERTAIN (not changed)	gemini-3.8-flash	Judith	15:5	1228	cœciderunt		high	printed with æ ligature | single-source change (Gemini only; no dictionary/Tesseract support)
+845	APPLIED	gemini-3.8-flash	Judith	15:10	1228	beneplacentea	beneplace antea	high	hyphenated across lines: beneplace- / antea
+846	APPLIED	gemini-3.8-flash	Judith	15:13	1228	cű	cũ	high	printed with tilde (macron) for m | diacritic/accent-only difference
+847	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	1:14	1235	salutares		high	printed with long s: ſalutares
+848	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	3:9	1237	fidi		high	
+849	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	4:1	1237	improlis		high	
+850	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	4:19	1238	prærepta		high	
+851	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	5:10	1238	meatus		high	
+852	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	5:11	1238	motis		high	
+853	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	5:22	1239	severè		high	
+854	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	6:12	1239	immarcessibilis		high	printed with long s: immarcessibilis
+855	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	6:13	1239	nosci		high	
+856	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	7:23	1241	puros		high	
+857	APPLIED	gemini-3.8-flash	Wisdom-of-Solomon	7:30	1241	occcultat	occultat	high	printed with two c's, OCR has three
+858	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	10:6	1241	entium		high	
+859	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	10:9	1241	curarum		high	
+860	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	10:3	1243	fratricidialibus		high	
+861	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	10:8	1243	cognoverint		high	
+862	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	11:12	1244	memorias		high	
+863	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	12:2	1244	labentes		high	
+864	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	13:11	1246	pulchrè		high	
+865	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	13:14	1246	rubrificans		high	
+866	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	13:18	1246	gressu		high	
+867	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	14:5	1247	fluctum		high	
+868	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	14:5	1247	rate		high	
+869	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	14:16	1247	culta		high	
+870	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	14:28	1248	furunt		high	comma attached: furunt,
+871	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	14:30	1248	runt		high	hyphenated from previous line: jura-runt
+872	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	15:6	1248	sperum		high	comma attached: sperum,
+873	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	16:3	1249	necessario		high	
+874	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	16:8	1249	eripis		high	
+875	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	16:10	1249	virus		high	
+876	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	16:19	1249	urit		high	comma attached
+877	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	16:22	1250	corruscans		high	long s
+878	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	17:9	1250	sibilis		high	long s
+879	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	17:19	1251	cavitatibus		high	
+880	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	20:13	1251	magias		high	
+881	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	20:21	1252	furori		high	comma attached
+882	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	19:7	1252	fundus		high	
+883	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	19:7	1252	fluctu		high	
+884	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Wisdom-of-Solomon	19:18	1253	rythmi		high	has tilde over i: rythmĩ
+885	APPLIED	gemini-3.8-flash	Sirach	1:1	1254	tiæ		high	repeated syllable from preceding page catchword / line
+886	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	1:20	1254	edet		high	
+887	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	3:17	1256	exige		high	comma attached
+888	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	4:3	1256	turbes		high	comma attached
+889	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	6:15	1258	fidi		high	
+890	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	7:21	1259	amato		high	split across lines: ama- / to
+891	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	7:21	1259	prives		high	
+892	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	7:29	1260	reverere		high	
+893	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	10:2	1260	divite		high	printed with comma attached: 'divite,' (in Cap. IIX / 8:2)
+894	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	10:10	1260	accende		high	
+895	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	9:7	1261	erra		high	printed with a period: erra.
+896	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	9:18	1261	loquax		high	printed with a comma: loquax,
+897	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	10:23	1262	timente		high	
+898	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	10:25	1262	videtor		high	
+899	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	10:25	1262	gloriare		high	
+900	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	11:11	1263	caret		high	
+901	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	11:28	1263	cavea		high	
+902	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	12:13	1264	icto		high	
+903	APPLIED	gemini-3.8-flash	Sirach	13:4	1264	fin	sin	high	long s read as f
+904	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	13:12	1264	afflictioni		high	hyphenated across lines: affli-ctioni
+905	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	13:24	1265	alterat		high	
+906	APPLIED	tesseract-agreement	Sirach	14:7	1265	ignoranler	ignoranter	tesseract+dictionary	Tesseract draft reads this word; strict bigram check against neighbours
+907	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	14:12	1265	moretur		high	comma attached
+908	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	14:18	1265	densa		high	long s
+909	APPLIED	gemini-3.8-flash	Sirach	14:20	1266	ritur		high	spurious repeat from line break (mo-ritur)
+910	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	16:3	1266	improlem		high	
+911	APPLIED	gemini-3.8-flash	Sirach	20:11	1269	rum		high	continuation of eo- from preceding page
+912	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	19:15	1270	labens		high	
+913	APPLIED	gemini-3.8-flash	Sirach	22:1	1272	exsiblat	exsibilat	high	printed 'exſibilat'
+914	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	22:18	1273	abigit		high	
+915	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	22:21	1273	hæredites		high	ends with period
+916	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	24:19	1275	favi		high	
+917	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	25:19	1276	senioris		high	comma attached
+918	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	25:19	1276	loquax		high	
+919	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	27:20	1277	longinque		high	hyphenated across lines: lon-ginque
+920	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	30:19	1278	protectus		high	
+921	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	31:27	1281	biberis		high	
+922	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	32:5	1282	concentus		high	
+923	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	35:16	1285	attinget		high	
+924	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	36:15	1285	dictas		high	
+925	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	37:12	1286	cecideris		high	
+926	APPLIED	gemini-3.8-flash	Sirach	40:20	1288	defiste	desiste	high	long s
+927	APPLIED	gemini-3.8-flash	Sirach	39:1	1288	meditabiturin	meditabitur in	high	two words
+928	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	42:9	1292	abigit		high	
+929	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	43:19	1293	palorum		high	hyphenated across lines: palo- / rum
+930	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	44:14	1294	sepultum		high	hyphenated se-pultum across lines
+931	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	45:10	1295	variegationis		high	
+932	UNCERTAIN (not changed)	gemini-3.8-flash	Sirach	45:23	1296	promtitudini-nis		high	hyphenated across lines: promtitudi- / nis | corrected form 'promtitudi' is not accepted by the dictionaries
+933	APPLIED	gemini-3.8-flash	Sirach	46:17	1296	fono	sono	high	long s
+934	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	50:19	1298	parientes		high	Sirach 48:19
+935	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	49:9	1299	faciendos		high	
+936	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Sirach	50:5	1299	veli		high	
+937	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Baruch	4:36	1307	Orientes		high	includes comma in text, or simply Orientes
+938	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Epistle-of-Jeremiah	0:1	1307	ducendi		high	split across line as ducen- / di
+939	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Epistle-of-Jeremiah	0:61	1310	flat		high	
+940	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Epistle-of-Jeremiah	0:62	1310	mandatur		high	
+941	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Song-of-the-Three-Children	0:26	1312	perspersum		high	printed as perspersum (with long s)
+942	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Susanna	0:22	1314	undiquaque		high	
+943	UNCERTAIN (not changed)	gemini-3.8-flash	Susanna	0:36	1314	ambulanbulantibus		high	catchword at bottom right of page | implausible change: ambulan
+944	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Susanna	0:59	1315	secandum		high	printed as secandum
+945	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Bel-and-the-Dragon	0:7	1316	erro		high	printed as shown: non erro, Rex
+946	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	1:47	1320	idolea		high	printed as shown
+947	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	1:54	1320	quindecimo		high	
+948	APPLIED	gemini-3.8-flash	1-Maccabees	2:32	1322	runt		high	continuation of posue-runt from previous page
+949	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	3:54	1325	clanxerunt		high	printed as shown
+950	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	4:13	1326	clanxerunt		high	printed as shown
+951	APPLIED	gemini-3.8-flash	1-Maccabees	4:30	1327	portantism	portantis	high	hyphenated across lines: por- / tantis
+952	APPLIED	tesseract-agreement	1-Maccabees	4:31	1327	pudeffiant	pudefiant	tesseract+dictionary	Tesseract draft reads this word; strict bigram check against neighbours
+953	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	4:40	1327	clanxerunt		high	printed as shown
+954	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	4:52	1328	matutùm		high	hyphenated across lines: matu- / tùm
+955	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	4:54	1328	odis		high	
+956	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	4:59	1328	añis		high	printed with tilde over n
+957	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	5:33	1330	clanxerunt		high	
+958	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	6:33	1333	clanxerunt		high	
+959	UNCERTAIN (not changed)	gemini-3.8-flash	1-Maccabees	6:35	1333	selecti		high	printed with f, felecti | change adds an f (long-s/f confusion risk)
+960	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	7:33	1335	adolitionem		high	printed as adolitionem
+961	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	7:45	1336	clanxerunt		high	printed as shown
+962	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	10:10	1337	miserint		high	printed with long s: miſerint
+963	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	9:13	1338	clanxerunt		high	printed as shown
+964	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	9:35	1339	suppellectilem		high	long s rendered as s in suppellectilem
+965	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	9:48	1340	pernatarunt		high	
+966	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	10:32	1342	selegerit		high	printed with long s: ſelegerit
+967	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	10:70	1344	sumis		high	printed as sumis (ſumis)
+968	UNCERTAIN (not changed)	gemini-3.8-flash	1-Maccabees	11:67	1348	castrametata		high	printed ca- / strametata, broken across line break | corrected form 'strametata' is not accepted by the dictionaries
+969	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	12:36	1350	seorsim		high	long s printed: feorfim
+970	APPLIED	gemini-3.8-flash	1-Maccabees	12:47	1350	cū	cũ	high	printed with tilde cũ | diacritic/accent-only difference
+971	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	13:37	1352	baïnem		high	printed with diaeresis
+972	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	15:18	1356	minis		high	printed as shown
+973	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Maccabees	16:8	1358	clanxerunt		high	
+974	APPLIED	gemini-3.8-flash	1-Maccabees	16:19	1358	chiliatchis	chiliarchis	high	printed with r, not t: chiliarchis
+975	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	1:10	1359	octuagesimo		high	
+976	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	1:11	1359	summè		high	long s
+977	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	1:13	1359	usis		high	long s
+978	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	1:16	1359	specûs		high	long s
+979	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	1:19	1360	cavitate		high	
+980	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	1:36	1360	runt		high	part of hyphenated word Nomina-runt
+981	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	3:12	1363	sanctitati		high	
+982	APPLIED	gemini-3.8-flash	2-Maccabees	3:26	1363	indefinenter	indesinenter	high	long s read as f
+983	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	4:1	1364	edixit		high	
+984	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	4:2	1364	zelotem		high	
+985	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	4:7	1364	accipiente		high	
+986	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	4:7	1364	nothum		high	
+987	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	4:34	1366	seorsim		high	hyphenated across lines as se-orsim
+988	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	6:4	1368	luxu		high	
+989	APPLIED	gemini-3.8-flash	2-Maccabees	6:14	1369	pervevenientes	pervenientes	high	split perve- / venientes across line
+990	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	6:21	1369	seorsim		high	
+991	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	6:25	1370	hypocrisin		high	
+992	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	6:30	1370	diros		high	
+993	APPLIED	gemini-3.8-flash	2-Maccabees	7:2	1370	transsgrediendum	transgrediendum	high	single s printed: trans-grediendum
+994	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	7:5	1370	pyræ		high	
+995	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	7:9	1370	solvis		high	printed ſolvis
+996	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	7:18	1371	erra		high	
+997	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	7:28	1371	entibus		high	
+998	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	10:18	1373	ausibus		high	
+999	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	10:18	1373	nictu		high	
+1000	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	10:30	1374	altorum		high	hyphenated across lines: alto- / rum
+1001	APPLIED	gemini-3.8-flash	2-Maccabees	9:4	1374	indefinenter	indesinenter	high	long s read as f
+1002	APPLIED	gemini-3.8-flash	2-Maccabees	9:9	1375	cruciatibns	cruciatibus	high	printed with u, not n
+1003	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	9:27	1376	proæresin		high	printed with ligature æ: proæresin,
+1004	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	10:33	1377	fortalitium		high	
+1005	APPLIED	gemini-3.8-flash	2-Maccabees	11:11	1378	postraverunt	prostraverunt	high	printed prostraverunt
+1006	UNCERTAIN (not changed)	gemini-3.8-flash	2-Maccabees	11:11	1378	fexcentos		high	long s | corrected form 'sexcentos' is not accepted by the dictionaries
+1007	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	11:13	1378	amens		high	
+1008	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	11:24	1379	transpositione		high	long s
+1009	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	12:13	1380	ponte		high	
+1010	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	12:34	1381	confererent		high	
+1011	APPLIED	gemini-3.8-flash	2-Maccabees	13:12	1383	indefinenter	indesinenter	high	printed with long s: indesinenter,
+1012	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	13:13	1383	Seorsim		high	printed with long s
+1013	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	13:25	1383	pactis		high	
+1014	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	14:1	1383	intronavigasse		high	
+1015	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	14:29	1385	stratagemati		high	
+1016	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	14:31	1385	stratagemate		high	
+1017	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	15:7	1386	indefinenter		high	hyphenated across lines: indefinen- / ter
+1018	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	15:17	1387	invehi		high	comma attached
+1019	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	15:21	1387	multitudinum		high	comma attached
+1020	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Maccabees	15:37	1388	finiam		high	
+1021	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	1:1	1388	ablationem		high	
+1022	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	2:29	1391	folio		high	
+1023	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	4:2	1393	decretam		high	
+1024	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	5:2	1395	parca		high	
+1025	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	5:4	1395	apte		high	
+1026	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	5:7	1395	indefinente		high	hyphenated across lines: inde- / finente
+1027	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	5:10	1395	potans		high	
+1028	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	5:17	1395	dederent		high	
+1029	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	5:31	1396	lautum		high	
+1030	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	5:43	1397	intrari		high	
+1031	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	6:6	1397	rorificans		high	
+1032	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	6:32	1399	patrium		high	
+1033	APPLIED	gemini-3.8-flash	3-Maccabees	6:33	1399	indefinenter	indesinenter	high	long s printed as s, not f
+1034	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	7:14	1400	exemplificatione		high	printed as shown
+1035	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	3-Maccabees	7:19	1401	eosdem		high	hyphenated across lines as eofdem / celebrare
+1036	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Prayer-of-Manasseh	0:12	1402	pœnitentium		high	
+1037	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Prayer-of-Manasseh	0:14	1402	laudat		high	
+1038	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	2:16	1407	bimo		high	
+1039	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	5:33	1411	solves		high	long s printed as ſolves
+1040	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	5:41	1411	abito		high	
+1041	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	7:6	1413	lacerent		high	
+1042	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	7:17	1413	putris		high	
+1043	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	7:18	1413	putris		high	
+1044	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	11:19	1420	edens		high	
+1045	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	12:33	1421	putrem		high	
+1046	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	12:33	1421	putrem		high	hyphenated at line break: pu- / trem
+1047	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	13:8	1423	sexagecuplum		high	has semicolon attached: 'fexagecuplum;'
+1048	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	13:8	1423	trigecuplum		high	ends with period
+1049	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	13:23	1423	sexagecuplum		high	ends with comma
+1050	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	13:23	1423	trigecuplum		high	hyphenated across lines: trige-cuplum.
+1051	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	13:47	1424	jactæ		high	
+1052	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	14:13	1425	seorsim		high	printed with long s (ſeorſim)
+1053	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	14:23	1426	seorsim		high	
+1054	APPLIED	gemini-3.8-flash	Matthew	14:24	1426	afflicata	afflictata	high	has t: afflic-tata
+1055	APPLIED	gemini-3.8-flash	Matthew	15:4	1427	trem		high	continuation from previous page: 'matrem.' / 'trem.'
+1056	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	15:19	1427	stupra		high	printed 'ſtupra'
+1057	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	17:1	1429	seorsim		high	printed with long s: ſeorſim.
+1058	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	17:19	1430	seorsim		high	printed with long s: ſeorſim
+1059	APPLIED	tesseract-agreement	Matthew	20:34	1432	tortoribns	tortoribus	tesseract+dictionary	Tesseract draft reads this word; strict bigram check against neighbours
+1060	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	20:17	1434	seorsim		high	printed 'seorfim' with long s
+1061	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	20:29	1435	sequuta		high	
+1062	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	23:6	1439	cœnis		high	
+1063	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	24:3	1441	seorsim		high	long s
+1064	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	24:33	1442	videtitis		high	printed videtitis
+1065	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	25:26	1443	metam		high	
+1066	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	26:60	1447	ullos		high	printed with closing parenthesis attached: 'ullos.)'
+1067	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	27:24	1448	abluit		high	
+1068	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	27:40	1449	solvis		high	long s
+1069	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Matthew	28:2	1450	avolvit		high	printed as avolvit
+1070	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	1:6	1452	textis		high	
+1071	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	1:45	1453	undiquaque		high	
+1072	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	2:16	1454	edentem		high	
+1073	UNCERTAIN (not changed)	gemini-3.8-flash	Mark	4:30	1458	rimus		high	word broken across line: paraboliſaveri- / mus | word was already a real Latin word; change not supported by the dictionary neighbour
+1074	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	4:35	1458	sitam		high	long s
+1075	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	6:31	1462	seorsim		high	
+1076	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	6:32	1462	seorsim		high	
+1077	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	7:4	1463	poculorum		high	
+1078	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	7:8	1463	poculorum		high	hyphenated across lines as poculo-rum
+1079	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	7:11	1463	frui		high	
+1080	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	7:33	1464	seorsim		high	printed as seorſim
+1081	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	9:2	1466	seorsim		high	printed 'seorſim'
+1082	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	9:16	1467	disquisivistis		high	printed with long s: diſquifiviſtis
+1083	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	9:28	1467	seorsim		high	printed 'seorsim;' with long s (ſeorſim;)
+1084	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	9:50	1468	quonam		high	
+1085	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	12:7	1472	hereditas		high	
+1086	APPLIED	gemini-3.8-flash	Mark	12:14	1472	dixesunt	dixerunt	high	hyphenated across lines: dixe- / runt
+1087	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	12:15	1473	hypocrisin		high	printed with long s (hypocrisin)
+1088	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	13:3	1474	seorsim		high	long s
+1089	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	13:14	1475	fugiunto		high	future imperative
+1090	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	13:15	1475	descendito		high	printed descendito (with long s)
+1091	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	13:16	1475	convertito		high	future imperative
+1092	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	14:33	1477	angi		high	
+1093	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Mark	15:19	1479	expuerunt		high	
+1094	UNCERTAIN (not changed)	gemini-3.8-flash	Mark	15:38	1480	dississum		high	printed 'ſciſſum' | single-source change (Gemini only; no dictionary/Tesseract support)
+1095	APPLIED	gemini-3.8-flash	Mark	15:43	1480	audens	audiens	high	printed 'audiens'
+1096	APPLIED	gemini-3.8-flash	Mark	16:14	1481	resuscatatum	resuscitatum	high	hyphenated across lines: re- | suscitatum
+1097	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	1:3	1482	persecuto		high	hyphenated across lines: persecu- / to
+1098	APPLIED	gemini-3.8-flash	Luke	1:16	1482	onvertet	convertet	high	initial c missing in OCR
+1099	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	1:62	1484	quonam		high	
+1100	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	2:52	1487	profecit		high	
+1101	APPLIED	gemini-3.8-flash	Luke	4:3	1489	lius		high	the top of col. 1 begins 'lius es DEI' continuing from previous page; 'lius' is not duplicated
+1102	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	4:18	1489	cœcis		high	
+1103	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	5:36	1492	vesti		high	in parentheses: (vesti)
+1104	UNCERTAIN (not changed)	gemini-3.8-flash	Luke	6:9	1492	benefacenefacere		high	catchword/split across pages: line ends with 'beneface-' | single-source change (Gemini only; no dictionary/Tesseract support)
+1105	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	7:21	1495	cœcis		high	
+1106	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	7:25	1495	aulis		high	
+1107	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	7:33	1496	edens		high	
+1108	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	10:24	1498	fluctum		high	hyphenated across lines: flu- / ctum
+1109	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	9:10	1500	seorsim		high	long s
+1110	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	9:18	1500	seorsim		high	long s
+1111	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	9:23	1500	tollito		high	
+1112	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	9:45	1501	ignotarunt		high	printed as shown (ignotarunt)
+1113	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	10:23	1503	seorsim		high	printed 'ſeorſim'
+1114	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	12:32	1507	parve		high	
+1115	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	12:41	1508	nosne		high	
+1116	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	13:26	1510	edimus		high	
+1117	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	14:29	1511	valuerit		high	
+1118	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	15:15	1512	sues		high	
+1119	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	15:19	1512	vocer		high	
+1120	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	15:21	1512	vocer		high	
+1121	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	15:25	1513	concentus		high	
+1122	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	16:29	1514	audiunto		high	printed as audiunto
+1123	APPLIED	gemini-3.8-flash	Luke	17:3	1514	redarguegue	redargue	high	hyphenated at line-break as redar-gue; the trailing 'gue' below is a catchword
+1124	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	17:8	1515	comedero		high	
+1125	APPLIED	gemini-3.8-flash	Luke	17:29	1516	fulphure	sulphure	high	long s
+1126	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	17:31	1516	descendito		high	printed descendito (with long s)
+1127	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	19:4	1518	antrorsum		high	
+1128	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	19:22	1518	sevi		high	printed ſevi.
+1129	APPLIED	gemini-3.8-flash	Luke	19:28	1519	antrorsùm	antrorsum	high	printed antrorsum without accent | diacritic/accent-only difference
+1130	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	20:14	1520	hereditas		high	
+1131	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	20:28	1521	improlis		high	
+1132	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	20:29	1521	improlis		high	
+1133	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	20:30	1521	improlis		high	followed by period
+1134	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	20:46	1521	cœnis		high	followed by period
+1135	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	21:11	1522	pestes		high	
+1136	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	21:21	1522	fugiunto		high	
+1137	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	21:25	1522	astris		high	comma immediately attached
+1138	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Luke	22:39	1524	autẽ		high	printed with tilde over e for -m
+1139	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	2:10	1532	vilius		high	
+1140	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	4:32	1535	edam		high	
+1141	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	4:37	1536	seminet		high	
+1142	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	5:2	1537	stoas		high	
+1143	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	5:10	1537	sanato		high	printed ſanato
+1144	APPLIED	gemini-3.8-flash	John	6:7	1539	ficiunt		high	syllable repeated by OCR after dehyphenation across page break
+1145	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	10:14	1543	tester		high	
+1146	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	10:37	1544	verbũ		high	printed with tilde for m
+1147	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	10:49	1545	honoro		high	
+1148	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	9:6	1545	expuit		high	
+1149	UNCERTAIN (not changed)	gemini-3.8-flash	John	9:11	1546	cœpi		high	printed with plain 'e', not œ | word was already a real Latin word; change not supported by the dictionary neighbour
+1150	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	10:1	1547	caulam		high	
+1151	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	10:3	1547	tenus		high	has comma
+1152	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	10:23	1548	stoâ		high	long s printed
+1153	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	10:26	1548	quemamodum		high	printed as shown
+1154	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	11:39	1550	olet		high	
+1155	APPLIED	gemini-3.8-flash	John	20:35	1560	tradideruut	tradiderunt	high	printed with n, not u
+1156	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	20:38	1561	titas		high	top line starts with remainder of veritas: 'titas ? cumque'
+1157	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	19:4	1561	duco		high	
+1158	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	John	20:7	1563	seorsim		high	printed with long s: ſeorſim
+1159	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	2:23	1567	deditum		high	
+1160	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	10:9	1577	magiam		high	
+1161	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	9:18	1579	deciderunt		high	
+1162	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	14:16	1588	sivit		high	printed 'ſivit'
+1163	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	14:22	1588	utimmanerent		high	printed run together across line break 'utimmane-rent'
+1164	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	14:26	1589	abnavigarunt		high	
+1165	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	15:20	1590	idolorũ		high	printed with tilde abbreviation for m
+1166	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	15:24	1590	circnmcidamini		high	misprint in text: n instead of m
+1167	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	15:37	1590	suasit		high	
+1168	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	16:4	1591	sancita		high	printed 'ſancita'
+1169	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	16:17	1591	subsequuta		high	printed 'ſubſequuta'
+1170	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	16:29	1592	introsiliit		high	printed with long s
+1171	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	16:37	1592	indictâ		high	
+1172	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	17:11	1593	promtitudine		high	split across line break (promtitu- / dine)
+1173	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	17:15	1593	tutum		high	
+1174	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	20:3	1594	artem		high	
+1175	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	20:17	1598	evocavit		high	
+1176	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	21:3	1599	sitam		high	
+1177	APPLIED	gemini-3.8-flash	Acts	21:28	1601	plum		high	continuation of tem-plum from previous page
+1178	APPLIED	gemini-3.8-flash	Acts	22:3	1601	juxtaSDK	juxta	high	OCR had spurious letters appended
+1179	APPLIED	gemini-3.8-flash	Acts	22:8	1602	perfequeris	persequeris	high	hyphenated across lines: perseque- / ris
+1180	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	23:19	1604	seorsim		high	
+1181	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	23:22	1604	eloqueretur		high	
+1182	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	24:18	1605	mundatum		high	hyphenated across lines: mun- / datum
+1183	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	24:20	1605	dicunto		high	
+1184	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	26:3	1607	morum		high	
+1185	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	26:10	1608	addidi		high	
+1186	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	26:11	1608	coëgi		high	
+1187	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	27:3	1609	frui		high	
+1188	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	27:24	1610	sisti		high	printed 'ſiſti' with long s
+1189	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Acts	30:3	1611	admorsit		high	Acts 28:3
+1190	APPLIED	gemini-3.8-flash	Romans	1:9	1613	indefinenter	indesinenter	high	printed with long s (indefinenter is f for long s)
+1191	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Romans	4:17	1617	vocanti		high	
+1192	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Romans	9:2	1622	indefinens		high	printed as shown (indefinens)
+1193	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Romans	13:8	1627	debete		high	hyphenated across lines: debe- / te
+1194	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Romans	15:13	1629	impleto		high	
+1195	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	2:7	1632	absconditam		high	long s
+1196	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	7:17	1637	ambulato		high	
+1197	UNCERTAIN (not changed)	gemini-3.8-flash	1-Corinthians	10:10	1638	æde		high	printed 'ade idoli', not 'æde' | word was already a real Latin word; change not supported by the dictionary neighbour
+1198	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	9:27	1640	subigo		high	
+1199	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	10:12	1640	videto		high	comma attached
+1200	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	11:7	1642	tegi		high	hyphenated across lines: te- / gi
+1201	APPLIED	gemini-3.8-flash	1-Corinthians	11:32	1643	gamur		high	top of col. 1 starts with 'gamur, ut non...'; the OCR duplicated it
+1202	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	12:11	1643	seorsim		high	split across line: 'seor- / sim'
+1203	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	14:1	1645	ambite		high	
+1204	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Corinthians	14:7	1645	sonis		high	
+1205	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	1:13	1650	legitis		high	
+1206	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	2:8	1651	ratum		high	
+1207	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	3:3	1652	carneis		high	
+1208	APPLIED	gemini-3.8-flash	2-Corinthians	10:7	1656	cognitioste	cognitio	high	broken across page/column boundary: cognitio- / ne,
+1209	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	10:11	1657	promtitudo		high	
+1210	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	10:12	1657	promtitudo		high	
+1211	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	10:19	1657	promtitudinem		high	hyphenated across lines: promtitudi- / nem;
+1212	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	9:2	1657	promtitudinem		high	
+1213	APPLIED	gemini-3.8-flash	2-Corinthians	10:8	1659	cationem		high	top of column 1 begins 'cationem , & non...'; 'cationem' is the second half of hyphenated 'ædificationem' carried over from preceding page, repeated in OCR text
+1214	APPLIED	tesseract-agreement	2-Corinthians	10:8	1659	pudesierem	pudefierem	tesseract+dictionary	Tesseract draft reads this word; strict bigram check against neighbours
+1215	APPLIED	gemini-3.8-flash	2-Corinthians	10:10	1659	comtemtilis	temtilis	high	printed as hyphenated 'con-temtilis'
+1216	APPLIED	gemini-3.8-flash	2-Corinthians	11:4	1659	accepiffetis	accepissetis	high	long s
+1217	APPLIED	gemini-3.8-flash	2-Corinthians	11:7	1659	exangelizavi	evangelizavi	high	misread ev as ex
+1218	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	12:15	1661	amer		high	
+1219	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Corinthians	12:20	1661	fastus		high	printed with true f: faſtus,
+1220	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Galatians	2:13	1664	hypocrisin		high	printed with long s
+1221	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Galatians	2:13	1664	hypocrisin		high	printed with long s
+1222	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Galatians	5:20	1667	magia		high	
+1223	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ephesians	1:6	1669	gratos		high	
+1224	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ephesians	4:26	1672	occidito		high	printed as occidito
+1225	UNCERTAIN (not changed)	gemini-3.8-flash	Ephesians	5:3	1673	nominator		high	printed nominetur | single-source change (Gemini only; no dictionary/Tesseract support)
+1226	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ephesians	5:33	1674	diligito		high	
+1227	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ephesians	5:33	1674	gerat		high	parenthesis attached in print
+1228	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Ephesians	6:15	1674	promtitudine		high	split across lines as prom-titudine
+1229	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Philippians	2:17	1677	libor		high	printed as shown: 'Sed & si libor super sacrificio'
+1230	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Philippians	3:1	1678	tutum		high	period included
+1231	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Philippians	3:5	1678	octiduana		high	comma included, also printed text shows 'Israëlis'
+1232	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Philippians	3:13	1678	antrorsum		high	long s
+1233	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Philippians	4:3	1679	socie		high	
+1234	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Philippians	4:7	1679	excedit		high	
+1235	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Colossians	1:24	1681	afflictionum		high	
+1236	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Colossians	2:5	1681	absim		high	
+1237	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Colossians	2:18	1682	depræmiet		high	printed with æ ligature
+1238	APPLIED	gemini-3.8-flash	Colossians	3:1	1682	conffurrexistis	consurrexistis	high	long s printed, read as ff
+1239	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Colossians	3:24	1683	hereditatis		high	
+1240	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Thessalonians	1:2	1684	indefinenter		high	hyphenated across lines: indefinen- ter.
+1241	APPLIED	gemini-3.8-flash	1-Thessalonians	2:13	1685	indefinenter	indesinenter	high	printed with long s: indeſinenter
+1242	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Thessalonians	3:1	1686	relinqui		high	
+1243	APPLIED	gemini-3.8-flash	2-Thessalonians	2:16	1690	ster		high	top of col. 1, continuation of no-ster from preceding page
+1244	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Thessalonians	3:10	1690	comedito		high	
+1245	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Timothy	3:3	1692	avarum		high	
+1246	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Timothy	3:13	1693	confidentiloquentiam		high	printed as one word
+1247	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Timothy	3:15	1693	tardem		high	has comma
+1248	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Timothy	6:18	1695	faciles		high	
+1249	APPLIED	gemini-3.8-flash	2-Timothy	1:3	1696	indefinentem	indesinenter	high	printed 'indeſinentem' (long s read as f)
+1250	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Timothy	2:2	1697	fidis		high	
+1251	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Timothy	2:5	1697	certet		high	
+1252	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Timothy	2:15	1697	sistas		high	
+1253	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Timothy	4:1	1699	qu		high	broken line/word: 'qu' split before footnote marker '[a] judicaturus' or 'qui' with faint i
+1254	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Titus	1:10	1700	insubordinati		high	hyphenated across lines: infubordi- nati
+1255	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Titus	1:11	1700	totas		high	
+1256	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hebrews	5:12	1707	initii		high	
+1257	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hebrews	6:1	1707	initii		high	
+1258	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hebrews	7:5	1708	egressos		high	printed egreſſos with long s
+1259	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hebrews	12:27	1716	transpositionem		high	
+1260	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Hebrews	13:4	1716	torus		high	
+1261	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	James	2:3	1719	gerat		high	
+1262	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	James	5:12	1722	hypocrisin		high	printed with long s: hypocriſin
+1263	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Peter	2:18	1725	heris		high	printed as heris (classical form for eris)
+1264	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Peter	2:23	1725	regessit		high	printed with long s: regeſsit
+1265	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Peter	3:7	1725	vasi		high	printed as vaſi
+1266	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Peter	3:9	1726	convitium		high	printed as convitium
+1267	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Peter	4:8	1727	intensum		high	long s
+1268	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-Peter	5:4	1727	immarcessibilem		high	hyphenated across lines: immar-ceſſibilem
+1269	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	2-Peter	2:13	1730	labes		high	
+1270	UNCERTAIN (not changed)	gemini-3.8-flash	2-Peter	2:22	1730	cæni		high	printed with œ ligature | single-source change (Gemini only; no dictionary/Tesseract support)
+1271	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-John	2:16	1733	fastus		high	printed faſtus with long s
+1272	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-John	2:28	1733	confidentiloquentiam		high	single word, printed confidentiloquentiam
+1273	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-John	3:21	1734	confidentiloquentiam		high	hyphenated across lines as confidentilo- / quentiam
+1274	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	1-John	4:17	1735	confidentiloquentiam		high	printed as shown
+1275	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	3:18	1743	collurio		high	printed as collurio
+1276	APPLIED	gemini-3.8-flash	Revelation	10:4	1747	suffutuum	suffituum	high	printed suffituū
+1277	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	10:7	1747	clanxit		high	includes comma
+1278	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	10:8	1747	clanxit		high	includes comma
+1279	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	10:10	1747	clanxit		high	includes comma
+1280	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	10:12	1747	clanxit		high	includes comma
+1281	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	9:1	1747	clanxit		high	includes colon
+1282	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	9:13	1748	clanxit		high	printed with colon attached: clanxit:
+1283	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	11:15	1750	clanxit		high	printed as clanxit.
+1284	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	15:6	1754	cingulis		high	
+1285	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	16:18	1755	tantus		high	
+1286	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	17:17	1756	dentque		high	
+1287	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	20:14	1757	maturi		high	
+1288	UNCERTAIN (not changed)	gemini-3.8-flash	Revelation	20:4	1759	adoraverant		high	printed as 'ad-' at end of line and 'oraverant' on next line: 'ad-oraverant' | word was already a real Latin word; change not supported by the dictionary neighbour
+1289	CONFIRMED (Schmidt's own printed form, kept)	gemini-3.8-flash	Revelation	22:17	1762	sumito		high	long s

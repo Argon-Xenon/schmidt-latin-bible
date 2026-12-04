@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 60,
+   "found_on_page": true,
+   "printed_form": "quintuplùm.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: quintu-plùm."
+  }
+ ],
+ "phys_page": 90,
+ "items": [
+  60
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1948,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.00165225,
+  "credits": 0.33045,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:30.303335+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

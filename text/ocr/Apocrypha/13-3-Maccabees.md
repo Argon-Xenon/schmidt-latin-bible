@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1388-1401 (14 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1388-1401 (14 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 192 | phys 1388 | good -->
 # LIBER TERTIUS MACCABÆORUM.
@@ -226,7 +226,7 @@ gloria successum præstat nostris negotiis.
 30. Postea Rex in urbem reversus, eum, qui super reditibus, advocans, jussit tum vina, tum reliqua ad convivium pertinentia Judæis præbere in dies septem, judicans, eos, in quo loco putaverant interitum accepturos, in eodem cum lætitia omni soteria celebrare.
 31. Tunc ii, qui prius probris affecti & proximi inferno (erant,) imò verò in eum descendentes, loco acerbæ & luctuosæ mortis, poculum salutare constituentes, eum, qui in lapsum ipsis & sepulchrum paratus erat, locum, in accubitus partiti sunt pleni gaudio.
 32. Cessantes verò à threni lamentoso carmine, sumserunt canticum patrium, salvatorem & miraculi operatorem laudantes DEUM: fletum verò omnem & ejulatum repellentes, choros instituerunt lætitiæ pacatæ signum.
-33. Similiter verò etiam Rex propter hæc convivium grave congregans, indefinenter in cœlum vicissim confessus est multipliciter super paradoxa facta ipsi salute.
+33. Similiter verò etiam Rex propter hæc convivium grave congregans, indesinenter in cœlum vicissim confessus est multipliciter super paradoxa facta ipsi salute.
 34. Ii verò, qui prius in interitum, & avibus escam ipsos futuros statuebant, cum gaudio describentes, suspirarunt, pudorem sibi ipsis induentes, & ignivomam audaciam ingloriè extinguentes.
 35. Judæi verò, quemadmodum ante diximus, instituentes modò dictum chorum, cum convivio in confessionibus hilaribus & psalmis transegerunt.
 36. Et communem definientes de hisce legem in omni peregrinatione sua in generationes usque, ante dictos dies celebrare constituerunt lætos, non compotationis gratia & comessationis, sed salutis, quæ à DEO facta est ipsis.

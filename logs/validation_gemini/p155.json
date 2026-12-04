@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 108,
+   "found_on_page": true,
+   "printed_form": "asseribus",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with long double s (ſſe)"
+  },
+  {
+   "id": 109,
+   "found_on_page": true,
+   "printed_form": "asseribus",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with long double s (ſſe)"
+  },
+  {
+   "id": 110,
+   "found_on_page": true,
+   "printed_form": "asseribus",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with long double s (ſſe)"
+  }
+ ],
+ "phys_page": 155,
+ "items": [
+  108,
+  109,
+  110
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2091,
+  "output_tokens": 132,
+  "thoughts_tokens": 0,
+  "usd": 0.00206325,
+  "credits": 0.41264999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:48.425821+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

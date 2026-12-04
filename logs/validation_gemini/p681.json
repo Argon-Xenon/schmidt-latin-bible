@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 413,
+   "found_on_page": true,
+   "printed_form": "sique",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as 'ſique'"
+  }
+ ],
+ "phys_page": 681,
+ "items": [
+  413
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1956,
+  "output_tokens": 43,
+  "thoughts_tokens": 0,
+  "usd": 0.00162825,
+  "credits": 0.32565,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:21.596042+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

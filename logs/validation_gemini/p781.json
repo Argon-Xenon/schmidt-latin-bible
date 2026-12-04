@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 483,
+   "found_on_page": true,
+   "printed_form": "sapientias",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: sa-pientias"
+  }
+ ],
+ "phys_page": 781,
+ "items": [
+  483
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1924,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.0016304999999999998,
+  "credits": 0.32609999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:54.531371+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

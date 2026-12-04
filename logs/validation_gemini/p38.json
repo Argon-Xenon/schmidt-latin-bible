@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 32,
+   "found_on_page": true,
+   "printed_form": "planam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 33,
+   "found_on_page": true,
+   "printed_form": "later",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 34,
+   "found_on_page": true,
+   "printed_form": "diſpergi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 38,
+ "items": [
+  32,
+  33,
+  34
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2103,
+  "output_tokens": 108,
+  "thoughts_tokens": 0,
+  "usd": 0.0019822499999999996,
+  "credits": 0.3964499999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:43.051205+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

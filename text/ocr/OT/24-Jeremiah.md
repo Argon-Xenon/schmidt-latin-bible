@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 962-1038 (77 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 962-1038 (77 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 68 | phys 962 | good -->
 # JEREMIÆ.
@@ -96,7 +96,7 @@ sedisti iis, sicut Arabs in deserto: unde profanasti terram scortationibus tuis,
 20. Utique (sicut) perfide agit mulier contra maritum suum; sic perfidè egistis contra Me, domus JIsraëlis, dictum JEHOVÆ.
 21. (Verùm) vox super collibus audita
 <!-- p. 73 | phys 967 | good -->
-dita est, fletus precum filiorum Jisraëlis: quòd perverterint viam suam, obliti sint JEHOVÆ DEI sui.
+est, fletus precum filiorum Jisraëlis: quòd perverterint viam suam, obliti sint JEHOVÆ DEI sui.
 22. (Ideo) revertimini filii perversi, sanabo (enim) aversiones vestras (dicentibus ;) Ecce nos, venimus Tibi; quia Tu (es) JEHOVAH Deus noster.
 23. Profectò in mendacium (abiit, quod venit) à collibus; perturbatio montes (sunt!) Profectò in JEHOVAH DEO nostro (est) salus Jisraëlis.
 24. Unde pudor comedit laborem Patrum nostrorum à pueritia nostra: pecora eorum, & armenta eorum, filios eorum, & filias eorum.
@@ -298,7 +298,7 @@ Quis dabit me (esse) in deserto; diversorio viatorum? relinquerem enim populum m
 15. Dispergamque eos inter gentes, quas non noverunt, ipsi aut patres eorum: & mittam post eos gladium, donec consumsero eos.
 16. Sic dixit JEHOVAH Zebaoth; attendite, & vocate lamentatrices, ut veniant: & ad sapientes mittite, ut veniant:
 17. Ac festinent, tollantque super nobis lamentum, ut defluant oculi nostri lachryma, ac palpebræ nostræ fluant aquis.
-18. Quia vox lamenti audita est ex Zijone; quomodo devastati sumus! pudore affecti sumus valdè! eo quòd deseruinus terram; quòd dejecerunt habitacula nostra.
+18. Quia vox lamenti audita est ex Zijone; quomodo devastati sumus! pudore affecti sumus valdè! eo quòd deseruimus terram; quòd dejecerunt habitacula nostra.
 19. Audite enim mulieres verbum JEHOVÆ, & percipiat auris vestra verbum oris Ejus, ut doceatis filias
 <!-- p. 82 | phys 976 | good -->
 vestras luctum, & mulier sociam suam lamentationem.
@@ -995,7 +995,7 @@ Deus Jisraëlis; (accipe) accipiendo libellos hos, libellum emtionis hunc, eumqu
 31. Unde sub ira Mea, & sub excandescentia Mea fuit Mihi urbs hæc, inde à die, quo ædificarunt eam, usque ad diem hunc, ut removerem eam à coram faciebus Meis.
 32. Propter omne malum filiorum Jisraëlis, & filiorum Jehudæ, quod fecerunt, ad provocandum Me ad iram, ipsi, Reges eorum, Principes eorum, Sacerdotes eorum, & Prophetæ eorum:
 <!-- p. 114 | phys 1008 | good -->
-rum: inprimis vir Jehudæ, & habitatores Hierosolymæ:
+inprimis vir Jehudæ, & habitatores Hierosolymæ:
 33. Obverterunt quoque Mihi cervicem, & non facies, ut, licet (docuerim) docendo eos, matutinando & docendo, non tamen illi (fuerint) audientes ad admittendum disciplinam.
 34. Quinimò [f] posuerint abominationes suas in domo, super quam nominatur Nomen Meum, ad polluendum eam.
 35. Insuper [g] ædificarunt excelsa Baalis, quæ in valle filii Hinnomi, ad traducendum filios suos, & filias suas, Molecho; de quo non præcepi iis, neque ascendit super cor Meum, ad faciendum abominationem hanc, ut peccare facerent Jehudam.

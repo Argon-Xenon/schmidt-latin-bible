@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 869,
+   "found_on_page": true,
+   "printed_form": "furunt,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached: furunt,"
+  },
+  {
+   "id": 870,
+   "found_on_page": true,
+   "printed_form": "runt",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated from previous line: jura-runt"
+  },
+  {
+   "id": 871,
+   "found_on_page": true,
+   "printed_form": "sperum,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached: sperum,"
+  }
+ ],
+ "phys_page": 1248,
+ "items": [
+  869,
+  870,
+  871
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2084,
+  "output_tokens": 132,
+  "thoughts_tokens": 0,
+  "usd": 0.002058,
+  "credits": 0.41159999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:05.184378+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "results": [
+  {
+   "id": 777,
+   "found_on_page": true,
+   "printed_form": "insequenti",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 778,
+   "found_on_page": true,
+   "printed_form": "melolontha",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 779,
+   "found_on_page": true,
+   "printed_form": "melolonthæ",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 780,
+   "found_on_page": true,
+   "printed_form": "potantes",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 781,
+   "found_on_page": true,
+   "printed_form": "cincta",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 782,
+   "found_on_page": true,
+   "printed_form": "saccis",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 783,
+   "found_on_page": true,
+   "printed_form": "glocitavit",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 1146,
+ "items": [
+  777,
+  778,
+  779,
+  780,
+  781,
+  782,
+  783
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2370,
+  "output_tokens": 239,
+  "thoughts_tokens": 0,
+  "usd": 0.00267375,
+  "credits": 0.53475,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:51.869730+00:00",
+  "attempt": 1,
+  "n_items": 7
+ }
+}

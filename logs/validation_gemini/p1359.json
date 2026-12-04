@@ -1,0 +1,54 @@
+{
+ "results": [
+  {
+   "id": 974,
+   "found_on_page": true,
+   "printed_form": "octuagesimo",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 975,
+   "found_on_page": true,
+   "printed_form": "ſummè",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 976,
+   "found_on_page": true,
+   "printed_form": "uſis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 977,
+   "found_on_page": true,
+   "printed_form": "ſpecûs",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 1359,
+ "items": [
+  974,
+  975,
+  976,
+  977
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2237,
+  "output_tokens": 149,
+  "thoughts_tokens": 0,
+  "usd": 0.0022364999999999998,
+  "credits": 0.4472999999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:25.194205+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 614,
+   "found_on_page": true,
+   "printed_form": "incendet te",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "space between words"
+  },
+  {
+   "id": 615,
+   "found_on_page": true,
+   "printed_form": "ſeptentrioni",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 616,
+   "found_on_page": true,
+   "printed_form": "ſalvo",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 938,
+ "items": [
+  614,
+  615,
+  616
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2095,
+  "output_tokens": 117,
+  "thoughts_tokens": 0,
+  "usd": 0.00201,
+  "credits": 0.402,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:17.024379+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

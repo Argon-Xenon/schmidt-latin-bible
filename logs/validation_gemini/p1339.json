@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 963,
+   "found_on_page": true,
+   "printed_form": "fuppellectilem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s rendered as s in suppellectilem"
+  }
+ ],
+ "phys_page": 1339,
+ "items": [
+  963
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1951,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.0016545000000000002,
+  "credits": 0.3309,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:28.505241+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

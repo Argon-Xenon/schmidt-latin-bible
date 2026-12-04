@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 941,
+   "found_on_page": true,
+   "printed_form": "undiquaque:",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 942,
+   "found_on_page": true,
+   "printed_form": "ambulan-",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword at bottom right of page"
+  }
+ ],
+ "phys_page": 1314,
+ "items": [
+  941,
+  942
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2021,
+  "output_tokens": 83,
+  "thoughts_tokens": 0,
+  "usd": 0.0018269999999999996,
+  "credits": 0.3653999999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:10.760754+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

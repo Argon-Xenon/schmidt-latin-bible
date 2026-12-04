@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 364,
+   "found_on_page": true,
+   "printed_form": "muneri.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 555,
+ "items": [
+  364
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1942,
+  "output_tokens": 39,
+  "thoughts_tokens": 0,
+  "usd": 0.00160275,
+  "credits": 0.32055,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:10.801467+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

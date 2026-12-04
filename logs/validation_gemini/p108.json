@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 69,
+   "found_on_page": true,
+   "printed_form": "lu",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "top of column 1 starts with 'lu, Chezron & Carmi:', completing 'Pal-lu' from preceding page"
+  }
+ ],
+ "phys_page": 108,
+ "items": [
+  69
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1951,
+  "output_tokens": 61,
+  "thoughts_tokens": 0,
+  "usd": 0.0016920000000000001,
+  "credits": 0.33840000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:31.606445+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

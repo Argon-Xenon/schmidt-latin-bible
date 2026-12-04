@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1107,
+   "found_on_page": true,
+   "printed_form": "fluctum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: flu- / ctum"
+  }
+ ],
+ "phys_page": 1498,
+ "items": [
+  1107
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2007,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.0016965,
+  "credits": 0.3393,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:05.723227+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

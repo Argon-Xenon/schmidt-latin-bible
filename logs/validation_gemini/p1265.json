@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 904,
+   "found_on_page": true,
+   "printed_form": "alterat",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 906,
+   "found_on_page": true,
+   "printed_form": "moretur,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  },
+  {
+   "id": 907,
+   "found_on_page": true,
+   "printed_form": "denſa",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 1265,
+ "items": [
+  904,
+  906,
+  907
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2058,
+  "output_tokens": 113,
+  "thoughts_tokens": 0,
+  "usd": 0.00196725,
+  "credits": 0.39344999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:27.478046+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

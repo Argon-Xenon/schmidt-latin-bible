@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 411,
+   "found_on_page": true,
+   "printed_form": "Minchas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "Hebrew-derived technical term"
+  }
+ ],
+ "phys_page": 674,
+ "items": [
+  411
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1951,
+  "output_tokens": 44,
+  "thoughts_tokens": 0,
+  "usd": 0.0016282500000000001,
+  "credits": 0.32565,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:55.606858+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

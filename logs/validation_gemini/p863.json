@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 542,
+   "found_on_page": true,
+   "printed_form": "terrori",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "Proverbs 18:7"
+  }
+ ],
+ "phys_page": 863,
+ "items": [
+  542
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1947,
+  "output_tokens": 45,
+  "thoughts_tokens": 0,
+  "usd": 0.001629,
+  "credits": 0.3258,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:09.631697+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 276,
+   "found_on_page": true,
+   "printed_form": "evadam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 437,
+ "items": [
+  276
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1980,
+  "output_tokens": 38,
+  "thoughts_tokens": 0,
+  "usd": 0.0016275,
+  "credits": 0.3255,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:47.154323+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1084,
+   "found_on_page": true,
+   "printed_form": "hereditas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1085,
+   "found_on_page": true,
+   "printed_form": "dixerunt",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: dixe- / runt"
+  }
+ ],
+ "phys_page": 1472,
+ "items": [
+  1084,
+  1085
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2042,
+  "output_tokens": 88,
+  "thoughts_tokens": 0,
+  "usd": 0.0018614999999999999,
+  "credits": 0.37229999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:53.506729+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

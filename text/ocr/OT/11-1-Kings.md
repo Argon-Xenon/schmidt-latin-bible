@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 482-528 (47 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 482-528 (47 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 458 | phys 482 | good -->
 # I. REGUM.
@@ -204,7 +204,7 @@ Prætereà [a] Schelomoh fuit dominans in omnia regna à fluvio (Euphrate, ad) t
 21. Factum autem est: quum audivit Chiramus verba Schelomonis, lætatus est valdè; dixitque; Benedictus JEHOVAH hodiè, qui dedit Davidi filium sapientem super populum multum hunc.
 22. Ideò misit Chiramus ad Schelomonem, dicendo; Audivi (id,) propter
 <!-- p. 468 | phys 492 | good -->
-pter quod misisti ad me: ego faciam omne desiderium tuum, quantum ad ligna cedrorum, & quantum ad ligna abietum.
+quod misisti ad me: ego faciam omne desiderium tuum, quantum ad ligna cedrorum, & quantum ad ligna abietum.
 23. Servi mei descendere facient ex Libano ad mare; egoq; ponam illa rates in mari usque ad locum, de quo miseris ad me; ibique dispergam ea; tu verò auferes: sed tu facies (etiam) desiderium meum, ut des panem domui meæ.
 24. Fuit itaque Chiramus dans Schelomoni ligna cedrorum & ligna abietum, (juxta) omne desiderium ejus.
 25. At Schelomoh dedit Chiramo viginti millia cori triticorum, (in) cibum domui ejus; & viginti coros olei contusi: sic dedit Schelomoh (de) anno in annum.
@@ -286,7 +286,7 @@ Prætereà domum suam [a] ædificavit Schelomoh tredecim annis: sic perfecit tot
 18. Fecit quoque columnas ita, ut duo ordines (essent) circumcirca super reticulo uno, ad operiendum coronas, quæ super capite malogranatorum; similiterq; fecit coronæ alteri.
 19. Coronæ autem, quæ super capite columnarum, (erant) opus lilii in porticu; quatuor cubiti.
 20. Coronæ quoque (erant) super duabus columnis, etiam superius è regione ventris, qui adversus reticulum: malogranata autem ducenta, ordines circumcirca, super corona secunda.
-21. Erexit verò columnas pro porticu templi: erexit, inqua, columnam dexteram, vocavitque nomen ejus, Jachin; erexitq; columnam sinistram, & vocavit nomen ejus, Boas.
+21. Erexit verò columnas pro porticu templi: erexit, inquã, columnam dexteram, vocavitque nomen ejus, Jachin; erexitq; columnam sinistram, & vocavit nomen ejus, Boas.
 22. Supra tandem caput columnarum opus lilii. Ita absolutum est opus columnarum.
 23. Deinde fecit mare, fusile: decem cubiti à labro ejus ad labrum ejus (alterum;) rotundum circumcirca; quinque autem cubiti altitudo ejus; & linea triginta cubitorum circumdabat illud circumcirca.
 24. Colocynthides (erant) infra labrum ejus circumcirca circumeuntes illud, decem cubitorum; circumdantes mare circumcirca: duo ordines colocynthidum (erant,) fusi juxta fusuram illius.
@@ -357,7 +357,7 @@ Meum, Jisraëlem, ex Ægypto, non elegi urbem ex omnibus tribubus Jisraëlis, ad
 30. Ut attendas (inquam) ad deprecationem servi Tui, & populi Tui Jisraëlis, quum precabuntur versùs locum hunc, (nempe) ut Tu audias super loco habitationis Tuæ, super cœlo; attendas autem, ut propitius sis.
 31. Quicquid (ex. gr.) peccaverit vir (quis) contra proximum suum; si detulerit ei juramentum execrationis, ut execrari eum faciat; veneritque execratio (ejus) ante altare Tuum in domo hac:
 32. Tùm Tu audies in cœlo, & facies, & judicabis servos Tuos, ut impium pronunties impium, ad dandum viam ejus in caput ejus: justum autem pronunties justum, ad dandum ei juxta justitiam ejus.
-33. Quum percussus fuerit populuslus
+33. Quum percussus fuerit populus
 <!-- p. 475 | phys 499 | good -->
 Tuus Jisraël coràm hoste, eò quòd peccaverint Tibi; conversi autem fuerint ad Te, & confessi Nomini Tuo, precatique & deprecati ad Te in domo hâc:
 34. Tu audies in cœlo, & propitius eris peccato populi Tui Jisraëlis, ut reducas eos ad terram, quam dedisti Patribus eorum.
@@ -376,7 +376,7 @@ Tuus Jisraël coràm hoste, eò quòd peccaverint Tibi; conversi autem fuerint a
 47. Revocaverint verò ad cor suum in terrâ, in qua captivi fuerint, conversique fuerint, & deprecati ad Te in terra captivantium eos, dicendo; peccavimus, & perversè egimus; (&) impii fuimus;
 48. Conversi, inquam, fuerint ad Te in omni corde suo, & in tota anima sua, in terra hostium suorum, qui captivarunt eos; precatiq; fuerint ad Te versùs terram suam, quam dedisti Patribus eorum; urbem, quam elegisti,
 <!-- p. 476 | phys 500 | good -->
-gisti, & domum hanc, quam ædificavi Nomini Tuo:
+& domum hanc, quam ædificavi Nomini Tuo:
 49. Audies in cœlo, sede habitationis Tuæ, preces eorum, & deprecationem eorum, faciesque judicium eorum:
 50. Ac condonabis populo Tuo id, quod peccarunt Tibi, & omnes prævaricationes eorum, quibus prævaricati sunt contra Te, ponesque eos in miserationes coram captivantibus eos, ut miserentur eos:
 51. Quoniam populus Tuus, & hæreditas Tua (sunt) illi; quos eduxisti ex Ægypto, è medio fornacis ferri:
@@ -796,7 +796,7 @@ Factum est autem (post) dies multos, ut verbum JEHOVÆ fieret ad Eliam in anno t
 9. Qui dixit; Quid peccavi, quòd tu (es) tradens servum tuum in manum Achabi, ut occidat me?
 10. Per vivum JEHOVAM, DEUM tuum! si sit gens aut regnum, quo non miserit Dominus meus ad quærendum te; sed dixerunt; non (hîc est.) Quin adjuravit regnum & gentem, quòd non invenisset te.
 11. Jam ergò tu (es) dicens; Abi, dic Domino tuo; Ecce, Elias.
-12. Atqui fiet: si ego abivero àtecum, spiritus JEHOVÆ auferet te ad (locum;) quem non noverim. Quòd si venero ad indicandum Achabo, nec invenerit te, occidet me; jam servus tuus (est) timens JEHOVAM à pueritia mea.
+12. Atqui fiet: si ego abivero à tecum, spiritus JEHOVÆ auferet te ad (locum;) quem non noverim. Quòd si venero ad indicandum Achabo, nec invenerit te, occidet me; jam servus tuus (est) timens JEHOVAM à pueritia mea.
 13. Annon nuntiatum est Domino meo id, quod feci, quum occideret Isebel Prophetas JEHOVÆ? abscondidi enim de Prophetis JEHOVÆ centum viros, quinquagenos viros in spelunca: sustentavique eos pane & aqua.
 14. Jam verò tu (es) dicens; Abi, dic Domino tuo; Ecce, Elias: ut occidat me.
 15. Verùm dixit Elias; Per vivum JEHOVAM Zebaoth, coràm quo sto; quòd hodiè ostensurus me sim illi.
@@ -849,7 +849,7 @@ CUm verò enarraret Achabus Isebeli omne, quod fecerat Elias; inprimis omne (de 
 10. Qui dixit; Zelando zelavi JEHOVÆ, DEO Zebaoth; quia deseruerunt fœdus Tuum filii Jisraëlis; altaria Tua everterunt, & Prophetas Tuos occiderunt gladio: ego autem relictus sum solus; sed quærunt animam meam, ut eripiant eam.
 11. Tùm dixit; Exi, & consiste in monte ante JEHOVAM. Ecce verò, JEHOVAH præteriens: ita ut [a] ventus magnus & fortis (esset) dirumpens
 <!-- p. 497 | phys 521 | good -->
-pens montes, & diffringens petras ante JEHOVAM; non (tamen) in vento JEHOVAH; deinde post ventum (esset) terræ motus; non (tamen) in terræ motu JEHOVAH:
+montes, & diffringens petras ante JEHOVAM; non (tamen) in vento JEHOVAH; deinde post ventum (esset) terræ motus; non (tamen) in terræ motu JEHOVAH:
 12. Posteà (esset) post terræmotum ignis; non (tamen) in igne JEHOVAH: denique post ignem (esset) vox silentii tenuis.
 13. Factum itaq; est: cùm audiret Elias (hanc,) obvolvit facies suas toga sua, exivitque, ac stetit (ad) ostium speluncæ; ubi, en, ad ipsum vox (venit,) quæ dixit; Quid tibi hîc, Elia?
 14. Qui (iterùm) dixit; [b] Zelando zelavi JEHOVÆ, DEO Zebaoth; quia deseruerunt fœdus Tuum filii Jisraëlis; altaria Tua everterunt, & Prophetas Tuos occiderunt gladio; ego verò relictus sum solus, sed quærunt animam meam, ut eripiant eam (mihi.)
@@ -932,7 +932,7 @@ contra Nabothum, coràm populo, dicendo; benedixit (maledixit) Nabothus DEO & Re
 16. Factum etiam est; cùm audiret Achabus, quòd mortuus esset Nabothus; surrexit Achabus ad descendendum ad vineam Nabothi Jisreëlitæ, ut possideret eam.
 17. Verùm factum est verbum JEHOVÆ ad Eliam Thischbitam, dicendo;
 18. Surge, descende obviam Achabo, Regi Jisraëlis, qui in Samaria: en, (est) in vinea Nabothi, quò descendit ad possidendum eam.
-19. Loqueris autem ad eum, dicendo; Sic dixit JEHOVAH; num occidisti, etiamque possesdisti? porrò loqueris ad eum, dicendo; Sic dixit JEHOVAH, in loco, quo lamberunt canes sanguinem Nabothi, [a] lambent canes sanguinem tuum, etiam (inquam) tuum.
+19. Loqueris autem ad eum, dicendo; Sic dixit JEHOVAH; num occidisti, etiamque possedisti? porrò loqueris ad eum, dicendo; Sic dixit JEHOVAH, in loco, quo lamberunt canes sanguinem Nabothi, [a] lambent canes sanguinem tuum, etiam (inquam) tuum.
 20. Dixit quidem Achabus ad Eliam; num invenisti me, hostis mi? Sed (Elias) dixit; Inveni, proptereà quòd vendidisti te ad faciendum malum in oculis JEHOVÆ.
 21. Ecce, Ego (sum) adducens super te malum, & everram post te; [b] & excindam Achabo mingentem in parietem; ac clausum derelictumq; in Jisraële:
 22. Dabo enim domum tuam, sicut [c] domum Jerobeami, filii Nebathi, & sicut domum Baeschæ, filii Achijæ; propter provocationem, quâ provocasti (me) ad iram, & peccare fecisti Jisraëlem.
@@ -978,7 +978,7 @@ te; non prophetat de me bonum, sed malum ?
 26. Verùm dixit Rex Jisraëlis; Sume Micham, & reduc eum ad Amonem, Principem urbis, & ad Joaschum, filium Regis:
 27. Et dic; Sic dixit Rex: ponite hunc (in) domum carceris; & cibate eum pane miseriæ, & aquâ miseriæ, donec venero cum pace.
 28. Contrà dixit Michah; si redeundo redieris cum pace, non locutus est JEHOVAH per me. Porrò dixit; audite populi omnes.
-29. Nihilominus adscendit Rex Jisraëlis, & Jehoshaphatus, Rex Jehudæ, (ad) Ramoth Gileadis.
+29. Nihilominus ascendit Rex Jisraëlis, & Jehoshaphatus, Rex Jehudæ, (ad) Ramoth Gileadis.
 30. Ubi dixit Rex Jisraëlis ad Jehoshaphatum; dissimulaturum se, & venturum in bellum: tu verò indue vestes tuas: Dissimulavit ergò se Rex Jisraëlis, venitque in bellum.
 31. Rex namque Syriæ præceperat principibus curruum, qui illi (erant) triginta & duo, dicendo; non pugnabitis cum parvo aut cum magno, sed cum Rege Jisraëlis solo.
 32. Cùm ergò principes curruum viderent Jehoshaphatum, illi dixerunt; utique Rex Jisraëlis hic (est;) ideoque concurrerunt ad pugnandum adversus eum. Sed Jehoshaphatus clamavit.

@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 751-846 (96 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 751-846 (96 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 727 | phys 751 | good -->
 # PSALMI.
@@ -432,7 +432,7 @@ Præfecto (Musices;) de Cerva Auroræ; Psalmus; Davidis.
 31. Semen, (quod) serviet Ipsi, numerabitur ADONAJO (Domino) in generationem.
 32. Venient, qui enarrabunt justitiam
 <!-- p. 740 | phys 764 | good -->
-tiam Ipsius, populo nascendo: quòd (istac) fecerit.
+Ipsius, populo nascendo: quòd (istac) fecerit.
 
 ## PSALM. XXIII.
 {summary omitted}
@@ -1693,7 +1693,7 @@ PSalmus; Asaphi. DEUS, venerunt gentes in hæreditatem Tuam; polluerunt templum 
 PRæfecto (Musices;) super Schoschannim; Testimonium; Asaphi; Psalmus.
 2. Pastor Jisraëlis, adverte aurem; qui ducis sicut gregem Josephum:
 <!-- p. 779 | phys 803 | good -->
-phum: qui sedes super Cherubim, effulge.
+qui sedes super Cherubim, effulge.
 3. Coràm Ephrajim, & Binjamine, & Menascheh excita potentiam Tuam; & ito in salutem nobis.
 4. DEUS reduc nos, & lucere fac facies Tuas, ut servemur.
 5. JEHOVAH, DEUS Zebaoth, quo-usque succenses precibus populi Tui.
@@ -1811,7 +1811,7 @@ Precatio; Davidis. Inclina, JEHOVAH, aurem Tuam; responde mihi: quia miser & ege
 5. Tu enim, ADONAI, [a] bonus (es) & propitius; & magnus misericordia omnibus invocantibus Te.
 6. Aure (ergò) percipe, JEHOVAH, preces meas; & attende ad vocem precationum mearum.
 7. In die angustiæ meæ invoco Te: respondebis enim mihi.
-8. Non (est) sicut Tu inter Deos, ADONAI; & non (funt) sicut opera Tua.
+8. Non (est) sicut Tu inter Deos, ADONAI; & non (sunt) sicut opera Tua.
 9. Omnes gentes, quas fecisti, venient, & incurvabunt se coràm Te, ADONAI; & honorabunt Nomen Tuum.
 10. Quia magnus Tu, & faciens mirabilia; Tu DEUS solus (es.)
 11. Doce me, JEHOVAH, viam Tuam, [ut] eam in veritate Tua; aduna cor meum timori Nominis Tui.
@@ -1900,7 +1900,7 @@ Maskil (seu Didascalicum;) Ethanis Esrachitæ.
 erit: & thronus ejus sicut Sol coràm Me.
 38. Sicut Luna firmus erit (in) æternum; & (sicut) testis [d] in nubibus fidelis. Selah.
 
-39. Atqui Tu dereliquisti, & repudlasti: (&) iram exerces cum uncto Tuo.
+39. Atqui Tu dereliquisti, & repudiasti: (&) iram exerces cum uncto Tuo.
 40. Detestatus es fœdus servi Tui: profanasti in terram usque coronam ejus.
 41. Dirupisti omnes macerias ejus: posuisti munitiones ejus (in) horrorem.
 42. Spoliarunt eum omnes transeuntes in via: factus est opprobrium vicinis suis.
@@ -2410,7 +2410,7 @@ Ejus; & mirabilia Ejus filiis hominis:
 nascheh; & Ephrajim robur capitis mei; Jehudah legislator meus.
 10. Moabus pelvis lotionis meæ; super Edomum extendam calceum meum; super Philisthæa clangam.
 11. Quis deducet me in urbem munimenti? quis ducet me usque ad Edomum?
-12. Nonne, DEUS, deseruisli nos, & non exis, DEUS, cum exercitibus nostris?
+12. Nonne, DEUS, deseruisti nos, & non exis, DEUS, cum exercitibus nostris?
 13. Præsta nobis auxilium ab hoste: nam vanitas (est) salus hominis.
 14. [c] Cum DEO faciemus robur; & Ille conculcabit hostes nostros.
 
@@ -2829,7 +2829,7 @@ Ad Te sustuli oculos meos, qui in cœlis habitas.
 {summary omitted}
 ### Canticum graduum; Davidis.
 Nisi JEHOVAH (esset,) qui fuisset pro nobis; (ita) dicat, age, Jisraël.
-2. Nisi JEHOVAH (esset,) qui fuisset pro nobis, quum insurrerxit contra nos homo:
+2. Nisi JEHOVAH (esset,) qui fuisset pro nobis, quum insurrexit contra nos homo:
 3. Tunc vivos deglutivissent nos, cum arderet ira eorum contra nos.
 4. Tunc aquæ submersissent nos; fluvius transivisset super animam nostram.
 5. Tunc transivissent super animam nostram aquæ (hoc est) superbi.

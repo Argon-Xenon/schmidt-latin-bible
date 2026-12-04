@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1143,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "syllable repeated by OCR after dehyphenation across page break"
+  }
+ ],
+ "phys_page": 1539,
+ "items": [
+  1143
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1934,
+  "output_tokens": 50,
+  "thoughts_tokens": 3671,
+  "usd": 0.01540425,
+  "credits": 3.08085,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:49.417214+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

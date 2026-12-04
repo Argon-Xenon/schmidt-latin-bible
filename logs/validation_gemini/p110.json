@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 70,
+   "found_on_page": true,
+   "printed_form": "mactras",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as shown"
+  },
+  {
+   "id": 71,
+   "found_on_page": true,
+   "printed_form": "fœtuit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "in Cap. IIX verse 10; ligature œ"
+  }
+ ],
+ "phys_page": 110,
+ "items": [
+  70,
+  71
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2079,
+  "output_tokens": 88,
+  "thoughts_tokens": 0,
+  "usd": 0.00188925,
+  "credits": 0.37785,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:32.925393+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

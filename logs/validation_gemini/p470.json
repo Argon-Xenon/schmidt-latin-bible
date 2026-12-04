@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 294,
+   "found_on_page": true,
+   "printed_form": "clanxit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "verse is 2 Samuel 18:16 on this page"
+  }
+ ],
+ "phys_page": 470,
+ "items": [
+  294
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1984,
+  "output_tokens": 52,
+  "thoughts_tokens": 0,
+  "usd": 0.0016830000000000003,
+  "credits": 0.33660000000000007,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:26.634359+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

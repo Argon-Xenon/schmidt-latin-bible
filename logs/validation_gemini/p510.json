@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 326,
+   "found_on_page": true,
+   "printed_form": "elocuti",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 327,
+   "found_on_page": true,
+   "printed_form": "imis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 328,
+   "found_on_page": true,
+   "printed_form": "ambivit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 510,
+ "items": [
+  326,
+  327,
+  328
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2161,
+  "output_tokens": 108,
+  "thoughts_tokens": 0,
+  "usd": 0.00202575,
+  "credits": 0.40515,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:58.859380+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

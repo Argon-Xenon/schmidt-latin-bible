@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 640,
+   "found_on_page": true,
+   "printed_form": "stata",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated at line-break as sta-ta"
+  },
+  {
+   "id": 641,
+   "found_on_page": true,
+   "printed_form": "cavea",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 642,
+   "found_on_page": true,
+   "printed_form": "accendite",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 970,
+ "items": [
+  640,
+  641,
+  642
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2113,
+  "output_tokens": 119,
+  "thoughts_tokens": 0,
+  "usd": 0.002031,
+  "credits": 0.40619999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:37.830993+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

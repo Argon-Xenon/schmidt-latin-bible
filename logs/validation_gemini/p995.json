@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 664,
+   "found_on_page": true,
+   "printed_form": "matutinando",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines matutinan- / do"
+  },
+  {
+   "id": 665,
+   "found_on_page": true,
+   "printed_form": "matutinando",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines matu- / tinando"
+  }
+ ],
+ "phys_page": 995,
+ "items": [
+  664,
+  665
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2048,
+  "output_tokens": 97,
+  "thoughts_tokens": 0,
+  "usd": 0.00189975,
+  "credits": 0.37995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:27.985059+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

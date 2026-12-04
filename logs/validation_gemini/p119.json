@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 78,
+   "found_on_page": true,
+   "printed_form": "terra",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with double r: terra"
+  }
+ ],
+ "phys_page": 119,
+ "items": [
+  78
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1982,
+  "output_tokens": 42,
+  "thoughts_tokens": 0,
+  "usd": 0.001644,
+  "credits": 0.3288,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:53.294008+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

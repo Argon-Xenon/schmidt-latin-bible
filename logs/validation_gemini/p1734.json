@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1272,
+   "found_on_page": true,
+   "printed_form": "confidentiloquentiam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines as confidentilo- / quentiam"
+  }
+ ],
+ "phys_page": 1734,
+ "items": [
+  1272
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1926,
+  "output_tokens": 54,
+  "thoughts_tokens": 0,
+  "usd": 0.001647,
+  "credits": 0.3294,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:34.703817+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

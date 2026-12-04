@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1151,
+   "found_on_page": true,
+   "printed_form": "ſtoâ",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s printed"
+  },
+  {
+   "id": 1152,
+   "found_on_page": true,
+   "printed_form": "quemamodum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as shown"
+  }
+ ],
+ "phys_page": 1548,
+ "items": [
+  1151,
+  1152
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2056,
+  "output_tokens": 83,
+  "thoughts_tokens": 0,
+  "usd": 0.0018532499999999999,
+  "credits": 0.37065,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:10.097882+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

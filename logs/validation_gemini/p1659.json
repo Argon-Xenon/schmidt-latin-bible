@@ -1,0 +1,55 @@
+{
+ "results": [
+  {
+   "id": 1212,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "top of column 1 begins 'cationem , & non...'; 'cationem' is the second half of hyphenated 'ædificationem' carried over from preceding page, repeated in OCR text"
+  },
+  {
+   "id": 1214,
+   "found_on_page": true,
+   "printed_form": "temtilis",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed as hyphenated 'con-temtilis'"
+  },
+  {
+   "id": 1215,
+   "found_on_page": true,
+   "printed_form": "accepissetis",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 1216,
+   "found_on_page": true,
+   "printed_form": "evangelizavi",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "misread ev as ex"
+  }
+ ],
+ "phys_page": 1659,
+ "items": [
+  1212,
+  1214,
+  1215,
+  1216
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2272,
+  "output_tokens": 205,
+  "thoughts_tokens": 0,
+  "usd": 0.00247275,
+  "credits": 0.49455,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:24.666413+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 131,
+   "found_on_page": true,
+   "printed_form": "stamen",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'ſtamen'"
+  },
+  {
+   "id": 132,
+   "found_on_page": true,
+   "printed_form": "leproso",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s read as f"
+  },
+  {
+   "id": 133,
+   "found_on_page": true,
+   "printed_form": "motitatione",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 181,
+ "items": [
+  131,
+  132,
+  133
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2099,
+  "output_tokens": 118,
+  "thoughts_tokens": 0,
+  "usd": 0.0020167500000000003,
+  "credits": 0.40335000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:51.093942+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "results": [
+  {
+   "id": 1275,
+   "found_on_page": true,
+   "printed_form": "suffituum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed suffituū"
+  },
+  {
+   "id": 1276,
+   "found_on_page": true,
+   "printed_form": "clanxit,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "includes comma"
+  },
+  {
+   "id": 1277,
+   "found_on_page": true,
+   "printed_form": "clanxit,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "includes comma"
+  },
+  {
+   "id": 1278,
+   "found_on_page": true,
+   "printed_form": "clanxit,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "includes comma"
+  },
+  {
+   "id": 1279,
+   "found_on_page": true,
+   "printed_form": "clanxit,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "includes comma"
+  },
+  {
+   "id": 1280,
+   "found_on_page": true,
+   "printed_form": "clanxit:",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "includes colon"
+  }
+ ],
+ "phys_page": 1747,
+ "items": [
+  1275,
+  1276,
+  1277,
+  1278,
+  1279,
+  1280
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2496,
+  "output_tokens": 234,
+  "thoughts_tokens": 0,
+  "usd": 0.0027495,
+  "credits": 0.5499,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:37.390938+00:00",
+  "attempt": 1,
+  "n_items": 6
+ }
+}

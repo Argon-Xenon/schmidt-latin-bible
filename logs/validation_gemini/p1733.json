@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1270,
+   "found_on_page": true,
+   "printed_form": "fastus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed faſtus with long s"
+  },
+  {
+   "id": 1271,
+   "found_on_page": true,
+   "printed_form": "confidentiloquentiam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "single word, printed confidentiloquentiam"
+  }
+ ],
+ "phys_page": 1733,
+ "items": [
+  1270,
+  1271
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2029,
+  "output_tokens": 91,
+  "thoughts_tokens": 0,
+  "usd": 0.001863,
+  "credits": 0.3726,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:32.189185+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

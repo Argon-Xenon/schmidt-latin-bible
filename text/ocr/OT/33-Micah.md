@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1161-1167 (7 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1161-1167 (7 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 265 | phys 1161 | good -->
 # MICHÆ.
@@ -56,7 +56,7 @@ Prætereà dixi; audite, quæso, capita Jacobi, & Principes domus Jisraëlis: no
 8. Verumenimverò ego impletus sum virtute cum Spiritu JEHOVÆ; & judicio, & robore; ad annuntiandum Jacobo prævaricationem ejus, & Jisraëli peccatum ejus.
 
 9. Audite, quæso, hoc capita domus Jacobi, & Principes domus Jisraëlis: qui (estis,) qui abominantur judicium, & (qui) omne rectum incurvant.
-10. (Quisq;) ædificans Zijonem sanguiguinibus,
+10. (Quisq;) ædificans Zijonem sanguinibus,
 <!-- p. 268 | phys 1164 | good -->
 & Hierosolymam iniquitate.
 11. [a] Capita (enim) ejus pro munere judicant, & Sacerdotes ejus pro pretio docent, ac prophetæ ejus pro argento divinant: super tamen JEHOVAH nituntur, dicendo; nonne JEHOVAH in medio nostri? (ideò) non veniet super nos malum.
@@ -112,7 +112,7 @@ incurvabo me DEO excelsi? num præveniam Eum holocaustis, vitulis filiis anni?
 10. Prætereà: num vir (Ego) domus impii, thesaurorum improbitatis, & Ephæ diminutionis detestandæ?
 11. Num probo lances improbitatis, & in crumena pondera doli?
 12. Siquidem divites ejus impleti sunt violentia, & habitatores ejus loquuntur mendacium, ac (quod ad) linguam eorum, fraus (est) in ore eorum.
-13. Ideò etiam Ego desatigatus sum percutiendo te; devastando propter peccata tua.
+13. Ideò etiam Ego defatigatus sum percutiendo te; devastando propter peccata tua.
 14. (Quare) tu comedes, & non satiaberis; & corruptio tua in medio tui (erit:) semovebis quidem (aliquid,) sed non eripies; imò (si utiq;) aliquid eripueris, gladio (tamen) dabo.
 15. Tu (etiam) [d] seres, sed non metes; tu calcabis olivam, sed non unges te oleo; & mustum, sed non bibes vinum.
 16. Reservata namque sunt statuta Omrii, & omne opus domus Achabi: quorum in consiliis ivistis; ut dem te in vastitatem, & habitatores ejus in risum; ita ignominiam populi Mei portabitis.

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 114,
+   "found_on_page": true,
+   "printed_form": "dividi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 115,
+   "found_on_page": true,
+   "printed_form": "dividi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 116,
+   "found_on_page": true,
+   "printed_form": "abſcerpet",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 162,
+ "items": [
+  114,
+  115,
+  116
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2082,
+  "output_tokens": 112,
+  "thoughts_tokens": 0,
+  "usd": 0.0019814999999999998,
+  "credits": 0.39629999999999993,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:47.221752+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

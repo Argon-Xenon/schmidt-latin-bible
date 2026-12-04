@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 329,
+   "found_on_page": true,
+   "printed_form": "corvis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 330,
+   "found_on_page": true,
+   "printed_form": "deque",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 516,
+ "items": [
+  329,
+  330
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1992,
+  "output_tokens": 72,
+  "thoughts_tokens": 0,
+  "usd": 0.001764,
+  "credits": 0.3528,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:07.720996+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

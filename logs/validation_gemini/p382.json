@@ -1,0 +1,64 @@
+{
+ "results": [
+  {
+   "id": 238,
+   "found_on_page": true,
+   "printed_form": "siclos",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 239,
+   "found_on_page": true,
+   "printed_form": "siclos",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 240,
+   "found_on_page": true,
+   "printed_form": "lechem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 241,
+   "found_on_page": true,
+   "printed_form": "siclos",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 242,
+   "found_on_page": true,
+   "printed_form": "itis.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "Judges 18:6 (col 2)"
+  }
+ ],
+ "phys_page": 382,
+ "items": [
+  238,
+  239,
+  240,
+  241,
+  242
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2337,
+  "output_tokens": 192,
+  "thoughts_tokens": 0,
+  "usd": 0.00247275,
+  "credits": 0.49455,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:12.388666+00:00",
+  "attempt": 1,
+  "n_items": 5
+ }
+}

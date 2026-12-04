@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1031,
+   "found_on_page": true,
+   "printed_form": "patrium",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1032,
+   "found_on_page": true,
+   "printed_form": "indesinenter",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s printed as s, not f"
+  }
+ ],
+ "phys_page": 1399,
+ "items": [
+  1031,
+  1032
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2048,
+  "output_tokens": 84,
+  "thoughts_tokens": 0,
+  "usd": 0.001851,
+  "credits": 0.3702,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:41.086480+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 913,
+   "found_on_page": true,
+   "printed_form": "abigit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 914,
+   "found_on_page": true,
+   "printed_form": "hæredites.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with period"
+  }
+ ],
+ "phys_page": 1273,
+ "items": [
+  913,
+  914
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2013,
+  "output_tokens": 79,
+  "thoughts_tokens": 0,
+  "usd": 0.0018059999999999999,
+  "credits": 0.36119999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:26.302208+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

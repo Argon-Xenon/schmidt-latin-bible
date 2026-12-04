@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 571,
+   "found_on_page": true,
+   "printed_form": "myrothecidiorum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 572,
+   "found_on_page": true,
+   "printed_form": "tabes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 573,
+   "found_on_page": true,
+   "printed_form": "cinguli",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 898,
+ "items": [
+  571,
+  572,
+  573
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2086,
+  "output_tokens": 111,
+  "thoughts_tokens": 0,
+  "usd": 0.0019807500000000003,
+  "credits": 0.39615000000000006,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:12.630152+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

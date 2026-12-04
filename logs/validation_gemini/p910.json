@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 586,
+   "found_on_page": true,
+   "printed_form": "trima,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  },
+  {
+   "id": 587,
+   "found_on_page": true,
+   "printed_form": "salicum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with single u"
+  }
+ ],
+ "phys_page": 910,
+ "items": [
+  586,
+  587
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2039,
+  "output_tokens": 79,
+  "thoughts_tokens": 0,
+  "usd": 0.0018254999999999999,
+  "credits": 0.3651,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:21.025099+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

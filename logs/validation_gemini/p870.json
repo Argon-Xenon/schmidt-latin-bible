@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 547,
+   "found_on_page": true,
+   "printed_form": "exsatieris",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s read as f, hyphenated exſatie-ris"
+  },
+  {
+   "id": 548,
+   "found_on_page": true,
+   "printed_form": "pota",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 549,
+   "found_on_page": true,
+   "printed_form": "hamus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 870,
+ "items": [
+  547,
+  548,
+  549
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2053,
+  "output_tokens": 122,
+  "thoughts_tokens": 0,
+  "usd": 0.00199725,
+  "credits": 0.39944999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:08.619679+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

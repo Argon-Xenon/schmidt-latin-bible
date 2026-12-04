@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 29,
+   "found_on_page": true,
+   "printed_form": "tribulum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 29,
+ "items": [
+  29
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1921,
+  "output_tokens": 37,
+  "thoughts_tokens": 0,
+  "usd": 0.0015795,
+  "credits": 0.31589999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:43.029364+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

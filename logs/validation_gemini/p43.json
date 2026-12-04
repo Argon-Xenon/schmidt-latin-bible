@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 37,
+   "found_on_page": true,
+   "printed_form": "hera",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as hera"
+  },
+  {
+   "id": 38,
+   "found_on_page": true,
+   "printed_form": "hera",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as hera"
+  }
+ ],
+ "phys_page": 43,
+ "items": [
+  37,
+  38
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2004,
+  "output_tokens": 76,
+  "thoughts_tokens": 0,
+  "usd": 0.001788,
+  "credits": 0.35760000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:43.651455+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

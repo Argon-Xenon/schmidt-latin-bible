@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1045-1114 (70 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1045-1114 (70 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 151 | phys 1045 | good -->
 # EZECHIELIS,
@@ -459,7 +459,7 @@ dant mercedem: tu verò dedisti mercedes tuas omnibus amasiis tuis, & remunerast
 44. Ecce omnis peritus dicterii super te dicterium faciet, dicendo; sicut mater ejus, (ita est) filia ejus.
 45. Filia matris tuæ tu, fastidientis maritum suum, & filios suos: & soror tu (es) sororum tuarum, quæ fastidiverunt maritos suos, & filios suos: (nimirum) mater vestra Chitthæa (est;) & pater vester Amoræus.
 46. Soror autem tua major (est) Samaria; ipsa & filiæ ejus, habitans ad sinistram tuam; at soror tua minor te, habitans ad dextram tuam, (est) Sodoma & filiæ ejus.
-47. Non tamen in viis (tantùm) earum ivisti, & juxta abominationes earum fecisti; (sed) parùm abest, quin fastidiveris (eas,) dum corruptisti te præ illis in omnibus viis tuis.
+47. Non tamen in viis (tantùm) earum ivisti, & juxta abominationes earum fecisti; (sed) parùm abest, quin fastidiveris (eas,) dum corrupisti te præ illis in omnibus viis tuis.
 48. (Ideò) vivus Ego, dictum ADONAI JEHOVIH, si fecit Sodoma, soror tua, ipsa & filiæ ejus, quemadmodum tu fecisti & filiæ tuæ.
 49. Ecce, hæc fuit iniquitas [d] Sodomæ sororis tuæ; superbia (scilicet,) satietas panis, & tranquillitas quietis fuit illi, & filiabus ejus; & manum miseri ac egeni non confirmavit.
 50. Unde elatæ sunt factæ, & fecerunt abominationem coram Me: attamen removi eas, quum vidi.
@@ -921,7 +921,7 @@ IN anno decimo, in decimo (mense,) in duodecimo (die) mensis, factum est verbum 
 9. Ut fiat terra Ægypti solitudo & vastitas; ut cognoscant, quòd Ego (sim) JEHOVAH; proptereà, (inquam,) quòd dixit; fluvius meus (est,) & ego feci.
 10. Ideò (ergò,) ecce, Ego (ero) contra te, & contra fluvios tuos, daboque terram Ægypti in vastitates, vastitatem
 <!-- p. 189 | phys 1085 | good -->
-defolationis, à turri Sevene, usque ad terminum Kusch.
+desolationis, à turri Sevene, usque ad terminum Kusch.
 11. (Ita ut) non transeat per eam pes hominis; neque pes bestiæ transeat per eam; non enim habitabitur quadraginta annos.
 12. Dabo itaque terram Ægypti solitudinem in medio terrarum desolatarum, & urbes ejus in medio urbium devastatarum erunt solitudo, quadraginta annos: insuper dispergam Ægyptum inter gentes, & disjiciam eos in terras.
 13. Nam sic dixit ADONAI JEHOVIH; à fine quadraginta annorum congregabo Ægyptum ex populis, quò dispersi fuerunt:

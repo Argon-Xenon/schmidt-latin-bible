@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1262,
+   "found_on_page": true,
+   "printed_form": "heris",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as heris (classical form for eris)"
+  },
+  {
+   "id": 1263,
+   "found_on_page": true,
+   "printed_form": "regessit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s: regeſsit"
+  },
+  {
+   "id": 1264,
+   "found_on_page": true,
+   "printed_form": "vasi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as vaſi"
+  }
+ ],
+ "phys_page": 1725,
+ "items": [
+  1262,
+  1263,
+  1264
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2112,
+  "output_tokens": 135,
+  "thoughts_tokens": 0,
+  "usd": 0.00209025,
+  "credits": 0.41805000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:49.543521+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

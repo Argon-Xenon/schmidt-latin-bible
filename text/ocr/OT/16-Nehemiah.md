@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 680-700 (21 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 680-700 (21 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (656) | phys 680 | good -->
 # NEHEMIÆ.
@@ -143,7 +143,7 @@ Posteà factum est; cùm auditum esset Sanballato, & Tobijæ, & Geschemo, Arabi,
 7. Sed & Prophetas constituisti ad proclamandum de te in Hierosolyma, dicendo; Rex (hic est) in Jehudah. Sed & audietur Regi secundùm verba hæc. Age, ergò, & deliberabimus unà.
 8. Verùm misi ad eum, dicendo; Non factum est juxta verba ista, quæ tu dicis: sed ex corde tuo tu fingis ea.
 9. Quia omnes terrent nos, dicendo; remittent manus suas ab opere, ut non fiat: ideò confirma (DEUS) manus meas.
-10. Post ego veni (in) domum Schemajæ, filii Delajæ, filii Mehetabeel, qui clausus erat, & dixit; conveniaveniamus
+10. Post ego veni (in) domum Schemajæ, filii Delajæ, filii Mehetabeel, qui clausus erat, & dixit; conveniamus
 <!-- p. 663 | phys 687 | good -->
 in domum DEI, in medium templi, & claudamus januas templi; quia venient ad occidendum te, & noctu quidem venient ad occidendum te.
 11. Sed dixi; Num vir, sicut ego, fugeret? Et quis, sicut ego, qui intraret templum, ac viveret? non intrabo.
@@ -420,7 +420,7 @@ Porrò hi (sunt) Sacerdotes & Levitæ, qui ascenderunt cum Serubbabele, filio Sc
 26. Hi (erant) in diebus Jojakimi, filii Jeschuæ, filii Jozadak, & in diebus Nechemjæ præfecti, & Esræ Sacerdotis scribæ.
 
 27. Cæterùm in initiatione muri Hierosolymæ, quæsiverunt Levitas ex omnibus locis eorum, ad adducendum eos Hierosolymam; ad faciendum initiationem ac lætitiam, & cum confessionibus, & cum cantico, cymbalis, nabliis, & cum citharis.
-28. Congregati itaque sunt filii Cantorum (Cantores;) càm ex planitie circa Hierosolymam, quàm ex villis Netophathitarum:
+28. Congregati itaque sunt filii Cantorum (Cantores;) tàm ex planitie circa Hierosolymam, quàm ex villis Netophathitarum:
 29. Et ex domo Gilgalis, & ex agris Gebæ & Asmaveth; quia villas ædificarunt sibi Cantores circa Hierosolymam.
 30. Mundarunt autem se Sacerdotes & Levitæ; & mundarunt populum, & portas, & murum.
 31. Deinde ascendere feci Principes Jehudæ supra murum: constituique duas confessiones magnas, & processiones; (unam) ad dextram super muro versùs portam sterquiliniorum.

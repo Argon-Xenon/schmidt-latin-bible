@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 161-205 (45 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 161-205 (45 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 137 | phys 161 | good -->
 # LEVITICUS.
@@ -277,7 +277,7 @@ carnem (ad) ostium Tentorii Conventus; ibidemq; comedetis eam, ut & panem, qui i
 9. Filii autem Aharonis attulerunt sanguinem ad ipsum. Tùm intinxit digitum suum in sanguinem, deditq; super cornua altaris; (reliquum) verò sanguinem effudit ad fundamentum altaris.
 10. Deinde adipem, & renes, & reticulum de jecore de Peccato (sacrificio pro peccato) adoluit super altari; quemadmodum præceperat JEHOVAH Mosi.
 11. Carnem verò & cutem combussit igne foris extra castra.
-12. Posteà mactavit holocaustum: filii autem ejus exhibuerunt illi sanguiguinem;
+12. Posteà mactavit holocaustum: filii autem ejus exhibuerunt illi sanguinem;
 <!-- p. 130 | phys 174 | good -->
 quem sparsit super altare circumcirca.
 13. Holocaustum etiam attulerunt ad illum juxta frusta ejus, & caput: quæ adoluit super altari.
@@ -464,7 +464,7 @@ ce, non extenderit se plaga in veste, aut in stamine, aut in trama, aut in quocu
 {summary omitted}
 Porrò locutus est JEHOVAH ad Mosen, dicendo;
 2. Hæc erit Lex leprosi, in die mundationis ejus. Nimirum, adducetur ad [a] Sacerdotem:
-3. Exibit autem Sacerdos extra castra; cumq; videbit Sacerdos, quòd, ecce, sanata sit plaga lepræ è leprofo:
+3. Exibit autem Sacerdos extra castra; cumq; videbit Sacerdos, quòd, ecce, sanata sit plaga lepræ è leproso:
 4. Præcipiet Sacerdos, ut accipiat (quis) pro mundando duas aves viventes mundas, & lignum cedri, & còccineum, & hyssopum.
 5. Posteà præcipiet Sacerdos, ut mactet (quis) avem unam in vas testæ super aquas vivas.
 6. (Sed) avem vivam accipiet, & lignum cedri, coccineumque, & hyssopum; quæ intinget, & cum quidem ave vivâ, in sanguinem avis mactatæ super aquis vivis.
@@ -742,7 +742,7 @@ vobis: quia (enim) omnia ista fecerunt; ideò fastidivi eos;
 
 ## CAP. XXI.
 {summary omitted}
-PRætereà dixit JEHOVAH ad Mosen; Dic ad Sacerdotes, filios Aharonis; dic, inquam, ad illos; Ob animam non imundus fiet (quisquam vestrû) inter populos suos:
+PRætereà dixit JEHOVAH ad Mosen; Dic ad Sacerdotes, filios Aharonis; dic, inquam, ad illos; Ob animam non imundus fiet (quisquam vestrū) inter populos suos:
 2. Nisi ob reliquias (carnis) ipsius, quæ proximæ ipsi (sunt: scil.) ob matrem suam, & ob patrem suum, & ob filium suum, & ob filiam suam, & ob fratrem suum:
 3. Et ob sororem suam virginem, propinquam ipsi (adhuc,) dum non fuit viro; ob hanc polluetur.
 4. Non (autem) polluetur paterfamilias ob (reliquos) populos suos.
@@ -852,7 +852,7 @@ panem septem agnos integros, filios anni, & Juvencum, filium bovis, unum,& ariet
 38. Præter Sabbatha JEHOVÆ (hebdomadaria,) & præter dona vestra, & præter omnia votiva vestra,& præter omnia spontanea vestra, quæ dabitis JEHOVÆ.
 39. (Adde) modò: In quinto decimo die mensis septimi, ubi collegeritis
 <!-- p. 174 | phys 198 | good -->
-ritis fructum terræ, feriabimini festum JEHOVÆ (supra dictum) septem dies; in die primo (erit) Sabbathum, & in die octavo Sabbathum.
+fructum terræ, feriabimini festum JEHOVÆ (supra dictum) septem dies; in die primo (erit) Sabbathum, & in die octavo Sabbathum.
 40. Ita ut accipiatis vobis in die primo fructum arboris honoris, spathes palmarum, & ramum arboris densæ, & salices torrentis; læteminique coràm JEHOVAH DEO vestro septem diebus.
 41. Feriabimini, inquam, hoc, festum JEHOVÆ septem dies in anno: statutum æternitatis (hoc erit) in generationes vestras; quod in mense septimo feriabimini.
 42. In tabernaculis habitabitis septem diebus: omnis indigena in Jisraële habitabunt in tabernaculis;
@@ -994,7 +994,7 @@ Locutus etiam est JEHOVAH ad Mosen in monte Sinaj, dicendo;
 37. Quin impingent vir in fratre suo, quasi, coràm gladio, cum non (sit) persequens: Neque etiam erit vobis resurrectio coràm hostibus vestris.
 38. Sic peribitis inter gentes; comedetque vos terra hostium vestrorum.
 39. Donec residui inter vos contabescant in iniquitate sua, in terris hostium vestrorum; etiamque in iniquitatibus patrum ipsorum cum ipsis contabescant:
-40. Confiteanturque iniquitatem suam, & iniquitatem patrum suorum, ob prævaricationem eorum, quà prævaricati sunt contra Me; quàve etiam iverunt Mecum in adversum:
+40. Confiteanturque iniquitatem suam, & iniquitatem patrum suorum, ob prævaricationem eorum, quà prævaricati sunt contra Me; quâve etiam iverunt Mecum in adversum:
 41. (Ut) Ego etiam iverim cum illis in adversum, abduxerimque illos in terram hostium illorum; si tunc saltem humiliaretur cor eorum præputiatum, tuncque agnoscerent iniquitatem suam.
 42. Tum verò recordabor fœderis Mei (cum) Jacobo, etiamque fœderis Mei (cum) Jizchako, etiamque fœderis Mei (cum) Abrahamo recordabor, & terræ recordabor.
 43. Quòd (nimirum) terra derelicta sit ab illis, & impleverit Sabbatha sua, dum desolata fuit ab illis; ipsi autem agnoscant iniquitatem suam,

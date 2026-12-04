@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 636,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "spurious repeat of syllable from previous page 'audita'"
+  },
+  {
+   "id": 637,
+   "found_on_page": true,
+   "printed_form": "pertigit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 967,
+ "items": [
+  636,
+  637
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2032,
+  "output_tokens": 81,
+  "thoughts_tokens": 0,
+  "usd": 0.00182775,
+  "credits": 0.36555,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:21.609880+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

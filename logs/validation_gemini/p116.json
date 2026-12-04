@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 72,
+   "found_on_page": true,
+   "printed_form": "mascula",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 73,
+   "found_on_page": true,
+   "printed_form": "sin",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  }
+ ],
+ "phys_page": 116,
+ "items": [
+  72,
+  73
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2000,
+  "output_tokens": 73,
+  "thoughts_tokens": 0,
+  "usd": 0.0017737500000000002,
+  "credits": 0.35475,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:33.805143+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

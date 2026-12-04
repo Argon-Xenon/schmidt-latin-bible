@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 217,
+   "found_on_page": true,
+   "printed_form": "cognoverint",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 218,
+   "found_on_page": true,
+   "printed_form": "clau-",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword split across pages"
+  }
+ ],
+ "phys_page": 358,
+ "items": [
+  217,
+  218
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2056,
+  "output_tokens": 80,
+  "thoughts_tokens": 0,
+  "usd": 0.0018419999999999999,
+  "credits": 0.36839999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:04.090360+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

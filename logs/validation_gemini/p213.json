@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 156,
+   "found_on_page": true,
+   "printed_form": "decinerabunt",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as decinerabunt"
+  }
+ ],
+ "phys_page": 213,
+ "items": [
+  156
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1918,
+  "output_tokens": 46,
+  "thoughts_tokens": 0,
+  "usd": 0.001611,
+  "credits": 0.3222,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:53.494653+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

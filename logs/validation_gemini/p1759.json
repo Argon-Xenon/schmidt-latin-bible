@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1287,
+   "found_on_page": true,
+   "printed_form": "oraverant",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed as 'ad-' at end of line and 'oraverant' on next line: 'ad-oraverant'"
+  }
+ ],
+ "phys_page": 1759,
+ "items": [
+  1287
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2020,
+  "output_tokens": 65,
+  "thoughts_tokens": 0,
+  "usd": 0.0017587500000000001,
+  "credits": 0.35175,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:56.478124+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

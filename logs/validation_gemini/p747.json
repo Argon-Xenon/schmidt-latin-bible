@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 465,
+   "found_on_page": true,
+   "printed_form": "solves",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'ſolves' with long s"
+  },
+  {
+   "id": 466,
+   "found_on_page": true,
+   "printed_form": "sulco",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed 'fulco' with long s read as f, but actually long s: 'ſulco'"
+  }
+ ],
+ "phys_page": 747,
+ "items": [
+  465,
+  466
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1973,
+  "output_tokens": 102,
+  "thoughts_tokens": 0,
+  "usd": 0.00186225,
+  "credits": 0.37245,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:59.449624+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

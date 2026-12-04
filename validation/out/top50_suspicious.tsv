@@ -1,0 +1,51 @@
+rank	token	count	ref	page	method	guess	context
+1	fum	1	Amos 4:12	p.257/phys 1153	f->s	sum	Ideò sic faciam (porrò) tibi, ô JIsraël: quoniam autem sic facturus fum tibi, dispone te erga DEUM tuum, ô Jisraël.
+2	excelForum	1	2-Kings 17:29	p.533/phys 557	f->s	excelsorum	Exinde fuerunt facientes gens quævis Deos suos, & collocarunt in domo excelForum, quæ fecerant Samaritani; quælibet gens in urbibus suis, ubi illi hab
+3	perfequeris	1	Acts 22:8	p.198/phys 1602	f->s	persequeris	…i; quis es, Domine? Tum dixit ad me; Ego sum Jesus Nazarenus, quem tu perfequeris.
+4	Altiffimum	1	Daniel 7:25	p.232/phys 1128	f->s	Altissimum	Verba autem contra Altiffimum loquetur, & sanctos Altissimorum atteret: quin cogitabit immutare tem
+5	claufum	1	Judges 3:15	p.334/phys 358	f->s	clausum	…tque JEHOVAH eis servatorem, Ehudem, filium Geræ, Benjaminitam, virum claufum manu dextræ suæ. Miserunt enim filii Jisraëlis per manum ejus munus E
+6	gavifus	1	Isaiah 10:6	p.8/phys 902	f->s	gavisus	…ereà, quòd reprobavit populus hic aquas Schiloach, euntes leniter, & (gavifus est) gaudium cum Rezino, & filio Remaljæ: Contra gentem (quidem) hypo
+7	Ufsijah	1	Isaiah 6:1	p.6/phys 900	f->s	Ussijah	IN anno, quo mortuus est Rex Ufsijah, vidi ADONAI, sedentem super throno alto & elato: ut fimbriæ ejus imp
+8	Jisfachar	1	Deuteronomy 33:18	p.293/phys 317	f->s	Jissachar	Sebuluni autem dixit; Lætare, Sebulun, in exitu tuo: & Jisfachar in tentoriis tuis (lætetur.)
+9	fexcentos	1	2-Maccabees 11:11	p.182/phys 1378	f->s	sexcentos	…ntes in hostes, postraverunt eorum mille supra myriadem, equites verò fexcentos supra mille: omnes verò coëgerunt fugere.
+10	fexcenti	2	Numbers 26:41	p.226/phys 250	f->s	sexcenti	…amilias eorum; recensiti autem eorum, quinque & quadraginta millia, & fexcenti.
+11	Moyfe	1	2-Maccabees 2:8	p.165/phys 1361	f->s	Moyse	…strabit hæc, & videbitur gloria Domini & nubes, quemadmodum etiam sub Moyfe manifestata sunt, quemadmodum etiam Salomon rogavit, ut locus sanctif
+12	audiviffent	1	1-Samuel 7:7	p.380/phys 404	f->s	audivissent	…izpam; ascenderunt Satrapæ Philisthæorum adversus Jisraëlem: quod cum audiviffent filii Jisraëlis, timuerunt sibi coràm Philisthæis.
+13	infequenti	1	Joel 1:3	p.250/phys 1146	f->s	insequenti	…arrate; & filii vestri filiis suis; & filii horum generationi alteri (infequenti.)
+14	intraffet	1	Ruth 4:13	p.370/phys 394	f->s	intrasset	Accepit itaque Boas Rutharn, fuitque illi in uxorem; cumque intraffet ad eam, dedit JEHOVAH ei conceptionem, peperitque filium.
+15	oppreffione	1	Psalms 42:10	p.753/phys 777	f->s	oppressione	Dico DEO, petræ meæ, quare oblitus es mei? quare atratus incedam in oppreffione hostis?
+16	defolationis	1	Ezekiel 29:10	p.189/phys 1085	f->s	desolationis	… contra fluvios tuos, daboque terram Ægypti in vastitates, vastitatem defolationis, à turri Sevene, usque ad terminum Kusch.
+17	fulphure	1	Luke 17:29	p.112/phys 1516	f->s	sulphure	Quà autem die egressus est Lotus à Sodomâ pluit igne & fulphure de cœlo, perdiditque omnes.
+18	Menfi	1	Exodus 16:18	p.100/phys 124	f->s	Mensi	Menfi autem sunt per Omerem: ita   ut non superfluum acciperet, qui numeros
+19	baoth	1	Habakkuk 2:13	p.276/phys 1172	dup-fragment	(delete: repeated line-end fragment of "Zebaoth")	Nonne, ecce, à JEHOVAH Zebaoth baoth (fiet,) ut laborent populi pro igne, & populi pro vanitate defa
+20	divit	1	1-Samuel 4:19	p.377/phys 401	dup-fragment	(delete: repeated line-end fragment of "audivit")	Nurus porrò ejus, uxor Pinehasi, gravida partui vicina, cùm audivit divit famam de capta Arca DEI, (quod)que mortuus esset socer suus, & 
+21	gamur	1	1-Corinthians 11:32	p.239/phys 1643	dup-fragment	(delete: repeated line-end fragment of "castigamur")	Judicati verò à Domino castigamur, gamur, ut non cum mundo condemnemur.
+22	gis	1	2-Chronicles 23:3	p.619./phys 643	dup-fragment	(delete: repeated line-end fragment of "Regis")	…us in domo DEI cum Rege: quia dixit (Jehojadah) illis; Ecce, filius Regis gis regnabit; sicut locutus est JEHOVAH super filiis Davidis.
+23	gisti	1	1-Kings 10:48	p.476/phys 500	dup-fragment	(delete: repeated line-end fragment of "elegisti")	…ad Te versùs terram suam, quam dedisti Patribus eorum; urbem, quam elegisti, gisti, & domum hanc, quam ædificavi Nomini Tuo:
+24	lius	1	Luke 4:3	p.85/phys 1489	dup-fragment	(delete: repeated fragment of "Filius")	Quare dixit Illi diabolus; Si Filius lius es DEI, dic lapidi huic, ut fiat panis.
+25	lu	1	Exodus 6:14	p.84/phys 108	dup-fragment	(delete: repeated line-end fragment of "Pallu")	…domus patrum eorum:   Filii Rëuben, primogeniti Israël, Chanoch, & Pallu, lu, Chezron & Carmi: hæ (sunt) familiæ Rëubenis.
+26	pens	1	1-Kings 19:11	p.497/phys 521	dup-fragment	(delete: repeated line-end fragment of "dirumpens")	…erò, JEHOVAH præteriens: ita ut   ventus magnus & fortis (esset) dirumpens pens montes, & diffringens petras ante JEHOVAM; non (tamen) in vento 
+27	phum	1	Psalms 100:2	p.779/phys 803	dup-fragment	(delete: repeated line-end fragment of "Josephum")	Pastor Jisraëlis, adverte aurem; qui ducis sicut gregem Josephum: phum: qui sedes super Cherubim, effulge. Notam fecit JEHOVAH   salut
+28	pter	1	1-Kings 5:22	p.468/phys 492	dup-fragment	(delete: repeated line-end fragment of "propter")	Ideò misit Chiramus ad Schelomonem, dicendo; Audivi (id,) propter pter quod misisti ad me: ego faciam omne desiderium tuum, quantum ad 
+29	ritur	1	Sirach 14:20	p.70/phys 1266	dup-fragment	(delete: repeated fragment of "moritur")	Beatus vir, qui in sapientia moritur, ritur, & qui in intelligentia sua disserit,
+30	tens	1	Isaiah 30:25	p.28/phys 922	dup-fragment	(delete: repeated line-end fragment of "metens")	…facies ejus, dispergit nigellam, & cuminum disseminat: ita reponit (metens) tens) triticum mensuratum, & hordeum designatum; & zea (est) determi
+31	unt	1	Daniel 9:25	p.235/phys 1131	edit-distance	erunt	…ituendum & ad ædificandum Hierosolymam, usque ad Messiam Principem, ((unt) septimanæ septem: posteà septimanis sexaginta & duabus restituetur &
+32	càm	1	Nehemiah 12:28	p.673/phys 697	edit-distance	tàm	Congregati itaque sunt filii Cantorum (Cantores;) càm ex planitie circa Hierosolymam, quàm ex villis Netophathitarum:
+33	omnibns	1	Deuteronomy 19:9	p.271/phys 295	edit-distance	omnibus	…ipiens tibi hodiè, diligendo JEHOVAM, DEUM tuum, & eundo in viis Ejus omnibns diebus; tum addes tibi adhuc tres urbes præter tres istas:
+34	tha	1	1-Chronicles 1:9	p.548/phys 572	edit-distance	Sabtha (join with preceding "Sab")	Filii autem Chusch; Seba, & Chavilah, & Sab tha, & Raamah, & Sabthecha : sed filii Raamah; Scheba, & Dedan.
+35	dixesunt	1	Mark 12:14	p.58/phys 1472	edit-distance	dixerunt	Hi autem venerunt, & dixesunt Ipsi; Magister, scimus, quòd verax sis, & non curæ Tibi sit ullus: no
+36	quemamodum	1	John 10:26	p.144/phys 1548	edit-distance	quemadmodum	…loquor in mundo. Sed vos non creditis: non enim estis ex ovibus Meis, quemamodum dixi vobis.
+37	vestr's	1	Ezekiel 13:20	p.166/phys 1060	edit-distance	vestris	…ibi animas, (ut fiant) in volatiles; & abrumpam eos de-super brachiis vestr's; dimittamque animas, quas vos (estis) venantes, (scil.) animas, (ut f
+38	poteit	1	Isaiah 59:14	p.61/phys 955	edit-distance	potest	…ia à longinquo stetit: nam impegit in platea veritas, & rectitudo non poteit advenire;
+39	sifit	1	2-Kings 7:2	p.515/phys 539	edit-distance	si fecerit? (check image)	…, qui (erat) Regi, nitenti super manum ejus, viro DEI, dixitque; En! (sifit) JEHOVAH faciens fenestras in cœlis; num futurum fuerit verbum hoc? C
+40	tradideruut	1	John 20:35	p.156/phys 1560	edit-distance	tradiderunt	…spondit Pilatus; num ego Judæus sum? gens Tua, & Principes Sacerdotum tradideruut Te mihi: quid fecisti?
+41	deseruisli	1	Psalms 110:12	p.799/phys 823	edit-distance	deseruisti	…pulchro misericordia Tua; (&) veritas Tua in perditione? Nonne, DEUS, deseruisli nos, & non exis, DEUS, cum exercitibus nostris?
+42	peperunt	1	Genesis 6:4	p.8/phys 32	edit-distance	pepererunt	…stis; etiamque postquam intrarunt filii DEI ad filias hominis, & (hæ) peperunt illis (Nephilim tales.) Hi (sunt) illi fortes, qui olim (fuerunt,) vi
+43	domestieos	1	Front-matter-and-Praefatio 0:33	p./phys 15	edit-distance	domesticos	…ia, propriè de consanguineis non despiciendis esse præceptum, quoniam domestieos seminis cum ad carnem retuleris, consanguinei potissimum occurrunt. U
+44	desatigatus	1	Micah 6:13	p.270/phys 1166	edit-distance	defatigatus	Ideò etiam Ego desatigatus sum percutiendo te; devastando propter peccata tua.
+45	permanum	1	1-Chronicles 29:5	p.588/phys 612	split-2-words	per manum	Aureis singulis, & argenteis singulis, & omni operi permanum fabrorum (sunto.) Et quis (est,) qui se spontaneum exhibuerit ad impl
+46	faciendumte	1	Daniel 10:14	p.236/phys 1132	split-2-words	faciendum te	…ille & trecenta: tum enim justificabitur sanctum. Veni autem (jam) ad faciendumte intelligere, quod obveniet populotuo in extremitate dierum : quia ad-
+47	descenderuntad	1	Jeremiah 50:15	p.133/phys 1027	split-2-words	descenderunt ad	…est Moabus, & urbes ejus, (in quas) ascendit; at electio juvenum ejus descenderuntad ad mactationem; dictum Regis, JEHOVAH Zebaoth (est) nomen Ejus. Clang
+48	cū	1	1-Maccabees 12:47	p.154/phys 1350	tilde-abbrev	cum	…er mille, quorum duo millia dimisit in Galilæam, millia verò venerunt cū eo.
+49	verbũ	1	John 10:37	p.140/phys 1544	tilde-abbrev	verbum	Scio quòd semen Abrahami sitis: sed quæritis Me occidere, quia verbũ Meum non habet locum in vobis. Si non facio opera Patris Mei, ne cred
+50	verbū	1	Daniel 10:11	p.236/phys 1132	tilde-abbrev	verbum	…per statione tua: quia nunc missussum ad te. Cum ergò loqueretur adme verbū hoc, constiti tremebundus :

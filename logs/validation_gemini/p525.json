@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 337,
+   "found_on_page": true,
+   "printed_form": "possedisti",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 525,
+ "items": [
+  337
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1984,
+  "output_tokens": 39,
+  "thoughts_tokens": 0,
+  "usd": 0.0016342500000000003,
+  "credits": 0.32685000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:38.637648+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1680-1684 (5 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1680-1684 (5 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (276.) | phys 1680 | good -->
 # AD COLOSSENSES EPISTOLA PAULI.
@@ -66,7 +66,7 @@ Volo enim vos scire, quantum certamen habeam pro vobis, & iis, qui in Laodiceâ,
 
 ## CAP. III.
 {summary omitted}
-SI igitur conffurrexistis cum CHRISTO, quæ sursum sunt, quærite, ubi CHRISTUS est in dextra DEI sedens.
+SI igitur consurrexistis cum CHRISTO, quæ sursum sunt, quærite, ubi CHRISTUS est in dextra DEI sedens.
 2. Quæ sursum sunt sapite, non quæ super terra.
 3. Mortui enim estis, & vita vestra abscondita est cum CHRISTO in DEO.
 4. Quando CHRISTUS manifestabitur, vita nostra, tunc etiam vos cum Ipso manifestabimini in gloria.

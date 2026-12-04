@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 205,
+   "found_on_page": true,
+   "printed_form": "honos",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 316,
+ "items": [
+  205
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1965,
+  "output_tokens": 38,
+  "thoughts_tokens": 0,
+  "usd": 0.0016162500000000003,
+  "credits": 0.32325000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:28.407226+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

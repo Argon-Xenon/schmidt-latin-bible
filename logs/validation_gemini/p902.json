@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 577,
+   "found_on_page": true,
+   "printed_form": "gavifus",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s read as f: printed 'gavifus' with long s (gavifus -> gavisus)"
+  },
+  {
+   "id": 578,
+   "found_on_page": true,
+   "printed_form": "motitationes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as motitationes"
+  }
+ ],
+ "phys_page": 902,
+ "items": [
+  577,
+  578
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2107,
+  "output_tokens": 103,
+  "thoughts_tokens": 0,
+  "usd": 0.0019665,
+  "credits": 0.3933,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:14.543774+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

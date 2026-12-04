@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 158,
+   "found_on_page": true,
+   "printed_form": "recensitis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "ends with long s: recenſitis."
+  }
+ ],
+ "phys_page": 218,
+ "items": [
+  158
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1936,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.001632,
+  "credits": 0.32639999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:10.049472+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

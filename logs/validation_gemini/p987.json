@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 658,
+   "found_on_page": true,
+   "printed_form": "exibilationes",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "v. 16 has 'exibilationes feculi'"
+  }
+ ],
+ "phys_page": 987,
+ "items": [
+  658
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1995,
+  "output_tokens": 53,
+  "thoughts_tokens": 0,
+  "usd": 0.0016949999999999997,
+  "credits": 0.3389999999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:25.158106+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

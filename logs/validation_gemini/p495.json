@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 314,
+   "found_on_page": true,
+   "printed_form": "inquã,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "has tilde over a, followed by comma"
+  },
+  {
+   "id": 315,
+   "found_on_page": true,
+   "printed_form": "labri",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 495,
+ "items": [
+  314,
+  315
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2029,
+  "output_tokens": 82,
+  "thoughts_tokens": 0,
+  "usd": 0.0018292500000000001,
+  "credits": 0.36585,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:55.632600+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

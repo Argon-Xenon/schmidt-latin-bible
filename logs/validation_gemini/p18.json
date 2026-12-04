@@ -1,0 +1,82 @@
+{
+ "results": [
+  {
+   "id": 10,
+   "found_on_page": true,
+   "printed_form": "avidè",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 11,
+   "found_on_page": true,
+   "printed_form": "censura",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 12,
+   "found_on_page": true,
+   "printed_form": "tutius",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 13,
+   "found_on_page": true,
+   "printed_form": "avidè",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 14,
+   "found_on_page": true,
+   "printed_form": "gratam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 15,
+   "found_on_page": true,
+   "printed_form": "tersam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 16,
+   "found_on_page": true,
+   "printed_form": "planam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 18,
+ "items": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 3044,
+  "output_tokens": 241,
+  "thoughts_tokens": 0,
+  "usd": 0.00318675,
+  "credits": 0.63735,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:03:43.235284+00:00",
+  "attempt": 1,
+  "n_items": 7
+ }
+}

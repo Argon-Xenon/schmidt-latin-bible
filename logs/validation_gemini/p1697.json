@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1249,
+   "found_on_page": true,
+   "printed_form": "fidis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1250,
+   "found_on_page": true,
+   "printed_form": "certet",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1251,
+   "found_on_page": true,
+   "printed_form": "sistas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1697,
+ "items": [
+  1249,
+  1250,
+  1251
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2061,
+  "output_tokens": 111,
+  "thoughts_tokens": 0,
+  "usd": 0.0019619999999999998,
+  "credits": 0.39239999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:46.110120+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "results": [
+  {
+   "id": 6,
+   "found_on_page": true,
+   "printed_form": "meritus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 7,
+   "found_on_page": true,
+   "printed_form": "beatas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 8,
+   "found_on_page": true,
+   "printed_form": "tantus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 9,
+   "found_on_page": true,
+   "printed_form": "necessariam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "in italics: neceſſariam"
+  }
+ ],
+ "phys_page": 17,
+ "items": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2556,
+  "output_tokens": 142,
+  "thoughts_tokens": 0,
+  "usd": 0.0024495000000000003,
+  "credits": 0.48990000000000006,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:03:54.148763+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

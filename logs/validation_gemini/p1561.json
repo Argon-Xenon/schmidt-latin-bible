@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1155,
+   "found_on_page": true,
+   "printed_form": "titas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "top line starts with remainder of veritas: 'titas ? cumque'"
+  },
+  {
+   "id": 1156,
+   "found_on_page": true,
+   "printed_form": "duco",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1561,
+ "items": [
+  1155,
+  1156
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2039,
+  "output_tokens": 90,
+  "thoughts_tokens": 0,
+  "usd": 0.00186675,
+  "credits": 0.37334999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:11.006980+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

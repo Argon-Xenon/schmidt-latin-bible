@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 674,
+   "found_on_page": true,
+   "printed_form": "ferii",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as ferii"
+  }
+ ],
+ "phys_page": 1010,
+ "items": [
+  674
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1950,
+  "output_tokens": 42,
+  "thoughts_tokens": 0,
+  "usd": 0.00162,
+  "credits": 0.32399999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:41.947298+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

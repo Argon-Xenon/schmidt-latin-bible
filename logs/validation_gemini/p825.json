@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 511,
+   "found_on_page": true,
+   "printed_form": "dominia",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 512,
+   "found_on_page": true,
+   "printed_form": "fugis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 825,
+ "items": [
+  511,
+  512
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1977,
+  "output_tokens": 73,
+  "thoughts_tokens": 0,
+  "usd": 0.0017565000000000002,
+  "credits": 0.35130000000000006,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:59.891868+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

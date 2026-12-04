@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1121,
+   "found_on_page": true,
+   "printed_form": "audiunto",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as audiunto"
+  },
+  {
+   "id": 1122,
+   "found_on_page": true,
+   "printed_form": "redargue",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated at line-break as redar-gue; the trailing 'gue' below is a catchword"
+  }
+ ],
+ "phys_page": 1514,
+ "items": [
+  1121,
+  1122
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1999,
+  "output_tokens": 102,
+  "thoughts_tokens": 0,
+  "usd": 0.00188175,
+  "credits": 0.37634999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:01.211387+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

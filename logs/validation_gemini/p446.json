@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 279,
+   "found_on_page": true,
+   "printed_form": "Clanxit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 280,
+   "found_on_page": true,
+   "printed_form": "à-post",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with hyphen across line break: à- / post"
+  },
+  {
+   "id": 281,
+   "found_on_page": true,
+   "printed_form": "pan-ge",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: pan- / ge"
+  }
+ ],
+ "phys_page": 446,
+ "items": [
+  279,
+  280,
+  281
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2118,
+  "output_tokens": 130,
+  "thoughts_tokens": 0,
+  "usd": 0.002076,
+  "credits": 0.4152,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:23.591900+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

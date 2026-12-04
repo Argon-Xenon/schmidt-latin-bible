@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1235-1253 (19 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1235-1253 (19 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 39 | phys 1235 | good -->
 # (LIBER) SAPIENTIA SALOMONIS (dictus.)
@@ -183,7 +183,7 @@ temporum, solstitiorum mutationes & immutationes temporum,
 27. Una verò cum sit, omnia tamen potest, & manens in seipsa omnia innovat, & secundum generationes in animas sanctas descendens, amicos DEI & Prophetas comparat.
 28. Nihil enim diligit DEUS, nisi eum qui sapientiæ cohabitat.
 29. Est enim ipsa splendidior sole, & super omnem astrorum positum, luci comparata invenitur prior.
-30. Hanc enim quidem occcultat nox, sapientiæ verò non prævalet malitia.
+30. Hanc enim quidem occultat nox, sapientiæ verò non prævalet malitia.
 ## CAP. IIX.
 Extendit verò se à fine ad finem fortiter, & administrat omnia utiliter.
 2. Hanc amavi & inquisivi à juventute mea, & quæsivi nympham ducere mihi ipsi, & amator fui pulchritudinis ejus.

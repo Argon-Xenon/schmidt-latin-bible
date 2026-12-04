@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 267-318 (52 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 267-318 (52 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (243) | phys 267 | good -->
 # DEUTERONOMIUM.
@@ -232,7 +232,7 @@ CÆterùm hoc (est) præceptum, statuta & judicia, quæ præcepit JEHOVAH, DEUS 
 4. Audi, [a] Jisraël, JEHOVAH, DEUS noster, (est) JEHOVAH unus.
 5. [b] Diliges ergò JEHOVAM, DEUM tuum, ex toto corde tuo, & ex tota animâ tua, & ex omnibus viribus tuis:
 6. Ut sint (omnia) [c] verba hæc, quæ ego (sum) præcipiens tibi hodiè, super corde tuo:
-7. Et acuás ea filiis tuis, loquarisq de iis, quum sederis in domo tua, & quum iveris in viâ, & quum cubueris, & quum surrexeris:
+7. Et acuâs ea filiis tuis, loquarisq de iis, quum sederis in domo tua, & quum iveris in viâ, & quum cubueris, & quum surrexeris:
 8. Imò alliges ea in signum super manum tuam, ac sint in frontalia inter oculos tuos.
 9. Scribásque ea super postes domus tuæ, & in portis tuis.
 10. Fiat itaque: quum introduxerit te JEHOVAH, DEUS tuus, in terram, quam juravit Patribus tuis; Abrahamo, Jizchako & Jacobo, daturum tibi; urbes magnas & bonas, quas non ædificasti;
@@ -627,7 +627,7 @@ Quando exciderit JEHOVAH, DEUS tuus, gentes, quarum JEHOVAH, DEUS tuus, daturus 
 6. Ne fortè persequatur vindex sanguinis post homicidam, dum incaluit cor ejus, assequaturque eum, eò quòd longior est via, percutiatque eum, (quoad) animam; cùm illi tamen judicium mortis non (sit;) quippe qui non fuit osor illi heri (&) nudiustertius.
 7. Quare Ego (sum) præcipiens tibi, dicendo; Tres urbes separabis tibi.
 8. Quum verò ampliaverit JEHOVAH, DEUS tuus, terminum tuum, quemadmodum [b] juravit Patribus tuis; dederitque tibi omnem terram, quam locutus est daturum Patribus tuis:
-9. Dum custodies omne præceptum hoc, ad faciendum illud, quod Ego (sum) præcipiens tibi hodiè, diligendo JEHOVAM, DEUM tuum, & eundo in viis Ejus omnibns diebus; tum addes tibi adhuc tres urbes præter tres istas:
+9. Dum custodies omne præceptum hoc, ad faciendum illud, quod Ego (sum) præcipiens tibi hodiè, diligendo JEHOVAM, DEUM tuum, & eundo in viis Ejus omnibus diebus; tum addes tibi adhuc tres urbes præter tres istas:
 10. Ut non effundatur sanguis innocens in medio terræ tuæ, quam JEHOVAH, DEUS tuus, daturus (est) tibi (in) hæreditatem, sintque super te sanguines,
 11. Quando tamen vir fuerit [c] osor socio suo, insidiatusque fuerit illi; ideóque insurrexerit contra illum, ac percusserit eum (quoad) animam ejus, ut moriatur; licet fugerit ad unam urbium istarum:
 12. Mittent tamen Seniores urbis ejus, & sument eum inde, ac dabunt eum in manum vindicis sanguinis, ut moriatur.
@@ -966,7 +966,7 @@ Porrò clamavit Moses ad universum Israëllem, dixitque ad eos; Vos vidistis [a]
 7. Et cepimus terram eorum, dedimusque eam in hæreditatem Rubenitæ, & Gaditæ, & dimidio tribûs Menaschitæ.
 8. Quare custodite (saltem deinceps) verba fœderis hujus, & facite ea, ut prudenter agatis omnia, quæ facturi estis.
 9. Vos (estis) stantes hodiè, omnes, coràm JEHOVAH, DEO vestro; capita vestra, tribus vestræ, Seniores vestri & moderatores vestri, omnis vir Israëlise
-10. (Item) infans vester, mulieres vestræ, & peregrinus tuus, qui in medio castrorum tuorum, à fiffóre lignorum tuorum, usque ad haurientem aquas tuas:
+10. (Item) infans vester, mulieres vestræ, & peregrinus tuus, qui in medio castrorum tuorum, à fissore lignorum tuorum, usque ad haurientem aquas tuas:
 11. Ad transeundum in fœdus JEHOVÆ, DEI tui, & in juramentum Ejus; quod JEHOVAH DEUS tuus, excidens (est) tecum hodiè:
 12. Ut [f] constituat te hodiè sibi in populum, ipseque sit tibi in DEUM; quemadmodum locutus est tibi, & quemadmodum juravit Patribus tuis; Abrahamo, Jizchako & Jacobo.
 13. Et quidem non vobiscum solis ego (sum) excidens fœdus hoc, & juramentum hoc:
@@ -1146,7 +1146,7 @@ CÆterùm hæc (est) benedictio, quà benedixit Moses, vir DEI, filiis Jisraëli
 DEinde ascendit Moses ex planitiebus Moabi super, montem Nebo, (qui) caput Pisgæ, qui versùs Jerichuntem: ubi [a] ostendit illi JEHOVAH totam terram, Gileadem, usque ad Danem;
 2. Et omnem Naphthali, ac terram Ephrajim & Menascheh; omnem etiam terram Jehudæ, usque ad mare posterius;
 3. Item meridiem, & planitiem, (&) vallem Jerichuntis, urbis palmarum, usque ad Zoár:
-4. Dixitque JEHOVAH ad illum; Hæc (est) terra, quam juravi [b] Abrahamo, Jizchako & Jacobo, dicendo; semini tuo dabo eam. Videre fecite (quidem) oculis tuis: sed eò non transibis.
+4. Dixitque JEHOVAH ad illum; Hæc (est) terra, quam juravi [b] Abrahamo, Jizchako & Jacobo, dicendo; semini tuo dabo eam. Videre feci te (quidem) oculis tuis: sed eò non transibis.
 5. Ita mortuus est ibi Moses, servus JEHOVÆ, in terra Moabi, juxta os JEHOVÆ.
 6. [c] Sepelivit autem illum in valle; in terra Moabi, è regione Beth-Peoris: nec cognovit vir (quisquam) sepulchrum illius, usque ad diem hunc.
 7. (Fuit) verò Moses filius [d] centum & viginti annorum, quum moreretur: non caligavit oculus ejus; nec fugit humor ejus.

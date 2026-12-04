@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 436,
+   "found_on_page": true,
+   "printed_form": "eloquar",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 437,
+   "found_on_page": true,
+   "printed_form": "jacebo,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  }
+ ],
+ "phys_page": 718,
+ "items": [
+  436,
+  437
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2010,
+  "output_tokens": 78,
+  "thoughts_tokens": 0,
+  "usd": 0.0018000000000000002,
+  "credits": 0.36000000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:34.105695+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

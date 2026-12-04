@@ -1,0 +1,73 @@
+{
+ "results": [
+  {
+   "id": 762,
+   "found_on_page": true,
+   "printed_form": "gloriaque mea",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "two words"
+  },
+  {
+   "id": 763,
+   "found_on_page": true,
+   "printed_form": "verbū",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with tilde/macron over u"
+  },
+  {
+   "id": 764,
+   "found_on_page": true,
+   "printed_form": "cor tuum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "two words"
+  },
+  {
+   "id": 765,
+   "found_on_page": true,
+   "printed_form": "venissem ad",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "two words separated by line break"
+  },
+  {
+   "id": 766,
+   "found_on_page": true,
+   "printed_form": "juvandum me",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "two words separated by line break"
+  },
+  {
+   "id": 767,
+   "found_on_page": true,
+   "printed_form": "faciendum te",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "two words separated by line break"
+  }
+ ],
+ "phys_page": 1132,
+ "items": [
+  762,
+  763,
+  764,
+  765,
+  766,
+  767
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2625,
+  "output_tokens": 248,
+  "thoughts_tokens": 0,
+  "usd": 0.0028987500000000003,
+  "credits": 0.5797500000000001,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:47.502974+00:00",
+  "attempt": 1,
+  "n_items": 6
+ }
+}

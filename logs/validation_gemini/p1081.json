@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 729,
+   "found_on_page": true,
+   "printed_form": "habitata",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 730,
+   "found_on_page": true,
+   "printed_form": "laudata,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines as lau-data,"
+  }
+ ],
+ "phys_page": 1081,
+ "items": [
+  729,
+  730
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2058,
+  "output_tokens": 84,
+  "thoughts_tokens": 0,
+  "usd": 0.0018585,
+  "credits": 0.3717,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:55.299566+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

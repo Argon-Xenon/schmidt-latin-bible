@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 841,
+   "found_on_page": true,
+   "printed_form": "minis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "Latin ablative plural of minae"
+  }
+ ],
+ "phys_page": 1220,
+ "items": [
+  841
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1984,
+  "output_tokens": 45,
+  "thoughts_tokens": 0,
+  "usd": 0.0016567500000000002,
+  "credits": 0.33135000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:13.054320+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

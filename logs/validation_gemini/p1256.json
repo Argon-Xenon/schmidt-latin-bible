@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 886,
+   "found_on_page": true,
+   "printed_form": "exige,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  },
+  {
+   "id": 887,
+   "found_on_page": true,
+   "printed_form": "turbes,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  }
+ ],
+ "phys_page": 1256,
+ "items": [
+  886,
+  887
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1972,
+  "output_tokens": 78,
+  "thoughts_tokens": 0,
+  "usd": 0.0017714999999999999,
+  "credits": 0.35429999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:24.724531+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

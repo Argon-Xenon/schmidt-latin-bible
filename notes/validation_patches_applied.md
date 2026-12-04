@@ -1,0 +1,1295 @@
+# Validation patches (dictionary check -> targeted Gemini page check)
+
+Applied by `scripts/validation_patches.py` from `scripts/build_all.py` after the Corrigenda; patch list in `notes/validation_patches.json`. A rebuild re-applies every entry. Machine-readable log: `notes/validation_patches_applied.tsv`.
+
+APPLIED: 167; CONFIRMED: 1063; UNCERTAIN: 59
+
+- #1 Front-matter-and-Praefatio 0:1 (phys 7) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `hyghe` -> `hyghe` — from 'huic obedietis' (split across lines as hu- / ic) | implausible change: huic
+- #2 Front-matter-and-Praefatio 0:33 (phys 13) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `elocuti` -> `elocuti`
+- #3 Front-matter-and-Praefatio 0:33 (phys 13) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `reserta` -> `reserta` — printed with long s/f: referta, meaning filled/stuffed | change adds an f (long-s/f confusion risk)
+- #4 Front-matter-and-Praefatio 0:33 (phys 13) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eloquentes` -> `eloquentes`
+- #5 Front-matter-and-Praefatio 0:33 (phys 15) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `codicum` -> `codicum`
+- #6 Front-matter-and-Praefatio 0:33 (phys 15) [APPLIED] source=gemini-3.8-flash conf=high: `domestieos` -> `domesticos` — broken at line end: domesti- / cos
+- #7 Front-matter-and-Praefatio 0:33 (phys 17) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `meritus` -> `meritus`
+- #8 Front-matter-and-Praefatio 0:33 (phys 17) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `beatas` -> `beatas`
+- #9 Front-matter-and-Praefatio 0:33 (phys 17) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tantus` -> `tantus`
+- #10 Front-matter-and-Praefatio 0:33 (phys 17) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `necessariam` -> `necessariam` — in italics: neceſſariam
+- #11 Front-matter-and-Praefatio 0:33 (phys 18) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `avidè` -> `avidè`
+- #12 Front-matter-and-Praefatio 0:33 (phys 18) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `censura` -> `censura`
+- #13 Front-matter-and-Praefatio 0:33 (phys 18) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tutius` -> `tutius`
+- #14 Front-matter-and-Praefatio 0:33 (phys 18) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `avidè` -> `avidè`
+- #15 Front-matter-and-Praefatio 0:33 (phys 18) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gratam` -> `gratam`
+- #16 Front-matter-and-Praefatio 0:33 (phys 18) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tersam` -> `tersam`
+- #17 Front-matter-and-Praefatio 0:33 (phys 18) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `planam` -> `planam`
+- #18 Front-matter-and-Praefatio 0:33 (phys 19) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `catharro` -> `catharro` — printed as catharro
+- #19 Front-matter-and-Praefatio 0:33 (phys 20) [APPLIED] source=gemini-3.8-flash conf=high: `fimpliciore` -> `simpliciore` — long s
+- #20 Front-matter-and-Praefatio 0:33 (phys 20) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `scribi` -> `scribi`
+- #21 Front-matter-and-Praefatio 0:33 (phys 22) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `paribus` -> `paribus`
+- #22 Front-matter-and-Praefatio 0:33 (phys 23) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `latos` -> `latos` — italicized as latos.
+- #23 Front-matter-and-Praefatio 0:33 (phys 24) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `menti` -> `menti`
+- #24 Front-matter-and-Praefatio 0:33 (phys 24) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `honori` -> `honori`
+- #25 Genesis 1:11 (phys 25) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seminificantem` -> `seminificantem` — hyphenated seminifi-cantem with long s
+- #26 Genesis 1:12 (phys 25) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seminificantem` -> `seminificantem` — printed with long s
+- #27 Genesis 1:29 (phys 26) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seminificantem` -> `seminificantem` — printed with long s
+- #28 Genesis 1:29 (phys 26) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seminificans` -> `seminificans` — printed with long s
+- #29 Genesis 3:7 (phys 28) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cingula` -> `cingula`
+- #30 Genesis 3:18 (phys 29) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tribulum` -> `tribulum`
+- #31 Genesis 6:4 (phys 32) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `peperunt` -> `peperunt` — printed 'pepererunt' | single-source change (Gemini only; no dictionary/Tesseract support)
+- #32 Genesis 9:9 (phys 35) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `erigo` -> `erigo`
+- #33 Genesis 11:2 (phys 38) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `planam` -> `planam`
+- #34 Genesis 11:3 (phys 38) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `later` -> `later`
+- #35 Genesis 11:4 (phys 38) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dispergi` -> `dispergi` — long s
+- #36 Genesis 15:2 (phys 42) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `improlis` -> `improlis`
+- #37 Genesis 15:9 (phys 42) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `trimum` -> `trimum`
+- #38 Genesis 16:4 (phys 43) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hera` -> `hera` — printed as hera
+- #39 Genesis 16:8 (phys 43) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hera` -> `hera` — printed as hera
+- #40 Genesis 20:21 (phys 46) [APPLIED] source=gemini-3.8-flash conf=high: `consumationem` -> `consummationem` — printed with a macron over the m: consumātionem
+- #41 Genesis 21:28 (phys 51) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s: ſeorſim
+- #42 Genesis 21:29 (phys 51) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — italic, printed ſeorſim
+- #43 Genesis 22:5 (phys 52) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `istuc` -> `istuc` — long s
+- #44 Genesis 24:31 (phys 55) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `verri` -> `verri` — printed as shown (from verro)
+- #45 Genesis 25:34 (phys 59) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lentium` -> `lentium`
+- #46 Genesis 26:10 (phys 59) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abfuit` -> `abfuit`
+- #47 Genesis 26:18 (phys 60) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eosdem` -> `eosdem` — printed eoſdem
+- #48 Genesis 27:33 (phys 62) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `venatus` -> `venatus`
+- #49 Genesis 27:37 (phys 62) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `herum` -> `herum`
+- #50 Genesis 29:15 (phys 65) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `servires` -> `servires`
+- #51 Genesis 29:26 (phys 65) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `primogenitam` -> `primogenitam`
+- #52 Genesis 29:31 (phys 65) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cara` -> `cara`
+- #53 Genesis 29:33 (phys 65) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cara` -> `cara`
+- #54 Genesis 31:27 (phys 69) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dimitterem` -> `dimitterem`
+- #55 Genesis 32:17 (phys 71) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s: seorſim
+- #56 Genesis 34:30 (phys 74) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `perdar` -> `perdar`
+- #57 Genesis 37:33 (phys 79) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `discer` -> `discer` — ocr split discerpendo into discer pendo | implausible change: discerpendo
+- #58 Genesis 41:47 (phys 86) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `manipulationem` -> `manipulationem` — hyphenated across lines
+- #59 Genesis 42:36 (phys 88) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `orbum` -> `orbum`
+- #60 Genesis 43:11 (phys 89) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nuces` -> `nuces`
+- #61 Genesis 43:34 (phys 90) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quintuplùm` -> `quintuplùm` — hyphenated across lines: quintu-plùm.
+- #62 Genesis 44:28 (phys 91) [APPLIED] source=gemini-3.8-flash conf=high: `discerpendod` -> `discerpendo` — ends with o, not od
+- #63 Genesis 45:6 (phys 92) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `aratio` -> `aratio` — comma attached
+- #64 Genesis 47:6 (phys 95) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudinis` -> `promtitudinis`
+- #65 Genesis 47:14 (phys 95) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `emto` -> `emto`
+- #66 Exodus 1:22 (phys 101) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `filiolum` -> `filiolum` — printed with a comma immediately attached: 'filiolum,'
+- #67 Exodus 2:5 (phys 102) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ulvæ` -> `ulvæ` — printed with semicolon
+- #68 Exodus 2:7 (phys 102) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lactet` -> `lactet`
+- #69 Exodus 5:7 (phys 106) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eunto` -> `eunto`
+- #70 Exodus 6:14 (phys 108) [APPLIED] source=gemini-3.8-flash conf=high: `lu` -> `` — top of column 1 starts with 'lu, Chezron & Carmi:', completing 'Pal-lu' from preceding page
+- #71 Exodus 7:28 (phys 110) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mactras` -> `mactras` — printed as shown
+- #72 Exodus 10:10 (phys 110) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fœtuit` -> `fœtuit` — in Cap. IIX verse 10; ligature œ
+- #73 Exodus 12:5 (phys 116) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mascula` -> `mascula` — long s
+- #74 Exodus 12:10 (phys 116) [APPLIED] source=gemini-3.8-flash conf=high: `fin` -> `sin` — long s
+- #75 Exodus 12:34 (phys 117) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mactræ` -> `mactræ` — printed with æ ligature
+- #76 Exodus 12:37 (phys 117) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `minorennes` -> `minorennes` — printed minorennes.
+- #77 Exodus 12:39 (phys 118) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `maflam` -> `maflam` — long s read as fl | single-source change (Gemini only; no dictionary/Tesseract support)
+- #78 Exodus 13:4 (phys 118) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `exitis` -> `exitis`
+- #79 Exodus 13:15 (phys 119) [APPLIED] source=gemini-3.8-flash conf=high: `tera` -> `terra` — printed with double r: terra
+- #80 Exodus 15:27 (phys 122) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `merati` -> `merati` — printed 'metati', with 't' not 'r' | single-source change (Gemini only; no dictionary/Tesseract support)
+- #81 Exodus 16:5 (phys 123) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `attulerint` -> `attulerint`
+- #82 Exodus 16:17 (phys 124) [APPLIED] source=gemini-3.8-flash conf=high: `numerofam` -> `numerosam` — long s
+- #83 Exodus 16:23 (phys 124) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `coquere` -> `coquere`
+- #84 Exodus 17:15 (phys 125) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nissi` -> `nissi` — italicized Hebrew name
+- #85 Exodus 19:13 (phys 128) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `trahetur` -> `trahetur`
+- #86 Exodus 21:3 (phys 129) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `finsin` -> `finsin` — catchword 'sin' misread with 'f' | single-source change (Gemini only; no dictionary/Tesseract support)
+- #87 Exodus 22:12 (phys 132) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `discerpending` -> `discerpending` — ends with -do | single-source change (Gemini only; no dictionary/Tesseract support)
+- #88 Exodus 22:20 (phys 132) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `premes` -> `premes`
+- #89 Exodus 23:7 (phys 133) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `aberis` -> `aberis` — split across line end: ab- / eris
+- #90 Exodus 23:25 (phys 134) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pani` -> `pani`
+- #91 Exodus 23:32 (phys 134) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `panges` -> `panges`
+- #92 Exodus 24:2 (phys 134) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `proximè` -> `proximè` — comma inside parenthesis with proximè
+- #93 Exodus 25:24 (phys 136) [APPLIED] source=gemini-3.8-flash conf=high: `fertum` -> `sertum` — long s
+- #94 Exodus 25:25 (phys 136) [APPLIED] source=gemini-3.8-flash conf=high: `fertum` -> `sertum` — long s hyphenated across lines as ser- / tum
+- #95 Exodus 26:9 (phys 137) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s: seorſim
+- #96 Exodus 26:9 (phys 137) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s: seorſim
+- #97 Exodus 26:26 (phys 138) [APPLIED] source=gemini-3.8-flash conf=high: `afferibus` -> `asseribus` — long s
+- #98 Exodus 26:27 (phys 138) [APPLIED] source=gemini-3.8-flash conf=high: `afferibus` -> `asseribus` — long s
+- #99 Exodus 26:27 (phys 138) [APPLIED] source=gemini-3.8-flash conf=high: `afferibus` -> `asseribus` — long s
+- #100 Exodus 27:3 (phys 139) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `decinerandum` -> `decinerandum` — split across lines as 'decine- / randum'
+- #101 Exodus 29:3 (phys 142) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `corbem` -> `corbem`
+- #102 Exodus 29:5 (phys 142) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amicies` -> `amicies`
+- #103 Exodus 29:20 (phys 143) [APPLIED] source=gemini-3.8-flash conf=high: `træ` -> `` — continuation of 'dex-' from previous page (dex-træ)
+- #104 Exodus 33:5 (phys 149) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ascenderem` -> `ascenderem`
+- #105 Exodus 35:22 (phys 152) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitationem` -> `motitationem` — hyphenated across lines as moti- / tationem
+- #106 Exodus 36:6 (phys 153) [APPLIED] source=gemini-3.8-flash conf=high: `amplùs` -> `ampliùs` — printed 'am-' at line end, 'pliùs' at start of catchword/next line
+- #107 Exodus 36:16 (phys 154) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — long s
+- #108 Exodus 36:16 (phys 154) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — long s
+- #109 Exodus 36:31 (phys 155) [APPLIED] source=gemini-3.8-flash conf=high: `afferibus` -> `asseribus` — printed with long double s (ſſe)
+- #110 Exodus 36:32 (phys 155) [APPLIED] source=gemini-3.8-flash conf=high: `afferibus` -> `asseribus` — printed with long double s (ſſe)
+- #111 Exodus 36:32 (phys 155) [APPLIED] source=gemini-3.8-flash conf=high: `afferibus` -> `asseribus` — printed with long double s (ſſe)
+- #112 Exodus 37:29 (phys 156) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Pharmacopœi` -> `Pharmacopœi`
+- #113 Exodus 40:27 (phys 158) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `veli` -> `veli`
+- #114 Exodus 40:3 (phys 160) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `teges` -> `teges`
+- #115 Leviticus 1:6 (phys 162) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dividi` -> `dividi`
+- #116 Leviticus 1:12 (phys 162) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dividi` -> `dividi`
+- #117 Leviticus 1:15 (phys 162) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abscerpet` -> `abscerpet` — long s
+- #118 Leviticus 2:4 (phys 163) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `azymarum` -> `azymarum` — printed azymarum,
+- #119 Leviticus 5:17 (phys 167) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `reata` -> `reata` — hyphenated across lines: rea ta-/men | single-source change (Gemini only; no dictionary/Tesseract support)
+- #120 Leviticus 6:5 (phys 168) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `accendet` -> `accendet`
+- #121 Leviticus 7:9 (phys 169) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fartagine` -> `fartagine` — hyphenated fartagi-ne
+- #122 Leviticus 7:30 (phys 170) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitationem` -> `motitationem` — hyphenated across lines: motitationem co- / ràm
+- #123 Leviticus 7:34 (phys 171) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitationis` -> `motitationis` — printed as shown
+- #124 Leviticus 9:12 (phys 173) [APPLIED] source=gemini-3.8-flash conf=high: `sanguiguinem` -> `sanguinem` — split across line/page break: san- / gui- (catchword)
+- #125 Leviticus 10:1 (phys 174) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sumserant` -> `sumserant`
+- #126 Leviticus 11:14 (phys 176) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `picam` -> `picam` — comma attached
+- #127 Leviticus 11:17 (phys 176) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mergum` -> `mergum` — comma attached
+- #128 Leviticus 13:10 (phys 179) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vivax` -> `vivax`
+- #129 Leviticus 13:10 (phys 179) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tumore` -> `tumore` — printed with colon
+- #130 Leviticus 13:52 (phys 180) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stamen` -> `stamen` — comma attached
+- #131 Leviticus 13:52 (phys 180) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tramam` -> `tramam` — comma attached
+- #132 Leviticus 13:58 (phys 181) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stamen` -> `stamen` — printed 'ſtamen'
+- #133 Leviticus 14:3 (phys 181) [APPLIED] source=gemini-3.8-flash conf=high: `leprofo` -> `leproso` — long s read as f
+- #134 Leviticus 14:12 (phys 181) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitatione` -> `motitatione`
+- #135 Leviticus 14:15 (phys 182) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `logo` -> `logo` — hyphenated across lines as lo-go
+- #136 Leviticus 14:24 (phys 182) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitatione` -> `motitatione`
+- #137 Leviticus 14:40 (phys 183) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eruant` -> `eruant`
+- #138 Leviticus 14:56 (phys 183) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tumore` -> `tumore`
+- #139 Leviticus 16:3 (phys 185) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `licitè` -> `licitè`
+- #140 Leviticus 19:24 (phys 191) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `laudum` -> `laudum`
+- #141 Leviticus 20:19 (phys 192) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fin` -> `fin` — in italics: (sin ;)
+- #142 Leviticus 21:1 (phys 193) [APPLIED] source=gemini-3.8-flash conf=high: `vestrû` -> `vestrū` — printed with macron/tilde over u (vestrū) | diacritic/accent-only difference
+- #143 Leviticus 22:15 (phys 195) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sustulerint` -> `sustulerint`
+- #144 Leviticus 23:15 (phys 196) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitationis` -> `motitationis`
+- #145 Leviticus 23:17 (phys 196) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitationis` -> `motitationis`
+- #146 Leviticus 23:20 (phys 197) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitationem` -> `motitationem`
+- #147 Leviticus 23:39 (phys 198) [APPLIED] source=gemini-3.8-flash conf=high: `ritis` -> `` — top line starts with 'ritis fructum terræ', continuation of 'collegeritis' from previous page
+- #148 Leviticus 25:16 (phys 200) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vendens` -> `vendens`
+- #149 Leviticus 25:34 (phys 200) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `suburbii` -> `suburbii`
+- #150 Leviticus 26:13 (phys 202) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `erectè` -> `erectè`
+- #151 Leviticus 26:15 (phys 202) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sique` -> `sique`
+- #152 Leviticus 26:26 (phys 203) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fracturus` -> `fracturus`
+- #153 Leviticus 26:40 (phys 203) [APPLIED] source=gemini-3.8-flash conf=high: `quàve` -> `quâve` — circumflex over a | diacritic/accent-only difference
+- #154 Numbers 1:18 (phys 206) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `genealogizati` -> `genealogizati`
+- #155 Numbers 1:31 (phys 207) [APPLIED] source=tesseract-agreement conf=tesseract+dictionary: `quadringinti` -> `quadringenti` — Tesseract draft reads this word; strict bigram check against neighbours
+- #156 Numbers 3:10 (phys 210) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mandabis` -> `mandabis`
+- #157 Numbers 4:13 (phys 213) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `decinerabunt` -> `decinerabunt` — printed as decinerabunt
+- #158 Numbers 5:24 (phys 216) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `maledictas` -> `maledictas`
+- #159 Numbers 7:2 (phys 218) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `recensitis` -> `recensitis` — ends with long s: recenſitis.
+- #160 Numbers 7:86 (phys 221) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deni` -> `deni` — distributive numeral correctly printed
+- #161 Numbers 10:20 (phys 225) [APPLIED] source=gemini-3.8-flash conf=high: `rum` -> `` — top left line continues previous page: [filio-]rum Gadis...
+- #162 Numbers 11:5 (phys 226) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `porri` -> `porri` — comma attached
+- #163 Numbers 11:8 (phys 226) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `molis` -> `molis` — comma attached
+- #164 Numbers 13:26 (phys 229) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `adque` -> `adque` — printed as adque
+- #165 Numbers 15:25 (phys 233) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `adduxerint` -> `adduxerint`
+- #166 Numbers 17:2 (phys 235) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `horsum` -> `horsum` — printed as horsum
+- #167 Numbers 17:27 (phys 237) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `emortui` -> `emortui`
+- #168 Numbers 20:18 (phys 238) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dexteri` -> `dexteri`
+- #169 Numbers 19:19 (phys 239) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `imundum` -> `imundum` — printed with single m as shown
+- #170 Numbers 20:3 (phys 240) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `emortui` -> `emortui`
+- #171 Numbers 23:15 (phys 246) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `istuc` -> `istuc` — printed with long s (istuc)
+- #172 Numbers 24:6 (phys 247) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `santalos` -> `santalos` — printed with long s: ſantalos
+- #173 Numbers 24:16 (phys 247) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `scientis` -> `scientis` — printed with long s: ſcientis
+- #174 Numbers 26:7 (phys 249) [APPLIED] source=gemini-3.8-flash conf=high: `funt` -> `sunt` — printed in italics (funt = sunt with long s)
+- #175 Numbers 26:41 (phys 250) [APPLIED] source=gemini-3.8-flash conf=high: `fexcenti` -> `sexcenti` — long s read as f
+- #176 Numbers 26:64 (phys 251) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `recensitis` -> `recensitis` — printed 'recenſitis'
+- #177 Numbers 29:39 (phys 255) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `minchas` -> `minchas` — printed as minchas
+- #178 Deuteronomy 4:3 (phys 273) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iverat` -> `iverat` — hyphenated across lines: ive- / rat
+- #179 Deuteronomy 6:7 (phys 277) [APPLIED] source=gemini-3.8-flash conf=high: `acuás` -> `acuâs` — printed with circumflex: acuâs | diacritic/accent-only difference
+- #180 Deuteronomy 7:13 (phys 279) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amet` -> `amet`
+- #181 Deuteronomy 14:4 (phys 288) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `com-edenedetis` -> `com-edenedetis` — catchword / hyphenated line break at bottom of page | after ends with a hyphen (catchword/line-break fragment)
+- #182 Deuteronomy 14:5 (phys 289) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dama` -> `dama`
+- #183 Deuteronomy 14:8 (phys 289) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `suem` -> `suem` — printed 'ſuem'
+- #184 Deuteronomy 14:18 (phys 289) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `attagen` -> `attagen`
+- #185 Deuteronomy 19:9 (phys 295) [APPLIED] source=gemini-3.8-flash conf=high: `omnibns` -> `omnibus` — printed with 'u', not 'n'
+- #186 Deuteronomy 21:4 (phys 297) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `rapidum` -> `rapidum` — comma attached
+- #187 Deuteronomy 22:3 (phys 298) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vesti` -> `vesti`
+- #188 Deuteronomy 22:12 (phys 299) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `teges` -> `teges`
+- #189 Deuteronomy 24:2 (phys 301) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eatque` -> `eatque`
+- #190 Deuteronomy 24:20 (phys 302) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vises` -> `vises` — long s: viſes
+- #191 Deuteronomy 25:18 (phys 303) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `decaudaverit` -> `decaudaverit` — printed as shown
+- #192 Deuteronomy 28:5 (phys 305) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mactræ` -> `mactræ`
+- #193 Deuteronomy 28:17 (phys 306) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mactra` -> `mactra` — printed as shown (mactra tuæ.)
+- #194 Deuteronomy 28:34 (phys 307) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fies` -> `fies`
+- #195 Deuteronomy 29:10 (phys 309) [APPLIED] source=gemini-3.8-flash conf=high: `fiffóre` -> `fissore` — printed 'fissore' with double long s, no accent
+- #196 Deuteronomy 30:16 (phys 311) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ames` -> `ames`
+- #197 Deuteronomy 30:19 (phys 311) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eligas` -> `eligas`
+- #198 Deuteronomy 30:20 (phys 311) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ames` -> `ames`
+- #199 Deuteronomy 31:20 (phys 313) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Meque` -> `Meque`
+- #200 Deuteronomy 32:13 (phys 314) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cibat` -> `cibat`
+- #201 Deuteronomy 32:14 (phys 314) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `bibis` -> `bibis` — comma attached
+- #202 Deuteronomy 32:14 (phys 314) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `merum` -> `merum` — period attached
+- #203 Deuteronomy 32:16 (phys 314) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iratum` -> `iratum`
+- #204 Deuteronomy 32:24 (phys 314) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `excidio` -> `excidio`
+- #205 Deuteronomy 32:27 (phys 315) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `timerem` -> `timerem`
+- #206 Deuteronomy 33:17 (phys 316) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `honos` -> `honos`
+- #207 Deuteronomy 34:4 (phys 317) [APPLIED] source=gemini-3.8-flash conf=high: `fecite` -> `feci te` — split across line end: feci on next line after hyphen: Videre fe- / ci te
+- #208 Joshua 6:8 (phys 324) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt`
+- #209 Joshua 6:13 (phys 325) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt`
+- #210 Joshua 6:16 (phys 325) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt`
+- #211 Joshua 6:20 (phys 325) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxeruntque` -> `clanxeruntque`
+- #212 Joshua 7:19 (phys 327) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edas` -> `edas` — printed as edas
+- #213 Joshua 10:8 (phys 328) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `capiatis` -> `capiatis`
+- #214 Joshua 9:26 (phys 331) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `occiderint` -> `occiderint`
+- #215 Joshua 10:13 (phys 332) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ulta` -> `ulta`
+- #216 Joshua 16:5 (phys 341) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `distinctim` -> `distinctim` — italicized in original
+- #217 Joshua 17:1 (phys 342) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `distinctim` -> `distinctim` — italic, long s rendered as s
+- #218 Judges 3:2 (phys 358) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cognoverint` -> `cognoverint`
+- #219 Judges 3:15 (phys 358) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `claufum` -> `claufum` — catchword split across pages | corrected form 'clau' is not accepted by the dictionaries
+- #220 Judges 3:21 (phys 359) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sinistræ` -> `sinistræ`
+- #221 Judges 3:23 (phys 359) [APPLIED] source=gemini-3.8-flash conf=high: `atem` -> `autem`
+- #222 Judges 3:27 (phys 359) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit`
+- #223 Judges 5:16 (phys 361) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sederes` -> `sederes` — long s
+- #224 Judges 6:5 (phys 362) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `veneneruntque` -> `veneneruntque` — ends at line-break vene- (catchword ne-) | implausible change: vene
+- #225 Judges 6:26 (phys 364) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fortalitii` -> `fortalitii`
+- #226 Judges 6:34 (phys 364) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit`
+- #227 Judges 7:5 (phys 365) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed 'seorsim' with long s
+- #228 Judges 7:13 (phys 365) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tostus` -> `tostus` — printed 'tostus' with long s
+- #229 Judges 7:18 (phys 366) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxero` -> `clanxero`
+- #230 Judges 7:19 (phys 366) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxeruntque` -> `clanxeruntque`
+- #231 Judges 10:15 (phys 367) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fessis` -> `fessis` — long s printed: ſeſſis
+- #232 Judges 10:26 (phys 368) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `myrothecidia` -> `myrothecidia` — hyphenated across lines: myro- thecidia
+- #233 Judges 9:9 (phys 369) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vager` -> `vager`
+- #234 Judges 9:12 (phys 369) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `viti` -> `viti` — printed with semicolon attached, or just 'viti'
+- #235 Judges 9:29 (phys 370) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `auge` -> `auge`
+- #236 Judges 9:53 (phys 371) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cranium` -> `cranium`
+- #237 Judges 10:12 (phys 372) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `amp` -> `amp` — spurious token from HTML entity encoding (&amp;) in OCR | deletion not accepted (not a clean repeated fragment)
+- #238 Judges 16:23 (phys 381) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `magnũ` -> `magnũ` — printed with tilde for m
+- #239 Judges 17:3 (phys 382) [APPLIED] source=gemini-3.8-flash conf=high: `ficlos` -> `siclos` — long s
+- #240 Judges 17:4 (phys 382) [APPLIED] source=gemini-3.8-flash conf=high: `ficlos` -> `siclos` — long s
+- #241 Judges 17:9 (phys 382) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lechem` -> `lechem`
+- #242 Judges 17:10 (phys 382) [APPLIED] source=gemini-3.8-flash conf=high: `ficlos` -> `siclos` — long s
+- #243 Judges 20:6 (phys 382) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `itis` -> `itis` — Judges 18:6 (col 2)
+- #244 Judges 19:22 (phys 385) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `herum` -> `herum` — classical variant of erum
+- #245 Judges 20:48 (phys 388) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `inventas` -> `inventas`
+- #246 Ruth 1:8 (phys 390) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nuribus` -> `nuribus`
+- #247 Ruth 1:12 (phys 390) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fierem` -> `fierem`
+- #248 Ruth 2:14 (phys 392) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `bolum` -> `bolum`
+- #249 Ruth 4:13 (phys 394) [APPLIED] source=gemini-3.8-flash conf=high: `intraffet` -> `intrasset` — long s
+- #250 1-Samuel 1:14 (phys 395) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ores` -> `ores`
+- #251 1-Samuel 4:19 (phys 401) [APPLIED] source=gemini-3.8-flash conf=high: `divit` -> `` — top of column 1 begins with 'divit', end of 'audivit' split from previous page; OCR duplicated 'divit'
+- #252 1-Samuel 6:8 (phys 402) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `capsa` -> `capsa` — printed with long s (capſa)
+- #253 1-Samuel 7:7 (phys 404) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `audiviffent` -> `audiviffent` — long s | corrected form 'audivissent' is not accepted by the dictionaries
+- #254 1-Samuel 10:15 (phys 405) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sementes` -> `sementes` — printed 'ſementes'
+- #255 1-Samuel 10:4 (phys 407) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `accipito` -> `accipito`
+- #256 1-Samuel 10:10 (phys 408) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `obvia` -> `obvia`
+- #257 1-Samuel 10:11 (phys 408) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum`
+- #258 1-Samuel 10:14 (phys 408) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ullibi` -> `ullibi`
+- #259 1-Samuel 11:1 (phys 409) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pange` -> `pange`
+- #260 1-Samuel 12:10 (phys 410) [APPLIED] source=gemini-3.8-flash conf=high: `deseruinus` -> `deseruimus` — letter 'm' misread as 'n'
+- #261 1-Samuel 13:3 (phys 411) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit`
+- #262 1-Samuel 14:9 (phys 413) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigerimus` -> `pertigerimus`
+- #263 1-Samuel 14:19 (phys 413) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `augeretur` -> `augeretur`
+- #264 1-Samuel 15:5 (phys 416) [APPLIED] source=gemini-3.8-flash conf=high: `localset` -> `locasset` — printed with long s: locaf-set
+- #265 1-Samuel 15:20 (phys 416) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ivique` -> `ivique`
+- #266 1-Samuel 15:27 (phys 417) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mirè` -> `mirè` — printed in italics in parentheses as (mirè)
+- #267 1-Samuel 17:20 (phys 420) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `custode` -> `custode` — hyphenated: cuſto- / de
+- #268 1-Samuel 17:20 (phys 420) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt`
+- #269 1-Samuel 20:21 (phys 426) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `horsum` -> `horsum` — long s
+- #270 1-Samuel 20:22 (phys 426) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `illorsum` -> `illorsum` — long s
+- #271 1-Samuel 20:37 (phys 427) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `teli` -> `teli` — comma attached
+- #272 1-Samuel 21:6 (phys 427) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `exirem` -> `exirem` — colon attached
+- #273 1-Samuel 25:18 (phys 434) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seas` -> `seas` — printed 'seas' (Hebrew measure seah, pl. seas)
+- #274 1-Samuel 25:41 (phys 435) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `assurrerxit` -> `assurrerxit` — printed with long ss (transcribed as s): assurrexit, not with rr | corrected form 'affurrexit' is not accepted by the dictionaries
+- #275 1-Samuel 25:42 (phys 435) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vecta` -> `vecta`
+- #276 1-Samuel 26:8 (phys 436) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iterem` -> `iterem`
+- #277 1-Samuel 27:1 (phys 437) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `evadam` -> `evadam`
+- #278 1-Samuel 30:3 (phys 438) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sepeliverant` -> `sepeliverant` — long s printed as sepeliverant
+- #279 2-Samuel 2:27 (phys 445) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dixisses` -> `dixisses` — printed with long s: dixiſſes
+- #280 2-Samuel 2:28 (phys 446) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Clanxit` -> `Clanxit`
+- #281 2-Samuel 2:30 (phys 446) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `àpost` -> `àpost` — printed with hyphen across line break: à- / post
+- #282 2-Samuel 3:12 (phys 446) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pange` -> `pange` — hyphenated across lines: pan- / ge
+- #283 2-Samuel 5:9 (phys 450) [APPLIED] source=gemini-3.8-flash conf=high: `vidis` -> `` — duplicate OCR token, page begins with 'vidis:' completing 'Da-' from previous page
+- #284 2-Samuel 10:9 (phys 456) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum` — hyphenated across lines as antror- / sum
+- #285 2-Samuel 12:14 (phys 459) [APPLIED] source=gemini-3.8-flash conf=high: `scandalisando` -> `scandalizando` — printed with z
+- #286 2-Samuel 12:23 (phys 459) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iens` -> `iens`
+- #287 2-Samuel 14:18 (phys 463) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cela` -> `cela`
+- #288 2-Samuel 14:30 (phys 463) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `abiite` -> `abiite` — catchword 'ite,' after 'ab-' | single-source change (Gemini only; no dictionary/Tesseract support)
+- #289 2-Samuel 15:13 (phys 465) [APPLIED] source=gemini-3.8-flash conf=high: `videm` -> `` — top line fragment of Davidem, from preceding page
+- #290 2-Samuel 15:17 (phys 465) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ha-merchak` -> `ha-merchak`
+- #291 2-Samuel 15:22 (phys 465) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `præteri` -> `præteri` — ends with period
+- #292 2-Samuel 16:8 (phys 466) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `peris` -> `peris` — colon is inside the parenthesis: (peris:)
+- #293 2-Samuel 17:20 (phys 468) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `dixeruntxeruntque` -> `dixeruntxeruntque` — split across line end: di- / xerunt- | implausible change: dixerunt
+- #294 2-Samuel 17:28 (phys 469) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lentes` -> `lentes`
+- #295 2-Samuel 20:16 (phys 470) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — verse is 2 Samuel 18:16 on this page
+- #296 2-Samuel 20:30 (phys 471) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `istic` -> `istic` — long s
+- #297 2-Samuel 20:1 (phys 474) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit`
+- #298 2-Samuel 20:4 (phys 474) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `siste` -> `siste`
+- #299 2-Samuel 20:19 (phys 475) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `veritatum` -> `veritatum`
+- #300 2-Samuel 20:20 (phys 475) [APPLIED] source=gemini-3.8-flash conf=high: `deglutiyero` -> `deglutivero` — v not y
+- #301 2-Samuel 20:21 (phys 475) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `filis` -> `filis` — printed filius, not filis | word was already a real Latin word; change not supported by the dictionary neighbour
+- #302 2-Samuel 20:22 (phys 475) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit`
+- #303 2-Samuel 22:11 (phys 477) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `volavitque` -> `volavitque`
+- #304 2-Samuel 22:24 (phys 478) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cavi` -> `cavi`
+- #305 2-Samuel 22:43 (phys 478) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vicorum` -> `vicorum` — hyphenated vico-rum across lines
+- #306 2-Samuel 23:11 (phys 479) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lentibus` -> `lentibus`
+- #307 2-Samuel 23:26 (phys 480) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `kesch` -> `kesch` — printed 'kesch,' on new line after 'Ik-'
+- #308 1-Kings 1:39 (phys 484) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt` — hyphenated across lines as clanxe- runt
+- #309 1-Kings 2:3 (phys 485) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `custodito` -> `custodito`
+- #310 1-Kings 2:15 (phys 486) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `regnarem` -> `regnarem` — printed with colon attached: regnarem:
+- #311 1-Kings 5:3 (phys 490) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `damam` -> `damam` — hyphenated across lines as da- / mam
+- #312 1-Kings 5:22 (phys 492) [APPLIED] source=gemini-3.8-flash conf=high: `pter` -> `` — top of column 1 begins with continuation 'pter' from 'prop-' on previous page
+- #313 1-Kings 6:1 (phys 492) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `octuagesimo` -> `octuagesimo` — printed 'octuagesi- / mo'
+- #314 1-Kings 6:17 (phys 493) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `anterius` -> `anterius` — hyphenated across lines: ante- / rius.
+- #315 1-Kings 7:21 (phys 495) [APPLIED] source=gemini-3.8-flash conf=high: `inqua` -> `inquã` — has tilde over a, followed by comma | diacritic/accent-only difference
+- #316 1-Kings 7:26 (phys 495) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `labri` -> `labri`
+- #317 1-Kings 7:32 (phys 496) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `base` -> `base`
+- #318 1-Kings 7:34 (phys 496) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `base` -> `base`
+- #319 1-Kings 10:33 (phys 498) [APPLIED] source=gemini-3.8-flash conf=high: `populuslus` -> `populus` — catchword 'lus' repeated at page end
+- #320 1-Kings 10:48 (phys 500) [APPLIED] source=gemini-3.8-flash conf=high: `gisti` -> `` — top of left column starts: 'gifti, & domum hanc' (continuation of elegisti from prev page)
+- #321 1-Kings 9:16 (phys 502) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `muneri` -> `muneri`
+- #322 1-Kings 10:26 (phys 504) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `diduxit` -> `diduxit`
+- #323 1-Kings 11:18 (phys 505) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `addixit` -> `addixit`
+- #324 1-Kings 11:37 (phys 506) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `regnes` -> `regnes`
+- #325 1-Kings 13:8 (phys 509) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `biberem` -> `biberem`
+- #326 1-Kings 13:15 (phys 509) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `comedito` -> `comedito`
+- #327 1-Kings 13:25 (phys 510) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `elocuti` -> `elocuti`
+- #328 1-Kings 13:33 (phys 510) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `imis` -> `imis`
+- #329 1-Kings 13:33 (phys 510) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ambivit` -> `ambivit`
+- #330 1-Kings 17:4 (phys 516) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `corvis` -> `corvis`
+- #331 1-Kings 17:6 (phys 516) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deque` -> `deque`
+- #332 1-Kings 20:12 (phys 518) [APPLIED] source=gemini-3.8-flash conf=high: `àtecum` -> `à tecum` — hyphenated across lines: à- / tecum
+- #333 1-Kings 20:32 (phys 519) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `searum` -> `searum` — long s: ſearum
+- #334 1-Kings 19:11 (phys 521) [APPLIED] source=gemini-3.8-flash conf=high: `pens` -> `` — first word on top left column, continuation of dirumpens from previous page
+- #335 1-Kings 20:12 (phys 522) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `potans` -> `potans`
+- #336 1-Kings 21:6 (phys 524) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mavis` -> `mavis`
+- #337 1-Kings 21:10 (phys 524) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dicundo` -> `dicundo` — printed with semicolon
+- #338 1-Kings 21:19 (phys 525) [APPLIED] source=gemini-3.8-flash conf=high: `possesdisti` -> `possedisti`
+- #339 1-Kings 22:13 (phys 526) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iverat` -> `iverat`
+- #340 1-Kings 22:29 (phys 527) [APPLIED] source=gemini-3.8-flash conf=high: `adscendit` -> `ascendit` — printed 'aſcendit'
+- #341 2-Kings 1:2 (phys 529) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hyperoo` -> `hyperoo`
+- #342 2-Kings 1:17 (phys 530) [APPLIED] source=gemini-3.8-flash conf=high: `lias` -> `` — top of col 1 completes Elias from prev page: 'lias : regnavitque'
+- #343 2-Kings 2:14 (phys 530) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=low: `adsit` -> `adsit` — verse 14 ends with 'deci-' catchword at bottom of col 2; continuation on next page
+- #344 2-Kings 3:23 (phys 532) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eversi` -> `eversi` — long s
+- #345 2-Kings 3:27 (phys 533) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `indignationi` -> `indignationi` — split across lines indigna- tioni
+- #346 2-Kings 4:10 (phys 533) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hyperoum` -> `hyperoum`
+- #347 2-Kings 4:11 (phys 533) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hyperoum` -> `hyperoum`
+- #348 2-Kings 5:6 (phys 535) [APPLIED] source=gemini-3.8-flash conf=high: `venerintnerint` -> `venerint` — catchword 'nerint' repeated by OCR
+- #349 2-Kings 5:17 (phys 536) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mulorum` -> `mulorum`
+- #350 2-Kings 5:22 (phys 537) [APPLIED] source=gemini-3.8-flash conf=high: `tarum` -> `` — top of col. 1, end of Prophetarum from previous page
+- #351 2-Kings 6:8 (phys 537) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `castrametatio` -> `castrametatio` — split across lines as caftrame-tatio
+- #352 2-Kings 6:9 (phys 537) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `prætereas` -> `prætereas`
+- #353 2-Kings 6:27 (phys 538) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `servem` -> `servem` — printed with long s: ſervem
+- #354 2-Kings 7:1 (phys 539) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `venibunt` -> `venibunt`
+- #355 2-Kings 7:2 (phys 539) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `sifit` -> `sifit` — printed 'ſi ſit' (si sit) as two separate words: (ſi ſit) | corrected form 'sisit' is not accepted by the dictionaries
+- #356 2-Kings 10:5 (phys 540) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `revivificasset` -> `revivificasset` — printed with double f (revivificaffet) instead of double long s | corrected form 'revivificaffet' is not accepted by the dictionaries
+- #357 2-Kings 9:2 (phys 542) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `filiū` -> `filiū` — printed with macron (abbreviation for filium)
+- #358 2-Kings 9:13 (phys 543) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxeruntque` -> `clanxeruntque` — hyphenated across lines clanxerunt- / que
+- #359 2-Kings 9:28 (phys 544) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vexerunt` -> `vexerunt`
+- #360 2-Kings 10:16 (phys 545) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `videto` -> `videto`
+- #361 2-Kings 11:11 (phys 547) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dextero` -> `dextero`
+- #362 2-Kings 12:5 (phys 548) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `adferetur` -> `adferetur`
+- #363 2-Kings 12:6 (phys 548) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `noto` -> `noto`
+- #364 2-Kings 13:23 (phys 550) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `miseratus` -> `miseratus`
+- #365 2-Kings 16:8 (phys 555) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `muneri` -> `muneri`
+- #366 2-Kings 17:6 (phys 556) [APPLIED] source=gemini-3.8-flash conf=high: `transsportavit` -> `transportavit` — printed with single s
+- #367 2-Kings 17:29 (phys 557) [APPLIED] source=gemini-3.8-flash conf=high: `excelForum` -> `excelsorum` — long s
+- #368 2-Kings 17:31 (phys 557) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Avitæ` -> `Avitæ`
+- #369 2-Kings 23:5 (phys 567) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `astris` -> `astris`
+- #370 2-Kings 23:12 (phys 567) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hyperoi` -> `hyperoi`
+- #371 2-Kings 23:16 (phys 567) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `imundum` -> `imundum` — macron over u (imūdum) | implausible change: imūdum
+- #372 2-Kings 23:24 (phys 568) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `invenerat` -> `invenerat` — hyphenated across lines as in-venerat
+- #373 1-Chronicles 1:9 (phys 572) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tha` -> `tha` — printed with a space: 'Sab tha,'; comma attached
+- #374 1-Chronicles 2:25 (phys 575) [APPLIED] source=gemini-3.8-flash conf=high: `elis` -> `` — spurious repeat from preceding page (Jerachme-elis); top line begins 'elis, primogeniti'
+- #375 1-Chronicles 9:1 (phys 585) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `genealogizati` -> `genealogizati` — hyphenated across lines: genealo-gizati
+- #376 1-Chronicles 9:27 (phys 586) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clave` -> `clave` — printed as shown
+- #377 1-Chronicles 11:19 (phys 589) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `biberem` -> `biberem`
+- #378 1-Chronicles 12:14 (phys 591) [APPLIED] source=gemini-3.8-flash conf=high: `citus` -> `` — top line starts 'citus ;' carrying over from preceding page; repeated word in OCR context
+- #379 1-Chronicles 12:26 (phys 591) [APPLIED] source=gemini-3.8-flash conf=high: `fexcenti` -> `sexcenti` — long s
+- #380 1-Chronicles 14:2 (phys 593) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `stabiliffet` -> `stabiliffet` — printed stabiliviſſet with long s | single-source change (Gemini only; no dictionary/Tesseract support)
+- #381 1-Chronicles 14:10 (phys 593) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `visque` -> `visque` — printed viſque with long s
+- #382 1-Chronicles 19:10 (phys 600) [APPLIED] source=gemini-3.8-flash conf=high: `antrorsùm` -> `antrorsum` — no accent on u | diacritic/accent-only difference
+- #383 1-Chronicles 20:2 (phys 601) [APPLIED] source=gemini-3.8-flash conf=high: `vidis` -> `` — top left line begins 'vidis: sed'
+- #384 1-Chronicles 20:3 (phys 601) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `serram` -> `serram` — printed with long s and comma: serram,
+- #385 1-Chronicles 23:29 (phys 605) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `metrum` -> `metrum`
+- #386 1-Chronicles 27:16 (phys 610) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `totas` -> `totas` — printed as totas
+- #387 1-Chronicles 29:2 (phys 612) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `argenteo` -> `argenteo`
+- #388 1-Chronicles 29:5 (phys 612) [APPLIED] source=gemini-3.8-flash conf=high: `permanum` -> `per manum` — printed as two separate words
+- #389 2-Chronicles 3:17 (phys 617) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sinistræ` -> `sinistræ` — hyphenated across lines as sini-stræ,
+- #390 2-Chronicles 4:3 (phys 618) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Formas` -> `Formas` — printed Formas
+- #391 2-Chronicles 4:22 (phys 618) [APPLIED] source=gemini-3.8-flash conf=high: `interioteriores` -> `interiores` — catchword 'terio-' repeated across page break as 'interiores'
+- #392 2-Chronicles 5:12 (phys 619) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `bffo` -> `bffo` — long s's misread as f | single-source change (Gemini only; no dictionary/Tesseract support)
+- #393 2-Chronicles 9:8 (phys 625) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amet` -> `amet`
+- #394 2-Chronicles 10:10 (phys 627) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `densus` -> `densus` — long s
+- #395 2-Chronicles 10:15 (phys 627) [APPLIED] source=gemini-3.8-flash conf=high: `caussa` -> `causa` — single s with long s: cauſa
+- #396 2-Chronicles 13:10 (phys 630) [APPLIED] source=gemini-3.8-flash conf=high: `deseruinus` -> `deseruimus` — 'm' misread as 'n'
+- #397 2-Chronicles 13:14 (phys 631) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum`
+- #398 2-Chronicles 13:18 (phys 631) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nixi` -> `nixi`
+- #399 2-Chronicles 20:5 (phys 635) [APPLIED] source=gemini-3.8-flash conf=high: `adscende` -> `ascende` — printed without d
+- #400 2-Chronicles 21:17 (phys 641) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `inventam` -> `inventam`
+- #401 2-Chronicles 23:3 (phys 643) [APPLIED] source=gemini-3.8-flash conf=high: `gis` -> `` — catchword from previous page completing Re-gis
+- #402 2-Chronicles 30:9 (phys 650) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigerit` -> `pertigerit` — verse is 2 Chronicles 28:9 on page
+- #403 2-Chronicles 30:15 (phys 654) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abluerunt` -> `abluerunt`
+- #404 2-Chronicles 31:19 (phys 656) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `suburbii` -> `suburbii`
+- #405 2-Chronicles 34:10 (phys 660) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `faciencientibus` -> `faciencientibus` — ends at 'fa-' with catchword 'cien-' | implausible change: fa
+- #406 2-Chronicles 36:15 (phys 665) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #407 Ezra 3:7 (phys 669) [APPLIED] source=gemini-3.8-flash conf=high: `bano` -> `` — continuation of Li-bano from previous page
+- #408 Ezra 4:3 (phys 669) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #409 Ezra 6:2 (phys 672) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `capsa` -> `capsa` — long s
+- #410 Ezra 6:6 (phys 672) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `præfecte` -> `præfecte`
+- #411 Ezra 6:10 (phys 672) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quietifica` -> `quietifica`
+- #412 Ezra 7:17 (phys 674) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Minchas` -> `Minchas` — Hebrew-derived technical term
+- #413 Ezra 10:25 (phys 676) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sustulerant` -> `sustulerant`
+- #414 Nehemiah 2:5 (phys 681) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sique` -> `sique` — printed as 'ſique'
+- #415 Nehemiah 3:31 (phys 683) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pharmacopœorum` -> `pharmacopœorum` — hyphenated across lines: pharmacopœo- / rum
+- #416 Nehemiah 3:32 (phys 683) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pharmacopœi` -> `pharmacopœi`
+- #417 Nehemiah 4:15 (phys 685) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ortæ` -> `ortæ`
+- #418 Nehemiah 6:10 (phys 686) [APPLIED] source=gemini-3.8-flash conf=high: `conveniaveniamus` -> `conveniamus` — split across line break: con- / venia- (catchword)
+- #419 Nehemiah 6:13 (phys 687) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `timerem` -> `timerem`
+- #420 Nehemiah 10:35 (phys 694) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `jecimus` -> `jecimus`
+- #421 Nehemiah 11:1 (phys 695) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `denis` -> `denis` — split across lines as de- / nis
+- #422 Nehemiah 12:28 (phys 697) [APPLIED] source=gemini-3.8-flash conf=high: `càm` -> `tàm` — printed with t, not c
+- #423 Nehemiah 12:37 (phys 697) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum` — printed antrorfum (antrorsum)
+- #424 Nehemiah 13:15 (phys 699) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `uvis` -> `uvis` — hyphenated across lines as u-vis
+- #425 Esther 1:18 (phys 701) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `temtus` -> `temtus` — con- at end of previous line | single-source change (Gemini only; no dictionary/Tesseract support)
+- #426 Esther 10:10 (phys 709) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `genitis` -> `genitis`
+- #427 Esther 10:15 (phys 709) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `àcoràm` -> `àcoràm` — hyphenated across lines
+- #428 Esther 10:15 (phys 709) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lætabatur` -> `lætabatur`
+- #429 Esther 9:19 (phys 710) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `suburbani` -> `suburbani`
+- #430 Esther 9:25 (phys 710) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edixit` -> `edixit`
+- #431 Job 2:10 (phys 713) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stultarum` -> `stultarum` — printed 'ſtultarum'
+- #432 Job 3:20 (phys 714) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amaris` -> `amaris`
+- #433 Job 4:18 (phys 715) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fidet` -> `fidet`
+- #434 Job 6:5 (phys 716) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `rudit` -> `rudit`
+- #435 Job 6:5 (phys 716) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mugit` -> `mugit`
+- #436 Job 6:16 (phys 717) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `atri` -> `atri`
+- #437 Job 7:11 (phys 718) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eloquar` -> `eloquar`
+- #438 Job 7:21 (phys 718) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `jacebo` -> `jacebo` — comma attached
+- #439 Job 10:16 (phys 721) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mirè` -> `mirè`
+- #440 Job 10:21 (phys 721) [APPLIED] source=gemini-3.8-flash conf=high: `redeam` -> `red eam` — hyphenated across lines
+- #441 Job 11:8 (phys 721) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fini` -> `fini`
+- #442 Job 14:16 (phys 724) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `numeras` -> `numeras`
+- #443 Job 14:20 (phys 724) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `premes` -> `premes`
+- #444 Job 15:10 (phys 725) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `canus` -> `canus` — comma attached
+- #445 Job 15:33 (phys 725) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `omphacem` -> `omphacem`
+- #446 Job 16:18 (phys 726) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `clamori` -> `clamori` — hyphenated at line break: clamo- / ri | word was already a real Latin word; change not supported by the dictionary neighbour
+- #447 Job 17:14 (phys 727) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vermi` -> `vermi` — printed as shown
+- #448 Job 19:18 (phys 728) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `surgo` -> `surgo` — printed 'ſurgo'
+- #449 Job 22:6 (phys 731) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `exuis` -> `exuis` — ends with period
+- #450 Job 22:7 (phys 731) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `potas` -> `potas` — has colon
+- #451 Job 23:8 (phys 732) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum` — long s
+- #452 Job 25:5 (phys 734) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `figit` -> `figit`
+- #453 Job 27:6 (phys 735) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `omittam` -> `omittam`
+- #454 Job 30:6 (phys 736) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pulveres` -> `pulveres`
+- #455 Job 30:4 (phys 737) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `malvam` -> `malvam`
+- #456 Job 30:23 (phys 738) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `statuti` -> `statuti` — printed exactly as statuti
+- #457 Job 31:7 (phys 739) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `labes` -> `labes`
+- #458 Job 31:21 (phys 739) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `movi` -> `movi`
+- #459 Job 32:21 (phys 740) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `addicam` -> `addicam` — in italics in text
+- #460 Job 35:12 (phys 743) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fastum` -> `fastum` — printed with long s: faſtum
+- #461 Job 36:14 (phys 744) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `juventa` -> `juventa` — hyphenated across lines: ju- / venta
+- #462 Job 36:27 (phys 745) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nubi` -> `nubi`
+- #463 Job 36:32 (phys 745) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `volis` -> `volis`
+- #464 Job 37:24 (phys 746) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ullos` -> `ullos`
+- #465 Job 40:9 (phys 746) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fasciam` -> `fasciam`
+- #466 Job 40:31 (phys 747) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `solves` -> `solves` — printed 'ſolves' with long s
+- #467 Job 39:13 (phys 747) [APPLIED] source=gemini-3.8-flash conf=high: `fulco` -> `sulco` — printed 'fulco' with long s read as f, but actually long s: 'ſulco'
+- #468 Job 39:23 (phys 748) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `naris` -> `naris`
+- #469 Job 40:6 (phys 748) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `excandescentias` -> `excandescentias`
+- #470 Job 40:16 (phys 749) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fimi` -> `fimi` — printed as fimi (true f)
+- #471 Job 42:11 (phys 750) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `derunt` -> `derunt` — catchword 'derunt' at page bottom, line has '& de-' | implausible change: de
+- #472 Psalms 16:4 (phys 758) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `libabo` -> `libabo`
+- #473 Psalms 17:4 (phys 759) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `caveo` -> `caveo`
+- #474 Psalms 22:9 (phys 763) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `volvat` -> `volvat` — italicized
+- #475 Psalms 22:32 (phys 764) [APPLIED] source=gemini-3.8-flash conf=high: `tiam` -> `` — top of left column starts with tiam (carried over from previous page)
+- #476 Psalms 22:32 (phys 764) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `istac` -> `istac` — printed (istac)
+- #477 Psalms 29:6 (phys 767) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `saltare` -> `saltare` — printed with long s: ſaltare
+- #478 Psalms 35:14 (phys 771) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `incurvavi` -> `incurvavi`
+- #479 Psalms 36:9 (phys 772) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `potas` -> `potas`
+- #480 Psalms 37:35 (phys 773) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `laurum` -> `laurum`
+- #481 Psalms 40:6 (phys 775) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eloquar` -> `eloquar`
+- #482 Psalms 41:7 (phys 776) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eloquitur` -> `eloquitur`
+- #483 Psalms 42:10 (phys 777) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `oppreffione` -> `oppreffione` — long s | corrected form 'oppressione' is not accepted by the dictionaries
+- #484 Psalms 49:4 (phys 781) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sapientias` -> `sapientias` — hyphenated across lines: sa-pientias
+- #485 Psalms 50:5 (phys 782) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `inquiet` -> `inquiet`
+- #486 Psalms 50:18 (phys 782) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `curris` -> `curris`
+- #487 Psalms 50:19 (phys 782) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nectis` -> `nectis`
+- #488 Psalms 56:9 (phys 785) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `numeras` -> `numeras`
+- #489 Psalms 65:10 (phys 790) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ditas` -> `ditas`
+- #490 Psalms 65:10 (phys 790) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `demitte` -> `demitte` — split across lines de- / mitte
+- #491 Psalms 70:12 (phys 792) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nuntias` -> `nuntias`
+- #492 Psalms 69:8 (phys 793) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fero` -> `fero`
+- #493 Psalms 73:2 (phys 796) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abfuit` -> `abfuit` — printed with true f
+- #494 Psalms 74:11 (phys 797) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `prome` -> `prome`
+- #495 Psalms 74:15 (phys 797) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fidisti` -> `fidisti`
+- #496 Psalms 80:26 (phys 800) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Eurum` -> `Eurum`
+- #497 Psalms 100:2 (phys 803) [APPLIED] source=gemini-3.8-flash conf=high: `phum` -> `` — top of column 1, continuing Jose- from previous page; includes colon
+- #498 Psalms 103:16 (phys 804) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `terre` -> `terre` — printed as terre, from terrere
+- #499 Psalms 106:8 (phys 806) [APPLIED] source=gemini-3.8-flash conf=high: `funt` -> `sunt` — long s read as f
+- #500 Psalms 110:4 (phys 807) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigerunt` -> `pertigerunt` — Psalm 88:4
+- #501 Psalms 109:39 (phys 809) [APPLIED] source=gemini-3.8-flash conf=high: `repudlasti` -> `repudiasti` — hyphenated across lines: re-pudiaſti
+- #502 Psalms 91:4 (phys 810) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parma` -> `parma`
+- #503 Psalms 91:14 (phys 810) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `inquiet` -> `inquiet` — italicized in text
+- #504 Psalms 92:4 (phys 810) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `decachordio` -> `decachordio`
+- #505 Psalms 106:15 (phys 820) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `maciem` -> `maciem`
+- #506 Psalms 106:43 (phys 821) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `atriti` -> `atriti`
+- #507 Psalms 107:18 (phys 821) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigerintque` -> `pertigerintque`
+- #508 Psalms 110:12 (phys 823) [APPLIED] source=gemini-3.8-flash conf=high: `deseruisli` -> `deseruisti` — printed with t, not l
+- #509 Psalms 110:12 (phys 823) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `exis` -> `exis` — includes comma
+- #510 Psalms 109:4 (phys 823) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `precer` -> `precer`
+- #511 Psalms 110:3 (phys 824) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudinum` -> `promtitudinum` — printed with mt
+- #512 Psalms 114:2 (phys 825) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dominia` -> `dominia`
+- #513 Psalms 114:5 (phys 825) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fugis` -> `fugis`
+- #514 Psalms 116:7 (phys 826) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quietes` -> `quietes`
+- #515 Psalms 119:21 (phys 829) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `maledictos` -> `maledictos`
+- #516 Psalms 119:59 (phys 829) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `redueo` -> `redueo` — split across page boundary with hyphen; catchword 'co' | corrected form 'redu' is not accepted by the dictionaries
+- #517 Psalms 119:62 (phys 830) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `surgo` -> `surgo` — printed with long s: ſurgo
+- #518 Psalms 119:95 (phys 831) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `attendo` -> `attendo` — printed with an accent or dot: attêndo or attendo.
+- #519 Psalms 124:2 (phys 834) [APPLIED] source=gemini-3.8-flash conf=high: `insurrerxit` -> `insurrexit` — single r printed
+- #520 Psalms 140:9 (phys 841) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `secundes` -> `secundes` — printed with an f (has crossbar): 'fecundes,' | change adds an f (long-s/f confusion risk)
+- #521 Psalms 141:4 (phys 841) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edam` -> `edam`
+- #522 Psalms 144:9 (phys 843) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `decachordio` -> `decachordio`
+- #523 Psalms 149:6 (phys 846) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `orium` -> `orium` — printed 'orium' has 'oriorum' with 'ior' omitted in OCR? Wait: 'gladius oriorum in manu eorum' - let's check closely: 'gladius orium in ma- nu eorum:' - actually it says 'orium'! | single-source change (Gemini only; no dictionary/Tesseract support)
+- #524 Psalms 150:4 (phys 846) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fidibus` -> `fidibus`
+- #525 Proverbs 1:13 (phys 847) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `spolio` -> `spolio` — ends with period; OCR omitted period
+- #526 Proverbs 1:17 (phys 847) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `alitis` -> `alitis` — ends with period
+- #527 Proverbs 1:21 (phys 847) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eloquitur` -> `eloquitur` — followed by colon
+- #528 Proverbs 2:7 (phys 848) [APPLIED] source=gemini-3.8-flash conf=high: `scuturn` -> `scutum` — printed with m, not rn
+- #529 Proverbs 2:13 (phys 848) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deserunt` -> `deserunt` — printed with long s
+- #530 Proverbs 4:8 (phys 849) [APPLIED] source=gemini-3.8-flash conf=high: `exaltette` -> `exaltet te` — space between words
+- #531 Proverbs 5:4 (phys 850) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `acierum` -> `acierum`
+- #532 Proverbs 6:3 (phys 851) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `robores` -> `robores`
+- #533 Proverbs 6:10 (phys 851) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `inquis` -> `inquis` — printed in italics: (inquis)
+- #534 Proverbs 7:4 (phys 852) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `familiarem` -> `familiarem`
+- #535 Proverbs 10:26 (phys 854) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pulverum` -> `pulverum`
+- #536 Proverbs 10:23 (phys 855) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lusus` -> `lusus` — printed 'lufus'
+- #537 Proverbs 11:18 (phys 856) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `serens` -> `serens` — printed 'ſerens'
+- #538 Proverbs 15:1 (phys 859) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lene` -> `lene`
+- #539 Proverbs 15:18 (phys 860) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sedabit` -> `sedabit` — printed 'ſedabit'
+- #540 Proverbs 16:11 (phys 861) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `loculi` -> `loculi` — ends with period
+- #541 Proverbs 16:24 (phys 861) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `ossi` -> `ossi` — printed with ff, not ss; long s has no crossbar, but this has 'ff' | change adds an f (long-s/f confusion risk)
+- #542 Proverbs 20:1 (phys 862) [APPLIED] source=gemini-3.8-flash conf=high: `immiscabit` -> `immiscebit` — Cap. XVIII, verse 1: immiscēbit with long s, printed 'immiscebit'
+- #543 Proverbs 20:7 (phys 863) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `terrori` -> `terrori` — Proverbs 18:7
+- #544 Proverbs 21:15 (phys 865) [APPLIED] source=gemini-3.8-flash conf=high: `judictum` -> `judicium` — hyphenated ju-dicium at end of column
+- #545 Proverbs 22:5 (phys 866) [APPLIED] source=gemini-3.8-flash conf=high: `funt` -> `sunt` — long s
+- #546 Proverbs 23:16 (phys 867) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `elocuta` -> `elocuta`
+- #547 Proverbs 24:10 (phys 868) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `angustæ` -> `angustæ` — printed with long s: angustæ
+- #548 Proverbs 25:16 (phys 870) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `exfarieris` -> `exfarieris` — long s read as f, hyphenated exſatie-ris | single-source change (Gemini only; no dictionary/Tesseract support)
+- #549 Proverbs 25:21 (phys 870) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pota` -> `pota`
+- #550 Proverbs 26:9 (phys 870) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hamus` -> `hamus`
+- #551 Proverbs 30:17 (phys 872) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pressus` -> `pressus` — verse 17 is from chapter 28 (numbered 17: 'Homo preſſus à ſanguine animæ')
+- #552 Proverbs 30:24 (phys 873) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `spoliat` -> `spoliat` — printed 'ſpoliat'
+- #553 Proverbs 30:12 (phys 874) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abluit` -> `abluit`
+- #554 Proverbs 30:29 (phys 875) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `incessum` -> `incessum` — long s
+- #555 Proverbs 31:5 (phys 875) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `statuti` -> `statuti` — long s
+- #556 Proverbs 31:6 (phys 875) [APPLIED] source=gemini-3.8-flash conf=high: `amaris` -> `amarîs` — circumflex over i | diacritic/accent-only difference
+- #557 Proverbs 31:19 (phys 875) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `colum` -> `colum`
+- #558 Proverbs 31:28 (phys 876) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `laudat` -> `laudat`
+- #559 Ecclesiastes 1:16 (phys 877) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `auxi` -> `auxi`
+- #560 Ecclesiastes 3:4 (phys 878) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ridendum` -> `ridendum`
+- #561 Ecclesiastes 3:7 (phys 878) [APPLIED] source=gemini-3.8-flash conf=high: `diffuendum` -> `dissuendum` — long s printed as ss (diſſuendum)
+- #562 Ecclesiastes 5:8 (phys 880) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `culto` -> `culto`
+- #563 Ecclesiastes 5:11 (phys 880) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `finit` -> `finit`
+- #564 Ecclesiastes 9:3 (phys 884) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `itur` -> `itur` — italicized in original
+- #565 Ecclesiastes 11:6 (phys 886) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sere` -> `sere` — printed with long s: ſere
+- #566 Song-of-Songs 1:2 (phys 887) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `osculis` -> `osculis` — long s
+- #567 Song-of-Songs 1:7 (phys 887) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pascis` -> `pascis` — long s
+- #568 Song-of-Songs 4:2 (phys 889) [APPLIED] source=gemini-3.8-flash conf=high: `detonfarum` -> `detonsarum` — long s read as f
+- #569 Isaiah 1:22 (phys 896) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `merum` -> `merum`
+- #570 Isaiah 2:20 (phys 897) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `talpis` -> `talpis`
+- #571 Isaiah 3:3 (phys 897) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `doctum` -> `doctum`
+- #572 Isaiah 3:19 (phys 898) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `myrothecidiorum` -> `myrothecidiorum`
+- #573 Isaiah 3:24 (phys 898) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tabes` -> `tabes`
+- #574 Isaiah 3:24 (phys 898) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cinguli` -> `cinguli`
+- #575 Isaiah 5:17 (phys 899) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `caulam` -> `caulam` — printed as shown
+- #576 Isaiah 5:24 (phys 900) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tabes` -> `tabes`
+- #577 Isaiah 6:13 (phys 901) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ilex` -> `ilex`
+- #578 Isaiah 10:6 (phys 902) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gavifus` -> `gavifus` — long s read as f: printed 'gavifus' with long s (gavifus -> gavisus)
+- #579 Isaiah 10:8 (phys 902) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motitationes` -> `motitationes` — printed as motitationes
+- #580 Isaiah 9:9 (phys 904) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cæso` -> `cæso`
+- #581 Isaiah 9:19 (phys 904) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deciderit` -> `deciderit`
+- #582 Isaiah 10:16 (phys 905) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `maciem` -> `maciem` — hyphenated across lines: ma- / ciem
+- #583 Isaiah 10:17 (phys 905) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `accendet` -> `accendet`
+- #584 Isaiah 11:8 (phys 906) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `sugens` -> `sugens` — printed with true f: fugens (printer error for sugens) | change adds an f (long-s/f confusion risk)
+- #585 Isaiah 13:11 (phys 908) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fastum` -> `fastum` — printed faſtum with long s
+- #586 Isaiah 13:20 (phys 908) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `moretur` -> `moretur`
+- #587 Isaiah 16:5 (phys 910) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `trima` -> `trima` — comma attached
+- #588 Isaiah 16:7 (phys 910) [APPLIED] source=gemini-3.8-flash conf=high: `salicuum` -> `salicum` — printed with single u
+- #589 Isaiah 16:17 (phys 911) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigerunt` -> `pertigerunt`
+- #590 Isaiah 20:4 (phys 912) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `calet` -> `calet`
+- #591 Isaiah 19:24 (phys 913) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `trina` -> `trina` — printed as shown
+- #592 Isaiah 22:4 (phys 915) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `geram` -> `geram`
+- #593 Isaiah 24:2 (phys 917) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vendens` -> `vendens` — followed by semicolon
+- #594 Isaiah 25:6 (phys 918) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `fecum` -> `fecum` — ligature æ | single-source change (Gemini only; no dictionary/Tesseract support)
+- #595 Isaiah 25:6 (phys 918) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `fecum` -> `fecum` — ligature æ | single-source change (Gemini only; no dictionary/Tesseract support)
+- #596 Isaiah 26:10 (phys 919) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `discit` -> `discit`
+- #597 Isaiah 30:25 (phys 922) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tens` -> `tens` — continuation from previous page: reponit (me- / tens)
+- #598 Isaiah 29:13 (phys 922) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `doctum` -> `doctum`
+- #599 Isaiah 29:18 (phys 923) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `èque` -> `èque`
+- #600 Isaiah 30:6 (phys 923) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `præster` -> `præster`
+- #601 Isaiah 30:13 (phys 924) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `casura` -> `casura` — printed with long s
+- #602 Isaiah 30:14 (phys 924) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `utris` -> `utris`
+- #603 Isaiah 30:19 (phys 924) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `miserabitur` -> `miserabitur` — hyphenated mi-ſerabitur
+- #604 Isaiah 30:24 (phys 924) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `meram` -> `meram`
+- #605 Isaiah 30:24 (phys 924) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `comdent` -> `comdent` — printed comdent
+- #606 Isaiah 30:24 (phys 924) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vanno` -> `vanno`
+- #607 Isaiah 32:6 (phys 926) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hypocrisin` -> `hypocrisin` — printed with long s: hypocrifin
+- #608 Isaiah 33:11 (phys 927) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parite` -> `parite`
+- #609 Isaiah 33:14 (phys 927) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `focis` -> `focis`
+- #610 Isaiah 33:21 (phys 927) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `remi` -> `remi` — comma attached
+- #611 Isaiah 33:23 (phys 927) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `spolii` -> `spolii` — comma attached
+- #612 Isaiah 40:14 (phys 933) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pipivi` -> `pipivi` — followed by semicolon without space
+- #613 Isaiah 40:14 (phys 933) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sponde` -> `sponde` — printed with long s: ſponde
+- #614 Isaiah 42:16 (phys 937) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `omittam` -> `omittam`
+- #615 Isaiah 43:2 (phys 938) [APPLIED] source=gemini-3.8-flash conf=high: `incendette` -> `incendet te` — space between words
+- #616 Isaiah 43:6 (phys 938) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `septentrioni` -> `septentrioni` — long s
+- #617 Isaiah 43:12 (phys 938) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `salvo` -> `salvo` — long s
+- #618 Isaiah 44:14 (phys 940) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ornum` -> `ornum`
+- #619 Isaiah 44:16 (phys 940) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `heach` -> `heach`
+- #620 Isaiah 46:6 (phys 942) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `loculis` -> `loculis`
+- #621 Isaiah 47:3 (phys 942) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sinam` -> `sinam`
+- #622 Isaiah 47:12 (phys 943) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fies` -> `fies` — ends with long-s: ſies
+- #623 Isaiah 53:7 (phys 949) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ducitur` -> `ducitur` — followed immediately by semicolon
+- #624 Isaiah 54:3 (phys 950) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `habitari` -> `habitari`
+- #625 Isaiah 54:11 (phys 950) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nacta` -> `nacta`
+- #626 Isaiah 54:12 (phys 950) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `soles` -> `soles`
+- #627 Isaiah 57:8 (phys 952) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ascendis` -> `ascendis` — printed with long s: aſcendis
+- #628 Isaiah 57:17 (phys 953) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `percusserim` -> `percusserim` — printed 'percusserim' split across lines as 'percusse-' / 'rim'
+- #629 Isaiah 59:6 (phys 954) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `teguntnr` -> `teguntnr` — misprint in text: u printed as n
+- #630 Isaiah 59:14 (phys 955) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `poteit` -> `poteit` — printed thus
+- #631 Isaiah 66:9 (phys 961) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `generem` -> `generem`
+- #632 Jeremiah 2:14 (phys 964) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `verna` -> `verna`
+- #633 Jeremiah 2:23 (phys 965) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `corrigians` -> `corrigians`
+- #634 Jeremiah 2:25 (phys 965) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pedi` -> `pedi`
+- #635 Jeremiah 2:25 (phys 965) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amabo` -> `amabo`
+- #636 Jeremiah 3:12 (phys 966) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iratas` -> `iratas` — italic in parentheses: (iratas)
+- #637 Jeremiah 3:21 (phys 967) [APPLIED] source=gemini-3.8-flash conf=high: `dita` -> `` — spurious repeat of syllable from previous page 'audita'
+- #638 Jeremiah 4:10 (phys 967) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigit` -> `pertigit`
+- #639 Jeremiah 4:18 (phys 968) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigit` -> `pertigit`
+- #640 Jeremiah 4:31 (phys 968) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `siliæ` -> `siliæ` — printed with true f, filiæ | change adds an f (long-s/f confusion risk)
+- #641 Jeremiah 5:24 (phys 970) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `statata` -> `statata` — hyphenated at line-break as sta-ta | word was already a real Latin word; change not supported by the dictionary neighbour
+- #642 Jeremiah 5:27 (phys 970) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cavea` -> `cavea`
+- #643 Jeremiah 6:1 (phys 970) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `accendite` -> `accendite`
+- #644 Jeremiah 6:24 (phys 971) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parientem` -> `parientem`
+- #645 Jeremiah 6:29 (phys 971) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eversi` -> `eversi` — printed in italics (everſi)
+- #646 Jeremiah 7:13 (phys 972) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #647 Jeremiah 7:24 (phys 973) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum`
+- #648 Jeremiah 7:25 (phys 973) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #649 Jeremiah 7:33 (phys 973) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abigens` -> `abigens`
+- #650 Jeremiah 9:12 (phys 975) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deserunt` -> `deserunt` — long s
+- #651 Jeremiah 9:18 (phys 975) [APPLIED] source=gemini-3.8-flash conf=high: `deseruinus` -> `deseruimus` — printed with m, not n
+- #652 Jeremiah 10:8 (phys 976) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stultescunt` -> `stultescunt` — long s
+- #653 Jeremiah 11:7 (phys 977) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #654 Jeremiah 11:14 (phys 978) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `orabis` -> `orabis`
+- #655 Jeremiah 11:15 (phys 978) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `transferunt` -> `transferunt`
+- #656 Jeremiah 12:16 (phys 979) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `discendo` -> `discendo` — printed with long s: discendo
+- #657 Jeremiah 13:1 (phys 980) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ponito` -> `ponito`
+- #658 Jeremiah 15:18 (phys 983) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fidæ` -> `fidæ` — printed with æ ligature
+- #659 Jeremiah 20:16 (phys 987) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `exibilations` -> `exibilations` — v. 16 has 'exibilationes feculi' | corrected form 'exibilationes' is not accepted by the dictionaries
+- #660 Jeremiah 22:13 (phys 991) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hyperoa` -> `hyperoa` — Greek-derived neuter plural (hyperōa)
+- #661 Jeremiah 22:14 (phys 991) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hyperoa` -> `hyperoa` — broken across lines as hy-peroa
+- #662 Jeremiah 23:11 (phys 992) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hypocrisin` -> `hypocrisin` — long s
+- #663 Jeremiah 24:2 (phys 994) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `corbis` -> `corbis`
+- #664 Jeremiah 24:2 (phys 994) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `corbis` -> `corbis`
+- #665 Jeremiah 25:3 (phys 995) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando` — hyphenated across lines matutinan- / do
+- #666 Jeremiah 25:4 (phys 995) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando` — hyphenated across lines matu- / tinando
+- #667 Jeremiah 25:30 (phys 996) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edet` -> `edet`
+- #668 Jeremiah 26:5 (phys 997) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #669 Jeremiah 29:19 (phys 1002) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #670 Jeremiah 30:24 (phys 1004) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ardor` -> `ardor`
+- #671 Jeremiah 31:36 (phys 1005) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `recesserint` -> `recesserint` — printed 'receſſerint'
+- #672 Jeremiah 32:24 (phys 1007) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `valla` -> `valla` — printed as valla
+- #673 Jeremiah 32:32 (phys 1008) [APPLIED] source=gemini-3.8-flash conf=high: `rum` -> `` — top of column 1, end of word from previous page (eorum:)
+- #674 Jeremiah 32:33 (phys 1008) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #675 Jeremiah 34:13 (phys 1010) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ferii` -> `ferii` — printed as ferii
+- #676 Jeremiah 35:2 (phys 1011) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ducito` -> `ducito` — printed as shown
+- #677 Jeremiah 35:14 (phys 1012) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #678 Jeremiah 35:15 (phys 1012) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando`
+- #679 Jeremiah 37:5 (phys 1014) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `àcontra` -> `àcontra` — hyphenated across lines: à- / contra
+- #680 Jeremiah 40:25 (phys 1017) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `venerintque` -> `venerintque` — hyphenated at line break: vene-rintque
+- #681 Jeremiah 41:6 (phys 1020) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iens` -> `iens`
+- #682 Jeremiah 42:2 (phys 1020) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ores` -> `ores`
+- #683 Jeremiah 44:4 (phys 1023) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutinando` -> `matutinando` — printed as shown
+- #684 Jeremiah 50:4 (phys 1027) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `minorennes` -> `minorennes` — printed as shown
+- #685 Jeremiah 50:15 (phys 1027) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `descenderuntad` -> `descenderuntad` — catchword 'ad' at bottom of page merged into word | single-source change (Gemini only; no dictionary/Tesseract support)
+- #686 Jeremiah 50:24 (phys 1028) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `propinquas` -> `propinquas` — v. 24 (left column)
+- #687 Jeremiah 50:27 (phys 1028) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ridens` -> `ridens` — v. 27 (left column)
+- #688 Jeremiah 50:32 (phys 1028) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigerunt` -> `pertigerunt` — v. 32 (right column)
+- #689 Jeremiah 50:17 (phys 1032) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deossavit` -> `deossavit` — hyphenated across lines as deof- / favit (long s)
+- #690 Jeremiah 50:36 (phys 1033) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stultescant` -> `stultescant` — printed with long s: stultescant
+- #691 Jeremiah 51:5 (phys 1034) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `orbus` -> `orbus`
+- #692 Jeremiah 51:9 (phys 1034) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigit` -> `pertigit`
+- #693 Jeremiah 51:21 (phys 1034) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vectum` -> `vectum`
+- #694 Jeremiah 51:44 (phys 1036) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `bolum` -> `bolum`
+- #695 Jeremiah 51:55 (phys 1036) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `editus` -> `editus`
+- #696 Jeremiah 51:61 (phys 1036) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `legas` -> `legas`
+- #697 Jeremiah 52:21 (phys 1038) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cavæ` -> `cavæ`
+- #698 Jeremiah 52:29 (phys 1038) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `octingintæ` -> `octingintæ`
+- #699 Lamentations 1:2 (phys 1039) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `gena` -> `gena` — ends with long s: genas | single-source change (Gemini only; no dictionary/Tesseract support)
+- #700 Lamentations 1:6 (phys 1039) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cervi` -> `cervi` — cervi followed by comma
+- #701 Lamentations 1:7 (phys 1039) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `riserunt` -> `riserunt` — riſerunt
+- #702 Lamentations 1:19 (phys 1040) [APPLIED] source=gemini-3.8-flash conf=high: `deceperuut` -> `deceperunt` — printed with n, not u
+- #703 Lamentations 2:18 (phys 1041) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mure` -> `mure` — vocative of murus
+- #704 Lamentations 4:8 (phys 1044) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `ossi` -> `ossi` — printed with double long-s 'offi' (i.e. ossi), but long s transcribed as s gives ossi; looking closely at 'offi', the letters are ſſ (long s) | change adds an f (long-s/f confusion risk)
+- #705 Lamentations 5:10 (phys 1045) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `procellas` -> `procellas`
+- #706 Ezekiel 1:7 (phys 1046) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `iique` -> `iique` — printed as shown
+- #707 Ezekiel 3:1 (phys 1047) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `invenis` -> `invenis` — has comma
+- #708 Ezekiel 3:7 (phys 1048) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `volent` -> `volent`
+- #709 Ezekiel 3:21 (phys 1048) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `peccaret` -> `peccaret`
+- #710 Ezekiel 4:9 (phys 1049) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lentes` -> `lentes`
+- #711 Ezekiel 4:9 (phys 1049) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `zeas` -> `zeas`
+- #712 Ezekiel 4:12 (phys 1049) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fimi` -> `fimi`
+- #713 Ezekiel 5:15 (phys 1051) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `convitium` -> `convitium`
+- #714 Ezekiel 5:17 (phys 1051) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `orbam` -> `orbam`
+- #715 Ezekiel 7:14 (phys 1052) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Clanxerunt` -> `Clanxerunt`
+- #716 Ezekiel 13:20 (phys 1060) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `vestr's` -> `vestr's` — broken/faint 'i' hyphenated from previous line: ve-stris | single-source change (Gemini only; no dictionary/Tesseract support)
+- #717 Ezekiel 16:37 (phys 1064) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pacta` -> `pacta`
+- #718 Ezekiel 16:47 (phys 1064) [APPLIED] source=gemini-3.8-flash conf=high: `corruptisti` -> `corrupisti`
+- #719 Ezekiel 16:57 (phys 1065) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `circuituum` -> `circuituum`
+- #720 Ezekiel 17:2 (phys 1065) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ænigmatiza` -> `ænigmatiza` — hyphenated across lines: ænigmati- / za,
+- #721 Ezekiel 17:2 (phys 1065) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `paraboliza` -> `paraboliza`
+- #722 Ezekiel 20:2 (phys 1067) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parabolizantes` -> `parabolizantes`
+- #723 Ezekiel 20:3 (phys 1067) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parabolizare` -> `parabolizare`
+- #724 Ezekiel 20:23 (phys 1068) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `volendo` -> `volendo` — verse 23 of chapter XVIII
+- #725 Ezekiel 21:5 (phys 1072) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parabolizat` -> `parabolizat`
+- #726 Ezekiel 21:21 (phys 1073) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vertes` -> `vertes`
+- #727 Ezekiel 23:34 (phys 1077) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `testas` -> `testas` — printed 'teſtas'
+- #728 Ezekiel 24:3 (phys 1078) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `paraboliza` -> `paraboliza`
+- #729 Ezekiel 25:15 (phys 1079) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sumserint` -> `sumserint` — long s
+- #730 Ezekiel 26:17 (phys 1081) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `habitata` -> `habitata`
+- #731 Ezekiel 26:17 (phys 1081) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `laudata` -> `laudata` — hyphenated across lines as lau-data,
+- #732 Ezekiel 27:30 (phys 1082) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `volvent` -> `volvent`
+- #733 Ezekiel 29:10 (phys 1085) [APPLIED] source=gemini-3.8-flash conf=high: `defolationis` -> `desolationis` — long s
+- #734 Ezekiel 30:13 (phys 1086) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deastros` -> `deastros`
+- #735 Ezekiel 30:21 (phys 1086) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fasciam` -> `fasciam`
+- #736 Ezekiel 31:15 (phys 1087) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `atrabo` -> `atrabo` — printed as shown: & atrabo super eo
+- #737 Ezekiel 32:7 (phys 1088) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `atrabo` -> `atrabo` — printed as shown
+- #738 Ezekiel 32:8 (phys 1088) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `atrabo` -> `atrabo` — printed as shown
+- #739 Ezekiel 33:3 (phys 1090) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerit` -> `clanxerit`
+- #740 Ezekiel 33:6 (phys 1090) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerit` -> `clanxerit`
+- #741 Ezekiel 34:20 (phys 1092) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `adero` -> `adero` — comma attached to adero
+- #742 Ezekiel 34:21 (phys 1092) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `feritis` -> `feritis`
+- #743 Ezekiel 40:12 (phys 1098) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `possessioni` -> `possessioni` — v. 12 (Ezek. 38:12, mislabeled 40:12 in prompt)
+- #744 Ezekiel 41:16 (phys 1104) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tectorium` -> `tectorium`
+- #745 Ezekiel 41:21 (phys 1104) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `postis` -> `postis`
+- #746 Ezekiel 43:17 (phys 1106) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quartas` -> `quartas`
+- #747 Ezekiel 43:20 (phys 1106) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mundes` -> `mundes`
+- #748 Ezekiel 47:3 (phys 1111) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `talorum` -> `talorum`
+- #749 Ezekiel 47:22 (phys 1112) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `jacient` -> `jacient`
+- #750 Daniel 1:3 (phys 1115) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `præcipuo` -> `præcipuo`
+- #751 Daniel 2:13 (phys 1117) [APPLIED] source=gemini-3.8-flash conf=high: `funt` -> `sunt` — long s
+- #752 Daniel 4:8 (phys 1121) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigerit` -> `pertigerit`
+- #753 Daniel 4:33 (phys 1123) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `verunt` -> `verunt` — ends previous verse from prior page: 'verunt,'
+- #754 Daniel 5:5 (phys 1123) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tectorium` -> `tectorium`
+- #755 Daniel 5:6 (phys 1123) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ligamina` -> `ligamina`
+- #756 Daniel 5:10 (phys 1123) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vivito` -> `vivito` — followed immediately by exclamation mark
+- #757 Daniel 5:25 (phys 1124) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `upharsin` -> `upharsin` — printed 'upharſin' (long s), transcribed upharsin
+- #758 Daniel 7:27 (phys 1128) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dominia` -> `dominia`
+- #759 Daniel 10:5 (phys 1128) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `intentus` -> `intentus` — in Daniel 8:5
+- #760 Daniel 9:18 (phys 1131) [APPLIED] source=gemini-3.8-flash conf=high: `nimus` -> `` — continuation of deponimus from previous page
+- #761 Daniel 9:21 (phys 1131) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigit` -> `pertigit`
+- #762 Daniel 9:25 (phys 1131) [APPLIED] source=gemini-3.8-flash conf=high: `unt` -> `sunt` — printed (funt) with long s
+- #763 Daniel 10:8 (phys 1132) [APPLIED] source=gemini-3.8-flash conf=high: `gloriaquemea` -> `gloriaque mea` — two words
+- #764 Daniel 10:11 (phys 1132) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `verbū` -> `verbū` — printed with tilde/macron over u
+- #765 Daniel 10:12 (phys 1132) [APPLIED] source=gemini-3.8-flash conf=high: `cortuum` -> `cor tuum` — two words
+- #766 Daniel 10:12 (phys 1132) [APPLIED] source=gemini-3.8-flash conf=high: `venissemad` -> `venissem ad` — two words separated by line break
+- #767 Daniel 10:13 (phys 1132) [APPLIED] source=gemini-3.8-flash conf=high: `juvandumme` -> `juvandum me` — two words separated by line break
+- #768 Daniel 10:14 (phys 1132) [APPLIED] source=gemini-3.8-flash conf=high: `faciendumte` -> `faciendum te` — two words separated by line break
+- #769 Daniel 11:38 (phys 1135) [APPLIED] source=gemini-3.8-flash conf=high: `gento` -> `` — spurious repeat of line-end hyphenated -gento from preceding page (ar-gento)
+- #770 Hosea 2:3 (phys 1137) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sistam` -> `sistam` — long s printed: ſiſtam
+- #771 Hosea 5:2 (phys 1139) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `profundarunt` -> `profundarunt` — split across line break: pro-fundarunt
+- #772 Hosea 9:9 (phys 1142) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Profundarunt` -> `Profundarunt`
+- #773 Hosea 9:12 (phys 1142) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `orbos` -> `orbos`
+- #774 Hosea 9:13 (phys 1142) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pulchro` -> `pulchro`
+- #775 Hosea 11:4 (phys 1143) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `densis` -> `densis` — long s read correctly
+- #776 Hosea 13:14 (phys 1145) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pestes` -> `pestes` — printed peſtes
+- #777 Hosea 14:5 (phys 1145) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amabo` -> `amabo` — hyphenated ama-bo across lines
+- #778 Joel 1:3 (phys 1146) [APPLIED] source=gemini-3.8-flash conf=high: `infequenti` -> `insequenti` — long s
+- #779 Joel 1:4 (phys 1146) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `melolontha` -> `melolontha`
+- #780 Joel 1:4 (phys 1146) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `melolonthæ` -> `melolonthæ`
+- #781 Joel 1:5 (phys 1146) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `potantes` -> `potantes`
+- #782 Joel 1:8 (phys 1146) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cincta` -> `cincta`
+- #783 Joel 1:13 (phys 1146) [APPLIED] source=gemini-3.8-flash conf=high: `faccis` -> `saccis` — long s
+- #784 Joel 1:20 (phys 1146) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `glocitavit` -> `glocitavit`
+- #785 Joel 2:25 (phys 1148) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `melolontha` -> `melolontha` — hyphenated across lines: melo-lontha
+- #786 Amos 4:12 (phys 1153) [APPLIED] source=gemini-3.8-flash conf=high: `fum` -> `sum` — long s
+- #787 Amos 5:11 (phys 1153) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `rapitis` -> `rapitis`
+- #788 Amos 5:19 (phys 1154) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `anguis` -> `anguis`
+- #789 Amos 5:22 (phys 1154) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Minchas` -> `Minchas`
+- #790 Amos 10:3 (phys 1156) [APPLIED] source=gemini-3.8-flash conf=high: `file` -> `sile` — long s read as f
+- #791 Amos 10:14 (phys 1156) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dixerantque` -> `dixerantque`
+- #792 Amos 9:3 (phys 1156) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fundo` -> `fundo`
+- #793 Obadiah 0:17 (phys 1158) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hæreditatum` -> `hæreditatum` — printed as hæreditatum
+- #794 Jonah 1:7 (phys 1159) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `jaciamus` -> `jaciamus`
+- #795 Jonah 2:4 (phys 1160) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `undæ` -> `undæ`
+- #796 Jonah 2:6 (phys 1160) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `alga` -> `alga`
+- #797 Micah 1:9 (phys 1162) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pertigit` -> `pertigit`
+- #798 Micah 2:11 (phys 1163) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `effutit` -> `effutit`
+- #799 Micah 3:10 (phys 1163) [APPLIED] source=gemini-3.8-flash conf=high: `sanguiguinibus` -> `sanguinibus` — broken across lines as sangui- / guini- on page, continuing onto next page
+- #800 Micah 3:11 (phys 1164) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `docent` -> `docent` — comma attached
+- #801 Micah 4:12 (phys 1164) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mergetem` -> `mergetem`
+- #802 Micah 6:13 (phys 1166) [APPLIED] source=tesseract-agreement conf=tesseract+dictionary: `desatigatus` -> `defatigatus` — Tesseract draft reads this word; strict bigram check against neighbours
+- #803 Micah 7:3 (phys 1166) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eamque` -> `eamque`
+- #804 Micah 7:4 (phys 1166) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dumus` -> `dumus` — colon attached without space
+- #805 Nahum 3:3 (phys 1169) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `consofforum` -> `consofforum` — printed with long s: conſoſſorum, Schmidt's rendering (con-fossorum, but printed conſoſſorum/conſofforum)
+- #806 Habakkuk 1:8 (phys 1170) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `leves` -> `leves`
+- #807 Habakkuk 2:13 (phys 1172) [APPLIED] source=gemini-3.8-flash conf=high: `baoth` -> `` — spurious repeat of 'baoth' (page starts top of col 1 with 'baoth')
+- #808 Habakkuk 3:8 (phys 1172) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `equitas` -> `equitas` — printed as shown
+- #809 Zephaniah 3:11 (phys 1176) [APPLIED] source=gemini-3.8-flash conf=high: `infolentiæ` -> `insolentiæ` — long s
+- #810 Haggai 2:4 (phys 1177) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `universe` -> `universe` — printed 'univerſe'
+- #811 Zechariah 1:7 (phys 1179) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vicesimo` -> `vicesimo` — printed with long s: viceſimo
+- #812 Zechariah 1:8 (phys 1179) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `balii` -> `balii` — printed 'balii,' with comma immediately following
+- #813 Zechariah 3:4 (phys 1181) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pollutas` -> `pollutas`
+- #814 Zechariah 4:12 (phys 1182) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tuborum` -> `tuborum`
+- #815 Zechariah 10:10 (phys 1187) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `adque` -> `adque` — printed as shown
+- #816 Zechariah 11:17 (phys 1188) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pastori` -> `pastori` — long s printed (paſtori)
+- #817 Zechariah 12:12 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #818 Zechariah 12:12 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #819 Zechariah 12:12 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #820 Zechariah 12:12 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #821 Zechariah 12:12 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #822 Zechariah 12:13 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #823 Zechariah 12:13 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #824 Zechariah 12:13 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #825 Zechariah 12:13 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #826 Zechariah 12:14 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #827 Zechariah 12:14 (phys 1189) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #828 Malachi 3:16 (phys 1193) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `coramram` -> `coramram` — end of line hyphenated 'co-' with catchword 'ram' | implausible change: co
+- #829 Malachi 3:21 (phys 1194) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `volis` -> `volis` — printed as shown (volis pedum)
+- #830 Prooemium-and-Contents 0:1 (phys 1197) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hexaplis` -> `hexaplis`
+- #831 Prooemium-and-Contents 0:1 (phys 1198) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `levibus` -> `levibus`
+- #832 Prooemium-and-Contents 0:1 (phys 1198) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quacunque` -> `quacunque`
+- #833 Tobit 4:5 (phys 1202) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nolis` -> `nolis`
+- #834 Tobit 6:4 (phys 1204) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed in italics: (seorsim)
+- #835 Tobit 7:11 (phys 1205) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gusto` -> `gusto`
+- #836 Tobit 12:6 (phys 1208) [APPLIED] source=gemini-3.8-flash conf=high: `fegnes` -> `segnes` — long s
+- #837 Tobit 12:19 (phys 1208) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `videbatis` -> `videbatis`
+- #838 Judith 2:1 (phys 1212) [APPLIED] source=gemini-3.8-flash conf=high: `ulciseretur` -> `ulcisceretur` — printed with sc
+- #839 Judith 2:3 (phys 1212) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `perdendam` -> `perdendam`
+- #840 Judith 7:18 (phys 1218) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `castrametata` -> `castrametata`
+- #841 Judith 7:26 (phys 1218) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dedite` -> `dedite`
+- #842 Judith 10:16 (phys 1220) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `minis` -> `minis` — Latin ablative plural of minae
+- #843 Judith 10:19 (phys 1223) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `relinqui` -> `relinqui`
+- #844 Judith 15:5 (phys 1228) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `cœciderunt` -> `cœciderunt` — printed with æ ligature | single-source change (Gemini only; no dictionary/Tesseract support)
+- #845 Judith 15:10 (phys 1228) [APPLIED] source=gemini-3.8-flash conf=high: `beneplacentea` -> `beneplace antea` — hyphenated across lines: beneplace- / antea
+- #846 Judith 15:13 (phys 1228) [APPLIED] source=gemini-3.8-flash conf=high: `cű` -> `cũ` — printed with tilde (macron) for m | diacritic/accent-only difference
+- #847 Wisdom-of-Solomon 1:14 (phys 1235) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `salutares` -> `salutares` — printed with long s: ſalutares
+- #848 Wisdom-of-Solomon 3:9 (phys 1237) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fidi` -> `fidi`
+- #849 Wisdom-of-Solomon 4:1 (phys 1237) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `improlis` -> `improlis`
+- #850 Wisdom-of-Solomon 4:19 (phys 1238) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `prærepta` -> `prærepta`
+- #851 Wisdom-of-Solomon 5:10 (phys 1238) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `meatus` -> `meatus`
+- #852 Wisdom-of-Solomon 5:11 (phys 1238) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `motis` -> `motis`
+- #853 Wisdom-of-Solomon 5:22 (phys 1239) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `severè` -> `severè`
+- #854 Wisdom-of-Solomon 6:12 (phys 1239) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `immarcessibilis` -> `immarcessibilis` — printed with long s: immarcessibilis
+- #855 Wisdom-of-Solomon 6:13 (phys 1239) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nosci` -> `nosci`
+- #856 Wisdom-of-Solomon 7:23 (phys 1241) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `puros` -> `puros`
+- #857 Wisdom-of-Solomon 7:30 (phys 1241) [APPLIED] source=gemini-3.8-flash conf=high: `occcultat` -> `occultat` — printed with two c's, OCR has three
+- #858 Wisdom-of-Solomon 10:6 (phys 1241) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `entium` -> `entium`
+- #859 Wisdom-of-Solomon 10:9 (phys 1241) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `curarum` -> `curarum`
+- #860 Wisdom-of-Solomon 10:3 (phys 1243) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fratricidialibus` -> `fratricidialibus`
+- #861 Wisdom-of-Solomon 10:8 (phys 1243) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cognoverint` -> `cognoverint`
+- #862 Wisdom-of-Solomon 11:12 (phys 1244) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `memorias` -> `memorias`
+- #863 Wisdom-of-Solomon 12:2 (phys 1244) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `labentes` -> `labentes`
+- #864 Wisdom-of-Solomon 13:11 (phys 1246) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pulchrè` -> `pulchrè`
+- #865 Wisdom-of-Solomon 13:14 (phys 1246) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `rubrificans` -> `rubrificans`
+- #866 Wisdom-of-Solomon 13:18 (phys 1246) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gressu` -> `gressu`
+- #867 Wisdom-of-Solomon 14:5 (phys 1247) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fluctum` -> `fluctum`
+- #868 Wisdom-of-Solomon 14:5 (phys 1247) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `rate` -> `rate`
+- #869 Wisdom-of-Solomon 14:16 (phys 1247) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `culta` -> `culta`
+- #870 Wisdom-of-Solomon 14:28 (phys 1248) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `furunt` -> `furunt` — comma attached: furunt,
+- #871 Wisdom-of-Solomon 14:30 (phys 1248) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `runt` -> `runt` — hyphenated from previous line: jura-runt
+- #872 Wisdom-of-Solomon 15:6 (phys 1248) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sperum` -> `sperum` — comma attached: sperum,
+- #873 Wisdom-of-Solomon 16:3 (phys 1249) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `necessario` -> `necessario`
+- #874 Wisdom-of-Solomon 16:8 (phys 1249) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eripis` -> `eripis`
+- #875 Wisdom-of-Solomon 16:10 (phys 1249) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `virus` -> `virus`
+- #876 Wisdom-of-Solomon 16:19 (phys 1249) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `urit` -> `urit` — comma attached
+- #877 Wisdom-of-Solomon 16:22 (phys 1250) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `corruscans` -> `corruscans` — long s
+- #878 Wisdom-of-Solomon 17:9 (phys 1250) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sibilis` -> `sibilis` — long s
+- #879 Wisdom-of-Solomon 17:19 (phys 1251) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cavitatibus` -> `cavitatibus`
+- #880 Wisdom-of-Solomon 20:13 (phys 1251) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `magias` -> `magias`
+- #881 Wisdom-of-Solomon 20:21 (phys 1252) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `furori` -> `furori` — comma attached
+- #882 Wisdom-of-Solomon 19:7 (phys 1252) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fundus` -> `fundus`
+- #883 Wisdom-of-Solomon 19:7 (phys 1252) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fluctu` -> `fluctu`
+- #884 Wisdom-of-Solomon 19:18 (phys 1253) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `rythmi` -> `rythmi` — has tilde over i: rythmĩ
+- #885 Sirach 1:1 (phys 1254) [APPLIED] source=gemini-3.8-flash conf=high: `tiæ` -> `` — repeated syllable from preceding page catchword / line
+- #886 Sirach 1:20 (phys 1254) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edet` -> `edet`
+- #887 Sirach 3:17 (phys 1256) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `exige` -> `exige` — comma attached
+- #888 Sirach 4:3 (phys 1256) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `turbes` -> `turbes` — comma attached
+- #889 Sirach 6:15 (phys 1258) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fidi` -> `fidi`
+- #890 Sirach 7:21 (phys 1259) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amato` -> `amato` — split across lines: ama- / to
+- #891 Sirach 7:21 (phys 1259) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `prives` -> `prives`
+- #892 Sirach 7:29 (phys 1260) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `reverere` -> `reverere`
+- #893 Sirach 10:2 (phys 1260) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `divite` -> `divite` — printed with comma attached: 'divite,' (in Cap. IIX / 8:2)
+- #894 Sirach 10:10 (phys 1260) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `accende` -> `accende`
+- #895 Sirach 9:7 (phys 1261) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `erra` -> `erra` — printed with a period: erra.
+- #896 Sirach 9:18 (phys 1261) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `loquax` -> `loquax` — printed with a comma: loquax,
+- #897 Sirach 10:23 (phys 1262) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `timente` -> `timente`
+- #898 Sirach 10:25 (phys 1262) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `videtor` -> `videtor`
+- #899 Sirach 10:25 (phys 1262) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gloriare` -> `gloriare`
+- #900 Sirach 11:11 (phys 1263) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `caret` -> `caret`
+- #901 Sirach 11:28 (phys 1263) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cavea` -> `cavea`
+- #902 Sirach 12:13 (phys 1264) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `icto` -> `icto`
+- #903 Sirach 13:4 (phys 1264) [APPLIED] source=gemini-3.8-flash conf=high: `fin` -> `sin` — long s read as f
+- #904 Sirach 13:12 (phys 1264) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `afflictioni` -> `afflictioni` — hyphenated across lines: affli-ctioni
+- #905 Sirach 13:24 (phys 1265) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `alterat` -> `alterat`
+- #906 Sirach 14:7 (phys 1265) [APPLIED] source=tesseract-agreement conf=tesseract+dictionary: `ignoranler` -> `ignoranter` — Tesseract draft reads this word; strict bigram check against neighbours
+- #907 Sirach 14:12 (phys 1265) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `moretur` -> `moretur` — comma attached
+- #908 Sirach 14:18 (phys 1265) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `densa` -> `densa` — long s
+- #909 Sirach 14:20 (phys 1266) [APPLIED] source=gemini-3.8-flash conf=high: `ritur` -> `` — spurious repeat from line break (mo-ritur)
+- #910 Sirach 16:3 (phys 1266) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `improlem` -> `improlem`
+- #911 Sirach 20:11 (phys 1269) [APPLIED] source=gemini-3.8-flash conf=high: `rum` -> `` — continuation of eo- from preceding page
+- #912 Sirach 19:15 (phys 1270) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `labens` -> `labens`
+- #913 Sirach 22:1 (phys 1272) [APPLIED] source=gemini-3.8-flash conf=high: `exsiblat` -> `exsibilat` — printed 'exſibilat'
+- #914 Sirach 22:18 (phys 1273) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abigit` -> `abigit`
+- #915 Sirach 22:21 (phys 1273) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hæredites` -> `hæredites` — ends with period
+- #916 Sirach 24:19 (phys 1275) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `favi` -> `favi`
+- #917 Sirach 25:19 (phys 1276) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `senioris` -> `senioris` — comma attached
+- #918 Sirach 25:19 (phys 1276) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `loquax` -> `loquax`
+- #919 Sirach 27:20 (phys 1277) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `longinque` -> `longinque` — hyphenated across lines: lon-ginque
+- #920 Sirach 30:19 (phys 1278) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `protectus` -> `protectus`
+- #921 Sirach 31:27 (phys 1281) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `biberis` -> `biberis`
+- #922 Sirach 32:5 (phys 1282) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `concentus` -> `concentus`
+- #923 Sirach 35:16 (phys 1285) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `attinget` -> `attinget`
+- #924 Sirach 36:15 (phys 1285) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dictas` -> `dictas`
+- #925 Sirach 37:12 (phys 1286) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cecideris` -> `cecideris`
+- #926 Sirach 40:20 (phys 1288) [APPLIED] source=gemini-3.8-flash conf=high: `defiste` -> `desiste` — long s
+- #927 Sirach 39:1 (phys 1288) [APPLIED] source=gemini-3.8-flash conf=high: `meditabiturin` -> `meditabitur in` — two words
+- #928 Sirach 42:9 (phys 1292) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abigit` -> `abigit`
+- #929 Sirach 43:19 (phys 1293) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `palorum` -> `palorum` — hyphenated across lines: palo- / rum
+- #930 Sirach 44:14 (phys 1294) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sepultum` -> `sepultum` — hyphenated se-pultum across lines
+- #931 Sirach 45:10 (phys 1295) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `variegationis` -> `variegationis`
+- #932 Sirach 45:23 (phys 1296) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `promtitudini-nis` -> `promtitudini-nis` — hyphenated across lines: promtitudi- / nis | corrected form 'promtitudi' is not accepted by the dictionaries
+- #933 Sirach 46:17 (phys 1296) [APPLIED] source=gemini-3.8-flash conf=high: `fono` -> `sono` — long s
+- #934 Sirach 50:19 (phys 1298) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parientes` -> `parientes` — Sirach 48:19
+- #935 Sirach 49:9 (phys 1299) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `faciendos` -> `faciendos`
+- #936 Sirach 50:5 (phys 1299) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `veli` -> `veli`
+- #937 Baruch 4:36 (phys 1307) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Orientes` -> `Orientes` — includes comma in text, or simply Orientes
+- #938 Epistle-of-Jeremiah 0:1 (phys 1307) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ducendi` -> `ducendi` — split across line as ducen- / di
+- #939 Epistle-of-Jeremiah 0:61 (phys 1310) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `flat` -> `flat`
+- #940 Epistle-of-Jeremiah 0:62 (phys 1310) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mandatur` -> `mandatur`
+- #941 Song-of-the-Three-Children 0:26 (phys 1312) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `perspersum` -> `perspersum` — printed as perspersum (with long s)
+- #942 Susanna 0:22 (phys 1314) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `undiquaque` -> `undiquaque`
+- #943 Susanna 0:36 (phys 1314) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `ambulanbulantibus` -> `ambulanbulantibus` — catchword at bottom right of page | implausible change: ambulan
+- #944 Susanna 0:59 (phys 1315) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `secandum` -> `secandum` — printed as secandum
+- #945 Bel-and-the-Dragon 0:7 (phys 1316) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `erro` -> `erro` — printed as shown: non erro, Rex
+- #946 1-Maccabees 1:47 (phys 1320) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `idolea` -> `idolea` — printed as shown
+- #947 1-Maccabees 1:54 (phys 1320) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quindecimo` -> `quindecimo`
+- #948 1-Maccabees 2:32 (phys 1322) [APPLIED] source=gemini-3.8-flash conf=high: `runt` -> `` — continuation of posue-runt from previous page
+- #949 1-Maccabees 3:54 (phys 1325) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt` — printed as shown
+- #950 1-Maccabees 4:13 (phys 1326) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt` — printed as shown
+- #951 1-Maccabees 4:30 (phys 1327) [APPLIED] source=gemini-3.8-flash conf=high: `portantism` -> `portantis` — hyphenated across lines: por- / tantis
+- #952 1-Maccabees 4:31 (phys 1327) [APPLIED] source=tesseract-agreement conf=tesseract+dictionary: `pudeffiant` -> `pudefiant` — Tesseract draft reads this word; strict bigram check against neighbours
+- #953 1-Maccabees 4:40 (phys 1327) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt` — printed as shown
+- #954 1-Maccabees 4:52 (phys 1328) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `matutùm` -> `matutùm` — hyphenated across lines: matu- / tùm
+- #955 1-Maccabees 4:54 (phys 1328) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `odis` -> `odis`
+- #956 1-Maccabees 4:59 (phys 1328) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `añis` -> `añis` — printed with tilde over n
+- #957 1-Maccabees 5:33 (phys 1330) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt`
+- #958 1-Maccabees 6:33 (phys 1333) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt`
+- #959 1-Maccabees 6:35 (phys 1333) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `selecti` -> `selecti` — printed with f, felecti | change adds an f (long-s/f confusion risk)
+- #960 1-Maccabees 7:33 (phys 1335) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `adolitionem` -> `adolitionem` — printed as adolitionem
+- #961 1-Maccabees 7:45 (phys 1336) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt` — printed as shown
+- #962 1-Maccabees 10:10 (phys 1337) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `miserint` -> `miserint` — printed with long s: miſerint
+- #963 1-Maccabees 9:13 (phys 1338) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt` — printed as shown
+- #964 1-Maccabees 9:35 (phys 1339) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `suppellectilem` -> `suppellectilem` — long s rendered as s in suppellectilem
+- #965 1-Maccabees 9:48 (phys 1340) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pernatarunt` -> `pernatarunt`
+- #966 1-Maccabees 10:32 (phys 1342) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `selegerit` -> `selegerit` — printed with long s: ſelegerit
+- #967 1-Maccabees 10:70 (phys 1344) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sumis` -> `sumis` — printed as sumis (ſumis)
+- #968 1-Maccabees 11:67 (phys 1348) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `castrametata` -> `castrametata` — printed ca- / strametata, broken across line break | corrected form 'strametata' is not accepted by the dictionaries
+- #969 1-Maccabees 12:36 (phys 1350) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — long s printed: feorfim
+- #970 1-Maccabees 12:47 (phys 1350) [APPLIED] source=gemini-3.8-flash conf=high: `cū` -> `cũ` — printed with tilde cũ | diacritic/accent-only difference
+- #971 1-Maccabees 13:37 (phys 1352) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `baïnem` -> `baïnem` — printed with diaeresis
+- #972 1-Maccabees 15:18 (phys 1356) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `minis` -> `minis` — printed as shown
+- #973 1-Maccabees 16:8 (phys 1358) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxerunt` -> `clanxerunt`
+- #974 1-Maccabees 16:19 (phys 1358) [APPLIED] source=gemini-3.8-flash conf=high: `chiliatchis` -> `chiliarchis` — printed with r, not t: chiliarchis
+- #975 2-Maccabees 1:10 (phys 1359) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `octuagesimo` -> `octuagesimo`
+- #976 2-Maccabees 1:11 (phys 1359) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `summè` -> `summè` — long s
+- #977 2-Maccabees 1:13 (phys 1359) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `usis` -> `usis` — long s
+- #978 2-Maccabees 1:16 (phys 1359) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `specûs` -> `specûs` — long s
+- #979 2-Maccabees 1:19 (phys 1360) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cavitate` -> `cavitate`
+- #980 2-Maccabees 1:36 (phys 1360) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `runt` -> `runt` — part of hyphenated word Nomina-runt
+- #981 2-Maccabees 3:12 (phys 1363) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sanctitati` -> `sanctitati`
+- #982 2-Maccabees 3:26 (phys 1363) [APPLIED] source=gemini-3.8-flash conf=high: `indefinenter` -> `indesinenter` — long s read as f
+- #983 2-Maccabees 4:1 (phys 1364) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edixit` -> `edixit`
+- #984 2-Maccabees 4:2 (phys 1364) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `zelotem` -> `zelotem`
+- #985 2-Maccabees 4:7 (phys 1364) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `accipiente` -> `accipiente`
+- #986 2-Maccabees 4:7 (phys 1364) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nothum` -> `nothum`
+- #987 2-Maccabees 4:34 (phys 1366) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — hyphenated across lines as se-orsim
+- #988 2-Maccabees 6:4 (phys 1368) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `luxu` -> `luxu`
+- #989 2-Maccabees 6:14 (phys 1369) [APPLIED] source=gemini-3.8-flash conf=high: `pervevenientes` -> `pervenientes` — split perve- / venientes across line
+- #990 2-Maccabees 6:21 (phys 1369) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #991 2-Maccabees 6:25 (phys 1370) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hypocrisin` -> `hypocrisin`
+- #992 2-Maccabees 6:30 (phys 1370) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `diros` -> `diros`
+- #993 2-Maccabees 7:2 (phys 1370) [APPLIED] source=gemini-3.8-flash conf=high: `transsgrediendum` -> `transgrediendum` — single s printed: trans-grediendum
+- #994 2-Maccabees 7:5 (phys 1370) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pyræ` -> `pyræ`
+- #995 2-Maccabees 7:9 (phys 1370) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `solvis` -> `solvis` — printed ſolvis
+- #996 2-Maccabees 7:18 (phys 1371) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `erra` -> `erra`
+- #997 2-Maccabees 7:28 (phys 1371) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `entibus` -> `entibus`
+- #998 2-Maccabees 10:18 (phys 1373) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ausibus` -> `ausibus`
+- #999 2-Maccabees 10:18 (phys 1373) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nictu` -> `nictu`
+- #1000 2-Maccabees 10:30 (phys 1374) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `altorum` -> `altorum` — hyphenated across lines: alto- / rum
+- #1001 2-Maccabees 9:4 (phys 1374) [APPLIED] source=gemini-3.8-flash conf=high: `indefinenter` -> `indesinenter` — long s read as f
+- #1002 2-Maccabees 9:9 (phys 1375) [APPLIED] source=gemini-3.8-flash conf=high: `cruciatibns` -> `cruciatibus` — printed with u, not n
+- #1003 2-Maccabees 9:27 (phys 1376) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `proæresin` -> `proæresin` — printed with ligature æ: proæresin,
+- #1004 2-Maccabees 10:33 (phys 1377) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fortalitium` -> `fortalitium`
+- #1005 2-Maccabees 11:11 (phys 1378) [APPLIED] source=gemini-3.8-flash conf=high: `postraverunt` -> `prostraverunt` — printed prostraverunt
+- #1006 2-Maccabees 11:11 (phys 1378) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `fexcentos` -> `fexcentos` — long s | corrected form 'sexcentos' is not accepted by the dictionaries
+- #1007 2-Maccabees 11:13 (phys 1378) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amens` -> `amens`
+- #1008 2-Maccabees 11:24 (phys 1379) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `transpositione` -> `transpositione` — long s
+- #1009 2-Maccabees 12:13 (phys 1380) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ponte` -> `ponte`
+- #1010 2-Maccabees 12:34 (phys 1381) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `confererent` -> `confererent`
+- #1011 2-Maccabees 13:12 (phys 1383) [APPLIED] source=gemini-3.8-flash conf=high: `indefinenter` -> `indesinenter` — printed with long s: indesinenter,
+- #1012 2-Maccabees 13:13 (phys 1383) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `Seorsim` -> `Seorsim` — printed with long s
+- #1013 2-Maccabees 13:25 (phys 1383) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pactis` -> `pactis`
+- #1014 2-Maccabees 14:1 (phys 1383) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `intronavigasse` -> `intronavigasse`
+- #1015 2-Maccabees 14:29 (phys 1385) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stratagemati` -> `stratagemati`
+- #1016 2-Maccabees 14:31 (phys 1385) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stratagemate` -> `stratagemate`
+- #1017 2-Maccabees 15:7 (phys 1386) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `indefinenter` -> `indefinenter` — hyphenated across lines: indefinen- / ter
+- #1018 2-Maccabees 15:17 (phys 1387) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `invehi` -> `invehi` — comma attached
+- #1019 2-Maccabees 15:21 (phys 1387) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `multitudinum` -> `multitudinum` — comma attached
+- #1020 2-Maccabees 15:37 (phys 1388) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `finiam` -> `finiam`
+- #1021 3-Maccabees 1:1 (phys 1388) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ablationem` -> `ablationem`
+- #1022 3-Maccabees 2:29 (phys 1391) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `folio` -> `folio`
+- #1023 3-Maccabees 4:2 (phys 1393) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `decretam` -> `decretam`
+- #1024 3-Maccabees 5:2 (phys 1395) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parca` -> `parca`
+- #1025 3-Maccabees 5:4 (phys 1395) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `apte` -> `apte`
+- #1026 3-Maccabees 5:7 (phys 1395) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `indefinente` -> `indefinente` — hyphenated across lines: inde- / finente
+- #1027 3-Maccabees 5:10 (phys 1395) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `potans` -> `potans`
+- #1028 3-Maccabees 5:17 (phys 1395) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dederent` -> `dederent`
+- #1029 3-Maccabees 5:31 (phys 1396) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lautum` -> `lautum`
+- #1030 3-Maccabees 5:43 (phys 1397) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `intrari` -> `intrari`
+- #1031 3-Maccabees 6:6 (phys 1397) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `rorificans` -> `rorificans`
+- #1032 3-Maccabees 6:32 (phys 1399) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `patrium` -> `patrium`
+- #1033 3-Maccabees 6:33 (phys 1399) [APPLIED] source=gemini-3.8-flash conf=high: `indefinenter` -> `indesinenter` — long s printed as s, not f
+- #1034 3-Maccabees 7:14 (phys 1400) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `exemplificatione` -> `exemplificatione` — printed as shown
+- #1035 3-Maccabees 7:19 (phys 1401) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eosdem` -> `eosdem` — hyphenated across lines as eofdem / celebrare
+- #1036 Prayer-of-Manasseh 0:12 (phys 1402) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pœnitentium` -> `pœnitentium`
+- #1037 Prayer-of-Manasseh 0:14 (phys 1402) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `laudat` -> `laudat`
+- #1038 Matthew 2:16 (phys 1407) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `bimo` -> `bimo`
+- #1039 Matthew 5:33 (phys 1411) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `solves` -> `solves` — long s printed as ſolves
+- #1040 Matthew 5:41 (phys 1411) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abito` -> `abito`
+- #1041 Matthew 7:6 (phys 1413) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `lacerent` -> `lacerent`
+- #1042 Matthew 7:17 (phys 1413) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `putris` -> `putris`
+- #1043 Matthew 7:18 (phys 1413) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `putris` -> `putris`
+- #1044 Matthew 11:19 (phys 1420) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edens` -> `edens`
+- #1045 Matthew 12:33 (phys 1421) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `putrem` -> `putrem`
+- #1046 Matthew 12:33 (phys 1421) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `putrem` -> `putrem` — hyphenated at line break: pu- / trem
+- #1047 Matthew 13:8 (phys 1423) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sexagecuplum` -> `sexagecuplum` — has semicolon attached: 'fexagecuplum;'
+- #1048 Matthew 13:8 (phys 1423) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `trigecuplum` -> `trigecuplum` — ends with period
+- #1049 Matthew 13:23 (phys 1423) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sexagecuplum` -> `sexagecuplum` — ends with comma
+- #1050 Matthew 13:23 (phys 1423) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `trigecuplum` -> `trigecuplum` — hyphenated across lines: trige-cuplum.
+- #1051 Matthew 13:47 (phys 1424) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `jactæ` -> `jactæ`
+- #1052 Matthew 14:13 (phys 1425) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s (ſeorſim)
+- #1053 Matthew 14:23 (phys 1426) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #1054 Matthew 14:24 (phys 1426) [APPLIED] source=gemini-3.8-flash conf=high: `afflicata` -> `afflictata` — has t: afflic-tata
+- #1055 Matthew 15:4 (phys 1427) [APPLIED] source=gemini-3.8-flash conf=high: `trem` -> `` — continuation from previous page: 'matrem.' / 'trem.'
+- #1056 Matthew 15:19 (phys 1427) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stupra` -> `stupra` — printed 'ſtupra'
+- #1057 Matthew 17:1 (phys 1429) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s: ſeorſim.
+- #1058 Matthew 17:19 (phys 1430) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s: ſeorſim
+- #1059 Matthew 20:34 (phys 1432) [APPLIED] source=tesseract-agreement conf=tesseract+dictionary: `tortoribns` -> `tortoribus` — Tesseract draft reads this word; strict bigram check against neighbours
+- #1060 Matthew 20:17 (phys 1434) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed 'seorfim' with long s
+- #1061 Matthew 20:29 (phys 1435) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sequuta` -> `sequuta`
+- #1062 Matthew 23:6 (phys 1439) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cœnis` -> `cœnis`
+- #1063 Matthew 24:3 (phys 1441) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — long s
+- #1064 Matthew 24:33 (phys 1442) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `videtitis` -> `videtitis` — printed videtitis
+- #1065 Matthew 25:26 (phys 1443) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `metam` -> `metam`
+- #1066 Matthew 26:60 (phys 1447) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ullos` -> `ullos` — printed with closing parenthesis attached: 'ullos.)'
+- #1067 Matthew 27:24 (phys 1448) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abluit` -> `abluit`
+- #1068 Matthew 27:40 (phys 1449) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `solvis` -> `solvis` — long s
+- #1069 Matthew 28:2 (phys 1450) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `avolvit` -> `avolvit` — printed as avolvit
+- #1070 Mark 1:6 (phys 1452) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `textis` -> `textis`
+- #1071 Mark 1:45 (phys 1453) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `undiquaque` -> `undiquaque`
+- #1072 Mark 2:16 (phys 1454) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edentem` -> `edentem`
+- #1073 Mark 4:30 (phys 1458) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `rimus` -> `rimus` — word broken across line: paraboliſaveri- / mus | word was already a real Latin word; change not supported by the dictionary neighbour
+- #1074 Mark 4:35 (phys 1458) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sitam` -> `sitam` — long s
+- #1075 Mark 6:31 (phys 1462) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #1076 Mark 6:32 (phys 1462) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #1077 Mark 7:4 (phys 1463) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `poculorum` -> `poculorum`
+- #1078 Mark 7:8 (phys 1463) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `poculorum` -> `poculorum` — hyphenated across lines as poculo-rum
+- #1079 Mark 7:11 (phys 1463) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `frui` -> `frui`
+- #1080 Mark 7:33 (phys 1464) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed as seorſim
+- #1081 Mark 9:2 (phys 1466) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed 'seorſim'
+- #1082 Mark 9:16 (phys 1467) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `disquisivistis` -> `disquisivistis` — printed with long s: diſquifiviſtis
+- #1083 Mark 9:28 (phys 1467) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed 'seorsim;' with long s (ſeorſim;)
+- #1084 Mark 9:50 (phys 1468) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quonam` -> `quonam`
+- #1085 Mark 12:7 (phys 1472) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hereditas` -> `hereditas`
+- #1086 Mark 12:14 (phys 1472) [APPLIED] source=gemini-3.8-flash conf=high: `dixesunt` -> `dixerunt` — hyphenated across lines: dixe- / runt
+- #1087 Mark 12:15 (phys 1473) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hypocrisin` -> `hypocrisin` — printed with long s (hypocrisin)
+- #1088 Mark 13:3 (phys 1474) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — long s
+- #1089 Mark 13:14 (phys 1475) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fugiunto` -> `fugiunto` — future imperative
+- #1090 Mark 13:15 (phys 1475) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `descendito` -> `descendito` — printed descendito (with long s)
+- #1091 Mark 13:16 (phys 1475) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `convertito` -> `convertito` — future imperative
+- #1092 Mark 14:33 (phys 1477) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `angi` -> `angi`
+- #1093 Mark 15:19 (phys 1479) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `expuerunt` -> `expuerunt`
+- #1094 Mark 15:38 (phys 1480) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `dississum` -> `dississum` — printed 'ſciſſum' | single-source change (Gemini only; no dictionary/Tesseract support)
+- #1095 Mark 15:43 (phys 1480) [APPLIED] source=gemini-3.8-flash conf=high: `audens` -> `audiens` — printed 'audiens'
+- #1096 Mark 16:14 (phys 1481) [APPLIED] source=gemini-3.8-flash conf=high: `resuscatatum` -> `resuscitatum` — hyphenated across lines: re- | suscitatum
+- #1097 Luke 1:3 (phys 1482) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `persecuto` -> `persecuto` — hyphenated across lines: persecu- / to
+- #1098 Luke 1:16 (phys 1482) [APPLIED] source=gemini-3.8-flash conf=high: `onvertet` -> `convertet` — initial c missing in OCR
+- #1099 Luke 1:62 (phys 1484) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quonam` -> `quonam`
+- #1100 Luke 2:52 (phys 1487) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `profecit` -> `profecit`
+- #1101 Luke 4:3 (phys 1489) [APPLIED] source=gemini-3.8-flash conf=high: `lius` -> `` — the top of col. 1 begins 'lius es DEI' continuing from previous page; 'lius' is not duplicated
+- #1102 Luke 4:18 (phys 1489) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cœcis` -> `cœcis`
+- #1103 Luke 5:36 (phys 1492) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vesti` -> `vesti` — in parentheses: (vesti)
+- #1104 Luke 6:9 (phys 1492) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `benefacenefacere` -> `benefacenefacere` — catchword/split across pages: line ends with 'beneface-' | single-source change (Gemini only; no dictionary/Tesseract support)
+- #1105 Luke 7:21 (phys 1495) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cœcis` -> `cœcis`
+- #1106 Luke 7:25 (phys 1495) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `aulis` -> `aulis`
+- #1107 Luke 7:33 (phys 1496) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edens` -> `edens`
+- #1108 Luke 10:24 (phys 1498) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fluctum` -> `fluctum` — hyphenated across lines: flu- / ctum
+- #1109 Luke 9:10 (phys 1500) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — long s
+- #1110 Luke 9:18 (phys 1500) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — long s
+- #1111 Luke 9:23 (phys 1500) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tollito` -> `tollito`
+- #1112 Luke 9:45 (phys 1501) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ignotarunt` -> `ignotarunt` — printed as shown (ignotarunt)
+- #1113 Luke 10:23 (phys 1503) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed 'ſeorſim'
+- #1114 Luke 12:32 (phys 1507) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `parve` -> `parve`
+- #1115 Luke 12:41 (phys 1508) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `nosne` -> `nosne`
+- #1116 Luke 13:26 (phys 1510) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edimus` -> `edimus`
+- #1117 Luke 14:29 (phys 1511) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `valuerit` -> `valuerit`
+- #1118 Luke 15:15 (phys 1512) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sues` -> `sues`
+- #1119 Luke 15:19 (phys 1512) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vocer` -> `vocer`
+- #1120 Luke 15:21 (phys 1512) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vocer` -> `vocer`
+- #1121 Luke 15:25 (phys 1513) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `concentus` -> `concentus`
+- #1122 Luke 16:29 (phys 1514) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `audiunto` -> `audiunto` — printed as audiunto
+- #1123 Luke 17:3 (phys 1514) [APPLIED] source=gemini-3.8-flash conf=high: `redarguegue` -> `redargue` — hyphenated at line-break as redar-gue; the trailing 'gue' below is a catchword
+- #1124 Luke 17:8 (phys 1515) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `comedero` -> `comedero`
+- #1125 Luke 17:29 (phys 1516) [APPLIED] source=gemini-3.8-flash conf=high: `fulphure` -> `sulphure` — long s
+- #1126 Luke 17:31 (phys 1516) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `descendito` -> `descendito` — printed descendito (with long s)
+- #1127 Luke 19:4 (phys 1518) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum`
+- #1128 Luke 19:22 (phys 1518) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sevi` -> `sevi` — printed ſevi.
+- #1129 Luke 19:28 (phys 1519) [APPLIED] source=gemini-3.8-flash conf=high: `antrorsùm` -> `antrorsum` — printed antrorsum without accent | diacritic/accent-only difference
+- #1130 Luke 20:14 (phys 1520) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hereditas` -> `hereditas`
+- #1131 Luke 20:28 (phys 1521) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `improlis` -> `improlis`
+- #1132 Luke 20:29 (phys 1521) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `improlis` -> `improlis`
+- #1133 Luke 20:30 (phys 1521) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `improlis` -> `improlis` — followed by period
+- #1134 Luke 20:46 (phys 1521) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cœnis` -> `cœnis` — followed by period
+- #1135 Luke 21:11 (phys 1522) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `pestes` -> `pestes`
+- #1136 Luke 21:21 (phys 1522) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fugiunto` -> `fugiunto`
+- #1137 Luke 21:25 (phys 1522) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `astris` -> `astris` — comma immediately attached
+- #1138 Luke 22:39 (phys 1524) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `autẽ` -> `autẽ` — printed with tilde over e for -m
+- #1139 John 2:10 (phys 1532) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vilius` -> `vilius`
+- #1140 John 4:32 (phys 1535) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `edam` -> `edam`
+- #1141 John 4:37 (phys 1536) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seminet` -> `seminet`
+- #1142 John 5:2 (phys 1537) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stoas` -> `stoas`
+- #1143 John 5:10 (phys 1537) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sanato` -> `sanato` — printed ſanato
+- #1144 John 6:7 (phys 1539) [APPLIED] source=gemini-3.8-flash conf=high: `ficiunt` -> `` — syllable repeated by OCR after dehyphenation across page break
+- #1145 John 10:14 (phys 1543) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tester` -> `tester`
+- #1146 John 10:37 (phys 1544) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `verbũ` -> `verbũ` — printed with tilde for m
+- #1147 John 10:49 (phys 1545) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `honoro` -> `honoro`
+- #1148 John 9:6 (phys 1545) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `expuit` -> `expuit`
+- #1149 John 9:11 (phys 1546) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `cœpi` -> `cœpi` — printed with plain 'e', not œ | word was already a real Latin word; change not supported by the dictionary neighbour
+- #1150 John 10:1 (phys 1547) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `caulam` -> `caulam`
+- #1151 John 10:3 (phys 1547) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tenus` -> `tenus` — has comma
+- #1152 John 10:23 (phys 1548) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `stoâ` -> `stoâ` — long s printed
+- #1153 John 10:26 (phys 1548) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `quemamodum` -> `quemamodum` — printed as shown
+- #1154 John 11:39 (phys 1550) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `olet` -> `olet`
+- #1155 John 20:35 (phys 1560) [APPLIED] source=gemini-3.8-flash conf=high: `tradideruut` -> `tradiderunt` — printed with n, not u
+- #1156 John 20:38 (phys 1561) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `titas` -> `titas` — top line starts with remainder of veritas: 'titas ? cumque'
+- #1157 John 19:4 (phys 1561) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `duco` -> `duco`
+- #1158 John 20:7 (phys 1563) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — printed with long s: ſeorſim
+- #1159 Acts 2:23 (phys 1567) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deditum` -> `deditum`
+- #1160 Acts 10:9 (phys 1577) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `magiam` -> `magiam`
+- #1161 Acts 9:18 (phys 1579) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `deciderunt` -> `deciderunt`
+- #1162 Acts 14:16 (phys 1588) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sivit` -> `sivit` — printed 'ſivit'
+- #1163 Acts 14:22 (phys 1588) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `utimmanerent` -> `utimmanerent` — printed run together across line break 'utimmane-rent'
+- #1164 Acts 14:26 (phys 1589) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `abnavigarunt` -> `abnavigarunt`
+- #1165 Acts 15:20 (phys 1590) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `idolorũ` -> `idolorũ` — printed with tilde abbreviation for m
+- #1166 Acts 15:24 (phys 1590) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `circnmcidamini` -> `circnmcidamini` — misprint in text: n instead of m
+- #1167 Acts 15:37 (phys 1590) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `suasit` -> `suasit`
+- #1168 Acts 16:4 (phys 1591) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sancita` -> `sancita` — printed 'ſancita'
+- #1169 Acts 16:17 (phys 1591) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `subsequuta` -> `subsequuta` — printed 'ſubſequuta'
+- #1170 Acts 16:29 (phys 1592) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `introsiliit` -> `introsiliit` — printed with long s
+- #1171 Acts 16:37 (phys 1592) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `indictâ` -> `indictâ`
+- #1172 Acts 17:11 (phys 1593) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudine` -> `promtitudine` — split across line break (promtitu- / dine)
+- #1173 Acts 17:15 (phys 1593) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tutum` -> `tutum`
+- #1174 Acts 20:3 (phys 1594) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `artem` -> `artem`
+- #1175 Acts 20:17 (phys 1598) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `evocavit` -> `evocavit`
+- #1176 Acts 21:3 (phys 1599) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sitam` -> `sitam`
+- #1177 Acts 21:28 (phys 1601) [APPLIED] source=gemini-3.8-flash conf=high: `plum` -> `` — continuation of tem-plum from previous page
+- #1178 Acts 22:3 (phys 1601) [APPLIED] source=gemini-3.8-flash conf=high: `juxtaSDK` -> `juxta` — OCR had spurious letters appended
+- #1179 Acts 22:8 (phys 1602) [APPLIED] source=gemini-3.8-flash conf=high: `perfequeris` -> `persequeris` — hyphenated across lines: perseque- / ris
+- #1180 Acts 23:19 (phys 1604) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim`
+- #1181 Acts 23:22 (phys 1604) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `eloqueretur` -> `eloqueretur`
+- #1182 Acts 24:18 (phys 1605) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `mundatum` -> `mundatum` — hyphenated across lines: mun- / datum
+- #1183 Acts 24:20 (phys 1605) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dicunto` -> `dicunto`
+- #1184 Acts 26:3 (phys 1607) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `morum` -> `morum`
+- #1185 Acts 26:10 (phys 1608) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `addidi` -> `addidi`
+- #1186 Acts 26:11 (phys 1608) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `coëgi` -> `coëgi`
+- #1187 Acts 27:3 (phys 1609) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `frui` -> `frui`
+- #1188 Acts 27:24 (phys 1610) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sisti` -> `sisti` — printed 'ſiſti' with long s
+- #1189 Acts 30:3 (phys 1611) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `admorsit` -> `admorsit` — Acts 28:3
+- #1190 Romans 1:9 (phys 1613) [APPLIED] source=gemini-3.8-flash conf=high: `indefinenter` -> `indesinenter` — printed with long s (indefinenter is f for long s)
+- #1191 Romans 4:17 (phys 1617) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vocanti` -> `vocanti`
+- #1192 Romans 9:2 (phys 1622) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `indefinens` -> `indefinens` — printed as shown (indefinens)
+- #1193 Romans 13:8 (phys 1627) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `debete` -> `debete` — hyphenated across lines: debe- / te
+- #1194 Romans 15:13 (phys 1629) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `impleto` -> `impleto`
+- #1195 1-Corinthians 2:7 (phys 1632) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `absconditam` -> `absconditam` — long s
+- #1196 1-Corinthians 7:17 (phys 1637) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ambulato` -> `ambulato`
+- #1197 1-Corinthians 10:10 (phys 1638) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `æde` -> `æde` — printed 'ade idoli', not 'æde' | word was already a real Latin word; change not supported by the dictionary neighbour
+- #1198 1-Corinthians 9:27 (phys 1640) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `subigo` -> `subigo`
+- #1199 1-Corinthians 10:12 (phys 1640) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `videto` -> `videto` — comma attached
+- #1200 1-Corinthians 11:7 (phys 1642) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tegi` -> `tegi` — hyphenated across lines: te- / gi
+- #1201 1-Corinthians 11:32 (phys 1643) [APPLIED] source=gemini-3.8-flash conf=high: `gamur` -> `` — top of col. 1 starts with 'gamur, ut non...'; the OCR duplicated it
+- #1202 1-Corinthians 12:11 (phys 1643) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `seorsim` -> `seorsim` — split across line: 'seor- / sim'
+- #1203 1-Corinthians 14:1 (phys 1645) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ambite` -> `ambite`
+- #1204 1-Corinthians 14:7 (phys 1645) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sonis` -> `sonis`
+- #1205 2-Corinthians 1:13 (phys 1650) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `legitis` -> `legitis`
+- #1206 2-Corinthians 2:8 (phys 1651) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `ratum` -> `ratum`
+- #1207 2-Corinthians 3:3 (phys 1652) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `carneis` -> `carneis`
+- #1208 2-Corinthians 10:7 (phys 1656) [APPLIED] source=gemini-3.8-flash conf=high: `cognitioste` -> `cognitio` — broken across page/column boundary: cognitio- / ne,
+- #1209 2-Corinthians 10:11 (phys 1657) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudo` -> `promtitudo`
+- #1210 2-Corinthians 10:12 (phys 1657) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudo` -> `promtitudo`
+- #1211 2-Corinthians 10:19 (phys 1657) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudinem` -> `promtitudinem` — hyphenated across lines: promtitudi- / nem;
+- #1212 2-Corinthians 9:2 (phys 1657) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudinem` -> `promtitudinem`
+- #1213 2-Corinthians 10:8 (phys 1659) [APPLIED] source=gemini-3.8-flash conf=high: `cationem` -> `` — top of column 1 begins 'cationem , & non...'; 'cationem' is the second half of hyphenated 'ædificationem' carried over from preceding page, repeated in OCR text
+- #1214 2-Corinthians 10:8 (phys 1659) [APPLIED] source=tesseract-agreement conf=tesseract+dictionary: `pudesierem` -> `pudefierem` — Tesseract draft reads this word; strict bigram check against neighbours
+- #1215 2-Corinthians 10:10 (phys 1659) [APPLIED] source=gemini-3.8-flash conf=high: `comtemtilis` -> `temtilis` — printed as hyphenated 'con-temtilis'
+- #1216 2-Corinthians 11:4 (phys 1659) [APPLIED] source=gemini-3.8-flash conf=high: `accepiffetis` -> `accepissetis` — long s
+- #1217 2-Corinthians 11:7 (phys 1659) [APPLIED] source=gemini-3.8-flash conf=high: `exangelizavi` -> `evangelizavi` — misread ev as ex
+- #1218 2-Corinthians 12:15 (phys 1661) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `amer` -> `amer`
+- #1219 2-Corinthians 12:20 (phys 1661) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fastus` -> `fastus` — printed with true f: faſtus,
+- #1220 Galatians 2:13 (phys 1664) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hypocrisin` -> `hypocrisin` — printed with long s
+- #1221 Galatians 2:13 (phys 1664) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hypocrisin` -> `hypocrisin` — printed with long s
+- #1222 Galatians 5:20 (phys 1667) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `magia` -> `magia`
+- #1223 Ephesians 1:6 (phys 1669) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gratos` -> `gratos`
+- #1224 Ephesians 4:26 (phys 1672) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `occidito` -> `occidito` — printed as occidito
+- #1225 Ephesians 5:3 (phys 1673) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `nominator` -> `nominator` — printed nominetur | single-source change (Gemini only; no dictionary/Tesseract support)
+- #1226 Ephesians 5:33 (phys 1674) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `diligito` -> `diligito`
+- #1227 Ephesians 5:33 (phys 1674) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gerat` -> `gerat` — parenthesis attached in print
+- #1228 Ephesians 6:15 (phys 1674) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `promtitudine` -> `promtitudine` — split across lines as prom-titudine
+- #1229 Philippians 2:17 (phys 1677) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `libor` -> `libor` — printed as shown: 'Sed & si libor super sacrificio'
+- #1230 Philippians 3:1 (phys 1678) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tutum` -> `tutum` — period included
+- #1231 Philippians 3:5 (phys 1678) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `octiduana` -> `octiduana` — comma included, also printed text shows 'Israëlis'
+- #1232 Philippians 3:13 (phys 1678) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `antrorsum` -> `antrorsum` — long s
+- #1233 Philippians 4:3 (phys 1679) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `socie` -> `socie`
+- #1234 Philippians 4:7 (phys 1679) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `excedit` -> `excedit`
+- #1235 Colossians 1:24 (phys 1681) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `afflictionum` -> `afflictionum`
+- #1236 Colossians 2:5 (phys 1681) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `absim` -> `absim`
+- #1237 Colossians 2:18 (phys 1682) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `depræmiet` -> `depræmiet` — printed with æ ligature
+- #1238 Colossians 3:1 (phys 1682) [APPLIED] source=gemini-3.8-flash conf=high: `conffurrexistis` -> `consurrexistis` — long s printed, read as ff
+- #1239 Colossians 3:24 (phys 1683) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hereditatis` -> `hereditatis`
+- #1240 1-Thessalonians 1:2 (phys 1684) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `indefinenter` -> `indefinenter` — hyphenated across lines: indefinen- ter.
+- #1241 1-Thessalonians 2:13 (phys 1685) [APPLIED] source=gemini-3.8-flash conf=high: `indefinenter` -> `indesinenter` — printed with long s: indeſinenter
+- #1242 1-Thessalonians 3:1 (phys 1686) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `relinqui` -> `relinqui`
+- #1243 2-Thessalonians 2:16 (phys 1690) [APPLIED] source=gemini-3.8-flash conf=high: `ster` -> `` — top of col. 1, continuation of no-ster from preceding page
+- #1244 2-Thessalonians 3:10 (phys 1690) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `comedito` -> `comedito`
+- #1245 1-Timothy 3:3 (phys 1692) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `avarum` -> `avarum`
+- #1246 1-Timothy 3:13 (phys 1693) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `confidentiloquentiam` -> `confidentiloquentiam` — printed as one word
+- #1247 1-Timothy 3:15 (phys 1693) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tardem` -> `tardem` — has comma
+- #1248 1-Timothy 6:18 (phys 1695) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `faciles` -> `faciles`
+- #1249 2-Timothy 1:3 (phys 1696) [APPLIED] source=gemini-3.8-flash conf=high: `indefinentem` -> `indesinenter` — printed 'indeſinentem' (long s read as f)
+- #1250 2-Timothy 2:2 (phys 1697) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fidis` -> `fidis`
+- #1251 2-Timothy 2:5 (phys 1697) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `certet` -> `certet`
+- #1252 2-Timothy 2:15 (phys 1697) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sistas` -> `sistas`
+- #1253 2-Timothy 4:1 (phys 1699) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `qu` -> `qu` — broken line/word: 'qu' split before footnote marker '[a] judicaturus' or 'qui' with faint i
+- #1254 Titus 1:10 (phys 1700) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `insubordinati` -> `insubordinati` — hyphenated across lines: infubordi- nati
+- #1255 Titus 1:11 (phys 1700) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `totas` -> `totas`
+- #1256 Hebrews 5:12 (phys 1707) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `initii` -> `initii`
+- #1257 Hebrews 6:1 (phys 1707) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `initii` -> `initii`
+- #1258 Hebrews 7:5 (phys 1708) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `egressos` -> `egressos` — printed egreſſos with long s
+- #1259 Hebrews 12:27 (phys 1716) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `transpositionem` -> `transpositionem`
+- #1260 Hebrews 13:4 (phys 1716) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `torus` -> `torus`
+- #1261 James 2:3 (phys 1719) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `gerat` -> `gerat`
+- #1262 James 5:12 (phys 1722) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `hypocrisin` -> `hypocrisin` — printed with long s: hypocriſin
+- #1263 1-Peter 2:18 (phys 1725) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `heris` -> `heris` — printed as heris (classical form for eris)
+- #1264 1-Peter 2:23 (phys 1725) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `regessit` -> `regessit` — printed with long s: regeſsit
+- #1265 1-Peter 3:7 (phys 1725) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `vasi` -> `vasi` — printed as vaſi
+- #1266 1-Peter 3:9 (phys 1726) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `convitium` -> `convitium` — printed as convitium
+- #1267 1-Peter 4:8 (phys 1727) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `intensum` -> `intensum` — long s
+- #1268 1-Peter 5:4 (phys 1727) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `immarcessibilem` -> `immarcessibilem` — hyphenated across lines: immar-ceſſibilem
+- #1269 2-Peter 2:13 (phys 1730) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `labes` -> `labes`
+- #1270 2-Peter 2:22 (phys 1730) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `cæni` -> `cæni` — printed with œ ligature | single-source change (Gemini only; no dictionary/Tesseract support)
+- #1271 1-John 2:16 (phys 1733) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `fastus` -> `fastus` — printed faſtus with long s
+- #1272 1-John 2:28 (phys 1733) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `confidentiloquentiam` -> `confidentiloquentiam` — single word, printed confidentiloquentiam
+- #1273 1-John 3:21 (phys 1734) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `confidentiloquentiam` -> `confidentiloquentiam` — hyphenated across lines as confidentilo- / quentiam
+- #1274 1-John 4:17 (phys 1735) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `confidentiloquentiam` -> `confidentiloquentiam` — printed as shown
+- #1275 Revelation 3:18 (phys 1743) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `collurio` -> `collurio` — printed as collurio
+- #1276 Revelation 10:4 (phys 1747) [APPLIED] source=gemini-3.8-flash conf=high: `suffutuum` -> `suffituum` — printed suffituū
+- #1277 Revelation 10:7 (phys 1747) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — includes comma
+- #1278 Revelation 10:8 (phys 1747) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — includes comma
+- #1279 Revelation 10:10 (phys 1747) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — includes comma
+- #1280 Revelation 10:12 (phys 1747) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — includes comma
+- #1281 Revelation 9:1 (phys 1747) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — includes colon
+- #1282 Revelation 9:13 (phys 1748) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — printed with colon attached: clanxit:
+- #1283 Revelation 11:15 (phys 1750) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `clanxit` -> `clanxit` — printed as clanxit.
+- #1284 Revelation 15:6 (phys 1754) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `cingulis` -> `cingulis`
+- #1285 Revelation 16:18 (phys 1755) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `tantus` -> `tantus`
+- #1286 Revelation 17:17 (phys 1756) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `dentque` -> `dentque`
+- #1287 Revelation 20:14 (phys 1757) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `maturi` -> `maturi`
+- #1288 Revelation 20:4 (phys 1759) [UNCERTAIN (not changed)] source=gemini-3.8-flash conf=high: `adoraverant` -> `adoraverant` — printed as 'ad-' at end of line and 'oraverant' on next line: 'ad-oraverant' | word was already a real Latin word; change not supported by the dictionary neighbour
+- #1289 Revelation 22:17 (phys 1762) [CONFIRMED (Schmidt's own printed form, kept)] source=gemini-3.8-flash conf=high: `sumito` -> `sumito` — long s

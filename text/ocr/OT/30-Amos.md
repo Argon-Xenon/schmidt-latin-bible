@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1149-1157 (9 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1149-1157 (9 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 253 | phys 1149 | good -->
 # AMOS.
@@ -76,7 +76,7 @@ Audite verbum hoc, ô vaccæ Baschanis, quæ in monte Samariæ (estis,) opprimen
 11. Subverti inter vos juxta eversionem DEI [a] Sodomam & Gomorrham; ut facti sitis sicut titio ereptus ex incendio; nec tamen reversi estis ad Me, dictum JEHOVÆ.
 12. Ideò sic faciam (porrò) tibi, ô JIsraël: quoniam autem sic facturus
 <!-- p. 257 | phys 1153 | good -->
-fum tibi, dispone te erga DEUM tuum, ô Jisraël.
+sum tibi, dispone te erga DEUM tuum, ô Jisraël.
 13. (Ille) namque, ecce, (est) Formator montium, & creator spiritus, & enuntians homini, quæ cogitatio ipsius, faciens auroram (in) obscuritatem, & calcans super excelsa terræ: JEHOVAH DEUS exercituum Nomen Ejus (est.)
 
 ## CAP. V.
@@ -157,7 +157,7 @@ Sic videre fecit me ADONAI JEHOVIH: Et, ecce, (erat) formator locustarum, in pri
 <!-- p. 260 | phys 1156 | good -->
 Sic videre fecit me ADONAI JEHOVIH; & ecce, calathus fructuum æstivorum.
 2. Dixit autem; Quid tu videns (es,) Amos? cui dixi; calathum fructuum æstivorum: dixit ergò JEHOVAH ad me; venit finis super populum Meum, Jisraëlem: non (enim) addam amplius transire illi.
-3. Quare ejulabunt cantica templi in die illo; dictum ADONAI JEHOVIH: (eò quòd) multum (erit) cadaver: in omni loco projiciet (quis, dicens;) file.
+3. Quare ejulabunt cantica templi in die illo; dictum ADONAI JEHOVIH: (eò quòd) multum (erit) cadaver: in omni loco projiciet (quis, dicens;) sile.
 4. Audite hoc, absorbentes pauperem, ut cessare faciatis miseros terræ:
 5. Dicendo; quando transibit neomenia, ut vendamus frumentum; vel Sabbathum, ut aperiamus triticum; minuendo Epham, & augendo siclum, ac pervertendo lances doli;
 6. Ut emamus argento attritos, & pauperem pro pari calceorum: deciduum autem tritici vendamus.

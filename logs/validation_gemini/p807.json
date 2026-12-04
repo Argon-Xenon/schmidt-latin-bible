@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 499,
+   "found_on_page": true,
+   "printed_form": "pertigerunt.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "Psalm 88:4"
+  }
+ ],
+ "phys_page": 807,
+ "items": [
+  499
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1991,
+  "output_tokens": 46,
+  "thoughts_tokens": 0,
+  "usd": 0.0016657500000000001,
+  "credits": 0.33315,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:06.219368+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

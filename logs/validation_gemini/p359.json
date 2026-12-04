@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 219,
+   "found_on_page": true,
+   "printed_form": "sinistræ",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 220,
+   "found_on_page": true,
+   "printed_form": "autem",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 221,
+   "found_on_page": true,
+   "printed_form": "clanxit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 359,
+ "items": [
+  219,
+  220,
+  221
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2080,
+  "output_tokens": 109,
+  "thoughts_tokens": 0,
+  "usd": 0.00196875,
+  "credits": 0.39375,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:03.610322+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

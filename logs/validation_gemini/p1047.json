@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 706,
+   "found_on_page": true,
+   "printed_form": "invenis,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "has comma"
+  }
+ ],
+ "phys_page": 1047,
+ "items": [
+  706
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1937,
+  "output_tokens": 42,
+  "thoughts_tokens": 0,
+  "usd": 0.0016102500000000001,
+  "credits": 0.32205,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:48.023407+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 957,
+   "found_on_page": true,
+   "printed_form": "clanxerunt",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 958,
+   "found_on_page": true,
+   "printed_form": "felecti",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with f, felecti"
+  }
+ ],
+ "phys_page": 1333,
+ "items": [
+  957,
+  958
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2061,
+  "output_tokens": 82,
+  "thoughts_tokens": 0,
+  "usd": 0.0018532499999999999,
+  "credits": 0.37065,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:17.290722+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

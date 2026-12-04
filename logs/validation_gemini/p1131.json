@@ -1,0 +1,45 @@
+{
+ "results": [
+  {
+   "id": 759,
+   "found_on_page": true,
+   "printed_form": "nimus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "continuation of deponimus from previous page"
+  },
+  {
+   "id": 760,
+   "found_on_page": true,
+   "printed_form": "pertigit",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 761,
+   "found_on_page": true,
+   "printed_form": "sunt",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed (funt) with long s"
+  }
+ ],
+ "phys_page": 1131,
+ "items": [
+  759,
+  760,
+  761
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2178,
+  "output_tokens": 120,
+  "thoughts_tokens": 0,
+  "usd": 0.0020835,
+  "credits": 0.41669999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:46.660393+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

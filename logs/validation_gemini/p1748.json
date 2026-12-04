@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1281,
+   "found_on_page": true,
+   "printed_form": "clanxit:",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with colon attached: clanxit:"
+  }
+ ],
+ "phys_page": 1748,
+ "items": [
+  1281
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1934,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.0016305,
+  "credits": 0.3261,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:39.571586+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

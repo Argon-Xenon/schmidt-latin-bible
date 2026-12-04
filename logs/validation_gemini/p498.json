@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 318,
+   "found_on_page": true,
+   "printed_form": "populus",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword 'lus' repeated at page end"
+  }
+ ],
+ "phys_page": 498,
+ "items": [
+  318
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1961,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.00165075,
+  "credits": 0.33015,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:40.364042+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

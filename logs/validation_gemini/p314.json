@@ -1,0 +1,64 @@
+{
+ "results": [
+  {
+   "id": 199,
+   "found_on_page": true,
+   "printed_form": "cibat",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 200,
+   "found_on_page": true,
+   "printed_form": "bibis,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  },
+  {
+   "id": 201,
+   "found_on_page": true,
+   "printed_form": "merum.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "period attached"
+  },
+  {
+   "id": 202,
+   "found_on_page": true,
+   "printed_form": "iratum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 203,
+   "found_on_page": true,
+   "printed_form": "excidio",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 314,
+ "items": [
+  199,
+  200,
+  201,
+  202,
+  203
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2249,
+  "output_tokens": 182,
+  "thoughts_tokens": 0,
+  "usd": 0.0023692500000000003,
+  "credits": 0.47385000000000005,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:33.377871+00:00",
+  "attempt": 1,
+  "n_items": 5
+ }
+}

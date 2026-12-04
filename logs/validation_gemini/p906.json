@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 583,
+   "found_on_page": true,
+   "printed_form": "fugens",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with true f: fugens (printer error for sugens)"
+  }
+ ],
+ "phys_page": 906,
+ "items": [
+  583
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1926,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.00163575,
+  "credits": 0.32715,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:25.620366+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

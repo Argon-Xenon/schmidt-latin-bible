@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 177,
+   "found_on_page": true,
+   "printed_form": "iverat",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: ive- / rat"
+  }
+ ],
+ "phys_page": 273,
+ "items": [
+  177
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1956,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.001647,
+  "credits": 0.3294,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:17.768033+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

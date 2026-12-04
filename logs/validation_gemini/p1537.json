@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1141,
+   "found_on_page": true,
+   "printed_form": "stoas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1142,
+   "found_on_page": true,
+   "printed_form": "sanato",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed ſanato"
+  }
+ ],
+ "phys_page": 1537,
+ "items": [
+  1141,
+  1142
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2003,
+  "output_tokens": 78,
+  "thoughts_tokens": 0,
+  "usd": 0.0017947500000000001,
+  "credits": 0.35895,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:12.727251+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1004,
+   "found_on_page": true,
+   "printed_form": "prostraverunt",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed prostraverunt"
+  },
+  {
+   "id": 1005,
+   "found_on_page": true,
+   "printed_form": "sexcentos",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 1006,
+   "found_on_page": true,
+   "printed_form": "amens",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1378,
+ "items": [
+  1004,
+  1005,
+  1006
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2141,
+  "output_tokens": 118,
+  "thoughts_tokens": 0,
+  "usd": 0.0020482499999999997,
+  "credits": 0.40964999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:36.634498+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

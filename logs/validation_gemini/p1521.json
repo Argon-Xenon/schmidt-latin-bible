@@ -1,0 +1,55 @@
+{
+ "results": [
+  {
+   "id": 1130,
+   "found_on_page": true,
+   "printed_form": "improlis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1131,
+   "found_on_page": true,
+   "printed_form": "improlis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1132,
+   "found_on_page": true,
+   "printed_form": "improlis.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "followed by period"
+  },
+  {
+   "id": 1133,
+   "found_on_page": true,
+   "printed_form": "cœnis.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "followed by period"
+  }
+ ],
+ "phys_page": 1521,
+ "items": [
+  1130,
+  1131,
+  1132,
+  1133
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2269,
+  "output_tokens": 158,
+  "thoughts_tokens": 0,
+  "usd": 0.0022942500000000003,
+  "credits": 0.45885000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:07.659706+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

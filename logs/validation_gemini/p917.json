@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 592,
+   "found_on_page": true,
+   "printed_form": "vendens;",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "followed by semicolon"
+  }
+ ],
+ "phys_page": 917,
+ "items": [
+  592
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1969,
+  "output_tokens": 42,
+  "thoughts_tokens": 0,
+  "usd": 0.0016342499999999999,
+  "credits": 0.32685,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:28.593890+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

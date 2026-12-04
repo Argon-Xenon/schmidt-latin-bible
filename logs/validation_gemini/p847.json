@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 524,
+   "found_on_page": true,
+   "printed_form": "ſpolio.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with period; OCR omitted period"
+  },
+  {
+   "id": 525,
+   "found_on_page": true,
+   "printed_form": "alitis.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with period"
+  },
+  {
+   "id": 526,
+   "found_on_page": true,
+   "printed_form": "eloquitur:",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "followed by colon"
+  }
+ ],
+ "phys_page": 847,
+ "items": [
+  524,
+  525,
+  526
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2030,
+  "output_tokens": 124,
+  "thoughts_tokens": 0,
+  "usd": 0.0019875,
+  "credits": 0.3975,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:04.034872+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

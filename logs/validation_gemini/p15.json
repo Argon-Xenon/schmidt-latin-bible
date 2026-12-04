@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 4,
+   "found_on_page": true,
+   "printed_form": "codicum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 5,
+   "found_on_page": true,
+   "printed_form": "domesticos",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "broken at line end: domesti- / cos"
+  }
+ ],
+ "phys_page": 15,
+ "items": [
+  4,
+  5
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2220,
+  "output_tokens": 80,
+  "thoughts_tokens": 0,
+  "usd": 0.001965,
+  "credits": 0.393,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:03:46.968037+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

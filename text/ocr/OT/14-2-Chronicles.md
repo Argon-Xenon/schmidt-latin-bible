@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 614-665 (52 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 614-665 (52 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 590 | phys 614 | good -->
 # II. CHRONICORUM.
@@ -91,7 +91,7 @@ Porrò fecit altare æris; viginti ulnæ longitudo ejus, & viginti ulnæ latitud
 19. Sed fecit [c] Schelomoh omnia vasa, (quæ in) domo DEI; & altare auri, & mensas, & super iis panem facierum;
 20. Et candelabra ac lucernas eorum, ad incendendum has juxta jus coràm adyto, (ex) auro optimo:
 21. Et florem, & lucernas, & forcipes (ex) auro, quod perfectiones auri:
-22. Et psalteria, & crateres, & acetabula, & acerras (ex) auro optimo: & ostio domus januas ejus interioteriores
+22. Et psalteria, & crateres, & acetabula, & acerras (ex) auro optimo: & ostio domus januas ejus interiores
 <!-- p. 595 | phys 619 | good -->
 pro Sancto Sanctorum, & januas domus pro templo (ex) auro.
 
@@ -268,7 +268,7 @@ ET [a] ivit quidem Rechabeam Schechemum; Schechemum enim venerunt universus Jisr
 12. Cùm ergò venit Jerobeamus & omnis populus ad Rechabeamum in die tertio, sicut locutus fuerat Rex, dicendo; Revertimini ad me in die tertio:
 13. Respondit [b] eis Rex durùm: dereliquit enim Rex Rechabeamus consilium Seniorum;
 14. Locutus autem est ad illos juxta consilium Juniorum, dicendo; Pater meus aggravavit jugum vestrum; ego verò addam super illud; Pater meus castigavit vos scuticis, ego verò scorpionibus.
-15. Sic non obedivit Rex populo: fuit namque caussa à - cum DEO, ut confirmaret JEHOVAH verbum Suum, quòd [c] locutus erat per manum Achijæ Schilonitæ ad Jerobeamum, filium Nebati.
+15. Sic non obedivit Rex populo: fuit namque causa à - cum DEO, ut confirmaret JEHOVAH verbum Suum, quòd [c] locutus erat per manum Achijæ Schilonitæ ad Jerobeamum, filium Nebati.
 16. Cùm ergò universus Jisraël viderent, quòd non obedivisset Rex illis; responderunt populus Regi, dicendo; quid nobis partis in Davide? neque hæreditas (est nobis) in filio Jischaji: vir (eat) ad tentoria tua, ô Jisraël: nunc prospice domui tuæ, David. Ita abivit totus Jisraël in tentoria sua.
 17. (Quod ad) filios tamen Jisraëlis, habitantes in urbibus Jehudæ; regnavit super eos Rechabeamus.
 18. Misit quidem [d] Rex Rechabeamus Hadoramum, qui super tributum (erat:) sed lapidarunt eum filii Jisraëlis lapide, ut mortuus sit: quare Rex Rechabeamus confirmavit se, ad ascendendum in currum, ad fugiendum Hierosolymam.
@@ -336,7 +336,7 @@ IN [a] anno octavo decimo, (qui erat) Regi Jerobeamo, Rex factus est Abijah supe
 7. Congregatiq; sunt ad eum viri vani, filii Belial, & corroborarunt se contra Rechabeamum, filium Schelomonis; cùm Rechabeamus puer esset, & mollis corde, nec consistere posset coràm illis.
 8. Jam ergò vos (estis) dicentes, corroboraturos vos coràm regno JEHOVÆ, (quod) in manu filiorum Davidis; & (estis) quidem vos multitudo magna; sed vobiscum (sunt) vituli auri, quos fecit vobis Jerobeamus in Deos.
 9. Nonne (verò) expulistis Sacerdotes JEHOVÆ, filios Aharonis, & Levitas; & fecistis [c] vobis Sacerdotes, sicut populi terrarum? omnis (scil.) qui venit ad implendum manum suam per Juvencum, filium bovis, & arietes septem, factus est Sacerdos iis, qui Dii non (sunt.)
-10. At nos (quod attinet;) JEHOVAH (est) DEUS noster, quem non deseruinus; & Sacerdotes, ministri JEHOVÆ, filii Aharonis & Levitæ, (sunt) in ministerio:
+10. At nos (quod attinet;) JEHOVAH (est) DEUS noster, quem non deseruimus; & Sacerdotes, ministri JEHOVÆ, filii Aharonis & Levitæ, (sunt) in ministerio:
 11. Ita ut (sint) adolentes JEHOVÆ holocausta singulis matutis & singulis vesperis, & suffimentum aromatum; præter propositionem panis super mensa pura, & candelabrum auri, lucernasque ejus, ad accendendum singulis vesperis; custodientes enim (sumus) nos custodiam JEHOVÆ, DEI nostri: vos autem deseruistis Eum.
 12. Ecce, ergò, nobiscum in principio (est) DEUS, & Sacerdotes Ejus, & tubæ vociferationis, ad vociferandum
 <!-- p. 607 | phys 631 | good -->
@@ -447,7 +447,7 @@ ITaque erant Jehoschaphato divitiæ & gloria juxta multitudinem: sed affinitatem
 2. Unde descendit [a] sub finem annorum (certorum) ad Achabum in Samariam: ubi mactavit illi Achabus pecudes & boves juxta multitudinem, populoque, qui cum illo: irritavit verò illum, ad adscendendum contra Ramoth Gileadis.
 3. Dixit enim Achabus, Rex Jisraëlis, ad Jehoschaphatum, Regem Jehudæ; Ibisne mecum (in) Ramoth Gileadis; qui dixit ei; sicut ego, ita tu; & sicut populus tuus, populus meus (est;) ideò tecum (ero) in bello.
 4. Dixit tamen Jehoschaphatus ad Regem Jisraëlis; quære, quæso, hodiè verbum JEHOVÆ.
-5. Congregavit ergò Rex Jisraëlis Prophetas, quadringentos viros, dixitque ad eos; Num ire debemus ad Ramoth Gileadis in bellum; an omittere? qui dixerunt; adscende: dabit enim DEUS (eam) in manum Regis.
+5. Congregavit ergò Rex Jisraëlis Prophetas, quadringentos viros, dixitque ad eos; Num ire debemus ad Ramoth Gileadis in bellum; an omittere? qui dixerunt; ascende: dabit enim DEUS (eam) in manum Regis.
 6. Sed dixit Jehoschaphatus; Annon (est) hîc Propheta JEHOVÆ amplius, ut quæramus ex illo?
 7. Tùm dixit Rex Jisraëlis ad Jehoschaphatum; Adhuc (est) vir unus, ad quærendum JEHOVAM ex illo: verum ego odi eum: quia ille non (est) prophetans de me in bonum, sed omnibus
 <!-- p. 612 | phys 636 | good -->
@@ -589,7 +589,7 @@ Sed [a] in anno septimo confortavit se Jehojadah, accepitque Principes centuriar
 2. Qui circumiverunt per Jehudam, & congregarunt Levitas ex omnibus urbibus Jehudæ; itemque capita Patrum, (quæ erant) Jisraëli. Cumque venerunt Hierosolymam:
 3. Excidit tota congregatio fœdus in domo DEI cum Rege: quia dixit (Jehojadah) illis; Ecce, filius Regis
 <!-- p. 619. | phys 643 | good -->
-gis regnabit; sicut locutus est JEHOVAH super filiis Davidis.
+regnabit; sicut locutus est JEHOVAH super filiis Davidis.
 4. Hoc (est) verbum, quod facietis; Tertia (pars) de vobis ingredientes Sabbatho (eritis;) quoad Sacerdotes, & quoad Levitas; (&) quoad Janitores liminum;
 5. Et tertia (pars erit) in domo Regis; & tertia (pars) in porta fundamenti: omnis autem populus in atriis domus JEHOVÆ.
 6. Ne autem ingreditor (quisquam) domum JEHOVÆ, nisi Sacerdotes, & ministrantes, (qui) Levitæ; hi ingredientur, quia sanctitas illi (sunt:) omnis autem populus custodiat custodiam JEHOVÆ.

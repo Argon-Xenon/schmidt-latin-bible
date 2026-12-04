@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 500,
+   "found_on_page": true,
+   "printed_form": "repudiaſti",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: re-pudiaſti"
+  }
+ ],
+ "phys_page": 809,
+ "items": [
+  500
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1924,
+  "output_tokens": 52,
+  "thoughts_tokens": 0,
+  "usd": 0.001638,
+  "credits": 0.3276,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:59.898517+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

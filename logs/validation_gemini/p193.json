@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 141,
+   "found_on_page": true,
+   "printed_form": "vestrū",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with macron/tilde over u (vestrū)"
+  }
+ ],
+ "phys_page": 193,
+ "items": [
+  141
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1952,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.0016515,
+  "credits": 0.3303,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:03.838159+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

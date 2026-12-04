@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 895-962 (68 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 895-962 (68 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (1) | phys 895 | good -->
 # JESAIAS.
@@ -392,7 +392,7 @@ ONus [a] Moabi. Utique noctu vastata est Ar, Moabus excisus est: Utique noctu va
 4. Et clamavit Cheschbon, & Elealeh, usque ad Jahazam audita est vox eorum. Proptereà armati Moabi vociferabuntur; anima ejus ægra erit sibi.
 5. Cor meum super Moabo clamat: profugi (enim) ejus usque ad Zoar (sunt sicut) vitula trima, (quæ fugata vociferatur.) Nam ascensum Luchith (quod attinet;) ascendet cum fletu in eo: quia (in) via Choronajim clamorem confractionis excitabunt.
 6. Nam aquæ Nimrim desolationes erunt; eò quòd exaruit gramen, consumta est herba, olus non est.
-7. Proptereà abundans (quod) fecit: & depositum eorum, super torrentem salicuum asportabunt ea.
+7. Proptereà abundans (quod) fecit: & depositum eorum, super torrentem salicum asportabunt ea.
 8. Nam circumdedit clamor terminum Moabi; usque ad Eglajim (est) ejulatus ejus, & (usq; ad) Beer Elim ejulatus ejus.
 9. Quia aquæ Dimonis plenæ sunt sanguinis: Dimoni enim ponam additamenta (malorum; scilicet) evasioni Moabi leonem, & reliquiis terræ.
 10. Mittite agnum dominatoris terræ de petra versus desertum, ad montem filiæ Zijonis.
@@ -1059,7 +1059,7 @@ tinguet: in veritatem (autem) proferet judicium.
 ## CAP. XLIII.
 {summary omitted}
 Jam verò sic dixit JEHOVAH, Creator tuus, ô Jacob, & Formator tuus, ô JIsraël; ne timeto: nam redemi te, vocavi nomine tuo; Mihi tu (es.)
-2. Quum transibis per aquas, tecum Ego (ero;) & (quum) per fluvios, non submergent te: quum ibis per ignem, non (tamen) adureris, & flamma non incendette.
+2. Quum transibis per aquas, tecum Ego (ero;) & (quum) per fluvios, non submergent te: quum ibis per ignem, non (tamen) adureris, & flamma non incendet te.
 3. Nam Ego (sum) JEHOVAH DEUS tuus; Sanctus JIsraëlis, Salvator tuus: (qui) dedi expiationem tui Ægyptum; Kusch (Æthiopiam) & Sebam loco tui.
 4. Proptereà quòd pretiosus fuisti in oculis Meis, gratiosus factus es, ut Ego amem te: ideò dabo hominem loco tui, & populos pro anima tua.
 5. Ne (itaq;) timeto, quia tecum Ego (sum: imò) ab oriente adducam semen tuum, & ab occidente colligam te.

@@ -1,0 +1,55 @@
+{
+ "results": [
+  {
+   "id": 982,
+   "found_on_page": true,
+   "printed_form": "edixit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 983,
+   "found_on_page": true,
+   "printed_form": "zelotem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 984,
+   "found_on_page": true,
+   "printed_form": "accipiente",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 985,
+   "found_on_page": true,
+   "printed_form": "nothum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1364,
+ "items": [
+  982,
+  983,
+  984,
+  985
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2185,
+  "output_tokens": 147,
+  "thoughts_tokens": 0,
+  "usd": 0.00219,
+  "credits": 0.438,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:26.473164+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

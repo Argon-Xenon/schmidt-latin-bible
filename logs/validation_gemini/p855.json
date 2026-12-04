@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 535,
+   "found_on_page": true,
+   "printed_form": "lusus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'lufus'"
+  }
+ ],
+ "phys_page": 855,
+ "items": [
+  535
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1947,
+  "output_tokens": 43,
+  "thoughts_tokens": 0,
+  "usd": 0.0016215,
+  "credits": 0.3243,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:07.809298+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

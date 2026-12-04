@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 0,
+   "found_on_page": true,
+   "printed_form": "huic",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "from 'huic obedietis' (split across lines as hu- / ic)"
+  }
+ ],
+ "phys_page": 7,
+ "items": [
+  0
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2070,
+  "output_tokens": 89,
+  "thoughts_tokens": 2117,
+  "usd": 0.009825,
+  "credits": 1.965,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:01.580541+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 662,
+   "found_on_page": true,
+   "printed_form": "corbis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 663,
+   "found_on_page": true,
+   "printed_form": "corbis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 994,
+ "items": [
+  662,
+  663
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2028,
+  "output_tokens": 73,
+  "thoughts_tokens": 0,
+  "usd": 0.00179475,
+  "credits": 0.35895,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:39.419212+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

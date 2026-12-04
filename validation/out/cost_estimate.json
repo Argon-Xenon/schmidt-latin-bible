@@ -1,0 +1,113 @@
+{
+ "A_unknown_P1+P2": {
+  "reocr_flagged_pages_only_credits": 478,
+  "reocr_flagged_pages_only_usd": 2.39,
+  "occurrences": 445,
+  "distinct_pages": 348,
+  "distinct_verses": 424,
+  "avg_verse_tokens": 83,
+  "per_occurrence_crop_usd": [
+   0.4,
+   0.68
+  ],
+  "per_page_batch_usd": [
+   0.46,
+   0.86
+  ],
+  "per_verse_crop_usd": 0.41,
+  "credits_per_occurrence_crop": [
+   80,
+   136
+  ],
+  "credits_per_page_batch": [
+   92,
+   172
+  ],
+  "credits_per_verse": 82
+ },
+ "D_A+accepted_but_suspicious(recommended tier 1)": {
+  "reocr_flagged_pages_only_credits": 1144,
+  "reocr_flagged_pages_only_usd": 5.72,
+  "occurrences": 1298,
+  "distinct_pages": 834,
+  "distinct_verses": 1224,
+  "avg_verse_tokens": 61,
+  "per_occurrence_crop_usd": [
+   1.14,
+   1.96
+  ],
+  "per_page_batch_usd": [
+   1.14,
+   2.12
+  ],
+  "per_verse_crop_usd": 1.17,
+  "credits_per_occurrence_crop": [
+   228,
+   392
+  ],
+  "credits_per_page_batch": [
+   228,
+   424
+  ],
+  "credits_per_verse": 233
+ },
+ "B_A+rare_capitalised_names(P3+P4)": {
+  "reocr_flagged_pages_only_credits": 1273,
+  "reocr_flagged_pages_only_usd": 6.37,
+  "occurrences": 3487,
+  "distinct_pages": 928,
+  "distinct_verses": 2503,
+  "avg_verse_tokens": 52,
+  "per_occurrence_crop_usd": [
+   3.04,
+   5.24
+  ],
+  "per_page_batch_usd": [
+   1.7,
+   3.07
+  ],
+  "per_verse_crop_usd": 2.37,
+  "credits_per_occurrence_crop": [
+   608,
+   1047
+  ],
+  "credits_per_page_batch": [
+   341,
+   613
+  ],
+  "credits_per_verse": 474
+ },
+ "C_B+accepted_but_suspicious": {
+  "reocr_flagged_pages_only_credits": 1700,
+  "reocr_flagged_pages_only_usd": 8.5,
+  "occurrences": 4340,
+  "distinct_pages": 1239,
+  "distinct_verses": 3274,
+  "avg_verse_tokens": 52,
+  "per_occurrence_crop_usd": [
+   3.78,
+   6.52
+  ],
+  "per_page_batch_usd": [
+   2.2,
+   3.98
+  ],
+  "per_verse_crop_usd": 3.1,
+  "credits_per_occurrence_crop": [
+   756,
+   1303
+  ],
+  "credits_per_page_batch": [
+   441,
+   796
+  ],
+  "credits_per_verse": 620
+ },
+ "full_text_pass_reference": {
+  "pages": 1760,
+  "usd_per_page": 0.00686,
+  "credits_per_page": 1.37,
+  "total_usd": 12.08,
+  "total_credits": 2415
+ }
+}

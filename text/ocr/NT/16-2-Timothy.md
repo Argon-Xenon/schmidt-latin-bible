@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1696-1699 (4 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1696-1699 (4 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 291 | phys 1696 | good -->
 # EPISTOLA PAULI AD TIMOTHEUM II.
@@ -8,7 +8,7 @@
 PAulus Apostolus JESU CHRISTI per voluntatem DEI, juxta promissionem vitæ, quæ in CHRISTO JESU:
 2. Timotheo dilecto filio : Gratia, misericordia, pax à DEO Patre, & CHRISTO JESU Domino nostro.
 
-3. Gratiam habeo DEO, cui servio à majoribus, [a] in purâ conscientia, quòd indefinentem habeam de te mentionem in supplicationibus meis noctu diuque.
+3. Gratiam habeo DEO, cui servio à majoribus, [a] in purâ conscientia, quòd indesinenter habeam de te mentionem in supplicationibus meis noctu diuque.
 4. Desiderans te videre, memor tuarum lachrymarum, ut gaudio implear;
 5. In memoriam revocans eam, quæ in te (est) infucatam fidem, quæ inhabitavit prius in avia tua Loïde, & matre tua Eunike: persuasus verò sum, quòd etiam in te.
 6. Propter quam causam commonefacio te, ut exsuscites donum DEI, quod est in te per impositionem manuum mearum.

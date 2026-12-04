@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 936,
+   "found_on_page": true,
+   "printed_form": "Orientes,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "includes comma in text, or simply Orientes"
+  },
+  {
+   "id": 937,
+   "found_on_page": true,
+   "printed_form": "ducendi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "split across line as ducen- / di"
+  }
+ ],
+ "phys_page": 1307,
+ "items": [
+  936,
+  937
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2003,
+  "output_tokens": 154,
+  "thoughts_tokens": 0,
+  "usd": 0.00207975,
+  "credits": 0.41595,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:36.428577+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

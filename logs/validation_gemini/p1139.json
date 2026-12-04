@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 770,
+   "found_on_page": true,
+   "printed_form": "profundarunt",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "split across line break: pro-fundarunt"
+  }
+ ],
+ "phys_page": 1139,
+ "items": [
+  770
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1918,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.001626,
+  "credits": 0.3252,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:50.472005+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

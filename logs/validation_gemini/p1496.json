@@ -1,0 +1,27 @@
+{
+ "results": [
+  {
+   "id": 1106,
+   "found_on_page": true,
+   "printed_form": "edens",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 1496,
+ "items": [
+  1106
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1929,
+  "output_tokens": 36,
+  "thoughts_tokens": 137,
+  "usd": 0.0020955,
+  "credits": 0.41910000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:10.707706+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

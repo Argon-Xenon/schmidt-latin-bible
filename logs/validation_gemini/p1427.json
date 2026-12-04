@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1054,
+   "found_on_page": true,
+   "printed_form": "trem",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "continuation from previous page: 'matrem.' / 'trem.'"
+  },
+  {
+   "id": 1055,
+   "found_on_page": true,
+   "printed_form": "stupra",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'ſtupra'"
+  }
+ ],
+ "phys_page": 1427,
+ "items": [
+  1054,
+  1055
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2011,
+  "output_tokens": 91,
+  "thoughts_tokens": 0,
+  "usd": 0.0018495,
+  "credits": 0.3699,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:57.176645+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

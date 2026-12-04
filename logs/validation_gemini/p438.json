@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 277,
+   "found_on_page": true,
+   "printed_form": "sepeliverant",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s printed as sepeliverant"
+  }
+ ],
+ "phys_page": 438,
+ "items": [
+  277
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2011,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.00168825,
+  "credits": 0.33765,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:46.588055+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

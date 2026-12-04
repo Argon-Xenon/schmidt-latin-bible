@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 25-100 (76 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 25-100 (76 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 1 | phys 25 | good -->
 # GENESIS.
@@ -547,7 +547,7 @@ Posteà apparuit ipsi JEHOVAH in planitiebus Mamre: (Erat) autem ille sedens (ad
 18. Cùm tamen Abrahamus omninò futurus sit in gentem magnam & numerosam, & futurum, [e] ut benedicatur in ipso omnibus gentibus terræ.
 19. Quia novi eum: proptereà quòd præcepturus est filiis suis, & domui suæ post se, ut custodiant viam JEHOVÆ, ad faciendum justitiam & judicium; ut adducat JEHOVAH super Abrahamum (id,) quod locutus est de eo.
 20. Dixit itaque JEHOVAH; [f] Clamor Sodomæ & Amoræ multiplicatus est, & peccatum eorum valdè grave factum.
-21. Quare descendam, & videbo, num juxta clamorem adversùs illam, qui venit ad Me, fecerint consumationem: quòd si non, cognoscam (etiam.)
+21. Quare descendam, & videbo, num juxta clamorem adversùs illam, qui venit ad Me, fecerint consummationem: quòd si non, cognoscam (etiam.)
 22. Interim respexerunt inde viri (duo reliqui,) & iverunt Sodomam: Abrahamus autem adhuc stabat coram JEHOVAH.
 23. Accessitque (ad Hunc) Abrahamus, & dixit; Num etiam consumes justum cum impio?
 24. Fortè sunt quinquaginta justi in medio urbis: num etiam consumes, nec parces loco, propter quinquaginta justos, qui in medio ejus?
@@ -1612,7 +1612,7 @@ Annon scivistis, quòd certò divinet vir, qui sicut ego?
 25. Cumque diceret pater noster; revertimini, emite nobis aliquid cibi:
 26. Diximus; non poterimus descendere: sin fuerit frater noster minimus nobiscum, descendemus: quia non poterimus videre facies Viri, si frater noster minimus non fuerit nobiscum.
 27. Sed dixit servus tuus, pater meus, ad nos; Vos scitis; quòd duos pepererit mihi uxor mea;
-28. Unus verò egressus sit à me; [c] dixerimque, certè discerpendod discerptus est: neque enim vidi eum hucusque.
+28. Unus verò egressus sit à me; [c] dixerimque, certè discerpendo discerptus est: neque enim vidi eum hucusque.
 29. Quòd si sumeretis etiam hunc à-cum faciebus meis, accideretque ipsi exitium: demitteretis senium meum in malo ad manes.
 30. Jam itaque, si venirem ad servum tuum, patrem meum, nec puer esset nobiscum; cùm anima ejus devincta sit cum anima hujus:
 31. Futurum esset, quum videret, quòd non (adesset) puer, ut moreretur; quomodo demitterent servi tui senium servi tui, patris nostri, cum mœrore ad manes.

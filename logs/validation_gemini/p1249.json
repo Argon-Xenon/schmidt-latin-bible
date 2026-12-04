@@ -1,0 +1,55 @@
+{
+ "results": [
+  {
+   "id": 872,
+   "found_on_page": true,
+   "printed_form": "necessario",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 873,
+   "found_on_page": true,
+   "printed_form": "eripis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 874,
+   "found_on_page": true,
+   "printed_form": "virus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 875,
+   "found_on_page": true,
+   "printed_form": "urit,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  }
+ ],
+ "phys_page": 1249,
+ "items": [
+  872,
+  873,
+  874,
+  875
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2147,
+  "output_tokens": 145,
+  "thoughts_tokens": 0,
+  "usd": 0.002154,
+  "credits": 0.4308,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:17.326169+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

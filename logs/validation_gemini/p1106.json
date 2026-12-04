@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 745,
+   "found_on_page": true,
+   "printed_form": "quartas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 746,
+   "found_on_page": true,
+   "printed_form": "mundes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1106,
+ "items": [
+  745,
+  746
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2066,
+  "output_tokens": 73,
+  "thoughts_tokens": 0,
+  "usd": 0.0018232500000000002,
+  "credits": 0.36465000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:00.684395+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

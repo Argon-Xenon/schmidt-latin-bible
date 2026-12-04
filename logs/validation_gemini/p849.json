@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 529,
+   "found_on_page": true,
+   "printed_form": "exaltet te",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "space between words"
+  }
+ ],
+ "phys_page": 849,
+ "items": [
+  529
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1916,
+  "output_tokens": 42,
+  "thoughts_tokens": 0,
+  "usd": 0.0015945,
+  "credits": 0.3189,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:06.997208+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

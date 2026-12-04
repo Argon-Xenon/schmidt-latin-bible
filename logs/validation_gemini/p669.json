@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 406,
+   "found_on_page": true,
+   "printed_form": "bano",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "continuation of Li-bano from previous page"
+  },
+  {
+   "id": 407,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 669,
+ "items": [
+  406,
+  407
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2081,
+  "output_tokens": 83,
+  "thoughts_tokens": 0,
+  "usd": 0.001872,
+  "credits": 0.3744,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:55.060885+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

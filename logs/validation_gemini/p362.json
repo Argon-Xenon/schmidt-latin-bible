@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 223,
+   "found_on_page": true,
+   "printed_form": "vene-",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends at line-break vene- (catchword ne-)"
+  }
+ ],
+ "phys_page": 362,
+ "items": [
+  223
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1959,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.0016567499999999998,
+  "credits": 0.33135,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:09.461347+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 685,
+   "found_on_page": true,
+   "printed_form": "propinquas.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "v. 24 (left column)"
+  },
+  {
+   "id": 686,
+   "found_on_page": true,
+   "printed_form": "ridens.)",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "v. 27 (left column)"
+  },
+  {
+   "id": 687,
+   "found_on_page": true,
+   "printed_form": "pertigerunt;",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "v. 32 (right column)"
+  }
+ ],
+ "phys_page": 1028,
+ "items": [
+  685,
+  686,
+  687
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2228,
+  "output_tokens": 138,
+  "thoughts_tokens": 0,
+  "usd": 0.0021885,
+  "credits": 0.4377,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:34.073935+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

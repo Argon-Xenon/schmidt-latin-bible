@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 478,
+   "found_on_page": true,
+   "printed_form": "potas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 772,
+ "items": [
+  478
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1919,
+  "output_tokens": 38,
+  "thoughts_tokens": 0,
+  "usd": 0.00158175,
+  "credits": 0.31635,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:49.821622+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

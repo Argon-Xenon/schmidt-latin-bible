@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 39,
+   "found_on_page": true,
+   "printed_form": "consummationem",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with a macron over the m: consumātionem"
+  }
+ ],
+ "phys_page": 46,
+ "items": [
+  39
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1941,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.001647,
+  "credits": 0.3294,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:44.736691+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

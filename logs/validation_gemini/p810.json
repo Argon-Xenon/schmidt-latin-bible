@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 501,
+   "found_on_page": true,
+   "printed_form": "parma",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 502,
+   "found_on_page": true,
+   "printed_form": "inquiet",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "italicized in text"
+  },
+  {
+   "id": 503,
+   "found_on_page": true,
+   "printed_form": "decachordio",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 810,
+ "items": [
+  501,
+  502,
+  503
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2044,
+  "output_tokens": 113,
+  "thoughts_tokens": 0,
+  "usd": 0.0019567499999999997,
+  "credits": 0.3913499999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:01.003100+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

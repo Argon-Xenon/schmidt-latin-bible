@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 347,
+   "found_on_page": true,
+   "printed_form": "venerint",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword 'nerint' repeated by OCR"
+  }
+ ],
+ "phys_page": 535,
+ "items": [
+  347
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1954,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.0016455,
+  "credits": 0.3291,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:36.740821+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1117,
+   "found_on_page": true,
+   "printed_form": "sues",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1118,
+   "found_on_page": true,
+   "printed_form": "vocer",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1119,
+   "found_on_page": true,
+   "printed_form": "vocer",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1512,
+ "items": [
+  1117,
+  1118,
+  1119
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2068,
+  "output_tokens": 111,
+  "thoughts_tokens": 0,
+  "usd": 0.00196725,
+  "credits": 0.39344999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:08.828778+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

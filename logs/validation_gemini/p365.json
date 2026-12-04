@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 226,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'seorsim' with long s"
+  },
+  {
+   "id": 227,
+   "found_on_page": true,
+   "printed_form": "tostus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'tostus' with long s"
+  }
+ ],
+ "phys_page": 365,
+ "items": [
+  226,
+  227
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2100,
+  "output_tokens": 92,
+  "thoughts_tokens": 0,
+  "usd": 0.00192,
+  "credits": 0.384,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:19.164860+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

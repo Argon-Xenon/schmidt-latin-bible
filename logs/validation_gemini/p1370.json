@@ -1,0 +1,64 @@
+{
+ "results": [
+  {
+   "id": 990,
+   "found_on_page": true,
+   "printed_form": "hypocrisin",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 991,
+   "found_on_page": true,
+   "printed_form": "diros",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 992,
+   "found_on_page": true,
+   "printed_form": "transgrediendum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "single s printed: trans-grediendum"
+  },
+  {
+   "id": 993,
+   "found_on_page": true,
+   "printed_form": "pyræ",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 994,
+   "found_on_page": true,
+   "printed_form": "solvis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed ſolvis"
+  }
+ ],
+ "phys_page": 1370,
+ "items": [
+  990,
+  991,
+  992,
+  993,
+  994
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2357,
+  "output_tokens": 195,
+  "thoughts_tokens": 0,
+  "usd": 0.0024990000000000004,
+  "credits": 0.4998000000000001,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:42.458617+00:00",
+  "attempt": 2,
+  "n_items": 5
+ }
+}

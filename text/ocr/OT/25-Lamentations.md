@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1039-1045 (7 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1039-1045 (7 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (145.) | phys 1039 | good -->
 # THRENORUM.
@@ -24,7 +24,7 @@ ossa mea, & dominatus est ei: expandit rete pedibus meis, repulit me retrorsum; 
 16. Propter hæc ego (sum) plorans; oculus meus, oculus meus descendit aquis; quia procul est à me consolans, recreans animam meam: facti (namq;) sunt filii mei devastati; eò quòd invaluerit hostis.
 17. Expandit Zijon manus suas, non (tamen est) consolator illi: præcepit (enim) JEHOVAH contra Jacobum circum eum hostibus ejus: inter quos Hierosolyma facta est in menstruam.
 18. Justus (tamen) JEHOVAH est, quia ori ejus rebellis fui. Audite, quæso, omnes populi, & videte dolorem meum: (nam) virgines meæ, & juvenes mei iverunt in captivitatem.
-19. Clamavi (quidem) ad amasios meos, (sed) illi deceperuut me: (unde) Sacerdotes mei & Seniores mei in urbe expirarunt; quia quæsiverunt (frustra) cibum sibi, quo recrearent animam suam.
+19. Clamavi (quidem) ad amasios meos, (sed) illi deceperunt me: (unde) Sacerdotes mei & Seniores mei in urbe expirarunt; quia quæsiverunt (frustra) cibum sibi, quo recrearent animam suam.
 20. Vide (ergò,) JEHOVAH, quia angustia mihi; viscera mea conturbata sunt; conversum est cor meum in medio mei; eò quòd rebellando rebellavi: (unde) foris orbavit gladius, in domo (autem) sicut mors (fuit.)
 21. Audiverunt (quidem,) quòd ingemiscens ego (essem,) non (tamen) consolator mihi (fuit: quin) omnes hostes mei audiverunt malum meum, (&) gavisi sunt: sed Tu, (ô Jehovah,) facies: adduces diem, (quem) vocabis, ut sint sicut ego.
 22. Veniet omne malum eorum ante Te, faciesque illis, sicut fecisti mihi ob omnes prævaricationes meas, quia multi (sunt) gemitus mei, & cor meum languidum.

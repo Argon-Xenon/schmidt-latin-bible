@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1174,
+   "found_on_page": true,
+   "printed_form": "evocavit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1598,
+ "items": [
+  1174
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1967,
+  "output_tokens": 40,
+  "thoughts_tokens": 219,
+  "usd": 0.0024465,
+  "credits": 0.48929999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:25.734546+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1079,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as seorſim"
+  }
+ ],
+ "phys_page": 1464,
+ "items": [
+  1079
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1937,
+  "output_tokens": 46,
+  "thoughts_tokens": 0,
+  "usd": 0.00162525,
+  "credits": 0.32505,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:54.458870+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

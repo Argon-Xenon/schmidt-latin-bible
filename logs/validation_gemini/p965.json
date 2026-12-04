@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 632,
+   "found_on_page": true,
+   "printed_form": "corrigians",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 633,
+   "found_on_page": true,
+   "printed_form": "pedi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 634,
+   "found_on_page": true,
+   "printed_form": "amabo",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 965,
+ "items": [
+  632,
+  633,
+  634
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2094,
+  "output_tokens": 109,
+  "thoughts_tokens": 0,
+  "usd": 0.00197925,
+  "credits": 0.39585000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:23.844056+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

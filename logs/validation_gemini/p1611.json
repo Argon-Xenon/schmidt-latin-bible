@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1188,
+   "found_on_page": true,
+   "printed_form": "admorsit",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "Acts 28:3"
+  }
+ ],
+ "phys_page": 1611,
+ "items": [
+  1188
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1932,
+  "output_tokens": 46,
+  "thoughts_tokens": 0,
+  "usd": 0.0016215,
+  "credits": 0.3243,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:23.225227+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 887-894 (7 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 887-894 (7 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 863 | phys 887 | good -->
 # CANTICUM CANTICORUM.
@@ -60,7 +60,7 @@ SUper cubili meo in montibus quæsivi (Eum,) quem diligit anima mea: quæsivi Eu
 
 ## CAP. IV.
 Ecce, tu (es) pulchra, amica mea; ecce, tu (es) pulchra: oculi tui (sunt sicut oculi) columbarum, ab-inter capillum tuum: crinis tuus (est) sicut grex caprarum, quæ dealbantur ex monte Gileadis.
-2. Dentes tui (sunt) sicut grex detonfarum, quæ ascenderunt à lavacro; quæ omnes gemelliparæ (sunt;) & abortiens non (est) inter illas.
+2. Dentes tui (sunt) sicut grex detonsarum, quæ ascenderunt à lavacro; quæ omnes gemelliparæ (sunt;) & abortiens non (est) inter illas.
 3. Sicut filum coccinei (sunt) labia tua, & sermo tuus suavis (est:) sicut frustum malogranati (est) tempus tuum ab-inter capillum tuum.
 4. Sicut turris Davidis (est) collum tuum, ædificata pro armariis; mille scuta suspensa (sunt) super ea, omnes clypei heroum.
 5. Duo ubera tua (sunt) sicut duo hinnuli, gemelli capreæ; pascentes inter lilia.

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 178,
+   "found_on_page": true,
+   "printed_form": "acuâs",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with circumflex: acuâs"
+  }
+ ],
+ "phys_page": 277,
+ "items": [
+  178
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1944,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.0016380000000000001,
+  "credits": 0.3276,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:20.985494+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1040,
+   "found_on_page": true,
+   "printed_form": "lacerent",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1041,
+   "found_on_page": true,
+   "printed_form": "putris",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1042,
+   "found_on_page": true,
+   "printed_form": "putris",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1413,
+ "items": [
+  1040,
+  1041,
+  1042
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2048,
+  "output_tokens": 112,
+  "thoughts_tokens": 0,
+  "usd": 0.0019560000000000003,
+  "credits": 0.39120000000000005,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:55.613768+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

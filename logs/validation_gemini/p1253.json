@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 883,
+   "found_on_page": true,
+   "printed_form": "rythmi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "has tilde over i: rythmĩ"
+  }
+ ],
+ "phys_page": 1253,
+ "items": [
+  883
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1946,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.0016395000000000001,
+  "credits": 0.3279,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:06.441624+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

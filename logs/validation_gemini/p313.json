@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 198,
+   "found_on_page": true,
+   "printed_form": "Meque",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 313,
+ "items": [
+  198
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1984,
+  "output_tokens": 38,
+  "thoughts_tokens": 0,
+  "usd": 0.0016305000000000002,
+  "credits": 0.32610000000000006,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:24.989186+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 768,
+   "found_on_page": true,
+   "printed_form": "",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "spurious repeat of line-end hyphenated -gento from preceding page (ar-gento)"
+  }
+ ],
+ "phys_page": 1135,
+ "items": [
+  768
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1956,
+  "output_tokens": 55,
+  "thoughts_tokens": 0,
+  "usd": 0.00167325,
+  "credits": 0.33465,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:59.155830+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

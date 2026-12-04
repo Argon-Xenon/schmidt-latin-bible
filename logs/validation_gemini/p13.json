@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1,
+   "found_on_page": true,
+   "printed_form": "elocuti",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 2,
+   "found_on_page": true,
+   "printed_form": "referta",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with long s/f: referta, meaning filled/stuffed"
+  },
+  {
+   "id": 3,
+   "found_on_page": true,
+   "printed_form": "eloquentes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 13,
+ "items": [
+  1,
+  2,
+  3
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2438,
+  "output_tokens": 118,
+  "thoughts_tokens": 0,
+  "usd": 0.002271,
+  "credits": 0.4542,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:03:43.393763+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

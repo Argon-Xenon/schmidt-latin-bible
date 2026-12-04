@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 572-614 (43 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 572-614 (43 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 548 | phys 572 | good -->
 # I. CHRONICORUM.
@@ -92,7 +92,7 @@ HI (sunt) filii [a] Jisraëlis: Rëuben, Schimeon, Levi, & Jehudah; Jissachar, &
 24. Post verò mortem Chezronis, in Kaleb Ephrathâ, cùm uxor (esset) Chezronis Abijah, peperit (hæc) illi Aschchurem, patrem Thekoæ.
 25. Porrò fuerunt filii Jerachmeelis,
 <!-- p. 551 | phys 575 | good -->
-elis, primogeniti Chezronis; primogenitus Ram, deinde Bunah, & Oren, & Ozem, Achijah.
+primogeniti Chezronis; primogenitus Ram, deinde Bunah, & Oren, & Ozem, Achijah.
 26. Fuit autem uxor alia Jerachmeeli, cujus nomen, Atarah; hæc (est) mater Onami.
 27. Fuerunt porrò filii Rami, primogeniti Jerachmeelis; Maaz, & Jamin, & Eker.
 28. Fuerunt autem filii Onami, Schammaj, & Jada; at filii Schammaj, Nadab, & Abischur.
@@ -552,7 +552,7 @@ CÆterùm hi (sunt,) qui venerunt ad Davidem in Ziklag, cùm adhuc conclusisset 
 13. Jirmejahu decimus; Machbannaj undecimus.
 14. Hi de filiis Gadis, capita exercitus ;
 <!-- p. 567 | phys 591 | good -->
-citus; unus super centum, (sit) minimus; magnus verò super mille.
+unus super centum, (sit) minimus; magnus verò super mille.
 15. Hi sunt, qui transiverunt Jordanem in mense primo, cùm ille (esset) implens super omnia litora sua, fugaruntque omnes valles versùs ortum & versùs occasum.
 16. Insuper venerunt de filiis Binjaminis, & Jehudæ, usque ad munimentum, ad Davidem.
 17. Exivit ergò David ante eos, & respondit, dixitque iis; si in pacem venistis ad me, ad adjuvandum me; erit mihi erga vos cor in unum: sin ad decipiendum me, (futuri) in hostes meos, cùm non (sit) violentia in manibus meis, videbit DEUS Patrum nostrorum, & redarguet.
@@ -565,7 +565,7 @@ citus; unus super centum, (sit) minimus; magnus verò super mille.
 23. Hi autem (sunt) numeri capitum armati (populi) ad exercitum, (qui postea) venerunt ad Davidem in Chebronem ad convertendum regnum Schaulis ad ipsum, juxta os JEHOVÆ.
 24. Filii Jehudæ, portantes scutum & hastam, sex millia & octingenti, armati exercitus.
 25. De filiis Schimeonis, potentes robore in exercitum, septem millia & centum.
-26. De filiis Levi, quatuor millia & fexcenti:
+26. De filiis Levi, quatuor millia & sexcenti:
 27. Jehojadah item princeps Aharoni; & cum eo tria millia & septingenti.
 28. Item Zadok, juvenis, potens robore; & domus Patris ejus, Principes, viginti & duo.
 29. Porrò de filiis Binjaminis, fratribus Schaulis, tria millia: nam hucusque major eorum pars retinebant observantiam domus Schaulis.
@@ -771,7 +771,7 @@ Factum est posteà, ut moreretur [a] Nachaschus, Rex filiorum Ammonis, regnaretq
 7. Ita conduxerunt sibi duo & triginta millia curruum, & Regem Maachæ, populumque ejus: qui venerunt, & castra metati sunt ante Medebam; filii autem Ammonis congregati sunt ex urbibus suis, veneruntque in bellum.
 8. Quod cùm audivit David, misit Joabum & totum exercitum fortium.
 9. Exiverunt itaque filii Ammonis, & ordinarunt bellum (ante) portam urbis; Reges autem, qui venerant, soli in agro.
-10. Cùm verò videret Joabus, quòd essent facies belli contra ipsum antrorsùm & retrorsum, elegit ex omni electo in JIsraële, ordinavitque contra Syros.
+10. Cùm verò videret Joabus, quòd essent facies belli contra ipsum antrorsum & retrorsum, elegit ex omni electo in JIsraële, ordinavitque contra Syros.
 11. Residuum autem populi dedit sub manum Abschaji, fratris sui, ut ordinarent (aciem) contra filios Ammonis.
 12. Deinde dixit; quum prævaluerit præ me Syria, esto mihi in salutem; quòd si filii Ammonis prævaluerint præ te, ego servabo te.
 13. Fortis esto, & confirmemus nos pro populo nostro, & pro urbibus DEI nostri: JEHOVAH autem, quod bonum in oculis Ipsius, faciet.
@@ -787,7 +787,7 @@ Factum est posteà, ut moreretur [a] Nachaschus, Rex filiorum Ammonis, regnaretq
 VErùm factum est [a] sub tempus revolutionis anni, sub tempus, quo exire solent Reges: duxit Joabus robur exercitus, & perdidit terram filiorum Ammonis; venitque, ac obsedit Rabbam; David tamen mansit in Hierosolyma. Percussit itaque Joabus Rabbam, & evertit eam.
 2. David autem sumsit [b] coronam Regis eorum desuper capite ejus; deprehenditque eam pondere talenti auri, inque eâ lapidem pretiosum: fuitque (posita) super caput Davidis;
 <!-- p. 577 | phys 601 | good -->
-vidis: sed prædam urbis eduxit numerosam valdè.
+sed prædam urbis eduxit numerosam valdè.
 3. Populum denique, qui in eâ, eduxit, & dominatus est per serram, & per tribulas ferri, & per secures. Atq; sic fecit David omnibus urbibus filiorum Ammonis. Posteà rediit David, & universus populus Hierosolymam.
 4. Factum porrò est posteà; ut existeret bellum in Geser cum Philisthæis: tunc [c] percussit Sibbechaj Chuschathita Sippajum de natis Raphæ; & humiliati sunt.
 5. Extitit verò amplius bellum cum Philisthæis: ubi percussit Elchanan, filius Jairis, Lachmium, fratrem Goliathi, Gitthitæ; (erat) autem lignum hastæ ejus sicut liciatorium textorum.
@@ -1078,7 +1078,7 @@ Denique dixit David Rex universæ congregationi: Schelomonem, filium meum, solum
 2. Ideò ex omnibus viribus meis præparavi pro domo DEI mei, aurum pro aureo, & argentum pro argenteo, & æs pro æreo, (&) ferrum pro ferreo, & ligna pro ligneis, lapides Sardonychis, & impletionum, lapides carbunculi, & acupicturæ, & omnis generis lapidem pretiosum, & lapides marmoris juxta multitudinem.
 3. Insuper etiam, cum delecter domo DEI mei, est mihi peculium (in) auro & argento: (quæ) dabo pro domo DEI mei, supra (id) omne, (quod) præparavi pro domo Sanctitatis.
 4. Ter mille talenta auri (scil.) de auro Ophiris; & septies mille talenta argenti purificati, ad obducendum parietes domorum.
-5. Aureis singulis, & argenteis singulis, & omni operi permanum fabrorum (sunto.) Et quis (est,) qui se spontaneum exhibuerit ad implendum manum suam hodiè JEHOVÆ?
+5. Aureis singulis, & argenteis singulis, & omni operi per manum fabrorum (sunto.) Et quis (est,) qui se spontaneum exhibuerit ad implendum manum suam hodiè JEHOVÆ?
 <!-- p. 589 | phys 613 | good -->
 6. Quare spontaneos se exhibuerunt Principes Patrum, & Principes tribuum JIsraëlis, & Principes chiliadum ac centuriarum, & Principes operis Regis:
 7. Dederuntque in opus domus DEI; Auri, talenta quinquies mille, & drachmarum myriadem: argenti autem, talenta decies mille; & æris, myriadem, & octies mille talenta; & ferri, centies mille talenta.

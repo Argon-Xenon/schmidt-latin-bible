@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 339,
+   "found_on_page": true,
+   "printed_form": "ascendit",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed 'aſcendit'"
+  }
+ ],
+ "phys_page": 527,
+ "items": [
+  339
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1935,
+  "output_tokens": 45,
+  "thoughts_tokens": 0,
+  "usd": 0.0016200000000000001,
+  "credits": 0.324,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:03.442771+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

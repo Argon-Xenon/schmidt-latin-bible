@@ -1,0 +1,45 @@
+{
+ "results": [
+  {
+   "id": 349,
+   "found_on_page": true,
+   "printed_form": "tarum:",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "top of col. 1, end of Prophetarum from previous page"
+  },
+  {
+   "id": 350,
+   "found_on_page": true,
+   "printed_form": "castrametatio",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "split across lines as caftrame-tatio"
+  },
+  {
+   "id": 351,
+   "found_on_page": true,
+   "printed_form": "prætereas",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 537,
+ "items": [
+  349,
+  350,
+  351
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2113,
+  "output_tokens": 132,
+  "thoughts_tokens": 0,
+  "usd": 0.00207975,
+  "credits": 0.41595,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:04.850804+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 111,
+   "found_on_page": true,
+   "printed_form": "Pharmacopœi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 156,
+ "items": [
+  111
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1927,
+  "output_tokens": 40,
+  "thoughts_tokens": 0,
+  "usd": 0.0015952499999999999,
+  "credits": 0.31904999999999994,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:48.703093+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

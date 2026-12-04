@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 306,
+   "found_on_page": true,
+   "printed_form": "kesch",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'kesch,' on new line after 'Ik-'"
+  }
+ ],
+ "phys_page": 480,
+ "items": [
+  306
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1917,
+  "output_tokens": 50,
+  "thoughts_tokens": 0,
+  "usd": 0.00162525,
+  "credits": 0.32505,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:29.466164+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

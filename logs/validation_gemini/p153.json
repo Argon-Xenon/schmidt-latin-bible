@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 105,
+   "found_on_page": true,
+   "printed_form": "ampliùs",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed 'am-' at line end, 'pliùs' at start of catchword/next line"
+  }
+ ],
+ "phys_page": 153,
+ "items": [
+  105
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1950,
+  "output_tokens": 61,
+  "thoughts_tokens": 0,
+  "usd": 0.0016912499999999998,
+  "credits": 0.33824999999999994,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:58.370115+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

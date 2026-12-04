@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1565-1612 (48 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1565-1612 (48 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 161 | phys 1565 | good -->
 # ACTA APOSTOLORUM.
@@ -895,7 +895,7 @@ Tyro devenimus in Ptolemaida, & postquam salutavimus fratres, mansimus diem unam
 27. Cùm autem futurum esset, ut septem dies consummarentur, ii, qui de Asia Judæi, [d] videntes eum in templo, conturbarunt totam turbam, injeceruntque manus suas in ipsum,
 28. Clamantes; Viri Israëlitæ, juvate, hic est homo, qui contra populum, & (contra) legem, & (contra) locum hunc omnes ubique docet; insuper etiam Græcos introduxit in templum,
 <!-- p. 197 | phys 1601 | good -->
-plum, & communem reddidit sanctum locum hunc.
+& communem reddidit sanctum locum hunc.
 29. [Priùs namque viderant Trophimum Ephesium in urbe cum ipso, quem putabant quòd in templum introduxisset Paulus.]
 30. Commota itaque est urbs tota, factusque est concursus populi, qui sumentes Paulum, traxerunt eundem extra templum, confestimque clausæ sunt januæ.
 31. Cùm autem quærerent ipsum occidere, ascendit rumor ad Chiliarchum cohortis, quòd tota confusa esset Hierosolyma.
@@ -914,14 +914,14 @@ plum, & communem reddidit sanctum locum hunc.
 
 VIri fratres & patres, audite meam ad vos nunc apologiam.
 2. [Cùm verò audirent, quòd Hebraica lingua allocutus esset illos, magis præbebant silentium.]
-3. Tùm dicit; Ego quidem sum vir Judæus, natus in Tarso Ciliciæ, educatus verò in urbe hac ad pedes Gamalielis, institutus juxtaSDK accuratiomem paternæ legis, Zelotes existens DEI, sicut omnes vos estis hodiè:
+3. Tùm dicit; Ego quidem sum vir Judæus, natus in Tarso Ciliciæ, educatus verò in urbe hac ad pedes Gamalielis, institutus juxta accuratiomem paternæ legis, Zelotes existens DEI, sicut omnes vos estis hodiè:
 4. Qui hanc viam [a] persecutus sum usque ad mortem, vinciens & tradens in custodias tàm viros quàm fœminas.
 5. Quemadmodum etiam Sacerdos magnus testis mihi est, & totum presbyterium, à quibus quoque epistolas cùm accepissem ad fratres, in Damascum abibam, ducturus etiam eos, qui ibi erant, vinctos in Hierosolymam, ut punirentur.
 6. Factum verò est mihi [b] eunti & appropinquanti Damasco circa meridiem, subitò è cœlo ut circumluceret lux magna circa me.
 7. Unde cecidi in solum, & audivi vocem dicentem mihi; Saul, Saul, quid Me persequeris?
 8. Ego verò respondi; quis es, Domine? Tum dixit ad me; Ego sum
 <!-- p. 198 | phys 1602 | good -->
-Jesus Nazarenus, quem tu perfequeris.
+Jesus Nazarenus, quem tu persequeris.
 9. Ii verò, qui mecum erant, lucem quidem viderunt, & attoniti facti sunt; vocem autem non audiverunt loquentis mihi.
 10. Dixi autem; Quid facere debeo, Domine? at Dominus dixit ad me; Surgens abi in Damascum; ibi enim dicetur tibi de omnibus, quæ ordinata tibi sunt, ut facias.
 11. Quum verò non viderem præ splendore lucis illius, manuductus sum ab iis, qui mecum erant, venique in Damascum.

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 978,
+   "found_on_page": true,
+   "printed_form": "cavitate",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 979,
+   "found_on_page": true,
+   "printed_form": "runt",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "part of hyphenated word Nomina-runt"
+  }
+ ],
+ "phys_page": 1360,
+ "items": [
+  978,
+  979
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2050,
+  "output_tokens": 83,
+  "thoughts_tokens": 0,
+  "usd": 0.0018487500000000001,
+  "credits": 0.36975,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:24.939435+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

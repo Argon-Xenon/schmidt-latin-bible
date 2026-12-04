@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1612-1630 (19 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1612-1630 (19 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 208 | phys 1612 | good -->
 # EPISTOLA D. PAULI AD ROMANOS.
@@ -14,7 +14,7 @@ PAulus servus JESU CHRISTI, vocatus Apostolus, [a] separatus in Evangelium DEI,
 
 8. Primò quidem gratias ago DEO meo per JESUM CHRISTUM, pro omnibus vobis: quia fides vestra annuntiatur in toto mundo.
 <!-- p. 209 | phys 1613 | good -->
-9. Testis enim meus est DEUS, cui servio in spiritu meo, in Evangelio Filii, Ipsius, quàm indefinenter mentionem vestri faciam;
+9. Testis enim meus est DEUS, cui servio in spiritu meo, in Evangelio Filii, Ipsius, quàm indesinenter mentionem vestri faciam;
 10. Semper in precibus meis orans, si quomodo jam aliquando commodâ viâ utar per voluntatem DEI, ut veniam ad vos.
 11. Desidero namque videre vos, ut aliquod impertiar donum vobis spirituale, ut confirmemini vos.
 12. Hoc verò est, ut consolationem accipiam vobiscum per mutuam fidem & vestram & meam.

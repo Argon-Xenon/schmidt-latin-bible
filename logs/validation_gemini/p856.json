@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 536,
+   "found_on_page": true,
+   "printed_form": "serens",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed 'ſerens'"
+  }
+ ],
+ "phys_page": 856,
+ "items": [
+  536
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1921,
+  "output_tokens": 43,
+  "thoughts_tokens": 291,
+  "usd": 0.00269325,
+  "credits": 0.53865,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:11.917497+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 665-679 (15 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 665-679 (15 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 641 | phys 665 | good -->
 # ESRÆ.
@@ -113,7 +113,7 @@ CUm autem advenisset mensis septimus, & filii Jisraëlis (essent) in urbibus (su
 6. A die primo mensis septimi, inceperunt offerre holocausta JEHOVÆ: Templum tamen JEHOVÆ nondum fundatum erat.
 7. Dederunt ergò argentum cæsoribus & fabris, & cibum potumque, atque oleum, Zidoniis & Tyriis, ad apportandum ligna cedrorum de Libano
 <!-- p. 645 | phys 669 | good -->
-bano ad mare Japho, juxta indulgentiam Cyri, Regis Persarum, super iis.
+ad mare Japho, juxta indulgentiam Cyri, Regis Persarum, super iis.
 8. In anno verò secundo, ex quo venerunt ad domum DEI Hierosolymam, in mense secundo, cœperunt Serubbabel, filius Schealthielis, & Jeschua, filius Jozadak, & reliqui fratres eorum, Sacerdotes & Levitæ, & omnes, qui venerunt de captivitate Hierosolymam, constitueruntq; Levitas, à filio viginti annorum & supra, præesse operi domus JEHOVÆ.
 9. Surrexit enim Jeschua, filii ejus, & fratres ejus; Kadmiel & filii ejus, filii Jehudæ, sicut unus, ut præessent facientibus opus in domo DEI: (item) filii Chenadad, filii eorum, & fratres eorum, Levitæ.
 10. Fundarunt itaque ædificantes Templum JEHOVÆ, ac constituerunt Sacerdotes vestitos cum tubis; Levitasque, filios Asaph, cum cymbalis, ad laudandum JEHOVAM, juxta manus (ordinationes) Davidis Regis Jisraëlis.

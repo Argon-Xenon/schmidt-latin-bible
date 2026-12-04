@@ -1,0 +1,53 @@
+{
+ "results": [
+  {
+   "id": 1010,
+   "found_on_page": true,
+   "printed_form": "indesinenter,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with long s: indesinenter,"
+  },
+  {
+   "id": 1011,
+   "found_on_page": true,
+   "printed_form": "Seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s"
+  },
+  {
+   "id": 1012,
+   "found_on_page": true,
+   "printed_form": "pactis",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 1013,
+   "found_on_page": true,
+   "printed_form": "intronavigasse",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 1383,
+ "items": [
+  1010,
+  1011,
+  1012,
+  1013
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2225,
+  "output_tokens": 158,
+  "thoughts_tokens": 0,
+  "usd": 0.0022612500000000002,
+  "credits": 0.45225000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:34.494533+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

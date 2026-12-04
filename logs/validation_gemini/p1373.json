@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 997,
+   "found_on_page": true,
+   "printed_form": "ausibus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 998,
+   "found_on_page": true,
+   "printed_form": "nictu",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1373,
+ "items": [
+  997,
+  998
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2129,
+  "output_tokens": 73,
+  "thoughts_tokens": 0,
+  "usd": 0.0018704999999999998,
+  "credits": 0.37409999999999993,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:41.999413+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

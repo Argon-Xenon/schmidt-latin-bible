@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1225,
+   "found_on_page": true,
+   "printed_form": "diligito",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1226,
+   "found_on_page": true,
+   "printed_form": "gerat)",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "parenthesis attached in print"
+  },
+  {
+   "id": 1227,
+   "found_on_page": true,
+   "printed_form": "promtitudine",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "split across lines as prom-titudine"
+  }
+ ],
+ "phys_page": 1674,
+ "items": [
+  1225,
+  1226,
+  1227
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2068,
+  "output_tokens": 126,
+  "thoughts_tokens": 0,
+  "usd": 0.0020234999999999997,
+  "credits": 0.40469999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:38.871814+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

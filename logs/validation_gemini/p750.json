@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 470,
+   "found_on_page": true,
+   "printed_form": "de-",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword 'derunt' at page bottom, line has '& de-'"
+  }
+ ],
+ "phys_page": 750,
+ "items": [
+  470
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1990,
+  "output_tokens": 53,
+  "thoughts_tokens": 0,
+  "usd": 0.0016912499999999998,
+  "credits": 0.33824999999999994,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:46.581125+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

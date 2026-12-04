@@ -1,0 +1,73 @@
+{
+ "results": [
+  {
+   "id": 600,
+   "found_on_page": true,
+   "printed_form": "casura",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s"
+  },
+  {
+   "id": 601,
+   "found_on_page": true,
+   "printed_form": "utris",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 602,
+   "found_on_page": true,
+   "printed_form": "miserabitur",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated mi-ſerabitur"
+  },
+  {
+   "id": 603,
+   "found_on_page": true,
+   "printed_form": "meram",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 604,
+   "found_on_page": true,
+   "printed_form": "comdent",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed comdent"
+  },
+  {
+   "id": 605,
+   "found_on_page": true,
+   "printed_form": "vanno",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 924,
+ "items": [
+  600,
+  601,
+  602,
+  603,
+  604,
+  605
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2539,
+  "output_tokens": 228,
+  "thoughts_tokens": 0,
+  "usd": 0.0027592500000000004,
+  "credits": 0.5518500000000001,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:31.346714+00:00",
+  "attempt": 1,
+  "n_items": 6
+ }
+}

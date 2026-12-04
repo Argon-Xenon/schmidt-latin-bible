@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1631-1649 (19 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1631-1649 (19 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (227.) | phys 1631 | good -->
 # EPISTOLA I. AD CORINTHIOS.
@@ -327,7 +327,7 @@ Imitatores mei estote: sicut ego etiam CHRISTI.
 31. Si enim nos ipsos dijudicaremus, non judicaremur.
 32. Judicati verò à Domino castigamur,
 <!-- p. 239 | phys 1643 | good -->
-gamur, ut non cum mundo condemnemur.
+ut non cum mundo condemnemur.
 33. Quare, fratres mei, quando convenitis ad comedendum, invicem vos expectate.
 34. Si quis verò esurit, in domo comedat, ut non in judicium conveniatis. Reliqua verò quando venero, ordinabo.
 

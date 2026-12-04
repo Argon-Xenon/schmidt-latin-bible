@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 574,
+   "found_on_page": true,
+   "printed_form": "caulam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as shown"
+  }
+ ],
+ "phys_page": 899,
+ "items": [
+  574
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1919,
+  "output_tokens": 41,
+  "thoughts_tokens": 0,
+  "usd": 0.001593,
+  "credits": 0.3186,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:21.237806+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 843,
+   "found_on_page": true,
+   "printed_form": "cæciderunt",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with æ ligature"
+  },
+  {
+   "id": 844,
+   "found_on_page": true,
+   "printed_form": "beneplace- antea",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: beneplace- / antea"
+  },
+  {
+   "id": 845,
+   "found_on_page": true,
+   "printed_form": "cũ",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with tilde (macron) for m"
+  }
+ ],
+ "phys_page": 1228,
+ "items": [
+  843,
+  844,
+  845
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2170,
+  "output_tokens": 138,
+  "thoughts_tokens": 0,
+  "usd": 0.002145,
+  "credits": 0.42900000000000005,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:02.192817+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

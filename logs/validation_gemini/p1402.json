@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1035,
+   "found_on_page": true,
+   "printed_form": "pœnitentium",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1036,
+   "found_on_page": true,
+   "printed_form": "laudat",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1402,
+ "items": [
+  1035,
+  1036
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2050,
+  "output_tokens": 79,
+  "thoughts_tokens": 0,
+  "usd": 0.0018337500000000003,
+  "credits": 0.3667500000000001,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:46.796620+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

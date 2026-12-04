@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 344,
+   "found_on_page": true,
+   "printed_form": "indignationi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "split across lines indigna- tioni"
+  },
+  {
+   "id": 345,
+   "found_on_page": true,
+   "printed_form": "hyperoum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 346,
+   "found_on_page": true,
+   "printed_form": "hyperoum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 533,
+ "items": [
+  344,
+  345,
+  346
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2115,
+  "output_tokens": 116,
+  "thoughts_tokens": 0,
+  "usd": 0.00202125,
+  "credits": 0.40425,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:50.327957+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

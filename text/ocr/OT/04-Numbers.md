@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 206-266 (61 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 206-266 (61 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (182) | phys 206 | good -->
 # NUMERI.
@@ -36,7 +36,7 @@ CÆterùm locutus est JEHOVAH ad Mosen in deserto Sinaj, in Tentorio Conventus; 
 28. Quod ad filios Jissacharis; (in) generationibus eorum, juxta familias eorum, (&) juxta domum patrum eorum; in numero nominum, à filio viginti annorum, & suprà, omnem (scil.) exeuntem (in) exercitum:
 29. Recensiti eorum tribui Jissacharis, (erant) quatuor & quinquaginta millia, & quadringenti.
 30. Quoad filios Sebulunis; (in) generationibus eorum, juxta familias eorum, (&) juxta domum patrum eorum; in numero nominum, à filio viginti annorum, & suprà, omnem (sc.) exeuntem (in) exercitum:
-31. Recensiti eorum tribui Sebulunis, (erant) septem & quinquaginta millia, & quadringinti.
+31. Recensiti eorum tribui Sebulunis, (erant) septem & quinquaginta millia, & quadringenti.
 32. Quoad filios Josephi, (& quidem) quoad filios Ephrajimi; (in) generationibus eorum, juxta familias eorum, (&) juxta domum patrum eorum; in numero nominum, à filio viginti annorum, & suprà, omnem (scil.) exeuntem (in) exercitum:
 33. Recensiti eorum tribui Ephrajimi, (erant) quadraginta millia, & quingenti.
 34. Quoad filios Menascheh; (in) generationibus eorum, juxta familias eorum, (&) juxta domum patrum eorum; in numero nominum, à filio viginti annorum, & suprà, omnem (sc.) exeuntem (in) exercitum:
@@ -478,7 +478,7 @@ Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 19. Super verò exercitu tribus filiorum Schimonis, Schelumiel, filius Zuri-Schaddaj:
 20. Et super exercitu tribus filiorum
 <!-- p. 201 | phys 225 | good -->
-rum Gadis, Eljasaphus, filius Deuelis.
+Gadis, Eljasaphus, filius Deuelis.
 21. Tum profecti sunt Kehathitæ, portantes Sanctuarium: ut erigerent Habitaculum, usque dum hi venirent.
 22. Dein profectum est vexillum castrorum filiorum Ephrajimi, juxta exercitus eorum: super cujus exercitu (erat) Elischama, filius Ammihudis.
 23. Super exercitu autem tribus filiorum Menascheh, Gamliel, filius Pedah-Zuris.
@@ -1110,7 +1110,7 @@ Dixit JEHOVAH ad Mosen, & ad Eleasarem, filium Aharonis Sacerdotis, dicendo;
 4. A filio viginti annorum, & suprà (recensentor:) quemadmodum (olim) præcepit JEHOVAH Mosi & filiis Jisraël, exeuntibus è terra Ægypti.
 5. (Nimirum) [a] Rëuben primogenitus (erat) Jisraëlis: filiis Rëubenis; Chanocho (fuit) familia Chanochitæ: Palluo, familia Palluitæ;
 6. Chezroni, familia Chezronitæ; Karmio, familia Karmitæ.
-7. Hæ (funt) familiæ Rëubenitæ: quorum recensiti fuerunt tria & quadraginta millia, & septingenti, & triginta.
+7. Hæ (sunt) familiæ Rëubenitæ: quorum recensiti fuerunt tria & quadraginta millia, & septingenti, & triginta.
 8. (Ex) filiis quidem Pallu (erat) etiam Eliab.
 9. Filii autem Eliabi, Nemuel, & Dathan, & Abiramus: (sed) hic Dathan (est,) & Abiramus nominati concionis, qui rixati sunt contra Mosen, & [b] contra Aharonem, in congregatione Korachi, quum rixarentur contrà JEHOVAM:
 10. Aperuit autem terra os suum, & absorpsit eos, ac Korachum; quum moreretur concio; (hoc est,) quum comederet ignis quinquaginta & ducentos viros, fierentque miraculum.
@@ -1146,7 +1146,7 @@ Dixit JEHOVAH ad Mosen, & ad Eleasarem, filium Aharonis Sacerdotis, dicendo;
 38. Filii Binjaminis secundùm familias eorum (sunt:) Belæ, familia Balitæ: Aschbeli, familia Aschbelitæ: Achiramo: familia Achiramitæ.
 39. Schephuphamo, familia Schuphamitæ: Chuphamo, familia Chuphamitæ.
 40. Porrò filii Belæ fuerunt, Ardus & Naaman; (unde Ardo,) familia Arditæ, (&) Naamani, familia Naamitæ.
-41. Hi (sunt) filii Binjaminis juxta familias eorum; recensiti autem eorum, quinque & quadraginta millia, & fexcenti.
+41. Hi (sunt) filii Binjaminis juxta familias eorum; recensiti autem eorum, quinque & quadraginta millia, & sexcenti.
 42. Hi (sunt) filii Danis, juxta familias eorum: Schuchamo, familia Schuchamitæ. Hæ (sunt) familiæ Danis, juxta familias eorum.
 43. Omnes familiæ Schuchamitæ, quantum ad recensitos eorum, (fuerunt) quatuor & sexaginta millia, & quadringenti.
 44. Filii Ascheris juxta familias eorum: Jimnæ, familia Jimnitæ: Jischvio, familia Jischvitæ: Beriæ, familia Beriitæ.

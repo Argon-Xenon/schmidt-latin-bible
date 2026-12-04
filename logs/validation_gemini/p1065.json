@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 718,
+   "found_on_page": true,
+   "printed_form": "circuituum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 719,
+   "found_on_page": true,
+   "printed_form": "ænigmatiza,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: ænigmati- / za,"
+  },
+  {
+   "id": 720,
+   "found_on_page": true,
+   "printed_form": "paraboliza",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1065,
+ "items": [
+  718,
+  719,
+  720
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2068,
+  "output_tokens": 125,
+  "thoughts_tokens": 0,
+  "usd": 0.00201975,
+  "credits": 0.40395,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:38.818051+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1482-1530 (49 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1482-1530 (49 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 78 | phys 1482 | good -->
 # SANCTUM EVANGELIUM Secundùm LUCAM.
@@ -20,7 +20,7 @@ Quandoquidem multi susceperunt componere expositionem de rebus inter nos certò 
 13. Sed dixit ad illum Angelus; ne timeto Zacharia: quoniam exaudita est petitio tua; & (ecce,) uxor tua, Elisabet, pariet tibi filium, cujus vocabis nomen, Joannem.
 14. Inde erit tibi lætitia & exultatio; ac multi super nativitate ejus gaudebunt.
 15. Erit namque magnus coram Domino: nec vinum siceramque bibet; Spiritu autem Sancto implebitur adhuc in utero matris suæ.
-16. Multos etiam filiorum Israëlisc onvertet ad Dominum DEUM ipsorum.
+16. Multos etiam filiorum Israëlisc convertet ad Dominum DEUM ipsorum.
 17. Quin præcedet [d] coram eodem in spiritu & virtute Eliæ, ad convertendum corda Patrum ad filios, & incredulos in prudentia justorum; ad parandum Domino populum præparatum.
 18. Tum dixit Zacharias ad Angelum; Per quid cognoscere potero hoc (quod vix possibile:) ego enim sum
 <!-- p. 79 | phys 1483 | good -->
@@ -236,7 +236,7 @@ CÆterùm JESUS plenus Spiritu Sancto reversus est à Jordane, & [a] ductus in S
 2. Quadraginta dies (ibi) tentatus à diabolo, ita ut non comederet quicquam in diebus istis, consummatis autem istis tandem esurierit.
 3. Quare dixit Illi diabolus; Si Filius
 <!-- p. 85 | phys 1489 | good -->
-lius es DEI, dic lapidi huic, ut fiat panis.
+es DEI, dic lapidi huic, ut fiat panis.
 
 4. Verùm respondit JESUS ad ipsum, dicens; [b] Scriptum est, quòd non per panem solum victurus sit homo, sed per omne verbum DEI.
 5. Tum deducens Ipsum diabolus in montem altum, monstravit Ipsi omnia regna orbis terrarum in momento temporis:
@@ -927,7 +927,7 @@ dominis servire. Aut enim unum odio habebit, & alterum amabit: aut unum præfere
 {summary omitted}
 Dixit verò (etiam) ad discipulos; Impossibile est, ut non veniant scandala: [a] væ autem (ei,) per quem veniunt.
 2. [b] Tolerabilius illi esset, si molaris asinarius (maximus) circumdaret collum ejus, & projiceretur in mare, quàm ut scandalizaret unum ex parvis his.
-3. Attendite vobis ipsis. Quòd si peccaverit in te [c] frater tuus, redarguegue
+3. Attendite vobis ipsis. Quòd si peccaverit in te [c] frater tuus, redargue
 <!-- p. 111 | phys 1515 | good -->
 eum: & si pœnitentiam egerit, remitte illi.
 4. Et si septies in die peccaverit in te, ac septies in die conversus ad te fuerit, dicens; pœnitet me, remittes illi.
@@ -957,7 +957,7 @@ eum: & si pœnitentiam egerit, remitte illi.
 28. Similiter etiam, quemadmodum factum est in diebus Loti: edebant, bibebant, emebant, vendebant, plantabant, ædificabant.
 29. Quà autem die egressus est
 <!-- p. 112 | phys 1516 | good -->
-[i] Lotus à Sodomâ pluit igne & fulphure de cœlo, perdiditque omnes.
+[i] Lotus à Sodomâ pluit igne & sulphure de cœlo, perdiditque omnes.
 30. Juxta hæc fiet, quâ die Filius Hominis revelabitur.
 31. In ista die, [k] quicunque erit super domo, & vasa illius in domo, ne descendito, ad tollendum ea: & quicunque in agro, similiter ne revertatur in, quæ post (illum.)
 32. [l] Mementote uxoris Loti.
@@ -1049,7 +1049,7 @@ Ingressus deinde pertransiit Jerichuntem.
 <!-- p. 115 | phys 1519 | good -->
 quòd omni, [c] qui habet, dabitur: ab eo autem, qui non habet (cum fructu,) etiam quod habet, auferetur ab eo.
 27. Verumenimverò hostes meos istos, qui non volebant me regnare super eos, adducite huc, & occidite coram me.
-28. Quum autem hæc dixisset, profectus est antrorsùm ascendens in Hierosolymam.
+28. Quum autem hæc dixisset, profectus est antrorsum ascendens in Hierosolymam.
 
 29. Sed [d] factum est, quum prope fuit ad Bethphagen & Betaniam, ad montem, qui vocatur olivarum, misit duos discipulos Suos,
 30. Dicens; Abite in adversum pagum, in quo ingredientes invenietis pullum (asininum) alligatum, super quo nemo unquam hominum sedit: solventes eum adducite.

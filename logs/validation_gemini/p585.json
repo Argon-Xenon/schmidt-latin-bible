@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 374,
+   "found_on_page": true,
+   "printed_form": "genealogizati",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: genealo-gizati"
+  }
+ ],
+ "phys_page": 585,
+ "items": [
+  374
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1950,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.0016537499999999998,
+  "credits": 0.33075,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:47.197203+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

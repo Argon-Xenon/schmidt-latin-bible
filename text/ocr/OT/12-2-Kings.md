@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 528-572 (45 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 528-572 (45 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 504 | phys 528 | good -->
 # II. REGUM.
@@ -22,7 +22,7 @@ CÆterùm defecit Moabus ab Jisraële post mortem Achabi.
 16. Locutusque est ad eum; sic dixit JEHOVAH; proptereà quòd misisti legatos, ad consulendum Baal-Sebubum, Deum Ekronis [num quòd non (sit) DEUS in Jisraële, ad consulendum verbum ejus?] ideò de lecto, quò ascendisti, non descendes, sed moriendo morieris.
 17. Itaque mortuus est juxta verbum JEHOVÆ, quod locutus est Elias:
 <!-- p. 506 | phys 530 | good -->
-lias: regnavitque Jehoramus loco ejus; in anno secundo, (qui) Jehoramo, filio Jehoschaphati, Regis Jehudæ: non enim fuit illi filius.
+regnavitque Jehoramus loco ejus; in anno secundo, (qui) Jehoramo, filio Jehoschaphati, Regis Jehudæ: non enim fuit illi filius.
 18. (Quod) autem (ad) reliquum verborum Achasjæ, quæ fecit; nonne hæc scripta (sunt) super [b] libro verborum dierum, (qui) Regibus Jisraëlis?
 
 ## CAP. II.
@@ -147,7 +147,7 @@ CÆterùm Naaman, Princeps exercitus Regis Syriæ, fuit vir magnus coràm Domino
 3. Dixitque ad heram suam, utinam Dominus meus (esset) coràm Propheta, qui (est) in Samaria: tunc liberaret eum à lepra ipsius.
 4. Venit ergò (quidam,) indicavitque domino suo, dicendo; juxta hoc, & juxta hoc locuta est puella, quæ (est) è terra JIsraëlis.
 5. Quare dixit Rex Syriæ; ito, venito; mittam enim literas ad Regem JIsraëlis. Ivit ergò, sumsitque in manum suam decem talenta argenti, & sex millia (nummorum) auri, & decem mutationes vestium.
-6. Attulit autem literas ad Regem JIsraëlis, dicendo; Jam ergò, cum venerintnerint
+6. Attulit autem literas ad Regem JIsraëlis, dicendo; Jam ergò, cum venerint
 <!-- p. 512 | phys 536 | good -->
 literæ hæ ad te; ecce, misi ad te Naamanem servum meum, ut liberes eum à lepra ejus.
 7. Factum verò est: cùm legeret Rex Jisraëlis literas, rupit vestes suas, dixitque; Num DEUS ego, ut possim occidere, & vitam dare? quòd hic mittens (est) ad me, ut liberem virum à lepra ipsius. Sed omnino cognoscite, quæso, & videte, quòd occasionem captet iste contrà me.
@@ -165,9 +165,9 @@ literæ hæ ad te; ecce, misi ad te Naamanem servum meum, ut liberes eum à lepr
 19. Dixit ergò illi; abi in pace. Cùm verò abivisset à-cum eo milliare terræ:
 20. Dixit Gechasius, puer Elischæ, viri DEI; ecce, prohibuit Dominus meus Naamani Syro huic, ne acciperet è manu ejus id, quod adduxerat: Per vivum JEHOVAM! nisi cucurrero post eum, & accepero à-cum eo aliquid.
 21. Persecutus itaque est Gechasius post Naamanem; cùmque vidit Naaman currentem post se, desiliit de-super curru obviam illi, dixitque; num pax?
-22. Qui dixit; pax: (sed) Dominus meus misit me, dicendo; Ecce, jam nunc venerunt ad me duo pueri de monte Ephrajimi, de filiis Prophetarum
+22. Qui dixit; pax: (sed) Dominus meus misit me, dicendo; Ecce, jam nunc venerunt ad me duo pueri de monte Ephrajimi, de filiis Prophetarum:
 <!-- p. 513 | phys 537 | good -->
-tarum: da, quæso, illis talentum argenti, & duas mutationes vestium.
+da, quæso, illis talentum argenti, & duas mutationes vestium.
 23. Cui dixit Naaman; acquiesce, accipe duo talenta. Quin ursit eum, & illigavit duo talenta argenti in duas crumenas, & duas mutationes vestium: posuitque super duos pueros suos, ut portarent coràm illo.
 24. Verùm cùm venit in Ophel, sumsit è manu eorum, ac reposuit in domo: dimisitque viros; qui abiverunt.
 25. Mox ipse venit, stetitque juxta dominum suum. Tùm dixit ad eum Elischa; Unde (tu,) Gechasi? qui dixit; Non ivit servus tuus huc vel illuc.
@@ -555,7 +555,7 @@ IN anno duodecimo, (qui) Achaso, Regi Jehudæ, regnavit Hoschea, filius Elæ, in
 3. Contra eum ascendit Schalmaneser, Rex Assyriæ: factusque est ei Hoschea servus, & attulit ei munus.
 4. Sed deprehendit Rex Assyriæ in Hoschea conjurationem: miserat enim legatos ad Soum, Regem Ægypti, neque ascendere fecit munus Regi Assyriæ juxta annum in anno; quare comprehendit eum Rex Assyriæ, & vinxit eum (in) domo carceris.
 5. Insuper ascendit Rex Assyriæ, in universam terram; ascenditque (usque) Schomronem (Samariam,) & obsedit eam tres annos.
-6. In anno nono, (qui) Hoscheæ, cepit Rex Assyriæ Samariam; & transsportavit Jisraëlem in Assyriam; habitare autem eos fecit in Chalach, & in Chabor, (ad) fluvium Gosan; & (in) urbibus Mediæ.
+6. In anno nono, (qui) Hoscheæ, cepit Rex Assyriæ Samariam; & transportavit Jisraëlem in Assyriam; habitare autem eos fecit in Chalach, & in Chabor, (ad) fluvium Gosan; & (in) urbibus Mediæ.
 7. Factum verò (hoc) est (propterea;) quia peccaverunt filii Jisraëlis JEHOVÆ, DEO suo, qui ascendere fecit eos è terra Ægypti à-sub manu Pharaonis, Regis Ægypti, timueruntq; Deos alios:
 8. Ac ambularunt in statutis gentium, quas expulerat JEHOVAH coràm filiis Jisraëlis; & Regum Jisraëlis, quos fecerunt:
 9. Occultaruntque filii Jisraëlis (apud se) verba, quæ non recta, contra JEHOVAM DEUM suum: atque ædificarunt sibi excelsa in omnibus urbibus suis, à turri custodum usque ad urbem munitam:
@@ -579,7 +579,7 @@ IN anno duodecimo, (qui) Achaso, Regi Jehudæ, regnavit Hoschea, filius Elæ, in
 26. Unde dixerunt Regi Assyriæ, dicendo; gentes, quas transtulisti, & habitare fecisti in urbibus Samariæ, non noverunt consuetudinem DEI terræ: ideò misit inter eos leones, qui, ecce, interficiunt eos; sicut non noverunt consuetudinem DEI terræ.
 27. Tùm præcepit Rex Assyriæ, dicendo; deducite eò unum de Sacerdotibus, quos transportastis inde, ut abeant, & habitent ibi; doceat verò eos consuetudinem DEI terræ.
 28. Venit itaque unus de Sacerdotibus, quos transportarunt è Samaria, qui consedit in Bethele, fuitque docens eos, quomodo timerent JEHOVAM.
-29. Exinde fuerunt facientes gens quævis Deos suos, & collocarunt in domo excelForum, quæ fecerant Samaritani; quælibet gens in urbibus suis, ubi illi habitantes.
+29. Exinde fuerunt facientes gens quævis Deos suos, & collocarunt in domo excelsorum, quæ fecerant Samaritani; quælibet gens in urbibus suis, ubi illi habitantes.
 30. Nimirum, homines Babelis fecerunt Succoth-Benoth; & homines Chuthæ fecerunt Nergalem; & homines Chamathæ fecerunt Aschimam:
 31. Et Avitæ fecerunt Nibchanem & Tharthakum; & Sepharvitæ combusserunt filios suos igne Adrammelecho & Anammelecho, Diis Sepharvajim.
 32. (Simul)que fuerunt timentes JEHOVAM, feceruntque sibi de extremis ipsorum Sacerdotes excelsorum, & fuerunt facientes (deos) sibi in domo excelsorum.

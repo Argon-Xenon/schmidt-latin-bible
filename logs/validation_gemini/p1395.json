@@ -1,0 +1,64 @@
+{
+ "results": [
+  {
+   "id": 1023,
+   "found_on_page": true,
+   "printed_form": "parca",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1024,
+   "found_on_page": true,
+   "printed_form": "apte",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1025,
+   "found_on_page": true,
+   "printed_form": "indefinente",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: inde- / finente"
+  },
+  {
+   "id": 1026,
+   "found_on_page": true,
+   "printed_form": "potans",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1027,
+   "found_on_page": true,
+   "printed_form": "dederent",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1395,
+ "items": [
+  1023,
+  1024,
+  1025,
+  1026,
+  1027
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2268,
+  "output_tokens": 196,
+  "thoughts_tokens": 0,
+  "usd": 0.002436,
+  "credits": 0.48719999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:40.394733+00:00",
+  "attempt": 1,
+  "n_items": 5
+ }
+}

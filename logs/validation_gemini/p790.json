@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 488,
+   "found_on_page": true,
+   "printed_form": "ditas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 489,
+   "found_on_page": true,
+   "printed_form": "demitte",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "split across lines de- / mitte"
+  }
+ ],
+ "phys_page": 790,
+ "items": [
+  488,
+  489
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2108,
+  "output_tokens": 80,
+  "thoughts_tokens": 0,
+  "usd": 0.0018809999999999999,
+  "credits": 0.3762,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:55.645108+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1268,
+   "found_on_page": true,
+   "printed_form": "labes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1269,
+   "found_on_page": true,
+   "printed_form": "cœni.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with œ ligature"
+  }
+ ],
+ "phys_page": 1730,
+ "items": [
+  1268,
+  1269
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2029,
+  "output_tokens": 81,
+  "thoughts_tokens": 0,
+  "usd": 0.0018255,
+  "credits": 0.36510000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:52.009533+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

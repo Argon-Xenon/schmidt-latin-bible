@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 934,
+   "found_on_page": true,
+   "printed_form": "faciendos",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 935,
+   "found_on_page": true,
+   "printed_form": "veli",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1299,
+ "items": [
+  934,
+  935
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1995,
+  "output_tokens": 74,
+  "thoughts_tokens": 0,
+  "usd": 0.0017737499999999997,
+  "credits": 0.35474999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:34.581980+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

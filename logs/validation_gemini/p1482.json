@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1096,
+   "found_on_page": true,
+   "printed_form": "persecuto",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated across lines: persecu- / to"
+  },
+  {
+   "id": 1097,
+   "found_on_page": true,
+   "printed_form": "convertet",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "initial c missing in OCR"
+  }
+ ],
+ "phys_page": 1482,
+ "items": [
+  1096,
+  1097
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1982,
+  "output_tokens": 91,
+  "thoughts_tokens": 0,
+  "usd": 0.00182775,
+  "credits": 0.36555,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:57.472646+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

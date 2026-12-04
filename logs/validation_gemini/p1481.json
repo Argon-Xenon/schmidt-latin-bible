@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1095,
+   "found_on_page": true,
+   "printed_form": "resuscitatum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: re- | suscitatum"
+  }
+ ],
+ "phys_page": 1481,
+ "items": [
+  1095
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1965,
+  "output_tokens": 53,
+  "thoughts_tokens": 0,
+  "usd": 0.0016725000000000002,
+  "credits": 0.3345,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:56.457357+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

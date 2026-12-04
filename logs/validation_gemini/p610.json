@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 385,
+   "found_on_page": true,
+   "printed_form": "totas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as totas"
+  }
+ ],
+ "phys_page": 610,
+ "items": [
+  385
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1956,
+  "output_tokens": 42,
+  "thoughts_tokens": 0,
+  "usd": 0.0016245,
+  "credits": 0.3249,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:15.854921+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

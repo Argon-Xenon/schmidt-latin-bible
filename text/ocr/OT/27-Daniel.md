@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1115-1136 (22 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1115-1136 (22 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 219. | phys 1115 | good -->
 # DANIJELIS.
@@ -42,7 +42,7 @@ Posteà in anno secundo regni Nebucadnezaris somniavit Nebucadnezar somnia: quib
 11. Nam verbum, quod Rex petens, (est) grave, & alius non est, qui indicet illud coram Rege, præter Deos, quorum habitatio cum carne non est.
 <!-- p. 221 | phys 1117 | good -->
 12. Quapropter Rex indignatus est, & efferbuit valdè; dixitque, perditurum omnes sapientes Babelis.
-13. Unde edictum editum est, & sapientes occisi (funt:) quæsiveruntque Danijelem & socios ejus, ut occiderentur.
+13. Unde edictum editum est, & sapientes occisi (sunt:) quæsiveruntque Danijelem & socios ejus, ut occiderentur.
 14. Tunc Danijel dedit consilium, & rationem (ejus) Arjocho, principi satellitum Regis, qui exiverat ad occidendum sapientes Babelis:
 15. Respondit & dixit Arjocho, præfecto Regis; quare edictum festinatum (est) à-coram Rege? Tum verbum notum fecit Arjochus Danijeli.
 16. Ideò Danijel intrāvit, & petiit à Rege, ut tempus daret sibi; interpretationem enim indicaturum esse Regi.
@@ -323,14 +323,14 @@ quibus factum est verbum JEHOVÆ ad Jeremiam Prophetam, quòd implendi essent va
 17. Jam ergò (inquam) audi DEUS noster orationem servi Tui & preces ejus, & illumina facies Tuas super Sanctuarium Tuum, quod desolatum est, propter ADONAJUM.
 18. Inclina, Deus mi, aurem Tuam, & audi; aperi oculos Tuos, & vide vastitates nostras, & urbem, super quam vocatum est Nomen Tuum: quia non super justitiis nostris deponimus
 <!-- p. 235 | phys 1131 | good -->
-nimus nos preces nostras coram Te; sed super miserationibus Tuis multis.
+nos preces nostras coram Te; sed super miserationibus Tuis multis.
 19. ADONAI, audi; ADONAI, condona; ADONAI, attende, & fac, ne morare; propter Te, DEUS mi, quia Nomen Tuum vocatur super urbem Tuam, & super populum Tuum.
 20. Quum adhuc ego (essem) loquens, & orans, & confitens peccatum meum, & peccatum populi mei Jisraëlis; & deponens preces meas ante JEHOVAM, DEUM meum, pro monte sanctitatis DEI mei.
 21. Quum, inquam, adhuc ego (essem) loquens in precatione (mea:) vir [e] Gabriel, quem vidi in visione ab initio, volare jussus per volatum (celerem,) pertigit ad me, circum tempus oblationis vesperæ.
 22. Qui informavit, & locutus est mecum, dixitque; Danijel, nunc exivi ad docendum te intelligentiam.
 23. In initio precum tuarum exivit verbum, ut ego venirem ad indicandum, quia desideria tu (es:) Attende itaque ad verbum, & percipe visionem.
 24. Septimanæ septuaginta decisæ sunt super populum tuum, & super urbem sanctitatis tuam, ad consumendum prævaricationem, & ad obsignandum peccata, & ad expiandum iniquitatem, & ad adducendum justitiam seculorum, & ad obsignandum visionem & prophetam, & ad ungendum Sanctum Sanctorum.
-25. Scito ergò, & percipito, ab exitu verbi, ad usque restituendum & ad ædificandum Hierosolymam, usque ad Messiam Principem, ((unt) septimanæ septem: posteà septimanis sexaginta & duabus restituetur & ædificabitur platea & fossa; sed in angustia temporum.
+25. Scito ergò, & percipito, ab exitu verbi, ad usque restituendum & ad ædificandum Hierosolymam, usque ad Messiam Principem, ((sunt) septimanæ septem: posteà septimanis sexaginta & duabus restituetur & ædificabitur platea & fossa; sed in angustia temporum.
 26. Post autem septimanas sexaginta & duas excîdetur Messias, sed non sibi (propter se; verùm propter homines redimendos:) deinde urbem & Sanctuarium perdet populus principis venturi, ita ut finis ejus (sit) cum inundatione, & usque ad finem belli destinatæ (decisæ) desolationes.
 27. Confirmabit tamen fœdus multis septimanâ unâ: sed (in) medio septimanæ cessare faciet sacrificium & oblationem. Tandem (verò etiam) super [f] avem abominationum (erit) desolatio, & usque ad consummationem, & decisum, stillabit super devastationem (ira DEI.)
 
@@ -346,13 +346,13 @@ IN anno tertio Cyri Regis Persarum, verbum revelatum est Danijeli, cujus vocatur
 denique ejus & pedes ejus sicut splen-dor æris levigati : at [b] vox verborumejus, sicut vox turbæ (magna.)
 
 7. Porrò vidi ego Danijel solus vi-sionem : [c] viri autem, qui fueruntmecum, non viderunt visionem; sedterror magnus cecidit super eos, ut fu-gerint, ubi latitarent.
-8. Ego itaque relictus sum solus,& vidi visionem magnam hanc; sednon relicta est in me virtus; gloriaquemea conversa est super me in corru-ptionem, ut non continuerim vires.
+8. Ego itaque relictus sum solus,& vidi visionem magnam hanc; sednon relicta est in me virtus; gloriaque mea conversa est super me in corru-ptionem, ut non continuerim vires.
 9. Mox audivi vocem verborumejus; cumque audivi vocem verbo-rum ejus; ego factus sum soporatus su-per facies meas, faciesque meæ superterram.
 10. Sed, ecce, manus tetigit me, &sustulit me super genua mea, & volasmanuum mearum :
 11. Dixitque ad me; Danijel, vir de-sideriorum, attende ad verba, quæego loquens (sum) ad te, & consistesuper statione tua: quia nunc missussum ad te. Cum ergò loqueretur adme verbū hoc, constiti tremebundus :
-12. Sed dixit ad me; ne timeto Da-nijel, quia à die primo, quo dedisti cortuum ad intelligendum, & ad affligen-dum te coram DEO tuo, exaudita suntverba tua : ideò ego (quidem) venissemad verba tua :
-13. Sed Princeps regni Persiæ stans(fuit) contra me viginti & uno die-bus : Ecce verò, Michael unus Prin-cipum primorum venit ad juvandumme : sic ego relictus sum ibi apud Re-ges Persiæ.
-14. Veni autem (jam) ad faciendumte intelligere, quod obveniet populotuo in extremitate dierum : quia ad-huc visio in dies (multos extendit se.)
+12. Sed dixit ad me; ne timeto Da-nijel, quia à die primo, quo dedisti cor tuum ad intelligendum, & ad affligen-dum te coram DEO tuo, exaudita suntverba tua : ideò ego (quidem) venissem ad verba tua :
+13. Sed Princeps regni Persiæ stans(fuit) contra me viginti & uno die-bus : Ecce verò, Michael unus Prin-cipum primorum venit ad juvandum me : sic ego relictus sum ibi apud Re-ges Persiæ.
+14. Veni autem (jam) ad faciendum te intelligere, quod obveniet populotuo in extremitate dierum : quia ad-huc visio in dies (multos extendit se.)
 15. Veruntamen cum loquereturmecum juxta verba hæc : dedi faciesmeas versus terram, & obmutui.
 16. Ecce verò, secundùm figuramfiliorum hominis, (fuit) tangens labiamea: unde aperui os meum, & locu-tus sum, dixique ad stantem ante me;Domine mi, per visionem conversisunt cardines mei super me, ut noncontinuerim vires.
 17. Quomodo ergò possit servusDomini mei hic loqui cum Dominomeo hoc: cum adhucdum non con-sistant in me vires, & anima non reli-cta sit in me ?
@@ -406,7 +406,7 @@ munimenta terræ suæ; ubi impinget & cadet, & non invenietur.
 37. Sed & ad Deum Patrum suorum non attendet, atque ad [c] desiderium mulierum & ad ullum Deum non attendet: sed super omnia se exaltabit.
 38. Tantùm Deum, Munitiones, super statione sua honorabit: Deum, inquam, (istum,) quem non noverunt Patres ejus, honorabit auro, & argento,
 <!-- p. 239 | phys 1135 | good -->
-gento, & lapide pretioso, & desiderabilibus.
+& lapide pretioso, & desiderabilibus.
 39. Et faciet (quod volet) munimentis Munitionum cum Deo alieno : (quem) qui agnoverit, magno afficiet honore : dominari enim eos faciet in multos, & terram dividet pretio.
 40. Tandem in tempore finis collidetur cum eo Rex meridiei : ideò quasi procella irruet in eum Rex septentrionis, cum curru, & cum equitibus, & cum navibus multis, venietque in terras, & inundabit, & penetrabit.
 41. Cumque venerit in terram decoris, multi corruent : hi tamen eripientur è manu ejus, Edom & Moab, & primitiæ filiorum Ammon.

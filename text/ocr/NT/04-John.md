@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1530-1565 (36 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1530-1565 (36 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 126 | phys 1530 | good -->
 # SANCTUM EVANGELIUM Secundùm JOANNEM.
@@ -258,7 +258,7 @@ Post hæc abiit JESUS trans mare Galilææ, Tyberiadis.
 6. [Hoc autem dixit tentans illum: Ipse enim sciebat, quid facturus esset.]
 7. Respondit Ipsi Philippus: ducentorum denariorum panes non sufficiunt
 <!-- p. 135 | phys 1539 | good -->
-ficiunt illis, ut quilibet illorum parvum quid accipiat.
+illis, ut quilibet illorum parvum quid accipiat.
 8. Dicit (tamen) Ipsi unus ex discipulis Illius, Andreas, frater Simonis Petri;
 9. Est puerulus unus hîc, qui habet quinque panes hordeaceos, & duos pisciculos: sed hæc quid sunt in tam multos?
 10. Dixit verò JESUS; Facite, ut homines accumbant: Erat autem gramen multum in loco. Accubuerunt itaque viri, quoad numerum, quasi quinquies mille.
@@ -891,7 +891,7 @@ Hæc cùm dixisset JESUS, [a] exivit cum discipulis Suis ultra torrentem Cedroru
 32. Ut impleretur verbum JESU, quod [e] dixerat, significans, quali morte moriturus esset.
 33. [f] Ingressus itaque est iterùm in prætorium Pilatus, & vocavit JESUM, dixitque Ipsi; Tune es Rex Judæorum?
 34. Respondit illi JESUS; num à teipso tu hoc dicis, an alii tibi dixerunt de Me?
-35. Respondit Pilatus; num ego Judæus sum? gens Tua, & Principes Sacerdotum tradideruut Te mihi: quid fecisti?
+35. Respondit Pilatus; num ego Judæus sum? gens Tua, & Principes Sacerdotum tradiderunt Te mihi: quid fecisti?
 36. Respondit JESUS; Regnum Meum non est ex hoc mundo. Si ex mundo hoc esset Regnum Meum: ministri Mei decertassent, ut non traderer Judæis. Jam verò Regnum Meum non est hinc.
 37. Dixit ergò Ipsi Pilatus; nonne ergò Rex es Tu? Respondit JESUS; tu dicis: quia Rex sum Ego. Ego (enim) in hoc natus sum, & in hoc veni in mundum, ut testimonium dem veritati. Omnis, qui est ex veritate, audit Meam vocem.
 38. Dicit Ipsi Pilatus; Quid est veritâs?

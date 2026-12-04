@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1211-1230 (20 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1211-1230 (20 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (15.) | phys 1211 | good -->
 # LIBER JUDITH.
@@ -23,7 +23,7 @@ ejus, & ornatum ejus posuit in opprobrium ejus.
 16. Tum reversus est cum illis (Nineven) ipse & omnis turba mixta ejus, populus virorum bellatorum multus valde: eratque ibi otiosus & convivans ipse & exercitus ejus in dies centum viginti.
 
 ## CAP. II.
-Sed in anno decimo octavo, secunda & vigesima (die) primi mensis factus est sermo in domo Nabuchodonosoris Regis Assyriorum, ut ulciseretur omnem terram, quemadmodum locutus fuerat.
+Sed in anno decimo octavo, secunda & vigesima (die) primi mensis factus est sermo in domo Nabuchodonosoris Regis Assyriorum, ut ulcisceretur omnem terram, quemadmodum locutus fuerat.
 2. Convocavit ergò omnes ministros suos, & omnes magnates suos, & proposuit cum ipsis arcanum consilii sui. Et exaggeravit omnem malitiam terræ ex ore suo.
 3. At ipsi judicarunt perdendam esse omnem carnem (eorum,) qui non obediverunt sermoni oris ejus.
 4. Factum igitur est, cùm absolvit consilium suum, vocavit Nabuchodonosor Rex Assyriorum Holophernem summum Ducem exercitus ipsius, qui secundus erat post ipsum, & dixit ad eum:
@@ -371,10 +371,10 @@ Cum itaque audirent, qui in tabernaculis erant, obstupuerunt ob id, quod factum 
 7. Filii verò Israël reversi à cæde, dominos se fecerunt reliquorum, & vici & caulæ in montana & pedestri potiti sunt multorum spoliorum, erat enim multitudo multa valdè.
 8. Joachim verò Sacerdos magnus & senatus filiorum Israël habitantes in Jerusalem venerunt ad videndum bona, quæ fecit Dominus Israëli, & ad spectandum Juditham, & loquendum cum ea pacem.
 9. Cùm verò ingressi sunt ad ipsam, benedixerunt ipsi omnes unanimiter, & dixerunt ad eam; tu (es) exaltatio Israëlis, tu (es) jubilatio magna Israëlis, tu (es) gloriatio magna generis nostri.
-10. Fecisti omnia hæc manu tua, fecisti bona cum Israële, & beneplacentea DEO: Benedicta esto ab Omnipotente Domino in æternum tempus. Populus verò omnis dixit, fiat!
+10. Fecisti omnia hæc manu tua, fecisti bona cum Israële, & beneplace antea DEO: Benedicta esto ab Omnipotente Domino in æternum tempus. Populus verò omnis dixit, fiat!
 11. Deinde deprædatus est omnis populus castra ad dies triginta, & dederunt Judithæ tabernaculum Holophernis, & omnia (ejus) vasa argentea, & lectos, & urnas, & omnia instrumenta ejus. Et ipsa accipiens imposuit super mulam suam, & junxit currus suos, & cumulavit ea super illis.
 12. Et concurrit omnis mulier Israëlis ad videndum illam, benedixeruntque illi: fecerunt etiam illi chorum ex ipsis. Et accepit thyrsos in manibus suis, & dedit mulieribus, quæ cum ipsa.
-13. Et coronarunt oleam ipsa & quæ cum ipsa. Et præivit omni populo in chorea ducens omnes mulieres; Secutus autem est omnis vir Israël armati cű coronis & hymnis in ore suo.
+13. Et coronarunt oleam ipsa & quæ cum ipsa. Et præivit omni populo in chorea ducens omnes mulieres; Secutus autem est omnis vir Israël armati cũ coronis & hymnis in ore suo.
 <!-- p. 33 | phys 1229 | good -->
 ## CAP. XVI.
 Tum incepit Judith confessionem hanc in omni Israële, & succinebat omnis populus laudationem hanc.

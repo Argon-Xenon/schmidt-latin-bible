@@ -1,0 +1,53 @@
+{
+ "results": [
+  {
+   "id": 752,
+   "found_on_page": true,
+   "printed_form": "verunt,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends previous verse from prior page: 'verunt,'"
+  },
+  {
+   "id": 753,
+   "found_on_page": true,
+   "printed_form": "tectorium",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 754,
+   "found_on_page": true,
+   "printed_form": "ligamina",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 755,
+   "found_on_page": true,
+   "printed_form": "vivito!",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "followed immediately by exclamation mark"
+  }
+ ],
+ "phys_page": 1123,
+ "items": [
+  752,
+  753,
+  754,
+  755
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2247,
+  "output_tokens": 153,
+  "thoughts_tokens": 0,
+  "usd": 0.0022589999999999997,
+  "credits": 0.4517999999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:01.473470+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

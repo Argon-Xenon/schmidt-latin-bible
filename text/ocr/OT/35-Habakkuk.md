@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1170-1173 (4 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1170-1173 (4 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 274 | phys 1170 | good -->
 # CHABAKUK.
@@ -40,7 +40,7 @@ Prophetia, quam vidit Chabakuk Propheta.
 12. Væ [c] ædificanti urbem cum sanguinibus; & stabilienti urbem cum iniquitate!
 13. Nonne, ecce, à JEHOVAH Zebaoth
 <!-- p. 276 | phys 1172 | good -->
-baoth (fiet,) ut laborent populi pro igne, & populi pro vanitate defatigentur?
+(fiet,) ut laborent populi pro igne, & populi pro vanitate defatigentur?
 14. Quando implebitur [d] terra ad cognoscendum gloriam JEHOVÆ: sicut aquæ contegunt mare.
 15. Væ facienti socium suum bibere, ingerenti utrem tuum, etiamque inebriando: ut introspicias nuditates eorum.
 16. (Nam) satiaberis ignominia præ gloria: bibe (enim) etiam tu, ut præputium tuum reveletur: circumibit (namque) ad te calix dextræ JEHOVÆ; ut vomitus ignominiosus (sit) super gloria tua.

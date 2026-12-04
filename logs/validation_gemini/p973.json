@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 646,
+   "found_on_page": true,
+   "printed_form": "antrorsum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 647,
+   "found_on_page": true,
+   "printed_form": "matutinando",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 648,
+   "found_on_page": true,
+   "printed_form": "abigens",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 973,
+ "items": [
+  646,
+  647,
+  648
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2102,
+  "output_tokens": 110,
+  "thoughts_tokens": 0,
+  "usd": 0.0019890000000000003,
+  "credits": 0.39780000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:27.515308+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

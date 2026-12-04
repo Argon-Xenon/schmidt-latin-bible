@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 393,
+   "found_on_page": true,
+   "printed_form": "densus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 394,
+   "found_on_page": true,
+   "printed_form": "causa",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "single s with long s: cauſa"
+  }
+ ],
+ "phys_page": 627,
+ "items": [
+  393,
+  394
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2115,
+  "output_tokens": 83,
+  "thoughts_tokens": 0,
+  "usd": 0.0018974999999999999,
+  "credits": 0.37949999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:17.563859+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

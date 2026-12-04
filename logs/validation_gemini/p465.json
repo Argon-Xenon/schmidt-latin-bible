@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 288,
+   "found_on_page": true,
+   "printed_form": "videm,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "top line fragment of Davidem, from preceding page"
+  },
+  {
+   "id": 289,
+   "found_on_page": true,
+   "printed_form": "ha-merchak",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 290,
+   "found_on_page": true,
+   "printed_form": "præteri.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with period"
+  }
+ ],
+ "phys_page": 465,
+ "items": [
+  288,
+  289,
+  290
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2089,
+  "output_tokens": 125,
+  "thoughts_tokens": 0,
+  "usd": 0.0020355,
+  "credits": 0.40709999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:37.454440+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

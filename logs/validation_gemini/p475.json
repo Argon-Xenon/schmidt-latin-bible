@@ -1,0 +1,53 @@
+{
+ "results": [
+  {
+   "id": 298,
+   "found_on_page": true,
+   "printed_form": "veritatum",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 299,
+   "found_on_page": true,
+   "printed_form": "deglutivero",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "v not y"
+  },
+  {
+   "id": 300,
+   "found_on_page": true,
+   "printed_form": "filius",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed filius, not filis"
+  },
+  {
+   "id": 301,
+   "found_on_page": true,
+   "printed_form": "clanxit",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 475,
+ "items": [
+  298,
+  299,
+  300,
+  301
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2443,
+  "output_tokens": 147,
+  "thoughts_tokens": 0,
+  "usd": 0.0023834999999999998,
+  "credits": 0.47669999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:31.061703+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

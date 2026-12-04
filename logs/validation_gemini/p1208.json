@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 835,
+   "found_on_page": true,
+   "printed_form": "segnes",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 836,
+   "found_on_page": true,
+   "printed_form": "videbatis.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1208,
+ "items": [
+  835,
+  836
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2043,
+  "output_tokens": 75,
+  "thoughts_tokens": 0,
+  "usd": 0.0018135000000000002,
+  "credits": 0.3627,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:00.673294+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

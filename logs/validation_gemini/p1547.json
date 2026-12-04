@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1149,
+   "found_on_page": true,
+   "printed_form": "caulam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1150,
+   "found_on_page": true,
+   "printed_form": "tenus,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "has comma"
+  }
+ ],
+ "phys_page": 1547,
+ "items": [
+  1149,
+  1150
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2047,
+  "output_tokens": 78,
+  "thoughts_tokens": 0,
+  "usd": 0.0018277500000000002,
+  "credits": 0.36555000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:19.849191+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

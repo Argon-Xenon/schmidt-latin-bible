@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1197,
+   "found_on_page": true,
+   "printed_form": "subigo",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1198,
+   "found_on_page": true,
+   "printed_form": "videto,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  }
+ ],
+ "phys_page": 1640,
+ "items": [
+  1197,
+  1198
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2019,
+  "output_tokens": 78,
+  "thoughts_tokens": 0,
+  "usd": 0.00180675,
+  "credits": 0.36135,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:34.351018+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 286,
+   "found_on_page": true,
+   "printed_form": "cela",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 287,
+   "found_on_page": true,
+   "printed_form": "abite,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword 'ite,' after 'ab-'"
+  }
+ ],
+ "phys_page": 463,
+ "items": [
+  286,
+  287
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2052,
+  "output_tokens": 82,
+  "thoughts_tokens": 0,
+  "usd": 0.0018465,
+  "credits": 0.3693,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:45.939057+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

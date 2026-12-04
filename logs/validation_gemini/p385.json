@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 243,
+   "found_on_page": true,
+   "printed_form": "herum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "classical variant of erum"
+  }
+ ],
+ "phys_page": 385,
+ "items": [
+  243
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1974,
+  "output_tokens": 43,
+  "thoughts_tokens": 0,
+  "usd": 0.00164175,
+  "credits": 0.32835,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:36.765386+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

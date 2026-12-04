@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 456,
+   "found_on_page": true,
+   "printed_form": "labes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 457,
+   "found_on_page": true,
+   "printed_form": "movi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 739,
+ "items": [
+  456,
+  457
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1992,
+  "output_tokens": 73,
+  "thoughts_tokens": 0,
+  "usd": 0.0017677499999999998,
+  "credits": 0.35355,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:45.627104+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

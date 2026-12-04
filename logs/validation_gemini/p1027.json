@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 683,
+   "found_on_page": true,
+   "printed_form": "minorennes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed as shown"
+  },
+  {
+   "id": 684,
+   "found_on_page": true,
+   "printed_form": "descenderunt",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword 'ad' at bottom of page merged into word"
+  }
+ ],
+ "phys_page": 1027,
+ "items": [
+  683,
+  684
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2130,
+  "output_tokens": 89,
+  "thoughts_tokens": 0,
+  "usd": 0.0019312499999999998,
+  "credits": 0.3862499999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:32.164887+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

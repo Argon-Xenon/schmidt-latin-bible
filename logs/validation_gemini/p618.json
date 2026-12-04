@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 389,
+   "found_on_page": true,
+   "printed_form": "Formas",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed Formas"
+  },
+  {
+   "id": 390,
+   "found_on_page": true,
+   "printed_form": "interiores",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword 'terio-' repeated across page break as 'interiores'"
+  }
+ ],
+ "phys_page": 618,
+ "items": [
+  389,
+  390
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2042,
+  "output_tokens": 89,
+  "thoughts_tokens": 0,
+  "usd": 0.0018652499999999997,
+  "credits": 0.37304999999999994,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:48.941152+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

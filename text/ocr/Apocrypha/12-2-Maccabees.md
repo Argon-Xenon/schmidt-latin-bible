@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1359-1388 (30 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1359-1388 (30 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (163.) | phys 1359 | good -->
 # LIBER SECUNDUS MACCABÆORUM.
@@ -107,7 +107,7 @@ impius Simon, omnia autem argenti quadringenta talenta, auri verò ducenta.
 23. Heliodorus verò, quod decretum erat, efficiebat;
 24. Cùm autem ibidem ille cum satellitibus apud gazophylacium jam præsens esset, Dominus patrum & omnis potestatis potens apparitionem magnam fecit, ut omnes, qui ausi fuerant congredi, consternati DEI potentiâ in defectum animi & terrorem verterentur.
 25. Visus est enim aliquis equus illis terribilem habens insessorem, & pulcherrimo sago exornatus; latus verò cum impetu impegit Heliodoro anteriores ungulas. Ille verò qui insidebat, apparuit aurea arma habens.
-26. Alii verò duo antè apparuerant ipsi adolescentes, robore quidem egregii, elegantissimi verò gloriâ, speciosi verò amictu, qui etiam adstantes ab utraque parte, flagellabant ipsum indefinenter, multas injicientes ipsi plagas.
+26. Alii verò duo antè apparuerant ipsi adolescentes, robore quidem egregii, elegantissimi verò gloriâ, speciosi verò amictu, qui etiam adstantes ab utraque parte, flagellabant ipsum indesinenter, multas injicientes ipsi plagas.
 27. Subitò verò cadentem in terram, & multis tenebris circumfusum corripientes, & in lecticam imponentes,
 28. Eum, qui modò cum multa concursatione & omni satellitio in prædictum ingressus erat gazophylacium, ferebant sine omni auxilio constitutum, manifestè DEI potentiam cognoscentes.
 29. Et is quidem per divinam efficaciam mutus, & omni destitutus spe & salute projectus est.
@@ -227,7 +227,7 @@ POst verò non multum tempus misit Rex senem Athenæum, ad cogendum Judæos tran
 11. Alii verò in vicinia concurrentes in speluncas, ut occultè celebrarent septimam (diem,) indicati Philippo combusti sunt, proptereà quòd timuerunt sibi ipsis auxiliari propter opinionem majestatis diei.
 12. Hortor igitur eos, qui legunt hunc librum, non offendi per has calamitates, cogitare verò has pœnas, non ad interitum, sed ad castigationem generis nostri esse.
 13. Et quòd non multum tempus conceditur impiè agentibus, sed statim incidere pœnas, magni beneficii signum est.
-14. Non enim, quemadmodum etiam super aliis gentibus manet longanimis Dominus, usque dum pervevenientes illas ad expletionem peccatorum puniat, ita etiam super nos judicat esse.
+14. Non enim, quemadmodum etiam super aliis gentibus manet longanimis Dominus, usque dum pervenientes illas ad expletionem peccatorum puniat, ita etiam super nos judicat esse.
 15. Ut ne ad finem pervenientibus nobis peccatorum, tandem de nobis vindictam sumat.
 16. Quapropter ne aliquando quidem misericordiam Suam à nobis aufert: castigans verò cum miseria, non derelinquit Suum populum.
 17. Sed usque ad admonitionem hæc nobis dicta sunto: post pauca verò veniendum est ad historiam.
@@ -251,7 +251,7 @@ transiisse ad alienigenarum ritum,
 ## CAP. VII.
 
 Contigit verò septem etiam fratres cum matre comprehensos cogi à Rege ab illegitimis suillis carnibus contingere, flagellis & taureis cruciatos.
-2. Unus verò eorum factus primus loco omnium loquens, sic dixit; quid interrogabis & disces à nobis? Parati enim ad moriendum sumus potiùs, quàm ad transsgrediendum patrias leges.
+2. Unus verò eorum factus primus loco omnium loquens, sic dixit; quid interrogabis & disces à nobis? Parati enim ad moriendum sumus potiùs, quàm ad transgrediendum patrias leges.
 3. Furibundus itaque factus Rex jussit sartagines & lebetes servefacere.
 4. Quibus servefactis, statim ei, qui factus illorum primus orator, mandavit linguam exsecare, & decoriantes extrema membra resecare, reliquis fratribus, & matre, simul videntibus.
 5. (Ita) verò inutilem ipsum ad omnia factum jussit pyræ adducere spirantem, & sartagine torreri. Vaporem autem admodùm edente sartagine, se invicem hortati sunt cum matre, nobiliter mori, dicentes ita;
@@ -342,14 +342,14 @@ conservavit ipsos in diem hunc, (qui erat) principium misericordiæ stillantis i
 Circa verò tempus illud Antiochus reversus est sine honore ex locis, quæ ad Persidem (pertinebant.)
 2. Ingressus fuerat enim in eam, quæ dicitur Persepolis, & conatus est sacrilegium facere, & urbem obtinere, proptereà, cum multitudines impetum facerent, ad armorum auxilium conversi sunt: Unde contigit, ut in fugam versus Antiochus ab incolis, inhonestum reditum faceret.
 3. Cùm verò ille circa Ecbatana esset, innotuerunt ea, quæ circa Nicanorem, & eos, qui apud Timotheum, facta sunt.
-4. Elatus verò irâ putabat etiam eorum, qui in fugam conjecerunt ipsum, se malitiam in Judæos retorsurum: proptereà mandavit aurigæ indefinenter agitanti festinare profectionem, ex cœlo jam judicio comitante ipsum: sic enim superbè dixit; cœmiterium Judæorum Hierosolymam faciam, quando eò pervenero.
+4. Elatus verò irâ putabat etiam eorum, qui in fugam conjecerunt ipsum, se malitiam in Judæos retorsurum: proptereà mandavit aurigæ indesinenter agitanti festinare profectionem, ex cœlo jam judicio comitante ipsum: sic enim superbè dixit; cœmiterium Judæorum Hierosolymam faciam, quando eò pervenero.
 5. Sed omnia respiciens Dominus DEUS Israëlís percussit ipsum insanabili & invisibili plaga: modò enim eo finiente sermonem, invasit eum immedicabilis viscerum dolor, & acerbi interiorum cruciatus,
 6. Planè justè eum, qui multis & insolitis miseriis aliorum viscera cruciaverat.
 7. Hic verò nequaquam ab arrogantia desinebat: adhuc verò etiam superbia impletus erat, ignem spirans
 <!-- p. 179 | phys 1375 | good -->
 animis contra Judæos, & jubens accelerare profectionem. Contigit verò etiam, ut caderet ille de curru, qui agebatur cum impetu, & difficili casu procidentis omnia membra corporis torquerentur.
 8. Qui verò modò putabat maris fluctibus imperare (posse,) propter supra hominem jactantiam, & lance montium putans altitudines se appensurum, in terram dejectus, in lectica portabatur, manifestam DEI omnibus potentiam demonstrans:
-9. Ut etiam ex corpore impii vermes scaturirent, & viventis in doloribus & cruciatibns carnes ipsius deciderent, ab odore verò ejus omnis exercitus graviter afficeretur putredine.
+9. Ut etiam ex corpore impii vermes scaturirent, & viventis in doloribus & cruciatibus carnes ipsius deciderent, ab odore verò ejus omnis exercitus graviter afficeretur putredine.
 10. Et eum, qui paulò ante cœlestia astra se contingere putabat, portare nemo potuit propter odoris intolerabile onus.
 11. Hîc igitur cœpit multum superbiæ remittere sauciatus, & in cognitionem venire, divino flagello ad momentum extensus doloribus.
 12. Et neque odorem suum potens sustinere, hæc dixit; justum (est) subjicere se DEO, &, cum mortalis quis sit, DEO similem esse, non sentire superbè.
@@ -428,7 +428,7 @@ Post paucum verò omninò tempus Lysias tutor Regis, & cognatus, & qui super res
 8. Cùm verò ibidem etiam apud Hierosolymam essent, apparuit præcedens ipsos equo insidens in alba veste, auream armaturam commovens.
 9. Simul verò omnes benedixerunt misericordi DEO, & confirmati sunt animis, parati existentes non tantùm homines, sed & bestias ferissimas, & muros ferreos ferire.
 10. Processerunt (verò) in ordine eum, qui de cœlo, socium pugnæ habentes, miserante eos Domino.
-11. Leonum verò more irruentes in hostes, postraverunt eorum mille supra myriadem, equites verò fexcentos supra mille: omnes verò coëgerunt fugere.
+11. Leonum verò more irruentes in hostes, prostraverunt eorum mille supra myriadem, equites verò fexcentos supra mille: omnes verò coëgerunt fugere.
 12. Plures verò eorum sauciati nudi servarunt se: ipse verò etiam Lysias turpiter fugiens servatus est.
 13. Cùm verò non amens esset, apud seipsum considerans quod factum esset circa seipsum damnum, & intelligens, invictos esse Hebræos, eo, qui omnia potest, DEO propugnante pro ipsis, mittens,
 14. Persuasit, se consensurum in omnia æqua, & proptereà etiam Regi persuasurum se esse, ut oporteat eum illis amicum fieri.
@@ -524,7 +524,7 @@ ANno autem nono & quadragesimo & centesimo accidit iis, qui circa Judam, ut Anti
 11. Et nunc brevi tempore respirantem
 <!-- p. 187 | phys 1383 | good -->
 populum non permitteret infamibus ethnicis subjugatos esse.
-12. Cùm verò omnes hoc facerent simul, & rogarent misericordem Dominum cùm clamore & jejuniis & prolapsu in dies tres indefinenter, adhortans eos Judas jussit adesse.
+12. Cùm verò omnes hoc facerent simul, & rogarent misericordem Dominum cùm clamore & jejuniis & prolapsu in dies tres indesinenter, adhortans eos Judas jussit adesse.
 13. Seorsim verò cum presbyteris existens deliberavit, antequàm invaderent Regis exercitus Judæam, & fierent urbis compotes, ut egredientes dijudicarent res (cum) Domini auxilio.
 14. Dans verò procurationem creatori mundi, adhortatus est eos, qui cum ipso, ut generosè pugnarent usque ad mortem pro legibus, pro templo, urbe, patria, politia, & fecit circa Modeïn exercitus castra.
 15. Dans verò iis, qui cum ipso, tesseram DEI victoriæ, cum juvenibus optimis judicatis, irruens noctu super Regiam aulam, in castris occidit ad viros quater mille, & præcipuum elephantorum, cum ea, quæ in domuncula, turba adjecit.

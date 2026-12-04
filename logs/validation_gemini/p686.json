@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 417,
+   "found_on_page": true,
+   "printed_form": "conveniamus",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "split across line break: con- / venia- (catchword)"
+  }
+ ],
+ "phys_page": 686,
+ "items": [
+  417
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1981,
+  "output_tokens": 53,
+  "thoughts_tokens": 0,
+  "usd": 0.0016845,
+  "credits": 0.3369,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:56.881241+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

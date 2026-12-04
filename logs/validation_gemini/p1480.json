@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1093,
+   "found_on_page": true,
+   "printed_form": "scissum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed 'ſciſſum'"
+  },
+  {
+   "id": 1094,
+   "found_on_page": true,
+   "printed_form": "audiens",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed 'audiens'"
+  }
+ ],
+ "phys_page": 1480,
+ "items": [
+  1093,
+  1094
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2004,
+  "output_tokens": 86,
+  "thoughts_tokens": 0,
+  "usd": 0.0018255,
+  "credits": 0.36510000000000004,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:03.450514+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 47,
+   "found_on_page": true,
+   "printed_form": "venatus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 48,
+   "found_on_page": true,
+   "printed_form": "herum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 62,
+ "items": [
+  47,
+  48
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2060,
+  "output_tokens": 71,
+  "thoughts_tokens": 0,
+  "usd": 0.0018112500000000001,
+  "credits": 0.36225,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:45.495180+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 775,
+   "found_on_page": true,
+   "printed_form": "pestes",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed peſtes"
+  },
+  {
+   "id": 776,
+   "found_on_page": true,
+   "printed_form": "amabo",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "hyphenated ama-bo across lines"
+  }
+ ],
+ "phys_page": 1145,
+ "items": [
+  775,
+  776
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2016,
+  "output_tokens": 84,
+  "thoughts_tokens": 0,
+  "usd": 0.0018269999999999998,
+  "credits": 0.36539999999999995,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:01.237269+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

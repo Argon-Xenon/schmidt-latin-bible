@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1217,
+   "found_on_page": true,
+   "printed_form": "amer.",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 1218,
+   "found_on_page": true,
+   "printed_form": "fastus,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "printed with true f: faſtus,"
+  }
+ ],
+ "phys_page": 1661,
+ "items": [
+  1217,
+  1218
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2052,
+  "output_tokens": 84,
+  "thoughts_tokens": 0,
+  "usd": 0.001854,
+  "credits": 0.37079999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:38.073203+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

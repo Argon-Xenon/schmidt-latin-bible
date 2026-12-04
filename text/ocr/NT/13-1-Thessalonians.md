@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1684-1688 (5 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1684-1688 (5 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 280 | phys 1684 | good -->
 # EPISTOLA PAULI AD THESSALONICENSES I.
@@ -34,7 +34,7 @@ IPsi enim scitis, fratres, introitum nostrum apud vos illum, quòd non vanus fue
 10. Vos (enim) testes (estis) & DEUS, quàm sanctè & justè & irreprehensibiliter vobis credentibus adfuerimus.
 11. Quemadmodum scitis, quomodo unumquemque vestrûm, ut pater liberos suos,
 12. Hortantes (fuerimus) vos, & consolantes, & obtestantes, ut ambularetis vos dignè DEO vocante vos in suum regnum & gloriam.
-13. Proptereà etiam nos gratias agimus DEO indefinenter, quòd, quum accepistis Verbum auditûs à nobis, DEI (nimirum,) suscepistis, non (ut) verbum hominum, sed [sicut est reverà] verbum DEI, qui & operatus est in vobis credentibus.
+13. Proptereà etiam nos gratias agimus DEO indesinenter, quòd, quum accepistis Verbum auditûs à nobis, DEI (nimirum,) suscepistis, non (ut) verbum hominum, sed [sicut est reverà] verbum DEI, qui & operatus est in vobis credentibus.
 14. Vos namque imitatores facti estis, fratres, Ecclesiarum DEI, quæ sunt in Judæâ, in CHRISTO JESU, quia eadem passi estis etiam vos à (vestris) propriis contribulibus, sicut etiam illi à Judæis.
 15. Illis, qui etiam Dominum occiderunt JESUM, & proprios Prophetas, & nos persequuntur, & DEO non placent, & omnibus hominibus contrarii (sunt:)
 16. Qui (etiam) prohibent nos gentibus loqui, ut salventur, ut compleant sua peccata semper: venit verò super eos ira in finem.

@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 255,
+   "found_on_page": true,
+   "printed_form": "obvia",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 256,
+   "found_on_page": true,
+   "printed_form": "antrorsum",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 257,
+   "found_on_page": true,
+   "printed_form": "ullibi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 408,
+ "items": [
+  255,
+  256,
+  257
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2281,
+  "output_tokens": 109,
+  "thoughts_tokens": 0,
+  "usd": 0.0021195,
+  "credits": 0.42389999999999994,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:15.881099+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

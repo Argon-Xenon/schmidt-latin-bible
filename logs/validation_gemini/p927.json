@@ -1,0 +1,53 @@
+{
+ "results": [
+  {
+   "id": 607,
+   "found_on_page": true,
+   "printed_form": "parite",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 608,
+   "found_on_page": true,
+   "printed_form": "focis",
+   "ocr_correct": true,
+   "confidence": "high"
+  },
+  {
+   "id": 609,
+   "found_on_page": true,
+   "printed_form": "remi,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  },
+  {
+   "id": 610,
+   "found_on_page": true,
+   "printed_form": "spolii,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "comma attached"
+  }
+ ],
+ "phys_page": 927,
+ "items": [
+  607,
+  608,
+  609,
+  610
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2213,
+  "output_tokens": 142,
+  "thoughts_tokens": 0,
+  "usd": 0.00219225,
+  "credits": 0.43845,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:11:31.287659+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

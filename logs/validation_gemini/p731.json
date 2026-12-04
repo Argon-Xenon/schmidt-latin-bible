@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 448,
+   "found_on_page": true,
+   "printed_form": "exuis.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with period"
+  },
+  {
+   "id": 449,
+   "found_on_page": true,
+   "printed_form": "potas:",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "has colon"
+  }
+ ],
+ "phys_page": 731,
+ "items": [
+  448,
+  449
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1973,
+  "output_tokens": 79,
+  "thoughts_tokens": 0,
+  "usd": 0.0017759999999999998,
+  "credits": 0.35519999999999996,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:36.362865+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

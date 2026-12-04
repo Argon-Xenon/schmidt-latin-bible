@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1688-1690 (3 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1688-1690 (3 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 284 | phys 1688 | good -->
 # EPISTOLA PAULI AD THESSALONICENSES II.
@@ -37,7 +37,7 @@ Rogamus autem vos, fratres, propter adventum Domini nostri JESU CHRISTI, & nostr
 15. Quamobrem, fratres, state, & tenete traditiones, quas edocti estis, sive per verbum, sive per epistolam nostram.
 16. Ipse verò Dominus noster JESUS CHRISTUS, & DEUS ac Pater noster,
 <!-- p. 286 | phys 1690 | good -->
-ster, qui dilexit nos, & dedit consolationem æternam, & spem bonam in gratia.
+qui dilexit nos, & dedit consolationem æternam, & spem bonam in gratia.
 17. Consoletur corda vestra, & confirmet vos in omni verbo & opere bono.
 
 ## CAP. III.

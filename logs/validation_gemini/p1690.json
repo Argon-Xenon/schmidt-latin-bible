@@ -1,0 +1,36 @@
+{
+ "results": [
+  {
+   "id": 1242,
+   "found_on_page": true,
+   "printed_form": "ster",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "top of col. 1, continuation of no-ster from preceding page"
+  },
+  {
+   "id": 1243,
+   "found_on_page": true,
+   "printed_form": "comedito",
+   "ocr_correct": true,
+   "confidence": "high"
+  }
+ ],
+ "phys_page": 1690,
+ "items": [
+  1242,
+  1243
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2020,
+  "output_tokens": 85,
+  "thoughts_tokens": 0,
+  "usd": 0.00183375,
+  "credits": 0.36675,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:55.117163+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

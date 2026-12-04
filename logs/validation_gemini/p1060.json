@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 715,
+   "found_on_page": true,
+   "printed_form": "stris",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "broken/faint 'i' hyphenated from previous line: ve-stris"
+  }
+ ],
+ "phys_page": 1060,
+ "items": [
+  715
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1990,
+  "output_tokens": 53,
+  "thoughts_tokens": 0,
+  "usd": 0.0016912499999999998,
+  "credits": 0.33824999999999994,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:47.271802+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

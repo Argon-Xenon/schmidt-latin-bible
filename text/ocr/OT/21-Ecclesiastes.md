@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 876-887 (12 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 876-887 (12 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 852 | phys 876 | good -->
 # ECCLESIASTES.
@@ -64,7 +64,7 @@ Omnibus tempus (est,) & tempus (est) omni voluntati sub cœlo.
 4. Tempus ad plorandum, & tempus ad ridendum: tempus ad plangendum, & tempus ad saltandum.
 5. Tempus ad disjiciendum lapides: & tempus ad colligendum lapides: tempus ad amplectendum, & tempus ad discedendum ab amplectendo.
 6. Tempus ad quærendum, & tempus ad perdendum: tempus ad asservandum, & tempus ad abjiciendum.
-7. Tempus ad diffuendum, & tempus ad consuendum: tempus ad tacendum, & tempus ad loquendum.
+7. Tempus ad dissuendum, & tempus ad consuendum: tempus ad tacendum, & tempus ad loquendum.
 8. Tempus ad amandum, & tempus ad odio habendum: tempus belli, & tempus pacis.
 9. Quid lucri (est ei,) qui facit (quid,) pro eo, quod laborat?
 10. Vidi molestiam, quam dedit

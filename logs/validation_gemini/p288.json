@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 180,
+   "found_on_page": true,
+   "printed_form": "com-eden-",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "catchword / hyphenated line break at bottom of page"
+  }
+ ],
+ "phys_page": 288,
+ "items": [
+  180
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1931,
+  "output_tokens": 51,
+  "thoughts_tokens": 0,
+  "usd": 0.0016395,
+  "credits": 0.32789999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:59.783767+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

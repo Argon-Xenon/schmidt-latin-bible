@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 852,
+   "found_on_page": true,
+   "printed_form": "severè",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 853,
+   "found_on_page": true,
+   "printed_form": "immarceſſibilis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s: immarcessibilis"
+  },
+  {
+   "id": 854,
+   "found_on_page": true,
+   "printed_form": "nosci",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1239,
+ "items": [
+  852,
+  853,
+  854
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2067,
+  "output_tokens": 121,
+  "thoughts_tokens": 0,
+  "usd": 0.002004,
+  "credits": 0.40080000000000005,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:03.999802+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

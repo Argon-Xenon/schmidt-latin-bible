@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 395-442 (48 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 395-442 (48 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 371 | phys 395 | good -->
 # I. SAMUELIS.
@@ -131,7 +131,7 @@ Jisraël adversus Philisthæos in bellum, castraque metati sunt juxta Eben-Eser:
 18. Factum autem est: cùm meminisset ille Arcæ DEI, decidit (Eli) de sedili retrorsum per latus portæ, fractaque est cervix ejus, ac mortuus est: quia senex vir (erat,) & gravis: Judicavit autem ille Jisraëlem quadraginta annos.
 19. Nurus porrò ejus, uxor Pinehasi, gravida partui vicina, cùm audivit
 <!-- p. 377 | phys 401 | good -->
-divit famam de capta Arca DEI, (quod)que mortuus esset socer suus, & maritus suus, incurvavit se, peperitque; quia effusi sunt super eam dolores ejus.
+famam de capta Arca DEI, (quod)que mortuus esset socer suus, & maritus suus, incurvavit se, peperitque; quia effusi sunt super eam dolores ejus.
 20. Cùmque tempore mortis ejus dicerent stantes apud eam; ne time, quia filium peperisti; non respondit, neque apposuit cor suum:
 21. Sed vocavit puerum I-cabod (non gloria,) dicendo: migravit gloria ab Jisraële; propter captam Arcam DEI, & propter socerum suum atque maritum suum.
 22. Inprimis tamen dixit; migravit gloria ab Jisraële: quia capta erat Arca DEI.
@@ -363,7 +363,7 @@ vestræ quoad omnia, quæ dixistis mihi: & regnare feci super vos Regem.
 7. Nunc ergò consistite, & disceptabo vobiscum coràm JEHOVAH; quoad omnes justitias JEHOVÆ, quas fecit vobiscum, & cum patribus vestris.
 8. Postquàm venerat [b] Jacobus (in) Ægyptum, clamaveruntque (tandem) patres vestri ad JEHOVAM: misit JEHOVAH Moschen & Aharonem; qui eduxerunt patres vestros ex Ægypto, & habitare fecerunt eos in loco hoc.
 9. Sed obliti sunt JEHOVAM DEUM suum: ideò [c] vendidit eos in manum Siseræ, principis exercitus Chazoris, & in manum Philisthæorum; & in manum Regis Moabi; qui pugnaverunt contra eos.
-10. Cùm tamen clamarunt ad JEHOVAM, & dixerunt; peccavimus; quia deseruinus JEHOVAM, & servivimus Bealimis, & Astharoth; sed nunc libera nos è manu hostium nostrorum, & serviemus Tibi:
+10. Cùm tamen clamarunt ad JEHOVAM, & dixerunt; peccavimus; quia deseruimus JEHOVAM, & servivimus Bealimis, & Astharoth; sed nunc libera nos è manu hostium nostrorum, & serviemus Tibi:
 11. Misit JEHOVAH [d] Jerubbaalem, & Bedanem, & [e] Jiphthachum, & [f] Schemuelem: & eripuit vos è manu hostium vestrorum circumcirca, habitastisque pacatè.
 12. At quum vidistis, quòd Nachaschus Rex filiorum Ammonis veniret contra vos, dixistis mihi; non, sed Rex regnabit super nos: cum tamen JEHOVAH, DEUS vester, Rex vester (esset.)
 13. Nunc ergò, ecce, Rex, quem elegistis, quem petiistis: & ecce dedit JEHOVAH super vos Regem.
@@ -474,7 +474,7 @@ Cæterùm dixit Schemuel ad Schaulem, me misit JEHOVAH ad ungendum te in Regem s
 <!-- p. 392 | phys 416 | good -->
 3. Quare abi, & percute Amalekum, ita ut devotioni detis omnia, quæ ipsi (sunt,) nec parcas illi: sed occidas à viro usque ad mulierem, ab infante usque ad lactentem, à bove usque ad pecudem, à camelo usque ad asinum.
 4. Notum itaque fecit Schaul populo, recensuitque eos in Telaim, ducenta millia peditum; & decem millia, viros Jehudæ.
-5. Quumque venisset Schaul usq; ad urbem Amaleki, ac insidias localset ad fluvium;
+5. Quumque venisset Schaul usq; ad urbem Amaleki, ac insidias locasset ad fluvium;
 6. Dixit Schaul ad Kenitam; abite, recedite, descendite è medio Amalekitæ, ne consumam te cum eo: cum tu tamen misericordiam feceris cum omnibus filiis JIsraëlis, quum hi ascenderent ex Ægypto: recessit ergo Kenita è medio Amalekitæ.
 7. Tùm percussit Schaul Amalekum à Chavilah, usque quò venitur (ad) Schur, quod (est) versùs facies Ægypti.
 8. Cepitque Agagum, Regem Amaleki vivum: & omnem quidem populum devotioni dedit ore gladii:

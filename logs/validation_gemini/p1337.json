@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 961,
+   "found_on_page": true,
+   "printed_form": "miserint",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed with long s: miſerint"
+  }
+ ],
+ "phys_page": 1337,
+ "items": [
+  961
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1991,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.0016732500000000003,
+  "credits": 0.33465000000000006,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:39.131196+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

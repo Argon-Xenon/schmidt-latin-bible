@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1108,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 1109,
+   "found_on_page": true,
+   "printed_form": "seorsim",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s"
+  },
+  {
+   "id": 1110,
+   "found_on_page": true,
+   "printed_form": "tollito",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1500,
+ "items": [
+  1108,
+  1109,
+  1110
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2109,
+  "output_tokens": 115,
+  "thoughts_tokens": 0,
+  "usd": 0.002013,
+  "credits": 0.4026,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:08:03.557128+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

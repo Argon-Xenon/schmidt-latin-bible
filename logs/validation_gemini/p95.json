@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 63,
+   "found_on_page": true,
+   "printed_form": "promtitudinis",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 64,
+   "found_on_page": true,
+   "printed_form": "emto",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 95,
+ "items": [
+  63,
+  64
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2046,
+  "output_tokens": 73,
+  "thoughts_tokens": 0,
+  "usd": 0.00180825,
+  "credits": 0.36164999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:04:39.949591+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

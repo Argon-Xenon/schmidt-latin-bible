@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1145-1149 (5 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1145-1149 (5 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. 249 | phys 1145 | good -->
 # JOEL.
@@ -7,7 +7,7 @@
 <!-- p. 250 | phys 1146 | good -->
 Verbum JEHOVÆ, quod factum est ad Joëlem, filium Pethuelis.
 2. Audite hoc, ô Seniores, & auribus percipite, omnes habitatores terræ: num factum est hoc in diebus vestris? aut num in diebus Patrum vestrorum?
-3. De eo filiis vestris narrate; & filii vestri filiis suis; & filii horum generationi alteri (infequenti.)
+3. De eo filiis vestris narrate; & filii vestri filiis suis; & filii horum generationi alteri (insequenti.)
 4. (Nimirum) residuum erucæ comedit locusta, & residuum locustæ comedit melolontha; residuumque melolonthæ comedit bruchus.
 5. Expergiscimini ebrii, & flete; & ejulate omnes potantes vinum, propter mustum, quod excisum est ex ore vestro,
 6. Nam gens ascendit super terram Meam, robusta, & (cui) non (est) numerus: dentes ejus, (sunt) dentes leonis, & molares leonis immanis illi.
@@ -17,7 +17,7 @@ Verbum JEHOVÆ, quod factum est ad Joëlem, filium Pethuelis.
 10. Devastatus est ager, luxit terra: quia devastatum est frumentum, exaruit mustum, languet oleum.
 11. (Hinc) pudefacti sunt agricolæ, ejularunt vinitores, super tritico & super hordeo: eò quod perierit messis agri.
 12. Vitis (inquam) exaruit, & ficus languet, malus punica, etiamque palma, & malus, (imò) omnes arbores agri exiccatæ sunt; exaruit enim gaudium de filiis hominis.
-13. (Quare) circumcingimini (faccis,) & plangite, ô Sacerdotes; ejulate, ô ministri altaris: venite, pernoctate in saccis, ô ministri DEI mei: quia prohibita est à domo DEI vestri Minchah & libamen.
+13. (Quare) circumcingimini (saccis,) & plangite, ô Sacerdotes; ejulate, ô ministri altaris: venite, pernoctate in saccis, ô ministri DEI mei: quia prohibita est à domo DEI vestri Minchah & libamen.
 14. Sanctificate jejunium, proclamate cessationem: congregate senes; (&) omnes habitatores terræ (in) domum JEHOVÆ DEI vestri: ac clamate ad JEHOVAM, (dicentes;)
 15. Heu diei! quia propinquus (est) dies JEHOVÆ, & sicut devastatio à Fulminatore veniet.
 16. Nonne coram oculis nostris cibus excisus est; è domo DEI nostri lætitia & gaudium;

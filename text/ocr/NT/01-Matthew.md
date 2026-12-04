@@ -1,4 +1,4 @@
-<!-- Schmidt 1708 (SLUB id345528360), phys pages 1405-1451 (47 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda NOT applied. Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
+<!-- Schmidt 1708 (SLUB id345528360), phys pages 1405-1451 (47 pages). Diplomatic OCR: Tesseract lat + gemini-3.8-flash; long-s repaired, cae/coe fixed deterministically. Corrigenda and validation patches applied (see notes/). Marginal references omitted; [a] letters kept. Chapter summaries omitted ({summary omitted}), see ocr/work/summaries. -->
 
 <!-- p. (1.) | phys 1405 | good -->
 # SANCTUM EVANGELIUM juxta MATTHÆUM
@@ -578,7 +578,7 @@ IN illo [a] tempore audivit Herodes Tetrarcha famam JESU.
 21. Qui verò comederant, erant viri quasi quinquies mille, præter mulieres & pueros.
 22. Et statim [f] compulit JESUS discipulos suos, ut ascenderent in navem, & præcederent Ipsum in (ripam) ulteriorem, donec Ipse dimisisset turbas :
 23. Et postquam dimisit turbas, ascendit in montem (aliquem) seorsim (solus) ad orandum, vespera autem facta, solus erat ibi.
-24. Navis verò jam (in) medio maris erat afflicata à fluctibus: erat enim contrarius ventus.
+24. Navis verò jam (in) medio maris erat afflictata à fluctibus: erat enim contrarius ventus.
 25. Cùm verò quarta vigilia noctis, pervenit ad illos JESUS ambulans super mari.
 26. Tum videntes Eum discipuli super mari ambulantem turbati sunt, dicentes ; Spectrum est : & præ timore clamaverunt.
 27. Statim verò locutus est ipsis JESUS, dicens; Bono animo estote, Ego sum, ne timetote.
@@ -599,7 +599,7 @@ Tunc [a] accedunt ad JESUM, qui ab Hierosolyma Scribæ & Pharisæi, dicentes ;
 2. Ipse verò respondens dixit eis; Imò (contrà) quare vos transgredimini præceptum DEI propter traditionem vestram ?
 4. Nam DEUS [b] præcepit, dicens: Honora patrem tuum & matrem.
 <!-- p. 23 | phys 1427 | good -->
-trem. Et; Qui [c] maledixerit patri aut matri, morte morietur.
+Et; Qui [c] maledixerit patri aut matri, morte morietur.
 5. Vos autem dicitis; Quisquis dixerit patri aut matri; munus, (sanctificatum esto,) id, quod ex me tibi prodesse possit (liber est.)
 6. Et non honorabit patrem suum, aut matrem suam. Atqui irritum fecistis præceptum DEI propter traditionem vestram.
 7. Hypocritæ, benè de vobis [d] prophetavit Esaias, dicens;
@@ -746,7 +746,7 @@ quæcunque habebat, & folvere.
 31. Verùm videntes (alij) conservi ejus ea, quæ fiebant, indoluerunt valdè, & venientes, aperuerunt Domino suo omnia, quæ facta fuerant.
 32. Tunc accersens eum Dominus ipsius, dixit ipsi; serve sceleste, totum debitum (tuum) illud remisi tibi, quandoquidem rogasti me:
 33. Nonne oportuisset etiam te misereri conservi tui, sicut etiam ego tui misertus fui?
-34. Itaque iratus Dominus ejus, tradidit eum tortoribns, usque dum redderet omne debitum ipsi.
+34. Itaque iratus Dominus ejus, tradidit eum tortoribus, usque dum redderet omne debitum ipsi.
 35. Sic & Pater Meus cœlestis faciet vobis, si non remiseritis suo quisque fratri ex cordibus vestris delicta illorum.
 
 ## CAP. XIX.

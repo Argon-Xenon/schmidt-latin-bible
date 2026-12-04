@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 645,
+   "found_on_page": true,
+   "printed_form": "matutinando",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 972,
+ "items": [
+  645
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1957,
+  "output_tokens": 39,
+  "thoughts_tokens": 0,
+  "usd": 0.001614,
+  "credits": 0.3228,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:21.924134+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

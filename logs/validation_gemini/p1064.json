@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 716,
+   "found_on_page": true,
+   "printed_form": "pacta",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 717,
+   "found_on_page": true,
+   "printed_form": "corrupisti",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1064,
+ "items": [
+  716,
+  717
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2071,
+  "output_tokens": 75,
+  "thoughts_tokens": 0,
+  "usd": 0.0018345,
+  "credits": 0.3669,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:06:37.209587+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

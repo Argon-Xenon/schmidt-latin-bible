@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 1038,
+   "found_on_page": true,
+   "printed_form": "solves",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "long s printed as ſolves"
+  },
+  {
+   "id": 1039,
+   "found_on_page": true,
+   "printed_form": "abito",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 1411,
+ "items": [
+  1038,
+  1039
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1986,
+  "output_tokens": 81,
+  "thoughts_tokens": 0,
+  "usd": 0.00179325,
+  "credits": 0.35864999999999997,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:12:47.244934+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

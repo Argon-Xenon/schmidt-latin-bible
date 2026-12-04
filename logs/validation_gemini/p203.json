@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 151,
+   "found_on_page": true,
+   "printed_form": "fracturus",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 152,
+   "found_on_page": true,
+   "printed_form": "quâve",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "circumflex over a"
+  }
+ ],
+ "phys_page": 203,
+ "items": [
+  151,
+  152
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2039,
+  "output_tokens": 78,
+  "thoughts_tokens": 0,
+  "usd": 0.00182175,
+  "credits": 0.36435,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:09:12.704744+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "id": 1257,
+   "found_on_page": true,
+   "printed_form": "egressos",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed egreſſos with long s"
+  }
+ ],
+ "phys_page": 1708,
+ "items": [
+  1257
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1952,
+  "output_tokens": 48,
+  "thoughts_tokens": 0,
+  "usd": 0.001644,
+  "credits": 0.3288,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:13:51.356791+00:00",
+  "attempt": 1,
+  "n_items": 1
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "id": 474,
+   "found_on_page": true,
+   "printed_form": "tiam",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "top of left column starts with tiam (carried over from previous page)"
+  },
+  {
+   "id": 475,
+   "found_on_page": true,
+   "printed_form": "istac",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": "printed (istac)"
+  }
+ ],
+ "phys_page": 764,
+ "items": [
+  474,
+  475
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 1998,
+  "output_tokens": 91,
+  "thoughts_tokens": 0,
+  "usd": 0.0018397500000000002,
+  "credits": 0.36795000000000005,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:48.959956+00:00",
+  "attempt": 1,
+  "n_items": 2
+ }
+}

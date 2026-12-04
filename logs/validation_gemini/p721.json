@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 438,
+   "found_on_page": true,
+   "printed_form": "mirè",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 439,
+   "found_on_page": true,
+   "printed_form": "red- eam",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines"
+  },
+  {
+   "id": 440,
+   "found_on_page": true,
+   "printed_form": "fini",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "phys_page": 721,
+ "items": [
+  438,
+  439,
+  440
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2108,
+  "output_tokens": 113,
+  "thoughts_tokens": 0,
+  "usd": 0.00200475,
+  "credits": 0.40095,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:10:35.639441+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}

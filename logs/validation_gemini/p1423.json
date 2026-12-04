@@ -1,0 +1,55 @@
+{
+ "results": [
+  {
+   "id": 1046,
+   "found_on_page": true,
+   "printed_form": "sexagecuplum;",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "has semicolon attached: 'fexagecuplum;'"
+  },
+  {
+   "id": 1047,
+   "found_on_page": true,
+   "printed_form": "trigecuplum.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with period"
+  },
+  {
+   "id": 1048,
+   "found_on_page": true,
+   "printed_form": "sexagecuplum,",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "ends with comma"
+  },
+  {
+   "id": 1049,
+   "found_on_page": true,
+   "printed_form": "trigecuplum.",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "hyphenated across lines: trige-cuplum."
+  }
+ ],
+ "phys_page": 1423,
+ "items": [
+  1046,
+  1047,
+  1048,
+  1049
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2203,
+  "output_tokens": 184,
+  "thoughts_tokens": 0,
+  "usd": 0.00234225,
+  "credits": 0.46845000000000003,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:07:47.705040+00:00",
+  "attempt": 1,
+  "n_items": 4
+ }
+}

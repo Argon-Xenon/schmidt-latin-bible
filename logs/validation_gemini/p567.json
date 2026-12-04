@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 368,
+   "found_on_page": true,
+   "printed_form": "astris",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 369,
+   "found_on_page": true,
+   "printed_form": "hyperoi",
+   "ocr_correct": true,
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": 370,
+   "found_on_page": true,
+   "printed_form": "imūdum",
+   "ocr_correct": false,
+   "confidence": "high",
+   "note": "macron over u (imūdum)"
+  }
+ ],
+ "phys_page": 567,
+ "items": [
+  368,
+  369,
+  370
+ ],
+ "_meta": {
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2205,
+  "output_tokens": 117,
+  "thoughts_tokens": 0,
+  "usd": 0.0020924999999999997,
+  "credits": 0.4184999999999999,
+  "finish": "FinishReason.STOP",
+  "ts": "2026-12-04T17:05:45.044699+00:00",
+  "attempt": 1,
+  "n_items": 3
+ }
+}
