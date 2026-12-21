@@ -3,7 +3,7 @@
 <!-- p. 265 | phys 1161 | good -->
 # MICHÆ.
 ## CAPUT I.
-{summary omitted}
+*Partes hoc Caput habet quatuor. Quarum I. Tituli: tum (1.) totius libri. v. 1. tum (2.) specialis prima prophetia contra Samariam & Hierosolymam. ibid. II. Prædictio vindictæ Jehova generalis à v. 2. III. Ejusd. valdè lamentabilis. à v. 8. IV. Certarum urbium prædicta mala. à v. 10.*
 VErbum JEHOVÆ, quod factum est [a] ad Micham Moraschthæum, in diebus Jothami, Achasi, Jechiskijæ, Regum Jehuda: (&) quod vidit super Samariam & Hierosolymam.
 2. Audite, [b] populi omnes, ausculta terra, & plenitudo ejus, sit etiam ADONAI JEHOVIH contra vos in testem ADONAI de templo sanctitatis suæ.
 3. En! namque JEHOVAH [c] (fuit)
@@ -24,7 +24,7 @@ exiens è loco suo, descenditque, & calcavit super excelsa terræ.
 16. Calvitiem induc, & tonde te propter filios deliciarum tuarum: dilata calvitiem tuam, sicut aquila; quia migrarunt à te.
 
 ## CAP. II.
-{summary omitted}
+*Habet hoc Caput Partes tres. I. Est prophetia contra iniquos fœneratores. comminatoria. à v. 1. II. Querela prophetæ contra contemtores & hostes verbi DEI. à v. 6. III. Prophetia de Novo Testamento & Messiæ perruptoris adventu. à v. 12.*
 VÆ cogitantibus iniquitatem, & operantibus malum super cubilibus suis, quòd ad lucem auroræ faciant, eò quòd sit pro DEO manus eorum.
 2. Hinc, quos cupiunt agros, rapiunt; & quas domos, auferunt: Sic opprimunt virum & domum ejus; & virum ac hæreditatem ejus.
 3. Ideò sic dixit JEHOVAH; Ecce, Ego (sum) cogitans super familiam hanc malum; ex quo non extrahetis colla vestra; neque ibitis (cum) erectione; tempus namque malum (erit) illud.
@@ -43,7 +43,7 @@ non stillabunt illis, non removebitur (ab) ignominiis (quisquam.)
 13. (Tum) ascendet Perfractor coram iis; (post quem) perfringent, & præteribunt; porta (erit illis,) & exibunt per eam: (ita) præteribit, inquam, Rex eorum coram iis, & JEHOVAH (erit) in principio eorum.
 
 ## CAP. III.
-{summary omitted}
+*Triplex in hoc Capite est prophetia. I. Contra capita & principes Jisraëlis, eorumq; judicia injusta. à v. 1. II. Contra prophetas seductores populi. à v. 5. III. Contra principes, sacerdotes & prophetas, hypocritas omnes. à v. 9.*
 Prætereà dixi; audite, quæso, capita Jacobi, & Principes domus Jisraëlis: nonne vestrum (est,) nosse judicium?
 2. Qui (verò estis) odio habentes bonum, & amantes malum; rapientes cutem eorum desuper illis, & carnem eorum desuper ossibus eorum:
 3. Et (estis,) qui comederunt carnem populi Mei, & cutem eorum desuper eis detraxerunt, ossaque eorum diffregerunt: ac diviserunt quasi in ollam, & quasi carnem in medium lebetis.
@@ -63,7 +63,7 @@ Prætereà dixi; audite, quæso, capita Jacobi, & Principes domus Jisraëlis: no
 12. Quare [b] propter vos Zijon (ut) ager arabitur, & Hierosolyma acervi erit, & mons domus (templi) in excelsa sylvæ.
 
 ## CAP. IV.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est promissio de Novo Testamento & statu Zijonis sub eo; inprimis de conversione gentium. à v. 1. II. Applicatio ad consolationem Ecclesiæ Zijonis pressæ inde à captivitate Babylonica. à v. 8.*
 ERit tamen [a] in extremitate dierum: erit mons domus JEHOVÆ constitutus in caput montium, & elatus idem præ collibus: confluentque super illum populi.
 2. Ibunt namque gentes multæ, dicentque; ite, & ascendemus ad montem JEHOVÆ, & ad domum DEI Jacobi, ut doceat nos de viis Suis, eamusque in semitis Ejus: nam è Zijone exibit doctrina, & verbum JEHOVÆ ex Hierosolyma.
 3. Tum judicabit inter gentes multas, & corripiet gentes numerosas usque in longinquum: contundent autem gladios suos in ligones, & hastas suas in falces; non tollent gens super gentem gladium, nec discent amplius bellum.
@@ -80,7 +80,7 @@ ERit tamen [a] in extremitate dierum: erit mons domus JEHOVÆ constitutus in cap
 14. Nunc (ergò) turmas contrahe, filia turmæ; obsidionem (quæ) disponat contra nos: virga (tamen tantùm) percutient super maxillam, judicem JIsraëlis.
 <!-- p. 269 | phys 1165 | good -->
 ## CAP. V.
-{summary omitted}
+*Continuatur hoc Capite prophetia de N. Testam. Partes ejus tres sunt. I. Est de loco nativitatis Messiæ, persona & officio Ejus. à v. 1. II. De congregatione gentium ad Ecclesiam Christi. à v. 4. III. De reformatione Ecclesiæ. à v. 9.*
 TU autem, [a] ô Beth-lehem Ephrathæa: parùm (est,) ut sis inter millenas Jehudæ: (nam) ex te Mihi exibit, qui sit Dominator in Jisraële, & Cujus exitus (sunt) ab antiquo, à diebus æternitatis.
 2. Dabit itaque eos usque ad tempus, (quo) pariens pepererit; donec residuum fratrum ejus revertentur ad filios Jisraëlis.
 3. Tunc stabit, & pascet in robore JEHOVÆ, in excellentia Nominis JEHOVÆ DEI sui: sedebuntque (securi;) quia nunc crescet usque ad fines terræ.
@@ -97,7 +97,7 @@ TU autem, [a] ô Beth-lehem Ephrathæa: parùm (est,) ut sis inter millenas Jehu
 14. Agamque in ira & in excandescentia vindictam cum gentibus; quæ non obediverint.
 
 ## CAP. VI.
-{summary omitted}
+*Caput hoc partes tres habet. Estq; I. litigatio Jehovæ per prophetam cum Jisraële super beneficiis. à v. 1. II. Modus pœnitentiæ veræ præscriptus. à v. 6. III. Redargutio & comminatio pœnæ. à v. 16.*
 AUdite, quæso, quod JEHOVAH loquens (est:) surge, contende cum montibus, audiantque colles vocem tuam.
 2. Audite montes litem JEHOVÆ; & robora, fundamenta terræ: quia lis (est) JEHOVÆ cum populo Suo, & cum Jisraële disceptat.
 3. Popule Mi, (inquit) quid feci tibi? aut quo defatigavi te? responde contra Me.
@@ -118,7 +118,7 @@ incurvabo me DEO excelsi? num præveniam Eum holocaustis, vitulis filiis anni?
 16. Reservata namque sunt statuta Omrii, & omne opus domus Achabi: quorum in consiliis ivistis; ut dem te in vastitatem, & habitatores ejus in risum; ita ignominiam populi Mei portabitis.
 
 ## CAP. VII.
-{summary omitted}
+*Partes hujus Capitis sunt sex. I. Est querela Ecclesiæ de corruptissimo filiorum statu. à v. 1. II. Solatium ejus à meliori statu futuro. à v. 7. Qui III. Illi promittitur tanquam propinquus. v. 11. 12. Illa verò IV. desiderat cum precibus. à v. 13. Messias V. promittit talem. à v. 15. Ut VI. pro eo gratias agat. à v. 18.*
 VÆ mihi; quia factus sum sicut collectiones æstatis, sicut racemationes vindemiæ: non (est mihi) botrus ad comedendum, (nec) primitiva (ficus, quam) desiderat anima mea!
 2. Periit (enim) sanctus è terra; & rectus inter homines non (est:) omnes sanguinibus insidiantur; vir fratrem suum venantur reti.
 3. Quando malum faciunt ambabus manibus, (hoc est) benefacere: Princeps (enim) petens (est munus;) & judex (judicat) pro mercede: magnus autem est loquens perversitatem animæ suæ, eamque detorquent.

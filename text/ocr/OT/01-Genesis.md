@@ -4,7 +4,7 @@
 # GENESIS.
 
 ## CAPUT I.
-{summary omitted}
+*Initium Operum DEI. v. 1. I. Terræ & Aquarum. v. 2. II. Lucis. v. 3. III. Expansi. v. 6. IV. Collectionis aquarum. v. 9. V. Luminarium & stellarum. v. 14. VI. Piscium & avium. v. 20. VII. Animalium terrestrium. v. 24. VIII. Hominum, maris & fœminæ. v. 26.*
 IN principio [a] creavit DEUS cœlum & terram.
 2. Terra nimirum facta est vasta & inanis & tenebræ (fuerunt) super faciebus abyssi. Tum verò Spiritus DEI movebat Se super faciebus aquarum :
 3. Et dixit DEUS; Fiat lux: & facta est lux.
@@ -45,7 +45,7 @@ fructum, cujus semen in eo secundùm speciem ipsius: viditq; DEUS, quòd bonum.
 
 <!-- p. 3 | phys 27 | good -->
 ## CAP. II.
-{summary omitted}
+*I. Quies & sanctificatio diei septimi. v. 1. II. Ordinis naturæ institutio. v. 4. tum quoad pluviæ generationem. v. 6. tum quoad Adami creationem. v. 7. tum quoad Paradisi plantationem & possessionem. v. 8. tum quoad mulieris ædificationem. v. 18. tum quoad conjugij institutionem. v. 22. tum quoad hominum habitum. v. 25.*
 ABsoluti itaque sunt cœli & terra, & omnis exercitus eorum.
 2. Quumq; absolvisset DEUS in die septimo opus Suum, quod fecit: quievit in die septimo ab omni opere Suo, quod fecit.
 3. Et benedixit DEUS diei septimo, & sanctificavit eum: quia in eo quievit [a] ab omni opere Suo, quod creavit DEUS faciendo.
@@ -76,7 +76,7 @@ ABsoluti itaque sunt cœli & terra, & omnis exercitus eorum.
 25. Fuerunt autem ambo nudi, homo & uxor ejus: neque pudoris causam habebant.
 
 ## CAP. III.
-{summary omitted}
+*I. Tentatio hominum à serpente usque ad utriusque lapsum. v. 1. II. Examen lapsorum a DEO institutum. v. 8. III. Sententia DEI serpenti & hominibus dictata. v. 14. IV. Hominum è paradiso expulsio. v. 22.*
 Verumenimverò serpens factus est (per diabolum ingressum) astutus præ omni ferâ agri, quam fecerat JEHOVAH DEUS. (Hic) itaque dixit ad mulierem; Etiam (hoc ex invidia est,) quòd dixit [a] DEUS; non comedetis de omni arbore horti.
 2. Quumq; diceret mulier ad serpentem; de fructu (omnis) arboris horti comedemus;
 3. Tantùm de fructu arboris, quæ in medio horti (est,) dixit DEUS; non comedetis de eo, neque tangetis eum, ne moriamini:
@@ -105,7 +105,7 @@ prætereaque sub viro tuo (erit) desiderium tuum, hicque dominabitur [g] tibi.
 24. Quumq; expulisset hominem; habitare fecit ab oriente horti Edenis Cherubim, & flammam gladii hinc inde vertentis se, ad custodiendam viam ligni vitæ.
 
 ## CAP. IV.
-{summary omitted}
+*I. Kajini & Habelis nativitas. v. 1. II. Sacrificia. v 3. III. Habelis cædes. v. 8. IV. Kajini examen à DEO institutum. v. 6. V. Sententia Judicialis. v. 11. VI. Sedes & genealogia. v. 16. VII. Schethi & Enoschi nativitas. v. 25.*
 Posteà Adam cognovit Chavam uxorem suam: quæ concepit, & peperit Kajinum; dixit enim; Kanithi (h. e. possedi) virum, qui JEHOVAH est.
 2. Addidit autem parere fratrem ejus Habel: qui factus est pastor gregis; Kajinus autem factus est cultor terræ.
 3. Factum verò est à fine dierum, ut adferret Kajinus de fructu terræ munus JEHOVÆ.
@@ -136,7 +136,7 @@ Posteà Adam cognovit Chavam uxorem suam: quæ concepit, & peperit Kajinum; dixi
 26. Sed & Scheth ipsi natus est filius; cujus vocavit nomen Enosch. Tunc cœptum est, invocare Nomen JEHOVÆ (publicè,)
 
 ## CAP. V.
-{summary omitted}
+*Continuatur historia mundi & Ecclesiæ per Catalogum Patriarcharum ab Adamo usq; ad Noachum & filios ejus: in quo est I. Adamus. v. 1. II. Schethus. v. 6. III. Enosch. v. 9. IV. Kenan. v. 12. V. Mahalaleel. v. 15. VI. Jared. v. 18. VII. Chanochus. v. 21. IIX. Methuschelachus. v. 25. IX. Lamechus. v. 28. X. Noachus. v. 32.*
 Hic (est) [a] liber generationum Adami. Quo die creavit [b] DEUS hominem; in similitudine DEI fecit eum.
 2. Masiculum & (pòst) fœminam creavit eos: & benedixit eis, & vocavit nomen eorum (in masculo) Adam (h. e. hominem de terra sumtum;) quo die creati sunt.
 <!-- p. 7 | phys 31 | good -->
@@ -174,7 +174,7 @@ annis, & quingentis annis: & genuit filios & filias.
 32. Quum esset Noachus filius quingentorum annorum: genuit Noachus Schemum, (&) Chamum, & Japhetum.
 
 ## CAP. VI.
-{summary omitted}
+*Describitur I. corruptio hominum, tùm malitiosa per Apostasiam, tùm originalis. à v. 1. II. Decretum DEI de perdendo toto mundo, excepto Noacho & domo ejus. à v. 5. III. cum quo DEUS agit de ædificanda Arca. à v. 11.*
 Factum est autem, quum inciperet homo multiplicare se super faciebus terræ, & filiæ nascerentur ipsis:
 2. Ut viderent filii DEI filias hominis, quòd pulchræ essent; & ducerent sibi uxores, ex omnibus, quas eligebant.
 3. Quare dixit JEHOVAH (apud Se;) non arguet Spiritus Meus (per verbum concionis) hominem in perpetuum; eò quòd etiam ipse caro (est:) ideoque erunt dies ejus, centum & viginti anni.
@@ -201,7 +201,7 @@ tecum: ut intres in arcam; tu, & filii tui, & uxor tua, & uxores filiorum tuorum
 22. Fecit itaque Noachus: (& quidem) juxta omne, quod præcepit ipsi DEUS, sic fecit.
 
 ## CAP. VII.
-{summary omitted}
+*Narratur I. mandatum DEI ad Noachum de introitu in Arcam. à v. 1. II. Introitus Noachi in Arcam cum domo & animalibus, ipso diluvij die. à v. 5. III. Diluvij incrementa, & altitudinis ejus duratio. à v. 17.*
 Posteà dixit JEHOVAH Noacho; intra tu, & omnis domus tua [a] in arcam: quia te vidi justum coram Me in generatione hâc.
 2. De omni bestia munda (insuper) sumes tibi septena, marem & fœmellam ejus: sed de bestia, quæ non est munda, bina, marem & fœminam ejus.
 3. Etiam de ave cœli (munda) septena, masculum & fœminam: ad vivificandum semen (eorum) super faciebus omnis terræ.
@@ -230,7 +230,7 @@ sunt aquæ, ut attollerent arcam, & (hæc) elevaretur de-super terra.
 24. Sicque auctæ steterunt aquæ super terra, quinquaginta & centum dies.
 
 ## CAP. IIX.
-{summary omitted}
+*Sunt in hoc Cap. I IX. I. Diluvij decrementa successiva. à v. 1. II Mandatum DEI ad Noachum de exitu ex Arcâ, Noachiq; obedientia. à v. 15. III Sacrificium Noachi Eucharisticum à DEO cum promissione acceptatum. à v. 20.*
 TUm demùm recordatus est DEUS Noachi, & omnis feræ, & omnis bestiæ, quæ cum ipso in arca: ideò transire fecit DEUS ventum super terram, ut sedarentur aquæ.
 2. Simul obturati sunt fontes abyssi, & fenestræ cœli: ita ut inhiberetur pluvia de cœlo.
 3. Recesserunt itaque aquæ de-super terra, eundo & recedendo: defeceruntque aquæ à fine quinquaginta & centum dierum.
@@ -257,7 +257,7 @@ TUm demùm recordatus est DEUS Noachi, & omnis feræ, & omnis bestiæ, quæ cum 
 22. Abhinc omnibus diebus terræ sementis, [d] & messis, & frigus, & æstus, & æstas, & hiems, diesque & nox non cessabunt.
 
 ## CAP. IX.
-{summary omitted}
+*Habet hoc Cap. IX. Benedictionem DEI Noacho & filiis ejus factam. à v. 1. II. Fœdus DEI de non amplius perdenda diluvio terra cum iisdem factum, & per iridem confirmatum. à v. 9. III. Noachi agriculturam, & ebrij nuditatem. à v. 18. IV. Filiorum erga eum, Chami quidem irreverentiam maledictam, Schemi verò & Japhethi reverentiam benedictam. à v. 22. V. Noachi ætatem & mortem. v. 28. 29.*
 Deinde benedixit DEUS Noacho & filiis ejus; dixitq; ipsis; [a] crescite & multiplicamini, & implete terram:
 2. Et timor vestri & terror vestri sit super omnem bestiam terræ, & super omnem avem cœli: quicquid (est,) quod repit (super) terra, & quicquid (est) inter omnes pisces maris, in manum vestram data sunto.
 3. Omne reptile, quod vivum est, vobis esto in cibum: sicut olus herbæ dedi vobis omnia.
@@ -293,7 +293,7 @@ vii; nec futurum esse ampliùs diluvium, ad perdendum terram.
 29. Ut fuerint omnes dies Noachi, nongenti anni, & quinquaginta anni. Tumque mortuus est.
 
 ## CAP. X.
-{summary omitted}
+*Hoc Cap. X. continentur generationes filiorum Noachi, per quas historia mundi & Ecclesiæ continuata est. à v. 1. Et I. quidem Japhethi. à v. 2. II. Chami. à v. 6. ex quo inprimis Nimrod à v. 8. & Canaanæi populi. à v. 5. III. Schemi. à v. 21.*
 HÆ porrò (sunt) generationes (& historia) filiorum Noachi. (Hi erant) Schemus, Chamus & Japhethus: quibus nati sunt filii post diluvium.
 2. Filii Japheti [a] (sunt;) Gomer, & Magog, & Madaj, & Javan, & Thubal; Meschech etiam & Thiras.
 3. Filii autem Gomer; Aschkenas, & Riphath, & Thogarmah.
@@ -321,7 +321,7 @@ suam: juxta familias suas in gentibus suis.
 23. Filii autem Arami; Uz, & Chul, & Gether, & Masch.
 24. Arphachschad porrò genuit Schelachum; Schelach autem genuit Eberum.
 25. Ebero verò nati sunt duo filii: nomen prioris fuit Peleg (h. e. divisio:) quia in diebus ejus divisa est terra: nomen autem fratris ejus Joktan.
-26. Qui Joktan genuit Almodad & Schælaph: Chazarmavethque, & Jerach:
+26. Qui Joktan genuit Almodad & Schælæph: Chazarmavethque, & Jerach:
 27. Item Hadóram, & Usal, & Diklah:
 28. Nec non Obal, & Abimáel, & Schéba:
 29. Ophir etiam, & Chavilah, & Jobab. Omnes hi filii (erant) Joktanis.
@@ -330,7 +330,7 @@ suam: juxta familias suas in gentibus suis.
 32. Hæ (itaq; sunt) familiæ filiorum Noachi, juxta generationes eorum, in gentibus eorum: atque ex his dispersæ sunt gentes in terra post diluvium.
 
 ## CAP. XI.
-{summary omitted}
+*Hoc Cap. XI. habet I. confusionem linguarum, ob rebellionem in Babel hominum contra mandatum DEI dispergi in terras nolentium. à v. 1. II. Generationes Schemi, in quibus Ecclesia DEI in mundo conservata inprimis & propagata est ad Abrahamum usque. à v. 10.*
 <!-- p. 14 | phys 38 | good -->
 CÆterùm fuit (olim) universa terra labium unum, & verba eadem.
 2. Sed factum est, quum proficiscerentur ex Oriente: invenerunt vallem planam in terra Schinear, habitaruntque ibi:
@@ -370,7 +370,7 @@ Nachorem & Haranem. Haran verò genuit Lotum.
 32. Quumque essent dies Therachi, quinque anni, & ducenti anni, mortuus est Therachus in Charan.
 
 ## CAP. XII.
-{summary omitted}
+*Capite XII. continetur I. mandatum DEI ad Abramum, & exitus in terram Canaan. à v. 1. II. Peregrinatio Abrami cum suis in varia terræ loca. à v. 6. III. Descensus Abrami in Ægyptum, & inde à Pharaone dimissio. à v. 11.*
 Verùm quia dixerat JEHOVAH (in Ur Chaldæorum) ad Abramum; [a] Abi tibi è terra tua, & à generatione tuâ, & è domo patris tui; ad terram, quam monstrabo tibi:
 2. Ita faciam te in gentem magnam; benedicamq; tibi, atque magnum faciam nomen tuum, ut fias benedictio (in Christo benedicto.)
 3. Etiamque benedicam benedicentibus tibi, at maledicenti tibi maledicam: quinimò [b] benedicentur in te (per semen tuum Christum) omnes familiæ terræ.
@@ -395,7 +395,7 @@ propter te; & vivat anima mea propter te.
 20. Præcepit tamen de eo Pharao viris, qui dimitterent ipsum, & uxorem ipsius, & omnia, quæ ipsi (erant.)
 
 ## CAP. XIII.
-{summary omitted}
+*Habet Cap. XIII. I. Ascensum Abrami ex Ægypto Bethelem usq; cum Loto. à v. 1. II. Separationem Abrami & Loti cum causis ejus. à v. 5. III. DEI ad Abramum super terra Canaan mandatum & promissionem. à v. 14.*
 Atque (sic) ascendit Abramus ex Ægypto; ipse, & uxor ipsius, & omne, quod ipsi (erat,) & Lot cum ipso, versùs Meridiem.
 2. (Erat) verò Abramus gravis (dives) valdè, pecore, argento, auroque.
 3. Abivitque juxta itinera sua, à Meridie usque ad Bethelem; usque (nimirum) locum, ubi fuit tentorium ipsius [a] ab initio inter Bethel & inter Ajam.
@@ -418,7 +418,7 @@ Atque (sic) ascendit Abramus ex Ægypto; ipse, & uxor ipsius, & omne, quod ipsi 
 18. Tetendit itaque Abramus, venitque & habitavit in planitiebus Mamre, quæ in Hebron; extruxitq; ibi altare JEHOVÆ.
 
 ## CAP. XIV.
-{summary omitted}
+*In hoc Cap. XIV. est I. Bellum Kedar-Laomeri & sociorum cum Rege Sodomæ hujusq; sociis. à v. 1. II. Sodomæ Amoræq; expoliatio, & Loti captivitas à v. 11. III. Loti per Abrami expeditionem liberatio. à v. 13. IV. Abrami victoris tùm à Malki-Zedeko facta recreatio & benedictio; tùm erga Regem Sodomæ liberalitas. à v. 16.*
 CÆterùm factum est in diebus Amraphelis, Regis Schinear; Arjochi, Regis Ellasar; Kedor-Laomeri, Regis Elam; & Thidealis, Regis Gojim (h. e. gentium.)
 2. (Ut) gererent (hi) bellum contra Beram, Regem Sodomæ; & contra Birschaum, Regem Amoræ; Schineabum, Regem Admæ; & Schem-Eber, Regem Zebojim; & Regem Bela, quæ (est) Zoar.
 3. Omnes hi congregati sunt in vallem Siddim: [hoc (autem est) mare salis.]
@@ -446,7 +446,7 @@ CÆterùm factum est in diebus Amraphelis, Regis Schinear; Arjochi, Regis Ellasa
 24. Excepto tantùm, quod comederunt pueri, & parte virorum, qui iverunt mecum; Aner, Eschkol & Mamre, hi (inquam) accipient partem (quisq;) suam.
 
 ## CAP. XV.
-{summary omitted}
+*DEUS hîc I. cum Abramo loquitur in visione. v. 1. In qua II Abramo de orbitate suâ conquerenti filium promittit, & innumeros posteros. à v. 2. Et III. super terrâ Canaanis semini ipsius danda cum eodem fœdus pangit. à v. 7.*
 POst res has factum est verbum JEHOVÆ ad Abramum in visione, dicendo; ne timeas, Abrame; Ego (enim) clypeus tibi, (&) merces tua multa valdè.
 2. Abramus verò dixit; ADONAI JEHOVI, quid dabis mihi, cum ego abeam improlis: Oeconomus autem meus sit Damascenus Eliezer?
 3. Porrò dixit Abramus; En! mihi non dedisti semen: ecce itaque, filius domus meæ hæres meus erit.
@@ -472,7 +472,7 @@ POst res has factum est verbum JEHOVÆ ad Abramum in visione, dicendo; ne timeas
 21. Et Emoritam, & Canaanitam, & Girgaschitam, & Jebusitam.
 
 ## CAP. XVI.
-{summary omitted}
+*Saraja I. sterilis Abramo, marito suo, in matrimonium dat Hagarem, ancillam suam. à v. 1. Hagar II. ex eo concipit, & heram contemnit. v. 4. III. castigata proptereà, ab hera aufugit: sed ab Angelo Domini ad obedientiam cum promissione revocatur. à v. 5. IV. Abramo parit filium, Jischmaëlem. v. 15. seq.*
 CÆterùm, quum Saraja, uxor Abrami, non peperisset illi, (esset)que ei ancilla Ægyptia; cujus nomen Hagar:
 2. Dixit Saraja ad Abramum; Ecce, quæso, conclusit me JEHOVAH, ut non pariam; intra, quæso, ad ancillam meam; fortè (enim) ædificabor ex illâ: obedivitque Abramus voci Sarajæ.
 3. Sumsit itaque Saraja, uxor Abrami, Hagarem Ægyptiam, ancillam suam, à fine decem annorum, ex quo habitavit Abramus in terra Canaan: deditque eam Abramo, viro suo, (ut) ipsi in uxorem (esset.)
@@ -493,7 +493,7 @@ Jischmaël; quia exaudivit JEHOVAH miseriam tuam.
 16. (Erat) autem Abramus filius octoginta annorum & sex annorum, quum peperit Hagar Jischmaëlem Abramo.
 
 ## CAP. XVII.
-{summary omitted}
+*DEUS I. Abramo apparens fœdus suum cum eo renovat. à v. 1. In cujus II. confirmationem nomen ipsius Abram, in Abraham, mutat. à v. 5. Et III. in sigillum fœderis dat circumcisionem præputij. à v. 9. IV. Promittit ex Sarah, mutato nomine, filium Jizchakum, promissionis hæredem. à v. 15. Abramus V. se & domus suæ masculos omnes circumcidit. à v. 23.*
 VErumenimverò cum esset Abramus filius nonaginta annorum & novem annorum: apparuit JEHOVAH Abramo, dixitque ad eum; Ego DEUS Schaddaj (Fulminator;) ambula coram Me, & esto integer.
 2. Dabo enim fœdus Meum inter Me, & inter te; & multiplicabo te plurimùm.
 3. Cecidit verò Abramus super facies suas. Tùm porrò locutus est cum illo DEUS, dicendo;
@@ -525,7 +525,7 @@ quòd) fœdus Meum irritum fecerit.
 27. Etiamque omnes mares domus ejus, natus domus, & emtus argento de filiis alienigenæ, circumcisi sunt cum eo.
 
 ## CAP. XIIX.
-{summary omitted}
+*DEUS I. denuò Abrahamo apparet in planitie Mamre. à v. 1. II. Ab hoc convivio excipitur. à v. 3. III. Nativitatem filii ex Sarah prædicit, & tempus determinat. à v. 9. IV. Saram ideò ridentem corrigit. à v. 12. V. Super eversione Sodomæ sociarumque urbium cum Abrahamo intercedente colloquitur. à v. 17.*
 Posteà apparuit ipsi JEHOVAH in planitiebus Mamre: (Erat) autem ille sedens (ad) ostium tentorii, quum incaluisset dies (h. e. circa meridiem:)
 2. Cumque tolleret oculos suos, videretque; Ecce, tres viri stabant propè ipsum: quos cumprimùm vidit, cucurrit obviam ipsis, ab ostio tentorii, incurvavitque se in terram:
 3. Atq; dixit; ADONAJ (DEUS;) si, quæso, inveni gratiam in oculis Tuis, [a] ne, quæso, transeas, præter servum Tuum.
@@ -563,7 +563,7 @@ Posteà apparuit ipsi JEHOVAH in planitiebus Mamre: (Erat) autem ille sedens (ad
 33. Sic abivit JEHOVAH, quum absolvisset loqui ad Abrahamum: Abrahamus autem reversus est in locum suum.
 
 ## CAP. XIX.
-{summary omitted}
+*Duo I. Jehova Angeli Sodomam perveniunt, & à Loto hospitio convivioq; excipiuntur. à v. 1. II. à viris Sodomæ ad impudicitiam expetuntur. à v. 4. A quâ III. se & domum Loti vindicant. à v. 10. IV. Lotum cum suis extra Sodomam educunt. à v. 12. V. Eidem Zoarem in refugium permittunt. à v. 17. VI. Sodomam sociasque urbes evertunt, & uxor Loti in statuam salis convertitur. à v. 23. VII. Lotus ex filiabus suis per incestum filios generat. à v. 30.*
 Intereà venerunt duo Angeli Sodomam in vesperâ, quum Lotus sederet in porta Sodomæ. Vidit itaque (eos) Lotus, & surrexit obviam iis, incurvavitque se (in) faciem ad terram:
 2. Et dixit; Ecce, quæso, Domini mei, [a] concedite, quæso, ad domum servi vestri, & pernoctate, & lavate pedes vestros; manè autem surgite, & ite viam vestram: Verùm dixerunt; Non: sed in platea pernoctabimus.
 3. At institit illis valdè: ideò demùm ad ipsum concesserunt, intraveruntque in domum ipsius: qui fecit illis convivium, & infermentatas placentas coxit; comederuntque.
@@ -608,7 +608,7 @@ clamor adversùs eos coram JEHOVAH, misitque nos JEHOVAH, ad perdendum eam (Sodo
 38. Sed minor etiam ipsa peperit filium, cujus vocavit nomen, Ben-Ammi: hic (est) pater filiorum Ammon, ad hunc usque diem.
 
 ## CAP. XX.
-{summary omitted}
+*Abrahamus I. in Gerar concedit. v. 1. Cujus II. Saram uxorem Abimelechus in domum suam ducit. v. 2. qui verò III. propter eam à DEO correptus deprecatur. à v. 3. eamq; IV. Abrahamo restituit. à v. 8. Et V. per preces Abrahami à DEO cum domo sanatur. à v. 17.*
 CÆterùm profectus est inde Abrahamus, in terram meridiei, habitavitque inter Kadesch & inter Schur: & peregrinatus est in Gerar.
 2. Dixit verò Abrahamus de Sarah, uxore sua; [a] Soror mea est: unde misit Abimelech Rex Geraris, & accepit Saram.
 3. Sed venit DEUS ad Abimelechum in somnio noctis: dixitque illi; Ecce tu morieris propter mulierem, quam accepisti: est namq; maritata marito.
@@ -630,7 +630,7 @@ CÆterùm profectus est inde Abrahamus, in terram meridiei, habitavitque inter K
 18. Quia claudendo clauserat JEHOVAH omnem uterum domus Abimelechi, propter Saram, uxorem Abrahami.
 
 ## CAP. XXI.
-{summary omitted}
+*Jizchakus I. à Sarah nascitur, circumciditur, & ablactatur. à v. 1. II. Jischmaël illusor è domo Abrahami ejicitur, & in periculo sitis à DEO exauditus conservatur, inq; deserto habitat. à. v. 9. III. Abimelechus cum Abrahamo fœdus facit: sicque Abrahamus in terra Philisthæorum peregrinatur. à v. 22.*
 Deinde JEHOVAH visitavit Saram, quemadmodum dixit: fecitque JEHOVAH Saræ, sicut [a] locutus est.
 2. Concepit enim, & [b] peperit Sarah Abrahamo filium, tempore senectutis illius: stato tempore, quod locutus erat DEUS.
 3. Vocavit itaque Abrahamus nomen filii sui, qui sibi natus est, quem peperit ipsi Sarah, Jizchak.
@@ -671,7 +671,7 @@ secedendo longiùs (tamen) tanquam (ad) jactum arcus; dixit namque; ne viderim m
 34. Peregrinatusque est Abrahamus in terra Philisthæorum, diebus multis.
 
 ## CAP. XXII.
-{summary omitted}
+*DEUS I. Abrahamum tentat mandato de offerendo filio Jizchako. à v. 1. II. Abrahamus obediturus cum hoc in montem Morijam abit. à v. 3. III. Executurus mandatum ab Angelo Jehova inhibetur. à v. 9. IV. A quo benedictionem seminis denuò accipit. à v. 15. Post V. latum de domo Nachoris fratris nuntium audit. à v. 20.*
 Porrò factum est post res istas, ut DEUS [a] tentaret Abrahamum, diceretque ad eum, Abraham! qui dixit; Ecce me.
 2. Tùm dixit; Sume nunc filium tuum, unigenitum tuum, quem diligis, Jizchakum; & abi tibi ad terram
 <!-- p. 28 | phys 52 | good -->
@@ -702,7 +702,7 @@ Morijah, offerque eum ibi in holocaustum, super uno montium, quem dixero tibi.
 24. Sed & pellex ipsi (erat,) cujus nomen Reümah: quæ ipsa etiam peperit Thebach, & Gacham, & Thachasch, & Maachah.
 
 ## CAP. XXIII.
-{summary omitted}
+*Sarah I. moritur in Kirjath Arba. v. 1. 2. II. Lugetur ab Abrahamo. v. 2. III. A quo ei locus sepulchri emitur, ager Ephronis Chitthæi. à v. 3. ubi IV. ab eodem sepelitur. v. 19. 20.*
 CÆterùm fuit vita Saræ centum & viginti anni, & septem anni: anni (inquam) vitæ Saræ.
 2. Quum autem mortua esset Sarah in Kirjath-Arba [quæ (est) Chebron] in terra Canaan: venit Abrahamus ad lugendum Saram, & ad deplorandum eam.
 3. Pòst surrexit Abrahamus à-coram mortuo suo: & locutus est ad filios Cheth, dicendo;
@@ -727,7 +727,7 @@ omnes ingredientes (per) portam urbis ejus (scil. Ephronis.)
 20. Stetit itaque ager, & spelunca, quæ in eo, Abrahamo in possessionem sepulchri, à-cum filiis Chethi.
 
 ## CAP. XXIV.
-{summary omitted}
+*Abrahamus I. Eliezerem Oeconomum suum adjurat, & mittit in Mesopotamiam ad adducendum inde Jizchako uxorem. à v. 1. II. Eliezeri eò profecto & precato divinitùs occurrit Rebecca, filia Bethuelis. à v. 10. A quâ III. hospitium ipsi apud patrem offertur, & conciliatur. à v. 24. Ipse verò IV. eam uxorem Jizchako petit & impetrat. à v. 23. Et V. Jizchako adducit, & occurrenti tradit. à v. 54. Qui VI. eam in tentorium matris, & matrimonium recipit. v. ult.*
 CUm verò Abrahamus consenuisset, & JEHOVAH benedixisset Abrahamo in omnibus :
 2. Dixit Abrahamus ad servum suum, seniorem domus suæ, administrantem omnia, quæ ipsi (erant;) Pone nunc manum tuam sub femur meum:
 3. Ut adjurem te in JEHOVAH, DEO cœli, & DEO terræ: quòd non accepturus sis uxorem filio meo de filiabus Canaanitæ, in cujus medio ego habito:
@@ -802,7 +802,7 @@ sororem suam, & nutricem ejus; & servum Abrahami, & viros ejus.
 67. Introduxit itaque eam Jizchakus in tentorium Saræ matris suæ; sumsitque Rebeccam, quæ facta est ipsi in uxorem; dilexitque eam. Atque sic consolationem accepit Jizchakus post matrem suam.
 
 ## CAP. XXV.
-{summary omitted}
+*Abrahamus I. post ductam in matrimonium Keturam, & factam de bonis inter filios dispositionem moritur, & apud Saram sepelitur. à v. 1. II. Jischmaëlis generationes recensentur. à v. 12. III. Jizchakus precibus fœcunditatem Rebeccæ à DEO impetrat. v. 21. Quæ IV. concipit, vaticinium accipit, & parit geminos, Esavum & Jacobum, diversimodè à parentibus amatos, & educatos. à v. 21. V. Esavus autem Jacobo pro pulte primogenituram ex contemtu vendit. à v. 29.*
 Addidit quidem etiam Abrahamus, ut acciperet uxorem; cujus nomen Keturah.
 2. Peperitque illi Simranem, & Jokschanem, & Medanem, & Midjanem, & Jischbakum, & Schuachum.
 3. [a] Jokschan verò genuit Schebam, & Dedanem: filiique Dedanis fuerunt Aschurim, & Letuschim, & Leumim.
@@ -843,7 +843,7 @@ peperit Hagar Ægyptia, ancilla Saræ, Abrahamo.
 34. Tunc Jacobus dedit Esavo panem & pultem lentium: qui comedit bibitque, & surrexit, atque abiit: ita contemsit Esavus primogenituram (suam.)
 
 ## CAP. XXVI.
-{summary omitted}
+*Jizchakus I. ob famem in Gerar Philistæorum abiit, munitus cum insigni promissione à DEO. à v. 1. Ubi II. Rebeccam dixit sororem suam. à v. 6. Ideò III. ab Abimelecho redargutus: tutus tamen præstitus. à v. 8. Sed IV. magnus ibi factus, ex invidia dimissus, & à Philistæis molestus super fontibus rixis vexatus in Beer-Scheba rediit. à v. 13. Ubi V. Abimelechus fœdus cum eo pepigit. à v. 26. At VI. Esavus per ductas uxores parentibus molestus fuit. v. 34. 35.*
 CÆterùm fuit fames in terra, præter famem priorem, quæ fuit in diebus Abrahami: ideò abiit Jizchakus ad Abimelechum, Regem Philistæorum, Gerarem.
 2. Apparuerat enim ipsi JEHOVAH, dixeratque; Ne descendas in Ægyptum: habita (potiùs) in terra, de quâ dixero tibi;
 3. Peregrinare in terra hâc; & ero tecum, benedicamque tibi: [a] quoniam tibi & semini tuo dabo omnes terras has; confirmaboque juramentum (Meum,) quod juravi Abrahamo, patri tuo:
@@ -884,7 +884,7 @@ puteos aquæ, quos foderant in diebus Abrahami, patris sui; obturaverant autem e
 35. Quæ fuerunt exacerbatio spiritus Jizchako & Rebeccæ.
 
 ## CAP. XXVII.
-{summary omitted}
+*Jizchakus I. senex cum Esavo de benedictione primogenituræ agit, ideoq; ad venandum eum emittit. à v. 1. II. Prudentiâ Rebeccæ præventus pro Esavo Jacobo inscius benedicit. à v. 5. III. Esavum reversum Jacobo postponit, benedictione tamen secundaria mactat. à v. 30. IV. Sed Esavus Jacobum odio & minis persequitur: quare Rebecca de dimittendo ad Labanem Jacobo cum Jizchako & ipso Jacobo deliberat. à v. 41.*
 Factum dein est, cùm consenuisset Jizchakus, & caligassent oculi ejus à videndo; ut vocaret Efavum,
 <!-- p. 37 | phys 61 | good -->
 filium suum majorem, diceretque ad eum; Fili mi: qui dixit ad ipsum; Ecce me.
@@ -938,7 +938,7 @@ Esavus, frater tuus, comminatur tibi, occisurum te.
 46. Insuper dixit Rebecca ad Jizchakum; fastidio vitam meam, propter filias Cheth: si acceperit Jacobus uxorem de filiabus Cheth, sicut istæ (sunt,) de filiabus terræ hujus; ut quid mihi vita?
 
 ## CAP. XXIIX.
-{summary omitted}
+*I. Jizchakus filium Jacobum in Paddan-Aram cum benedictione mittit ad ducendam uxorem. à v. 1. Unde II. Esavus motus filiam Jischmaëlis ducit. à v. 6. III. Jacobus è Beer-scheba profectus in Bethel pernoctat, visionem scalæ & promissionem DEI accipit. à v. 10. Manè IV. monumento erecto votum facit DEO, & in orientem pergit. à v. 16.*
 Vocavit itaque Jizchakus Jacobum, benedixitque ipsi: & præcepit ipsi, dixitq; ipsi; Non accipies uxorem de filiabus Canaan.
 2. Surge, (&) abi in Paddan-Aram, ad domum Bethuelis, patris matris tuæ, & accipe tibi inde uxorem, de filiabus Labanis, fratris matris tuæ.
 3. DEUS autem Fulminator benedicat tibi, & fructificet te, & multiplicet te; ut evadas in cœtum populorum:
@@ -966,7 +966,7 @@ in te omnes familiæ terræ, & in semine tuo.
 22. Lapis autem hic, quem posui statuam, erit domus DEI: omneque, quòd dederis mihi, decimando decimabo Tibi (ô Jehovah.)
 
 ## CAP. XXIX.
-{summary omitted}
+*Jacobus I. à pastoribus Charanis res Labanis cognoscit. à v. 1. II. Rachelem filiam Labanis salutat, & à Labane in domum recipitur. à v. 9. Cui II. pro Rachele annos septem, & à Labane Leam subornante deceptus, alteros septem servit. à v. 14. Dein III. ex Lea quatuor filios generat, minùs licet adamata. à v. 30.*
 Mox sustulit Jacobus pedes suos, & abivit in terram usque filiorum Orientis.
 2. Ubi vidit, & ecce, fons in agro (erat,) ibidemque, ecce, tres greges pecorum recubantes juxtà eum; nam ex fonte illo potarunt greges: lapis autem magnus ante os fontis.
 3. Eò namque congregari solebant omnes greges, posteaque devolverunt lapidem ab ore fontis, potaruntque gregem (quisq; suum:) & tandem reposuerunt lapidem super os fontis, in locum suum.
@@ -1006,7 +1006,7 @@ Mox sustulit Jacobus pedes suos, & abivit in terram usque filiorum Orientis.
 35. Tandem concepit adhuc, peperitque filium: & dixit; Hac vice confitebor JEHOVÆ: ideò vocavit nomen ejus [a] Jehuda (b. e. confessio:) atque ita substitit à pariendo.
 
 ## CAP. XXX.
-{summary omitted}
+*Rachel I. dat Jacobo pellicem Bilham, ancillam: ex quâ generat duos filios. à v. 1. Idem II. Lea facit cum Silpâ, ancilla sua: ex qua etiam duo filij. à v 9. Posteà III. Lea iterum Jacobo parit filios duos, & Dinam. à v. 14. Tandem IV Rachel parit Josephum. à v. 22. Postea V. Jacobus à Labane detentus gregem ex novo pacto pascit, & benedictione divinâ ditescit. à v. 25.*
 CUm autem videret Rachel, quòd non pareret Jacobo, æmulata est Rachel cum sorore suâ: dixitque ad Jacobum; Da mihi filios: quòd si non, mortua (ero) ego.
 2. Verùm exarsit ira Jacobi adversus Rachelem: dixitque; Num pro DEO ego (sim;) qui prohibuit à te fructum ventris?
 3. Dixit ergò (illa;) Ecce [a] ancillam meam Bilham; intra ad hanc: ut pariat super genua mea, ædificerque etiam ego ex illâ.
@@ -1056,7 +1056,7 @@ concipere solebant greges se primùm sociantes (primùm coëuntes,) ut poneret J
 43. Ita crevit vir valdè admodùm, ut essent ipsi greges multi, & ancillæ, & servi, & cameli, & asini.
 
 ## CAP. XXXI.
-{summary omitted}
+*Jacobus I. invidiam Labanis filiorumq; hujus fugiens, monitu DEI, & consensu uxorum, in patriam cum tota domo revertitur. à v. 1. Quem II. Laban cum suis persequitur, & assequitur. à v. 19. Sed III. malum illi facere prohibetur à DEO. v. 24. Unde IV. post longas rixas cum Jacobo fœdus facit, & domum revertitur. à v. 25.*
 QUum verò audiret verba filiorum Laban, (qui dicebant) dicendo; Abstulit Jacobus omne, quod patri nostro (fuit;) & ex (eo,) quòd patri nostro (est,) fecit omnem istam copiam:
 2. Videret etiam Jacobus facies Labanis, quòd, ecce, non essent cum ipso, sicut heri (&) nudius tertius:
 3. Insuper dixisset JEHOVAH ad Jacobum; revertere ad terram patrum tuorum, & ad cognationem tuam; ero namque tecum:
@@ -1117,7 +1117,7 @@ possessionis suæ, quod acquisivit in Paddan-Aram: ut veniret ad Jizchakum, patr
 54. Mactavitque Jacobus mactationem in monte, & vocavit fratres suos, ut comederent panem: qui comederunt panem, & pernoctarunt in monte.
 
 ## CAP. XXXII.
-{summary omitted}
+*Jacobus I. adventum suum fratri Esavo nuntiat, & obviam euntem valdè timet. à v. 1. II. Unde occursum suum solicitè disponit & flumen Jabbok transit. à v. 7. Sed III. à Viro colluctante consolationem & novum Jisraëlis nomen accipit. à v. 25.*
 Manè autem surrexit Laban sub matutam, & osculatus est (Laban) filios suos & filias suas, benedixitque illis. Atque sic abivit reversusque est Laban ad locum suum.
 2. Jacobus autem abivit viâ suâ. Cumque occurrerent ipsi [a] Angeli DEI:
 3. Dixit Jacobus, cumprimùm vidit
@@ -1156,7 +1156,7 @@ eos; Castra DEI hæc: ideò vocavit nomen loci illius, Machanajim (h. e. Castra 
 33. Ideò non comedunt filii Jisraël nervum luxati, qui super acetabulo femoris (est,) usque ad diem hunc: quia (nimirum) tetigit acetabulum femoris Jacobi, nervum luxati.
 
 ## CAP. XXXIII.
-{summary omitted}
+*I. Jacobus fratri Esavo occurrit, cum uxoribus & liberis. à v. 1. II. à quo fraternè excipitur. à v. 4. qui etiam III. munus destinatum à Jacobo acceptat. à v. 8. Et IV. comitatum deprecantem in Seïr præcedit. à v. 12. Jacobus autem V. in Succoth, & posteà Schalem pervenit; ubi emto agro Jehova altare erigit. à v 17.*
 Posteà sustulit Jacobus oculos suos, viditque; cum, ecce, Esavus venit, & cum eo quadringenti viri: ideò divisit liberos inter Leam, & inter Rachelem, & inter duas ancillas.
 2. Collocavitque ancillas & liberos earum primò, & Leam liberosq; ejus posteriores, Rachelem autem & Josephum postremos.
 3. At ipse præivit ante ipsos; incurvavitque se in terram septem vicibus: usque dum appropinquavit ad fratrem suum.
@@ -1181,7 +1181,7 @@ Posteà sustulit Jacobus oculos suos, viditque; cum, ecce, Esavus venit, & cum e
 20. Erexitque ibi altare; quod vocavit; (altare) DEI, (qui) DEUS JIsraëlis (est.)
 
 ## CAP. XXXIV.
-{summary omitted}
+*Dinam I. Schechemus filias terræ videntem comprimit. à v. 1. Et II. cum patre Chamore adamatam à Jacobo & filiis in uxorem solicitè petit. à v. 4. Sed III. filii Jacobi, à patre in consilium adhibiti, dolosè super circumcisione paciscuntur. à v. 13. Et IV. circumcisos cum urbe interficiunt, & deprædantur, inscio Jacobo. à v. 25.*
 CUum deinde exiret Dinah, filia Leæ, quam pepererat Jacobo, ad videndum filias terræ:
 2. Vidit eam Schechemus, filius Chamoris, Chivitæ, princeps terræ; accepitque eam, & cubuit cum eâ, compressitque eam.
 3. Adhæsit verò anima ejus Dinæ, filiæ Jacobi; dilexitque puellam, & locutus est ad cor puellæ.
@@ -1217,7 +1217,7 @@ modò mihi puellam in uxorem.
 31. Sed dixerunt; num quasi scortum fecerit sororem nostram?
 
 ## CAP. XXXV.
-{summary omitted}
+*Jacobus I. à DEO monitus, in Bethelem cum domo sua à superstitionibus repurgata salvus pervenit. à v. 1. Ubi II. altare extruxit. v. 7. Et III. Deboram mortuam sub quercu sepelivit. v. 8. IV. à DEO denuò viso promissionem repetitam accepit, locoq; nomen dedit. à v. 9. V. Inde digressus in itinere propè Ephrath Rachelem partu Benjaminu amittit, & sepultæ monumentum erigit, indeq; ad Eder considit. à v. 16. VI. Ruben Bilham incestu vitiat. v. 22. VII. Jizchakus moritur, & à Jacobo ac Esavo sepelitur. à v. 22.*
 <!-- p. 51 | phys 75 | good -->
 VERUMENIMVERÒ dixit DEUS ad Jacobum; Surge, ascende (in) Beth-Elem, & habita ibi: fac autem ibi altare DEO, [a] qui apparuit tibi, quum fugeres coram Esavo, fratre tuo.
 2. Dixit ergò Jacobus ad domum suam; & ad omnes, qui cum ipso: removete Deos alienigenæ, qui in medio vestri (sunt,) & mundamini, permutateque vestes vestras:
@@ -1253,7 +1253,7 @@ VERUMENIMVERÒ dixit DEUS ad Jacobum; Surge, ascende (in) Beth-Elem, & habita ib
 29. Expiravit Jizchakus, & mortuus est, collectusq; ad populos suos, senex & satur dierum; sepeliveruntque eum Esavus & Jacobus, filii ejus.
 
 ## CAP. XXXVI.
-{summary omitted}
+*Habet hoc Caput I. Generationes Esavi: tùm (1) in terra Canaan. à v. 1. tùm (2) in monte Sëir. à v. 6. cum (3) ducibus filiorum Esavi. à v. 15. II. Sëiris Choritæ (1) filios: à v. 20. (2) Duces. à v. 29. III. Reges in Edom. à v. 31. IV. Ducum in Edom familias & habitationes. à v. 40.*
 HÆ (sunt) generationes (& historia) Esavi, qui (est) Edom.
 2. Esavus accepit uxores suas de filiabus Canaan; (nimirum) Adah, filiam Elon, Chitthæi, & Oholibamah, filiam Anah, filiam Zibeon, Chivæi.
 3. Basematham tandem, filiam Jischmaëlis, sororem Nebajoth.
@@ -1302,7 +1302,7 @@ HÆ (sunt) generationes (& historia) Esavi, qui (est) Edom.
 43. Dux Magdiel: dux Iram. Hi (sunt) duces Edomi, juxta habitationes eorum, in terra possessionis eorum. Hic (est) Esavus, pater Edomitarum.
 
 ## CAP. XXXVII.
-{summary omitted}
+*Josephus I. à patre Jacobo adamatus, à fratribus odio habitus est. à v. 1. II. Duplex somnium somniat, patriq; & fratribus narrat. à v. 5. III. A patre ad fratres pascentes in agro mittitur. à v. 11. IV. A fratribus in Dothan in foveam conjicitur. à v. 18. V. Inde extractus Jismaëlitis venditur. à v. 25. VI. Patri, quasi à fera discerptus, persuadetur. à v. 31. VII. Tandem in Ægyptum deductus à Potiphare emitur. v. ult.*
 CÆterùm habitavit Jacobus in terra peregrinationum patris sui, in terra (scil.) Canaan.
 2. Hæ (sunt) generationes (& historia ulterior post mortem Patris) Jacobi; Joseph filius septendecim annorum fuit pascens cum fratribus suis gregem: (erat)que ille adolescens cum filiis Bilhæ, & cum filiis Silpæ, uxorum patris sui: attulitq; Josephus malam eorum famam ad patrem eorum.
 3. Porrò Jisraël (quidem) dilexit Josephum, præ omnibus filiis suis; eò quòd filius senectutis erat illi; unde fecit ipsi tunicam variorum colorum.
@@ -1343,7 +1343,7 @@ in Dothan. Hinc secutus est Josephus fratres suos, invenitque eos in Dothan.
 36. Midjanitæ autem [e] vendiderunt eum in Ægyptum, Potiphari, Eunucho Pharaonis, principi satellitum.
 <!-- p. 56 | phys 80 | good -->
 ## CAP. XXXIIX.
-{summary omitted}
+*Jehudah I. ad Adullamitam Chirum digressus uxorem duxit Schuam: ex qua tres suscepit filios. à v. 1. II. Filiis dat uxorem Thamarem à v. 6. cumquâ III. mortua uxore inscius scortatur incestuosè. à v. 12. Et IV. duos ex eâ filios suscipit. à v. 27.*
 CÆterùm factum est in tempore isto; descenderat Jehudah à-cum fratribus suis, & tentorium fixerat usque apud virum Adullamitam, cujus nomen Chirah.
 2. Ubi vidit Jehudah filiam viri Canaanæi, cujus nomen Schua: accepitque eam, & intravit ad eam.
 3. Quæ concepit, [a] peperitq; filium: cujus nomen (ipse) vocavit Er.
@@ -1378,7 +1378,7 @@ ad recipiendum pignus è manu mulieris: cumque (hîc) non inveniret illam:
 30. Posteà verò exivit frater ejus, super cujus manu dibaphum: ideò vocavit nomen ejus, Serach (h. e. exortus.)
 
 ## CAP. XXXIX.
-{summary omitted}
+*Josepho Potiphari vendito Jehovah adfuit, ut toti domui cum ejus benedictione præfectus sit. à v. 1. Sed II. ab impudica hera falsò accusatus in carcerem ab eodem conjectus est. à v 7. Rursusq, III. à Jehovah adjutus etiam carceri præfectus est. à v. 21.*
 Intereà Josephus deductus [a] est in Ægyptum: emitque eum Potiphar, Eunuchus Pharaonis, princeps satellitum, (ut supra dictum,) vir Ægyptius, è manu JismaëExpressionlitarum, qui deduxerant eum eò.
 2. Sed fuit JEHOVAH cum Josepho, ut esset vir prosperè agens: fuit autem in domo Domini sui, Ægyptii.
 3. Cumq; videret Dominus ejus, quòd JEHOVAH cum ipso (esset,) & quicquid ille ageret, JEHOVAH prosperaret per manum ejus:
@@ -1406,7 +1406,7 @@ non novit mecum, quid in domo; & omne quod est ipsi, dedit in manum meam:
 23. Nec princeps domus carceris videret quicquam rei, (quæ) in manu ipsius: eò quòd JEHOVAH cum eo (esset,) & quicquid ille faciebat, JE-HOVAH prosperaret.
 
 ## CAP. XL.
-{summary omitted}
+*Pincerna I. & Pistor Pharaonis ob delicta in carcerem conjiciuntur. à v. 1. In quo II. uterque somnium suum somniat. v. 5. quod III. utriq; Josephus interpretatur à v. 6. Et IV. juxta interpretationem ejus impletum est. à v. 20.*
 CEterùm post verba ista (res istas) factum est, (ut) peccarent Pincerna Regis Ægypti, & Pistor, Domino suo, Regi Ægypti.
 2. Quapropter effervescebat Pharao adversus duos (istos) Eunuchos suos; adversus principem (scil.) pincernarum, & adversus principem Pistorum.
 3. Tradiditq; eos in custodiam, domum Principis satellitum, in domum carceris, (nimirum in) locum, ubi Josephus vinctus erat.
@@ -1433,7 +1433,7 @@ CEterùm post verba ista (res istas) factum est, (ut) peccarent Pincerna Regis �
 23. Sed non meminit princeps pincernarum Josephi, quò minus oblivisceretur ejus.
 
 ## CAP. XLI.
-{summary omitted}
+*Pharao I. somniat somnium vaccarum & spicarum septenarum Magis Ægypti inexplicabile à v. 1. Quare II. Josepho à Pincernâ commendato id exponit. à v. 9. Qui III id ipsi interpretatur accuratè. à v. 25. prudenti addito consilio. à v. 33. Unde IV. à Pharaone toti Ægypto præficitur, novo nomine, uxore & duobus filiis mactatus. à v. 38. Fames V. in terris omnibus incipit. à v. 53.*
 <!-- p. 60 | phys 84 | good -->
 Donec factum est à fine biennii dierum, ut Pharao somniaret, quasi staret juxta fluvium (Nilum:)
 2. Cùm, ecce, ascenderent è fluvio septem vaccæ, pulchræ aspectu, & pingues carne, pascerentque in ulvâ.
@@ -1497,7 +1497,7 @@ On, in uxorem. Atq; sic exivit Josephus super terram Ægypti.
 57. Quin omnes terræ veniebant in Ægyptum, ad emendum apud Josephum: quia (etiam) invaluit fames in omni terra.
 
 ## CAP. XLII.
-{summary omitted}
+*Fratres I. Josephi decem à patre missi ad frumentum emendum in Ægyptum veniunt. à v. 1. A Josepho II. incognito cogniti severè examinantur & carceri includuntur. à v. 6. E quo tamen III. retento solo Schimeone, ad patrem cum frumento sub conditione adducendi Benjaminis dimittuntur. à v. 18. Qui ad patrem reversi post narrata acta omnia Benjaminis dimissionem ab eo diu non impetrant. à. v. 26.*
 CUm ergò vidit Jacobus, quòd esset frumentum (venale) in Ægypto; dixit Jacobus filiis suis; ut quid circumspicitis?
 2. Porrò dixit; Ecce, audivi, quòd sit frumentum (venale) in [a] Ægypto: descendite eò, & emite nobis inde, ut vivamus, nec moriamur.
 3. Unde descenderunt fratres Josephi decem; ad emendum frumentum ex Ægypto.
@@ -1541,7 +1541,7 @@ sephus fratres suos, agnovit eos: sed alienum se gessit erga eos, locutusque est
 38. Verùm dixit; non descendet filius meus vobiscum: quia frater ejus mortuus est, & hic solus relictus est: quòd si obveniret ei damnum in via, in qua abibitis: descendere faceretis canos meos cùm mœstitia in locum mortuorum.
 
 ## CAP. XLIII.
-{summary omitted}
+*Invalescente I fame Jacobus Benjaminem cum fratribus, spondente Jehudah, in Ægyptum ægre dimittit & instruit cum voto & munere. à v. 1. Qui ll. à Josepho humaniter excipiuntur, & mensæ adhibentur admirabundi, & largiter tractati. à v. 16.*
 Intereà fames invalescebat in terra.
 2. Cùm itaque absolvissent comedere frumentum emtum, quod adduxerant ex Ægypto: dixit ad eos pater eorum; revertimini, emite nobis aliquid cibi.
 3. Sed dixit ad eum Jehudah, dicendo; testando testatus est nobis vir, dicendo; non videbitis facies meas, nisi frater vester vobiscum (fuerit.)
@@ -1581,7 +1581,7 @@ frater vester minimus (est,) de quo dixistis ad me? dixit ergò; DEUS propitius 
 34. Cumque porrigeret portiones à-coram faciebus suis erga ipsos, multiplicavit portionem Binjaminis præ portionibus omnium quintuplùm. Ita biberunt, & ad satietatem biberunt cum ipso.
 
 ## CAP. XLIV.
-{summary omitted}
+*Fratres I. Josephi cum frumento, sed non sine stratagemate, ad patrem dimittuntur. à v. 1. Ex itinere II. furti accusati retrahuntur. à v. 4. De quo verò III. se Benjaminemq;, per Jehudam masculè excusant. à v. 14.*
 PRæcepit deinde (ei,) qui super domo ipsius (erat,) dicendo; Imple saccos virorum cibo, quantum poterunt portare: & pone argentum uniuscujusque in ore sacci ejus.
 2. Sed scyphum meum, scyphum argenti, pone in ore sacci minimi natu, & argentum frumenti ejus emti. Qui fecit juxta verbum Josephi, quod locutus est.
 3. Manè illuxit: cùm viri dimissi sunt, ipsi & asini eorum.
@@ -1623,7 +1623,7 @@ Annon scivistis, quòd certò divinet vir, qui sicut ego?
 <!-- p. 68 | phys 92 | good -->
 ## CAP. XLV.
 
-{summary omitted}
+*Josephus I. fratribus sese manifestat, obstupescentesque erigit. à v. 1. Eosdem II. cum mandato veniendi & habitandi in Ægypto, muneribusque, & curribus, approbante Pharaone ad patrem dimittit. à v. 9. qui III. ita dimissi ad patrem redeunt, bonumque illi nuntium adferunt, & persuadent, à v. 24.*
 Tum non potuit Josephus [a] se continere coram omnibus stantibus apud ipsum: ideò exclamavit; ejicite omnem virum ab-apud me. Ita non stetit vir cum ipso; quum notum se fecit Josephus fratribus suis.
 2. Edidit itaque vocem suam cum fletu; ita ut audiverint Ægyptii, audiveritque domus Pharaonis.
 3. Cæterùm dixit Josephus ad fratres suos; Ego (sum) Josephus: num adhuc pater meus vivit? sed non potuerunt fratres ipsius respondere ipsi: quia consternati erant coram ipso.
@@ -1656,7 +1656,7 @@ Tum non potuit Josephus [a] se continere coram omnibus stantibus apud ipsum: ide
 28. Dixit itaque Jisraël: multum (est, quòd) adhuc Josephus, filius meus, vivus (est:) abibo,& videbo eum, antequam moriar.
 
 ## CAP. XLVI.
-{summary omitted}
+*Jacobus in Ægyptum proficiscens, facto in Beer-Scheba sacrificio à DEO in visione noctis confortatur, & cum universa familia eò pervenit feliciter. à v. 1. II. Familia ejus tota recensetur, juxta omnes ejus animas. à v. 8. III. Josephus patri advenienti obviam proficiscitur, & fit consalutatio. à v. 29. IV. Fratres idem de accessu ad Pharaonem instruit. à v. 31.*
 CUm autem [a] profectus esset Jisraël, & omne quod ipsi (erat,) venissetq; (in) Beer-Scheba, ac sacrificasset sacrificia DEO patris sui, Jizchaki:
 2. Dixit DEUS Jisraëli in visionibus noctis; dixit, inquam; Jacob, Jacob: qui dixit; Ecce me.
 3. Tùm dixit; Ego (sum) DEUS, DEUS patris tui: ne timeas à descendendo in Ægyptum; quia in gentem magnam ponam te ibi.
@@ -1696,7 +1696,7 @@ filiam ipsius. Omnis anima filiorum ipsius, & filiarum ipsius, triginta & tres.
 34. Dicetis; Viri pecoris fuerunt servi tui à pueritia nostra hucusque; tàm nos, quàm patres nostri: ut habitetis in terra Goschen; quia abominatio Ægyptiorum (est) omnis pastor gregis.
 
 ## CAP. XLVII.
-{summary omitted}
+*Josephus I. fratres ad Pharaonem introducit, illisq; terram Goschen obtinet. à v. 1. II. Introducit etiam ad Regem Jacobum patrem. à v. 7. III. Patri fratribusq; terram Goschen dat, ibiq; eos sustentat. v. 11 12. IV. Ægyptij fame pressi Josepho (1) omne pro frumento argentum dant. v. 13. 14. (2) omnia pecora vendunt. v. 16. 17. (3) seipsos & terram suam. à v 18. V. Jacobus morti vicinus de sepultura sua cum Josepho agit. à v. 27.*
 Venit ergò [a] Josephus, retulitque Pharaoni, & dixit; Pater meus, & fratres mei, & grex eorum, & armentum eorum, & quicquid ipsis, venerunt è terra Canaan: & ecce, illi (sunt) in terra Goschen.
 <!-- p. 71 | phys 95 | good -->
 2. At de parte fratrum suorum sumserat quinque viros : statueratq; eos coram Pharaone.
@@ -1732,7 +1732,7 @@ Venit ergò [a] Josephus, retulitque Pharaoni, & dixit; Pater meus, & fratres me
 31. Dixit porrò; Jura mihi: & juravit ipsi. Tùm incurvavit se [c] Jisraël super caput lecti (DEO.)
 
 ## CAP. XLIIX.
-{summary omitted}
+*Josephus I. patrem ægrotantem visitat. à v. 1. Qui II. filios ejus, Menassen & Ephrajimum adoptat. à v. 3. III. Iisdemq; benedicit. à v. 9. Sed IV. Ephrajimum fratri præfert. à v. 17. Tandemq; V. Josepho agrum Sichemiticum donat. à v. 21.*
 FActum enim erat post res istas, ut diceret (aliquis) Josepho; Ecce pater tuus ægrotat: qui sumsit secum duos filios suos, Menasseh & Ephrajim.
 2. Cùmque (idem nuntius) renunciaret Jacobo, & diceret; Ecce, filius tuus Josephus venit ad te: confirmavit se Jisraël, & sedit super lecto.
 3. Et dixit Jacobus ad Josephum; [a] Deus Fulminator apparuit mihi in Lus, in terra Canaan, benedixitque mihi.
@@ -1758,7 +1758,7 @@ FActum enim erat post res istas, ut diceret (aliquis) Josepho; Ecce pater tuus �
 22. Ego verò dedi tibi partem [g] unam supra fratres tuos, quàm accepi è manu Emoræi, (quasi) gladio meo & arcu meo.
 
 ## CAP. XLIX.
-{summary omitted}
+*Jacobus I. ante mortem singulis suis filiis benedicit. à v. 1. II. De sepultura sua mandatum dat. à v. 29. Et III. moritur. v. ult.*
 Posteà vocavit Jacobus filios suos, dixitque; Congregamini, & indicabo vobis, quæ obtingent vobis in extremitate dierum.
 2. Colligimini, & audite, filii Jacobi;
 <!-- p. 74 | phys 98 | good -->
@@ -1797,7 +1797,7 @@ cobi: audite, inquam, Jisraëlem, patrem vestrum.
 33. Quum autem absolvisset Jacobus præcipere filiis suis, collegit pedes suos super lecto: & expiravit, & collectus est ad populos suos.
 
 ## CAP. L.
-{summary omitted}
+*Josephus I. patrem mortuum deflet, osculatur, & condiri facit. à v. 1. II. Dimissionem à Pharaone ad sepeliendum patrem petit, & obtinet. à v. 4. III. Patrem magnificè in terra Canaan sepelit. à v. 7. IV. Reversus in Ægyptum fratres consolatur, & per vitam suam sustentat. à v. 15. V. Ipse vita feliciter transactâ sepulturam fratribus juratis commendat, & moritur vita satur, & urna imponitur. à v. 22.*
 Ecidit verò Josephus super facies patris sui: & flevit super eo, & osculatus est eum.
 2. Posteà præcepit Josephus servis suis, Medicis, ad condiendum patrem suum: condierunt ergò Medici Jisraëlem.
 3. Cumq; impleti essent ipsi quadraginta dies, [sic enim implentur dies conditorum] luxerunt eum Ægyptii septuaginta dies.

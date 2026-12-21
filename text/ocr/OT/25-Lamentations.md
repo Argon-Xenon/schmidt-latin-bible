@@ -3,7 +3,7 @@
 <!-- p. (145.) | phys 1039 | good -->
 # THRENORUM.
 ## CAPUT I.
-{summary omitted}
+*Est in hoc Capite I. querela super mutato Hierosolymæ statu, è regno in servitutem & captivitatem, è felici in afflictum & devastatum. à v. 1. II. Causa tantæ mutationis, peccata ejus: ob quæ hostis invaluit, populus gemit. à v. 9. III. Provocatio ad omnes transeuntes in testimonium tantæ miseriæ. à v. 12. IV. Invocatio justi Jehovæ ad consolandum eam. à v. 18.*
 QUomodo habitavit solitaria, urbs magna populo? (Quomodo) facta est sicut vidua, magna inter gentes? (Quomodo) quæ dominata in provincias, facta est in tributariam?
 2. (Ideò) flendo flebit in nocte, & lachryma ejus (erit) super gena ejus: nec illi consolator ex omnibus amasiis ejus: omnes socii ejus perfidi facti sunt in ea, facti sunt illi in inimicos.
 3. In captivitatem abiit Jehudah præ afflictione, & præ magnitudine servitutis: illa habitavit inter gentes; non invenit requiem: omnes persecutores ejus assecuti sunt eam inter angustias.
@@ -30,7 +30,7 @@ ossa mea, & dominatus est ei: expandit rete pedibus meis, repulit me retrorsum; 
 22. Veniet omne malum eorum ante Te, faciesque illis, sicut fecisti mihi ob omnes prævaricationes meas, quia multi (sunt) gemitus mei, & cor meum languidum.
 
 ## CAP. II.
-{summary omitted}
+*Caput hoc habet I. querelam de severissimo DEI judicio contra populum suum exercito. à v. 1. Quod verò II. justissimum fuisse ostenditur, ob peccata, & inprimis fidem falsis prophetis habitam: unde DEUS lætificaverit hostes & transeuntes inimicos justè. à v. 13. Fit autem III. adhortatio ad pœnitentiam & deprecationem coram DEO. à v. 18.*
 Quomodo obnubilat in ira Sua ADONAI filiam Zijonis? projecit è cœlis (in) terram decus Jisraëlis? nec recordatur scabelli pedum Suorum in die iræ Suæ?
 2. Absorbit ADONAI, non pepercit omnibus habitaculis Jacobi: destruxit in excandescentia Sua munimenta filiæ Jehudæ; projecit in terram: profanavit regnum & Principes ejus.
 3. Abscidit in excandescentia iræ omne cornu Jisraëlis: reverti fecit retrorsum dextram ipsius coram hoste: & accensus est contra Jacobum, sicut ignis flammæ, (quæ) comedit circumcirca.
@@ -58,7 +58,7 @@ Quomodo obnubilat in ira Sua ADONAI filiam Zijonis? projecit è cœlis (in) terr
 nec fuit in die iræ JEHOVÆ evasor aut residuus: (sed) quos educavi, & enutrivi, eos hostis meus consumsit.
 
 ## CAP. III.
-{summary omitted}
+*Est in hoc Capite I. querela de extrema & propè desperata miseria. à v. 1. II. Respiratio sub eâ recordatione misericordiæ DEI à v. 19. III. Excitatio ad patientiam, & expectationem DEI. à v. 26. IV. Fundamentum spei à natura DEI. à v. 31. V. Exhortatio ad pœnitentiam & confessionem peccatorum. à v. 39. VI. Preces ad DEUM pro liberatione. à v. 42. VII. Gratiarum actio. à v. 55.*
 EGo (sum) vir, (qui) vidit miseriam, per virgam furoris Ejus.
 2. Me duxit, & deduxit (in) tenebras, & non (in) lucem.
 3. Utique in me redit, convertit manum Suam omni die.
@@ -128,7 +128,7 @@ EGo (sum) vir, (qui) vidit miseriam, per virgam furoris Ejus.
 66. Persequeris in ira, & perdes eos, de-sub cœlis JEHOVÆ.
 
 ## CAP. IV.
-{summary omitted}
+*Describitur I. hoc Capite crudelis fames Hierosolymæ; in quâ enecti Juvenes etiam Nasiræi, matres neglexerunt comederuntq; liberos suos. à v. 1. Cujus II. redditur justa causa, peccata scil. gravissima. à v. 13. Zijoni tamen III. sit spes restitutionis: Edomitis autem prædicitur interitus. v. 21. 22.*
 QUomodo obscuratum est [a] aurum? mutatum est obryzum optimum? effusi sunt lapides Sanctitatis, in capite omnium platearum.
 2. Filii Zijonis pretiosi, æstimati pares auro puro, quomodo reputati sunt in utres testæ, opus manuum figuli.
 3. Etiam dracones præbent mammam, lactant fœtus suos: (at) filia populi mei (facta est) crudelis, sicut ululæ in deserto.
@@ -154,7 +154,7 @@ QUomodo obscuratum est [a] aurum? mutatum est obryzum optimum? effusi sunt lapid
 22. Consummata est iniquitas tua, filia Zijon; non addet migrare facere te: (contra) visitabit iniquitatem tuam, ô filia Edomi, manifestabit peccata tua.
 
 ## CAP. V.
-{summary omitted}
+*Preces hoc Caput habet humiles captivorum in Babele. In quibus I. Jehovæ miseriam & mala, quæ passi sint, patianturq;, proponunt. à v. 1. Humiliter iræ durationem deprecantur. à v. 19. Et III. conversionem & restitutionem sui seriò petunt. à v. 21.*
 MEmento, JEHOVAH, quid factum sit nobis: respice & vide ignominiam nostram.
 2. Hæreditas nostra aversa est ad alienos, domus nostræ ad alienigenas.
 3. Pupilli facti sumus, (quibus) non

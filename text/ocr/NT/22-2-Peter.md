@@ -3,7 +3,7 @@
 <!-- p. 326 | phys 1728 | good -->
 # EPISTOLA PETRI CATHOLICA SECUNDA.
 ## CAPUT I.
-{summary omitted}
+*Partes habet quinq;. Earum I. est inscriptio Epistolæ. à v. 1. II. Adhortatio ad virtutes varias. à v. 5. III. Ad confirmationem sui de electione. v 10. IV. Ad obediendum futuris etiam suis adhortationibus, quamdiu vixerit. à v. 12. V. Ut certi sint de suis verbis de doctrina: quippe qui doceat, quod ipse vidit & audivit, cum firmiore verbo prophetico. à v. 16.*
 Simeon Petrus, servus & Apostolus JESU CHRISTI, iis, qui æquè pretiosam nobiscum sortiti sunt fidem in justitia DEI nostri & Salvatoris nostri JESU CHRISTI:
 2. Gratia vobis & pax augeantur in cognitione DEI & JESU Domini nostri:
 3. Sicut omnia nobis divinæ virtutis Ipsius, quæ ad vitam & pietatem (spectant,) donatæ (etiam opto augeri) per cognitionem Ejus, qui vocavit nos per gloriam & virtutem:
@@ -29,7 +29,7 @@ firmam vestram vocationem & electionem facere: hæc enim si feceritis, non labem
 21. Non enim voluntate hominum allata est olim prophetia, sed à Spiritu Sancto impulsi locuti sunt sancti DEI homines.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet quatuor. I. Est monitio de Pseudo-Prophetis. à v. 1. Quorum II. interitum seu pœnam prædicit, qualis malorum Angelorum, Sodomæ & Bileami. à v. 3. m. III. Eorundem errores & vitia recenset. à v. 10.*
 FUerunt verò etiam (jam olim) Pseudoprophetæ in populo (DEI:) quemadmodum etiam inter vos erunt Pseudodoctores, qui subinducent hæreses perditionis, & eum, qui mercatus est illos, Dominum abnegantes, inducentes sibi ipsis celerem interitum.
 2. Et sequentur illorum perditiones multi, propter quos via veritatis blasphemabitur.
 3. Et per avaritiam fictis verbis vos negotiabuntur: quibus judicium jam pridem non segne est, & perditio eorum non dormitat.
@@ -55,7 +55,7 @@ FUerunt verò etiam (jam olim) Pseudoprophetæ in populo (DEI:) quemadmodum etia
 22. Contigit illis, quod [g] vero proverbio dicitur; Canis reversus ad proprium vomitum: &, sus lota ad volutabrum cœni.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet quinq. In I. exponit Apostolus, quem in finem scripserit. à v. 1. In II. monet, ut caveant ab irrisoribus extremi judicii. à v. 3. In III. tradit veram de extremo judicio doctrinam. à v. 8. In IV. commendat scripta Apostoli Pauli. à v. 15. In V. Epistolam finali concludit adhortatione. à v. 17.*
 Hanc jam, dilecti, secundam vobis scribo epistolam; in quibus exsuscito vestram per commonefactionem sinceram mentem.
 2. Ut recordemini ante dictorum verborum à sanctis Prophetis, & Apostolorum nostrûm mandati, Domini & Salvatoris.
 3. Hoc primò agnoscentes, quòd venturi sint [a] in extremitate dierum Empæctæ, qui secundùm proprias concupiscentias ambulaturi;

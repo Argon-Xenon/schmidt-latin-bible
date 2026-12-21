@@ -4,7 +4,7 @@
 # EPISTOLA PAULI AD TIMOTHEUM II.
 
 ## CAPUT I.
-{summary omitted}
+*Partes habet quinq. I. Est inscriptio & votiva salutatio à v. 1. II. Gratiarum actio Apostoli in precibus pro Timotheo. à v. 4. III. Excitatio Timothei ad officium faciendum intrepidè, ad exemplum Apostoli. à v. 6. IV. Commendatio formæ sanorum verborum. à v. 13. V. Querela de Phygello & Hermogene : laus contrà Onesiphori. à v. 15.*
 PAulus Apostolus JESU CHRISTI per voluntatem DEI, juxta promissionem vitæ, quæ in CHRISTO JESU:
 2. Timotheo dilecto filio : Gratia, misericordia, pax à DEO Patre, & CHRISTO JESU Domino nostro.
 
@@ -28,7 +28,7 @@ quòd potens sit, ut depositum meum custodiat in illam diem.
 18. Det ipsi Dominus, ut inveniat misericordiam apud Dominum in illa die: & quàm multa in Epheso subministravit (mihi,) melius tu nosti.
 
 ## CAP. II.
-{summary omitted}
+*Totum est adhortatio ad Timotheum directa, & partes habet sex. Monet enim Apostolus eum. I. ut & ipse in iis, quæ à se audivit, crescat, & fidelibus hominibus tradat. v. 1. 2. Hortatur ad bonam II. militiam. à v. 3. III. Commendat memoriam Jesu Christi usq. ad vincula cum Apostolo à v. 8. IV. Jubet dehortari à verborum rixis quosvis: inter quos Hymenæus & Philetus. à v. 14. Docet V. firmum fundamentum DEI & utilia domus DEI vasa. à v. 19. Dehortatur VI. ab inutilibus quæstionibus & contentionibus. à v. 22.*
 TU ergò, fili mi, confortare in gratia, quæ in CHRISTO JESU (est:)
 2. Et quæ audivisti à me, per plures testes, hæc appone fidis hominibus, qui apti fuerint etiam alios docere.
 3. Tu igitur sustine mala, tanquam bonus miles JESU CHRISTI.
@@ -59,7 +59,7 @@ ab injustitia omnis, qui nominat Nomen CHRISTI.
 26. Et sobrii evadant è diaboli laqueo, capti ab eo, in ipsius voluntatem.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet tres. In I. Apostolus prædicit postrema tempora mala, tum ratione auditorum prurientium, tum doctorum pervertentium: quibus verbo instandum. à v. 1. In II. hortatur ad sui imitationem Timotheum in verbo & virtutibus. à v. 10. In III. præscribit in normam sacras literas, quas à pueritia didicit, à v. 14.*
 Hoc verò scito, quòd [a] in extremis diebus instabunt tempora difficilia.
 2. Erunt enim homines sui amantes, avari, fastuosi, superbi, blasphemi, parentibus inobedientes, ingrati, profani,
 3. Charitatis expertes, fœdifragi, calumniatores, intemperantes, immites, bonum non amantes,
@@ -81,7 +81,7 @@ ad disciplinam, quæ sit in justitia :
 17. Ut integer sit homo DEI, ad omne opus bonum probè instructus.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet sex. In I. hortatur Timotheum, obtestando DEUM & Christum, Paulus, ut fideliter faciat officium suum tempestivè & intempestivè. à v. 1. In II. instantem suam analysin significat. à v. 6. In III. adventum Timothei urget, cum causa. à v. 9. In IV. jubet cavere Alexandrum. v. 14. sq. In V. queritur, se in prima apologia ab omnibus præter Dominum desertum. v. 16. sq. In VI. est Epilogus cum salutationibus. à v. 19.*
 Obtestor itaque ego coram DEO, & Domino JESU CHRISTO, qu[a] judicaturus est vivos & mortuos juxta apparitionem Ipsius, & regnum Ipsius:
 2. Prædica Verbum, insta opportunè, non opportunè; redargue, reprehende, consolare cum omni longanimitate & doctrinâ.
 3. Erit enim tempus, quando sanæ doctrinæ impatientes erunt, sed juxta concupiscentias proprias sibiipsis coacervabunt doctores, prurientes auditu:

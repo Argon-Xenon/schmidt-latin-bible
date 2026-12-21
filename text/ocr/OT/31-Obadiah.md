@@ -2,7 +2,7 @@
 
 <!-- p. 261 | phys 1157 | good -->
 # OBADJAH.
-{summary omitted}
+*Prophetia hæc contra Edomum partes habet duas. Quarum I. est prophetia de humiliatione Edomi ob superbiam, inprimis peccata contra Jisraëlem. à v. 1. II. Prophetia de Novo Testamento, & ereptione Zijonis. à v. 17.*
 Visio Obadjæ: Sic dixit ADONAI JEHOVIH Edomo: [a] famam audivimus àcum JEHOVAH; & nuntius inter gentes missus est; surgite, ut stemus contra eam ad bellum.
 2. Ecce, parvum te reddidi inter gentes; contemtus tu (es) valde.
 3. Superbia cordis tui decepit te, qui habitans (es) in scissuris petræ, altitudine sedis ejus: qui dicit in corde suo; quis detrahet me (in) terram?

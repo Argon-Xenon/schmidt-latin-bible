@@ -2,7 +2,7 @@
 
 <!-- p. 335 | phys 1737 | good -->
 # EPISTOLA JOANNIS TERTIA.
-{summary omitted}
+*Partes habet sex. I. Est inscriptio ad Gajum. à v. 1. II. Gaudium Apostoli, quòd Gaius in veritate ambulet, juxta testimonium fratrum. à v. 3. III. Laus amoris Gaji benèfacientis fratribus. à v. 5. IV. Querela Apostoli de Diotrephis insolentia. à v. 9. V. Commendatio Demetrij. v. 12. VI. Conclusio. à v. 13.*
 Senior Gajo dilecto, quem ego diligo in veritate.
 2. Dilecte, Circa omnia opto te prosperè agere & benè valere: sicut prosperè agit anima tua.
 3. Gavisus enim sum valdè, cum venirent fratres, & testarentur de veritate tuâ: sicut tu in veritate ambulas.

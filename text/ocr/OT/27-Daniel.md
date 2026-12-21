@@ -3,7 +3,7 @@
 <!-- p. 219. | phys 1115 | good -->
 # DANIJELIS.
 ## CAPUT I.
-{summary omitted}
+*Partes hujus Capitis tres sunt. In I. Danijel cum sociis Babelem abductus destinatur à Nebucadnezare educationi aulicæ & ministerio. à v. 1. In II. mutat cibum Regium cum leguminibus ad vitandum immunditiem. à v. 5. In III. Regi sistitur cum sociis, & præ omnibus aliis placet. à v. 18.*
 IN anno tertio regni Jehojakimi, Regis Jehudæ, [a] venit Nebucadnezar, Rex Babelis, Hierosolymam, & obsedit eam.
 2. Deditque Dominus in manum ejus Jehojakimum, Regem Jehudæ, & partem vasorum domus DEI: qui deduxit eos (in) terram Schinear, (ad) domum Dei sui; deinde vasa deduxit (in) domum thesaurorum Dei sui.
 3. Posteà dixit Rex Aschpenaso, præcipuo Eunuchorum suorum, ut adduceret de filiis Jisraël, & de semine regio, & de satrapis;
@@ -28,7 +28,7 @@ IN anno tertio regni Jehojakimi, Regis Jehudæ, [a] venit Nebucadnezar, Rex Babe
 21. Fuit itaque (ibi) Danijel usque in annum primum Cyri Regis.
 
 ## CAP. II.
-{summary omitted}
+*Capitis hujus Partes sunt duæ. I. Acta Nebucadnezaris cum Astrologis suis. A quibus (1.) somnium statuæ oblivioni traditum revocari in memoriam petit, addita ejus interpretatione. à v. 1. Illis verò (2.) se excusantibus indignatur. à v. 4. II. Acta ejusdem cum Danijele. Qui (1.) se offert. à v. 14. (2.) somnium enarrat. à v. 24. (3.) interpretatur etiam. à v. 36. (4.) Quare à Rege honoratur. à v. 46.*
 Posteà in anno secundo regni Nebucadnezaris somniavit Nebucadnezar somnia: quibus turbatus est spiritus ejus, & somnus ejus fractus est super eo.
 2. Dixit itaque Rex, ut vocarent Astrologos, & divinatores, & præstigiatores, & Chaldæos, ut annuntiarent Regi somnia ejus: qui venerunt, & constiterunt coram Rege.
 3. Tum dixit iis Rex; somnium somniavi, & turbatus est spiritus meus, ut sciam somnium.
@@ -83,7 +83,7 @@ Posteà in anno secundo regni Nebucadnezaris somniavit Nebucadnezar somnia: quib
 
 <!-- p. 223 | phys 1119 | good -->
 ## CAP. III.
-{summary omitted}
+*Partes hujus Capitis quatuor sunt. In I. Nebucadnezar ingentem statuam adorandam erigit: cui ab omnibus, præter socios Danielis Judæos, paretur. à v. 1. Proptereà in II. à Chaldæis accusantur, à Rege ad fornacem ardentem condemnantur, sed salvi manent. à v. 8. Unde in III. Rex obstupescens DEUM ipsorum ab omnibus coli mandat ipsosq; evehit. à v. 28. In IV. est Titulus rescripti Regij. cap. 4. à v. 31.*
 (POsteà) Nebucadnezar Rex fecit statuam auri: altitudo ejus, ulnæ sexaginta; latitudo ejus ulnæ sex: Hanc erexit in valle Dura in provincia Babelis.
 2. Dein Nebucadnezar Rex misit ad congregandum Satrapas, Antistites, præfectos, judices, quæstores, consiliarios, exactores, & omnes dominatores provinciarum; ut venirent ad initiationem statuæ, quam erexerat Nebucadnezar Rex.
 3. Tunc congregati sunt Satrapæ, Antistites, & præfecti, judices, quæstores, consiliarii, exactores, & omnes dominatores provinciarum, ad initiationem statuæ, quam erexerat Nebucadnezar Rex: & stabant ante statuam, quam erexerat Nebucadnezar.
@@ -122,7 +122,7 @@ opus habemus nos super hoc verbo respondere tibi.
 33. (Nam) signa Ejus quàm magna (sunt,) & mirabilia Ejus, quàm potentia? Regnum Ejus (est) regnum seculi, & dominiũ Ejus cum seculo & seculo.
 
 ## CAP. IV.
-{summary omitted}
+*Est in hoc Capite Epistola Nebucadnezaris, cujus titulus Cap. præc. à v. 31. Partes autem habet duas. In I. ipsa est Regis Epistola seu rescriptum. In quo (1.) narratur somnium Regis de arbore: à v. 1. (2.) Ejus interpretatio à Danijele data: à v. 15. In II. Consequentia. Ubi (1.) consilium Danijelis. v. 24. (2.) Eventus somnij: à v. 25. (3.) Nebucadnezaris conversio: v. ult.*
 EGo Nebucadnezar quietus eram in domo mea, & virens (vegetus) in palatio meo.
 2. (Cùm) somnium vidi, quod terruit me; & cogitationes super cubili meo, & visiones capitis mei perturbarunt me.
 3. A me itaque positum (est) decretum, ut introducerent ante me omnes sapientes Babelis, ut interpretationem somnii notam facerent mihi.
@@ -163,7 +163,7 @@ verunt, & super regnum meum restitutus sum (restitutio mihi facta est,) & magnit
 34. Nunc (ergò) ego Nebucadnezar laudans (sum,) & extollens, & honorans Regem cœlorum, Cujus omnia opera (sunt) veritas, & viæ Ejus judicium: & qui ambulant in superbia, (eos) potest humiliare.
 
 ## CAP. V.
-{summary omitted}
+*Capitis hujus Partes quinq; sunt. In I. Belschazar Rex in convivio vasa DEI profanat. à v. 1. Ideò in II. à manu miraculosè scribente in pariete terretur. à v. 5. In III. consolationem & consilium à Regina accipit. à v. 10. In IV. Danijel vocatus scripturam legit & interpretatur. à v. 13. In V. Danijel honoratur: at Belschazar occiditur. v. 29. 30.*
 BElschazar Rex fecit convivium magnum Magnatibus suis mille, & coram mille (his) vinum bibit (ipse quoque.)
 2. (Tum) Belschazar dixit, quum probè gustasset vinum; ut adducerent vasa auri & argenti, quæ eduxerat Nebucadnezar Pater ipsius è templo, quod in Hierosolyma (fuerat:) ut biberent ex iis Rex & Magnates ejus, uxores ejus, & pellices ejus.
 3. Tunc adduxerunt vasa auri, quæ eduxerant è templo domus DEI, quæ in Hierosolyma: biberuntque ex iis Rex & Magnates ejus, uxores ejus, & pellices ejus.
@@ -198,7 +198,7 @@ BElschazar Rex fecit convivium magnum Magnatibus suis mille, & coram mille (his)
 
 <!-- p. 229 | phys 1125 | good -->
 ## CAP. VI.
-{summary omitted}
+*Caput hoc Partes habet quinq. In I. Danijeli, in regno Darij Medi evecto, à Principibus Regis insidiæ struuntur per edictum Regium. à v. 1. In II. ob edicti transgressionem ab iisdem Danijel accusatur. à v. 11. In II. ob edicti transgressionem ab iisdem Danijel accusatur. à v. 11. In III. in foveam leonum frustra renitente Rege conjicitur. à v. 15. In IV. verò salvus educitur. à v. 20. Inde in V. secutum (1.) ut hostes ejus in foveam conjicerentur. v. 25. (2.) Darius autem pro DEO Danijelis colendo ad omnes populos scriberet. à v. 26.*
 Darius autem Medus accepit regnum, quasi filius annorum sexaginta & duorum.
 2. Placuit (itaq;) Dario, ut constitueret super regnum Satrapas centum & viginti, qui essent in toto regno.
 3. Super verò eos principes tres, ex quibus Danijel unus (erat;) ut Satrapæ isti essent dantes illis rationem, nec Rex esset damnum patiens.
@@ -233,7 +233,7 @@ se ad Regem, & dicentes (fuerunt) Regi; Scito, Rex, quòd jus (sit) Medis & Pers
 29. Danijel autem hic feliciter egit in regno Darii, & in regno Cyri Persæ.
 
 ## CAP. VII.
-{summary omitted}
+*Habet hoc Caput primam Visionem Danijelis in somnio de quatuor bestiis; & judicio Senis de iis. Partes Ejus tres sunt. I. Est ipsius Visionis descriptio. à v. 1. II. Visionis interpretatio. à v. 15. III. Visionis conservatio apud cor Danijelis, licet perturbati. v. ult.*
 IN anno primo Belschazaris, Regis Babel, Danijel somnium vidit, & visiones capitis ejus (erant ei) super cubili ejus: tunc somnium scripsit, (&) caput (summam) verborum dixit.
 2. Respondens (enim fuit) Danijel, & dicens; videns fui in visione mea, cum nox esset, & ecce, quatuor venti cœlorum irruebant in mare magnum.
 3. Posteà quatuor bestiæ magnæ ascenderunt è mari; diversæ hæc ab altera.
@@ -269,7 +269,7 @@ Altissimorum; tempusque advenisfet, ut regnum confirmarent sancti.
 28. Hucusque finis (est) verbi: Me Danijelem (quod attinet,) valdè cogitationes meæ perturbarunt me, & species mea immutata est super me; sed verbum in corde meo servavi.
 
 ## CAP. IIX.
-{summary omitted}
+*Habet hoc Caput visionem secundam Danijelis de Ariete bicorni, & hirco caprarum ejusque cornibus. Partes ejus etiam sunt tres. In I. est visionis in se descriptio. à v. 1. In II. ejus interpretatio Danijeli facta. à v. 15. In III. Visionis consequentia. v. ult.*
 IN anno tertio regni Belschazaris Regis; visio apparuit mihi; mihi (inquam) Danijeli: post eam, quæ apparuit mihi ab initio.
 2. Vidi nimirum in visione; cùmque viderem, ego (eram) in Schuschan arcis, quæ in Elam provincia; vidi, inquam, in visione, quasi ego essem juxta flumen Ulaj.
 3. Cùmque tollerem oculos meos, & viderem; ecce, aries unus, stans ante flumen, cui duo cornua: cornua autem (erant) alta, unum tamen altum præ altero; sed altum ascenderat posteriùs.
@@ -301,7 +301,7 @@ exercitu, & de stellis, & conculcavit eos.
 27. Ego verò Danijel fractus sum, & ægrotavi dies (aliquot:) posteà surrexi, & feci opus Regis: obstupui tamen super visione, quòd non intelligere faciens (esset.)
 
 ## CAP. IX.
-{summary omitted}
+*Caput hoc Partes habet duas. In I. Danijel est confitens peccata sua & populi sui, oransq; pro populo suo & Sanctuario DEI. à v. 1. In II. informatur a Gabriele Angelo de temporibus futuris, inprimis Regis Messiæ. à v. 20.*
 IN anno primo Darii filii Achaschveroschi de semine Medorum: qui regnare factus est super regnum Chaldæorum.
 2. In anno primo (inquam,) ex quo regnavit, ego Danijel consideravi in libris (sacris) numerum annorum, de
 <!-- p. 234 | phys 1130 | good -->
@@ -335,7 +335,7 @@ nos preces nostras coram Te; sed super miserationibus Tuis multis.
 27. Confirmabit tamen fœdus multis septimanâ unâ: sed (in) medio septimanæ cessare faciet sacrificium & oblationem. Tandem (verò etiam) super [f] avem abominationum (erit) desolatio, & usque ad consummationem, & decisum, stillabit super devastationem (ira DEI.)
 
 ## CAP. X.
-{summary omitted}
+*Hoc & duobus seqq. Capitibus continetur ultima visio Danielis & tertia. Cujus hoc Cap. X. habet Antecedanea: quæ sunt (1.) Danijelis luctus & jejunium. à v. 1. (2.) apparitio viri linteis induti. à v. 4. (3.) Viri cum Danijele colloquium præcedaneum. à v. 9.*
 IN anno tertio Cyri Regis Persarum, verbum revelatum est Danijeli, cujus vocatur nomen Belteschazar: & veritas (est) verbum, tempusque magnum: ideò considera verbum: nam intelligentia ipsi (est) per visionem.
 2. In diebus his, ego Danijel fui lugens tribus septimanis dierum.
 3. Panem desideriorum non comedi, & caro atque vinum non venit ad os meum, & ungendo non unctus sum, usque dum implerentur tres septimanæ dierum.
@@ -362,7 +362,7 @@ denique ejus & pedes ejus sicut splen-dor æris levigati : at [b] vox verborumej
 21. Cæterum indicabo tibi, quodobsignatum in scriptura, veritatem:non autem (est) ullus, qui confirmet semecum super his, nisi Michael Prin-ceps vester.
 
 ## CAP. XI.
-{summary omitted}
+*Hoc Capite habetur ipsa Angelica futurorum prædictio: & quidem (1.) de Regibus Persiæ. à v. 1. (2.) De Alexandro Macedone. v. 3. 4. (3.) De Regibus meridiei & septentrionis h. e. Ægypti & Syriæ. à v. 5. inprimis (4.) de Antiocho Epiphane. à v. 21. & de bello ejus contra populum Judaicum. à v. 30.*
 Ego itaque in anno primo DariiMedi, stabam tanquam corrobo-rator, & tanquam præsidium pro eo.
 2. Sed nunc veritatem indicabo ti-bi : Ecce, adhuc tres Reges stantes
 <!-- p. 237 | phys 1133 | good -->
@@ -416,7 +416,7 @@ munimenta terræ suæ; ubi impinget & cadet, & non invenietur.
 45. Et plantabit quidem tentoria tabernaculi sui (castrorum suorum) inter maria circa montem decoris sanctitatis : sed venturus est ad finem suum, nec (erit) auxilians ipsi.
 
 ## CAP. XII.
-{summary omitted}
+*Hoc Caput duas habet partes. I. Est conclusio Angelicæ prædictionis de adventu Messiæ, & consequentibus. à v. 1. II. Valedictio Angelica & discessus à Danijele. à v. 4.*
 Cæterùm in tempore isto surget Michael Princeps magnus, qui stat pro filiis populi tui : [a] eritque tempus angustiæ, quale non fuit, ex quo gens est, usque ad tempus hoc : in tempore tamen hoc eripietur populus tuus, omnis qui invenietur scriptus in libro.
 2. Denique multi de dormientibus in pulvere terræ evigilabunt : [b] hi (quidem) ad vitam seculi, reliqui verò in opprobria, in ignominiam seculi.
 3. Tum intelligentes [c] splendebunt sicut splendor expansi, & justifi- cantes multos, sicut stellæ in seculum & æternitatem.

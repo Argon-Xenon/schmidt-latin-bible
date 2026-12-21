@@ -3,7 +3,7 @@
 <!-- p. 284 | phys 1688 | good -->
 # EPISTOLA PAULI AD THESSALONICENSES II.
 ## CAPUT I.
-{summary omitted}
+*Partes habet quatuor. Quarum I. est Inscriptio Epistolæ, cum voto consueto. v. 1. & 2. II. Gratiarum actio, cum sua causa. à v. 3. Consolatio Apostolica per adventum & ultimum justumq; judicium Christi. à v. 5. IV. Preces Apostoli pro Thessalonicensium confirmatione in fide) ad gloriam Nominis Divini. à v. 11.*
 Paulus & Silvanus, & Timotheus Ecclesiæ Thessalonicensium, in DEO Patre nostro, & Domino JESU CHRISTO:
 2. Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
 3. [a] Gratias agere debemus DEO semper pro vobis, fratres, quemadmodum æquum est, quia amplius crescit fides vestra, & plenior sit charitas uniuscujusque omnium vestrûm erga vos invicem.
@@ -19,7 +19,7 @@ Paulus & Silvanus, & Timotheus Ecclesiæ Thessalonicensium, in DEO Patre nostro,
 12. Ut glorificetur Nomen Domini nostri JESU CHRISTI in vobis, & vos in Ipso, juxta gratiam DEI nostri, & Domini JESU CHRISTI.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet quatuor. I. Est de tempore extremi judicii nondum instante: à v. 1. II. De præcedaneo adventu Antichristi. à v. 3. III. Gratiarum actio pro electione Thessalonicensium à DEO. a v. 13. IV. Adhortatio ad constantiam, cum voto. à v. 16.*
 Rogamus autem vos, fratres, propter adventum Domini nostri JESU CHRISTI, & nostram congregationem ad Ipsum;
 2. Ut non citò, dimoveamini à mente, neque terreamini, neque per spiritum, neque per verbum, neque per Epistolam quasi per nos (scriptam,) quasi instet dies CHRISTI.
 3. [a] Ne quis vos decipiat juxta quemcunque modum: quia nisi venerit Apostasia priùs, & reveletur homo peccati, filius perditionis.
@@ -41,7 +41,7 @@ qui dilexit nos, & dedit consolationem æternam, & spem bonam in gratia.
 17. Consoletur corda vestra, & confirmet vos in omni verbo & opere bono.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet quinq;. In I. petit Apostolus preces II. pro se pro sui liberatione ab incredulis. à v. 1. Ac spem habet de obedientia, & votum facit pro amore DEI & patientia Christi. à v. 4. In III. mandatum dat abstinendi ab omni fratre inordinato, ut laboret ad exemplum Apostoli. à v. 6. In IV. docet, quomodo cum inobedientibus agendum. à v. 14. In V. est Epilogus Epistolæ per votum & salutationes. à v. 16.*
 
 Cæterùm, [a] orate, fratres, pro nobis, ut verbum Domini currat & glorificetur, sicut etiam apud vos;
 2. Et ut eripiamur à protervis & malitiosis hominibus: non enim omnium (est) fides.

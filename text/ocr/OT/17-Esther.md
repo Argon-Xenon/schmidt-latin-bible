@@ -4,7 +4,7 @@
 # ESTHER.
 
 ## CAPUT I.
-{summary omitted}
+*Achaschveroschus I. Rex super 127. provincias convivium magnum facit Principibus suis 180. dierum, ostentationis causa: omni autem populo, septem dierum. à v. 1. Simile II. facit mulieribus Regina Vasthi. v. 9. Quæ verò III. à Rege adscita venire renuit. à v. 10. Super quo IV. ejus facto Rex cum consiliariis consultat. à v. 13. Et ex sententia V. Memuchani non tantùm Vasthiam repudiat: sed & decreto per totum regnum misso mulieribus obedientiam erga maritos imperat. à v. 21.*
 Factum est in diebus Achaschveroschi [hic Achaschveroschus erat Rex ab India usque ad Æthiopiam: (quæ sunt) septem & viginti & centum provinciæ:]
 2. In diebus (inquam) illis, cùm sederet Rex Achaschveroschus super throno regni sui, qui in Schuschan arcis:
 3. In anno tertio, ex quo ille regnavit, fecit convivium omnibus Principibus suis, & servis suis: exercitus Persiæ & Mediæ, Reguli & Principes provinciarum coràm ipso (erant,)
@@ -31,7 +31,7 @@ Factum est in diebus Achaschveroschi [hic Achaschveroschus erat Rex ab India usq
 22. Misitque literas in omnes provincias Regis: ad provinciam & provinciam (singulas provincias) juxta scripturam ejus; & ad populum atque populum, (singulos populos) juxta linguam ejus; ut esset omnis vir dominans in domo sua, & loqueretur juxta linguam populi sui.
 <!-- p. 678 | phys 702 | good -->
 ## CAP. II.
-{summary omitted}
+*Achaschveroschus I. ex consilio ministrorum suorum facit è toto regno congregari ad se pulcherrimas quasq; virgines, ad eligendam ex iis Reginam. à v. 1. Inter quas II. adducta est Esther, nutricia Mordechaji, & Hegajo tradita optimè ab hoc tractata, & à Mordechajo observata est. à v. 8. Posteà III. pro more virginum ad Regem venit, & in Reginam electa. à v. 12. Ob quam IV. Rex magnum convivium facit. v. 18. Mordechajus V. conjurationem contra Regem factam indicat. à v. 19.*
 Post verba hæc (res has) quum sedata esset excandescentia Regis Achaschveroschi, recordatus est Vasthiæ, & ejus quod fecerat, & ejus quod decretum erat super eâ.
 2. Sed dixerunt pueri Regis, ministri ejus: Quærant Regi puellas virgines bonas aspectu:
 3. Ita ut constituat Rex præfectos in omnibus provinciis regni sui, qui congregent omnem puellam virginem, bonam aspectu, in Schuschan arcis, in domum mulierum (Gynæcéum) sub manum Hege, Eunuchi Regis, custodis mulierum: & dando (dentur) fricatoria earum.
@@ -61,7 +61,7 @@ nisi delectaretur eâ Rex, & vocaretur nominatim.
 23. Cùmque inquisitum esset in rem, inventa est: ideò suspensi sunt ambo super lignum; scriptumque (hoc) est in librum Chronicorum coràm Rege.
 
 ## CAP. III.
-{summary omitted}
+*Rex Achaschveroschus I. Hamanem supra omnes Principes evehit, eumq; adorari jubet. v. 1. 2. Quod cum II. Mordechajus, etiam monitus, non facit, defertur Hamani. à v. 2. Qui III. valdè excandescens, non tantùm illi, sed toti genti Judæorum interitum minatur, jacto Pure seu forte. à v. 5. Unde IV. à Rege Epistolas, ad delendum omnes per totum regnum, impetrat à v. 8. Quas V. scriptas, & annulo Regis obsignatas per totum regnum emittit. à v. 12.*
 Post verba hæc (res has) magnum fecit Rex Achaschveroschus Hamanem, filium Medathæ, Agagæum, & extulit eum; posuitq; thronum ejus super omnes Principes, qui cum ipso (erant.)
 2. Omnes ergò servi Regis, qui in porta Regis (erant,) incurvabant se, & adorabant Hamanem; quia sic præceperat super eo Rex: sed Mordechajus non incurvavit se, nec adoravit (eum.)
 3. Dixerunt ergò servi Regis, qui in porta Regis (erant,) Mordechajo; quare tu transgrederis mandatum Regis?
@@ -81,7 +81,7 @@ ipsi populum Mordechaji:] ideò quæsivit Haman perdere omnes Judæos, qui in om
 15. Cursores exiverunt, festinare jussi, per verbum Regis. Cùmque edictum ederetur in Schuschan arcis: Rex & Haman sederunt ad bibendum; urbs autem Schuschan perplexa erat.
 
 ## CAP. IV.
-{summary omitted}
+*Mordechajus I. & Judæi super edicto Regis lugent. à v. 1. Quorum luctus II. Estheræ indicatur, & per Hathachum à Mordechajo causa ejus aperitur. à v. 4. Mordechajus III. simul ingressum Estheræ ad Regem petit, ad deprecandum. v. 8. De quo IV. hæc se excusat: mox tamen in eum consentit, petito triduano pro se jejunio Judæorum. à v. 9.*
 Sed Mordechaj cum cognovit omne, quod factum erat, scidit Mordechaj (idem) vestes suas, induitque saccum & cinerem; & exivit in medium urbis, ac clamavit clamore magno & acerbo.
 2. Venit autem usque ante portam Regis; quia non licebat venire ad portam Regis in veste sacci.
 3. In omni etiam provincia ac provinciâ (omnibus & singulis provinciis,) loco, quò verbum Regis, & edictum ejus pervenit: luctus magnus (fuit) Judæis, & jejunium, & fletus, & planctus; saccus & cinis, (qui) superfusus est multis.
@@ -103,7 +103,7 @@ misit vestes ad vestiendum Mordechajum, & ad removendum ab eo saccum: sed non ac
 17. Transiit verò Mordechajus, & fecit juxta omne, quod mandavit ipsi Esthera.
 
 ## CAP. V.
-{summary omitted}
+*Regina I. Esthera ad Achaschveroschum ingressa propitium habet. à v. 1. Eum II. cum Hamane ad convivium in duos dies invitat. à v. 2. Ex quo III. Haman lætus & jactabundus, Mordechajo tamen infensior, reversus, ex consilio uxoris patibulum illi erigit. à v. 9.*
 Factum itaque est in die tertio, ut indueret Esthera (vestes) regni, consisteretque in vestibulo domus Regis interiori, versùs domum Regis; Rex autem sedebat super throno regni sui, in domo regni, ad ostium domus.
 2. Factum etiam est, cùm videret Rex Estheram Reginam, stantem in vestibulo, (ut) reportaret gratiam in oculis ejus, protenderetque Rex Estheræ sceptrum auri, quod in manu ipsius (erat:) unde appropinquavit Esthera, & tetigit caput sceptri.
 3. Cùmque diceret Rex ei; Quid tibi (est,) Esthera Regina, & quæ petitio tua (est) usque ad dimidium regni? dabitur enim (ea) tibi:
@@ -121,7 +121,7 @@ Factum itaque est in die tertio, ut indueret Esthera (vestes) regni, consisteret
 14. Dixit ergò ei Seresch, uxor ejus, & omnes amici ejus; Faciant lignum, altum quinquaginta ulnas; manè autem (crastino) dic Regi, ut suspendant Mordechajum super eo; deinde intra cum Rege ad convivium lætus. Fuit verò bonum verbum hoc coràm Hamane: ideò fecit lignum.
 
 ## CAP. VI.
-{summary omitted}
+*Rex Achaschveros I. insomnis ex lectis coràm se annalibus & servis intelligit, nihil honoris Mordechajo pro insidiarum indicio habitum. à v. 1. Ideò Hamanem II. fortè ingressum, quid viro, cui honorem cupiat, faciendum sit, interrogat. à v. 4. Qui III. ex præconcepta de se opinione magnifica suadens, à v. 7. ea IV. in Mordechajo exequi cogitur. à v. 10. Unde V. domum tristis reversus, ad convivium tamen Reginæ vocatur. à v. 12.*
 Nocte ista divagatus est somnus Regis: quare dixit, ut adferrent librum monumentorum, Chronica. Cumque legerentur coràm Rege:
 2. Inventum est scriptum, quòd indicasset Mordechajus de Bigthana & Theresch, duobus Eunuchis Regis, de custodibus liminis, quòd quæsivissent immittere manum in Regem Achaschveroschum.
 3. Dixit itaque Rex; quid factum est honoris & dignitatis Mordechajo super hoc? Cui dixerunt pueri Regis, ministri ejus; Non factum est cum eo verbum (quicquam.)
@@ -139,7 +139,7 @@ ad ipsum; Ecce, Haman stat in vestibulo: dixit Rex; intret.
 13. Recensuitque Haman Sereschæ, uxori suæ, & omnibus amicis suis omne, quod sibi contigisset: dixerunt autem ei sapientes ejus, & Seresch, uxor ejus; si de semine Judæorum (est) Mordechajus, coràm quo cadere incepisti, non prævalebis ei, sed cadendo cades coràm eo.
 14. Adhuc illi loquebantur cum eo, cum Eunuchi Regis appropinquarunt, & festinarunt, ut adducerent Hamanem ad convivium, quod fecit Esthera.
 ## CAP. VII.
-{summary omitted}
+*Achaschveroscho Rege I. in convivio Estheram monente, ut à se aliquid gratiæ peteret, illa pro sua & populi sui vita orat. à v. 1. Quærenti II. de Autore periculi Hamanem nominat. v 5. Unde III. Rex in ira egressus moxque regressus inventum in lecto Estheræ Hamanem suspendi in patibulo, quod Mordechajo præparaverat, jubet. à v. 6.*
 CUm verò venisset Rex & Haman ad bibendum apud Estheram Reginam:
 2. Dixit Rex Estheræ etiam in die secundo in convivio vini; quæ petitio tua (est,) Esthera Regina? dabitur enim tibi. Et quæ postulatio tua usq; ad dimidium regni? fiet enim.
 3. Tùm respondit Esthera Regina, dixitque; Si inveni gratiam in oculis tuis, Rex, & si super Rege bonum: detur mihi anima mea per petitionem meam, & populus meus per postulationem meam.
@@ -154,7 +154,7 @@ Regina, quia videbat, quòd certò instaret sibi malum à Rege.
 10. Suspenderunt itaque Hamanem super ligno, quod præparaverat Mordechajo. Tùm excandescentia Regis quievit.
 
 ## CAP. IIX.
-{summary omitted}
+*Rex Achaschverus I. domum Hamanis Estheræ donat: Mordechajum autem evehit. à v. 1. Esthera II. petit revocari decretum & Epistolas de perdendis Judæis. à v. 3. Quod III. Rex per ipsam & Mordechajum novis epistolis & decreto fecit permissa simul Judæis de hostibus vindicta à v. 7. Unde IV. Mordechajus honorabilis factus: Judæis autem in omnibus locis ingens gaudium ortum est. à v. 15.*
 IN die hoc dedit Rex Achaschverosch Estheræ Reginæ domum Hamanis, hostis Judæorum: Mordechajus autem venit ante Regem: quia indicavit Esthera; Quis ille ipsi (esset.)
 2. Recepit ergò Rex annulum suum, quem reddi fecit ab Hamane, deditque eum Mordechajo: Esthera autem posuit Mordechajum super domum Hamanis.
 3. Addidit porrò Esthera, & locuta est coràm Rege, ceciditque ante pedes ejus; ac flevit, deprecataque est eum, ut revocaret malum Hamanis Agagæi, & cogitationem ejus, quam cogitavit contra Judæos.
@@ -176,7 +176,7 @@ juxtà scripturam eorum, & juxtà linguam eorum.
 17. In omni etiam provincia & provincia, & in omni urbe ac urbe, loco, ad quem verbum Regis & edictum ejus pervenit, lætitia & gaudium Judæis, (fuit,) convivium & dies bonus (lætus:) multique de populis terræ Judaismum accipiebant, quia cecidit pavor Judæorum super eos.
 
 ## CAP IX.
-{summary omitted}
+*In die tertio decimo mensis Adar I. Judæi vindicant se ab hostibus suis. à v. 1. Et quidem II. in Schuschan arcis non tantùm die decimo tertio, occisis inprimis decem filiis Hamanis. à v. 6. Sed etiam III. impetrante à Rege Esthera, die decimo quarto. à v. 11. In provinciis verò IV. tantùm die decimo tertio. v. 16. Unde V. discrimen dierum gaudij in locis. v. 17. 18. 19. Mordechajus VI. instituit in posteritatem Festum Purim; quod Judæi in se receperunt. à v. 20. Idemque VII. Esthera Regina & Mordechajus in omnes provincias promulgant, & confirmant. à v. 29.*
 IN duodecimo itaque mense [hic (est) mensis Adar] in tertio decimo die ejus, quo advenit verbum Regis, & edictum ejus, ut fieret; in die, quo putarunt hostes Judæorum, dominaturos in eos: inversum istud est, ut dominarentur Judæi ipsi in osores suos.
 2. Congregati (enim) sunt Judæi in urbibus suis, in omnibus provinciis Regis Achaschveroschi, ut immitterent manum in (omnes) quærentes malum ipsorum: nec vir constitit coràm ipsis; quia ceciderat pavor eorum super omnes populos.
 3. Quin omnes Principes provinciarum, & Satrapæ, & Præfecti, & facientes opus, quod Regi (erat,) extollebant Judæos; quia ceciderat pavor Mordechaji super eos.
@@ -214,7 +214,7 @@ cogitatio ejus mala, quam cogitavit contra Judæos, super caput ejus: ideoque su
 32. Itaq; dictum Estheræ confirmavit verba Purim horum: scriptumq; est in librum (scriptura.)
 
 ## CAP. X.
-{summary omitted}
+*Rex Achaschveroschus I. dominatus est, & tributum imposuit continenti & insulis. v. 1. Cujus II. res gestæ sunt in Chronicis Mediæ & Persiæ. v. 2. III. Magnitudo Mordechaji describitur. v. 3.*
 CÆterùm imposuit Rex Achaschveroschus tributum super continentem, & (super) insulas maris.
 2. Sed omne opus roboris ejus, & potentiæ ejus, & expositio magnitudinis Mordechaji, quem magnum fecit Rex; nonne hæc scripta (sunt) super libro Chronicorum Regum Mediæ & Persiæ?
 3. Nam Mordechajus Judæus (fuit) secundus à Rege Achaschveroscho, & magnus Judæis, & gratus multitudini fratrum suorum; quærens bonum populo suo, & loquens pacem pro omni semine ejus.

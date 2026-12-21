@@ -3,7 +3,7 @@
 <!-- p. 126 | phys 1530 | good -->
 # SANCTUM EVANGELIUM Secundùm JOANNEM.
 ## CAPUT I.
-{summary omitted}
+*Partes habet tres. Quarum I. habet adventum Verbi seu Filij DEI in mundum per incarnationem. à v. 1. II. Testimonium Johannis Baptistæ de Filio DEI incarnato quadruplex. à v. 15. III. Vocationem quorundam discipulorum à Filio DEI incarnato factam. à v. 37.*
 IN [a] principio erat Verbum, & Verbum erat apud DEUM, & DEUS erat Verbum.
 2. Hoc erat in principio apud DEUM.
 3. Omnia per Ipsum facta sunt, & sine Ipso factum est nihil, quod factum est.
@@ -62,7 +62,7 @@ potest aliquid boni esse? Dicit illi Philippus, veni & vide.
 52. Et (porrò) dicit illi; Amen, Amen, dico vobis, Exhinc [k] videbitis Cœlum se aperiens, & Angelos DEI ascendentes & descendentes super Filium Hominis.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet duas; duplicem nimirum demonstrationem, quòd Christus sit Messias Filius DEI. I. Ex actis nuptialibus in Cana Galilææ. à v. 1. II Ex actis Hierosolymitanis, tempore primi post baptismum Christi paschatis. à v. 12.*
 CÆterùm die tertiâ nuptiæ erant in Kana Galilææ: & erat mater JESU ibi.
 2. Vocatus verò etiam JESUS & discipuli Ipsius ad nuptias.
 3. Cùm autem deficeret vinum, dicit Mater JESU ad Ipsum; Vinum non habent.
@@ -92,7 +92,7 @@ nobis monstras, quod hæc facias? (ex potestate divina.)
 25. Et quia non opus habebat, ut quis testaretur de homine: Ipse enim cognoscebat, quid esset in homine.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet duas. I. Continet Colloquium JESU & Nicodemi super ingressu in regnum cœlorum. à v. 1. II. Quæstionem de purificatione Johanni Baptistæ propositam, ejusq; solutionem. à v. 22.*
 Erat verò homo ex Pharisæis, Nicodemus nomen illi, princeps Judæorum.
 2. Hic venit (tum) ad JESUM noctu, dicebatque Ipsi; Rabbi, scimus, quòd à DEO veneris doctor: nemo enim hæc signa potest facere, quæ Tu facis, nisi sit DEUS cum illo.
 3. Respondit JESUS, & dixit illi; Amen, Amen, dico tibi, nisi quis generetur denuò, non potest videre regnum DEI.
@@ -133,7 +133,7 @@ Ipsum, non pereat, sed habeat vitam æternam.
 36. Qui credit in filium, habet vitam æternam: qui verò [e] non credit Filio, non videbit vitam; sed ira DEI manet super illo.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet duas. I. Est iter Christi in Galilæam per Samariam. à v. 1. II. Adventus Christi in Galilæa. à v. 43. Illa habet inprimis acta cum muliere Samaritana, & civibus Sicharis: in hac filius Regij sanatus est à Christo.*
 QUum ergò cognovit Dominus, quòd audivissent Pharisæi, quòd JESUS plures discipulos faceret, & [a] baptizaret, quàm Joannes.
 2. [Quanquam JESUS Ipse non baptizabat, sed discipuli Ipsius.]
 3. Dereliquit Judæam, & abivit iterum in Galilæam.
@@ -195,7 +195,7 @@ invicem; Num quis attulit ipsi, quod comederet?
 54. Hoc iterùm secundum signum fecit JESUS, postquam venit è Judæa in Galilæam.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet duas. I. Est sanatio ægroti per triginta octo annos à Christo facta, à v. 1. Disputatio Christi cum Judæis super Sabbatho, suâq; persona & potestate, à v. 16.*
 Post hæc erat Festum Judæorum: ideò ascendit JESUS in Hierosolymam.
 2. Est autem in Hierosolymis juxta Probatïcam (ovilem) lacus, qui cognominatur hebraicè Bethesda (h. e.
 <!-- p. 133 | phys 1537 | good -->
@@ -249,7 +249,7 @@ judicium faciendi; quia Filius Hominis est.
 47. Quòd si illius literis non creditis, quomodo Meis verbis credetis.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet tres. Quarum I. est abitus Christi trans mare Galilææ: ubi inprimis cibatio miraculosa turbæ 5000. hominum. a v. 1. II. Reditus ejus in Galilæam miraculosus per ambulationem super aquis maris. a v. 16. III. Acta Capernaitica, partim cum Judæis, partim cum discipulis Christi. a v. 25.*
 Post hæc abiit JESUS trans mare Galilææ, Tyberiadis.
 2. Sed secuta est Ipsum turba multa: quia viderunt ipsius signa, quæ faciebat in ægrotantibus.
 3. Ascendit verò in montem JESUS, ibique sedit cum discipulis Suis.
@@ -329,7 +329,7 @@ discipulis Ipsius dixerunt; Durus est hic sermo,; quis potest eum audire?
 71. Dixit autem Judam Simonis Iscarioten: hic enim proditurus Ipsum erat: cùm unus (tamen) esset ex duodecim.
 
 ## CAP. VII.
-{summary omitted}
+*Partes habet quatuor. Quarum I. JEsus Hierosolymam ascendens. à v. 1. II. JEsus Hierosolymis à Judæis quæsitus. à v 11. III. JEsus in templo Hierosolymitano docens. à v. 14. IV. JEsus à Sacerdotibus & Pharisæis insidiis petitus. à v. 43.*
 Versabatur post hæc JESUS in Galilæâ: non enim volebat in Judæa versari, quia quærebant Ipsum Judæi occidere.
 2. Erat autem propè [a] festum Judæorum, Scenopegia.
 3. Dixerunt itaque ad Ipsum fratres Ipsius; Transi hinc, & abi in Judæam, ut etiam discipuli Tui videant opera Tua, quæ facis.
@@ -388,7 +388,7 @@ Mea doctrina non est Mea, sed Ejus, qui misit Me.
 53. Tum abiit quisque in domum suam.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes habet tres. I. Est tentatio Christi à Pharisæis facta, productâ in medium muliere adulterâ à v. 1. II. Contentio Pharisæorum & Judæorum super concionibus Christi. à v. 12. III. Actio Christi cum Judæis hypocriticè conversis, ipsumque tandem lapidare conantibus. à v. 31.*
 Jesus autem abiit in montem olivarum.
 2. Manè autem iterùm pervenit in templum, & omnis populus venit ad Ipsum: ideò sedens docebat eos.
 3. Sed ducunt Scribæ & Pharisæi ad Ipsum mulierem, in adulterio deprehensam: Quam statuentes in medio,
@@ -455,7 +455,7 @@ Pater vester esset, amaretis Me. Ego enim ex DEO exivi, & venio: neque enim à M
 59. Sustulerunt ergò lapides, ut jacerent super Ipsum. JESUS verò abscondidit Se, & exivit è templo, transiens per medium illorum, & præteriit ita.
 
 ## CAP. IX.
-{summary omitted}
+*Partes habet quinq,. I. Est cæcus à nativitate à Christo sanatus. à v. 1. II. Cæcus à vicinis interrogatus. à v. 8. III. Cæcus à Pharisæis examinatus. à v. 13. IV. Cæcus à Christo in fide confirmatus. à v. 35. V. Christus à Pharisæis suggillatus. à v. 40.*
 AT præteriens vidit hominem cœcum à nativitate.
 2. Tum interrogarunt Ipsum discipuli Ipsius, dicentes; Rabbi, quis peccavit, hicne, an parentes illius, ut cœcus natus fuerit?
 3. Respondit JESUS; Neque hic peccavit, neque parentes illius: sed ut manifesta fierent opera DEI in illo.
@@ -503,7 +503,7 @@ colit, & voluntatem Illius facit, hunc audit.
 41. Dixit illis JESUS; si cœci essetis, non haberetis peccatum. Jam verò dicitis; quia videmus; ideò peccatum vestrum manet.
 
 ## CAP. X.
-{summary omitted}
+*Partes habet quatuor. I. Est defensio Christi contra suggillationem Pharisæorum. à v. 1. II. Officij Christi ulterior expositio, tanquam boni pastoris à v. 7. III. Acta Christi cum Judæis in Encæniis Hierosolymitanis. à v. 22. IV. Abitus Christi trans Jordanem. à v. 40.*
 AMen, Amen, dico vobis; Qui non est ingrediens per Januam in caulam ovium; sed ascendit aliunde, is est fur, & latro.
 2. Qui verò ingrediens est per januam, pastor est ovium.
 3. Huic ostiarius aperit, & oves vocem illius audiunt; & proprias oves vocat nomine tenus, & educit illas.
@@ -551,7 +551,7 @@ quòd Ego pono animam Meam, ut rursus accipiam eam.
 42. Ideò crediderunt multi ibi in Ipsum.
 
 ## CAP. XI.
-{summary omitted}
+*Partes habet tres. I. Est historia de morbo, morte & resuscitatione Lazari. à v. 1. II. Consilium Pharisæorum contra JESUM. à v. 47. III. Commoratio JESU in Ephrem, à v. 54.*
 Erat verò quidam ægrotus, Lazarus de Bethania, ex oppido Mariæ & Marthæ sororis hujus.
 2. [Erat autem Maria, quæ unxit Dominum unguento, & abstersit pedes
 <!-- p. 145 | phys 1549 | good -->
@@ -615,7 +615,7 @@ ad pedes Ipsius, dicens Ipsi; Domine, si fuisses hîc, non mortuus fuisset meus 
 57. Dederunt verò etiam principes Sacerdotum & Pharisæi mandatum, ut, si quis sciret, ubi esset, indicaret, ut prehenderent Ipsum.
 <!-- p. 147 | phys 1551 | good -->
 ## CAP. XII.
-{summary omitted}
+*Partes habet quatuor. I. Acta Bethaniensia: ubi Maria Christum unxit. à v. 1. II. Introitus Christi Messianus in Hierosolymam. à v. 12. III. Acta Hierosolymitana, Christi, partim cum Græcis videre ipsum volentibus, partim turba Judæorum. à v. 20. IV. Accusatio incredulitatis Judæorum gravis. à v. 37.*
 JEsus itaque ante sex dies Paschatis (sex diebus ante Pascha) venit in Bethaniam, ubi erat Lazarus demortuus, quem suscitavit (JESUS) ex mortuis.
 2. Fecerunt ergò Ipsi cœnam ibi. Et Martha ministrabat: Lazarus autem unus erat accumbentium cum Ipso.
 3. [a] Maria ergò, cùm sumsisset libram unguenti nardi pisticæ ingentis pretii, unxit pedes JESU, & extersit capillis suis pedes Ipsius: domus verò (tota) repleta est ex odore unguenti.
@@ -675,7 +675,7 @@ vita æterna sit: quæ igitur loquor
 Ego, sicut dixit Mihi Pater, ita loquor.
 
 ## CAP. XIII.
-{summary omitted}
+*Partes habet quatuor. I. Est lotio pedum Apostolorum à Christo facta. à v. 1. II. Querela Christi de proditore suo. à v. 18 III. Acta Christi cum proditore suo Juda à v. 27. IV. Initium primi sermonis valedictorij Christi cum discipulis ad mensam. à v. 31.*
 ANte [a] festum autem Paschatis sciens JESUS, quòd venisset Ipsius hora, ut transiret ex mundo hoc ad Patrem, cùm dilexisset proprios, qui in mundo erant, ad finem dilexit illos.
 2. Et facta cœna [cùm diabolus jam injecisset in cor Judæ Simonis Iscariotæ, ut Ipsum proderet,]
 3. Sciens JESUS, quòd omnia dedisset Ipsi Pater in manus, & quòd à DEO exivisset, & ad DEUM abiret.
@@ -718,7 +718,7 @@ ANte [a] festum autem Paschatis sciens JESUS, quòd venisset Ipsius hora, ut tra
 38. Respondit illi JESUS; Animamne tuam pro Me pones? Amen, Amen, dico tibi; [h] non canet gallus, usque dum abnegaveris Me ter.
 
 ## CAP. XIV.
-{summary omitted}
+*Partes habet quinq,: quibus continuatur sermo valedictorius primus ad mensam. Quarum I. est altera sermonis Christi pars. à v. 1. II. Apostolorum Thomæ & Philippi exceptiones. a v. 5. III. Tertia Sermonis Christi pars. à v. 15. IV. Apostoli Judæ exceptio. à v. 22. V. Quarta & ultima sermonis Christi pars. à v. 25.*
 NE turbator cor vestrum: credite in DEUM, & credite in Me.
 2. In domo Patris mei mansiones multæ sunt: si verò non: dixerim vobis; abeo ad parandum locum vobis.
 3. Et si abivero, & paravero vobis locum, iterum venio, & assumam vos ad Meipsum, ut, ubi sum Ego, etiam vos sitis.
@@ -754,7 +754,7 @@ tre, & Pater in Me (sit:) Si verò non; propter opera ipsa credite Mihi.
 31. Verumenimverò ut cognoscat mundus, quòd diligam Patrem, & sicut Mihi Pater præcepit, sic faciam, surgite, eamus hinc.
 
 ## CAP. XV.
-{summary omitted}
+*Partes habet quatuor. I. Est secundi Sermonis Christi valedictorij ad discipulos post mensam exordium. à v. 1. II. Ejusdem propositio. v. 4. III. Confirmationis rationes. à v. 4. IV. Confutationis initium. à v. 18.*
 EGo sum vitis vera, & Pater Meus Vinitor est.
 2. Omnem palmitem in Me (quod attinet) non ferentem fructum; tollit illum: omnem autem fructum ferentem (quod attinet:) putabit illum, ut plus fructus ferat.
 3. Jam vos mundi estis propter verbum, quòd locutus sum vobis.
@@ -787,7 +787,7 @@ ferre à Seipso, ni manserit in vite: ita neque vos, nisi in Me manseritis.
 27. Etiam vos verò testabimini, quia ab initio Mecum estis.
 
 ## CAP. XVI.
-{summary omitted}
+*Partes habet quatuor. I. Habet remotionem offendiculi prioris, h. e. odij mundi verba sup. cap. cœpta. à v. 1. II. Offendiculi alterius ex abitu Christi remotionem. à v. 5. III. Effectum sermonis Christi. à v. 29. IV. Sermonis Conclusionem. v. 33.*
 Hæc locutus sum vobis, ut non scandalizemini.
 <!-- p. 155 | phys 1557 | good -->
 2. Alienos (enim) à Synagogis [a] facient vos: imò venit hora, ut omnis, qui occiderit vos, putet, cultum sacrum offerre DEO.
@@ -825,7 +825,7 @@ Hæc locutus sum vobis, ut non scandalizemini.
 33. Hæc locutus sum vobis, ut in Me pacem habeatis; in mundo afflictionem habetis; sed confidite; Ego vici mundum.
 
 ## CAP. XVII.
-{summary omitted}
+*Partes hujus Capitis, in quo Christus ultimum suum cum discipulis colloquium post ultimam cœnam finit precibus, sunt tres. In I. Christus opus redemtionis mox à Se aggrediendum commendat, & gloriosam ejus consummationem petit. à v. 1. In II. Orat pro discipulis suis undecim. à v. 6. In III. tandem orat pro omnibus per verbum eorum credituris. à v. 20.*
 Hæc locutus est JESUS: tumque sustulit oculos Suos in cœlum, ac dixit; Pater, venit hora: glorifica Filium Tuum, ut etiam Filius Tuus glorificet Te.
 2. Sicut dedisti Ipsi [a] potestatem omnis carnis, ut (quantum ad) omne, quod dedisti Ipsi, det illis vitam æternam.
 3. Hæc verò est æterna vita, ut cognoscant Te solum verum DEUM, & quem misisti, JESUM CHRISTUM.
@@ -855,7 +855,7 @@ Hæc locutus est JESUS: tumque sustulit oculos Suos in cœlum, ac dixit; Pater, 
 26. Nam notum feci illis Nomen Tuum, & notum faciam, ut dilectio, qua dilexisti Me, in illis sit, & Ego in illis.
 
 ## CAP. XIIX.
-{summary omitted}
+*Hoc & seq. Cap. XIX. Passio Christi describitur. Habet autem hoc Caput Partes tres. I. Continet Acta in horto Gethsemane. à v 1. II. Acta in atrio Pontificis Caiphæ. à v. 24. III. Acta in Prætorio Pilati. à v. 28.*
 Hæc cùm dixisset JESUS, [a] exivit cum discipulis Suis ultra torrentem Cedrorum: ubi erat hortus, in quem intravit Ipse & discipuli Ipsius.
 2. Sciebat autem etiam Judas, qui prodebat Ipsum, locum: quia sæpè congregatus est JESUS ibi cum discipulis Suis.
 3. Judas ergò cùm accepisset cohortem, & ex principum Sacerdotum, & Pharisæorum ministris, venit eò cum laternis, & lampadibus, & armis.
@@ -901,7 +901,7 @@ Hæc cùm dixisset JESUS, [a] exivit cum discipulis Suis ultra torrentem Cedroru
 40. Clamarunt ergò rursum omnes, dicentes; non Hunc, sed Barabbam. Erat autem Barabbas latro.
 
 ## CAP. XIX.
-{summary omitted}
+*Habet etiam partes tres, continuando passionem Christi. I. Est illusio & flagellatio JEsu. à v. 1. II. Condemnatio ejus à Pilato, & crucifixio. à v. 9. III. Positio Ejus in sepulchrum à Josepho Arimathiensi & Nicodemo. à v. 38.*
 Tunc itaque accepit Pilatus JESUM, [a] & flagellavit.
 2. Ubi milites plectentes coronam ex spinis, imposuerunt Ipsius capiti, & vestimentum purpureum circumdederunt Ipsi,
 3. Et dixerunt; Salve Rex Judæorum: dederuntque Ipsi colaphos.
@@ -949,7 +949,7 @@ Tunc itaque accepit Pilatus JESUM, [a] & flagellavit.
 42. Ibi ergò propter parasceven Judæorum, quia propinquum erat monumentum, posuerunt JESUM.
 <!-- p. 159 | phys 1563 | good -->
 ## CAP. XX.
-{summary omitted}
+*Habet partes duas. In I. est resurrectionis Christi descriptio à v. 1. In II. Resurrectionis Christi probatio per tres apparitiones: quarum (1.) facta Mariæ Magdalenæ. à v. 11. (2.) decem Apostolis sine Thomâ. à v. 19. (3.) iisdem cum Thomâ. à v. 26.*
 Primo verò [a] Sabbatorum Maria Magdalena venit manè, cùm tenebræ adhuc essent ad monumentum, & videt lapidem ablatum ex monumento.
 2. Currit itaque, & venit ad Simonem Petrum, & ad alterum discipulum, quem diligebat JESUS, & dicit illis; Abstulerunt Dominum è monumento, & nescimus, ubi posuerint Ipsum.
 3. Exivit itaque Petrus, & alter discipulus, & venerunt ad monumentum.
@@ -984,7 +984,7 @@ Primo verò [a] Sabbatorum Maria Magdalena venit manè, cùm tenebræ adhuc esse
 31. Hæc autem scripta sunt, ut credatis, quòd JESUS sit CHRISTUS, Filius DEI; & ut credentes vitam habeatis in Nomine Ipsius.
 
 ## CAP. XXI.
-{summary omitted}
+*Partes habet duas. Quarum I. complectitur Quartam Christi apparitionem, Apostolis quibusdam piscantibus ad mare Tiberiadis factam. à v. 1. Conclusionem totius libri Evangelij. à v. 24.*
 Post hæc manifestavit Seipsum JESUS iterùm discipulis ad mare Tiberiadis: manifestavit autem sic.
 2. Erant simul Simon Petrus, & Thomas, qui dicebatur Didymus, & Nathanaël de Cana Galileæ, & filii Zebedæi, & alii ex discipulis Ipsius.
 3. Dicit illis Simon Petrus; Abibo ad piscandum. Dicunt illi; Veniemus etiam nos tecum. Exiverunt & ascenderunt in navigium statim: sed in istâ nocte ceperunt nihil.

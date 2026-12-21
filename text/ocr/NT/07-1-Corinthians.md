@@ -3,7 +3,7 @@
 <!-- p. (227.) | phys 1631 | good -->
 # EPISTOLA I. AD CORINTHIOS.
 ## CAPUT I.
-{summary omitted}
+*Hoc diligenter in hac epistola notandum, quod Apostolus in ea certa quædam puncta seu quæstiones tractet: prout vel à Corinthiis proposita sunt, vel Apostolo visum est, e g. de schismate judiciorum, de doctoribus Ecclesiæ, de incestuoso, de litibus forensibus, ac cælibatu &c. quæ res partitionem & resolutionem nonnihil difficiliorem reddit. Hujus Cap. I. partes esse possunt quinque. I. Habet inscriptionem & salutationem. à v. 1. II. Gratiarum actionem apud DEUM pro illuminatione in fide Christi larga. à v. 4. In III. Apostolus schisma Corinthiorum super doctoribus Ecclesiæ, quodnam sit, proponit. à v. 10. In IV. illud arguit absurditatis, quasi Christus divisus, aut Doctores, non ministri, sed autores fidei sint. a v. 13. In V. exponit, quid veri Doctores Ecclesiæ sint; scil. Evangelizantes, non sapientiam hujus mundi, sed stultitiam DEI mundo visam, de cruce Christi. à v. 17.*
 Paulus vocatus Apostolus JESU CHRISTI per voluntatem DEI, & Sosthenes frater.
 2. Ecclesiæ DEI, quæ est in Corintho, sanctificatis in CHRISTO JESU, vocatis sanctis, cum omnibus invocantibus Nomen Domini nostri JESU CHRISTI, in omni loco tum illorum, tum nostro.
 3. Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
@@ -39,7 +39,7 @@ Paulus vocatus Apostolus JESU CHRISTI per voluntatem DEI, & Sosthenes frater.
 31. Ut, sicut [h] scriptum est, qui gloriatur, in Domino glorietur.
 
 ## CAP. II.
-{summary omitted}
+*Pergit in materia de schismate super doctoribus, & cum Cap. I. tandem exposuerit, quòd veri doctores sint, qui non sapientiam & sermones hujus mundi, sed stultitiam DEI mundo visam de cruce Christi evangelizant, rem nunc exemplo suæ praxeos illustrat. Partes Caput duas habet. In I. Apostolus suam praxin recenset, quòd non prædicaverit, nisi JESUM Christum crucifixum, non verbis eruditis, sed demonstratione Spiritus. à v. 1. In II. ostendit, hanc quidem videri, non sapientiam, sed stultitiam; reverà tamen esse divinam sapientiam, mundo stulto incomprehensibilem. à v. 6.*
 CÆterùm ego, quando veni ad vos, fratres, veni non juxta excellentiam sermonis aut sapientiæ, annuntians vobis testimonium DEI.
 2. Non enim judicavi scire quicquam inter vos, nisi JESUM CHRISTUM, & hunc crucifixum.
 3. Insuper ego in infirmitate, & in timore, & in tremore multo eram apud vos.
@@ -60,7 +60,7 @@ oculus non vidit, & auris non audivit, & super cor hominis non ascenderunt, quæ
 16. Quis namque [d] novit mentem Domini, qui confirmaturus sit ipsum? Nos verò mentem CHRISTI habemus.
 
 ## CAP. III.
-{summary omitted}
+*Pergit in eadem materia, & ostendit Apostolus, ipsum officium Ministrorum Ecclesiæ esse in se quidem unum, in quo omnes pares; sed tamen discrimen esse, ratione functionum circa objecta, donorum, laborum, præmiorum. Partes hujus Capitis sunt quatuor. In I. est discrimen Objectorum, partim adhuc carnalium, partim spiritualium: cum quibus ideò diversimodè procedendum. à v. 1. In II. ostenditur Officii paritas sub DEO à v. 5. In III. laborum & donorum discrimen: dum unus fundamentum ponit, alter superædificat. v. 10. In IV. est discrimen præmiorum; tum fundamentum ponentium, tum superædificantium, tum fundamentum evertentium. à v. 11. apud DEUM, juxta sapientiam non hujus mundi, sed DEI. à v. 18.*
 Prætereà ego, fratres, non poteram loqui vobiscum, ut spiritualibus, sed ut carnalibus, ut infantibus in CHRISTO.
 2. Lac vobis dedi bibere, & non cibum: nondum enim poteratis. Imò neque adhuc potestis.
 3. Adhuc enim carnales estis. Ubi enim inter vos zelus, & contentio, & dissensus, nonne (hactenus) carnales estis, & secundùm hominem ambulatis?
@@ -89,7 +89,7 @@ fiet. Dies enim manifestabit, quia per ignem revelabitur. Et uniuscujusque opus,
 23. Vos autem CHRISTI; CHRISTUS autem DEI.
 
 ## CAP. IV.
-{summary omitted}
+*Continuat adhuc materiam de doctoribus Ecclesiæ: Partes habet autem quatuor. In I. docetur sanum de doctoribus judicium. v. 1. 2. In II. Apostolus ad se applicat. à v. 3. In III. iniquum & temerarium de doctoribus suis judicium Corinthiorum redarguit falsò ferè. à v. 6. In IV. contra homines inflatos agit, quasi Apostolus non venturus. à v. 18.*
 Sic nos reputet homo, tanquam ministros CHRISTI, & Oeconomos mysteriorum DEI.
 2. At, quod reliquum, requiritur in Oeconomis, ut fidelis quis inveniatur.
 3. Mihi verò pro minimo est, ut à vobis judicer, aut ab humana die: imò neque meipsum judico.
@@ -114,7 +114,7 @@ Sic nos reputet homo, tanquam ministros CHRISTI, & Oeconomos mysteriorum DEI.
 21. Quid vultis? cum virgane venire debeo ad vos? an cum amore, & spiritu mansuetudinis?
 
 ## CAP. V.
-{summary omitted}
+*Finita materia schismatis super doctoribus Ecclesiæ, Apostolus ad secundum punctum pergit; quod est de homine incestuoso. Partes Caput quatuor habet. In I. habetur factum incestuosi. v. 1. In II. facti pœna, excommunicatio: à Corinthiis quidem male neglecta. v. 2. ab Apostolo autem facta. à v. 3. In III. Excommunicationis ratio & fundamentum. à v. 6. In IV. limitatio & discrimen additur. à v. 9.*
 Omninò auditur inter vos scortatio, & talis quidem scortatio, qualis neque inter gentes nominatur, [a] ut uxorem aliquis Patris habeat.
 2. Vos intereà inflati estis, & non potius luxistis, ut tolleretur è medio vestri, qui factum hoc patravit.
 3. Ego quidem enim, tanquam absens corpore, præsens autem Spiritu, jam judicavi quasi præsens, eum, qui sic hoc patravit,
@@ -130,7 +130,7 @@ Omninò auditur inter vos scortatio, & talis quidem scortatio, qualis neque inte
 13. Eos verò, qui foris (sunt,) DEUS judicat. Quare tollite malum ex vobis ipsis.
 
 ## CAP. VI.
-{summary omitted}
+*Novum punctum, de litibus forensibus Christianorum coram judicibus incredulis cum scandalo. Ubi I. Casus seu factum. v. 1. II. Redargutio per argumenta. à v. 2. III. Exceptionis à rebus mediis sumtæ solutio, per instantiam à corpore humano ejusque usu & abusu. à v. 12.*
 <!-- p. 232 | phys 1636 | good -->
 Audetne aliquis vestrûm, negotium habens contra alterum, judicari ab injustis, & non à sanctis?
 2. Nonne scitis, quòd [a] sancti mundum judicaturi sint? Quòd si à vobis judicatur mundus, indigni estis judiciorum minimorum?
@@ -154,7 +154,7 @@ Audetne aliquis vestrûm, negotium habens contra alterum, judicari ab injustis, 
 20. Emti enim estis pretio: glorificate itaque DEUM corpore vestro, & Spiritu vestro, quæ sunt DEI.
 
 ## CAP. VII.
-{summary omitted}
+*Continet punctum quartum de cœlibatu & nuptiis, juxta v. 1. Partes autem habet quinq;. In I. est generalis sententia & regula Apostoli. à v. 1. II. Specialis de non nuptis & viduis. à v.8. III. De nuptis: inprimis ut non separentur. à v.10. IV. De Virginibus. à v. 25. V. De Viris iterum. à v. 39.*
 Cæterùm de quibus scripsistis mihi: bonum (est) homini (quidem) mulierem non tangere.
 2. Propter tamen scortationes (vitandas,) quilibet suam ipsius uxorem habeto: & quælibet proprium virum habeto.
 3. Uxori maritus debitam benevolentiam
@@ -200,7 +200,7 @@ reddito : similiter verò etiam uxor marito.
 40. Beatior tamen est, si sic manserit, juxta meum consilium. Arbitror autem, quòd ego etiam Spiritum Domini habeam.
 
 ## CAP. IIX.
-{summary omitted}
+*Incipit quintum punctum, de Idolothytis, juxta v. 1. Partes habet quinq;. In I. præsupponitur ex fide de Uno DEO, unoq; Domino JESU, idolum in mundo nihil esse. à v. 1. In II. distinguitur notitia hominum firmorum & infirmorum. à v. 17. III. De natura Idolothytorum; quòd sint in se res adiaphora, sicut quivis cibus. à v. 8. IV. Sententia Apostoli; licere comedere, sed sine scandalo alterius. à v. 9. V. Sententiæ ratio gravis. à v. 10.*
 Quod autem ad Idolothyta: scimus, quòd omnes cognitionem habeamus. (Sed) scientia (sola) inflat: dilectio autem (accedens) ædificat.
 2. Si verò quis videtur sibi scire aliquid: nondum quicquam scit, sicut decet cognoscere.
 3. Sed si quis amat DEUM, hic cognitus est ab Ipso.
@@ -220,7 +220,7 @@ accumbentem, nonne conscientia ipsius, cùm infirma sit, ædificabitur, ut idolo
 13. Quapropter si cibus scandalizat fratrem meum, non comedam carnes in æternum, ne fratrem meum scandalizem.
 
 ## CAP. IX.
-{summary omitted}
+*Pergit in eadem materia de Idolothytis ita, ut doceat, quòd, licet quædam res sint liberæ & licitæ, sicut Idolothyta, in quibusdam casibus bonum vel necessarium etiam sit, iis abstinere. Partes Capitis sunt quatuor. In I. dat Apostolus in se & Barnaba exempla de uxoribus & salariis. à v. 1. In II. applicat, istis se tamen abstinuisse. à v. 12. cùm omninò licuisset. v. 18. In III. probat, benè & rectè fecisse: ne sua potestate abuteretur, nec Evangelio offendiculum poneret, sed magis promoveret. à v. 18. In IV. ponit se in exemplum, ut agatur, quemadmodum ipse egerit, dum omnibus omnia factus, & exemplum boni athletæ secutus est. à v. 19.*
 Nonne sum Apostolus? nonne sum liber? nonne JESUM CHRISTUM Dominum nostrum vidi? nonne opus meum vos estis in Domino?
 2. Si aliis non sum Apostolus; vobis tamen sum. Sigillum namque mei Apostolatus vos estis in Domino.
 3. Mea defensio erga eos, qui me judicant, hæc est.
@@ -252,7 +252,7 @@ dum Evangelizo, sine sumtu constituam Evangelium CHRISTI, ad hoc, ne abutar pote
 27. Sed subigo corpus meum, & servum facio, ne fortè aliis prædicans ipse reprobus fiam.
 
 ## CAP. X.
-{summary omitted}
+*Pergitur in materia de Idolothytis. Partes quatuor sunt Capitis. In I. Apostolus docet, cavendum esse peccatum in Idolothytis, ob damnum peccatorum; qualia in Israëlitis habeamus varia. à v. 1. In II. inculcat summum periculum, ne in communionem Idololatriæ & ipsius diaboli veniant temerè. à v. 12. In III. applicat utilissimam regulam de adiaphoris. à v. 23. In IV. Corinthios instruit, quomodo hac in re prudenter se gerere debeant. à v. 25.*
 
 Non volo verò vos ignorare, fratres, quòd [a] patres nostri omnes sub nube fuerint, & [b] omnes per mare transiverint.
 2. Et omnes in Mosen baptizati fuerint in nube & in mari.
@@ -291,7 +291,7 @@ judicate vos, quod dico.
 33. Quemadmodum etiam ego (quoad) omnia omnibus placeo, non quærens meum ipsius commodum, sed quod multorum, ut salventur.
 
 ## CAP. XI.
-{summary omitted}
+*Partes habet duas. In I. tractatur quintum punctum, de eo, quomodo discrimen viri & mulieris in Ecclesia observandum, ut viri aperto capite sine promissis crinibus, mulieres cum longis, quos natura dedit, & velato capite compareant & orent. à v. 1. In II. (quod sextum punctum est) quomodo Sacra Domini Cœna bono ordine dignè & salutariter administranda, & accipienda: ut se homo probet, & judicium sibi non comedat & bibat. à v. 17. Idq; omne vi institutionis Dominicæ. à v. 23.*
 Imitatores mei estote: sicut ego etiam CHRISTI.
 2. Laudo autem (enim) vos, fratres, quòd omnia mea meministis, & sicut tradidi vobis, traditiones tenetis.
 3. Volo autem vos scire, quòd omnis viri Caput CHRISTUS sit: caput verò mulieris [a] vir, caput autem CHRISTI DEUS.
@@ -332,7 +332,7 @@ ut non cum mundo condemnemur.
 34. Si quis verò esurit, in domo comedat, ut non in judicium conveniatis. Reliqua verò quando venero, ordinabo.
 
 ## CAP. XII.
-{summary omitted}
+*Septimum punctum sequitur, de donis spiritualibus, juxta v. 1. Partes Caput quatuor habet. Nam I. traditur distinctio donorum spiritualium in Universalia, omnibus fidelibus communia, & singularia seu personalia. à v. 1. II. Singularia varia sunt; unus tamen DEUS & Spiritus. à v. 4. III. Quod illustratur simili corporis & membrorum. à v. 12. Probatur IV. ipsa in Ecclesia experientia. à v. 28.*
 DE spiritualibus verò, fratres, non volo vos ignorare:
 2. Scitis, quòd gentes fueritis, ad idola muta, quomodo ducebamini, abducti.
 3. Proptereà notum facio vobis, quòd nemo in Spiritu DEI loquens, dicat anathema JESUM: & nemo possit dicere Dominum JESUM, nisi in Spiritu Sancto.
@@ -368,7 +368,7 @@ nostrûm, decorem abundantiorem habent.
 31. Æmulamini verò dona meliora. Et adhuc per abundantiam viam vobis monstro.
 
 ## CAP. XIII.
-{summary omitted}
+*Pergitur in materia de donis spiritualibus ita, ut doceatur, Charitatem esse omnium præ-stantissimum. Partes Capitis tres sunt. I. Demonstratur enim Charitatis præstantia I. à necessitate. à v. 1. II. à multitudine operationum. à v. 4. III. à perpetuitate. à v. 8.*
 SI linguis hominum loquar, & Angelorum, charitatem verò non habeam; factus sum æs sonans, aut cymbalum tinniens.
 2. Et si habeam prophetiam, cognoscamque mysteria omnia & omnem cognitionem: & si omnem fidem habeam, ut montes transponerem, charitatem autem non habeam; nihil sum.
 3. Et si in cibum dedero omnia bona mea; & si tradam corpus meum, ut comburar, charitatem verò non habeam; nihil commodi habeo.
@@ -384,7 +384,7 @@ SI linguis hominum loquar, & Angelorum, charitatem verò non habeam; factus sum 
 13. Jam verò manet fides, spes, charitas, hæc tria: maxima autem horum (est) charitas.
 
 ## CAP. XIV.
-{summary omitted}
+*Pergit in materia donorum spiritualium, quomodo se gerere oporteat. Partes sunt quinque. Nam I. ponitur Regula, sectanda meliora; adeóq; ante omnia charitatem. v. 1. Ex quâ Regula II. magis sectanda prophetia quàm linguæ; ob majorem, quæ probatur, præstantiam & utilitatem. à v. 1. adeoque etiam precibus à DEO petenda. à v. 13. Inprimis III. ob durationem: quia prophetia perpetua in Ecclesia; lingua tantùm sub initium nascentis à v. 20. IV. Instructio fit, qua in publicis conventibus praxis esse debeat. tum (1.) quoad viros, ut omnia ordine fiant inter linguis loquentes & prophetas. à v. 23. (2.) quoad mulieres, quæ in Ecclesia taceant. à v. 34. Additur V. admonitio finalis. à v. 37.*
 <!-- p. 241 | phys 1645 | good -->
 (Quare) persequimini charitatem: ambite autem spiritualia; maximè tamen ut prophetetis.
 2. Qui enim loquitur linguâ, non hominibus loquitur, sed DEO: nemo enim audit: sed spiritu loquitur mysteria.
@@ -431,7 +431,7 @@ aut idiota, redargueretur ab omnibus, (&) dijudicaretur ab omnibus.
 40. Omnia decorè, & secundùm ordinem fiant.
 
 ## CAP. XV.
-{summary omitted}
+*Punctum de resurrectione mortuorum tractat. Ubi partes Capitis occurrunt sex præcipuæ. I. Est summaria repetitio Evangelij de morte & resurrectione Christi. à v. 1. II. Deductio negantium resurrectionem mortuorum ad absurdum, ex resurrectione Christi. à v. 12. III. Expositio veræ sententiæ, quòd, quo autore & ordine futura resurrectio. à v. 20. IV. Ulterior resurrectionis probatio. à v. 29. cum admonitione. à v. 33. V. Objectionis de futuro corpore solutio solida. à v. 35. VI. Mysterium de processu resurrectionis, & immutatione viventium. à v. 51.*
 Cæterùm notum facio vobis, fratres, Evangelium, quod Evangelizavi vobis: quod & accepistis: in quo etiam statis.
 2. Per quod etiam salvamini, quo modo Evangelizaverim vobis, si retinetis; nisi frustra credidistis.
 3. Tradidi enim vobis in primis, quod etiam accepi, quòd CHRISTUS [a] mortuus sit pro peccatis nostris, juxta Scripturas.
@@ -496,7 +496,7 @@ sicut voluit: & unicuique seminum proprium corpus.
 58. Quare, fratres mei dilecti, firmi estote, immobiles, abundantes in opere Domini semper; scientes, quòd labor vester non sit inanis in Domino.
 
 ## CAP. XVI.
-{summary omitted}
+*Partes hujus Capitis sunt septem. I. Est de instituenda collectione pro pauperibus. à v. 1. II. De itinere Apostoli ad deportanda collecta. à v. 3. III. De Timotheo & Apollo. à v. 10. IV. Adhortatio ad constantiam. v. 13. 14. V. Commendatio Stephanae & domus ejus; Fortunati & Achaici. à v. 15. VI. Salutationes Apostoli & aliorum. à v. 19. VII. Conclusio Epistolae. à v. 22.*
 DE collectione verò in Sanctos sicut disposui in Ecclesiis Galatiae: ita etiam vos facite.
 2. Singulis primis Sabbatorum quilibet vestrûm apud seipsum ponat in thesaurum, quicquid commodum fuerit, ne quando venero, tunc collectiones fiant.
 3. Quando verò advenero, quos probaveritis per epistolas, eos mittam,

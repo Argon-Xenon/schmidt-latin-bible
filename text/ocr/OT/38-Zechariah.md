@@ -3,7 +3,7 @@
 <!-- p. (283.) | phys 1179 | good -->
 # SACHARIÆ.
 ## CAPUT I.
-{summary omitted}
+*Caput hoc Partes habet duas, juxta duplicem prophetiam. Quarum I. est Adhortatio Judæorum ad pœnitentiam. à v. 1. II. Visio & promissio de restitutione Hierosolymæ & urbium Judæ. à v. 7.*
 IN mense octavo, in anno secundo Darii; factum est verbum JEHOVÆ ad [a] Secharjam, filium Berechjæ, filii Iddo Prophetæ, dicendo;
 2. Indignatus est JEHOVAH Patribus vestris indignatione.
 3. Dic verò ad eos; Sic dixit JEHOVAH Zebaoth; Revertimini ad Me; dictum JEHOVÆ Zebaoth: tum revertar ad vos, dixit JEHOVAH Zebaoth.
@@ -25,7 +25,7 @@ misericordias; (unde) domus Mea ædificabitur in ea, dictum JEHOVÆ Zebaoth; & l
 17. Amplius clama, dicendo; sic dixit JEHOVAH Zebaoth; Adhuc diffundent se urbes meæ præ bono: pœnitebitque JEHOVAM adhuc Zijonis, & eliget adhuc Hierosolymam.
 
 ## CAP. II.
-{summary omitted}
+*Caput hoc continuat Visionem præc. Capitis. Partes verò hujus tres sunt. I. Est Visio quatuor Cornuum, cum expositione. à v. 1. II. Visio quatuor Fabrorum, etiam cum expositione. à v. 3. III. Visio Viri cum funiculo mensorio; & insignis promissio de Novo Testamento, inprimis, Conversione gentium. à v. 5.*
 Prætereà sustuli oculos meos, vidique; cùm, ecce, quatuor (essent) cornua.
 2. Dixi ergò ad Angelum loquentem in me; quid hæc? qui dixit ad me; Hæc (sunt) cornua, quæ disperserunt Jehudam, Jisraëlem, & Hierosolymam.
 3. Mox ostendit mihi JEHOVAH quatuor fabros.
@@ -46,7 +46,7 @@ Prætereà sustuli oculos meos, vidique; cùm, ecce, quatuor (essent) cornua.
 17. Sile (itaq;) omnis caro coram JEHOVAH: nam excitabitur ex habitaculo sanctitatis Suæ.
 
 ## CAP. III.
-{summary omitted}
+*Caput hoc visionem Sacerdotis Jehoschuæ continet. Partes habet tres. In I. est Jehoschua novis vestibus investitus à v. 1. In II. de officij administratione instructus. à v. 6. In III. in signum & typum servi DEI Zemach positus. à v. 8.*
 <!-- p. 285 | phys 1181 | good -->
 Posteà ostendit mihi Jehoschuam Sacerdotem magnum, stantem coram Angelo JEHOVÆ: Satan autem stans ad dextram ejus, ad adversandum illi.
 2. Sed dixit JEHOVAH ad Satanam; increpet te JEHOVAH, ô Satan: increpet, inquam, te, JEHOVAH, eligens Hierosolymam. Nonne hic (est) titio, ereptus ex igne?
@@ -60,7 +60,7 @@ Posteà ostendit mihi Jehoschuam Sacerdotem magnum, stantem coram Angelo JEHOVÆ
 10. In die illo, dictum JEHOVÆ Zebaoth; clamabitis vir ad socium suum; sub vitem, & sub ficum (sedebimus.)
 
 ## CAP. IV.
-{summary omitted}
+*Partes hujus Capitis tres sunt. Quarum I. est visio candelabri & duarum olearum. à v. 1. II. Expositio generalis de ædificatione templi per Serubbabelem sub providentia DEI mira à v. 4. III. Expositio specialis duarum olearum & duarum baccarum. à v. 11.*
 Posteà reversus est Angelus loquens in me, & excitavit me, sicut virum, qui excitatur à somno suo.
 2. Mox dixit ad me; quid tu (es) videns: cui dixi; vidi, &, ecce, candelabrum auri totum; & lecythus ejus super capite ejus; septemque lucernæ ejus super eo, (&) septena infundibula lucernis, quæ super capite ejus.
 3. Duæ autem oleæ juxta id, una à dextra lecythi, & una juxta sinistram ejus.
@@ -78,7 +78,7 @@ Posteà reversus est Angelus loquens in me, & excitavit me, sicut virum, qui exc
 14. Tum dixit; hi (sunt) duo filii oleæ, stantes juxta Dominum totius terræ.
 
 ## CAP. V.
-{summary omitted}
+*Caput hoc Partes habet duas, juxta duas Visiones. Quarum I. habet volumen volans. v. 1. 2. quod exponitur de maledictione. v. 3. 4. II. Est Ephah cum muliere & plumbo, à duabus mulieribus in terram Schinear ablata. à v. 5. quæ de impietate exponuntur. v. 8.*
 CÆterùm reversus sum, & sustuli oculos meos, vidique; cùm, ecce, volumen (erat) volans.
 2. Dixit ergò ad me; Quid tu (es) videns? Cui dixi; Ego (sum) videns volumen volans: longitudo ejus viginti ulnæ, latitudo autem ejus decem ulnæ.
 3. Tum dixit ad me; hæc (est) maledictio, exiens super facies totius terræ: nam omnis furans, hinc, sicut ipsa, innocens est; & omnis pejerans, hinc, sicut ipsa, innocens est.
@@ -92,7 +92,7 @@ CÆterùm reversus sum, & sustuli oculos meos, vidique; cùm, ecce, volumen (era
 11. Qui dixit ad me; ad ædificandum illi domum in terrâ Schinear: firmabitur enim, & relinquetur ibi super sede sua.
 
 ## CAP. VI.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet visionem quatuor curruum exeuntium inter duos montes: scil. ventorum cælorum: quorum qui in septentrionem, quiescere fecit Spiritum Jehovæ. à v. 1. II. Coronam Sacerdoti Jehoschuæ impositam in typum Zemachi seu Christi, à v. 9.*
 <!-- p. 287 | phys 1183 | good -->
 POst reversus sum, & sustuli oculos meos, vidique; cùm, ecce, quatuor currus exeuntes ab-inter duos montes; montes autem (erant) montes æris.
 2. In curru primo (erant) equi rufi; & in curru secundo equi nigri;
@@ -111,7 +111,7 @@ POst reversus sum, & sustuli oculos meos, vidique; cùm, ecce, quatuor currus ex
 15. Quin longinqui venient, & ædificabunt in templo JEHOVÆ: ut cognoscatis, quòd JEHOVAH Zebaoth miserit me ad vos: utique futurum (hoc) est, si audiendo audiveritis vocem JEHOVÆ DEI vestri.
 
 ## CAP. VII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est proposita Prophetæ de continuando Jejunio Quæstio. à v. 2. 3. Prophetæ ad hanc quæstionem Responsio. (1.) jejunia præterita redarguens. v. 1. 4. sqq. & v. 11. sqq. (2.) modum rectè jejunandi docens. v. 8. 9 10.*
 DEinde factum est in anno quarto Darii Regis: factum est verbum JEHOVÆ ad Secharjam, in quarto (die) mensis noni, (h.e.) in Kislev.
 2. Miserat autem (in) domum DEI Scharezer & Regem-Melech, & viri ejus, ad deprecandum facies JEHOVÆ;
 3. Dicendo ad Sacerdotes, qui domui JEHOVÆ Zebaoth (erant,) & ad Prophetas; dicendo (inquam;) Num flere debeo in mense quinto, separando me: quemadmodum feci his tot annis?
@@ -130,7 +130,7 @@ septuaginta annis; Num jejunando jejunastis Mihi, Mihi (inquam?)
 14. Disjeci autem eos quasi procella inter omnes gentes, quas non noverant: terra autem devastata est post eos, ut non (esset) transiens, nec revertens: posueruntque terram desiderii in vastitatem.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes hujus Capitis tres sunt. I. Habet promissionem de restitutione Hierosolyma, inprimis sub Novo Testamento. à v. 1. II. Confortationem ædificantium templum per promissionem istam ulterius expositam. à v. 9. III. Compensationem jejuniorum per bona Messiæ promissa tempora. à v. 18.*
 Perrexit verò verbum JEHOVÆ Zebaoth, dicendo;
 2. Sic dixit JEHOVAH Zebaoth; [a] zelavi pro Zijone zelo magno, & excandescentia magna zelavi pro ea.
 3. Sic dixit JEHOVAH; Revertar ad Zijonem, & habitabo in medio Hierosolymæ: unde vocabitur Hierosolyma urbs veritatis; & mons JEHOVÆ Zebaoth, mons sanctitatis.
@@ -158,7 +158,7 @@ omnes homines, virum contra socium ipsius.
 23. (Imò) sic dixit JEHOVAH Zebaoth; in diebus illis (fiet,) ut apprehendant decem viri ex omnibus linguis gentium; apprehendant, inquam, alam viri Jehudæi, dicendo; ibimus vobiscum, quia audivimus, DEUM (esse) vobiscum.
 
 ## CAP. IX.
-{summary omitted}
+*Capitis hujus Partes tres sunt. I. Prophetia contra terram Chadrach, Damascum, Tyrum, Zidonem, Philisthæam, & de tandem earum ad Christum conversione. à v. 1. II. Excitatio Zijonis ad gaudium ob adventum & liberationem Regis Messiæ. à v. 9. III. Promissio prædicandi Evangelij, etiam inter gentes. à v. 13.*
 Prophetia. Verbum JEHOVÆ (est) in terra Chadrach: & Damascus (est) requies Ejus: Nam ad JEHOVAM (erit spectans) oculus hominis (omnis,) & omnium tribuum Jisraëlis.
 2. Etiamque in Chamath habebit suum terminum: [a] (in) Tyro & Zidone; nam sapiens (illa) erit valdè.
 3. Equidem Tyrus ædificavit sibi munimentum: & collegit argentum sicut pulverem, & aurum sicut cœnum platearum.
@@ -179,7 +179,7 @@ Prophetia. Verbum JEHOVÆ (est) in terra Chadrach: & Damascus (est) requies Ejus
 17. Quantum namque (erit) bonum ejus? & quanta pulchritudo ejus? (siquidem) frumentum juvenes, & mustum proferet virgines.
 
 ## CAP. X.
-{summary omitted}
+*Partes hujus Capitis tres sunt. I. Præmissio Jehovæ de visitatione gregis Sui & liberatione à malis pastoribus. à v. 1. II. Expositio bonorum ex visitatione Jehovæ, à v. 5. III. Prophetia de reductione populi Israël post angustiam ex Assyria, Ægypto & aliis populis sub Novo Testamento. à v. 10.*
 Petite à JEHOVAH pluviam in tempore serotinæ: (tum) JEHOVAH faciet nimbos; & pluviam imbris dabit illis, viro herbam in agro.
 2. Theraphim enim loquuntur iniquitatem, & divinatores vident mendacium, & (viri) somniorum vanitatem loquuntur, vanitate consolantur: proptereà [a] profecti sunt sicut grex; respondent, quòd non (sit) pastor.
 3. Adversùs (ergò) pastores exarsit ira Mea, & super hircos visitabo: visitabit enim JEHOVAH Zebaoth gregem Suum, domum Jehudæ, & ponet eos, sicut equum gloriæ Suæ in bello.
@@ -196,7 +196,7 @@ cum ipsis (erit;) pudefacient autem equitantes in equis.
 12. Potentes autem reddam eos in JEHOVAH, & in Nomine Ejus ambulabunt, dictum JEHOVÆ.
 
 ## CAP. XI.
-{summary omitted}
+*Partes hujus Capitis tres sunt. I. Est Prophetia de extremo Hierosolymæ excidio & devastatione Judææ. à v. 1. II. Expositio Causæ, quæ est erga conciones Pastoris Messiæ inobedientia, & turpis Messiæ ad cædem emtio. à v. 4. III. Pastoris stulti prædictio. à v. 15.*
 Aperi, Libane, januas tuas, ut comedat ignis cedros tuos.
 2. Ejula, abies, quia cecidit cedrus; quia magnifici vastati sunt: ejulate quercus Baschanis, quia descendit sylva Baziris.
 3. Vox (est) ejulatus pastorum, quòd devastata sit magnificentia eorum; vox rugitus leonum juvenum, quòd vastata sit elatio Jordanis.
@@ -217,7 +217,7 @@ Aperi, Libane, januas tuas, ut comedat ignis cedros tuos.
 17. Væ pastori nihili, deserenti gregem! gladius super brachio ejus, & super oculo dextræ ejus: (unde) brachium ejus arescendo arefiet, & oculus dextræ ejus caligando caligabit.
 
 ## CAP. XII.
-{summary omitted}
+*Habet hoc Caput prophetiam de Jisraële. Cujus partes tres sunt. I. De misero Jisraëlis statu, & ex eo liberatione tempore Messiæ. à v. 1. II. Prædicatio Evangelij per duces Jehudæ, Apostolos in omnibus populis. à v. 6. Effusio Sp. S. ad planctum pœnitentiæ eorum, qui Christum transfoderant. à v. 10.*
 Prophetia, Verbum JEHOVÆ de Jisraële; dictum JEHOVÆ, extendentis cœlos, & fundantis terram, & formantis spiritum hominis in medio ejus.
 2. Ecce, Ego (sum) ponens Hierosolymam (in) scyphum trepidationis omnibus populis circumcirca: etiamque contra Jehudam, (quisquis) erit in obsidione contra Hierosolymam.
 3. Sed fiet in die illo: ponam Hierosolymam lapidem oneris omnibus populis; omnes portantes illum, incidendo incidentur; colligentur autem ad illam (tandem) omnes gentes terræ.
@@ -236,7 +236,7 @@ familiæ seorsim : (scil.) familia domus Davidis seorsim, & mulieres eorum seors
 14. Omnes familiæ reliquæ, singulæ familiæ seorsim, & mulieres eorum seorsim.
 
 ## CAP. XIII.
-{summary omitted}
+*Partes hujus Capitis tres sunt. I. Est prophetia de fonte baptismi aperto pro plangentibus pœnitentibus. v. 1. II. De excisione idolorum & falsorum Prophetarum sub Novo Testamento. à v. 2. III. De Christi captivatione, passione, dispersione discipulorum, & tandem Ecclesiæ collectione & statu. à v. 7.*
 IN die illo erit fons apertus domui Davidis, & habitatoribus Hierosolymæ, pro peccato & pro immunditie. -
 2. Fietque in die illo, dictum JEHOVÆ Zebaoth; excindam nomina idolorum è terra, ut non memorentur amplius: etiamque Prophetas, & Spiritum immunditiæ transire faciam è terra.
 3. Fietque, quum prophetaverit vir amplius, dicent ad eum pater ejus, & mater ejus, qui generarunt eum; non vives: quia mendacium locutus es in Nomine JEHOVÆ: quare confodient eum pater ejus & mater ejus, qui generarunt eum, proptereà quòd prophetavit.
@@ -248,7 +248,7 @@ IN die illo erit fons apertus domui Davidis, & habitatoribus Hierosolymæ, pro p
 9. Ducam tamen tertiam per ignem, & conflabo eos juxta conflare argentum; & probabo eos, juxta probare aurum: (Tum) ille invocabit Nomen Meum; Ego verò respondebo illi, (&) dicam; populus Meus hic; ille autem dicet; JEHOVAH (est) DEUS meus.
 
 ## CAP. XIV.
-{summary omitted}
+*Habet hoc Caput insignem rerum sub Novo Testamento mutationem. Partes ejus sunt quatuor. I. Est Hierosolymæ per gentes devastatio. à v. 1. II. Evangelij post ascensionem Christi in Judæâ prædicatio. à v. 4. etiam Gentilium per prædicationem conversio. à v. 9. III. Pœna hostium Hierosolymæ seu Ecclesiæ. à v. 12. IV. Hierosolymæ & Ecclesiæ gentium status. à v. 16.*
 ECce, dies veniens JEHOVÆ; quum dividetur præda tua in medio tui.
 2. Congregabo enim omnes gentes ad Hierosolymam in bellum: & capietur urbs, diripienturque domus, ac mulieres vim patientur; exibitque dimidium urbis in captivitatem; reliquus tamen populus non excindetur ex urbe.
 3. (Tum) enim JEHOVAH exibit, & pugnabit contra gentes istas, juxta diem pugnare Eum in die prælii.

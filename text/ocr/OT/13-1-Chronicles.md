@@ -3,7 +3,7 @@
 <!-- p. 548 | phys 572 | good -->
 # I. CHRONICORUM.
 ## CAPUT I.
-{summary omitted}
+*Incipit Liber hic prior Chronicorum à variis Genealogiis, inde ab initio mundi : donec venitur ad historiam Regum populi Israëlitici. Et hoc quidem Cap. I. habet Genealogiam I. Patriarchalem usq; ad Noachum & filios, à v. 1. II. Jephethi & filiorum à v 5. III. Filiorum Schemi. à v. 17. IV. Abrahami. à v. 24. V. Filiorum Abrahami. (1) Ischmaëlis. à v. 29. (2) Keturæ pellicis ejus. v 32. seq. (3) Jizchaki & filii Esavi. à v. 34. Ubi VI. subjungitur recensitio Regum & Ducum Edomi. à v. 43.*
 ADam, [a] Scheth, Enosch :
 2. Kenan, Mahalaleel, Jered :
 3. Chanoch, Methuschelach, Lamech :
@@ -65,7 +65,7 @@ dad, & Scheleph, & Chazarmaveth, & Jerach;
 54. Dux Magdiel, dux Iram. Hi (sunt) duces Edomi.
 
 ## CAP. II.
-{summary omitted}
+*Sequitur Genealogia Jisraëlis seu Jacobi, filii Abrahami. Et quidem filiorum Jehuda. I. in communi, Serachi & Chezronis. à v. 1. II. In particulari, (1) Filiorum Rami. à v. 10. (2) Kalebi. à v. 18. (3) Jerachmeelis. à v. 25. inprimis Scheschanis ex filia. à v. 34. (4) Aliorum Kalebi, tum fratris Jerachmeelis. à v. 42. tum filii Churis: à v. 50.*
 HI (sunt) filii [a] Jisraëlis: Rëuben, Schimeon, Levi, & Jehudah; Jissachar, & Sebulun;
 2. Dan, Joseph, & Binjamin; Naphthali, Gad, & Ascher.
 3. Filii [b] Jehudaæ; Er, & Onan, & Schelah; (hi) tres nati sunt illi ex Bath-Schuâ, Canaanitide: fuit autem [c] Er, primogenitus Jehudæ, malus in oculis JEHOVÆ; ideò occidit eum.
@@ -125,7 +125,7 @@ primogeniti Chezronis; primogenitus Ram, deinde Bunah, & Oren, & Ozem, Achijah.
 55. Familiæ verò Scribarum, habitantium in Jaabez; Thirathæi, Schimeathæi, Suchathæi. Hi (sunt) Kenitæ, venientes ex Chamath, patre Beth-Rechab.
 <!-- p. 552 | phys 576 | good -->
 ## CAP. III.
-{summary omitted}
+*Genealogia Filiorum Davidis ex tribu Jehuda. I. usque ad Schelamonem. à v. 1. II. A Schelomone usq; ad Jechoniam, & captivitatem Babylonicam. à v. 10. A Jechonia post captivitatem eandem. à v. 17.*
 CAeterùm hi fuerunt filii [a] Davidis, qui nati sunt illi in Chebrone: Primogenitus Amnon, ex Achinoam Jisreelitide; secundus Danijel, ex Abigajile Karmelitide;
 2. Tertius Abschalomus, filius Maachæ, filiæ Thalmaji, Regis Geschuris; quartus, Adonijah, filius Chaggith;
 3. Quintus, Schephatjah, ex Abitale; sextus, Jithream, ex Eglah, uxore ipsius.
@@ -135,7 +135,7 @@ CAeterùm hi fuerunt filii [a] Davidis, qui nati sunt illi in Chebrone: Primogen
 7. Et Nogah, & Nepheg, & Japhia;
 8. Et Elischama, & Eljada, & Eliphelet, novem.
 9. Omnes filii Davidis (hi fuerunt;) præter filios pellicum. [c] Thamar verò (erat) soror eorum.
-10. Porrò filius [d] Schelomonis (fuit) Rechabeam; cujus filius, Abija; cujus filius, Asa; cujus filius, Jehoshaphat:
+10. Porrò filius [d] Schelomonis (fuit) Rechabeam; cujus filius, Abija; cujus filius, Asa; cujus filius, Jehoschaphat:
 11. Cujus filius, Joramus; cujus filius, Achasjah; cujus filius, Joaschus;
 12. Cujus filius, Amazjah; cujus filius, Asarjah; cujus filius, Jothamus;
 13. Cujus filius, Achasus; cujus filius, Chiskijah; cujus filius, Menascheh;
@@ -153,6 +153,7 @@ CAeterùm hi fuerunt filii [a] Davidis, qui nati sunt illi in Chebrone: Primogen
 
 <!-- p. 553 | phys 577 | good -->
 ## CAP. IV.
+*Recensentur I. in universum familiæ filiorum Jehuda, & habitationes eorundem. à v. 1. usque ad v 24. Subjungitur II. Genealogia filiorum Schimeonis, eorumque in terram Gedor, & Amalekitarum in monte Seir, effusio, ibidemque sedes & habitatio. à v. 24. usque ad finem.*
 Filii [a] Jehudæ; Perez, Chezron, & Karmi, & Chur, & Schobal:
 2. Reajah autem filius Schobalis genuit Jachathum; & Jachathus genuit Achumajum, & Lahadum. Hæ (sunt) familiæ Zoreathæi.
 3. Hæ verò (familiæ) patris Etami; Jisreel, & Jischma, & Jidbasch: nomen autem sororis eorum Hazelelponi.
@@ -202,7 +203,7 @@ sedecim, & filiæ sex; at fratribus ejus non (erant) filii multi: unde omnes fam
 43. Percusseruntque reliquias evasionis, (quæ) Amaleko; habitaveruntque ibi usque ad diem hunc.
 
 ## CAP. V.
-{summary omitted}
+*Genealogia I. tribus Rubenis, secundùm præcipua capita, familias & habitationes: & quomodo Hagritas expulerit. à v. 1. II. Genealogia Gadis secundùm præcipua capita, familias & habitationes, usq; ad captivitatem Assyriacam: & quomodo Reübenem contra Hagritas adjuverit. à v. 11. III. Genealogia itidem dimidiæ tribus Menascheh trans Jordanem juxta capita & habitationes, & abductionem in Assyriam. à v. 23. IV. Genealogia filiorum Levi, inprimis Sacerdotum magnorum Aharonicorum, usque ad captivitatem Babylonicam. à v. 27.*
 Filii porrò Reübenis, primogeniti JIsraëlis: hic enim primogenitus; sed [a] quia polluit strata Patris sui, data est primogenitura ejus filiis Josephi, filii JIsraëlis; undè non ducenda (illi est) genealogia juxta primogenituram.
 2. Nam Jehudah potens factus est inter fratres suos, & in Principem præ illo; primogenitura autem Josepho (data est.)
 3. Filii (inquam) [b] Reübenis, primogeniti JIsraëlis, (fuerunt;) Chanoch, & Pallu, Chezron, & Karmi.
@@ -249,7 +250,7 @@ Aschuris, qui in captivitatem abduxit eos; Reübenitam, & Gaditam, & dimidium tr
 41. Jehozadak denique abivit, cum in captivitatem ejiceret JEHOVAH Jehudam & Hierosolymam per manum Nebucadnezaris.
 
 ## CAP. VI.
-{summary omitted}
+*Continuatur Genealogia filiorum Levitæ, ut I. recenseantur familiæ Levitarum, ex Merari, Gerschomo, Kehatho. à v. 1. II. Officia (1) Cantorum in tabernaculo & in templo Schelomonis: inprimis Hemanu, Asaphi & Ethanis. à v. 16. (2) omnis ministerij in habitaculo domus DEI. v. 33. (3) omnis ministerij in habitaculo domus DEI. v. 33. (3) Sacerdotum Aharonicorum. à v. 34. III. Habitationes eorum. (1) filiorum Aharonis, & reliquorum Kehathitarum. à v. 39. & à v. 51. (2) Gerschomitarum v. 47. & à v. 56. (3) Meraritarum. v. 48. & à v. 62.*
 Filii [a] Levi (fuerunt) Gerschom, Kehath, & Merari.
 2. Hæc porrò (sunt) nomina filiorum Gerschom; Libni, & Schimei.
 3. Filii autem Kehathi; Amram, & Jizhar, & Chebron, & Ussiel.
@@ -322,7 +323,7 @@ filius hujus; Asajah, filius hujus.
 66. Et Cheschbonem ac suburbia ejus; & Jaafer, ac suburbia ejus.
 
 ## CAP. VII.
-{summary omitted}
+*Genealogia tribuum, secundum Capita, familias, habitationes, numerum & alia. I. Jissacharis. à v. 1. II. Binjaminis. à v. 6. III. Naphthali. v. 13. IV. Menascheh. à v. 14. V. Ephrajimi. à v. 20. VI. Ascheris. à v. 30.*
 Quod porrò ad filios [a] Jissacharis; (hi sunt) Thola, & Puah, Jaschub, & Schimron, quatuor.
 2. Filii verò Tholæ; Ussi, & Rephajah, & Jeriel, & Jachmaj, & Jibsam, & Schemuel, capita domui Patrum eorum, ex Thola; potentes robore, juxta generationes suas; quorum numerus in diebus Davidis (fuit) viginti & duo millia, & sexcenti.
 3. Filii autem Ussii; Jisrachjah; filii autem Jisrachjæ; Michaël, & Obadjah, & Joël, Jischschijah; quinq; capita omnes.
@@ -368,7 +369,7 @@ eorum, turmæ exercitus belli, triginta & sex millia; multiplicarunt enim mulier
 40. Omnes hi (fuerunt) filii Ascheris, capita domus Patrum, electi, potentes roboribus, capita Principum; & descriptio eorum genealogica (erat) in exercitum in bello: numerus (verò) eorum, virorum, viginti & sex millia.
 
 ## CAP. IIX.
-{summary omitted}
+*Hoc Capite instituitur prolixior & exactior Genealogia filiorum Binjaminis; in honorem Schaulis, primi Regis totius populi Jisraëlitici, & familiæ ejus, quemadmodùm haud obscurum est ex v. 33. sqq. ut adeò non sit ejusdem tribus superflua repetitio.*
 CÆterùm [a] Binjamin genuit Belam primogenitum suum; Aschbel, secundum; & Achrachum, tertium:
 2. Et Nochahum, quartum; & Rapham, quintum.
 3. Porrò fuerunt filii Belæ; (scil.) Addar, & Gera, & Abihud:
@@ -413,7 +414,7 @@ CÆterùm [a] Binjamin genuit Belam primogenitum suum; Aschbel, secundum; & Achr
 40. Fuerunt autem filii Ulam, viri potentes robore, tendentes arcum, & multiplicantes filios, & nepotes, centum & quinquaginta. Omnes hi (erant) de filiis Binjaminis.
 
 ## CAP. IX.
-{summary omitted}
+*Recensentur quædam regni Jehuda & populi ejus ante captivitatem Babylonicam possessiones & habitationes in genere. v. 1. 2. In specie I. in Hierosolyma habitarunt (1) de tribu Jehudah. à v. 4. (2) de tribu Binjaminis. à v. 7. (3) de filiis Ephrajim & Menascheh. v. 3. (4) de Sacerdotibus. à v. 10. (5) de Levitis: Cantores, Janitores, vasorum custodes &c. à v. 14. II. In Gibeone, inprimis familia Schaulis, primi Regis. à v. 35.*
 Cæterùm omnis Jisraël genealogizati: &, ecce, illi scripti (sunt) super libro Regum Jisraëlis: sed Jehudah captivi abducti sunt in Babel, propter prævaricationem eorum.
 2. Habitatores autem priores, qui (fuerunt) in possessione sua, (&) in urbibus suis; (erant) Jisraëlitæ, Sacerdotes, Levitæ, & Nethinim.
 <!-- p. 562 | phys 586 | good -->
@@ -464,7 +465,7 @@ introducebant illa, & juxta numerum educebant ea.
 44. Azeli tandem (erant) sex filii, quorum hæc (sunt) nomina; Asrikam, Bocheru, & Jischmaël, & Schearjah, & Obadjah, & Chanan: hi filii Azelis.
 
 ## CAP. X.
-{summary omitted}
+*Post præmissas Genealogias incipit historia Regum JIsraëliticorum; inprimis domus Davidicæ usque captivitatem Babylonicam. Cùmque Genealogiæ in Schaule finiverint: historia à fine Schaulis orditur. Cujus hîc I. est ultimum cum Philisthæis infelix bellum. v. 1. II. Ejus à Philisthæis persecutio. v. 2. 3. III. Ejus & armigeri αὐτοχειρία. à v. 4. IV. Mortui dispoliatio, triumphatio, & capitis amputati in domo Dagonis suffixio. à v. 8. Corporis ejus V. & filiorum à Jabeschitis vindicatio & sepultura. v. 12. VI. Interitus causa. v. 13. 14.*
 Cæterùm [a] Philisthæi bellum gerebant contra JIsraëlem; fugit verò vir JIsraëlis coràm Philisthæis, cecideruntque confossi in monte Gilboa.
 2. Persecuti verò sunt Philisthæi Schaulem, & filios ejus; percusseruntque Philisthæi Jonathanem, & Abinadabum, & Malkischuam, filios Schaulis:
 3. Unde invaluit pugna contra Schaulem: cùmque invenissent eum sagittarii, vulneratus est à sagittariis.
@@ -482,7 +483,7 @@ Cæterùm [a] Philisthæi bellum gerebant contra JIsraëlem; fugit verò vir JIs
 14. Non autem consuluit JEHOVAM; ideò occidit eum, & convertit regnum ad Davidem, filium Jischaji.
 
 ## CAP. XI.
-{summary omitted}
+*Filij JIsraëlis I. post Schaulis & Ischboschethi mortem Davidem in Chebrone Regem super se faciunt. à v. 1. David II. abit Hierosolymam, & expugnat munimentum Zijonis, habitatq; ibi: quod ideò vocatum est Urbs Davidis. à v. 4. Ejus III. recensentur Heroës, cum insignibus primariorum operibus. à v. 10. Inter quos IV. Joabus factus est princeps exercitus. v. 6. 8.*
 Congregati [a] enim sunt universus JIsraël ad Davidem in Chebronem, dicendo; Ecce, os tuum, & caro tua, nos:
 2. Etiam heri, etiam nudius tertius, etiam cum (adhuc) esset Schaul Rex, tu (fuisti) educens & introducens JIsraëlem; inprimis dixit JEHOVAH DEUS tuus tibi; Tu pasces populum Meum JIsraëlem; tuque eris dux super populo Meo, JIsraële.
 3. Venerunt ergò omnes Seniores JIsraëlis ad Regem in Chebronem; excîditque cum illis David fœdus in Chebrone coràm JEHOVAH; ac [b] unxerunt Davidem in Regem super JIsraëlem, juxta verbum JEHOVÆ per manum Schemuelis.
@@ -535,7 +536,7 @@ filiorum Binjaminis; Benajah Pireathonita ;
 47. Eliel, & Obed, & Jaasiel, Mezobajah.
 
 ## CAP. XII.
-{summary omitted}
+*Referuntur Heroës & bellatores, viri exercitus; qui ante & post mortem Schaulis ad Davidem venerunt, eumque adjuverunt, jam tamen à Schemuele unctum Regem. I. in Ziklag. à v. 1. II. in munimentum versùs desertum Gaditæ. à v. 8. Et de filiis Binjaminis & Jehuda. à v. 16. III. Sub reditum Davidis è castris Philisthæorum, Menaschitæ à v. 19. IV. Diversis temporibus. v. 22. V. In Chebronem, ad convertendum ad Davidem regnum Schaulis, de omnibus & singulis tribubus. à v. 23. Ita tandem VI. totus JIsraël Davidem constituit Regem, fueruntq; tres dies cum eo comedentes & bibentes. à v. 38.*
 CÆterùm hi (sunt,) qui venerunt ad Davidem in Ziklag, cùm adhuc conclusisset se coràm Schaule, filio Kisch: qui quidem inter Heroës, adjuvantes bellum:
 2. Armati arcu, dextra & sinistra jaculantes lapides; & per tela arcu; de fratribus Schaulis ex Binjamine.
 3. Caput, Achieser ; & Joasch, filii Schemaa Gibeathitæ; & Jesiel & Pelet, filii Asmaveth; & Berachah, & Jehu Anathothita ;
@@ -583,7 +584,7 @@ unus super centum, (sit) minimus; magnus verò super mille.
 40. Etiamque vicini illis usque ad Jissacharem & Sebulunem, & Naphthali adduxerunt panem in asinis, & in camelis, & in mulis, & per boves; cibum farinæ, palathas, & uvas passas, & vinum, & oleum, & boves, & pecudes, juxta multitudinem: quia gaudium (magnum erat) in Jisraële.
 
 ## CAP. XIII.
-{summary omitted}
+*David I. consilium iniit cum Principibus suis de adducenda Hierosolymam Arca Jehova: quod toti Jisraëli placuit. v. 1. Ideò II. cum toto Jisraële itur in Kirjath-Jearim & Baalam. v. 5. 6. Vexeruntq; III. inde è domo Abinadabi Arcam Jehova super curru novo, ducentibus currum & boves Ussa & Achjone cum canticis & lætitia. v. 7. 8. Sed IV. Ussa arcam temerè tangente, ideòq; à Jehovah occiso, doluit & timuit David; adeò ut Arcam declinaret in domum Obed-Edomi: ubi cum benedictione mansit tres menses. à v. 9.*
 Osteà consilium iniit [a] David cum Principibus Chiliadum, & centuriarum, quoad quosque duces:
 2. Dixitque David toti congregationi Jisraëlis; si super vobis bonum, & à JEHOVAH DEO nostro, festinemus, mittamus ad fratres nostros reliquos in omnibus terris Jisraëlis, & cum illis (ad) Sacerdotes & Levitas in urbibus suburbiorum eorum, ut congregentur ad nos.
 3. Tùm circumducemus Arcam DEI nostri ad nos: non enim quæsivimus eam in diebus Schaulis.
@@ -602,7 +603,7 @@ Ussa (h. e. ruptura Ussæ,) usque ad diem hunc.
 14. Sic mansit Arca DEI cum domo Obed-Edomi, (& quidem) intra domum ejus, tribus mensibus; benedixit autem JEHOVAH domui Obed-Edomi, & omnibus; quæ illi (erant.)
 
 ## CAP. XIV.
-{summary omitted}
+*Churamus Tyrius I. Legatos ad Davidem mittit, ligna & fabros. v. 1. David II. confirmatus Hierosolymis ex pluribus uxoribus liberos gignit. à v. 2. Sed III. Philisthæi contra eum ascendentes, in valle Rephaim à Davide, Jehovam interrogante, cæduntur. à v. 9. Qui iidem IV. reversi, à Jehovah territi, denuò cæduntur. à v. 13.*
 CÆterùm misit [a] Churamus, Rex Tyri, legatos ad Davidem, & ligna cedrorum, & fabros parietis, & fabros lignorum, ad ædificandum illi domum.
 2. Cognovit enim David, quòd stabilisset ipsum JEHOVAH in Regem super JIsraëlem: quia exaltatum est altè regnum ejus propter populum ipsius JIsraëlem.
 3. Accepit etiam David adhuc uxores in Hierosolyma; genuitq; David adhuc filios & filias.
@@ -624,7 +625,7 @@ CÆterùm misit [a] Churamus, Rex Tyri, legatos ad Davidem, & ligna cedrorum, & 
 
 <!-- p. 570 | phys 594 | good -->
 ## CAP. XV.
-{summary omitted}
+*David I. præparato Arcæ DEI in urbe Davidis loco, eò eam deducere instituit. v. 1. 2. Quem in finem II. Hierosolymam congregat totum Jisraëlem. v. 3. Inprimis III. Sacerdotes & Levitas. à v. 4. Ita IV. sanctificatis istis, portarunt Levitæ arcam, Cantores cum instrumentis suis ante eam præcesserunt, sacrificaruntq;. à v. 14. David V. cum universo Jisraële Arcam comitans, Ephodo indutus, saltans & ludens, à Michale contemnitur. à v. 27.*
 CEterùm fecit sibi (David) domos in urbe Davidis; & præparavit locum Arcæ DEI, dum tetendit illi Tentorium.
 2. Tunc dixit David; Non portanda est Arca DEI, nisi Levitis: hos enim elegit JEHOVAH ad portandum Arcam DEI, & ad ministrandum illi usque in perpetuum.
 3. Congregavit ergò David universum Jisraëlem in Hierosolymam, ad faciendum ascendere Arcam JEHOVÆ ad locum suum, quem præparaverat illi.
@@ -657,7 +658,7 @@ CEterùm fecit sibi (David) domos in urbe Davidis; & præparavit locum Arcæ DEI
 29. Factum est; ubi Arca fœderis JEHOVÆ venit usque ad urbem Davidis, [d] Michal, filia Schaulis prospexit per fenestram, viditque Regem Davidem saltantem, & ludentem: contemsitque eum in corde suo.
 
 ## CAP. XVI.
-{summary omitted}
+*David I. inducta in tentorium & collocata Arca, offert holocausta & pacifica, populo benedicit, & hospitaliter habitum dimittit. à v. 1. Constituit II. ante Arcam de Levitis ministros, ad laudandum Jehovam cum Capitibus. à v. 4. Quibus etiam III. ad confitendum Jehova dedit Psalmos suos ab initio canendos. à v. 7. Relinquit IV. Hierosolymis coràm Arca Asaphum cum fratribus: Zadokum autem & fratres in excelso Gibeonis coràm habitaculo Jehova ministrare facit. à v. 37.*
 ITA introduxerunt [a] Arcam DEI, collocaruntq; eam in medio Tentorii, quod expandit illi David; ac obtulerunt holocausta, & pacifica coràm DEO.
 2. Cumque absolvisset David offerre holocaustum, & pacifica; [b] benedixit populo per nomen JEHOVÆ:
 3. Distribuitque omni viro JIsraëlis, à viro usq; ad fœminam; unicuique (inquam) tractam panis, & frustum (carnis,) & lagenam (vini.)
@@ -706,7 +707,7 @@ expressi fuerunt nominibus; ad confitendum, JEHOVÆ, quòd in æternum misericor
 43. Denique cum abirent omnis populus, vir ad domum suam, reversus quoque est David ad benedicendum domui suæ.
 
 ## CAP. XVII.
-{summary omitted}
+*David I. cum Propheta Nathane de domo Jehova ædificanda deliberat, piè quidem. v. 1. 2. Sed II. à Jehovah per Prophetam Nathanem prohibetur: cum promissione tamen insigni de filio post ipsum eam ædificaturo. à v. 3. Pro qua III. David coram Jehovah sedens prolixas Illi gratias agit, & impletionem promissionis humiliter petit. à v. 16.*
 Factum [a] verò est: quum habitavit David in domo sua: dixit David ad Nathanem Prophetam; Ecce, ego habitans (sum) in domo cedrorum; sed Arca fœderis JEHOVÆ (est) sub cortinis.
 2. Dixit verò Nathan ad Davidem, omne, quod in corde tuo (est,) fac; quia DEUS tecum (est.)
 3. Sed factum est in nocte ista: factum est verbum DEI ad Nathanem, dicendo;
@@ -738,7 +739,7 @@ Quis ego, ô JEHOVAH DEUS? & quæ domus mea; quòd adduxisti me huc usque?
 27. Quare placeat Tibi benedicere domui servi Tui, ut sit in æternum coràm Te: quia Tu, ô JEHOVAH, benedixisti (illi;) ideò (erit) benedicta in æternum.
 
 ## CAP. XIIX.
-{summary omitted}
+*Narrantur hoc Capite I. Davidis bella (1) contra Philisthæos. v. 1. (2) contra Moabum. v. 2. (3) contra Hadar-Eserem. v. 3. 4. (4) Syros Damasci. v. 5. 6. (5) contra Edomum. v. 12. 13. II. Regis Thöu gratulatio & munera. v. 9. 10. III. Sanctificata Jehovæ & ad structuram futuram templi. v. 7. 8. 11. IV. Administratio regni, & Ministri Davidis præcipui, in politia & Ecclesia. à v. 14.*
 Factum verò posteà est: [a] percussit David Philisthæos, & humiliavit eos; cepitque Gath, & filias ejus è manu Philisthæorum.
 2. Percussit etiam Moabum; ut fierent Moab servi Davidi, adferentes munus.
 3. Percussit insuper David Hadar-Eserem, Regem Zobæ, Chamatham usque: quum hic ivisset, ad constituendum manum suam in fluvio Phrath.
@@ -760,7 +761,7 @@ Factum verò posteà est: [a] percussit David Philisthæos, & humiliavit eos; ce
 17. Benajahu verò, filius Jehojadæ, super Kerethæis, & Pelethæis:-denique filii Davidis priores ad manum Regis.
 
 ## CAP. XIX.
-{summary omitted}
+*David I. Chanuni Ammonitæ ob Patris Nachaschi mortem condolet per Legatos v. 1, 2. Cujus Legati II. à Chanune pessimè excipiuntur, & remittuntur. à v. 3. Unde III. bellum; ad quod Chanun auxilia Syrorum emit, à v. 6. Cum quibus tamen IV. à Joabo & Abischajo, Davidis Ducibus, graviter cæduntur. à v. 9. Syri verò V. redintegrato bello, denuò cæsi, pacem cum Davide faciunt, & Ammonitas deserunt. à v. 16.*
 Factum est posteà, ut moreretur [a] Nachaschus, Rex filiorum Ammonis, regnaretque filius ejus, loco ejus.
 2. Dixit itaque David; Faciam misericordiam cum Chanune, filio Nachaschi; quia fecit Pater ejus mecum misericordiam. Quare misit David legatos, ad consolandum illum, super Patre illius: sic venerunt servi Davidis in terram filiorum Ammonis, ad Chanunem, ad consolandum eum.
 3. Verùm dixerunt Principes filiorum Ammonis Chanuni; num honorans (est) David Patrem tuum in oculis tuis, quòd misit tibi consolatores? nonne proptereà, ut perscrutetur, & ut exploret, & ut evertat terram, venerunt servi ejus ad te?
@@ -783,7 +784,7 @@ Factum est posteà, ut moreretur [a] Nachaschus, Rex filiorum Ammonis, regnaretq
 19. Cùm ergò viderent servi Hadar-Eseris, quòd percussi essent coràm JIsraële, pacem fecerunt cum Davide, servieruntque ei: non enim voluit Syrus servare filios Ammonis amplius.
 
 ## CAP. XX.
-{summary omitted}
+*David I. bellum Ammoniticum debellat, eversâ Rabba, imposita sibi regni coronâ, populo graviter punito. à v. 1. II. Cum Philisthæis quatuor etiam gerit bella: in quibus quatuor filij Rapha ab Heroibus Davidis occiduntur. à v. 4.*
 VErùm factum est [a] sub tempus revolutionis anni, sub tempus, quo exire solent Reges: duxit Joabus robur exercitus, & perdidit terram filiorum Ammonis; venitque, ac obsedit Rabbam; David tamen mansit in Hierosolyma. Percussit itaque Joabus Rabbam, & evertit eam.
 2. David autem sumsit [b] coronam Regis eorum desuper capite ejus; deprehenditque eam pondere talenti auri, inque eâ lapidem pretiosum: fuitque (posita) super caput Davidis;
 <!-- p. 577 | phys 601 | good -->
@@ -796,7 +797,7 @@ sed prædam urbis eduxit numerosam valdè.
 8. Hi nati fuerunt Raphæ in Gath: sed ceciderunt per manum Davidis, & per manum servorum ejus.
 
 ## CAP. XXI.
-{summary omitted}
+*David I. populum JIsraëliticum facit numerari ex superbia contra dehortationem Joabi. à v. 1. Unde II. Joabus invitus numerat, sed non totum tamen. à v. 4. DEO verò III. res planè displicet: adeóq; per Prophetam Gad triplex castigationis genus ad eligendum unum Davidi proponit. à v. 7. Electa IV. pestis à DEO per Angelum immittitur. à v. 14. Quæ tamen V. per preces & sacrificium Davidis in area Arnanis oblatum, intra diem unum sistitur. à v. 16.*
 CEterùm stetit [a] Satan contra JIsraëlem: ideoque incitavit Davidem, ut numeraret JIsraëlem.
 2. Dixit ergò David ad Joabum, & ad Principes populi; ite, numerate JIsraëlem, à Beer-Scheba usque ad Danem, & adferte ad me; ut sciam numerum eorum.
 3. Dixit quidem Joabus; Addat JEHOVAH super populum Suum, sicut hos, centenis vicibus: nonne, Domine mi Rex, omnes illi (erunt) Domino meo in servos? quare (ergò) quæret hoc Dominus meus? quare erit in reatum JIsraëli?
@@ -833,7 +834,7 @@ persequentem; an verò tribus diebus gladius JEHOVÆ, & pestis in terra, ut Ange
 quia consternatus erat propter gladium Angeli JEHOVÆ.
 
 ## CAP. XXII.
-{summary omitted}
+*David I. locum Templo ædificando eligit. v. 1. Ad quod II. ædificandum, ligna & alia præparat à v. 2. III. Schelomoni ipsam ædificationem templi mandat, eumq; instruit. à v. 6. IV. Principibus, ut Schelemonem adjuvent in tanto opere, præcipit. à v. 17.*
 TUnc dixit David; Hæc ipsa (esto) domus JEHOVÆ DEI, & hoc (esto) altare pro holocausto Jisraëli.
 2. Posteà dixit David, ut congregarent peregrinos, qui in terra Jisraëlis: constituitque excisores, ad excidendum lapides cæsuræ, ad ædificandum domum DEI:
 3. Item ferrum juxta multitudinem in clavos pro januis portarum, & pro juncturis comparavit David; item æs juxta multitudinem; (ut) non (esset) pondus:
@@ -858,7 +859,7 @@ Schelomonem, filium suum, (inquiens;)
 19. Quare date cor vestrum, & animam vestram, ad quærendum JEHOVAM, Deum vestrum; ac surgite, & ædificate Sanctuarium JEHOVÆ DEI, ad introducendum Arcam fœderis JEHOVÆ, & vasa Sanctitatis DEI in domum ædificatam Nomini JEHOVÆ.
 
 ## CAP. XXIII.
-{summary omitted}
+*David consenescens. I. facit regnare super Jisraëlem Schelomonem filium. v. 1. Congregatis II. Principibus Jisraëlis, Sacerdotibus & Levitis, numerat Levitas, iisq; officia in domo DEI ædificanda assignat. à v. 2. III. Eosdem in classes suas distribuit. v. 6. Tum Gereschunnitas. à v. 7. Tum Kehathitas. à v. 12. Tum Meraritas. à v. 21. Cujus IV. assignationis officiorum, & distributionis classium ratio exponitur. à v. 25.*
 CUm verò David consenuisset, & satur esset dierum: regnare fecit Schelomonem, filium suum, super Jisraëlem.
 2. Congregavit autem omnes Principes Jisraëlis, & Sacerdotes, & Levitas.
 3. Ubi numerati sunt Levitæ, à filio triginta annorum, ac supra; fuitq; numerus eorum, juxta capita eorum, juxta viros, triginta & octo millia.
@@ -894,7 +895,7 @@ CUm verò David consenuisset, & satur esset dierum: regnare fecit Schelomonem, f
 32. Deniq; custodire debebant custodiam Tentorii Conventus, & custodiam Sancti, & custodiam filiorum Aharonis, fratrum suorum, quoad ministerium domus JEHOVÆ.
 
 ## CAP. XXIV.
-{summary omitted}
+*Filii I. Aharonis, Sacerdotes, à Davide in suas etiam classes distribuuntur; & quidem per sortes, coram Rege, Principibus, Zadoko & Achimelecho Sacerdotibus. à v. 1. Quorum II. sortes & classes viginti quatuor recensentur. à v. 7. Singulis verò III. Classibus Sacerdotum singulæ etiam classes Levitarum per sortes ad ministrandum attribuuntur. à v. 20.*
 Quod verò ad filios Aharonis; eorum classes (hæ erant;) Filii Aharonis; Nadab & Abihu, Eleasar, & Ithamar.
 2. Sed mortuus est [a] Nadab, & Abihu ante Patrem suum; filiique non fuerunt illis: unde Sacerdotio functi sunt, Eleasar & Ithamar.
 3. Divisit autem eos David ita, ut (esset) Zadok de filiis Eleasaris; at Achimelech de filiis Ithamaris; juxta præfecturas suas in ministerio eorum.
@@ -931,10 +932,10 @@ ri, & singulæ deprehensæ Ithamari.
 31. Qui ipsi etiam jecerunt sortes erga fratres suos, filios Aharonis, coram Davide Rege, & Zadoko, & Achimelecho, & capitibus Patrum, pro Sacerdotibus & pro Levitis: Patres caput cum fratre suo minore.
 
 ## CAP. XXV.
-{summary omitted}
+*Cantoribus porrò etiam sua assignantur ministeria, numeranturq; filij tùm Asaphi, tùm Jeduthunis, tùm Hemanis. à v. 1. Qui II. omnes juxta viginti quatuor classes, ordine recensitas suo, distinctè subjiciuntur, ita ut singulæ classes duodenos haberent cantores. à v. 8.*
 Distribuit porrò David, & Principes exercitus ministerium filiis Asaphi, & Hemanis, & Jeduthunis, Prophetarum, in citharis, in nabliis, & in cymbalis: quorum fuit numerus, virorum operis in ministerium suum.
 2. Filiis Asaphi; Saccur, & Joseph, & Nethanjah, & Ascharelah, filii Asaphi, ad manum Asaphi, prophetantis ad manum Regis.
-3. Quod ad Jeduthunem; filii Jeduthunis, Gedaljahu, & Zeri, & Jeschajahu, Chaschabjahu, & Mattithjahu, sex; ad manus Patris sui, Jeduthunis, in cithara; qui prophetabat super confitendo & laudando JEHOVAM.
+3. Quod ad Jeduthunem; filii Jeduthunis, Gedaljahu, & Zeri, & Jeschajahu, Chaschabjahu, & Matthithjahu, sex; ad manus Patris sui, Jeduthunis, in cithara; qui prophetabat super confitendo & laudando JEHOVAM.
 <!-- p. 583 | phys 607 | good -->
 4. Quod ad Hemanem; filii Hemanis, Bukkijahu, Matthanjahu, Ussiel, Schebuel, & Jerimoth, Chananjah, Chanani, Eliathah, Giddalthi, & Romamthi-Eser, Joschbekaschah, Mallothi, Hothir, Machasioth:
 5. Omnes hi filii Hemanis videntis Regis, in verbis DEI, ad extollendum cornu: dedit enim DEUS Hemani filios quatuordecim, & filias tres.
@@ -966,7 +967,7 @@ Distribuit porrò David, & Principes exercitus ministerium filiis Asaphi, & Hema
 31. Quod ad quartam & vigesimam; Romamthi-Eseri, filiis ejus, & fratribus ejus, duodecim.
 
 ## CAP. XXVI.
-{summary omitted}
+*Janitores I. recensentur secundùm domos Patrum suorum, & capita. à v. 1. Quibus II. sua ministeria & stationes per sortes assignantur. à v. 13. Reliquis verò III. varia alia officia committuntur ad custodiendum thesauros, docendum & regendum. à v. 20.*
 Quantum ad classes, (quæ) Janitoribus: Korachitis (caput erat) Meschelemjahu, filius Kore, de filiis Asaphi.
 <!-- p. 584 | phys 608 | good -->
 2. Meschelemjæ autem (erant) filii; Secharjahu, primogenitus; Jediäel, secundus; Sebadjahu, tertius; Jathniel, quartus;
@@ -1005,7 +1006,7 @@ Quantum ad classes, (quæ) Janitoribus: Korachitis (caput erat) Meschelemjahu, f
 32. Fratresque ejus, filii roboris, duo millia & septingenti, capita Patrum: quos constituit David Rex super Rëubenitam, & Gaditam, & dimidium tribus Menascheh, quoad omne negotium DEI, & negotium Regis.
 
 ## CAP. XXVII.
-{summary omitted}
+*Hoc Capite exponitur elegantissima totius Regni & aula Davidica dispositio, & constitutio. I. quoad Classes in singulos anni menses ministrantes, quarum quævis 24000: cum Ducibus earum. à v. 1. 11. Quoad Capita & Principes super omnes & singulas Tribus populi Israëlirici. à v. 16. non numeratis tamen à filio viginti annorum & infrà. v. 23. 24. III. Quoad Ministros aulicos regios, consiliarios & amicos. à v. 25.*
 Filii porrò Israëlis juxta numerum eorum, capita Patrum, & Principes chiliadum ac centuriarum, & Moderatores eorum (erant) ministrantes Regi, quoad omne verbum classium, ingredientis & egredientis, mense in mense, juxta omnes menses anni: classis quævis (erat) viginti & quatuor millia.
 2. Super classe prima in mensem primum (fuit) Jaschobeam, filius Sabdielis; sub cujus classe (erant) viginti & quatuor millia.
 3. De filiis Perezi (hic erat) caput omnibus Principibus exercituum in mensem primum.
@@ -1048,7 +1049,7 @@ Filii porrò Israëlis juxta numerum eorum, capita Patrum, & Principes chiliadum
 
 <!-- p. 587 | phys 611 | good -->
 ## CAP. XXIIX.
-{summary omitted}
+*David congregato universo populo Israëlitico cum omnibus Principibus & ducibus ejus I. Sistit & commendat illis Schelomonem, filium, ab ipso DEO electum Regem & ædificatorem Templi Jehove, à v. 1. II. Schelomonem adhortatur ad serium & constantem timorem Jehove,& ædificationem Templi ejus à v. 9. Cujus III. & omnium conclavium, ac partium, instrumentorumque formam eidem dat. à v. 11. Itemque præparatum IV. ad structuram omnium aurum, argentumq;. à v. 14. V. Schelomonem ad alacritatem in exequendo toto opere adhortatur & excitat. v. 20. 21.*
 TAndem congregavit David omnes Principes Jisraëlis; Principes (scil.) tribuum, & Principes classium, ministrantes Regi, & Principes chiliadum, & Principes centuriarum, & Principes omnium facultatum, & pecoris, (quæ) Regi & filiis ejus; cum aulicis, & heroibus, omnesque potentes robore, in Hierosolymam.
 2. Tùm stetit David Rex super pedes suos, dixitque; Audite me, fratres mei & popule mi: Me (quod attinet;) [a] cum corde meo (fuerat) ædificare domum quietis Arcæ fœderis JEHOVÆ, & scabello pedum DEI nostri: ideò præparavi me ad ædificandum.
 3. Sed DEUS dixit mihi; Non ædificabis domum Nomini Meo; quia vir bellorum tu (es,) & sanguines fudisti.
@@ -1073,7 +1074,7 @@ TAndem congregavit David omnes Principes Jisraëlis; Principes (scil.) tribuum, 
 21. Et, ecce, classes (sunt tibi) Sacerdotum & Levitarum, quoad omne ministerium domus DEI: tecum etiam (sunt) in omni opere, quantum ad omnem spontaneum, cum sapientia, juxta omne ministerium, item Principes & omnis populus, quoad omnia verba tua.
 
 ## CAP. XXIX.
-{summary omitted}
+*David I. præter omnia pridem ad structuram domûs DEI sanctificata coràm universo populo ex thesauris ipsius peculiaribus ad eandem structuram dicat ingentem auri argentiq; summam, à v. 1. II. Ad spontaneam oblationem etiam excitat Principes & populum; eamque largam obtinet. v. 5. Lætatus III. cum omni populo super hac re, prolixè benedicit Jehova. à v. 9. IV. Concionem etiam populi ad benedicendum Jehovæ hortatur: quod & populus facit v. 20. Postea V. sacrificarunt, ex sacrificiis comederunt, biberunt, lætatiq; sunt. v. 21. 22. Ita VI. Schelomoh consedit super throno Davidis, à Jehovah magnus factus in oculis populi Jisraëlis. à v. 23 David verò VII. in senio & gloria moritur. à v. 26.*
 Denique dixit David Rex universæ congregationi: Schelomonem, filium meum, solum elegit DEUS, puerum & tenerum: opus autem magnum (est:) non enim pro homine (est) Habitaculum, sed pro JEHOVAH DEO.
 2. Ideò ex omnibus viribus meis præparavi pro domo DEI mei, aurum pro aureo, & argentum pro argenteo, & æs pro æreo, (&) ferrum pro ferreo, & ligna pro ligneis, lapides Sardonychis, & impletionum, lapides carbunculi, & acupicturæ, & omnis generis lapidem pretiosum, & lapides marmoris juxta multitudinem.
 3. Insuper etiam, cum delecter domo DEI mei, est mihi peculium (in) auro & argento: (quæ) dabo pro domo DEI mei, supra (id) omne, (quod) præparavi pro domo Sanctitatis.

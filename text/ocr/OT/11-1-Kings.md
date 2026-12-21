@@ -3,11 +3,11 @@
 <!-- p. 458 | phys 482 | good -->
 # I. REGUM.
 ## CAPUT I.
-{summary omitted}
+*David I. senex vestibus calefieri non potest: unde à ministrante Abischaga fovetur. à v. 1. Adonijah II. Patris indulgentia superbus regnum affectat, adjuvantibus Joabo & Abjathare. à v. 5. Sed III. conatus ejus consilio Nathanis Prophetæ per Bathschebam ipsumque Nathanem infringitur, re ad Davidem delatâ. à v. 11. Qui IV. ab illis permotus Schelomonem inungi & proclamari facit per Zadokum Sacerdotem & Benajam clamante universo populo. à. 28. Cujus rei famâ & nuntio V. Adonijah cum cohorrescens ad cornua altaris confugit, veniam tamen à Schelomone consecutus. à v. 41.*
 
 CÆterùm cùm Rex David consenuisset, (&) intrasset in dies (multos,) contexerunt eum vestibus, neque tamen calor factus est illi.
 2. Ideò dixerunt illi servi illius; quærant Domino meo, Regi, puellam, virginem, quæ stet coràm Rege, & sit ipsi ministrans: ac cubet in sinu tuo, ut calor fiat Domino meo, Regi.
-3. Quæsiverunt ergò puellam pulchram in omni termino JIsraëlis, inveneruntq; Abischagam, Schunamithidem, ac adduxerunt eam ad Regem.
+3. Quæsiverunt ergò puellam pulchram in omni termino JIsraëlis, inveneruntq; Abischagam, Schunammithidem, ac adduxerunt eam ad Regem.
 4. Puella autem (erat) pulchra usq; valdè: ac fuit Regi ministrans, servivitq; ei: sed Rex non cognovit eam.
 5. Verumenimverò Adonijah, filius Chaggith, extulit se, dicendo; Ego regnabo: ideò fecit sibi currum & equites; & quinquaginta viri currentes (erant) ante eum.
 6. Non tamen castigavit eum (propterea) Pater ejus à diebus ejus, (quibus id fecit,) dicendo; quare sic fecisti? Idem verò etiam (fuit) pulcher forma admodum, eumque pepererat (mater) post Abschalomum.
@@ -65,7 +65,7 @@ Rege, factum est verbum hoc; & non notum fecisti servo tuo, quis sessurus esset 
 53. Deinde misit Rex Schelomoh, & descendere fecit eum ab-apud altare: qui venit, & incurvavit se Regi Schelomoni; sed dixit ei Schelomoh; Abi in domum tuam.
 
 ## CAP. II.
-{summary omitted}
+*David I. moriturus Schelomoni dat mandata tùm de modo regnandi pio; tùm de Joabo, filiis Barsillaj, & Schimei: atq; ita moritur successore Schelomone. à v. 1. Adonijah II. dolo per Bathschebam ignaram Abischagæ matrimonium à Schelomone petit: quod hic sapientissimè pro affectato ex consilio Joabi & Abjatharis regno interpretatur. à v. 13. Ideóq; III. tanquam Majestatis reos, Adonijam & Joabum, occidit, Abjatharemque ab officio removet; in locum autem Joabi & Abjatharis Benajam & Zadokum substituit. à. v. 23. Tandem IV Schimeïus, mandatum Regis, de non egrediendo Hierosolymam, transgressus etiam occiditur. à v. 42.*
 Appropinquarunt autem dies Davidis ad moriendum: præcepit ergò Schelomoni, filio suo, dicendo;
 2. Ego (sum) ambulans in viam universæ terræ: quare confortare, & esto in virum:
 3. Et custodito custodiam JEHOVÆ, DEI tui, ad ambulandum in viis Ejus, ad custodiendum statuta Ejus, & præcepta Ejus, & judicia Ejus, & testimonia Ejus: juxta (quod) [a] scriptum in Lege Mosis: ut prudenter peragas omne, quod facies, & omne, quò respicies:
@@ -122,7 +122,7 @@ dixisti verò ad me; Bonum (est) verbum, (quod) audivi.
 46. Quare præcepit Rex Benajæ, filio Jehojadæ; qui exivit, & irruit in eum, ut mortuus sit. Quum verò regnum stabilitum esset in manu Schelomonis:
 
 ## CAP. III.
-{summary omitted}
+*Schelomoh I. uxorem ducit filiam Pharaonis Ægyptij. v. 1. Sacrificans II. in Excelso Gibeonis, sapientiam à Jehovah ipsi apparente petit: quam ab hoc etiam, laudatâ petitione, accipit cum egregia promissione. à v. 2. Cujus III. sapientiæ exemplum in judicio duarum meretricum matrum manifestum edit. à v. 16. Unde se IV. universo populo admirabilem facit. v. ult.*
 Affinitatem contraxit Schelomoh cum Pharaone, Rege Ægypti: accepit enim filiam Pharaonis, adduxitque eam in urbem Davidis, usque dum perfecisset ædificando domum suam, & domum JEHOVÆ, & murum Hierosolymæ circumcirca.
 2. Verùm populus sacrificantes (erant) in excelsis: quòd nondum ædificata esset domus nomini JEHOVÆ, usque ad dies hos.
 3. Et dilexit quidem Schelomoh JEHOVAM, ad eundum in statutis Davidis Patris sui: attamen in excelsis idem (erat) sacrificans & suffiens.
@@ -155,7 +155,7 @@ Affinitatem contraxit Schelomoh cum Pharaone, Rege Ægypti: accepit enim filiam 
 28. Cùm verò audirent universus Jisraël judicium, quod judicaverat Rex, timuerunt sibi à Rege; quia viderunt, quòd sapientia DEI in eo (esset;) ad faciendum judicium.
 
 ## CAP. IV.
-{summary omitted}
+*Schelomoh Rex laudatur super universum Jisraëlem. v. 1. Ejus II. recensentur præcipui Ministri, tàm in Politicis, quàm Ecclesiasticis. à v. 2. Quibus III. subjunguntur nominatim duodecim Præfecti universi populi per terras suas, domum Regis annuatim sustentantes. à v. 7. Ita IV. sub Rege Schelomone Jisraël & Jehudah in summa pace lati multiplicabantur. v. ult.*
 FUit itaque Rex Schélomoh Rex super universum Jisraëlem.
 2. Hi autem (sunt) Principes, qui (fuerunt) illi: Asarjahu, filius Zadoki, (fuit) Sacerdos.
 <!-- p. 466 | phys 490 | good -->
@@ -179,7 +179,7 @@ FUit itaque Rex Schélomoh Rex super universum Jisraëlem.
 20. Jehudah (autem) & Jisraël (erant) multi, [a] sicut arena, quæ juxta mare (est,) quoad multitudinem; comedentes & bibentes, & læti.
 
 ## CAP. V.
-{summary omitted}
+*Commendatur I. Regnum Schelomonis, tùm (1) ab amplitudine. v. 1. 4. tùm (2) à magnificentiâ cibi quotidiani. v. 2. 3. tùm (3) à pacis securitate. v. 5. tùm (4) à multitudine equitum, curruum & equorum. v. 6. tùm (5) à sustentationis menstrua ordinatione pro hominibus & bestiis. v. 7. 8. Ipsa II. laudatur inprimis Schelomonis sapientia supra omnes Reges & sapientes ubique celebrata, cum scriptis ejus. à v. 9. III. Unde ipsi etiam Chiramus, Rex Tyri, gratulatus per Legatos est. v. 15. A quo IV. petit cedros ad ædificandum domum Jehova, & pro dato in singulos annos cibo, obtinet cum pace & fœdere. à v. 16. Mox V. Schelomoh opus aggrediens tributum Jisraëli & præfectos constituit. à v. 27.*
 Prætereà [a] Schelomoh fuit dominans in omnia regna à fluvio (Euphrate, ad) terram Philisthæorum, & usque ad terminum Ægypti: (erantq;) afferentes munus, & servientes Schelomoni omnibus diebus vitæ ejus.
 2. Fuit autem cibus Schelomonis in dies singulos; triginta cori similæ, & sexaginta cori farinæ:
 3. Decem boves saginati, & viginti boves pascui: & centum pecudes; præter cervum, & capream, & damam, & gallos sylvestres saginatos.
@@ -218,7 +218,7 @@ quod misisti ad me: ego faciam omne desiderium tuum, quantum ad ligna cedrorum, 
 32. Dedolarunt etiam architecti Schelomonis, & architecti Chiromi, & Giblæi (artifices;) præpararuntq; ligna & lapides ad ædificandum domum.
 
 ## CAP. VI.
-{summary omitted}
+*Est in hoc Capite I. Tempus cœpti & absoluti Templi. v. 1. 37. 38. II. Structura domus, cum atrio, fenestris, substructionibus, earumque ostiis & cochleis, obtectione trabium; & totius domus substructione à v. 2. A DEO approbata cum admonitione & promissione. à v. 11. III. Ædificatio parietum, Sancti Sanctorum, Sancti, altaris ante adytum; quæ omnia auro obducta. à v. 15. IV. Factura Cheruborum duorum. à v. 23. V. Parietum, soli, ostiorum foriumq; structura & ornatus. à v. 29. Tandem VI. Atrii ædificatio. v. 36.*
 Factum itaque est in octuagesimo & quadringentesimo anno ab exitu filiorum JIsraëlis è terra Ægypti, in anno quarto, in mense Siv, [hic (est) mensis secundus] ex quo regnavit Schelomoh super JIsraëlem; [a] cœpit ædificare domum JEHOVÆ.
 2. (Erat) verò domus, quam ædificavit Rex Schelomoh JEHOVÆ, (talis;) sexaginta cubiti longitudo ejus: & viginti latitudo ejus: & triginta cubiti altitudo ejus.
 3. At [b] atrium ante facies templi domus (tale:) viginti cubiti longitudo ejus ante facies latitudinis domus; decem cubiti latitudo ejus ante facies domus.
@@ -264,7 +264,7 @@ autem; septem cubiti latitudo ejus: nam contracturas dedit domui circumcirca ext
 38. In anno verò undecimo, in mense Bul [hic (est) mensis octavus] absolvit domum, quoad omnia verba ejus: & quoad omnia judicia ejus: adeoque ædificavit eam septem annis.
 
 ## CAP. VII.
-{summary omitted}
+*Rex Schelomoh I. ædificat domum suam cum porticibus & atriis. à v. 1. Fundit II. per Chiramum Tyrium (1) duas columnas æreas, Jachin & Boas, cum coronis & reticulis ornamentisque. à v. 13. (2) Mare, cum duodecim bobus, clausuris & rotis. à v. 23. (3) decem labra cum basibus. à v. 38. (4) Vassa tabernaculi varia. v. 40. 45. Fecit III. omnia vasa, quæ intra domum JEHOVÆ. à v. 48.*
 Prætereà domum suam [a] ædificavit Schelomoh tredecim annis: sic perfecit totam domum suam.
 2. Ædificavit, inquam, domum sylvæ Libani: centum cubiti longitudo ejus; & quinquaginta cubiti latitudo ejus; & triginta cubiti altitudo ejus: super quatuor ordinibus columnarum cedrorum, ita ut (essent) incisæ (sectæ) cedri super columnis.
 3. Obtecta autem cedro superius supra asseres, qui super columnis, quadraginta & quinque; quindecim (unus) ordo (erant.)
@@ -322,7 +322,7 @@ Prætereà domum suam [a] ædificavit Schelomoh tredecim annis: sic perfecit tot
 51. Sic absolutum est omne opus, quod fecit Rex Schelomoh (pro) domo JEHOVÆ. Posteà [c] adduxit Schelomoh (residua) sanctificata Davidis Patris sui; argentum, & aurum, & vasa: (d) posuit inter thesauros domus JEHOVÆ.
 
 ## CAP. IIX.
-{summary omitted}
+*Schelomoh I. cum Senioribus & populo introducit per Sacerdotes & Levitas Arcam fœderis in domum Jehova. à v. 1. Quæ II. in suo loco posita, Gloria Jehova implevit domum: ubi Rex promissionem DEI impletam agnoscit. à v. 10. III. Schelomoh benedixit propterea populo. à v. 14. IV. Preces prolixas precatur coràm Jehovah, pro seipso, pro toto populo, singulisque oraturis, JIsraëlitis & peregrinis, in domo Jehova vel versùs eam. à v. 22. Peractis V. precibus, iterum populo benedicit, cum adhortatione ad serviendum Jehova. à v. 54. Tandem cum populo VI. innumera ferè sacrificia sacrificat; populumq; cum benedictione lætum dimittit. à v. 62.*
 TUnc [a] congregavit Schelomoh Seniores JIsraëlis, & omnia Capita tribuum, Principes Patrum, (qui erant) filiis JIsraëlis, ad Regem Schelomonem Hierosolymam, ad ascendere faciendum Arcam fœderis JEHOVÆ ex urbe Davidis: hæc (est) Zijon.
 2. Congregarunt insuper se ad Regem Schelomonem omnis vir JIsraëlis, in mense Ethanim in festo: hic (est) mensis septimus.
 3. Venerunt itaque omnes Seniores JIsraëlis: portaruntque Sacerdotes Arcam.
@@ -400,7 +400,7 @@ Tuus Jisraël coràm hoste, eò quòd peccaverint Tibi; conversi autem fuerint a
 & boni corde super omni bono, quod fecit JEHOVAH Davidi, servo Suo, & Jisraëli populo Suo.
 
 ## CAP. IX.
-{summary omitted}
+*Jehovah I. apparet secundùm Schelomoni: preces exauditas dicit, cum seriâ admonitione, promissione & comminatione. à v. 1. Schelomoh II. Chiramo viginti urbes pro præstitis officiis dat. à v. 10. III. Exponitur ratio tributi à Schelomone ad ædificandum constituti cum præfectis ejus. à v. 15. IV. Filia Pharaonis in domum suam transfertur. v. 24. V. Tribus in anno vicibus Schelomoh sacrificat. v. 25. Naves VI. cum viris Chirami peritis in Ophir mittit. à v. 26.*
 CÆterùm factum est; postquam [a] absolvit Schelomoh ædificare domum JEHOVÆ, & domum Regis, & omne desiderium Schelomonis, quod voluit facere:
 2. Apparuit JEHOVAH Schelomoni secundùm: quemadmodum [b] apparuerat ei in Gibeone.
 3. Dixit autem JEHOVAH ad eum; Exaudivi preces tuas & deprecationem tuam, quam deprecatus es coràm Me; sanctificavi domum hanc, quam ædificasti, ad ponendum [c] Nomen Meum ibi usque in seculum: eruntq; oculi Mei, & cor Meum ibi omnibus diebus.
@@ -432,7 +432,7 @@ Hierosolymæ, & Chazorem, & Megidduntem, & Gezeram.
 27. Misit autem Chiramus in navi servos suos, viros navium, gnaros maris, cum servis Schelomonis.
 28. Venerunt verò in Ophirem, sumseruntque inde aurum, quadringenta & viginti talenta; quæ adduxerunt ad Regem Schelomonem.
 ## CAP. X.
-{summary omitted}
+*Regina I. Scheba ob famam Schelomonis Hierosolymam venit; exploratam insuperabilem sapientiam ejus, ordinationes & opera admiratur; & post data mutua ingentia munera domum redit. à v. 1. Celebrantur II. divitiæ Schelomonis magnificæ in reditibus auri, clypeis scutisque aureis, structura tribunalis, vasis potus & domus Libani, navium Tharschisch mercibus. à v. 14. Unde III. Reges & terra eum venerabantur, & munera dabant. à v. 23. Ipse IV. multiplicavit currus & equos, argentum, cedros, reditus. à v. 26.*
 QUum verò audivit [a] Regina Schebæ famam Schelomonis ob nomen JEHOVÆ: venit ad tentandum eum ænigmatibus.
 2. Venit ergò Hierosolymam cum exercitu magno valdè, camelis portantibus aromata & aurum multum valdè, & lapidem pretiosum: cumq; venit ad Schelomonem, locuta est cum eo omne, quod fuit cum corde ipsius.
 3. Sed indicavit illi Schelomoh omnia verba ejus: non fuit verbum occultum à Rege; quod non indicaret ipsi.
@@ -467,7 +467,7 @@ QUum verò audivit [a] Regina Schebæ famam Schelomonis ob nomen JEHOVÆ: venit 
 29. Ascendit tandem, & exivit currus ex Ægypto pro sexcentis (nummis) argenti, & equus pro quinquaginta & centum: sic & omnibus Regibus Chitthæorum, & Regibus Syrorum per manum eorum eduxerunt.
 
 ## CAP. XI.
-{summary omitted}
+*Schelomoh I. per mulieres exteras multas, quas contra mandatum DEI adamavit, tandem senex eo usq; seductus est, ut non tantùm illis excelsa idololatrica extruxerit, sed etiam ad idololatriam earum cor ipsius inclinatum sit. à v. 1. Quare II succensuit ipsi Jehovah, & divisionem regni filij prædixit. à v. 9. Quin etiam ipsi III. infestos excitavit adversarios: (1) Hadadum Edomitam, ex fuga in Ægyptum reversum. à v. 14. (2) Resonem Syrum in Damasco. à v. 23. (3) Jerobeamum Ephraimitam, servum ipsius: quem ob regnum ab Achija illi prædictum frustrà persecutus est. à v. 26. IV. Schelomoh moritur & sepelitur. à v. 41.*
 Verumenimverò Rex Schelomoh adamavit mulieres exteras multas, inprimis filiam Pharaonis; Moabiticas, Ammoniticas, Edomiticas, Zidonias, Chitthæas:
 2. De gentibus, [a] de quibus dixerat JEHOVAH ad filios Jisraëlis; non intrabitis ad eos, & illi non intrabunt ad vos: utique (enim) inclinabant cor vestrum ad Deos suos: his adhæsit Schelomoh ad amandum.
 3. Fuerunt autem illi uxores principes septingentæ, & pellices trecentæ: inclinaruntq; uxores ejus cor ejus.
@@ -516,7 +516,7 @@ Verumenimverò Rex Schelomoh adamavit mulieres exteras multas, inprimis filiam P
 43. Occubuit itaque [l] Schelomoh cum Patribus suis, sepultusq; est in urbe Davidis, Patris ipsius: regnavit autem Rechabeamus, filius ejus, loco ejus (in Hierosolyma.)
 
 ## CAP. XII.
-{summary omitted}
+*Cùm I. Rechabeamus in Schechemo à decem tribubus in regem eligendus esset: petierunt hæc onera Patris leviora ab ipso reddi. à v. 1. Quod II. cùm ipse, deserto Seniorum consilio, ex consilio Juniorum illis, aggravaturus potiùs, negaret: autore Jerobeamo, ab ipso deficiunt, Adoramo illos revocante lapidato. à v. 6 Et III. super se Regem Jerobeamum faciunt. v. 20. Rechabeamum IV. bellum molientem DEUS per Schemajam Prophetam domum abire facit à v. 21. At Jerobeamus V. impio consilio in cultum divinum duos vitulos, altaria, Sacerdotes, festum novum in Bethel & Dan erigit, JEHOVAH & templo Ejus deserto. à v. 25.*
 VERùm cum iret [a] Rechabeamus (in) Schechemum: quia (in) Schechemum venit universus Jisraël (reliquus) ad faciendum eum Regem:
 <!-- p. 483 | phys 507 | good -->
 2. Factum est; cum audivisset (id) Jerobeamus, filius Nebati: [Ille quidem adhuc fuerat in Ægypto, quò fugerat coràm Schelomone Rege, manseratque Jerobeamus in Ægypto;
@@ -555,7 +555,7 @@ VERùm cum iret [a] Rechabeamus (in) Schechemum: quia (in) Schechemum venit univ
 33. Quum verò offerret super altari, quod fecerat in Beth-Ele, in decimo quinto die, in mense octavo, in mense, quem finxit ex corde suo; faceretque festum filiis Jisraëlis, ascenderetque super altare ad suffiendum:
 
 ## CAP. XIII.
-{summary omitted}
+*Sacrificante Jerobeamo in Bethel, vir DEI ex Jehuda prophetat contra altare ejus, signoq; confirmat. à v. 1. II. Jerobeamus extensa manu vult prehendi: sed manus exarescit; mox tamen oranti per preces Prophetæ sanatur. à v. 4. Invitatus III. à Jerobeamo ad sumendum cibum, rectè ob mandatum DEI renuit. à v. 7. Deceptus tamen IV. à Propheta sene & reductus cibum sumpsit: quare ex ipsius senis prædictione in via à leone occisus est. à v. 11. Sepultus V. à sene in sepulchro ipsius: in quo ipse etiam sepeliri a filiis voluit. à v. 27. Jerobeamus verò VI. non convertit se à via sua mala. v. 33. 34.*
 Ecce, vir DEI venit ex Jehudah cum verbo JEHOVÆ in Beth-Elem, dum Jerobeamus (fuit) stans super altari ad suffiendum;
 <!-- p. 485 | phys 509 | good -->
 2. Clamavitque contra altare per verbum JEHOVÆ, ac dixit; Altare, altare! sic dixit JEHOVAH; Ecce, filius nascetur domui Davidis, Joschijahu (erit) nomen ejus; qui [a] sacrificabit super te Sacerdotes excelsorum, suffientes super te; & ossa hominis comburent super te.
@@ -595,7 +595,7 @@ JEHOVAH; proptereà quòd rebellis factus es ori JEHOVÆ, & non servasti præcep
 34. Factum itaque est in verbo hoc, (ut esset) in peccatum domus Jerobeami; & ad excindendum, & ad perdendum à-super faciebus terræ.
 
 ## CAP. XIV.
-{summary omitted}
+*Jerobeamus I. ægrotante filio, mittit uxorem ad Achijam Prophetam. à v. 1. Qui ei II. alienam se gerenti, sed à DEO revelata prædicit (1) domûs mala & interitum. à v. 5. (2) pueri mortem & honestam sepulturam. à v. 12. (3) Jisraëlis plagas & expulsionem. à v. 15. Puer III. moritur sepeliturque, & post eum Jerobeamus. à v. 17. Rechabeamus IV. & Jehudah faciunt mala multa in oculis DEI. à v. 21. Ideò V. traduntur in manum Schischaki, Regis Ægypti: qui thesauros domus DEI & Regis, Hierosolymamque expilat. à v. 25. Tandem VI. Rechabeamus moritur & sepelitur, succedente Abijam filio.*
 IN tempore isto ægrotavit Abijah, filius Jerobeami.
 2. Unde dixit Jerobeamus uxori suæ; surge, quæso, & aliam finge te, ut non agnoscant, quòd tu (sis) uxor Jerobeami; ac ito Schiluntem. En! ibi (est) Achijah Propheta: ille
 <!-- p. 487 | phys 511 | good -->
@@ -666,7 +666,7 @@ cum Patribus suis, sepultusq; est cum
 Patribus suis, in urbe Davidis; nomenque matris ejus Naamah, Ammonitis: regnavit autem Abijam, filius ejus, loco ejus.
 
 ## CAP. XV.
-{summary omitted}
+*Abijam I. Rex Jehuda, in peccatis Patris, non bonis ambulans, sed propter Davidem servatus, post tres annos moritur. à v. 1. Ei succedit II. filius pius, Asa, egregius cultûs divini reformator. à v. 10. Qui III. bello à Baëscha petitus, conducto Benhadado Syro, eum à se avertit, & Ramam ejus disjicit. à v. 16. Postea IV. mortuus, succedente filio Jehoshaphato. v. 23. 24. Interea V. regnavit in Israële Nadabus, filius Jerobeami; qui per conjurationem à Baëscha occisus, & tota domus Jerobeami extincta. à v. 25. Successit ei VI. Baëscha non minus impius: cui perpetuum cum Asa bellum. à v. 32.*
 IN anno ergò octavo decimo, (qui)
 Regi Jerobeamo, filio Nebati, Rex
 factus est [a] Abijam super Jehudam.
@@ -714,7 +714,7 @@ sui: regnavit autem Jehoshaphatus, filius ejus, loco ejus.
 34. Fecit autem malum in oculis JEHOVÆ: ivit namque in via Jerobeami, & in peccato ejus, quod peccare fecit JIsraëlem.
 
 ## CAP. XVI.
-{summary omitted}
+*Factum I. est verbum Jehova à Propheta Jehu contra Baëscham & domum ejus. à v. 1. II. Baëscha moritur, & Ela filius succedit. à v. 6. Qui III. à Simrio occiditur, & tota domus Patris ejus excinditur. à v. 1. Mox IV. contra Simrium ascendit Omrius: à quo Simrius obsessus cum palatio seipsum comburit. à v. 15. Omrius verò V. sublato etiam æmulo, Thibnio, solus regnat. v. 21. 22. Qui VI. omnibus pejor post sexennium in Thirzah sedem regni condidit Schomeronem. à v. 23. Ei successit VII. filius Achabus, pessimo Patre pejor, cultor Baalis & luci. à v. 28. IIX. Chiel Bethelita cum jactura filiorum Jerichuntem reædificat. v. ult.*
 IDeò factum est verbum JEHOVÆ ad Jehu, filium Chanani, contra Baëscham, dicendo;
 2. Proptereà quòd exaltavi te è pulvere, & posui te Ducem super populum Meum JIsraëlem; ambulasti verò in viâ Jerobeami, & peccare fecisti populum Meum, JIsraëlem, ut provocarent Me ad iram per peccata sua:
 3. Ecce, Ego (ero) everrens post Baëscham, & post domum ejus; daboque domum tuam, sicut [a] domum Jerobeami, filii Nebati.
@@ -755,7 +755,7 @@ JEHOVÆ factum est contra Baëscham, & contra domum ejus, & contra omne malum, q
 34. In diebus ejus ædificavit Chielus, Bethelita, Jerichuntem; jactura Abirami, primogeniti sui, fundavit eam; & jactura Segubi, minimi (natu) sui, statuit valvas ejus; [e] juxta verbum JEHOVÆ, quod locutus est per manum Jehoshuæ, filii Nun.
 
 ## CAP. XVII.
-{summary omitted}
+*Elias Thisbita I. prædicit Jisraëli triennalem famem. v. 1. Idem II. à Jehovah jubetur abire ad fluvium Kerith: ubi à corvis pane & carne alitur. à v. 2. Fluvio autem III. exiccato mittitur in Zorpam, ad viduam fœminam; à qua sustentandus. à v. 7. Cujus IV. eado farinæ & lenticula olei, propè exhaustis, ita Propheta benedicit, ut nunquam defecerint. à v. 10. Cujus etiam V. filium mortuum precibus suis ad vitam revocavit. à v. 17.*
 Dixit verò Elias Thisbita, de habitatoribus Gileadis, ad Achabum; Per vivum JEHOVAM, DEUM Jisraëlis, coràm quo sto; si fuerit [a] annis his ros aut pluvia, nisi juxta os verbi mei.
 2. Factum prætereà est verbum JEHOVÆ ad illum, dicendo;
 3. Abi hinc, & respice tibi versùs orientem, & absconde te ad fluvium Kerith, qui (est) ante facies Jordanis.
@@ -783,7 +783,7 @@ Dixit verò Elias Thisbita, de habitatoribus Gileadis, ad Achabum; Per vivum JEH
 24. Fœmina autem dixit ad Eliam; Jam nunc novi, quòd vir DEI tu (sis;) & verbum JEHOVÆ in ore tuo veritas.
 
 ## CAP. XIIX.
-{summary omitted}
+*Anno famis tertio. I. Elias jubetur à Jehovah se Achabo ostendere. v. 1. 2. Qui II. Obadjam, virum pium & Prophetarum altorem, ad Achabum è viâ mittit, deprecantemq, juramento confirmat. à v. 3. Achabus III. ad Eliam veniens Eliam turbati Jisraëlis accusat: qui hujus criminis Achabum retorquendo convincit. à v. 16. Contrà IV. Elias petit, congregare ad se totum Jisraëlem cum Prophetis Baalis & luci. v. 19. 20. Congregatis V. certamen pro vero DEO offert & obtinet. à v. 21. In quo verò VI. Prophetæ Baalis frustrà sacrificant, & clamant ad non respondentem: at Eliæ sacrificium cum aquis superfusis igne cœlesti consumitur. à v. 25. Unde VII. victoria Jehovæ à populo acclamatur; & Elias Prophetas Baalis occidit. v. 39. 40. Tandem IIX. Elias Achabo pluviam promittit, & exorat. à v. 41.*
 Factum est autem (post) dies multos, ut verbum JEHOVÆ fieret ad Eliam in anno tertio, dicendo; Abi, ostende te Achabo, ut dem pluviam super facies terræ.
 <!-- p. 494 | phys 518 | good -->
 2. Abivit itaque Elias, ut ostenderet se Achabo: fames autem (erat) vehemens in Samaria.
@@ -836,7 +836,7 @@ ascende, comede, & bibe: quia vox (est) multitudinis pluviæ.
 46. Manus verò JEHOVÆ facta est super Eliam, ut cingeret lumbos suos, curreretque ante Achabum, usque dum venias in Jisreelem.
 
 ## CAP. XIX.
-{summary omitted}
+*Isebel I. uxor Achabi Eliæ mortem juramento minatur. v. 1. 2. Quare II. Elias fugit in desertum solus, animæque suæ mortem precatur. à v. 3. Sed III. ab Angelo cibo & potu recreatur, abitque 40. dies ad montem Chorebum in speluncam. à v. 5. Ubi IV. non tantùm vox Jehovæ ad eum venit: sed ipse etiam Jehovah præteriit, in viam remittit, mandata dat, & consolatur eum. à v. 9. Unde V. mox Elischan in ministrum & successorem vocat. à v. 19.*
 CUm verò enarraret Achabus Isebeli omne, quod fecerat Elias; inprimis omne (de illo,) quòd occidisset omnes Prophetas gladio:
 2. Misit Isebel nuntium ad Eliam, dicendo; sic faciant Dii, & sic addant; quòd juxta tempus hoc cras positura sim animam tuam, sicut animam unius de istis.
 3. Vidit itaque, & surrexit, abivitque pro anima sua (salvanda,) ac venit (in) Beerscheba, quæ (est) Jehudæ; ubi reliquit puerum suum.
@@ -861,7 +861,7 @@ montes, & diffringens petras ante JEHOVAM; non (tamen) in vento JEHOVAH; deinde 
 20. Qui reliquit boves, cucurritque post Eliam, ac dixit; Osculer, quæso, patrem meum, & matrem meam; deinde ibo post te. Dixit ergò ei; Abi, redi (tamen:) quid namque feci tibi?
 21. Quare reversus est à-post ipsum, sumsitque jugum boum, ac sacrificavit illud, & vasis boum coxit eos, (quoad) carnem, deditq; populo; qui comederunt: deinde surrexit, ivitque post Eliam; & ministravit ei.
 ## CAP. XX.
-{summary omitted}
+*Benhadadus I. Syrus Achabo, Regi Jisraëlis, bellum movet, & Samariam obsidet. v. 1. Cui II. cùm Achabus, pacis causa omnia, quæ habebat domi, permittere vellet; ille verò longè plura denuò peteret; Achabus negat à v. 2. Achabo itaq; III. Propheta Jehovæ victoriam promittit: qua etiam potitur. à v. 13. Reversus IV. Syrus majori strage cæditur. à v. 22. Cujus V. reliquum exercitum murus Aphekæ opprimit: ipse verò ignobilem pacem petit, & consequitur ab Achabo. à v. 30. Qui verò VI. proptereà à Propheta Jehovæ, adversa simul prædicente, redarguitur. à v. 35.*
 CÆterùm Benhadadus, Rex Syriæ, congregavit universum exercitum suum: triginta verò & duo Reges (erant) cum eo, & equi atque currus. Cùmque ascendisset, & (jam) obsideret Samariam, oppugnaretque eam:
 2. Misit legatos ad Achabum, Regem Jisraëlis, in urbem;
 3. Ac dixit ei; Sic dixit Benhadadus; argentum tuum, & aurum tuum mihi (est) illud; itemque uxores tuæ, & filii tui pulchri mihi (sunt) illi.
@@ -911,7 +911,7 @@ negotiosus hic & illic; at iste non (amplius adfuit.) Tùm dixit ad eum Rex Jisr
 43. Sed abivit Rex Jisraëlis ad domum suam alienatus & indignabundus. Ita venit in Samariam:
 
 ## CAP. XXI.
-{summary omitted}
+*Achabus malè concupiscit vineam Nabothi: quam cum hic ipsi benè negat, rem tristis Isebeli conqueritur. à v. 1. Isebel II. corruptis per literas judicibus urbis & testibus falsò accusatum Nabothum lapidari facit. à v. 7. Quo facto III. Achabus vineam Nabothi occupat. v. 15. IV. Sed ibi à Propheta Elia per verbum Jehova prædictum audit suum, Isebelis, & familiæ totius turpem interitum. à v. 16. Qui quidem V. pœnitentiam agenti in mortem usq; differtur. à v. 27.*
 DEinde factum est post verba ista: vinea fuit Nabotho, Jisreelitæ, quæ in Jisreel, apud palatium Achabi, Regis Samariæ.
 2. Locutus verò est Achabus ad Nabothum, dicendo; Da mihi vineam tuam, ut sit mihi in hortum oleris; quoniam illa propinqua apud domum meam: dabo enim tibi pro eâ vineam bonam præ hâc: sin bonum (fuerit) in oculis tuis, dabo tibi argentum, pretium hujus.
 3. Verùm dixit Nabothus ad Achabum; absit mihi à JEHOVAH; ut dem hæreditatem Patrum meorum tibi.
@@ -945,7 +945,7 @@ contra Nabothum, coràm populo, dicendo; benedixit (maledixit) Nabothus DEO & Re
 29. Num vidisti, quòd humiliaverit se Achabus coràm me; proptereà quòd humiliavit se coràm me, non adducam malum in diebus ejus: in diebus [e] filii ejus adducam malum super domum ejus.
 
 ## CAP. XXII.
-{summary omitted}
+*Jehoschaphato I. imprudenti persuadet Achabus societatem belli contra Syros. à v. 1. Consulti quidem II. Prophetæ Baalis omnia felicia: Michah, Propheta Jehovæ, adversa prædicit. à v. 5. Ideò à Zidkija percussus, & ab Achabo carceri traditus est. à v. 24. III. Et nihilominus itur contra Syros: qui Jehoschaphatum agnitum è periculo prælij dimittunt, Achabum se dissimulantem occidunt, cujus sanguinem canes lambunt. à v. 29. IV. Jehoschaphatus, Rex Judæ factus pius est, & pace belloque benè regnat: cui mortuo filius Joramus succedit. à v. 41. At V. Achabo filius Achasjah, impio impius, succedit: cujus societatem Jehoschaphatus declinat. v. 50. 52. sqq.*
 <!-- p. 502 | phys 526 | good -->
 
 Cæterùm sederunt tribus annis, (ut) non (esset) bellum inter Syros & inter JIsraëlem.

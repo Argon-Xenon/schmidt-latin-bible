@@ -3,7 +3,7 @@
 <!-- p. 299. | phys 1703 | good -->
 # EPISTOLA PAULI AD HEBRÆOS.
 ## CAPUT I.
-{summary omitted}
+*Agit hoc Caput de Christo, tanquam per quem DEUS Pater Evangelium revelavit: habet partes duas. In I. docet Apostolus, Christum esse Filium DEI, Patri consubstantialem. à v. 1. In II. excellentiam Ipsius supra omnes Angelos. (1.) quoad nomen, ex Ps. II. coll. Ps. XCVII. à v. 4. (2.) quoad durationem, ex Ps. CIV. XLV. CII. à v 7. (3.) quoad officium, ex Ps. CX. à v. 13.*
 Multis vicibus multisque modis olim DEUS locutus patribus in Prophetis,
 2. Ultimis diebus hisce locutus est nobis in Filio, quem posuit hæredem omnium, per quem & secula fecit.
 3. Qui quum esset [a] splendor gloriæ, & character personæ Illius, portansque omnia verbo potentiæ Suæ, per Seipsum mundationem peccatorum nostrorum postquam fecisset, consedit in dextra majestatis, in altis:
@@ -22,7 +22,7 @@ genui Te? & rursum: Ego [c] ero Illi in Patrem : & Ipse erit Mihi in Filium?
 14. Nonne omnes sunt spiritus ministratorii, in ministerium emissi propter eos, qui hereditaturi sunt salutem?
 
 ## CAP. II.
-{summary omitted}
+*Continuat Exordium Epistolæ : habetq; partes duas. Quarum I. brevissima est, continetque conclusionem præmissi argumenti ab Excellentiâ Christi supra Angelos. v. 1. II. Continet secundum pro attentione ad verbum argumentum desumtum à gravissimâ pœnâ non attendentium. à v. 2. ubi gratia Evangelica & persona Christi prolixius describuntur. à v. 5.*
 IDeò oportet magis nos attendere iis, quæ audita sunt, ne quando præterfluamus.
 2. Si enim [a] per angelos dictus sermo factus est firmus; & omnis transgressio, & inobedientia consecuta est justam mercedis retributionem :
 3. Quomodo nos effugiemus, si tantam neglexerimus salutem? quæ initium accepit, ut prædicaretur per Dominum, & ab iis, qui audiverunt, in nos confirmata est,
@@ -45,7 +45,7 @@ super Ipso: Et iterum [h] Ecce Ego & pueri, quos Mihi dedit DEUS.
 18. In eo enim, quòd passus est Ipse tentatus, potest iis, qui tentantur, succurrere.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet tres. I. Est argumenti pro attentione ad verbum præced. Cap. contenti conclusio. v. 1. II. Continet Exordij ad attentionem argumentum tertium à fidelitate Apostoli & Sacerdotis magni, Christi. à v. 4. III. Habet argumentum quartum, à periculo exclusionis à requie Domini. à v. 15.*
 Unde, fratres sancti, vocationis cœlestis participes, considerate Apostolum & Pontificem maximum confessionis nostræ, CHRISTUM JESUM.
 2. Qui fidelis est Ei, qui fecit Illum, sicut & [a] Moyses in omni domo Ejus.
 3. Tanto enim majoris hic præ Mose gloriæ dignus habitus est, quanto majorem honorem habet, quam domus, is qui præparavit illam.
@@ -68,7 +68,7 @@ Unde, fratres sancti, vocationis cœlestis participes, considerate Apostolum & P
 19. Et videmus, quòd non potuerint ingredi propter incredulitatem.
 <!-- p. 302 | phys 1706 | good -->
 ## CAP. IV.
-{summary omitted}
+*Partes habet quatuor. I. Continet conclusionem quarti argumenti attentionis seu probationis Cap. præc. præmissi. v. 1. II. Argumentum quintum, desumtum à gratia maxima Evangelizationis. à v. 2. III. Argumentum sextum, à convictione propriarum conscientiarum. à v. 12. IV. Argumentum septimum, à sacerdote magno compatiente: cujus illustratio in seq. Cap. dilata. à v. 15.*
 TImeamus ergò, ne fortè relictâ pollicitatione introeundi, in requiem Ejus, existimetur aliquis ex vobis deesse.
 2. Etenim & nobis Evangelizatum est, quemadmodum & illis. Sed non profuit illis sermo auditus, non admixtus fidei, ex iis quæ audierunt.
 3. Ingredimur namque in requiem, qui credidimus: quemadmodum [a] dixit, sicut juravi in irâ Meâ, si introibunt in requiem Meam & quidem operibus ab institutione mundi perfectis.
@@ -87,7 +87,7 @@ TImeamus ergò, ne fortè relictâ pollicitatione introeundi, in requiem Ejus, e
 16. Accedamus itaque cum confidentiâ (fiduciâ) Throno gratiæ, ut accipiamus misericordiam, & gratiam inveniamus in opportunum auxilium.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet duas. I. Continet confirmationem argumenti septimi Cap. quarto propositi, à compassione Sacerdotis Magni. à v. 1. II. Argumentum octavum à debita perfectione desumtum, cum objectionis solutione. à v. 11.*
 Omnis enim Sacerdos princeps, qui ex hominibus assumitur, pro hominibus constituitur, quoad ea, quæ ad DEUM pertinent, ut offerat munera & sacrificia pro peccatis.
 2. Qui & compati possit ignorantibus & errantibus: quandoquidem & ipse circumdatus est infirmitate.
 3. Et propter hanc debet, quemadmodum pro populo, ita & pro se ipso offerre pro peccatis.
@@ -105,7 +105,7 @@ Omnis enim Sacerdos princeps, qui ex hominibus assumitur, pro hominibus constitu
 14. Perfectorum autem est solidus cibus, qui per habitum sensus exercitatos habent, ad dijudicationem boni & mali.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet tres. I. Complectitur conclusionem argumenti exordij seu attentionis octavi Cap. V. propositi. v. 1. 2. II. Argumentum nonum, à statu præsenti Hebræorum. à v. 3. III. Argumentum decimum & ultimum, ab exemplo eorum, qui per fidem heredes facti promissionis. à v. 12.*
 Quapropter omittentes sermonem initii Christi, ad perfectionem feramur, non iterùm fundamentum jacientes pœnitentiæ ab operibus mortuis, & fidei in DEUM.
 2. Baptismorum doctrinæ, impositionisque manuum, resurrectionisque mortuorum & judicii æterni.
 3. Et hoc faciemus, si quidem permiserit DEUS.
@@ -130,7 +130,7 @@ bebat majorem jurare, [b] juravit per Seipsum.
 20. Quò præcursor pro nobis ingressus est JESUS, juxta ordinem Melchisedeci factus Sacerdos Princeps in æternum.
 
 ## CAP. VII.
-{summary omitted}
+*Agit jam de natura Sacerdotij Christi: & Partes habet tres. I. Est historia Melchisedeci, typi Christi. à v. 1. 11. Sublimitatis Sacerdotij Christi demonstratio. à v. 4. III. Deductio ex eodem typo & Ps. CX. singularis effectus Sacerdotij Christi, qui est consummatio, justificatio, salvatio generis humani. à v. 11.*
 Hic enim Melchisedecus, Rex Salem, Sacerdos DEI Altissimi, ille qui obviam ivit Abrahamo, revertenti à cæde Regum, & benedixit ei.
 2. Cui etiam decimas de omnibus impartitus est Abrahamus, qui primò quidem est, si interpreteris, Rex justitiæ, deinde verò etiam Rex Salem, quod est Rex pacis.
 3. Sine patre, sine matre, sine genealogia, neque initium dierum, neque vitæ finem habens, assimilatus verò Filio DEI, manet Sacerdos in æternum.
@@ -162,7 +162,7 @@ Hic enim Melchisedecus, Rex Salem, Sacerdos DEI Altissimi, ille qui obviam ivit 
 28. Lex enim homines constituit Sacerdotes principes, habentes infirmitatem: sermo autem juramenti, quod post legem, Filium in æternum consummatum.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes habet duas. I. Docet, cujusmodi sit in genere administrationis Sacerdotij Christi modus: scil. administratio sanctorum seu supracœlestium, in tabernaculo vero. à v. 1. II. Probat generalem hunc administrationis modum. à v. 3.*
 Summarium verò super iis, quæ dicenda sunt; Ejusmodi habemus Sacerdotem principem, qui consedit in dextra throni majestatis in cœlis.
 2. Sanctorum minister, & tabernaculi veri, quod fixit Dominus, & non homo.
 3. Omnis enim Sacerdos princeps ad offerendum donaque & sacrificia constituitur: Unde necessarium, habere quid etiam hunc, quod offerat.
@@ -179,7 +179,7 @@ Summarium verò super iis, quæ dicenda sunt; Ejusmodi habemus Sacerdotem princi
 13. Dicendo novum, antiquavit prius: quod autem antiquatur & senescit, est prope evanescentiam.
 
 ## CAP. IX.
-{summary omitted}
+*Incipit explicationem specialis modi administrationis Sacerdotij Christi: & partes quidem habet duas. I. Est specialis modi administrandi sacerdotij pars prima, sc: quoad specialia, tum per remotionem, tum per positionem. à v. 1. II. Ejusdem explicationis probatio; & quidem quoad actum consistentem in oblatione Christi sui ipsius, & effusionis proprij sanguinis. à v. 13.*
 Habebat quidem igitur etiam prius tabernaculum justificationes, cultus, ipsumque sanctum mundanum.
 2. Tabernaculum enim prius præparatum est, in quo & [a] candelabrum, & mensa, & propositio panum: quod dicitur sancta.
 3. Post verò alterum velum tabernaculum, quod dicitur Sancta Sanctorum.
@@ -212,7 +212,7 @@ Habebat quidem igitur etiam prius tabernaculum justificationes, cultus, ipsumque
 28. Ita CHRISTUS semel oblatus, ad perferendum multorum peccata, secundâ vice sine peccato videbitur Ipsum expectantibus in salutem.
 
 ## CAP. X.
-{summary omitted}
+*Partes habet tres: I. Continuat specialem administrationis sacerdotij Christi modum ita, ut exceptiones contra non iterationem sacrificij Christi solvat tacitus. à v. 1. II. Incipit tertiam Epistolæ principalem partem, inchoatione Admonitionis generalis. à v. 19. III. Inchoat generalis hujus admonitionis confirmationem. à v. 26.*
 Lex enim [a] umbram habens futurorum bonorum, non ipsam imaginem rerum, singulis annis iisdem sacrificiis, quæ offerunt in perpetuum, nunquam potest accedentes consummare.
 2. Quandoquidem non unquam cessarunt offerri, proptereà quòd nullam habeant amplius conscientiam peccatorum cultores, semel mundati.
 3. Sed per illas recordatio peccatorum singulis annis (fit.)
@@ -259,7 +259,7 @@ dies, in quibus illuminati multum certamen sustinuistis passionum:
 39. Nos autem non sumus subductionis in interitum: sed fidei in acquisitionem animæ.
 
 ## CAP. XI.
-{summary omitted}
+*Partes habet duas. I. Brevissima est, & Minoris prægressi Cap. X. ult. argumenti probatio, ab eo, quòd fides sit hypostasis &c. v. 1. II. Est hujus ipsius etiam, quòd fides sit hypostasis &c. probatio per exempla patrum inde ab Habele usq; ad Rahab, & deinceps non nominatos. à v. 2.*
 Est autem fides eorum, quæ sperantur, hypostasis, rerum elenchus, quæ non videntur.
 2. Per hanc namque testimonium nacti sunt Veteres.
 3. Fide intelligimus coagmentata esse secula [a] verbo DEI, ita ut non ex apparentibus ea, quæ videntur, facta sint.
@@ -305,7 +305,7 @@ hi omnes, dum non acceperunt promissiones, sed procul illas viderunt, & persuasi
 40. Quia DEUS pro nobis melius quid providit, ne sine nobis consummarentur.
 
 ## CAP. XII.
-{summary omitted}
+*Habet Partes duas. I. Est continuatio argumentorum Admonitionis generalis: habetq; Argumentum tertium, ab exemplo Christi, per digressionem. à v. 1. & argumentum quartum, à paterna DEI Patris tractatione sub cruce bono animo toleranda à v. 4. II. Incipit alteram partem partis tertiæ principalis Epistolæ h. e. Speciales adhortationes seu præcepta; habetq; Præceptum I. & præcept. II. à v. 12. cum abstinentia à pugnantibus vitiis, à v. 15.*
 Quapropter etiam nos tantam habentes circumpositam nobis nubem testium, [a] onus deponentes omne, & circumstans peccatum, per patientiam curramus propositum nobis certamen.
 2. Respicientes in fidei ducem & consummatorem, JESUM, qui pro proposito sibi gaudio sustinuit crucem, ignominiam contemnens, inque dextrâ throni DEI consedit.
 3. Considerate enim Eum, qui tantam sustinuit à peccatoribus contra Seipsum contradictionem, ne defatigemini, animis vestris deficientes.
@@ -338,7 +338,7 @@ Quapropter etiam nos tantam habentes circumpositam nobis nubem testium, [a] onus
 29. Nam etiam [k] DEUS noster (est) ignis consumens.
 
 ## CAP. XIII.
-{summary omitted}
+*Habet Partes etiam duas. I. Est continuatio præceptorum adhortationis specialis sup. Cap inceptorum: habetq; præcept. III. IV. V. VI. VII. IIX. IX. II. Est totius Epistolæ conclusio: per petitum, votum, captationem benevolentiæ, nuntium, promissionem, salutationem, signum Apostolicum Apostoli. à v 18.*
 Fraterna [a] charitas maneat.
 2. Hospitalitatis [b] nolite oblivisci: per hanc enim quidam nescientes hospitio exceperunt Angelos.
 3. Mementote vinctorum, tanquam simul vincti: (&) malè habentium, tanquam qui & ipsi estis in corpore.

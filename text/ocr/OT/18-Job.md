@@ -3,7 +3,7 @@
 <!-- p. (688) | phys 712 | good -->
 # IJOB.
 ## CAPUT I.
-{summary omitted}
+*Commendatur I. Ijobi pietas, & felicitas quoad liberos & facultates. à. v. 1. II. Cura in expiandis & sanctificandis liberis convivantibus. à v. 4. Eum tamen III. Satanas apud Jehovam calumniatur, tanquam hypocritam. à v. 6. Et IV. potestatem in omnia, quæ habebat, obtinet à Jehovah. v 12. Unde V. Ijobo pereunt liberi. v. 13. 18. 19. boves & pueri. v. 14. 15. grex & pueri. v. 16. cameli & pueri. v. 17. super quibus omnibus tamen lugens impatientiâ non peccat. à v. 20.*
 Vir fuit in terra Uz, Jjob nomen ejus: & fuit vir hic perfectus, & rectus, & timens DEI, & recedens à malo.
 2. Et nati fuerant illi septem filii, & tres filiæ.
 3. Et fuere pecuaria ejus, septem millia pecudum, & tria millia camelorum, & quingenta juga boum, & quingentæ asinæ, & famulitium multum valdè: & fuit vir hic magnus præ omnibus filiis orientis.
@@ -32,7 +32,7 @@ cœlo, & succendit gregem & pueros, & comedit illos: & ereptus sum tantùm ego s
 22. In omni hoc non peccavit Ijobus; neque reddidit absurditatem DEO.
 
 ## CAP. II.
-{summary omitted}
+*Satanas I. iterùm calumniatur Ijobum apud Jehovam. à v. 1. A quo II. obtinet permissionem percutiendi Ijobum ulcere malo à pede ad verticem usque. à v. 6. Neq, tamen III. Ijobus peccavit impatientia; licet etiam ab uxore impatiente incitatus. à v. 8. Visitatus IV. à tribus amicis, cum illis in cinere sedit lugens & tacitus. à v. 11.*
 POsteà fuit dies, cùm venerunt filii DEI, ad standum juxta JEHOVAM: & venit etiam Satan in medio eorum, ad standum juxta JEHOVAM.
 2. Dixit ergò JEHOVAH ad Satanam; unde venis? Et respondit Satanas JEHOVÆ, & dixit; à vagando per terram, & ab ambulando per eam.
 3. Respondit autem JEHOVAH ad Satanam; num posuisti cor tuum super servum Meum Ijobum? quia non (est) sicut ille in terra, vir perfectus & rectus, timens DEI, & recedens à malo: Et adhuc firmiter tenet perfectionem suam, & (tu) incitasti Me, ut perderem eum frustrà.
@@ -50,7 +50,7 @@ venirent, ad condolendum ipsi, & ad consolandum ipsum.
 13. Et sederunt cum ipso in terram septem dies, & septem noctes: & non (erat) loquens ad ipsum verbum; quia viderunt, quòd magnus esset dolor (ejus) valdè.
 
 ## CAP. III.
-{summary omitted}
+*Ijobus cùm nullum audiret ex amicis solatium, tandem impatientiâ victus maledicit. I. diei nativitatis suæ. à v. 1. Ut & II. nocti conceptionis. à v. 6. Vultq; III. non natus esse, aut ab utero mortuus esse. à v. 10. Idq; IV. ob magna & multa mala sua: à quibus nulla illi requies. à v. 20.*
 Posteà aperuit Ijobus os suum, & maledixit diei suo.
 2. Et respondit Ijobus, & dixit;
 3. [a] Pereat dies, in quo natus sum: & nox, (de qua) dixerit (quis;) conceptus est (in ea) mas.
@@ -79,7 +79,7 @@ Posteà aperuit Ijobus os suum, & maledixit diei suo.
 26. Nondum habeo pacem, & nondum tranquillus sum, & nondum quiesco, cùm venit commotio (nova.)
 <!-- p. 691 | phys 715 | good -->
 ## CAP. IV.
-{summary omitted}
+*Eliphasus, primus Amicus Ijobi, respondet ad impatientis verba ita, ut I. ejus impatientiam reprehendat. à v. 1. Et II. ex falsa de Ijobo opinione, quasi seipsum nimis justum & sanctum putet, DEUM autem in puniendo se injustum, probare conatur, quòd DEUS neminem innocentem, sed tantùm nocentes affligat. à v. 6. Quod probat 1. ex nocturna aliqua sua visione. à v. 12.*
 Tum respondit Eliphasus Themanita, & dixit;
 2. Num suscipiemus verbum ad te, (qui) impatiens es? & temperare sibi à verbis quis poterit?
 3. Ecce, castigasti multos: & manus remissas confirmasti.
@@ -103,7 +103,7 @@ Tum respondit Eliphasus Themanita, & dixit;
 21. Nonne translata est excellentia ipsorum, (quæ erat) in ipsis? moriuntur, & non in sapientia?
 
 ## CAP. V.
-{summary omitted}
+*Continuat Eliphasus sermonem suum ita, ut I. Thesin suam contra Ijobum probet 2. ex consensu sanctorum. à v. 1. Probet 3. à propria experientia. à v. 3. II. Ut suo exemplo Ijobum invitet ad ponendum patienter spem suam in DEI misericordia, non in propria justitia. à v. 8. Ut III. promittat illud facienti DEI ex malis liberationem, si utiq; peccaverit illi. à v. 16.*
 VOca, age, num est respondens tibi? & ad quem sanctorum respicies?
 2. Quia stultum interficiet ira: & effutientem occidet æmulatio.
 3. Ego vidi stultum radices agentem: sed maledixi habitaculo ejus in subitum.
@@ -135,7 +135,7 @@ VOca, age, num est respondens tibi? & ad quem sanctorum respicies?
 27. Ecce hoc: investigavimus illud, (&) verum est: audi hoc, & tu scito tibi.
 
 ## CAP. VI.
-{summary omitted}
+*Ijobus hoc & seq. Capite respondet ad sermonem Eliphasi. Et hoc quidem VI. Cap. exorditur I. sermonem suum cum quadam excusatione, à v. 1. Defendit II. justitiam nuperi mortis voti, & impatientiæ accusationem removet à se: tùm 1. votum repetendo, à v. 8. tùm 2. rationes addendo. v. 10. 11. 12. tùm 3. objectionem solvendo & retorquendo. à v. 13.*
 Respondit autem Ijobus, & dixit;
 2. Utinam appendendo appenderetur ira mea: & calamitatem meam in bilancibus tollerent simul.
 3. Nunc enim præ arena marium gravis est: proptereà absorpserunt verba mea.
@@ -169,7 +169,7 @@ Respondit autem Ijobus, & dixit;
 30. Num (enim) in lingua mea erit iniquitas? num palatus meus non intelliget calamitates?
 
 ## CAP. VII.
-{summary omitted}
+*Hoc Capite VII. Ijobus responsionem ad Eliphasi sermonem ita continuat, ut I. suam de non convenienti DEO afflictione fidelium ultra communem sortem hominum sententiam defendat. à v. 1. II. Communem hominum sortem satis gravem describat. v. 1, 2. III. Suo exemplo amplificet. à v. 3. IV. DEO proponat, & quodammodo exprobret. à v. 7.*
 Nonne conditio servilis homini (est) super terra? & sicut dies mercenarii dies ejus (sunt?)
 2. Sicut servus, suspirat umbram: & sicut mercenarius, expectat opus suum.
 3. Sic pro hæreditate dati sunt mihi menses vanitatis: & noctes laboris præpararunt mihi.
@@ -194,7 +194,7 @@ Nonne conditio servilis homini (est) super terra? & sicut dies mercenarii dies e
 21. Quare, inquam, non remittis prævaricationem meam? & præterire facis iniquitatem meam? quia mox in pulvere jacebo, & visitabis me, ut non sim.
 
 ## CAP. IIX.
-{summary omitted}
+*Bildadus, alter Ijobi amicus, succedit Eliphaso contra Ijobum disputando. Ubi I. Bildadi de sententia Ijobi judicium; quasi DEUM accuset interversi judicij & justitiæ; cùm tamen justè ipsum afflixerit. à v. 1. Quare II. Bildadus Ijobum ad pietatem & pœnitentiam hortatur, duobus argumentis: priori, ab utili. à v. 5. Posteriori, ab inutili, ex antiquitate deducto. à v. 8. quibus tandem concluditur. à v. 20.*
 ET respondit Bildad Schuchita, & dixit:
 2. Quousque loqueris ista? & spiritus (viri) vehementis (erunt) verba oris tui?
 3. Num DEUS pervertet judicium? & num Fulminator (Omnipotens) pervertet justitiam?
@@ -220,7 +220,7 @@ ET respondit Bildad Schuchita, & dixit:
 22. Osores tui induantur pudore, & tabernaculum impiorum non sit.
 
 ## CAP. IX.
-{summary omitted}
+*Incipit hoc Capite responsio Ijobi ad Bildadi sermonem. In qua I. ostendit, statum controversiæ à Bildado malè formatum. v. 1. Quod probat 1. consensus sui professione. v. 2. 2. Prolixa sententiæ propositione & confirmatione. à v. 2. II. Statum controversiæ rectè format Et quidem 1. propriæ sententiæ confessione. v. 22. Exceptionis 2. occupatione. v. 23. 24. Antiquæ 3. querelæ repetitione. à v. 25.*
 ET respondit Ijob, & dixit;
 2. Certè novi, quòd ita (se res habeat:) & (in) quo justificabitur homo cum DEO?
 3. Si voluerit contendere cum Illo: non respondit Ipsi unâ (vice) ex millibus.
@@ -259,7 +259,7 @@ ET respondit Ijob, & dixit;
 35. (Tunc) loquar, & non timebo Eum; quia non sic ego (sum) apud me.
 
 ## CAP. X.
-{summary omitted}
+*Hoc Capite Ijobus querelas antiquas, jam Cap. IX. cœptas erga DEUM effundit, petendo I. se non tractari, ut impium. v. 1. 2. II. Petitionis reddendo rationes. (1) quia non sit impius. v. 2. (2) DEUS futurus injustus. à v. 3. (3) Imò crudelis. v. 7. 8. (4) Ijobus fragilis homo. v. 9. (5) quem olim multis beneficiis affecerit: quorum nunc obliviscatur. à v. 10. (6) Cujus etiam dies breves. v. 20.*
 Pertæsa est anima mea vitæ meæ: relinquam super me querelam meam: loquar in amaritudine animæ meæ.
 2. Dicam ad DEUM; ne condemna me: notum fac mihi, propter quid litem mihi intendas.
 3. Num volupe Tibi (est,) ut opprimas, ut projicias laborem manuum Tuarum? cùm tamen super consilio impiorum appareas.
@@ -285,7 +285,7 @@ Pertæsa est anima mea vitæ meæ: relinquam super me querelam meam: loquar in a
 22. Terram obscuritatis, sicut caligo, (&) umbræ mortis, & sine ordinibus: & (quæ) illuminatur sicut tenebræ.
 
 ## CAP. XI.
-{summary omitted}
+*Zophar, tertius Iiobi amicus, Iiobum aggreditur. In cujus sermone notandum I. Exordium à necessitate respondendi Ijobo; cum rationibus. à v. 1. II. Propositio, statum controversiæ comprehendens. v. 4. III. Confirmatio duobus argumentis instituta (1) ab ignorantiâ occultorum DEI. à v. 5. (2) à conscientia Ijobi testimonio. v. 13. IV. Conclusio, per admonitionem ad pœnitentiam. à v. 14.*
 Et respondit Zophar Naamatheus, & dixit;
 2. Num multitudini verborum non respondebitur? & num vir labiorum justificabitur?
 3. Mendacia tua homines tacebunt? & subsannabis, & non (erit) in ruborem dans?
@@ -311,7 +311,7 @@ securè cubabis.
 20. Sed oculi impiorum consumentur: & effugium peribit ab illis, & spes eorum (erit sicut) halitus animæ.
 
 ## CAP. XII.
-{summary omitted}
+*Zophari Ijobus prolixo sermone respondet. Capp. XII. XIII. XIV. comprehenso. Cujus in hoc Cap. XII post breve exordium. à v. 1. Est I. pars; scil. Theseos Ijobi à Zophare impugnatæ defensio. Ubi 1. Theseos clarior propositio, à v. 4. 2. Theseos operosa probatio. (1) ex gubernatione creaturarum irrationalium. à v. 7. (2) Ex experientia in rebus humanis, à v. 11.*
 ET respondit Ijob, & dixit;
 2. Certùm (scil.) quòd vos (sitis) populus, & vobiscum moritura sit sapientia.
 3. Etiam mihi cor (est,) sicut vobis: non abjectus (sum) ego præ vobis: & cum quo non (sunt, sicut ista?
@@ -339,7 +339,7 @@ ET respondit Ijob, & dixit;
 25. Palpant tenebras, & non (est ipsis) lux: & errare facit eos, sicut ebrium.
 <!-- p. 699 | phys 723 | good -->
 ## CAP. XIII.
-{summary omitted}
+*Caput hoc habet Ijobi ad Zopharem responsionis continuationem. Et quidem I. Partem alteram, quæ est Zopharis & sociorum reprehensio. Cujus 1 Transitio à v. 1. 2. momenta, à v. 4. 3. Reprehensionis conclusio, à v. 13. II. Partem tertiam: quæ est Ijobi cum DEO colloquium. à v. 17. In quo 1. Exordium. v. 17. 2. Theseos positio. v. 18. 3 Theseos confirmatio. à v. 19. Per argumenta (1) quòd Ijobus gravia contra conscientiam peccata non habeat. v. 23. (2) quod tantùm ob peccata infirmitatis castigetur gravissimè, & inclementer: cum communi hominum miseria satis castigentur. à v. 24.*
 Ecce, omnia vidit oculus meus: audivit auris mea, & intellexit sibi.
 2. Sicut scire vestrum, scio etiam ego: non cado ego præ vobis.
 3. Veruntamen ego ad Fulminatorem (Omnipotentem) loquar: & cum DEO disceptare volo.
@@ -370,7 +370,7 @@ Ecce, omnia vidit oculus meus: audivit auris mea, & intellexit sibi.
 28. Cum quævis tamen sicut putredo veterascat: (&) sicut vestem comedat eam tinea.
 <!-- p. 700 | phys 724 | good -->
 ## CAP. XIV.
-{summary omitted}
+*Communis hominum miseria I. describitur ulterius hoc Capite. v. 1. 2. 3. exponendo 1. quòd nemo seipsum facere queat. v. 4. 2. quòd hominis definiti dies. v. 5. 6. Tandem sermo II. concluditur precibus & precum rationibus.*
 Homo (est) natus ex muliere, brevis dierum, & fatur commotionis.
 2. [a] Sicut flos exit, & succiditur; & fugit sicut umbra, nec subsistit.
 3. Etiam super hunc aperis oculos Tuos? & me trahis in judicium Tecum?
@@ -395,7 +395,7 @@ Homo (est) natus ex muliere, brevis dierum, & fatur commotionis.
 22. Tantùmmodò caro ejus super ipso dolebit? & anima ejus super ipso lugebit?
 
 ## CAP. XV.
-{summary omitted}
+*Eliphasus Ijobum convincere conatur; natum muliere non esse purum aut justum: quod ad rem non est. Probat 1. à comparatis imparibus; Angelis, cœlis, hominibus. à v. 1. II. Exceptioni respondet. à v. 17. probando; DEUM solos impios ante annos perdere 1. ex consensu Veterum. à v. 18. ex propria 2. experientia. v. 17. 20. sqq. Cujus infelicis sortis III. rationes reddit. à v 25.*
 ET respondit Eliphas Themanita, & dixit;
 2. Num sapiens respondebit sapientiam venti? & implebit Euro ventrem suum?
 3. (Ad) arguendum sermone; (qui) non prodest? aut verbis, quibus non proficit?
@@ -435,7 +435,7 @@ ET respondit Eliphas Themanita, & dixit;
 35. (Propter) [c] concipere laborem, & parere iniquitatem: & (proptereà quòd) venter eorum parat dolum.
 <!-- p. 702 | phys 726 | good -->
 ## CAP. XVI.
-{summary omitted}
+*Ijobus ita respondet Eliphaso, ut post I. Exordium in genere illi oppositum. à. v. 1. Tractet II. suam causam. Et quidem 1. querela; de (1) dolorum suorum pertinacia. v. 5. 6. eorundem (2) effectu duplici. à v. 7. 3. Provocatione ad DEUM prolixâ. Cujus notanda (1) Ratio. v. 20. (2) Finis duplex. à v. 21.*
 ET respondit Ijob, & dixit;
 2. Audivi, sicut hæc, multa: consolatores molestiæ omnes vos.
 3. Num finis verbis venti? aut quid cogit te, quòd respondes?
@@ -460,7 +460,7 @@ ET respondit Ijob, & dixit;
 22. Quia anni pauci veniunt: & viam, (in qua) non revertar, iturus sum.
 
 ## CAP. XVII.
-{summary omitted}
+*Respondet Ijobus Eliphaso ita, ut I. Momenta sua ad DEUM provocationis reddat. Quorum 1. à vitæ brevitate Cap. XVI. v. 22. Cap. XVII. v. 1. 2. ab indignis amicorum illusionibus. v. 2. 3. à sponsione Messiæ. v. 3. 4. à sociorum cæcitate. à v. 4. 5. à proditione eorundem. v 5. II. Provocet ad pios. à v. 8. III. Refutet vanam amicorum consolationem. à v. 10.*
 SPiritus meus (ita) corruptus (est, ut) dies mei sint extincti, (&) sepulchra mihi (sint.)
 2. Annon ludificationes (sunt) mecum? & (annon) in exacerbatione eorum pernoctat oculus meus?
 <!-- p. 703 | phys 727 | good -->
@@ -480,7 +480,7 @@ SPiritus meus (ita) corruptus (est, ut) dies mei sint extincti, (&) sepulchra mi
 16. (Ad) vectes inferni descendent: si simul (erunt) super pulvere, (tùm) quies (erit.)
 
 ## CAP. XIIX.
-{summary omitted}
+*Hoc Capite alter Bildadi sermo habetur. In quo not. I. Exordium 1. indignantis. v. 1. 2. suadentis. v. 2. Utriusq; 3. Causam reddentis. v. 3. II. Causa Bildadi defensio. In qua est 1. Ijobi redargutio. v. 4. Theseos 2. propria defensio. à v. 5. Conclusio 3. Per recapitulationem. v. ult.*
 ET respondit Bildadus Schuchita, & dixit;
 2. Quousque (tandem) imponetis fines verbis? attendetis, & posteà loquemur?
 3. Quare reputabimur, sicut bestia? fordebimus in oculis vestris?
@@ -505,7 +505,7 @@ ET respondit Bildadus Schuchita, & dixit;
 21. Hæ sanè (sunt) habitationes iniqui: & hujusmodi (est) locus (ejus, qui) non novit DEUM.
 
 ## CAP. XIX.
-{summary omitted}
+*Ijobus Bildado, & sociis simul, respondet. I. Per justam exprobrationem. à v. 1. in qua est 1. querela de illatis injuriis, quasi sit hypocrita. v. 2. Ejusq; 2. justitia. v. 3. Et 3. Finis. v. 2. II. Per solidam exceptionis refutationem. Ubi 1. Exceptio sociorum. v. 4. Hujus 2. Refutatio: facta (1) disputando ex concessione, & negando consequentiam ex variis rationibus. à v. 4. 5. sqq. (2) contradicendo, se non errasse: quod per editam egregiam confessionem probat. à v. 23.*
 ET respondit Ijobus, ac dixit;
 2. Quousque defatigabitis animam meam? & obtundetis me verbis?
 3. His decem vicibus ignominiâ affecistis me: non erubescitis, obfirmastis vos.
@@ -539,7 +539,7 @@ sempiternum in saxo incidantur.
 29. Timete vobis à gladio: quia ira (obveniet) iniquitatibus gladii; ut cognoscatis, quòd (sit) judicium.
 
 ## CAP. XX.
-{summary omitted}
+*Zopharis in oratione hac altera occurrit I. Exordium cum rationibus, quare tacere nequeat. à v. 1. II. Propositio: castigatio ignominiæ suæ & sociorum, involuta. v. 3. III. Confirmatio; per rationes varias, sed valdè abludentes; præsupponendo, quasi Ijobus impius & hypocrita esset, ideoque, ut alij impij, puniretur. à v. 4. IV. Conclusio Epiphonematica, v. 29.*
 ET respondit Zophar Naamathæus, & dixit;
 2. Idcircò cogitationes meæ faciunt me respondere: & quidem propter festinare meum, (quod) in me.
 3. Castigationem ignominiæ meæ audio: & Spiritus (DEI) ex intelligentia mea respondebit pro me.
@@ -572,7 +572,7 @@ ET respondit Zophar Naamathæus, & dixit;
 29. Hæc (est) pars hominis impii à DEO, & hæreditas sermonis (famæ) ejus à DEO.
 
 ## CAP. XXI.
-{summary omitted}
+*Jobus respondet Zophari: juxta v. 1. In cujus responsione rursus occurrit I. Exordium, concilians attentionem aliquot rationibus. à v. 2. II. Propositio: Non omnes impios à DEO reddi infelices, licet multos: nec omnes pios felices; licet aliquos. à v. 7. III. Confirmatio: per prolixam expositionem sortis tàm impiorum quàm piorum. à v. eod. IV. Conclusio: vanissimam esse sociorum consolationem. v. ult.*
 ET respondit Ijobus, ac dixit;
 2. Audite audiendo sermonem meum, & sit hic (sermo meus) consolationes vestræ.
 3. Ferte me, & ego loquar: & postquam locutus fuero, subsannato.
@@ -611,7 +611,7 @@ domo ejus post eum? & numerus mensium ejus dimidiabuntur.
 33. Dulces sunt illi glebæ scrobis: & post se omnem hominem trahit, & ante ipsum non (est) numerus.
 34. Quomodo ergò consolamini me vanitate? & responsiones vestræ relicta est prævaricatio?
 ## CAP. XXII.
-{summary omitted}
+*Redit ordo disputandi ad Eliphasum: qui causam sic agit, ut I. ostendere conetur, Ijobum nihil apud DEUM efficere, quantocunq; etiam cum affectu se justificet: idq; variis argumentis. à v. 2. II. Ut dehortetur Ijobum à vita priori impia; quam tamen non habuit. à v. 15. III. Ut eum hortetur ad pœnitentiam & pacem cum DEO; quâ verò adhortatione, ejusque rationibus apud Ijobum opus non fuit. à v. 21.*
 ET respondit Eliphasus Themanita, & dixit;
 2. Num DEO utilis erit vir? quum utilis (vir) fuerit apud se (se judice,) (tanquam) prudenter agens.
 3. Num beneplacitum (est) Fulminatori (Omnipotenti,) quum justus es (apud te ipsum?) Et num lucrum (est tibi ab Omnipotente,) quum integras feceris (esse contenderis) vias tuas?
@@ -646,7 +646,7 @@ ET respondit Eliphasus Themanita, & dixit;
 30. (Et) eripiet non innocentem: & eripietur propter puritatem manuum tuarum.
 
 ## CAP. XXIII.
-{summary omitted}
+*Responsiò Ijobi ad sermonem Eliphasi præcedentem duobus Capitibus XXIII. & XXIV. continetur, Cujus in hoc Cap. XXIII. habetur I. Exordium; quod brevissimum est, de injustâ sui & sermonum suorum condemnatione. à v. 2. II. Appellatio ad tribunal DEI; ejusd. Forma, Animus, Causa. à v. eod. III. Confutatio objectionum. Quarum 1. Si Ijobus justus, quare ergò a DEO non absolvatur, sed affligatur. v. 8. 9. 2. Ad quam Ijobus variis rationibus respondet, usque ad sin. cap.*
 ET respondit Ijob, & dixit;
 2. Etiam hodiè exacerbatio (est) sermo meus: manus mea (h. e. plaga mea) gravior redditur per (vel propter) gemitum meum.
 3. Quis dabit, (ut) sciam & inveniam Eum? irem usque ad sedem Ejus.
@@ -668,7 +668,7 @@ Illum faciet? & anima Ejus cupit, & facit.
 17. Quòd non sum excisus ante tenebras: sed (omnia) coràm me operit caligo.
 
 ## CAP. XXIV.
-{summary omitted}
+*Continuatur sermo Ijobi sup. Cap. XXIII. cœptus. Cùmque in Parte III. quæ est confutatio Objectionum ad Objectionem I. inter alia Perturbationis cogitationum mentionem fecerit; eas hoc Cap. XXIV. exponit I. cum rationibus. à v. 1. Subjungitur II. responsio ad Objectionem II. quasi DEO nec displiceat, nec puniat idem scelera impiorum. à v. 12. Finitur III. sermo Conclusione, quæ confidentiâ plena est. v. ult.*
 Quare à Fulminatore (Omnipotente) non absconduntur tempora? & (quare) cognoscentes Eum non vident dies Ejus?
 2. (Quare qui) terminos movent; gregem rapiunt, & pascunt?
 3. (Quare) asinum pupillorum abducunt? & pignerantur bovem viduæ?
@@ -697,7 +697,7 @@ Quare à Fulminatore (Omnipotente) non absconduntur tempora? & (quare) cognoscen
 25. Quòd si non (ita est,) quis mendacem faciet me? & ponet in nihilum sermonem meum?
 
 ## CAP. XXV.
-{summary omitted}
+*Bildadus, qui hoc Capite loquitur, veterem suam cramben recoquit. Nam I. denuò hunc controversiæ statum ponit: An Ijobus DEO sit justior? Et II. quasi Ijobus hoc affirmasset, contradicit illi. Suamque III. Negativam confirmat: quia nullus homo justificatur cum DEO. v. 4. Probat IV. antecedens suum. 1. à benefica DEI gubernatione. v. 2. & 3. 2. à sanctitate DEI summa. v. 5. 6.*
 ET respondit Bildadus Schuchita, & dixit;
 2. Imperium & terror cum Ipso (est:) faciens (est tamen) pacem in excelsis Suis.
 3. Num est numerus turmis Ejus? & super quem non surgit lux (Solis) Ejus?
@@ -706,7 +706,7 @@ ET respondit Bildadus Schuchita, & dixit;
 6. Quantò minus homo, vermis? & filius hominis, lumbricus?
 
 ## CAP. XXVI.
-{summary omitted}
+*Respondet Ijobus Bildado ita, ut ostendat, non minus se nosse, quàm socios, nullum hominem, nec seipsum justum esse propriâ justitiâ in articulo Justificationis: abludi ergò à sociis à quæstione. Partes sermonis tres sunt. I. Exordium salsum: in quo ridet Bildadum, illique indignatur. à v. 2. II. Narratio de majestate Divina: tum à magnitudine ejus. à v. 5. tùm ab operibus egregiis. à v. 7. III. Conclusio, quod minor sit nostra scientia eâdem.*
 ET respondit Ijobus, & dixit;
 2. Quantum adjuvisti (eum, cui) non (est) robur? servasti brachium, (cui) non (est) fortitudo?
 3. Quantopere consuluisti (ei, cui) non (est) sapientia? & prudentiam quoad multitudinem ostendisti?
@@ -723,7 +723,7 @@ ET respondit Ijobus, & dixit;
 14. En, hæ (sunt) extremitates viarum Ejus: & quàm exiguus (est) sonus verbi, (qui) auditus est de Eo? & tonitru potentiarum Ejus quis intelliget?
 <!-- p. 711 | phys 735 | good -->
 ## CAP. XXVII.
-{summary omitted}
+*Hoc Cap. XXVII. & seq. Cap. XXIIX. hoc agit, ut à se suspicionem removeat, quasi missa pietate impietatem secuturus esset. Et hoc Capite comparationem instituit inter se & socios; minus id se, quàm socios & inimicos, facturum esse. à v. 2. Id quod rationibus confirmat; imprimiùs à damnis & incommodis impietatis. à v. 8. tùm spiritualibus, à v. eod. tùm corporalibus. à v. 11.*
 ET addidit Ijobus attollere proverbium suum, & dixit;
 2. Vivit DEUS, (qui) amovit judicium meum; & Fulminator (Omnipotens,) (qui) amaritudine affecit animam meam:
 3. Quòd, quamdiu anima mea (erit) in me: & (quamdiu) spiritus DEI in naso meo;
@@ -749,7 +749,7 @@ ET addidit Ijobus attollere proverbium suum, & dixit;
 23. Plaudet (justus & innocens) super illo manibus suis: & sibilabit super illo è loco illius.
 
 ## CAP. XXIIX.
-{summary omitted}
+*Ijobus confirmans, quod pietatem nunquam dimissurus sit, rationem porrò hoc capite sumit à præstantia pietatis, qua vera est sapientia. Quæ tanta est, ut, cum res variæ & mirandæ in natura, tamen inveniantur, cognoscantur, perficiantur. à v. 1. illa sola in rerum natura non inveniatur, nec ex propriis viribus acquiratur; sed ut bonum supernaturale à solo DEO detur. à v. 12.*
 ESt enim argento exitus: & locus auro, (ubi) fundunt (illud.)
 2. Ferrum è terra sumitur: & lapidem (terra) fundit æneum.
 3. Terminum posuit (DEUS) tenebris,
@@ -782,7 +782,7 @@ ESt enim argento exitus: & locus auro, (ubi) fundunt (illud.)
 28. Et dicit homini; En, [b] timor Domini est sapientia, & recedere à malo intelligentia.
 
 ## CAP. XXIX.
-{summary omitted}
+*Ultimus Ijobi sermo tribus Capitibus contentus ab hoc Cap. XXIX. incipit. Et describit Ijobus in eo Veteris sui status felicitatem. Quam laudat (1) à DEI custodia, directione & auxilio. à v. 2. (2) à familiæ multitudine & promtitudine. v. 4. (3) ab abundantiâ butyri & olei. v. 6. (4) ab honore in Republica. à v. 7. Cujus Causa, vitæ probitas in actionibus. à v. 12. Unde spes futuræ felicitatis illi nata. à v. 18.*
 ET addidit Ijobus attollere proverbium suum, & dixit;
 2. Quis dabit me secundùm menses antiquos; juxta dies, (quibus) DEUS custodiebat me.
 3. Quum splendere faceret lucernam Suam super capite meo: ad lucem Ejus ambularem (in) tenebris.
@@ -812,7 +812,7 @@ ET addidit Ijobus attollere proverbium suum, & dixit;
 25. Eligam viam eorum, & sedebo (in) capite (h. e. primo loco inter illos,) & habitabo sicut Rex in turma: quum lugentes consolatur.
 
 ## CAP. XXX.
-{summary omitted}
+*Post descriptam Cap. XXIX. Veteris status felicitatem, Ijobus hoc Cap. XXX. Præsentis status infelicitatem deplorat. Ubi I. Querelam instituit partim, de hominibus, junioribus, vilibus, nullius pretij & nominis; interim indignè ipsum tractantibus. à v. 1. partim, de DEO, auctoritatem ipsi auferente, impugnante, mutato in alium, persequente &c. à v. 11. II. Omnem culpam à se removet promerentem. à v. 24.*
 NUnc autem derident me parvi præ me quoad dies: quorum repudiavi patres, ad ponendum cum canibus gregis mei.
 2. Etiam virtus manuum eorum ad quid mihi? super iis periit senectus.
 3. In egestate & in fame (erat) solitaria, (tanquam eorum) qui fugiebant in desertum; (quibus) præterita nox vastitas & desolatio.
@@ -847,7 +847,7 @@ NUnc autem derident me parvi præ me quoad dies: quorum repudiavi patres, ad pon
 31. Et conversa est in luctum cithara mea; & organum meum in vocem flentium.
 
 ## CAP. XXXI.
-{summary omitted}
+*Incepit sub finem Cap. XXX. Ijobus removere omnem culpam a se, qua præsentis infelicis status miseriam promeruisset. Continuat ergò, quod incepit, porrò hoc Capite ita, ut plurimas ejusmodi causas promerentes recenseat, omnesque à se removeat. a v. 1. usq; ad finem Cap.*
 [a] FOedus pepigi oculis meis, (dicendo ad animum meum; Et (a) quid adverterem (illis) ad virginem?
 2. Quæ enim portio DEI (iis, qui advertunt ad virgines) desuper: & hæreditas Fulminatoris (Omnipotentis) ex altis?
 3. Nonne exitium (venit) perverso? & abalienatio operatoribus iniquitatis?
@@ -894,7 +894,7 @@ annuntiarem illi: sicut ducem adjungerem eum (mihi.)
 40. Pro tritico exeat spina; & pro hordeo labrusca. Finiunt verba Ijobi.
 
 ## CAP. XXXII.
-{summary omitted}
+*Producitur hoc & seq. Cap. XXXIII. Elihu, quartus Ijobi amicus, cum sermone illius primo. Et in hoc quidem Cap. XXXII. habetur I. Historica Relatio de Elihu. Quis (1) fuerit. à v. 1. (2) qua sermonis occasio. v. 1. 3. (3) Causa impulsiva. v. 2. 3. (4) tempus. v. 4. (5) Institutum. v. 6. II. Sermonis Elihu Exordium. In quo (1) Causa prioris silentij. v. 6. 7. (2) Causa contrarij instituti. à v. 8. (3) Principium disputandi. v. 13. (4) Attentionis excitatio, cum argumentis. à v. 21. usq; Cap. seq. v. 1. & seqq.*
 ET cessaverunt tres viri isti à respondendo Ijobo (super hoc,) quòd ille justus (esset) in oculis suis.
 2. Exarsit autem ira Elihu, filii Barachelis, Busitæ, è familiâ Ram: in Ijobum exarsit ira ejus; super eo, quòd justificaret animam suam magis, quàm DEUM.
 3. Et in tres socios ejus exarsit ira ipsius, super (eo,) quòd non invenissent responsum, & condemnassent Ijobum.
@@ -920,7 +920,7 @@ ET cessaverunt tres viri isti à respondendo Ijobo (super hoc,) quòd ille justu
 22. Quia non novi, (si) cognominarem me, brevi auferat me Factor meus.
 
 ## CAP. XXXIII.
-{summary omitted}
+*Hoc Capite post finitum v. 1. sqq. sermonis Exordium, Elihu I. proponit Thesin Ijobi refutandam. à v. 8. II. Istam Ijobi Thesin refutat rationibus: tùm à Magnitudine, tùm à Libertate, tùm à Majestate DEI, tùm à revelationibus DEI per somnia & inprimis castigationes. à v. 12. III. Concludit. à v. 31.*
 Cæterùm audi, quæso, Ijob, sermones meos, & omnia verba mea auribus percipe.
 2. Ecce, quæso, aperiam os meum; loquetur lingua mea in palato meo.
 3. Rectitudo cordis mei (erunt) verba mea: & scientiam labiorum meorum (quod attinet,) purum loquentur.
@@ -958,7 +958,7 @@ ne transiret in foveam: & vita ejus lucem videbit.
 33. Si non, tu audi me: tace, & docebo te sapientiam.
 
 ## CAP. XXXIV.
-{summary omitted}
+*Hoc in Capite alter Elihu sermo continetur. Cujus not. I. Exordium, per compellationem seu invitationem ad audiendum. à v. 1. II. Propositio Theseos refutandæ; de Justitia Ijobi, sed ablato à DEO judicio. à v. 5. III. Theseos istius refutatio per graves inprimis tres rationes. à v. 7. IV. Conclusio. à v. 32.*
 ET respondit Elihu, & dixit;
 2. Audite sapientes verba mea, & scientes advertite aures mihi.
 3. Quia auris sermones probat, sicut palatus gustat (cibum) ad comedendum.
@@ -999,7 +999,7 @@ ET respondit Elihu, & dixit;
 37. Quia addit super peccatum suum prævaricationem: inter nos complodit (manus:) & multiplicat verba sua adversus DEUM.
 
 ## CAP. XXXV.
-{summary omitted}
+*Tertius sermo Elihu hoc Capite continetur. In quo tacitam Ijobi Thesin, quasi DEUS cum scandalo hominum videatur peccatis delectari, & aliquid utilitatis inde capere, refutat. I. Ostensione, quòd DEUS nihil damni aut utilitatis sive ex pietate sive ex impietate hominum capiat. à v. 1. II. Expositione: quòd DEUS ipse scandalum occupet & removeat. à v. 9.*
 ET respondit Elihu, ac dixit;
 2. Num hoc cogitasti pro judicio? (num propter hoc) dixisti; justitia mea major (est,) quàm DEI?
 3. Quòd dicas (ad DEUM;) Quid prodest Tibi? (Per) quid adferam (Tibi) commodum de peccato meo?
@@ -1018,7 +1018,7 @@ ET respondit Elihu, ac dixit;
 16. Ijobus itaque (cum) vanitate (vanè) aperit os suum: (&) sine scientia verba multiplicat.
 <!-- p. 720 | phys 744 | good -->
 ## CAP. XXXVI.
-{summary omitted}
+*Hoc Cap. XXXVI. & seq. Cap. XXXVII. quartus & ultimus sermo Elihu habetur. Cujus in hoc Capite continetur. I. Exordium, ad excitandam attentionem directum, à v. 1. II. Propositio in eodem involuta; de Providentia DEI justa maximè circa salutem hominum; & in specie, de afflictione. v. 2. 3. III. Propositionis Expositio: tum generalis, quomodo DEUS se gerat erga quosvis homines. à v. 5. tum specialis, quomodo se gerat erga eos, quos castigat. à v. 8. tum specialissima, quomodo erga Ijobum. à v. 16.*
 ET addidit Elihu, & dixit;
 2. Expecta me paulisper, & annuntiabo tibi, quia adhuc pro DEO (sunt mihi) sermones.
 3. Afferam scientiam meam inde à longinquo: & Factori meo dabo justitiam.
@@ -1055,7 +1055,7 @@ ET addidit Elihu, & dixit;
 33. Annuntiat (DEUS) de Se cogitationem Suam; etiam super pecudem ascendentem.
 
 ## CAP. XXXVII.
-{summary omitted}
+*In hoc Cap. XXXVII. continuat Elihu sermonem suum Cap. XXXVI. cœptum. Et quidem I. specialissimam Expositionem, quomodo se DEUS gerat erga Ijobum, inprimis in præsenti afflictione, absolvit. à v. 1. Post quam II. concludit per summariam vera sententiæ expositionem. à v. 21.*
 Etiam ad hoc trepidat cor meum, & subsilit è loco suo.
 2. Audite audiendo iram vocis Ejus, & eloquium, (quod) ex ore Ejus exit.
 3. Sub omne cœlum dirigit illud; & lucem ejus (h. e. fulgur) super alas terræ.
@@ -1083,7 +1083,7 @@ Etiam ad hoc trepidat cor meum, & subsilit è loco suo.
 24. Proptereà timebunt Eum homines: non respiciet ullos sapientes corde.
 
 ## CAP. XXXIIX.
-{summary omitted}
+*Hoc Cap. XXXIIX. & seq. Cap. XXXIX. prior DEI sermo ad Ijobum comprehenditur. In quo notandus 1. ipse DEI sermo. Ejúsque 1. Exordium breve Cap. XXXIIX. v. 1. 2. 2. Propositio involuta: Tu Ijobe, malè contendis hactenus contra me super ordine ad salutem molesto &c. 3. Confirmatio prolixa, comparatione Jehovæ & Ijobi constans, in rebus, in quibus Ijobus sapientiam DEI nullo modo assequi queat. Ubi producuntur inimitabilia DEI opera. à v. 4. usq; ad sin. h. cap.*
 ET respondit JEHOVAH Ijobo è nube procellosa, & dixit;
 2. Quis hic obtenebrans consilium, in verbis, (quæ sunt) sine scientia?
 3. Accinge, quæso, sicut vir, lumbos tuos: interrogabo te, & notifica Mihi.
@@ -1126,7 +1126,7 @@ ET respondit JEHOVAH Ijobo è nube procellosa, & dixit;
 38. Quum durescat pulvis in solidum: & glebæ conglutinentur.
 
 ## CAP. XXXIX.
-{summary omitted}
+*In hoc Cap. XXXIX. in sermone DEI continuatur I. productio operum DEI inimitabilium. à v. 1. in natura inprimis leonis. v. 1. 2. Corvorum. v. 3. Rupicapræ. à v. 4. Onagri. à v. 8. Monocerotis. à v. 12. Avis Renanim. à v. 16. Equi. à v. 22. Accipitris. v. 29. Aquilæ. à v. 30. II. Concluditur per inculcationem stultitiæ contendendi cum DEO. v. 34. 35. III. Subjicitur Ijobi ad sermonem DEI responsio. à v. 36.*
 Num venaris leoni prædam? & animam leunculorum exples?
 2. Quando incurvant se in habitaculis (suis:) sedent in lustro (suo) ad insidias.
 3. Quis [a] parat corvo cibum suum, quando pulli ejus ad DEUM clamant? (quando) errant sine cibo?
@@ -1170,7 +1170,7 @@ sua, & super pulvere calefacit illa.
 38. Semel locutus sum, sed non respondebo (amplius:) & secunda vice, sed non addam.
 
 ## CAP. XL.
-{summary omitted}
+*Hoc Cap. XL. cum XLI. habet alterum DEI ad Ijobum sermonem. v. 1. Quem hoc Caput ita incipit, ut contineat I. Ejus Exordium, Ijobum ad audiendum & respondendum excitans. v. 2. II. Propositionem: malum esse Ijobi de ordine DEI ad salutem judicium. v. 3. III. Confutationem Ijobi: iterùm per comparationem DEI & Ijobi. Ubi producitur (1) tonitru. v. 4. (2) humiliatio superborum. à v. 6. (3) Creatio Behemoth. à v. 10. (4) Leviathanis. à v. 20.*
 ET respondit DOMINUS Ijobo è procella, & dixit;
 2. Accinge, quæso, ut vir, lumbos tuos: interrogabo te, & notifica Mihi.
 3. Num etiam irritum facies judicium Meum; condemnabis Me, ut justus sis?
@@ -1202,7 +1202,7 @@ ET respondit DOMINUS Ijobo è procella, & dixit;
 28. Ecce (num) spes ejus fallet? num etiam ad visiones suas projiciet se?
 
 ## CAP. XLI.
-{summary omitted}
+*Hoc Cap. XLI. continuatur descriptio facturæ & naturæ Leviathanis. Cap. XL. cœpta. Et ita quidem per totum hoc Caput continuatur, ut tandem summa huc concedat, non esse similem ei beluam super terrâ & in mari. v. 24. Ut sit Rex omnium. v. 26.*
 Non(ne) crudelis (est,) quum (quis) excitat illum? & quis est, (qui) coràm Me consistet?
 2. [a] Quis prævenit Me, ut rependam (ei? nam quicquid est) sub toto cœlo, Meum est.
 3. Non tacebo membra ejus; & sermonem virium (ejus;) & gratiam conformationis ejus.
@@ -1231,7 +1231,7 @@ Non(ne) crudelis (est,) quum (quis) excitat illum? & quis est, (qui) coràm Me c
 25. Omne altum videt: ille rex (est) super omnes filios elationis.
 
 ## CAP. XLII.
-{summary omitted}
+*In hoc Cap. XLII. & ult. continentur Tria. I. Ijobi ad sermonem posteriorem DEI responsio. v. 1. In quâ (1) agnoscit omnipotentiam divinam. v. 2. (2) confitetur suos errores. v. 3. 4. (3) celebrat patientiam & apparitionem DEI. v. 5. (4) aversatur errores. v 6. II. Acta DEI cum sociis Ijobi tribus, reconciliandis per Ijobum. à v. 7. III. Insecuta Ijobi felicitas. à v. 10. (1) quoad restitutionem auctoritatis. à v. 10. (2) bonorum. v. 10. 12. (3) liberorum. à v. 13. (4) quoad longævitatem. v. 16. (5) posteritatem. ibid. (6) mortem beatam. v. ult.*
 ET respondit Ijobus JEHOVÆ, & dixit;
 2. Agnosco, quòd omnia possis, nec prohibeatur à Te (ulla) cogitatio:
 3. Quis ille (sit,) qui occultat consilium sine scientia: ideò enuntiavi, quæ non intelligebam; mirabilia præ me, quæ non sciebam, (dicens;)

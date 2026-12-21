@@ -269,7 +269,7 @@ Tum dixit ad ipsam Holophernes; confide mulier, ne timeas corde tuo, quia ego no
 4. Non enim est, qui injuria afficiet te, sed bene tecum aget, quemadmodum fit servis Domini mei Regis Nabuchodonosoris.
 5. Tum dixit ad ipsum Judith, suscipe verba servæ tuæ, & loquatur ancilla tua, coram facie tua, non enim annuntiabo mendacium Domino meo in nocte hac.
 6. Et si secutus fueris verba ancillæ tuæ, perfectè negotium faciet tecum DEUS, & non excidet Dominus meus ex institutis suis.
-7. Vivit enim Rex Nabuchodonosor totius terræ, & vivit robur illius, qui misit te in correctionem omnis animæ, quod non solum homines per te serviant ei, sed etiam bestiæ agri, & jumenta, & volatilia cœli per vires tuas vivent sub Nabuchodonodore & omni domo ejus.
+7. Vivit enim Rex Nabuchodonosor totius terræ, & vivit robur illius, qui misit te in correctionem omnis animæ, quod non solum homines per te serviant ei, sed etiam bestiæ agri, & jumenta, & volatilia cœli per vires tuas vivent sub Nabuchodonosore & omni domo ejus.
 8. Audivimus enim sapientiam tuam, & omnes solertias animæ tuæ, & annuntiatum est omni terræ, quod tu solus bonus in omni regno, & potens in scientia, & admirabilis in exercitibus belli.
 9. Jam verò verbum, quod locutus est Achior in consessu tuo, audivimus verba ejus, quia fecerunt suum eum viri Betylua, & annuntiavit ipsis
 <!-- p. 28 | phys 1224 | good -->

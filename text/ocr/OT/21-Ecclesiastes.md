@@ -3,7 +3,7 @@
 <!-- p. 852 | phys 876 | good -->
 # ECCLESIASTES.
 ## CAPUT I.
-{summary omitted}
+*Caput hoc duo habet. I. Titulum Libri: & in hoc tùm materiam libri, tùm Autorem. v. 1. II. Falsi summi Boni remotionem: quod à profanis hominibus ponitur in mundo & mundanis; quæ omnia tamen vana sunt. à v. 2. etiam sapientia humana si sola sit. à v. 12.*
 Verba Koheleth (h. e. Ecclesiastæ,) filii Davidis, Regis in Hierosolyma.
 2. Vanitas Vanitatum! dixit Koheleth (Ecclesiastes;) Vanitas vanitatum! omnia Vanitas.
 3. Quid (enim est) lucri homini in omni labore ejus, quo laborat sub Sole?
@@ -26,7 +26,7 @@ feci, & auxi sapientiam supra omnes, qui fuerunt ante me super Hierosolyma, & co
 18. Nam in multitudine sapientiæ (est) multitudo molestiæ: & (qui) addit (sibi) scientiam, addit dolorem.
 
 ## CAP. II.
-{summary omitted}
+*Superius Caput probavit vanitatem rerum mundanarum: quam hoc Cap. II. ita continuat, ut ostendat, I. Voluptates & delicias hominis corporales esse vanas, sine sapientia. v. 1. 2. Imò II. etiam cum sapientia conjunctas. à v. 3. III. Magnam vanitatis etiam partem esse, impossibilem operationem & absolutionem. à v. 24.*
 (Quare) dixi ego in corde meo; ito, age, tentabo te in lætitia: fruere ergò bono: sed, ecce, etiam hoc vanitas (est.)
 2. (Unde) risui dixi; Insanus (es;) & gaudio; quid (est,) quod (es) faciens?
 3. Quæsivi (porrò) in corde meo, augere vino carnem meam; ut cor meum tamen studeat sapientiæ, & apprehendat stultitiam, donec videam, quidnam bonum filiis hominis, quod faciant sub cœlo, numerum dierum vitæ eorum.
@@ -57,7 +57,7 @@ quòd pridem, (quoad) dies venturos, omne oblivioni traditum (est:) & quomodo mo
 26. Homini enim (utique,) qui bonus coràm Ipso, dat sapientiam, & scientiam, & lætitiam: sed peccatori dat molestiam congregandi, & colligendi; ut det ei, qui bonus coràm DEO. Etiam hoc (est) vanitas, & afflictio spiritus.
 
 ## CAP. III.
-{summary omitted}
+*Caput hoc partes tres habet. Quarum I. est vanitatis in impossibilitate operationis & consecutionis hominum consistentis (de qua Cap. II.) ulterior probatio. à v. 1. II. Veri summi Boni positio. à v. 12. III. Tertiæ partis Libri de offendiculis principium: in quo removentur trium casuum. à v. 15. Quorum (1) semper idem fieri. v. 15. (2) Iniquitatem dominari in locis justitiæ. v. 16. 17. (3) Homini idem contingere, quod bestiis. à v. 18.*
 Omnibus tempus (est,) & tempus (est) omni voluntati sub cœlo.
 2. Tempus (est) ad pariendum, & tempus ad moriendum: tempus ad plantandum, & tempus ad eradicandum plantatum.
 3. Tempus ad occidendum, & tempus ad sanandum: tempus ad destruendum, & tempus ad extruendum.
@@ -84,7 +84,7 @@ DEUS filiis hominis, ut affligat (eos) in eâ.
 22. Quare vidi, quòd non (sit) bonum, nisi ut lætus sit homo in operibus suis; hæc enim portio ejus (est:) quis enim (eò) deducet illum, ut introspiciat in id, quod futurum est post ipsum?
 
 ## CAP. IV.
-{summary omitted}
+*Capitis hujus duæ Partes sunt. In I. proponuntur reliqui tres Casus offendiculi. Quorum (1) oppressorum sine solatio destitutio à v. 1. (2) Hominum in hâc vita emergentium gloria. à v. 4. (3) Cœlibatus hominis perpetuus. à v. 8. In II. continetur part. 4. libr. Præceptum I. de Cultu divino, cùm vero quàm falso v. 17.*
 Reversus porrò ego sum, & vidi omnes oppressos, qui fiunt (tales) sub Sole: ubi, ecce, (est) lachryma oppressorum, sed non (est) consolator illis; & à manu quidem opprimentium eos (est) violentia, sed non (est) consolator illis.
 2. Unde laudavi ego mortuos, qui pridem mortui sunt, præ vivis, qui vivi sunt hucusque.
 3. Bonum tamen præ ambobus istis eum (laudavi,) qui hucusque nondum fuit; quia non vidit opus malum, quod sit sub Sole.
@@ -106,7 +106,7 @@ nec filius nec frater (est) illi; non tamen finis omni labori ejus: & ne oculus 
 17. Custodi pedem tuum, quando iveris ad domum DEI, & propinquior (esto) ad audiendum, quàm [a] ubi dant stulti sacrificium: non enim illi (sunt) scientes, quòd faciant malum.
 
 ## CAP. V.
-{summary omitted}
+*Quatuor hujus Capitis partes. Quarum continet I. Præceptum secundum. v. 1, 2. II. Præceptum tertium. à v. 3. III. Præceptum quartum. v. 7. 8. IV. Præcepti quinti nonnulla. à v. 9.*
 NE præcipites os tuum, & cor tuum ne festinet educere verbum còram DEO: nam DEUS in cœlis (est,) tu autem super terra; proptereà sint verba tua pauca.
 2. Nam (sicut) venit somnium cum multitudine molestæ rei: ita etiam vox stulti cum multitudine verborum.
 3. Cùm [a] voveris votum DEO, ne tardes exolvere illud: non enim beneplacitum (est) in (talibus) stultis: (ideò,) quod voveris, exolve.
@@ -129,7 +129,7 @@ NE præcipites os tuum, & cor tuum ne festinet educere verbum còram DEO: nam DE
 19. Nam non multum recordabitur dierum vitæ suæ; sed DEUS (Ipse) approbat lætitiam cordis ejus.
 
 ## CAP. VI.
-{summary omitted}
+*Caput hoc habet reliqua de Præcepto quinto; ita ut I. pro fuga avaritiæ Ratio quinta à pœna divina. à v. 1. adferatur. II. Ratio Sexta, ab absurdo. à v. 7.*
 Est malum, quod vidi sub Sole, & magnum est super homine.
 2. (Si est) vir, cui dedit DEUS divitias, & opes, & gloriam, nec quoquam indiget pro anima sua de omni, quod desiderat, sed non compotem facit eum DEUS, ad comedendum de illo; quin vir alienus comedit illud: hoc est vanitas, & ægritudo mala.
 3. Si genuerit vir centum (liberos,) & annos multos vixerit, adeò ut dies annorum (vitæ) ejus fiant plurimi; anima tamen ejus non saturetur bono, etiamque sepulchrum non sit illi: dico; bonus (est) præ illo abortus.
@@ -145,7 +145,7 @@ Est malum, quod vidi sub Sole, & magnum est super homine.
 
 <!-- p. 858 | phys 882 | good -->
 ## CAP. VII.
-{summary omitted}
+*Capitis hujus partes duæ sunt. Quarum 1. habet Præceptum Salomonis sextum, quod est, mortem diligenter meditandam esse. à v. 1. II. Habet Præceptum Salomonis septimum: quod est, Hominem præsenti rerum statu etiam minùs felici contentum esse debere sine impatientia. à v. 9.*
 Bonum [a] (est) Nomen præ oleo bono: dies verò mortis præ die, quo quis nascitur.
 2. Bonum (est) abire in domum luctus, præ abire in domum convivii: quoniam idem (est) finis omnis hominis: & qui vivus; (tum) refert ad cor suum.
 3. Bona (est) tristitia præ risu: nam sub tristitia vultûs, lætum est cor.
@@ -180,7 +180,7 @@ quæ est retia, & sagenæ cor ejus, (&) vincula manus ejus: (qui est) bonus cor�
 29. Tantùm vide hoc, (quod) inveni, quòd fecerit DEUS hominem rectum: ipsi autem quæsiverint cogitationes multas.
 
 ## CAP. IIX.
-{summary omitted}
+*Hoc Capite Præceptum octavum I. Salomonis traditur & absolvitur: partim affirmativum, ut mandata summi in cœlo Regis serventur. v. 2. partim negativum, ne quis per peccata ab Eo desciscat. v. 3. 11. Et præceptum nonum, de non curiosa Investigatione gubernationis divinæ inchoatur. à v. 16.*
 Quis (est) sicut [a] sapiens? & quis (est sicut) sciens interpretationem rei? sapientia hominis (enim) illuminabit facies ejus; obstinatio autem facierum ejus mutabitur.
 2. Ego (dico;) os Regis observa; inprimis ob causam juramenti DEI.
 3. Ne præcipites te, (ut) à faciebus ejus abeas; ne consistas in re mala: omne enim, quod voluerit, faciet.
@@ -202,7 +202,7 @@ Quis (est) sicut [a] sapiens? & quis (est sicut) sciens interpretationem rei? sa
 17. Vidi tùm omne opus DEI, quòd non possit homo invenire opus, quod fit sub Sole; dum laborat quidem homo quærendo, nec tamen invenit; etiamsi etiam dicat sapiens, se cognitūrum, non (tamen) potest invenire.
 
 ## CAP. IX.
-{summary omitted}
+*Capitis hujus duæ Partes sunt. Quarum I. absolvit Præceptum Salomonis nonum superiore Capite cœptum. à v. 1. II Habet Præceptum decimum, de maximè facienda & sectanda sapientia. à v. 11.*
 NAm omne hoc dedi ad cor meum, & ad probandum omne hoc; quòd justi & sapientes, eorumque opera (sint) in manu DEI: tàm amorem, quàm odium non (est) sciens homo: omnia coràm ipsis (sunt.)
 2. Omnia (evenire possunt,) quemadmodum omnibus: idem accidens (est) justo & impio; bono mundoque, atque immundo; & sacrificanti, & ei, qui non sacrificans: sicut bono, ita peccatori; juranti (temerè,) sicut ei, qui juramentum timet.
 3. Hoc malum (est) inter omnia, quæ fiunt sub Sole, quòd idem accidens (est) omnibus; insuper etiam cor filiorum hominis impletur malitia; & insania (est) in corde eorum in vitâ eorum; & (quod itur) post ipsum ad mortuos.
@@ -225,7 +225,7 @@ eam, extruxitque contra eam munitiones magnas.
 18. Bona (itaque) [a] sapientia præ armis belli: sed peccator unus perdet bonum multum.
 
 ## CAP. X.
-{summary omitted}
+*Hoc Caput tres partes habet. Quarum I. occupata adhuc est in commendanda sapientiâ, præcepto X. præcepta. à v. 1. II. Habet præceptum undecimum, de fuga pigritiæ & luxus. à v. 16. III. Tradit præceptum duodecimum, de non maledicendo superioribus. v. 20.*
 Muscas mortis, (cum) putrescit, educet oleum unguentarii: (sic) nobilis à sapientia (&) ab honore, stultitiæ parùm (eructat.)
 2. Cor sapientis ad dextram illius (est:) sed cor stulti ad sinistram ejus.
 3. Etiamque in via, quando stultus (est) ambulans, cor ejus deficit; & dicit omnibus; stultus hic (est.)
@@ -248,7 +248,7 @@ Muscas mortis, (cum) putrescit, educet oleum unguentarii: (sic) nobilis à sapie
 20. Etiam in conscientia tua Regi ne maledicas; & in conclavibus cubiculi tui ne maledicas diviti: quia avis cœli abducet vocem, & præditus alis indicabit verbum.
 <!-- p. 862 | phys 886 | good -->
 ## CAP XI.
-{summary omitted}
+*Duæ hujus Capitis partes sunt. I. continet præceptum Salomonis decimum tertium, de eleemosynis erogandis. à v. 1. II. Habet præceptum decimum quartum & ultimum, piè vivendum esse à juventute statim. à v. 6.*
 Mitte panem tuum super facies aquarum; nam post multitudinem dierum invenies eum.
 2. Da partem septenis, etiamque octonis: non enim scis; quid mali futurum sit super terra.
 3. Quando implentur nubes, pluviam super terram evacuant; & si cadit lignum, sive in meridiem sive in septentrionem; quo loco ceciderit lignum, ibi erit.
@@ -261,7 +261,7 @@ Mitte panem tuum super facies aquarum; nam post multitudinem dierum invenies eum
 10. Ideò remove tristitiam à corde tuo, & abire fac malum à carne tua, quia juventus & adolescentia vanitas (est.)
 
 ## CAP. XII.
-{summary omitted}
+*Hoc Caput I. absolvit præceptum ultimum Cap. XI. cœptum. à v. 1. II. Concludit totum librum. à v. 8.*
 INprimis (tamen) recordare Creatoris tui in diebus juventutis tuæ, dum nondum venerint dies mali, & accesserint anni, de quibus dices; non (est) mihi in illis beneplacitum.
 2. Dum nondum obscuretur Sol, & lux, & luna, & stellæ; redeant autem nubes post pluviam.
 3. In die, quo commovebuntur custodes domûs, & debilitantur viri roboris, cessantque molitrices (dentes:) quum diminuentur, & obscurabuntur prospicientes per fenestras:

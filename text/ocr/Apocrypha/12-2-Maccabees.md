@@ -51,7 +51,7 @@ verò exivisset in montem, quem Moses ascendens spectavit DEI hæreditatem.
 5. Tum veniens Jeremias invenerit domum in spelunca, & tentorium & arcam, & altare suffimenti introduxerit eò, & ostium obsepiverit.
 6. Advenientesque quidam subsecutorum ut notarent viam, sed non potuerint invenire.
 7. (Quod) verò cum Hieremias cognovit, reprehendens eos dixit; quia etiam ignotus locus erit, usque dum congregaverit Dominus congregationem populi, & propitius fuerit.
-8. Tunc enim Dominus monstrabit hæc, & videbitur gloria Domini & nubes, quemadmodum etiam sub Moyfe manifestata sunt, quemadmodum etiam Salomon rogavit, ut locus sanctificaretur magnificè.
+8. Tunc enim Dominus monstrabit hæc, & videbitur gloria Domini & nubes, quemadmodum etiam sub Moyse manifestata sunt, quemadmodum etiam Salomon rogavit, ut locus sanctificaretur magnificè.
 9. Clarum verò etiam fecit, quomodo sapientiam habens obtulerit sacrificium renovationis, & initiationis templi.
 10. Quemadmodum etiam Moses rogavit Dominum, & descendit ignis è cœlo, ut ea, quæ sacrificii, consumeret; sic etiam Salomon rogavit, & descendens ignis consumsit holocausta.
 11. Et dixit Moyses, proptereà, quòd non comestum est sacrificium pro peccato, consumptum est.

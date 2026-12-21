@@ -4,7 +4,7 @@
 # CANTICUM CANTICORUM.
 
 ## CAPUT I.
-{summary omitted}
+*Facilius ferè commentarium quis in hoc Canticum Canticorum scribat, quàm singula Capita in perspicua Summaria contrahat: quia tropis omnia scatent Proptereà etiam aliæ editiones Bibliorum Summaria capitum hujus libri non solent habere.*
 
 CAnticum Canticorum: quod (est) Schelomoni.
 2. Osculetur me (osculo) de osculis oris Ipsius: quia boni (sunt) amores Tui præ vino.

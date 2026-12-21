@@ -3,7 +3,7 @@
 <!-- p. (321.) | phys 1723 | good -->
 # PETRI CATHOLICA EPISTOLA PRIMA.
 ## CAPUT I.
-{summary omitted}
+*Partes habet septem. I. Est Inscriptio Epistolæ. à v. 1. II. Gratiarum actio pro regeneratione super spe viva. à v. 3. III. Gaudium super tribulatione probationis. à v. 6. IV. Salus animarum ex prædictione Prophetarum certa. à v. 10. V. Admonitio ad sanctimoniam, ob sanctitatem DEI, & redemtionem pretiosam Christi. à v. 13. Imprimis VI. ad puritatem cordis cum fraterna charitate. VII. Laus Evangelij tanquam seminis incorrupti. à v. 23.*
 Petrus Apostolus JESU CHRISTI, electis peregrinis dispersionis Ponti, Galatiæ, Cappadociæ, Asiæ & Bithyniæ.
 2. Juxta præcognitionem DEI Patris in sanctificatione Spiritus in obedientiam & aspersionem sanguinis JESU CHRISTI: Gratia vobis & pax augeatur.
 3. Benedictus DEUS & Pater Domini nostri JESU CHRISTI, qui juxta multam suam misericordiam regeneravit nos in spem vivam per resurrectionem JESU CHRISTI ex mortuis.
@@ -32,7 +32,7 @@ Petrus Apostolus JESU CHRISTI, electis peregrinis dispersionis Ponti, Galatiæ, 
 25. Verbum autem Domini manet in æternum: hoc verò est verbum, quod Evangelizatum est inter vos.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet quatuor. In I. laudatur Christus, tanquam lapis angularis prædictus, super quem fideles, ut lapides vivi ædificantur. à v. 1. In II. ratio redditur, quare non omnes homines superædificentur. à v. 7. In III. adhortatio est ad omnes fideles in genere, ut peregrinos, ad obedientiam impr. erga DEUM & Magistratum. à v. 11. In specie IV. ad servos, ut patiantur etiam ad exemplum Christi. à v. 18.*
 Deponentes itaque omnem malitiam, & omnem dolum, & simulationes & odia, & omnes obtrectationes,
 2. Tanquam modò geniti infantes, verbale, sincerum lac desiderate, ut per illud crescatis.
 3. Siquidem gustastis, quòd benignus sit Dominus.
@@ -63,7 +63,7 @@ Deponentes itaque omnem malitiam, & omnem dolum, & simulationes & odia, & omnes 
 25. Eratis enim sicut [l] oves errantes: sed conversi estis nunc ad pastorem & Episcopum animarum vestrarum.
 
 ## CAP. III.
-{summary omitted}
+*Constat adhortationibus, partesq; quinq; habet. I. Est adhortatio ad uxores. à v. 1. II. Ad maritos. à v. 7. III. Ad omnes fideles in genere. à v. 8. IV. Ad patiendum pro justitia cum confessione spei. à v. 14. Idq; V. ad exemplum Christi pro nobis passi. à v. 18.*
 Similiter [a] uxores (estote) subjectæ propriis viris, ut etiam, si qui infideles sunt verbo, per uxorum conversationem sine verbo lucrifiat,
 2. Quando conspiciunt vestram, quæ cum timore (sit,) conversationem castam.
 3. Quarum [b] esto non externus plicaturæ capillorum, & circumpositionis aureorum, aut indutionis vestium ornatus,
@@ -90,7 +90,7 @@ gratiæ vitæ, ne impediantur preces vestræ.
 22. Qui est in dextra DEI, postquam abivit in cœlum, ita ut subjecti sint Ipsi Angeli, & potestates, & virtutes.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet quatuor: I. Est nova admonitio ad patiendum in carne, ex eo, quòd Christus in carne passus est à v. 1. II. Adhortatio ad varias virtutes Christianas, à v. 7. III. Occupatio scandali ex tribulationibus fidelium, à v. 12. IV. Lata permutatio fidelis & infidelis in fine seculi, à v. 17.*
 Quia itaque CHRISTUS passus est pro nobis carne; etiam vos eâdem cogitatione armamini; quia qui patitur carne, abstinetur à peccato:
 2. Ut non amplius hominum concupiscentiis, sed voluntati DEI reliquum in carne vivamus tempus.
 3. Sufficiens enim (est) nobis, [a] præteritum tempus vitæ voluntatem gentium perfecisse, dum ivimus in lasciviis, concupiscentiis, vinolentiis, comessationibus, compotationibus, & nefariis idololatriis.
@@ -114,7 +114,7 @@ parato habet, ut judicet vivos & mortuos.
 19. Quare etiam qui patiuntur juxta voluntatem DEI, tanquam fideli Creatori commendanto animas suas in benefaciendo.
 
 ## CAP. V.
-{summary omitted}
+*Hoc etiam Caput constat ferè adhortationibus: habet autem partes quinq;. Quarum I. est adhortatio ad presbyteros. à v. 1. II. Ad juniores, & quosvis fideles, ut obedientes & humiles sint sub manu DEI. v 5. III. Adhortatio ad per sobrietatem & vigilantiam resistendum diabolo. à v. 8. IV. Votum & solatium pro DEI ad finem confirmatione. à v. 10. V. Conclusio Epistolæ cum salutationibus. à v. 12.*
 Presbyteros, qui inter vos (sunt,) hortor compresbyter & testis passionum CHRISTI, qui & futuræ revelationis gloriæ particeps (sum:)
 2. Pascite gregem DEI, qui inter vos, inspicientes, non coactè, sed lubenter: neque cum cupidine lucri, sed promtè;
 3. Neque ut dominantes in sortes, sed ut exempla sitis gregis.

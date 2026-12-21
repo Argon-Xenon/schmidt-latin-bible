@@ -2,7 +2,7 @@
 
 <!-- p. 334 | phys 1736 | good -->
 # EPISTOLA JOANNIS SECUNDA.
-{summary omitted}
+*Hæc Epistola Partes habet quatuor. I. Est inscriptio ad Electam matrem, & liberos. à v. 1. 2. II. Gaudium Apostoli ex eo, quòd liberi ejus in veritate ambulant. à v. 4. III. Adhortatio ad cavendos seductores, & ne quidem salutandos aut in domum recipiendos. à v. 7. IV. Conclusio, cùm nuntio salutis sororis. à v. 12.*
 Senior Electæ Dominæ, & filiis ejus, quos diligo in veritate, & non ego solus, sed etiam omnes, qui agnoverunt veritatem,
 2. Propter veritatem, quæ manet in nobis, & nobiscum erit in æternum.
 <!-- p. 335 | phys 1737 | good -->

@@ -3,7 +3,7 @@
 <!-- p. (246.) | phys 1650 | good -->
 # EPISTOLA II. AD CORINTHIOS.
 ## CAPUT I.
-{summary omitted}
+*Observandum circa hanc Epistolam inprimis est, quòd Apostolus in eâ Apostolicum suum officium, ejus autoritatem, seipsum & facta sua egregiè tueatur & defendat contra falsos doctores, earumq; calumnias, quibus ipsum apud Corinthios extenuare conabantur. Habet autem Caput hoc Partes tres. I. Est Inscriptio & Salutatio. v. 1. 2. II. Gratiarum actio erga DEUM pro liberatione ex nupera Ephesina adversitate, & consolatione, eum in finem, ut alios etiam in adversitatibus consolari possit. à v. 4. III. Excusatio negati adventus sui: remota falsa ipsi ab aliis afficta levitatis causa; exposita verâ causa, quòd illis pepercerit. à v. 17.*
 Paulus Apostolus JESU CHRISTI per voluntatem DEI, & Timotheus frater, Ecclesiæ DEI, quæ est in Corintho, cum sanctis omnibus, qui sunt in tota Achaia.
 2. Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
 3. Benedictus (esto) DEUS & Pater Domini nostri JESU CHRISTI, Pater misericordiarum, & DEUS omnis consolationis:
@@ -31,7 +31,7 @@ Paulus Apostolus JESU CHRISTI per voluntatem DEI, & Timotheus frater, Ecclesiæ 
 24. Non quòd dominemur vestræ fidei: sed cooperarii sumus gaudii vestri. Fide enim stetistis.
 
 ## CAP. II.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Est, plenior expositio, quid velit sibi causa, sub finem cap. 1. quòd pepercerit; scil. ne ipsos & se dolore afficeret in causa incæstuosi hominis. à v. 1. II. Ostensio, quòd opus etiam non fuerit, ut propter illum præsens sit: remittere enim excommunicationem & posse ipsos & debere, se absente, consentiente tamen. à v. 8. III. Significatio causæ magis necessariæ aliò se conferendi, à v. 12. bono eventu. à v. 14.*
 Proposui autem mihi ipsi hoc, ut non iterum venirem ad vos in tristitia.
 2. Si enim ego vos tristitia afficiam, quis tum erit, qui me exhílaret, nisi qui tristitia affectus est ex me.
 3. Ideò scripsi vobis hoc ipsum, ut non, cùm venero, tristitiam habeam ab iis, ex quibus oporteret me lætari, confisus omnibus vobis, quòd gaudium meum omnium vestrum sit.
@@ -53,7 +53,7 @@ odorem cognitionis suæ manifestat per nos in omni loco.
 17. Non enim sumus, sicut multi, cauponantes verbum DEI; sed tanquam ex sinceritate, sed tanquam ex DEO, coram DEO, in CHRISTO loquimur.
 
 ## CAP. III.
-{summary omitted}
+*Ne videretur Apostolus vanâ gloriatione usus: objectionem talem occupat, ostenditq;, non vanâ, sed verâ gloriatione uti posse: nec alienâ commendatione opus habere. Partes Capitis tres sunt. In I. ostendit, se non vanè gloriari, sed opus ipsum Magistrum laudare, quod est conversio Corinthiorum. à v. 1. II. Nec se gloriari seipso confisum, sed DEO, qui ipsum idoneum faciat. à v 4. suoq; ministerio, quòd promissionem habeat novi testamenti. v. 6. Quâ occasione III. Ministerium suum extollit, & ministerio Legis longè præfert. à v. 6. post. hemist. nimirum contra calumniam adversariorum Pharisæizantium.*
 Incipimusne iterùm nos ipsos commendare? aut num opus habemus, ut quidam, commendatitiis epistolis ad vos? aut ex vobis commendatitiis?
 2. Epistola nostra (commendatitia) vos estis, scripta in cordibus nostris, quæ cognoscitur & legitur ab omnibus hominibus.
 3. Manifesti facti, quòd sitis Epistola CHRISTI, ministrata à nobis, scripta non atramento, sed Spiritu DEI viventis, non in tabulis lapideis, sed in tabulis cordis carneis.
@@ -76,7 +76,7 @@ Incipimusne iterùm nos ipsos commendare? aut num opus habemus, ut quidam, comme
 gloria in gloriam, tanquam à Domi-no Spiritûs.
 
 ## CAP. IV.
-{summary omitted}
+*Partes hujus Capitis tres sunt. In I. Apostolus asserit, se DEO & ministerio suo confisum, non subdole (ut Pharisaizantes) sed candidè & apertè in officio versari, nec verbum DEI falsare. à v. 1. Nec II. timere adversitates usq; ad mortem: sub quibus à DEO confortetur, & multum fructum habeat. à v. 7. Cujus III. causa, quòd certum sit gloria æterna post resurrectionem, vi resurrectionis Christi. à v. 14.*
 Quapropter cum habeamus mini-sterium hoc, sicut misericordiam consecuti sumus, non fatigamur:
 2. Sed abdicavimus occulta pudoris, non ambulantes in astutia, neque fallantes verbum DEI, sed manifestatione veritatis commendantes nos ipsos erga omnem conscientiam hominum, in conspectu DEI.
 3. Si verò etiam est absconditum Evangelium nostrum, in iis, qui pereunt, est absconditum.
@@ -98,7 +98,7 @@ Quapropter cum habeamus mini-sterium hoc, sicut misericordiam consecuti sumus, n
 18. Eò quòd nos non spectamus ad ea, quæ videntur, sed ad ea, quæ non videntur: quæ enim videntur, temporaria (sunt:) quæ verò non videntur, æterna.
 
 ## CAP. V.
-{summary omitted}
+*Quia Cap. IV. Apostolus mentionem facit gloriæ æternæ, quid & quanta illa futura sit, exponit in I. parte Capitis, scil. ædificium ex DEO, vera patria. à v. 1. propter quod in desiderio fideliter laborandum, ut à Christo judice consequamur. à v. 9. In II. parte removet suspicionem propriæ gloriæ: quia occasionem potius ipsis præbeat, gloriandi de ipso, tanquam fideli DEI & Christi legato pro reconciliatione cum DEO. à v. 12.*
 <!-- p. 250 | phys 1654 | good -->
 SCimus namque, quòd si terrena nostra domus tentorii dissolvetur ædificium ex DEO habituri sumus, domum non manufactam, æternam in cœlis.
 2. Nam etiam in hoc gemimus, domicilio nostro quod ex cœlo (est,) [a] superindui desiderantes.
@@ -123,7 +123,7 @@ SCimus namque, quòd si terrena nostra domus tentorii dissolvetur ædificium ex 
 21. Eum enim, qui non noverat peccatum, pro nobis peccatum fecit, ut nos fiamus justitia DEI in Ipso.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet duas: In I. Apostolus Corinthios adhortatur, ut gratiam DEI à se prædicatam non in vanum acceperint, sed constantes in eâ maneant, agnoscentes ipsum pro verò ministro DEI, & in omnibus adversitatibus fideli. à v. 1. In II. dehortatur ab omni communione iniquitatis in doctrinâ & moribus, tanquam qui templum DEI sint, à v. 14.*
 COoperantes verò etiam adhortamur, ut non in vanum gratiam DEI vos receperitis.
 <!-- p. 251 | phys 1655 | good -->
 2. Dicit [a] enim (DEUS;) tempore accepto exaudivi te, & in die salutis adjuvi te. Ecce, nunc tempus acceptum, ecce, nunc dies salutis (est;)
@@ -145,7 +145,7 @@ COoperantes verò etiam adhortamur, ut non in vanum gratiam DEI vos receperitis.
 18. Et ero vobis in Patrem, & vos eritis mihi in filios & filias, dicit Dominus Omnipotens.
 
 ## CAP. VII.
-{summary omitted}
+*Ex eo, quod Apostolus Cap VI dixit, Corinthios non debere habere communionem cum iniquitate, sed templum DEI esse, docet, quòd rectè incestuosum excommunicaverit; eò magis, quòd bonum eventum habuerit. Partes Capitis sunt quatuor. In I. docetur, nos debere mundari ab omni immunditie; adeóq; etiam incestu, non qui in corruptionem. à v. 1. In II. quanta ex emendatione incestuosi & obedientia Corinthiorum nata consolatio & gaudium. à v. 4. In III. quantum boni Corinthiis accesserit. à v. 8. In IV. ingens Titi gaudium. à v. 13.*
 HAs igitur cum habeamus promissiones, dilecti, mundemus nos ipsos ab omni inquinatione carnis & spiritus, perficientes sanctitatem in timore DEI.
 2. Capite nos: nemini injuriam fecimus, neminem corrupimus, neminem defraudavimus.
 3. Non ad condemnationem dico: prius namque dixi, quòd in cordibus nostris sitis, ut simul moriamur, & simul vivamus.
@@ -166,7 +166,7 @@ HAs igitur cum habeamus promissiones, dilecti, mundemus nos ipsos ab omni inquin
 16. Gaudeo, quòd in omni confidere possum vobis.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes habet quatuor. In quibus de collectione pro pauperibus in Judæa agit. Et I. quidem laudat Ecclesias Macedonicas ob promtam in ea liberalitatem. à v. 1. In II. dicit, quem etiam in finem Titum ad Corinthios miserit à v. 6. In III. profert rationes ad idem faciendum. à v. 9. cum modo tamen. à v. 12. In IV. Titum cum duobus fratribus illis laudat & commendat. à v. 16.*
 Notam autem facimus vobis, fratres, gratiam DEI datam in Ecclesiis Macedoniæ.
 2. Quia in multa probatione afflictionis, abundantia gaudii illorum, & profunda paupertas illorum abundaverit in divitias simplicitatis illorum.
 3. Quia, quantum potuerunt testor, imò supra quàm potuerunt, ultronei (fuerint;)
@@ -195,7 +195,7 @@ Notam autem facimus vobis, fratres, gratiam DEI datam in Ecclesiis Macedoniæ.
 24. Quare demonstrationem amoris vestri & nostræ gloriationis super vobis, erga eos ostendite etiam coram Ecclesiis.
 
 ## CAP. IX.
-{summary omitted}
+*Agit adhuc Apostolus de eadem materia, & laudando quidem eorum promtitudinem nova argumenta addit. Partes sunt quatuor. In I. monet ut parati sint, ne ipse pudefiat, super gloriatione suâ de ipsis apud Macedonas. à v. 1. Et colligant quidem II. ut non sit avaritia, sed benedictio, ut ipsis tamen non desit. à v. 5. In III. occurrit exceptioni de futuro defectu, quòd DEUS omnem defectum suppleturus. à v. 8. In IV. promittit, opus bonum ipsis etiam profuturum. à v. 10.*
 Nam de (ipsa) quidem subministratione erga sanctos nimium mihi est scribere vobis (amplius quid.)
 2. Scio enim promtitudinem vestram; quam de vobis laudo Macedonibus (dicens;) quia Achaja præparata est pridem, & zelus ex vobis incitavit plurimos.
 3. Misi autem fratres, ne gloriatio nostra de vobis vana reddatur in parte hac, (sed) ut sicut dixi, præparati sitis.
@@ -214,7 +214,7 @@ Nam de (ipsa) quidem subministratione erga sanctos nimium mihi est scribere vobi
 15. Gratia verò (sit) DEO pro inenarrabili ipsius dono.
 
 ## CAP. X.
-{summary omitted}
+*Ab hoc Capite incipit Apostolus occurrere falsis Apostolis, & contra calumnias eorum se defendere. Partes sunt Capitis hujus quatuor. In I. proponitur calumnia, quasi Apostolus secundùm carnem ambularet. v 2. cum adhortatione Corinthiorum. v. 1. 2. In II. calumnia contradicitur: in carne quidem, sed non secundùm carnem Apostolum ambulare. v. 3. quod & probatur ab armis DEO potentibus. à v. 4. In III. Objectioni ab Epistolis & præsentia Apostoli sumtæ occurritur. à v. 10. In IV. redarguit retorquendo falsos Apostolos seipsos commendantes vana gloriatione, à v. 12.*
 IPse verò ego Paulus hortor vos per mansuetudinem & æquitatem CHRISTI, qui juxta faciem quidem humilis (sum) inter vos: absens verò audax erga vos.
 2. Rogo verò, ut non præsens audax esse cogar confidentiâ (eâ,) quâ arbitror me audacem esse posse contra quosdam, qui putant nos quasi juxta carnem ambulare.
 3. Licet enim in carne ambulemus, non (tamen) juxta carnem militamus.
@@ -236,7 +236,7 @@ IPse verò ego Paulus hortor vos per mansuetudinem & æquitatem CHRISTI, qui jux
 17. Qui verò [a] gloriatur, in DOMINO gloriatur.
 18. Non enim qui seipsum commendat, ille est probatus; sed quem DOMINUS commendat.
 ## CAP. XI.
-{summary omitted}
+*Pergit Apostolus seipsum & autoritatem suam defendendo. Partes hujus Capitis sunt quatuor. In I. Apostolus Corinthios redarguit, quòd sine causa falsos doctores admittant potius, quam se. à v. 7. In II. aliquam ingratitudinem exprobrat pro eo, quòd gratis Evangelizaverit. à v. 1. In III. accusat falsos doctores, ut ministros Satanæ. à v. 13. In IV. ita gloriatur etiam contra eos, qui secundùm carnem gloriantur, ut se longè illis præferendum esse ostendat, inprimis ob suas pro Evangelio afflictiones. à v. 16.*
 UTinam sustineretis meam paululum stultitiam: sed sustinebitis etiam me.
 2. Nam æmulor propter vos zelo DEI. Desponsavi enim vos uni viro, virginem puram ut sisterem CHRISTO.
 3. Vereor autem, ne fortè, sicut [a] serpens Evam decepit per astutiam suam, sic corrumpantur sensus vestri à simplicitate, quæ in CHRISTO (aversi.)
@@ -274,7 +274,7 @@ contra me in regionibus Achaiæ.
 33. Sed per fenestram in corbe demissus ex muris, & effugi manus ejus.
 
 ## CAP. XII.
-{summary omitted}
+*Pergit Apostolus defendendo se & autoritatem suam Apostolicam. Partes Capitis iterùm quatuor. In I. Apostolus porrò gloriatur, non tantùm de carne, ut falsi Apostoli, sed divinis & sublimibus visionibus & revelationibus. à v. 1. Idq; modestissimè. à v. 5. In II. se excusat de facta gloriatione, quòd quodammodo coactus à Corinthiis fecerit. à v. 11. In III. rursus ingratitudinis indignitatem proponit, erga se & Titum. à v. 13. In IV. protestatur, omnia a se in ædificationem Corinthiorum dici & fieri. à v. 18.*
 <!-- p. 257 | phys 1661 | good -->
 Gloriari utique non prodest mihi: veniam enim ad visiones & revelationes Domini.
 2. Novi hominem in CHRISTO ante annos quatuordecim [sive in corpore, non scio; sive extra corpus (fuerit,) non scio; Deus scit:] raptum talem usque in tertium cœlum.
@@ -299,7 +299,7 @@ Gloriari utique non prodest mihi: veniam enim ad visiones & revelationes Domini.
 21. Ne iterùm, cum venero, humiliet me DEUS meus apud vos, & lugeam ob multos, qui prius peccaverunt, & non egerunt pœnitentiam pro immunditie & scortatione, & protervia, quam commiserunt.
 <!-- p. 258 | phys 1662 | good -->
 ## CAP. XIII.
-{summary omitted}
+*Partes habet quinq;. In I. Apostolus tertium promittit adventum severiorem. à v. 1. In II. monet Corinthios, ut seipsos probent. à v. 5. In III. preces pro ipsis facit. à v. 7. In IV. Corinthios paternè ad bona hortatur. v. 11. Claudit in V. salutatione sanctorum, suoq; voto. v. 12. 13.*
 Tertiâ hâc vice veniam ad vos : in ore [a] duorum testium & trium stabit omne verbum.
 2. Prædixi (vobis,) & prædico, sicut præsens secundùm, & absens nunc scribo iis, qui prius peccaverunt, & reliquis omnibus; quòd si venero rursus non parciturus sim.
 3. Quoniam documentum quæritis loquentis in me CHRISTI, qui erga vos non infirmus est, sed potens est in vobis.

@@ -3,7 +3,7 @@
 <!-- p. 274 | phys 1170 | good -->
 # CHABAKUK.
 ## CAPUT I.
-{summary omitted}
+*Partes hujus Capitis sunt quatuor. I. Est libri inscriptio. v. 1. II. Querela est de misero terræ Judaicæ statu. à v. 2. III. Devastatio per Chaldæos. à v. 5. IV. Preces ad Jehovam pro liberatione ab hostibus. à v. 12.*
 Prophetia, quam vidit Chabakuk Propheta.
 2. Usque quo, ô JEHOVAH, clamavero; non tamen audies? vocavero ad te (super) violentia; non tamen servabis?
 3. Quare videre facies me iniquitatem, & laborem spectare facies; (erit)que devastatio & violentia coram me? Quin erit, (qui) litem & contentionem (contra me) movebit?
@@ -25,7 +25,7 @@ Prophetia, quam vidit Chabakuk Propheta.
 17. Ergone evacuabit rete suum; & jugiter occidere gentes non parcet?
 
 ## CAP. II.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est expectatio responsionis Jehovæ ad preces Cap. præc. à v. 1. II. Divina responsio. In quâ (1.) mandatum scribendi. v. 2. (2.) adhortatio ad fidem constantem & non dubitantem. à v. 3. (3.) prophetia contra hostes, superbum. à v. 5. avarum. à v. 9. violentum. v. 12. ebriosum. v. 15. idololatram. à v. 18.*
 (VEruntamen) super custodia mea [a] stabo, & consistam super munimento (meo:) ut speculer ad videndum, quid locuturus sit per me (Jehovah;) & quid respondere debeam ad querelam meam.
 2. Respondit itaque JEHOVAH mihi, & dixit; scribe visionem, & explica super tabulis, ut percurrat legens eam.
 3. Quia adhuc (quidem) visio (differetur) in tempus constitutum, & (quod) effatur, in finem (temporum:) non tamen mentietur: si (ergò) morabitur, expecta illam; quia veniendo veniet, nec procrastinabitur.
@@ -50,7 +50,7 @@ Prophetia, quam vidit Chabakuk Propheta.
 20. At [e] JEHOVAH (est) in templo sanctitatis Suæ: tace coram eo omnis terra.
 
 ## CAP. III.
-{summary omitted}
+*Caput hoc juxta inscriptionem, habet precationem Chabakuki. v. 1. In qua I. opus DEI accelerari petit. v. 2. Quod II. prolixè describit. à v. 3. Et III. cum gaudio sub angustiis expectaturum se dicit. à v. 16.*
 Precatio; Chabakuki Prophetæ; super Schigjonoth.
 2. JEHOVAH audivi famam (prophetiam) Tuam, (&) reveritus sum, JEHOVAH: opus Tuum (quod attinet,) in medio annorum præsens fac illud; in medio annorum notum facias: in ira misereri memineris.
 3. DEUS (ergò) à Themane veniet, & Sanctus de monte Paran, Selah: texit cœlos honor Ejus; & laude Ejus impleta est terra.

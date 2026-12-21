@@ -3,7 +3,7 @@
 <!-- p. 161 | phys 1565 | good -->
 # ACTA APOSTOLORUM.
 ## CAPUT I.
-{summary omitted}
+*Partes habet quatuor. I. Est præfatio Lucæ. à v. 1. II. Colloquium Christi cum discipulis, & ascensio in cælos. à v. 4. III. Apparitio Angelorum Apostolis facta, & reditus horum in Hierosolymam. à v. 10. IV. Electio duodecimi Apostoli, Matthiæ in locum Judæ proditoris. à v. 15.*
 Priorem quidem sermonem feci de omnibus, ô Theophile, quæ cœpit JESUS facere tum, tum docere.
 2. Usque ad diem, quâ, postquam mandavit Apostolis per Spiritum Sanctum, quos elegerat, assumtus est.
 3. Quibus etiam stitit Se viventem post pati Suum, in multis signis per dies quadraginta, visus illis, & dicens ea, quæ de Regno DEI.
@@ -34,7 +34,7 @@ Spiritu Sancto, non post multos hos dies.
 26. Dederunt dein sortes illorum; ubi cecidit fors super Matthiam, qui annumeratus (ideò) est cum undecim Apostolis.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet tres. I. Est effusio Spiritus Sancti super Apostolos die Pentecostes. à v. 1. II. Defensio & Expositio Miraculi tanti à Petro contra calumniatores facta. à v. 14. III. Effectus concionis Petri, scil. conversio 3000. hominum, eorundemq; in fide perseverantia & communicatio. à v. 37.*
 <!-- p. 163 | phys 1567 | good -->
 Quando posteà compleretur dies Pentecostes, erant omnes unanimiter in unum.
 2. Cùm [a] factus subitò est à cœlo sonus, sicut vehementer lati venti, implevitque totam domum, ubi erant sedentes.
@@ -86,7 +86,7 @@ Quando posteà compleretur dies Pentecostes, erant omnes unanimiter in unum.
 47. Laudantes DEUM, & habentes gratiam apud totum populum. Dominus verò addebat, qui salvabantur, quotidiè Ecclesiæ.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet duas. Quarum I. est sanatio hominis ex utero matris claudi, facta ab Apostolis, Petro & Johanne, ascendentibus in templum ad preces. à v. 1. II. Petri in templo ad concurrentem populum de Christo concio adhortatoria ad pœnitentiam. à v. 12.*
 <!-- p. 165 | phys 1569 | good -->
 UNà posteà Petrus & Joannes ascendebant in templum ad horam precum nonam.
 2. Vir verò quidam claudus è ventre matris suæ existens portabatur, quem ponebant quotidie ad Januam templi, dictam pulchram, ut peteret eleemosynam ab ingredientibus in templum.
@@ -117,7 +117,7 @@ UNà posteà Petrus & Joannes ascendebant in templum ad horam precum nonam.
 26. Vobis primò DEUS resuscitavit Filium Suum JESUM, misitque Ipsum, benedicentem vobis per hoc, ut convertat se quilibet à malitiis suis.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet quinq;. I. Est abductio Apostolorum è templo ad concilium Sacerdotum. à v. 1. II. Examen Concilij, & Apostolorum defensio. à v. 5. III. Inhibitio Concilij de non amplius prædicando, & Apostolorum contraria protestatio. à v. 13. IV. Apostolorum ad discipulos reditus, & communes contra persecutores preces. à v. 23. V. Multitudinis credentium communicatio, nominatim Barnabæ. à v. 32.*
 Dum autem illi loquebantur ad populum, supervenerunt illis Sacerdotes & Præfectus templi, & Sadducæi,
 2. Molestè ferentes proptereà, quòd docerent illi populum, & annuntiarent in JESU resurrectionem, quæ ex mortuis.
 3. Ideoque injecerunt in illos manus, posueruntque in custodiam in crastinum: erat namque jam vespera.
@@ -160,7 +160,7 @@ Dum autem illi loquebantur ad populum, supervenerunt illis Sacerdotes & Præfect
 37. Cùm existeret ipsi ager, vendidit, & attulit pecuniam, posuitque ad pedes Apostolorum.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet sex. I. Ananiæ & Sapphiræ aliquid pecuniæ celantium, & Sp. Sancto mentientium redargutio, pœna & mors à v. 1. II. Apostolorum & Petri miracula, Ecclesiæ, incrementa. à v 12. III. Apostolorum comprehensio, & in carcere conclusio à Sacerdote magno facta: inde tamen ab Angelo liberatio à v. 17. IV. Eorundem è templo reductio & examen, defensioq; à v. 24. V. Consilium Synedrij, mitigatum sententia Gamalielis. à v. 33. VI. Apostolorum cæsorum cum inhibitione dimissio, ipsis læta. à v. 40.*
 Vir autem quidam, Ananias nomine, cum Sapphirâ uxore suâ vendidit possessionem.
 2. Sed intervertit de pretio, consciâ etiam uxore suâ, & ferens partem aliquam apud pedes Apostolorum posuit.
 3. Verùm dixit Petrus; Anania,
@@ -211,7 +211,7 @@ per vim: timuerunt enim populum, ut non lapidarentur.
 42. Omnem tamen diem in templo & per domos non cessarunt docentes & Evangelizantes JESUM CHRISTUM.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet duas. In I. septem diaconi eliguntur, & Apostolis dantur. à v. 1. In II. Stephanus miracula facit, cum hominibus Synagogæ libertinorum invictè disputat, ideoq; ab iis in Synedrium trahitur, accusatur, & mendaciis oneratur. à v. 8.*
 Cæterùm in diebus his, cùm multiplicarentur discipuli, factum est murmur Hellenistarum contra Hebræos, quòd præterirentur in ministerio quotidiano viduæ illorum.
 2. Advocarunt itaque duodecimviri multitudinem discipulorum, & dixerunt; Non commodum est, ut nos, derelinquentes verbum DEI, ministremus mensis.
 3. Circumspicite ergò, fratres, viros ex vobis, testimonio ornatos septem, plenos Spiritu Sancto & sapientia, quos constituamus super necessitate hac.
@@ -232,7 +232,7 @@ Cæterùm in diebus his, cùm multiplicarentur discipuli, factum est murmur Hell
 15. Intuentes autem in ipsum omnes, qui sedebant in Synedrio, videbant faciem ipsius, quasi faciem Angeli.
 
 ## CAP. VII.
-{summary omitted}
+*Partes habet duas. In I. Stephanus, in Synedrium raptus & accusatus, egregiè se defendit, & gentem Judæorum prolixè redarguit pertinacis incredulitatis contra Spiritum Sanctum. à v. 1. Proptereà verò in II. condemnatur, & præsidente Saulo lapidatur, & beatè in Dn. JESU moritur. à v. 54.*
 Dixit verò Sacerdos magnus; num ergò hæc ita se habent?
 2. Ille verò dixit; Viri fratres & patres, audite: DEUS gloriæ visus est Patri nostro Abrahamo, cum esset in Mesopotamia, antequam habitaret in Charrane;
 3. Dixitque ad illum; Exi [a] è terra tua, & ex cognatione tuâ, & veni in terram, quam tibi monstravero.
@@ -301,7 +301,7 @@ Dixit verò Sacerdos magnus; num ergò hæc ita se habent?
 60. Ponens tandem genua, clamavit voce magna; Domine, ne statuas illis (ante te) peccatum hoc. Et hoc dicens obdormivit.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes habet quatuor. I. Est dispersio discipulorum ob persecutionem Sauli. à v. 1. II. Philippi diaconi inter Samaritanos Evangelizatio, eorumq, & Simonis Magi fidei professio. à v. 5. III. Apostolorum, Petri & Joannis ad Samaritanos missio, Samaritanorum per eos confirmatio, & cum Simone Mago, hypocrita actio. à v. 14. IV. Eunuchi Reginæ Candaces per Philippum conversio & baptismus. à v. 26.*
 Saulo autem complacuit sublatio ejus (Stephani.) Insuper facta est in ista die (tempore) persecutio magna contra Ecclesiam, quæ in Hierosolymis. Unde omnes dispersi sunt per regiones Judææ & Samariæ, præter Apostolos.
 2. Composuerunt tamen Stephanum viri religiosi, feceruntque luctum magnum super illo.
 3. Saulus autem vastabat Ecclesiam, per domos ingressus, trahensque viros & fœminas tradidit in custodiam.
@@ -346,7 +346,7 @@ Saulo autem complacuit sublatio ejus (Stephani.) Insuper facta est in ista die (
 40. Philippus verò inventus in Azoto: & pertransiens Evangelizabat in urbibus omnibus, donec is veniret in Cæsaream.
 
 ## CAP. IX.
-{summary omitted}
+*Partes habet sex. I. Paulus à Christo cœlitùs apparente, illuminatus, conversus, sed visu privatus. à v. 1. II. Paulus ab Anania ad se divinitus misso monitus, & visu restituto baptizatus. à v. 10. III. Paulus Damasci Christum prædicans & persecutionem patiens. à v. 19. VI. Hierosolyma ducitur Paulus à Barnaba ad Apostolos, sed ibi etiam Christum prædicans ob persecutionem iterum dimissus. à v. 26. V. Pax Ecclesiarum. v. 31. VI. Petrus in Lydda Æneam paralyticum sanans: & in Joppe Tabitham mortuam resuscitans. à v. 32.*
 <!-- p. 175 | phys 1579 | good -->
 Saulus [a] autem adhuc minas & cædem contra discipulos Domini spirans, (adeoq́ue) accedens ad Sacerdotem magnum,
 2. Petiit ab eo [b] epistolas in Damascum ad Synagogas, ut si aliquos inveniret, qui hujus viæ essent, sive viros, sive fœminas, vinctos deduceret Hierosolymam.
@@ -398,7 +398,7 @@ dies multi, [d] consultarunt Judæi, ut interficerent illum.
 43. Unde factum est, ipsum manere dies multos in Joppe apud quendam Simonem Coriarium.
 
 ## CAP. X.
-{summary omitted}
+*Partes habet quinq; quibus conversio Cornelij Centurionis describitur. In I. Angelus Domini Cornelio apparet, & Petrum è Joppe accersiri jubet. à v. 1. II Cornelius eò ad Petrum mittit, qui visione de cœlo monitus ultrò cum legatis abit. à v. 7. In III Cornelius venientem Petrum humaniter suscipit, & petenti causam accersitionis exponit. à v. 24. In IV. Petrus Cornelio & domui ejus JESUM prædicat. à v. 34. In V. Eventus describitur: qui est (1.) Effusio Spiritus Sancti super credentes nondum baptizatos. à v. 44. (2.) eorundem baptismus. à v. 47.*
 <!-- p. 177 | phys 1581 | good -->
 Jam verò vir aliquis erat in Cæsareâ, nomine Cornelius, Centurio in cohorte dictâ Italicâ.
 2. Religiosus & timens DEUM, cum tota domo sua, faciensque eleemosynas multas populo, & orans ad DEUM semper.
@@ -452,7 +452,7 @@ allapsus ad pedes (ejus,) adoravit.
 48. Præcepit itaque, ut baptizarentur illi in Nomine Domini. Tunc rogarunt Ipsum, ut permaneret dies aliquot.
 <!-- p. 179 | phys 1583 | good -->
 ## CAP. XI.
-{summary omitted}
+*Partes habet sex. I. Murmuratio circumcisorum contra Petrum ad gentilem ingressum. à v. 1. II. Petri excusatio ab Ecclesia approbata. à v. 4. III. Evangelium passim inter Judæos prædicatum. v. 19. IV. Inprimis Antiochiæ gentilibus. à v. 20. V. Quò missus Barnabas cum quæsito & eò adducto Paulo, fratres confirmarunt, & diu ibi docuerunt. à v. 22. VI. Fames ab Agabo prædicta: quam sublevarunt Antiochenses fratribus in Judæa. à v. 28.*
 AUdiverunt verò Apostoli & fratres, qui erant per Judæam, quòd etiam gentes accepissent verbum DEI.
 2. Cum ergò ascendisset Petrus in Hierosolymam, dijudicarunt contra ipsum ii, qui ex circumcisione (erant,)
 3. Dicentes; quia ad viros præputium habentes ingressus es, & comedisti cum illis.
@@ -489,7 +489,7 @@ de illis: unde emiserunt Barnabam, ut pergeret usque Antiochiam.
 30. Quod etiam fecerunt, mittentes ad Presbyteros, per manum Barnabæ & Sauli.
 
 ## CAP. XII.
-{summary omitted}
+*Partes habet quatuor. In I. Herodes persecutor Ecclesiæ Christi factus, Jacobum, Joannis fratrem gladio occidit. à v. 1. In II. Petrum in carcere custodit, occidere eum cogitans: qui verò ab Angelo Domini liberatur, & evadit. à v. 3. In III. custodibus Petri occisis in Cæsaream descendit bellum Tyriis & Sidoniis minatus. à v. 19. In IV. Insolenter in tribunali se ostentans, ab Angelo percussus moritur. à v. 21.*
 Circa illud verò tempus injecit Herodes Rex manus, ut malum faceret quibusdam de Ecclesia.
 2. Interfecit autem Jacobum fratrem Joannis gladio.
 3. Cumque videret, quòd acceptum esset Judæis, proponebat sibi comprehendere etiam Petrum. [Erant autem dies azymorum.]
@@ -521,7 +521,7 @@ eripuerit me à manu Herodis, & omni expectatione populi Judæorum.
 25. Barnabas interim & Saulus reversi erant ex Hierosolyma, postquam [b] expleverunt ministerium, sumseruntque secum etiam Joannem cognominatum Marcum.
 
 ## CAP. XIII.
-{summary omitted}
+*Partes habet septem. In I. Paulus & Barnabas abeunt ad prædicandum inter gentes. à v. 1. II. Veniunt in Cyprum: ubi Proconsulem Sergium convertunt, Elymam autem excæcant. à v. 4. III. Inde Pergen & Antiochiam Pisidiæ veniunt, recedente ab iis Marco Hierosolymam. à v. 14. IV. Antiochiæ Paulus primùm in Synagoga, eventu bono concionatur. à v. 16. V. Secundùm verò diverso, contradicentibus Judæis. à v. 44. Unde VI. Evangelium gentibus prædicatum & creditum in ista terra. à v. 48. VII. Apostoli ejiciuntur. à v. 50.*
 CÆterùm erant aliquot in Antiochiâ, apud eam, quæ ibi erat, Ecclesiam Prophetæ & Doctores; (scil.) Barnabas inprimis, & Symeon, vocatus Niger, & Lucius Cyrenæus, Manaenque Herodis Tetrarchæ connutritius, & Saulus.
 2. Cum verò ministrarent illi Domino, & jejunarent, dixit Spiritus Sanctus; Separate Mihi tàm Barnabam quàm Saulum, ad opus, ad quod vocavi illos (inprimis.)
 3. Tunc, postquam jejunaverunt, & orarunt, imposueruntque illis manus, dimiserunt (eos.)
@@ -578,7 +578,7 @@ CÆterùm erant aliquot in Antiochiâ, apud eam, quæ ibi erat, Ecclesiam Prophe
 52. Discipuli autem impleti sunt gaudio & Spiritu Sancto.
 
 ## CAP. XIV.
-{summary omitted}
+*Partes habet sex. In I. Paulus & Barnabas aliquandiu commorati prædicarunt & signa fecerunt: tandem tamen discissâ multitudine in Derben & Lystram confugiunt. à v. 1. II. In Lystris claudum ab utero sanant. à v. 8. In III. à Lystrensibus ideò pro diis habiti: quibus sacrificari volebant. à v. 11. Quibus verò in IV. Apostoli meliora persuaserunt, & sedarunt. à v. 14. In V. tandem Paulus lapidatur sine vitæ damno. à v. 19. In VI. Apostoli post revisas Ecclesias, & constitutos earum Ministros Antiochiam redeunt, à v. 20.*
 <!-- p. 184 | phys 1588 | good -->
 Factum verò est in Iconio similiter, ut ingrederentur illi in Synagogam Judæorum, & loquerentur ita, ut crederent tàm Judæorum, quàm Græcorum magna multitudo.
 2. Increduli verò Judæi suscitarunt & perverterunt animas gentium contra fratres.
@@ -611,7 +611,7 @@ Factum verò est in Iconio similiter, ut ingrederentur illi in Synagogam Judæor
 28. Versati verò sunt ibi tempus non exiguum cum discipulis.
 
 ## CAP. XV.
-{summary omitted}
+*Partes habet quinq;. I. Turba Antiochena, ob quas Paulus & Barnabas Hierosolymam ad Apostolos adscendunt. à v. 1. II. Concilium Hierosolymitanum. In quo (1.) propositio seu quæstio de necessitate servandæ circumcisionis & legis Mosaica, facta à Pharisæizantibus. v. 5. 6. (2.) Sententia Pharisæizantium. v. 5. (3.) Sententia Apostoli Petri. à v. 7. (4.) Sententia Apostoli Jacobi. à v. 13. III. Decisio quæstionis, scripto seu literis concepta. à v. 22. IV. Promulgatio decisionis Concilij, Antiochia solenniter facta. à v. 30. V. Pauli & Barnabæ dissensus & separatio. à v. 36.*
 Cæterùm quidam, qui descenderunt à Judæa, docuerunt fratres, quòd [a] si non circumcidimini more Mosis, non potestis salvari.
 2. Facta itaque seditione (confusione) & disceptatione non exigua Paulo & Barnabæ contra illos; ordinarunt, ut ascenderent Paulus & Barnabas, & nonnulli alii ex illis ad Apostolos & Presbyteros in Hierosolyma, de quæstione hac.
 3. Hi quidem igitur præmissi ab Ecclesia, peragrarunt Phœnicen & Samariam, dumque enarrarunt conversionem gentium, fecerunt gaudium magnum omnibus fratribus.
@@ -656,7 +656,7 @@ Cæterùm quidam, qui descenderunt à Judæa, docuerunt fratres, quòd [a] si no
 41. Pertransiit autem Syriam, & Ciliciam, confirmans Ecclesias.
 <!-- p. 187 | phys 1591 | good -->
 ## CAP. XVI.
-{summary omitted}
+*Partes habet septem. I. Paulus inter gentes egressus in Lystris Timotheum circumcidit, & secum sumit. à v. 1. II. Visitans Ecclesias in fidei constantia confirmat: sed tandem, à Spiritu Sancto ut alibi prædicaret, prohibitus, & per visionem invitatus in Macedoniam, Philippos pervenit. à v. 4. III. Philippis prædicans convertit Lydiam. à v. 13. IV. Ex ancilla Pythonem ejicit. à v. 16. V. Unde cum Sila cæditur, & in carcerem conjicitur. à v. 19. Ex quo VI. ob terræ motum miraculosum custos carceris Ipsum solvit, & convertitur. à v. 25. Tandem VII. à Magistratibus honorificè dimittitur. à v. 35.*
 Pervênit autem in Derben & Lystram: ubi, ecce, discipulus quidam erat, nomine Timotheus, filius mulieris cujusdam Judææ fidelis, Patris verò Græci.
 2. Qui testimonium habebat ab iis, qui in Lystris & Iconio (erant) fratribus.
 3. Hunc voluit Paulus secum exire; ideoque accipiens circumcidit illum, propter Judæos, qui erant in locis illis: sciebant enim omnes patrem illius, quòd Græcus esset.
@@ -702,7 +702,7 @@ ejus, quòd exivisset spes quæstûs ipsorum, prehenderunt Paulum & Silam, traxe
 
 <!-- p. 189 | phys 1593 | good -->
 ## CAP. XVII.
-{summary omitted}
+*Partes habet quatuor. In I. Paulus Thessalonicam venit: ubi cum fructu Christum prædicat, donec motoribus Judæis expellitur. à v. 1. In II. Beroeam venit, & non minori cum fructu prædicat, sed tandem etiam motoribus Thessalonicensibus Judæis abire cogitur. à v. 10. In III. Beroeâ Athenas veniens Judæos in Synagoga, Græcos in foro docet. à v. 17. In IV. in Arium pagum ductus stus egregiam habet concionem: quâ etiam Dionysius Areopagita cum aliis conversus est. à v. 19.*
 Transeuntes deinde Amphipolin & Apolloniam, venerunt in Thessalonicam, ubi erat Synagoga Judæorum.
 2. Juxta verò quod consuetum Paulo intravit ad illos, & in Sabbatis tribus disseruit illis è Scriptura.
 3. Aperiens & exponens, quòd CHRISTUM oportuerit pati, & resurgere è mortuis, & quòd hic sit CHRISTUS JESUS, quem ego (dicebat) annuntio vobis.
@@ -741,7 +741,7 @@ medio Arii pagi, dixit; Viri Athenienses, per omnia superstitiosiores vos video.
 34. Quidam tamen viri adhærentes illi crediderunt, in quibus etiam Dionysius Areopagita, & mulier nomine Damaris, & alii cum iis.
 
 ## CAP. XIIX.
-{summary omitted}
+*Partes habet quinq;. In I. Paulus Corinthum veniens & apud Aquilam hospitatus Judæos & Græcos convincit. à v. 1. In II. Contradicentibus Judæis, ad gentes transit in domum Justi cum Crispo Archisynagogo, & Ecclesiam, visione edoctus colligit, & diu docet. v. 7. In III. Judæi Paulum ad tribunal Gallionis rapientes à Gallione repelluntur, & à populo percutiuntur. à v. 12. In IV. ob votum Paulus Hierosolymam abit, & aliquot loca peragrans urbesq;, fratres confirmat. à v 18. V. Apollos Corinthum venit, & ab Aquila & Priscilla plenius informatus multum prodest docendo. à v. 24.*
 Post verò hæc discedens Paulus ex Athenis, venit in Corinthum.
 2. Inveniensque quendam Judæum, nomine Aquilam, Ponticum genere, qui recens venerat ab Italia, ac Priscillam uxorem ejus, [eò quòd ordinaverat Claudius, discedere omnes Judæos ex Roma,] accessit ad illos.
 3. Et proptereà quòd ejusdem artificii erant, mansit apud illos, & operatus est: erant namque tentoriorum confectores (quoad) artem.
@@ -773,7 +773,7 @@ Post verò hæc discedens Paulus ex Athenis, venit in Corinthum.
 28. Vehementer enim Judæos redarguebat publicè, demonstrans per Scripturas, quòd JESUS esset CHRISTUS.
 
 ## CAP. XIX.
-{summary omitted}
+*Partes habet quinq;. In I. Paulus Ephesum delatus duodecim discipulos Joannis baptismo baptizatos plenius informat, non rebaptizat. à v. 1. In II. Ingressus in Synagogam Judæis verbum DEI diffamantibus, deinceps, separatis ab illis discipulis in Schola Tyranni docuit. à v. 8. In III. Filii Scævæ Judæi dæmonium expulsuri ab illo ridentur & vulnerantur. à v 13. Fideles fratres in IV. confirmantur, augentur, & libri superstitiosi comburuntur. à v. 17. In IV. Demetrius Aurifaber ingentem tumultum contra Paulum & Christianos movet, qui ægrè sedatur. à v. 21.*
 <!-- p. 192 | phys 1596 | good -->
 Factum verò est, ut, dum Apollo esset in Corintho, Paulus pertransiret superiores partes, veniretque in Ephesum: ubi cùm invenisset quosdam discipulos,
 2. Dixit ad eos; num Spiritum Sanctum accepistis, cùm crederetis? Illi verò dixerunt ad ipsum; Atqui neque num Spiritus Sanctus sit, audivimus.
@@ -819,7 +819,7 @@ Factum verò est, ut, dum Apollo esset in Corintho, Paulus pertransiret superior
 40. Nam etiam periclitamur, ne accusemur seditionis ob hodiernum (factum,) cùm tamen nulla causa sit, ob quam possimus reddere rationem concursus hujus. Quæ cùm dixisset, dimisit Ecclesiam.
 
 ## CAP. XX.
-{summary omitted}
+*Partes habet quatuor. In I. Paulus Hierosolymam contendens per Macedoniam iter instituit. à v. 1. In II. itinere isto impedito in Troada usq; regreditur. à v. 3. In III. Concionatus in Troade adolescentem Eutychum fenestra delapsum & mortuum resuscitat. à v. 7. In IV. Ephesinos presbyteros Miletum evocatos paternè adhortatur, iisq; valedicit cum lachrimis dimissus. à v. 17.*
 Postquam verò cessavit tumultus, vocavit ad se Paulus discipulos, & salutans exivit, ut iret in Macedoniam.
 <!-- p. 194 | phys 1598 | good -->
 2. Pertransiens autem partes istas, & hortatus eos sermone longo venit in Græciam;
@@ -863,7 +863,7 @@ Postquam verò cessavit tumultus, vocavit ad se Paulus discipulos, & salutans ex
 38. Dolentes maximè super verbo, quod dixit, quòd non ampliùs faciem ipsius visuri essent. Deducebant tandem eum in navem.
 
 ## CAP. XXI.
-{summary omitted}
+*Partes habet quinq. In I. Paulus iter suum Hierosolymitanum in Cæsaream continuat usq; ad Philippum, cui quatuor filiæ Prophetissæ. à v. 1. In II. eò descendens Agabus propheta Paulo captivitatem prædicit: cui verò non persuadetur. à v. 10. In III. Paulus Hierosolymam pervenit: ubi ad Ap. Jacobum ingreditur, & benè suscipitur. à v. 15. In IV. Jacobus Paulo consilium dat de voto in templo exsolvendo: cui paretur. à v. 24. In V. Paulus è templo rapitur à Judæis, & percutitur: tandemq; manibus eorum ereptus à Chiliarcho ad Castra Romana captivus deducitur. à v. 27.*
 Quum ergò factum est, ut solveremus, abstracti ab illis, recto cursu usi venimus in Kon: insequenti verò (die) in Rhodum, & inde in Patara.
 2. Ubi invenientes navem transeuntem in Phœnicen, conscendentes solvimus.
 3. Conspicientes deinde Cyprum, & relinquentes eam à sinistra sitam, navigavimus in Syriam, & delati sumus in Tyrum. Ibi enim navis depositura erat onus.
@@ -910,7 +910,7 @@ Tyro devenimus in Ptolemaida, & postquam salutavimus fratres, mansimus diem unam
 40. Permittente autem illo, Paulus stans super gradibus movit manum ergà populum: magno ergo silentio facto, allocutus est Hebraica lingua, dicens:
 
 ## CAP. XXII.
-{summary omitted}
+*Partes habet tres. In I. Paulus veniam à Chiliarcho adeptus, prolixè se erga Judæos excusat. à v. 1. Quibus in II. acclamantibus, & ad mortem Paulum petentibus Chiliarchus flagellis examinare voluit, sed cognito, quòd Romanus Paulus esset, destitit. à v. 22. In III. causam cogniturus Sacerdotes & Synedrium ad se vocavit, & Paulum coram iis stitit. v. 30.*
 
 VIri fratres & patres, audite meam ad vos nunc apologiam.
 2. [Cùm verò audirent, quòd Hebraica lingua allocutus esset illos, magis præbebant silentium.]
@@ -946,7 +946,7 @@ Jesus Nazarenus, quem tu persequeris.
 30. Postridiè verò cum vellet cognoscere certum quid, (scil.) quare accusaretur à Judæis, solvit ipsum è vinculis, jussitque venire principes Sacerdotum, totumque Synedrium eorum. Producens ergò Paulum, stitit inter illos.
 <!-- p. 199 | phys 1603 | good -->
 ## CAP. XXIII.
-{summary omitted}
+*Partes habet quinq;. In I. Paulus Sacerdotes & Synedrium ita verbis suis confundit, ut è medio jurgantium Chiliarchus à timore ipsum abduxerit. à v. 1. Quem in II. Dominus noctu apparens confirmavit. v. 11. In III. Paulo à Judæis conjuratis insidiæ vestruuntur. à v. 12. Quæ verò in IV. indicio filij sororis Pauli à Chiliarcho præveniuntur. à v 16. Quippe qui in V. Paulum noctu Cæsaream ad Felicem Præsidem cum literis misit: à quo etiam acceptus est. à v. 23.*
 INtuitus autem Paulus Synedrium, dixit; Viri fratres, ego omni conscientia bona conversatus sum coram DEO usque ad hunc diem.
 2. Verùm Sacerdos magnus Ananias præcepit iis, qui adstabant ipsi, ut verberarent illius os.
 3. Tunc Paulus ad eum dixit; Verberaturus est te DEUS, paries incrustate: etiamne tu sedes judicans me juxta legem, & transgrediens legem, jubes me verberari?
@@ -986,7 +986,7 @@ ad te, quia habeat quid, quod loquatur tibi.
 35. Audiam te sat, inquit, quando etiam accusatores tui aderunt. Ita jussit ipsum in Prætorio Herodis custodiri.
 
 ## CAP. XXIV.
-{summary omitted}
+*Partes habet quinq. In I. Ananias Pontifex cum Presbyteris Judæorum per rhetorem Tertullum coram Felice Præside Paulum accusant. à v. 1. In II. Paulus ita se defendit. à v. 10. Ut in III. Felix causa indecisa, omnes distulerit & dimiserit. à v. 13. In IV. Felix à Paulo veritatem profitente doctrinæ perterritus à dimisso captavit pecuniam. à v. 24. Quâ in V. non data Romam discedens Paulum Festo successori captivum reliquit. v. 27. & ult.*
 Post quinque verò dies descendit Sacerdos magnus Ananias cum Presbyteris & Rhetore Tertullo quodam; Qui comparuerunt apud Præsidem contra Paulum.
 2. Vocato ergò illo, cœpit accusare Tertullus, dicens; Multa pace potiti per te, & quòd melior status contigit populo huic per tuam providentiam.
 3. Et semper & ubique agnoscimus
@@ -1020,7 +1020,7 @@ datum iri ipsi à Paulo, ut solveret illum: ideo etiam sæpiùs illum accersivit
 27. Biennio autem expleto accepit successorem Felix Portium Festum. Tum volens gratias præstare Judæis Felix, reliquit Paulum vinctum.
 
 ## CAP. XXV.
-{summary omitted}
+*Partes habet quinq;. In I. Pontifex & Seniores Judæorum à Festo Præside petunt, Paulum, cui insidias in via moliebantur, Hierosolymam transferri. à v. 1. In II. Festus jubet eos secum Cæsaream descendere. à v. 4. In III. Cæsareæ Paulus ab illis coram Festo accusatur, sed se defendit. à v. 7. In IV. Festus cùm jure Paulum damnare non posset, vult gratificari Judæis mittendo Hierosolymam: sed Paulus Cæsarem appellat. à v. 9. In V. Agrippas & Bernice Festum visitant & salutant: qui illis causam Pauli exponit, & ipsum petentibus sistit. à v. 13.*
 Festus itaque ingressus provinciam, post tres dies ascendit in Hierosolyma de Cæsareâ.
 2. Comparuerunt verò apud ipsum Sacerdos magnus & primores Judæorum contra Paulum, rogaruntque eum,
 3. Petentes gratiam contra illum, ut transmitteret illum in Hierosolymam, insidias facientes, ut occiderent illum in viâ.
@@ -1053,7 +1053,7 @@ Festus itaque ingressus provinciam, post tres dies ascendit in Hierosolyma de C�
 27. Absurdum enim mihi videtur, ut mittens vinctum, non etiam eas, quæ contra ipsum, causas significem.
 
 ## CAP. XXVI.
-{summary omitted}
+*Partes habet quatuor. In I. Paulus causam suam coram Rege egregiè agit. à v. 1. In II. malè Festus de Paulo, quasi insaniret, melius Agrippas ferè persuasus judicat à v. 24. In III. Paulus bono voto claudit. v. 29. In IV. Conventus solvitur cum sententia, Paulum nihil morte dignum fecisse. v. 30. sq.*
 Tum Agrippas ad Paulum dixit; Permittitur tibi pro teipso loqui. Tunc Paulus defensionem orsus est, extendens manum.
 2. In omnibus, quorum accusor à Judæis, Rex Agrippa, existimo meipsum beatum, defensurus me apud te hodiè.
 3. Inprimis gnarum existentem te omnium, qui apud Judæos, tàm morum, quàm quæstionum. Ideò rogo te, ut longanimiter me audias.
@@ -1091,7 +1091,7 @@ Sacerdotum potestatem nactus fueram: quando autem occidebantur addidi calculum.
 
 <!-- p. 205 | phys 1609 | good -->
 ## CAP. XXVII.
-{summary omitted}
+*Partes habet quatuor. In I. est felix aut tolerabilis Pauli Romam missi navigatio. à v. 1. In II. magis periculosa, Pauli bono consilio neglecto. à v. 9. In III. consolatione Pauli, ab Angelo DEI confirmati, tolerata bono animo. à v. 21. In IV. Naufragio, sed solius navis, nullius animæ damno finita. à v. 41.*
 Postquam deinde judicatum est, ut nos abnavigaremus in Italiam, tradiderunt tum Paulum, tum aliquot alios vinctos Centurioni, nomine Julio, cohortis Augustæ.
 2. Conscendentes itaque navem Adramyrtenam, navigaturi præter Asiæ locos, solvimus, cùm nobiscum esset Aristarchus Macedo Thessalonicensis.
 3. Altera mox (die) delati sumus in Sidonem: humaniter verò Julius Paulo usus, permisit ad amicos euntem cura (horum) frui.
@@ -1142,7 +1142,7 @@ Angelus DEI, Cujus sum, Cui etiam servio,
 44. Reliquos verò, alios quidem super asseribus, alios verò super iis, quæ de navi erant. Atque sic factum est, ut omnes evaderent in terram.
 
 ## CAP. XXIIX.
-{summary omitted}
+*Partes habet tres. I. Hybernatio Pauli in Melite. Ubi ipse viperæ morsu illæsus Publij patrem & multos ægros sanavit. à v. 1. II. Navigatio in Italiam, & iter Romam usq; felix. à v. 11. III. Acta cum Judæis incredulis, & biennis commoratio Romæ. à v. 20.*
 QUum ergò servati essent, cognoverunt, quòd Melite insula vocaretur.
 2. Barbari verò exhibuerunt nobis
 <!-- p. 207 | phys 1611 | good -->

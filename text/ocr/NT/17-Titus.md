@@ -3,7 +3,7 @@
 <!-- p. (296.) | phys 1700 | good -->
 # EPISTOLA PAULI AD TITUM.
 ## CAPUT I.
-{summary omitted}
+*Partes habet quatuor. I. Est Inscriptio Epistolæ. à v. 1. In II. Apostolus Titum monet, ut & quales constituat in urbibus Cretæ Episcopos. à v. 5. In III. Cretensium malos mores taxat. à v. 10. Quos proptereà IV. vult severè argui ad meliores.*
 Paulus servus DEI, Apostolus verò JESU CHRISTI, juxta fidem electorum DEI, & cognitionem veritatis, quæ est juxta pietatem.
 2. In spe vitæ æternæ, quam promisit, qui mentiri non potest, DEUS, [a] ante tempora æterna;
 3. Manifestavit autem temporibus propriis verbum suum per præconium, quod [b] concreditum est mihi, juxta mandatum Servatoris nostri DEI;
@@ -24,7 +24,7 @@ Paulus servus DEI, Apostolus verò JESU CHRISTI, juxta fidem electorum DEI, & co
 15. Omnia quidem [d] (sunt) munda mundis; pollutis verò & incredulis nihil mundum, sed pollutæ sunt illorum & mens & conscientia.
 16. DEUM se confitentur nosse, operibus verò abnegant, ut sint abominabiles & infideles, & ad omne opus bonum reprobi.
 ## CAP. II.
-{summary omitted}
+*Partes habet duas. In I. Apostolus instruit, qualem se gerere debeat erga viros senes, mulieres seniores & juniores, atq; servos: omnibus autem se typum in bono sistere.*
 <!-- p. 297 | phys 1701 | good -->
 TU verò [a] loquere, quæ decent doctrinam sanam.
 2. Senes (debere) esse sobrios, graves, temperantes, sanos fide, charitate, patientiâ.
@@ -43,7 +43,7 @@ TU verò [a] loquere, quæ decent doctrinam sanam.
 15. Hæc loquere & adhortare, & redargue cum omni subjectione. Nemo te contemnito.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet quatuor. Mandat enim in I. Apostolus obedientiam erga Magistratus. v. 1. In II. lenitatem & mansuetudinem erga omnes homines, ad exemplum DEI Salvatoris nostri. à v. 2. In III. vitare inutiles quæstiones & hæreticos monitos. à v. 9. In IV. claudit Epistolam commendationibus & salutationibus. à v. 12.*
 Commonefac eos, [a] ut principatibus & potestatibus subditi sint, obtemperent, ad omne opus bonum parati sint;
 2. Neminem blasphement, non pugnaces sint, æqui, omnem demonstrantes mansuetudinem erga omnes homines.
 3. [b] Eramus enim quondam etiam nos stulti, infideles, errantes, servientes concupiscentiis & voluptatibus variis, in malitia & invidia transigentes (vitam,) odiosi, odio alii alios habentes.

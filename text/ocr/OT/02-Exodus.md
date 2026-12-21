@@ -3,7 +3,7 @@
 <!-- p. 76 | phys 100 | good -->
 # EXODUS.
 ## CAPUT I.
-{summary omitted}
+*Cum I. post mortem Josephi multiplicarentur filij Israëlis in Ægypto. à v. 1. Rex novus II. dolo prohibere conatus est. à v. 8. Ideò (1) frustrà oneribus & laboribus eos oppressit. à v. 11. (2) Obstetricibus præcepit in partu filiolos enecare. à v. 15. A quibus (3) elusus mandavit hos in Nilum projici. v. ult.*
 <!-- p. 77 | phys 101 | good -->
 CÆterùm hæc (sunt) [a] nomina filiorum Jisraëlis, qui venerunt in Ægyptum: cum Jacobo vir & domus ejus venerunt.
 2. Rëuben, Schimeon, Levi, & Jehudah:
@@ -30,7 +30,7 @@ CÆterùm hæc (sunt) [a] nomina filiorum Jisraëlis, qui venerunt in Ægyptum: 
 22. Contrà præcepit Pharao omni populo suo, dicendo; omnem filiolum, qui nascetur, in flumen (Nilum) projicite: omnem autem filiolam vivificate.
 
 ## CAP. II.
-{summary omitted}
+*Moses I. nascitur, & tribus mensibus absconditur. à v. 1. II. In capsa junci exponitur. à v. 3. III. A filia Pharaonis suscipitur, & matri lactandus datur. à v. 5. IV. à qua illi redditus in filium adoptatur. v. 10. V. Ipse adultus fratres visitat diverso eventu. à v. 11. Unde VI. in Midjan fugit ad Rëuelem. à v. 15. Cujus VII. ex filia Zippora duos filios gignit. à v. 21.*
 <!-- p. 78 | phys 102 | good -->
 CÆterùm ivit vir de domo Levi, & [a] duxit filiam Levi.
 2. Concepitque mulier, & peperit filium: cumque videret eum, quòd [b] pulcher esset, abscondit eum tribus mensibus.
@@ -60,7 +60,7 @@ CÆterùm ivit vir de domo Levi, & [a] duxit filiam Levi.
 25. Respexitque DEUS filios Israël, & cognovit DEUS.
 
 ## CAP. III.
-{summary omitted}
+*Mosi I. in deserto pascenti Angelus Jehova in rubo ignito apparet. à v. 1. Qui II. accedentem allocutus mox in Ægyptum mittit. à v. 10. III. Se excusantem promissione firmat. à. v. 11. IV. Excipientem de Israëlitis instruit verbis tùm ad hos, tùm ad Pharaonem ferendis. à v. 13. Deniq; V. Eventum apud utrosq; prædicit. à v. 19.*
 Post Moses fuit pascens gregem Jithronis, soceri sui, Sacerdotis (vel potiùs, Principis vicarij) Midjanis: duxit autem gregem post desertum, venitque ad montem DEI, ad Chorebum.
 2. Ubi apparuit Angelus JEHOVÆ illi, [a] in flamma ignis è medio rubi. Vidit autem, cum, ecce, rubus arderet igne, nec rubus tamen consumeretur.
 3. Dixit itaque Moses; secedam ergò, & videbo visionem magnam hanc, cur non comburatur rubus.
@@ -87,7 +87,7 @@ Jizchaki, & DEUS Jacobi, misit me ad vos: hoc nomen Meum in æternum, & hoc memo
 22. Petet namque mulier à vicina sua, & ab habitatrice domus suæ, vasa argenti, & vasa auri, & vestes: & ponetis super filios vestros, & super filias vestras, & spoliabitis Ægyptios.
 
 ## CAP. IV
-{summary omitted}
+*Mosi I. de incredulitate eorum, ad quos mittebatur, replicanti Jehovah dat signa tria. à v. 1. II. Causanti linguæ difficultatem, suum reponit auxilium. à v. 10. III. Interpretem tandem petenti irascitur, dat tamen Aharonem. à v. 13. IV. Moses tandem in Ægyptum abit cum periculo primogeniti. à v. 18. V. Ei Aharon occurrit, & ad populum loquitur. à v. 27.*
 Nihilominùs respondit Moses, & dixit; Ecce verò non credent mihi, nec audient vocem meam: dicent namque (potiùs;) non apparuit tibi, JEHOVAH.
 2. Ideò dixit ad eum JEHOVAH; quid istud, in manu tuâ? cumque diceret; baculus:
 3. Dixit; projice eum in terram. Tùm projecit eum in terram, & factus est serpens: fugitque Moses coram eo.
@@ -126,7 +126,7 @@ fient namq; aquæ, quas sumes è fluvio (Nilo;) fient, inquam, sanguis in arida.
 audiverunt (læti,) quòd visitasset JEHOVAH filios Jisraëlis, & quòd vidisset afflictionem eorum: ideò incurvarunt se, & adorarunt.
 
 ## CAP. V.
-{summary omitted}
+*Moses & Aharon ad Pharaonem. I. intrant, & populi Israëlitici dimissionem petunt. à v. 1. A quo II. duris verbis excipiuntur. à v. 4. Et III. populus Israëliticus graviùs affligitur: à v. 6. nec IV. deprecans exauditur. à v. 15. Unde V. præfecti ejus apud Mosen & Aharonem conqueruntur. à v. 20. Moses autem VI. eorum querelam ad Jehovam defert. à v. 22.*
 Posteà autem intrarunt Moses & Aharon, & dixerunt ad Pharaonem; Sic dixit JEHOVAH, DEUS Jisraëlis; dimitte populum Meum, ut festum Mihi celebrent in deserto.
 2. Sed dixit Pharao; Quis (est) JEHOVAH, cujus vocem audire debeo, ad dimittendum Jisraëlem? non novi JEHOVAM, etiamque Jisraëlem non dimittam.
 3. Tùm dixerunt; DEUS Hebræorum occurrit nobis: eamus, quæso, iter trium dierum in desertum, ut sacrificemus JEHOVÆ DEO nostro; ne irruat in nos per pestem aut per gladium.
@@ -153,7 +153,7 @@ Posteà autem intrarunt Moses & Aharon, & dixerunt ad Pharaonem; Sic dixit JEHOV
 23. Ex quo enim veni ad Pharaonem, ad loquendum in nomine Tuo, malum fecit populo huic, nec liberando liberasti populum Tuum.
 
 ## CAP. VI.
-{summary omitted}
+*Jehovah I. Mosen questum erigit, tum prædictione eventus; tum promissionibus antiquis. à v. 1. Mandat II. populum erigere promissione futurorum beneficiorum à v. 6. III. Mittit Mosen cum Aharone ad Pharaonem à v. 10. IV. Qui Moses & Aharon genealogica deductione exponitur. à v. 14. V. Occasio vocationis utriusq; subjungitur. à v. 28.*
 Sed dixit JEHOVAH ad Mosen; Mox videbis, quæ facturus sum Pharaoni: quoniam propter manum (Meam) validam dimittet eos; [a] imò propter manum (Meam) validam expellet eos è terra sua.
 2. Prætereà locutus est DEUS ad Mosen, & dixit ad eum; Ego (sum) JEHOVAH.
 3. Apparui autem Abrahamo, Jizchako & Jacobo, tanquam DEUS Schaddaj, (h. e. Fulminator:) (quod-) que (ad) nomen Meum JEHOVAH (h. e. Qui est, & dat esse,) non(ne) notus factus sum illis (dando illis promissiones Meas?)
@@ -188,7 +188,7 @@ Chezron & Carmi: hæ (sunt) familiæ Rëubenis.
 30. Diceret autem Moses coram JEHOVAH; Ecce, ego (sum) præputiatus labiis; quomodo ergò audiet me Pharao?
 
 ## CAP. VII.
-{summary omitted}
+*Ipsa I. Mosis & Aharonis vocatio à DEO facta repetitur, & officia distinguuntur. à v. 1. II. Vocationi Jehovæ Moses & Aharon parent. v. 6. 7. III. Per quos Jehovah coram Pharaone facit prodigium primum baculi in serpentem versi. à v. 8. Ut & IV. secundum aquarum in sanguinem versarum à v. 13. Nec non V. tertium ranarum productarum Pharaoni comminatur. à v. 26.*
 Deò dixit JEHOVAH ad Mosen; Vide, dedi te [a] DEUM Pharaoni: & Aharon frater tuus erit propheta tuus.
 2. Tu loqueris omne, quod præcepero tibi: Aharon autem frater tuus loquetur ad Pharaonem, ut dimittat filios Jisraëlis è terra suâ.
 3. At Ego obdurabo cor Pharaonis, ut multiplicem signa Mea & prodigia Mea in terra Ægypti.
@@ -223,7 +223,7 @@ circa flumen aquas ad bibendum: quia non potuerunt bibere de aquis fluminis.
 29. Quin in te, & in populum tuum, & in omnes servos tuos ascendent ranæ.
 
 ## CAP. IIX.
-{summary omitted}
+*Plaga I. prodigii Ranarum, quam DEUS comminatus fuit, immittitur. à v. 1. Quam II. Pharao per Mosen & Aharonem deprecatur. à v. 4. Et III. per intercessionem remotionem obtinet. à v. 8. Sed aggravanti iterùm cor IV. immittitur pediculorum prodigiosa plaga. à v. 11. Et mox V. plaga noxiorum volatilium, salvis Israëlitis. à v. 16. Quâ VI. supplicatione Mosis ablatâ, denuò cor Pharao obfirmat. à v. 25.*
 Cumque (renuente Pharaone) diceret JEHOVAH ad Mosen; dic ad Aharonem; Extende manum tuam cum baculo tuo super fluvios, super flumina, & super stagna; & ascendere fac ranas super terram Ægypti:
 2. Extendit Aharon manum suam super aquas Ægypti; [a] ascenditque rana, & operuit terram Ægypti.
 3. Equidem fecerunt sic [b] incantatores Ægypti incantationibus suis, feceruntque ascendere ranas super terram Ægypti:
@@ -257,7 +257,7 @@ pulvis terræ factus est pediculi in omni terra Ægypti.
 28. Sed aggravavit Phàrao cor suum etiam vice hâc; nec dimisit populum.
 
 ## CAP. IX.
-{summary omitted}
+*Pharaoni I. & Ægyptiis, salvis iterùm Jisraëlitis, plaga pecorum pestilens indicitur, & immittitur. à v. 1. Itemq; II. plaga ulcerum in hominibus & bestiis. à v. 8. Et III. plaga grandinis. à v. 18. excepta terra Jisraëlitarum.*
 Quare dixit JEHOVAH ad Mosen; intra ad Pharaonem, & loquere ad eum; sic dixit JEHOVAH, DEUS Hebræorum; dimitte populum Meum, ut serviant Mihi:
 <!-- p. 88 | phys 112 | good -->
 2. Quòd si renueris tu dimittere, & adhuc tu retinueris eos;
@@ -298,7 +298,7 @@ sen; extende manum tuam versùs cœlum: fietq; grando in omni terra Ægypti: sup
 35. Obfirmavit, inquam, se cor Pharaonis, ut non dimitteret filios JIsraëlis: quemadmodum locutus erat JEHOVAH per Mosen.
 
 ## CAP. X.
-{summary omitted}
+*Plaga I. locustarum Pharaoni indicitur, & nec servis suis nec Mosi parenti immittitur. à v. 1. Quâ II. ob deprecationem remissa, aggravanti tamen cor plaga densissimarum tenebrarum immissa est. à v. 16. Super qua III. cum Mose contendit, eumq; à se exire jubet. à v. 24.*
 Quare dixit JEHOVAH ad Mosen; Intra ad Pharaonem: Ego enim aggravavi cor ejus, & cor servorum ejus, ut ponam signa Mea hæc in medio ejus,
 2. Et ut annunties in auribus filii tui, & filii filii tui, quæ fecerim in Ægypto, & signa Mea, quæ posuerim in iis; & cognoscatis, quòd Ego (sim) JEHOVAH.
 3. Intravit itaque Moses & Aharon ad Pharaonem, & dixerunt ad eum; sic dixit JEHOVAH DEUS Hebræorum; quousque renuis humiliari coràm Me? dimitte populum Meum, ut serviant Mihi.
@@ -334,7 +334,7 @@ subsistat; etiam infans vester ibit vobiscum.
 29. Dixit verò Moses; Rectè locutus es; non addam ampliùs (non vocatus) videre facies tuas.
 
 ## CAP. XI.
-{summary omitted}
+*Moses I. prius jam à Jehovah de ultima plaga cædis primogenitorum informatus. à v. 1. Eam II. Pharaoni cum excandescentiâ indicit. à v. 4. Et sic III. non reversurus ab eo exit. v. 8. Frustra quidem IV. sed ex prædictione Jehovæ, tot miracula cum Aharone coram illo operatus. à v. 9.*
 DIxerat autem (paulò antè) JEHOVAH ad Mosen; adhuc plagam unam adducam super Pharaonem, & super Ægyptum: posteà dimittet vos hinc: quum dimittet, universos urgebit, expellendo expellet vos hinc.
 2. Dic, age, in auribus populi, ut mutuo petat (quisq;) vir à socio suo, & (quævis) mulier à socia sua vasa argenti, & vasa auri, (quasi usuri sitis illis in festo vestro.)
 3. Dederatq; JEHOVAH gratiam populi in oculis Ægyptiorum: etiam vir Moses magnus valdè (fuit) in terra Ægypti, in oculis servorum Pharaonis, & in oculis populi.
@@ -349,7 +349,7 @@ DIxerat autem (paulò antè) JEHOVAH ad Mosen; adhuc plagam unam adducam super P
 
 <!-- p. 52 | phys 116 | good -->
 ## CAP. XII.
-{summary omitted}
+*Moses I. à Jehovah institutionem Pasach seu Paschatis, ejusq; tempus, & Azyma accipit. à v. 1. Quæ II. filiis Jisraëlis Moses idem tradit. à v. 21. Paschate III. à filiis Jisraëlis accepto & celebrato, cædes primogenitorum Ægypti à Jehovah facta est. à v. 28. Quâ IV. Pharao & Ægyptij territi filios Jisraëlis è terra exire urgent. à v. 30. Qui V. cum vasis & vestibus Ægyptiorum, & magnâ hominum mixturâ, in Succoth exiverunt nocte custodiarum. à v. 34. Denique VI. Jehovah leges Paschatis pro peregrinis, inquilinis, & mercenariis addit. à v. 43.*
 CAeterùm (quod ipsum exitum jam attinet) dixerat (etiam ante aliquot dies) JEHOVAH ad Mosen, & ad Aharonem, in terrâ Ægypti, dicendo;
 2. Mensis hic vobis (esto) caput mensium: (hoc est,) primus hic (erit) vobis respectu mensium anni.
 3. Loquimini ad omnem cœtum Jisraëlis, dicendo; in decimo (die) mensis hujus, sument sibi quilibet pecudem pro domo patrum, pecudem pro domo.
@@ -407,7 +407,7 @@ CAeterùm (quod ipsum exitum jam attinet) dixerat (etiam ante aliquot dies) JEHO
 51. Factum itaque est in ipso die hoc; eduxit JEHOVAH filios Jisraël è terra Ægypti juxta exercitus eorum.
 
 ## CAP. XIII.
-{summary omitted}
+*Jehovah I. Omne primogenitum Jisraëlitarum sibi sanctificari præcipit. v. 1. 2. Moses ergò II. cum præcepto Paschatis in futuras generationes. à v. 3. præceptum etiam de sanctificandis primogenitis tradit populo. à v. 11. Jehovah III. populum circumduxit in desertum. à v. 17. Qui IV. acceptis Josephi ossibus, è Succoth in Etham, præeunte noctu columna ignis, interdiu nubis, profecti sunt. à v. 19.*
 Posteà locutus est JEHOVAH ad Mosen, dicendo:
 2. Sanctifica Mihi omne [a] primogenitum, aperturam omnis uteri, inter filios Jisraël, in homine & in bestia: Mea sunto.
 3. Dixit itaque Moses ad populum; Memento diei hujus, quo exivistis ex Ægypto, è domo servorum; quòd fortitudine manus eduxerit JEHOVAH vos hinc: ut non comedatur fermentatum.
@@ -434,7 +434,7 @@ Posteà locutus est JEHOVAH ad Mosen, dicendo:
 22. Non recedebat columna nubis interdiu, nec columna ignis noctu, coràm populo.
 
 ## CAP. XIV.
-{summary omitted}
+*Jehovah I. per Mosen mandat populo castrametationem antè Baal-Zephon. à v. 1. Populum II. eò persequitur Pharao cum exercitu. à v. 5. Populus III. territus à Mose confirmatur. à v. 10. Moses IV. proficiscentibus jussu DEI, & protectione Angeli DEI mare dividit, ut salvi per illud transeant. à v. 15. Ægyptij verò V. insequentes in mari suffocantur à v. 23.*
 Posteà locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad filios Jisraël, ut revertantur, & castra metentur ante fauces Chiroth, inter Migdol, &
 <!-- p. 96 | phys 120 | good -->
@@ -474,7 +474,7 @@ inter mare: ante Baal-Zephon, è regione ejus castra metabimini juxta mare.
 31. Cùm autem vidit Jisraël manum magnam, quam fecit JEHOVAH in Ægyptiis; timuerunt populus JEHOVAM; & crediderunt in JEHOVAM, & in servum Ejus Mosen.
 
 ## CAP. XV.
-{summary omitted}
+*Habet caput hoc I. Canticum Mosis & filiorum Jisraëlis, super transitu per mare Suph. à v. 1. Canticum II. etiam Mirjam & mulierum super eodem. à v. 20. III. Iter populi à mari Suph in Schur, & hinc in Marah. à v. 22. Ubi IV. DEUS populo murmuranti aquas amaras fecit dulces. v. 24. Inde V. ventum est in Elim. v. 27.*
 TUnc cecinit Moses, & filii Jisraël, canticum hoc JEHOVÆ, & dixerunt dicendo; Cantabo JEHOVÆ, quia exaltando exaltavit Se: equum & equitem ejus projecit in mare.
 2. [a] Fortitudo mea & canticum JAH, & factus est mihi in salutem: Hic DEUS meus, ideò celebrabo Eum; DEUS patris mei, ideò exaltabo Eum.
 3. JEHOVAH (est) vir belli: JEHOVAH (est meritò) nomen Ejus.
@@ -508,7 +508,7 @@ Meum: expellet eos manus Mea.
 
 <!-- p. 99 | phys 123 | good -->
 ## CAP. XVI.
-{summary omitted}
+*Filii Jisraëlis I. ex Elim veniunt in desertum Sin. v. 1. Ubi II. contra Mosen & Aharonem murmurant ob defectum cibi. v. 2, 3. Murmurantibus III. post redargutionem tùm à Mose & Aharone, ipsoque DEO in gloria apparente, factam, DEUS promittit & dat carnem coturnicem in diem; præcipuè verò panem de cælo in omne tempus peregrinationis in deserto. à v. 4. De cujus IV. panis natura, collectione, mensura, usu, asservatione Moses eos informat. à v. 15.*
 Posteà profecti sunt ex Elim, veneruntque omnis cœtus filiorum Jisraëlis ad [a] desertum Sin, quod (est) inter Elim, & inter Sinaj; in quinto decimo die mensis secundi, ex quo exiverunt è terra Ægypti.
 2. Murmurarunt autem omnis cœtus filiorum Jisraël contra Mosen & contra Aharonem, in deserto.
 3. Dixeruntque ad eos filii Jisraël; Quis dabit mortuos esse nos per manum JEHOVÆ in terra Ægypti, quum sederemus juxta ollam carnis; quum comederemus panem ad satietatem usque! quia eduxistis nos ad desertum hoc, ut occidatis omnem cœtum hunc fame.
@@ -549,7 +549,7 @@ lis: collegeruntque, qui numerosam habebat familiam, & qui exiguam.
 36. Omer porrò est decima pars Ephæ.
 
 ## CAP. XVII.
-{summary omitted}
+*Jisraël I. in Rephidim profectus, quòd aquæ ibi non essent, contra Mosen contendit, & clamare eum cogit ad Jehovam. à v. 1. Cui II. ex monstrata Mosi petra & baculo percussa, clusâ, aquas educit, à v. 4. Amalek III. ibi contra Israëlem pugnat: sed à Josua per preces Mosis debellatur, à v. 8. Propter quod IV. DEO altare erigitur: Amaleki autem excisio præcipitur, & prædicitur, à v. 14.*
 <!-- p. 101 | phys 125 | good -->
 Posteà profecti sunt omnis cœtus filiorum Israëliserato Sin, juxtà itinera sua, ad os JEHOVÆ, & castra metati sunt in Rephidim: ubi non (erat) aqua, ut biberet populus.
 2. Ideò [a] contendit populus cum Mose, dixeruntque; Date nobis aquam, ut bibamus: quibus dixit Moses; quid contenditis mecum? quid tentatis JEHOVAM?
@@ -571,7 +571,7 @@ Posteà profecti sunt omnis cœtus filiorum Israëliserato Sin, juxtà itinera s
 
 <!-- p. 102 | phys 126 | good -->
 ## CAP. XIIX.
-{summary omitted}
+*Jithro I. socer Mosis, uxorem huic filiosq; adducit; à quo obviam exeunte in tentorium deducitur, à v. 1. II. Enarrante Mose, quæ DEUS cum ipso fecisset, Jithro gavisus est, & Jehova benedicto sacrificia offert, à v. 8. Idem III. Mosi ad judicandum sedenti ordinandorum Judiciorum consilium dat prudentissimum. à v. 13. Cui IV. Moses paret, & sic socerum in terram ipsius dimittit. à v. 24.*
 CÆterùm audivit Jithro, Sacerdos (Princeps Vicarius) Midjanis, socer Mosis, omne, quod fecit DEUS Mosi & Jisraëli populo Suo: quòd (nimirum) eduxisset JEHOVAH Jisraëlem ex Ægypto.
 2. Sumsit itaque Jithro, socer Mosis, [a] Zipporam, uxorem Mosis, post dimissiones ejus.
 3. Et duos filios ejus, quorum unius nomen Gerschom, quia dixit; Ger (h.e. peregrinus) factus sum in terra aliena:
@@ -603,7 +603,7 @@ ex omni populo viros [b] cordatos, timentes DEI, viros veracitatis, odientes luc
 27. Posteà dimisit Moses socerum suum: qui ivit sibi ad terram suam.
 
 ## CAP. XIX.
-{summary omitted}
+*Filii JIsraël I. è Rephidim ad Sinaj veniunt v. 1. 2. Ubi II. Jehovah vocato ad se in montem Mose, in peculium eos adoptat. à v. 3. Iisdem III. adventum suum super montem indicit. v. 9. IV. sanctificari eos & parari ad audiendum jubet. à v. 10. V. Cum tonitruu & buccinis tremendis in montem descendit. à v. 16. VI. sacerdotes denuò & populum dehortatur à proripiendo ad montem. à v. 20.*
 IN mense tertio ab exitu filiorum JIsraël è terra Ægypti: in (ipso) die hoc venerunt (in) [a] desertum Sinaj;
 2. Nimirum, profecti sunt è Rêphidim, & venerunt (in) desertum Sinaj, & castra metati sunt in deserto. Cumque castra metatus est JIsraël ibi è regione Montis:
 3. Ascendit Moses ad DEUM: clamavitque ad [b] eum JEHOVAH de monte, dicendo; sic dices domui Jacob, & annuntiabis filiis JIsraël;
@@ -633,7 +633,7 @@ circumcirca, dicendo (simul;) cavete vobis ab ascendendo in montem, & tangendo (
 25. Descendit ergò Moses ad populum, & dixit ad eos (ista.)
 
 ## CAP. XX.
-{summary omitted}
+*DEUS I. verba Decalogi de monte Sinaj ad populum Jisraël eloquitur. à v. 1. II. Populus vocibus, facibus, sono buccinæ, & fumo montis territus Mosen mediatorem petit, & impetrat. à v. 15. Per quem III. DEUS tum cultum falsorum Deorum prohibet; tum structuram altaris sui temporarii præscribit. à v. 19.*
 Deinde locutus est DEUS omnia verba hæc, dicendo;
 2. [a] Ego (sum) JEHO-VAH DEUS tuus; qui eduxi te è terra Ægypti, è domo servorum:
 3. Non erit tibi [b] DEUS alius ante facies Meas:
@@ -662,7 +662,7 @@ mille generationes, quantum ad amantes Me, & observantes præcepta Mea.
 23. Sed nec ascendes in gradibus (altis) super altare Meum; ne reveletur nuditas tua super illo.
 
 ## CAP. XXI.
-{summary omitted}
+*Leges forenses DEUS sancit I. de servo Hebræo. à v. 1. II. De filia in ancillam vendita. à v. 7. III. De homicidio & parricidio. à. v. 12. IV. De plagio. v. 16. V. De maledicente patri vel matri. v. 17. VI. De percussione viri lapide aut pugno, servi, vel ancillæ, mulieris gravidæ. à v. 18. VII. De bove cornupeta, aut in foveam incidente, aut furto ablato. à v. 29.*
 Porrò, hæc (sunt) judicia (politica,) quæ pones ante eos.
 2. Quum emeris [a] servum Hebræum, sex annis serviet: sed in septimo exibit tanquam liber gratis.
 3. Si cum corpore suo (solo) venit, cum corpore suo (solo) exibit:
@@ -706,7 +706,7 @@ maritus mulieris (venit,) exibit uxor ejus cum ipso.
 37. Quando furatus fuerit vir bovem aut pecudem, & mactaverit illud, aut vendiderit illud: quinque boves restituet pro bove; & [h] quatuor pecudes pro pecude.
 
 ## CAP. XXII.
-{summary omitted}
+*Leges forenses continuantur: IIX. de fure in perfossione deprehenso. à v. 1. IX. De restitutione furti. à v. 2. 3. X. De depastione & incendio agri vel vineæ. v. 4. 5. De deposito XI. argenti, aut vasis, aut bestiæ. à v. 6. XII. De commodato. v. 13. 14. XIII. De virgine ad stuprum persuasa. v. 15. 16. XIV. De præstigiatrice, bestiario, idololatra. à v. 17. XV. De peregrino, vidua & orphano. à v. 20. XVI. De mutuo & pignore pauperis. à v. 24. XVII. De non maledicendo DEO aut principi. v. 27. XIIX. De primitiis & primogenitis. v. 28. 29. XIX. De discerpto in agro. v. 30.*
 I in perfossione deprehensus fuerit fur, percussusque, ut moriatur: non (imputabuntur) illi (percussori) sanguines.
 2. Sin exortus fuit Sol super eo, sanguines ipsi (imputabuntur.) Restituendo (autem) restituet (aliàs, ut dixi;) sin non (tantùm sit) ei, vendetur pro furto suo.
 3. Sin inveniendo invenietur in manu ejus furtum à bove usque ad asinum, (&) usque ad pecudem, viventes: duplum restituet (tantùm.)
@@ -741,7 +741,7 @@ quod (suum) hoc (vel) illud (fit,) usq; ad DEUM veniet verbum utriusque: quem co
 30. Porrò viri sanctitatis eritis Mihi: Ideò carnem [l] in agro discerptam non comedetis, canibus projicietis eam.
 
 ## CAP. XXIII.
-{summary omitted}
+*Alia Leges forenses. XX. De vitanda in Judicio vana fama, & communione cum impiis. à v. 1. XXI. De bove inimici errante & asino succumbente v. 4. 5. XXII. De non flectendo Judicio, vitando mendacio, non occidendo justo, non accipiendo munere. à v. 6. XXIII. De peregrino. v. 9. XXIV. Anno septimo intermissionis & Sabbatho. v. 10. 11. XXV De Diis falsis non nominandis. v. 13 XXVI. De tribus anni festis. à v. 14. XXVII. De sacrificiis & primitiis. v. 19. Additis promissionibus. I. De Angelo Domini ductore. à v. 20. II. Pro colentibus, non Deos falsos, sed Jehovam. à v. 24. III. De Expulsione Canaanæorum. à v. 27.*
 <!-- p. 109 | phys 133 | good -->
 Non accipies famam vanitatis: ne ponas manum tuam cum impio, ut sis testis violentiæ.
 2. Non eris post multos ad mala: neq; respondebis super lite, ad declinandum post multos, ad inflectendum (judicium.)
@@ -780,7 +780,7 @@ sum, neque coles eos, neque facies juxta opera illorum: sed destruendo destrues 
 33. Non habitabunt in terra tua: ne fortè peccare faciant te Mihi: quia, quando coles Deos eorum, utique (hoc) erit tibi in laqueum.
 
 ## CAP. XXIV.
-{summary omitted}
+*Moses I. accepto de ascensu Aharonis filiorumque, & Seniorum, in montem mandato, ad populum redit; cui verba Jehovæ refert. v. 1. II. Super quibus scriptis, & sparso super librum, & populum sacrificiorum sanguine fœdus erigit. à v. 4. III. Cum Aharone & Senioribus in Sinai ascendit: ubi gloriam DEI vident. à v. 9. IV. Posteà cum Josua solo ascendit ad accipienda præcepta & Leges DEI. à v. 12.*
 Æterùm ad Mosen (jam descensurum) dixit (Jehovah;) ascende (posteà) ad JEHOVAM, tu, & Aharon, Nadab, & Abihu, & septuaginta de Senioribus Jisraëlis: incurvabitis autem vos è longinquo.
 2. Moses quidem appropinquabit solus ad JEHOVAM (proximè,) at illi non appropinquabunt: populus verò non ascendet cum eo.
 3. Rediit ergò Moses, & renuntiavit populo omnia verba JEHOVÆ, & omnia judicia: responditque omnis populus voce unâ, & dixerunt; omnia verba, quæ locutus est JEHO-VAH, faciemus.
@@ -802,7 +802,7 @@ sum, neque coles eos, neque facies juxta opera illorum: sed destruendo destrues 
 18. Ingressus itaque est Moses in medium nubis, & ascendit in montem (summum:) fuitque Moses in monte [b] quadraginta dies & quadraginta noctes.
 
 ## CAP. XXV.
-{summary omitted}
+*Moses in monte à DEO accipit mandatum I. Generale, de Therumah à populo colligenda, & extruendo habitaculo. à v. 1. II. Specialia: primum; de structura Arcæ fœderis, & ad eam pertinentibus. à v. 10. Secundum; de mensâ panum propositionis. à v. 23. Tertium; de Candelabro. à v. 31.*
 IBi locutus est JEHOVAH ad Mosen, dicendo:
 2. Loquere ad filios Jisraël, ut accipiant Mihi Therumam (collectam:) à-cum omni viro, quem [a] sponte impulerit cor ipsius, accipietis collectam Meam.
 3. Hæc autem (erit) collecta, quam accipietis à-cum illis; aurum, & argentum, & æs:
@@ -848,7 +848,7 @@ Testimonium, quod daturus sum tibi.
 40. Vide autem, & fac in (ista) [l] forma eorum, quam videre factus tu es in monte.
 
 ## CAP. XXVI.
-{summary omitted}
+*Mandatum quartum speciale Moses accipit de ipso Habitaculo. Ejusq; I. Aulæis & Appertinentibus. à v. 1. II. Asseribus, & ad eos requisitis. à v. 15. III. Velo ante Arcam Fœderis, ejusq; loco & positu. à v. 31. IV. Tegumento Ostij tentorij. v. 36, 37.*
 CAEterum [a] Habitaculum facies (esse) decem aulæa: Xylinum intertextum, & hyacinthinum, & purpuram, & coccineum dibaphum, Cherubim, opus artificis, (esse) facies ea.
 2. Longitudo aulæi unius (erunt) octo & viginti in cubito; latitudo autem quatuor in cubito; (erit hoc) aulæum unum. Mensura (verò) una (erit) omnibus aulæis.
 3. Quinque aulæa erunt consociata, unum ad alterum: & (rursus) quinque aulæa consociata, unum ad alterum.
@@ -891,7 +891,7 @@ CAEterum [a] Habitaculum facies (esse) decem aulæa: Xylinum intertextum, & hyac
 37. Faciesque pro Tegumento hoc quinque columnas (cedrorum) Schittim, & obduces eas auro: unci earum (erunt ex) auro: & fundes pro iis quinque bases æris.
 
 ## CAP. XXVII.
-{summary omitted}
+*Mandatum quintum Speciale datur Mosi, de structura Altaris holocausti. à v. 1. Sextum, de structura Atrij, & pertinentium ad illud. à v. 9. Septimum, de conficiendo oleo pro candelabro. v. 20. 21.*
 Prætereà facies [a] altare (ex) lignis (cedrorum) Schittim: quinque cubiti (erunt) longitudo, & quinque cubiti latitudo: quadratum (enim) erit altare: tres autem cubiti (erunt) altitudo ejus.
 2. Faciesque cornua ejus super quatuor
 <!-- p. 115 | phys 139 | good -->
@@ -917,7 +917,7 @@ angulis ejus: ex ipso erunt cornua ejus: obducesque illud ære.
 21. In Tentorio Conventus extra velum, quod (est) ante Testimonium, disponet illud Aharon & filii ejus à vespera usq; manè coràm JEHOVAH: statutum seculi in generationes eorum à - cum filiis Jisraël (erit hoc.)
 
 ## CAP. XXIIX.
-{summary omitted}
+*Sequitur octavum mandatum speciale; de Vestibus Sacerdotalibus Aharonis & filiorum ejus. v. 1. Et quidem I. Aharonis. à v. 2. quæ sunt (1) Ephodum cum requisitis. à v. 6. (2) Pectorale judicij, & quæ ad illud pertinent. à v. 15. (3) Pallium Ephodi, cum fimbriis & tintinnabulis. à v. 31. (4) Bractea sanctitatis cum cidari. à v. 36. (5) Tunica tessellata cum baltheo. v. 39. II Filiorum Aharonis: quæ sunt, Tunica, balthei & tiara. v. 40. III. Pro utrisque, Femoralia. v. 42. 43.*
 <!-- p. 116 | phys 140 | good -->
 CAeterùm appropinquare tu facies ad te Aharonem, fratrem tuum, & filios ejus cum eo è medio filiorum Jisraël, ut sacerdotio fungatur Mihi: Aharon, (inquam, fungatur eo,) Nadab & Abihu, Eleasar & Ithamar, filii Aharonis.
 2. Facies autem vestes sanctitatis Aharoni fratri tuo, in honorem & in decus.
@@ -967,7 +967,7 @@ CAeterùm appropinquare tu facies ad te Aharonem, fratrem tuum, & filios ejus cu
 sancto: ne portent iniquitatem, morianturque. Statutum seculi (erit) ipsi & semini ipsius post ipsum.
 
 ## CAP. XXIX.
-{summary omitted}
+*Mandatum speciale nonum Mosi datum; de sanctificatione Aharonis & filiorum ejus. Ubi I. sacrificia, juvenci & duorum arietum. à v. 1. II. Appropinquatio Aharonis filiorumq; ad ostium tentorij. v. 4. III. Indutio vestium: tùm Aharonis. à v. 5. tùm filiorum ejus. v. 8. 9. IV. Sanctificationis Ceremonia. à v. 10. Decimum; de Expiatione Altaris magni, holocaustô quotidianô seu jugi. à v. 36.*
 Hoc autem (est) verbum, [a] quod facies eis, ad sanctificandum eos, ut ministerio fungantur Mihi. Sume juvencum unum, filium armenti, & arietes duos integros:
 2. Et panem azymorum, & placentas azymorum, mixtas oleo; & lagana azymorum, uncta oleo: similam triticorum facies ea.
 3. Pones autem ea super corbem unam, & appropinquare facies ea in corbe; ut & juvencum & duos arietes (appropinquare facies.)
@@ -1020,7 +1020,7 @@ Hoc autem (est) verbum, [a] quod facies eis, ad sanctificandum eos, ut ministeri
 46. Ut cognoscant, quòd Ego (sim) JEHOVAH, DEUS eorum, qui eduxi eos è terrâ Ægypti, ut habitem in medio eorum: Ego JEHOVAH DEUS eorum.
 
 ## CAP. XXX.
-{summary omitted}
+*Mandatum speciale undecimum est; de Altari suffitionis; & quidem I. structura. à v. 1. II. Loco. v. 6. III. Tempore suffitionis. v. 7. 8. IV. Suffimento. v. 9. V. Expiatione. v. 10. Duodecimum; de Therumah dimidij sicli. à v. 11. Decimum tertium; de faciendo labro, & lotione ex eo. à v. 17. Quartum decimum, de oleo unctionis, ejusq; usu. à v. 22. Quintum decimum; de compositione suffimenti. à v. 34.*
 Præterea facies altare, suffitionis suffimenti: (ex) lignis (cedrorum) Schittim facies illud.
 2. Cubitus (erit) longitudo ejus, & cubitus latitudo ejus; quadratum erit: duo autem cubiti altitudo ejus: ex ipso (erunt) cornua ejus.
 3. Obduces verò illud auro puro; tectum ejus & parietes ejus circumcirca, & cornua ejus: faciesque ei coronamentum auri circumcirca.
@@ -1066,7 +1066,7 @@ Præterea facies altare, suffitionis suffimenti: (ex) lignis (cedrorum) Schittim
 38. Vir, qui fecerit sicut illud, ad faciendum odorem eo, excidetur è populis suis.
 <!-- p. 122 | phys 146 | good -->
 ## CAP. XXXI.
-{summary omitted}
+*DEUS I. ad opus Sanctuarij perficiendum vocat (1) Bezaleelem, artificem in auro, argento & sculptura lapidum. à v. 1. (2) Oholiabum, Artificem in reliquis variis operibus. v. 6. II. Filiis JIsraëlis inculcat Sabbatha sua, in omnes generationes servanda. à v. 12. III. Dat Mosi duas Legis tabulas, digito DEI sculptas. v. ult.*
 Amplius locutus est JEHOVAH ad Mosen, dicendo;
 2. Vide, vocavi nominatim, [a] Bezaleelem, filium Uri, filii Chur, de tribu Jehudæ:
 3. Et implevi eum spiritu DEI; quoad sapientiam, & quoad intelligentiam, & quoad scientiam, & quoad [b] omne opus.
@@ -1089,6 +1089,7 @@ Amplius locutus est JEHOVAH ad Mosen, dicendo;
 
 <!-- p. 123 | phys 147 | good -->
 ## CAP. XXXII.
+*Petenti I. populo JIsraëlitico Aharon fundit fusile vituli: quod in DEUM erigit, eiq; festum idololatricum celebratur. à v. 1. Præterea II. DEUS Mosen de monte descendere jubet; & populum delere vult; ad deprecationem tamen Mosis eum pœnitet. à v. 7. Moses III. de monte descendens (1) præ indignatione tabulas Legis frangit. à v. 15. (2) Vitulum commoluit. v. 20. (3) Aharonem redarguit. v. 21. (4) Idololatras per Levitas occidit. à v. 25. (5) Regressus in montem denuò apud DEUM pro populo intercedit. à v. 30.*
 Cæterùm cum videret populus, quòd tardaret Moses descendere de monte: congregatus est populus ad Aharonem, dixeruntque ad eum; Surge, [a] fac nobis Deos, qui eant ante nos: quia hic, Moses vir, qui ascendere fecit nos è terra Ægypti; nescimus (inquimus,) quid factum ipsi sit.
 2. Dixit ergò ad eos Aharon; avellite inaures auri, quæ in auribus uxorum vestrarum, filiorum vestrorum, & filiarum vestrarum: & adferte ad me.
 3. Avulserunt itaque (à se) omnis populus inaures auri, quæ in auribus eorum, & attulerunt ad Aharonem.
@@ -1127,7 +1128,7 @@ Cæterùm cum videret populus, quòd tardaret Moses descendere de monte: congreg
 35. Percussit itaque JEHOVAH populum, proptereà quòd fecerunt vitulum, quem fecit Aharon (scil. per Mosen & Levitas.)
 
 ## CAP. XXXIII.
-{summary omitted}
+*DEUS I. Mosen jubet populum ducere in terram Canaan cum Angelo comitante. à v. 1. Populo tamen II. Lugenti reconciliatur. à v. 5. Moses tentorium III. extra castra tendit. à v. 7. Exorat IV. DEUM, ut facies ipsius eant cum illo. à v. 12. Cupit V. videre gloriam DEI, & ad videndam informatur. à v. 18.*
 Posteà locutus est JEHOVAH ad Mosen; I, ascende hinc; tu & populus, quem ascendere fecisti è terra Ægypti, in terram, quam juravi [a] Abrahamo, Jizchako & Jacobo, dicendo; semini tuo dabo eam.
 2. Mittam enim (dic populo) ante te [b] Angelum, & expellam Canaanæum, Emoræum, & Chitthæum, & Perisæum, (&) Chivvæum, & Jebusæum:
 3. In terram (inquam) fluentem lacte & melle: quoniam non ascendam
@@ -1156,7 +1157,7 @@ in medio tui; eò quòd populus durus cervice tu; ne consumam te in via.
 23. Ubi verò removero manum Meam, videbis posteriora Mea: at facies Meæ non videbuntur.
 
 ## CAP. XXXIV.
-{summary omitted}
+*Moses I. jussus ad DEUM in montem Sinai cum dolatis tabulis duabus ascendit. à v. 1. Ubi II. videt Gloriam DEI. à v. 5. Qui III. fœdus per ipsum populo pangit. à v. 10. Et IV. quasdam leges repetit, (1) de non pangendo fœdere cum Canaanæis. à v. 12. (2) de festo azymorum. v. 18. (3) de primogenitis. à v. 19. (4) de Sabbatho. v. 21. (5) de festo Septimanarum. v. 22. (6) comparitione coram DEO. v. 23. 24. (7) de fermentato. v. 25. (8) primitiis. v. 26. V. Mosis de monte descendentis cum tabulis scriptis facies radiat. à v. 28.*
 Deinde dixit JEHOVAH ad Mosen; [a] dola tibi duas tabulas lapidum, sicut (erant) priores; ut scribam super tabulas verba, quæ fuerunt super tabulis prioribus, quas fregisti.
 2. Esto itaque paratus in crastinum manè, ut ascendas manè in montem Sinaj, & consistas ibi Mihi super capite montis.
 3. Vir autem (ullus) non ascendet tecum, etiamque vir non videbitur in toto monte: etiam pecus aut armentum non pascent è regione montis hujus.
@@ -1197,7 +1198,7 @@ ejus filiis tuis; scortenturq; filiæ ejus post Deos earum, & scortari faciant f
 
 <!-- p. 128 | phys 152 | good -->
 ## CAP. XXXV.
-{summary omitted}
+*Moses I. filiis Israëlilis inculcat Sabbathi observationem. à v. 1. II. Therumam colligendam indicat ad opera Sanctuarij conficienda. à v. 4. III. Eam populus congerit, usq; ad abundantiam; viri, mulieres, & principes. à v. 20. Ad ipsum IV. faciendum vocantur Bezaleel & Oholiabus, primarii artifices. à v. 30.*
 Posteà congregavit Moses omnem cœtum filiorum Jisraëlis, dixitque ad eos; Hæc (sunt) verba, quæ præcepit JEHOVAH ad faciendum ea.
 2. Sex [a] diebus fiet opus: at in die septimo, erit vobis sanctitas, Sabbathum Sabbathi, JEHOVÆ: omnis, qui fecerit in eo opus, occidetur.
 3. Non accendetis ignem in omnibus habitationibus vestris, in die Sabbathi.
@@ -1239,7 +1240,7 @@ Posteà congregavit Moses omnem cœtum filiorum Jisraëlis, dixitque ad eos; Hæ
 35. Hos implevit sapientiâ cordis, ad faciendum omne opus fabri & excogitantis, & acupictoris in hyacinthino, & in purpura, in coccineo dibapho, & in xylino; & textoris: facientium omne opus, & excogitantium excogitationes.
 
 ## CAP. XXXVI.
-{summary omitted}
+*Bezaleel I. & Oholiabus ad opus sanctuarii vocati à Mose Therumam collecta accipiunt, & amplius quid conferri dissuadent; unde Moses inhibet. à v. 1. Iidem II. opus aggrediuntur: faciuntque (1) Habitaculi aulæa. à v. 8. & aulæa caprarum super Habitaculo. à v. 14. asseresque cum vectibus eorum. à v. 20. (2) Velum cum columnis ejus. v. 35. 36. (3) Tegumentum pro Janua Tentorij. v. 37. 38.*
 Fecit itaque Bezaleel, & Oholiab, & omnis vir sapiens corde, cui dedit JEHOVAH sapientiam, & intelligentiam, ut sciret facere omne opus ministerii sanctitatis; quoad omne, quod præceperat JEHOVAH.
 2. Nimirum (ut distinctiùs omnia exponam;) Moses vocavit Bezaleelem & Oholiabum, & omnem virum sapientem corde, in cujus cor dedit JEHOVAH sapientiam; omnem (inquam,) quem impulit cor ipsius, ut accederet ad opus, ad faciendum illud.
 3. Acceperuntque à-coram Mose omnem Therumam (sublationem,) quam adduxerunt filii JIsraëlis ad opus ministerii sanctitatis, ad faciendum hoc. Cùm autem illi adducerent ad ipsum adhuc spontaneum donum singulis manè:
@@ -1284,7 +1285,7 @@ bases: duæ bases, duæ bases sub affere quoque.
 38. At columnas ejus quinque,& uncos earum: obduxitq; capita earum, & ambitus earum auro: bases autem quinque earum æs (erant.)
 
 ## CAP. XXXVII.
-{summary omitted}
+*Bezaleel & Oholiabus fecerunt de opere Sanctuarii (4) Arcam Fœderis, cum Propitiatorio & Cherubis. à v. 1. (5) Mensam panum propositionis cum vasis ejus. à v. 10. (6) Candelabrum cum calamis, calicibus & malogranatis vasisq; à v. 17. (7) Altare suffitus. à v. 25. (8) Oleum unctionis, & suffimentum aromatum. v. ult.*
 Posteà fecit Bezaleel [a] Arcam, ligna (cedrorum) Schittim: duo cubiti cum dimidio (erat) longitudo ejus: & cubitus cum dimidio latitudo ejus: cubitus item cum dimidio altitudo ejus.
 2. Obduxitque eam auro puro, intus & foris: ac fecit ei coronamentum auri circumcirca.
 3. Fudit etiam ei quatuor annulos auri juxta quatuor angulos ejus: ita ut duo annuli (essent) super latere ejus uno, & duo annuli super latere ipsius altero.
@@ -1319,7 +1320,7 @@ quatuor angulos, qui (erant) quatuor pedibus ejus.
 29. Denique fecit oleum unctionis, sanctum, & suffimentum aromatum purum, opus Pharmacopœi.
 
 ## CAP. XXXIIX.
-{summary omitted}
+*Bezaleel & Oholiabus faciunt (9) Altare Holocausti, cum cornibus, reti, vasis, annulis & vectibus, à v. 1. (10) Labrum æris cum basi. v. 8 (11) Atrium cum columnis & tapetibus, & velo ejus, à v. 9. (12) Quæ in omnia opera quantum insumtum sit, tùm auri, tùm argenti, tùm æris, tandem subjicitur. à v. 21.*
 Deinde fecit [a] altare holocausti, ligna (cedrorum) Schittim: quinque cubiti longitudo ejus, & quinque cubiti latitudo ejus, quadratum: & tres cubiti altitudo ejus.
 2. Fecitq; cornua ejus super quatuor angulis ejus; ex ipso fuerunt cornua ejus: obduxit autem id ære.
 3. Fecit quoque omnia vasa altaris; lebetes, & palas, & crateres, & fuscinulas, & forcipes: omnia vasa ejus (hæc) fecit ex ære.
@@ -1356,7 +1357,7 @@ quatuor extremitatibus, pro reti æris, (in) receptacula pro vectibus.
 31. Et bases atrii circumcirca, & bases portæ atrii; & omnes paxillos Habitaculi, & omnes paxillos atrii circumcirca.
 
 ## CAP. XXXIX.
-{summary omitted}
+*Fecerunt tandem Bezaleel & Oholiabus Vestes ministerij. I. Aharoni Sacerdoti magno. (1) Ephodum cum humeralibus, cingulo & lapidibus. à v. 1. (2) Pectorale cum lapidum ordinibus, catenulis, annulis & funiculis. à v. 8. (3) Pallium Ephodi cum fimbriis & tintinnabulis. à v. 22. (4) Cidarim cum bractea. v. 28. sqq. II. Aharoni & filiis; Tunicas & tiaras. v. 27. 28. III. Omne opus sanctuarij confectum ad Mosen adducitur. à v. 33.*
 EX [a] hyacinthino tandem & purpura, & coccineo dibapho fecerunt vestes ministerii ad ministrandum in sancto: feceruntque (Sacerdotales) vestes sanctitatis, quæ Aharoni (essent,) quemadmodum præceperat JEHOVAH Mosi.
 2. Nimirum fecit (artifex) Ephodum; (ex) auro, hyacinthino, & purpurâ, coccineoque dibapho, & xylino intertexto.
 3. Expanderunt enim laminas auri, & concidit (ille) in fila, ad faciendum in medio hyacinthini, & in medio purpuræ, & in medio coccinei dibaphi, & in medio xylini; opere excogitatoris.
@@ -1408,7 +1409,7 @@ nas ejus, lucernas (scil.) dispositionis, & omnia vasa ejus, & oleum luminis:
 43. Vidit ergò Moses omne opus; &, ecce, fecerant id; sicut præceperat JEHOVAH, sic fecerant: ideoq; benedixit illis Moses.
 
 ## CAP. XL.
-{summary omitted}
+*DEUS præcipit Mosi erigere Habitaculum, & omnia in illud inferre inferenda atq; disponere. à v. 1. II. Quod Moses accuratè & distinctè facit. à v. 16. Tandem III. Nubes tentorium obtegit, & gloria Jehovæ illud implevit. à v. 34.*
 Tum locutus est JEHOVAH ad Mosen, dicendo;
 2. In die Mensis primi; in primo (inquam) Mensis, eriges Habitaculum Tentorii Conventus.
 3. Et pones ibi Arcam Testimonii, & teges super Arcam velum.

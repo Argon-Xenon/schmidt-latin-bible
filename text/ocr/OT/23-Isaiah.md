@@ -3,7 +3,7 @@
 <!-- p. (1) | phys 895 | good -->
 # JESAIAS.
 ## CAPUT I.
-{summary omitted}
+*Capitis hujus Partes Quinq; sunt. Prima habet titulum libri Prophetiarum. v. 1. Altera Querelam de corruptissimo populi Judaici statu. à v. 2. Tertia invitationem ad pœnitentiam. v. 10 Eam verò non hypocriticam. à v. 11. Sed veram. à v. 16. Quarta Impœnitentium descriptionem. à v. 21. Quinta Populi per Messiam repurgationem purgationem. à v. 24.*
 Visio Jeschajæ, filii Amozi, quam vidit super Jehudah, & Hierosolyma, in diebus Ussijæ, Jothami, Achasi, Jechiskijæ, Regum Jehudæ.
 2. Audite cœli, & ausculta terra; nam JEHOVAH loquitur: Filios educavi, & exaltavi: illi verò prævaricati sunt contra Me.
 3. Novit bos possessorem suum, & asinus præsepe domini sui: (at) Jisraël non novit; populus Meus non intelligit.
@@ -39,7 +39,7 @@ Visio Jeschajæ, filii Amozi, quam vidit super Jehudah, & Hierosolyma, in diebus
 31. Erit etiam robustus in stuppam, & opus ejus in scintillam: ut comburantur ambo simul, nec (sit) extinguens.
 
 ## CAP. II.
-{summary omitted}
+*Partes hoc Caput habet duas. Prior est Prophetia de adventu Messiæ. à v. 1. Posterior, seria Judæorum ad Messiam invitatio. à v. 5.*
 Verbum, quod vidit Jeschajah, filius Amozi, super Jehudam & Hierosolymam.
 2. Fiet verò in [a] posterioritate dierum: stabilis erit mons JEHOVÆ, (evasurus) in caput montium; & elatus præ collibus: Unde confluent ad eum omnes gentes.
 3. Ibunt namque populi multi, dicentque; Ite, & adscendemus ad montem JEHOVÆ, ad domum DEI Jacobi: qui docebit nos de viis Suis, ut eamus in semitis Ipsius; nam ex Zijone exibit lex; & verbum JEHOVÆ ex Hierosolyma:
@@ -67,7 +67,7 @@ Verbum, quod vidit Jeschajah, filius Amozi, super Jehudam & Hierosolymam.
 22. (Dicendo;) desistite vobis ab homine, in cujus naso (est) spiritus: quanti namque æstimatus Ille (est?)
 
 ## CAP. III.
-{summary omitted}
+*Propheta in hoc Capite vanam Judæorum fiduciam destruit, prædictione perditionis omnium eorum, quibus insistebat. Et I. quidem respectu virorum, à v. 1. II. Respectu mulierum. à v. 16.*
 Nam, ecce, Dominus JEHOVAH Zebaoth, (erit) removens ex Hierosolyma & ex Jehudah, baculum & scipionem: omnem baculum panis, & omnem baculum aquæ.
 2. Fortem & virum belli; judicem & prophetam; & divinatorem, & senem:
 3. Principem super quinquaginta & honorabilem faciebus; & consiliarium, & doctum mussitationis, & peritum incantationis.
@@ -98,7 +98,7 @@ Nam, ecce, Dominus JEHOVAH Zebaoth, (erit) removens ex Hierosolyma & ex Jehudah,
 26. Unde ejulabunt & lugebunt januæ ejus, & quæ se mundam fecit in terra sedebit.
 
 ## CAP. IV.
-{summary omitted}
+*Duæ hujus Capitis partes sunt. In priori habetur mulierum Israëliticarum (de quibus in Cap. præc. dictum) frustraneum miseriæ remedium, per ambitionem maritorum inhonestam. v. 1. In posteriori pro residuis piis & electis in populo solacium per Messiam. à v. 2.*
 TUm apprehendent septem mulieres virum unum in die illo, dicendo; Panem nostrum comedemus, & veste nostra induemus nos: tantummodò nominetur nomen tuum super nos, collige (modò) opprobrium nostrum.
 2. In die illâ erit germen JEHOVÆ in decus & in gloriam; & fructus terræ in magnificentiam & ornamentum ereptioni JIsraëlis.
 3. Fietque: relictus in Zijone, & residuus in Hierosolyma sanctus dicetur ei: omnis scriptus ad vitam in Hierosolymâ.
@@ -109,7 +109,7 @@ omne habitaculum montis Zijonis, & super convocationes ejus, nubem interdiu; ac 
 6. Et tabernaculum erit in umbram interdiu ab ardore, & in refugium ac in latibulum contra inundationem & contra pluviam.
 
 ## CAP. V.
-{summary omitted}
+*Duæ sunt Capitis hujus partes. Prior est Prophetæ Canticum de vinea Messiæ parabolicum. à v. 1. Posterior verò, Cantici hujus parabolici prolixa expositio. à v. 7.*
 Cantabo (ergò) age, dilecto meo, canticum amici mei [a] de vinea ejus. Vinea fuit dilecto meo in cornu (loci) filii olei.
 2. Quam circumdedit, & elapidavit eam, & plantavit eam vite nobili; ædificavitque turrim in medio ejus, etiamque torcular excidit in ea, expectavitque, ut faceret uvas: sed fecit labruscas.
 3. Jam ergò, ô habitator Hierosolymæ & vir Jehudæ, judicate, quæso, inter me, & inter vineam meam.
@@ -144,7 +144,7 @@ Cantabo (ergò) age, dilecto meo, canticum amici mei [a] de vinea ejus. Vinea fu
 30. Fremet, inquam, contra eum in die illo, quasi fremitu maris: unde despiciet in terram, quæ, ecce, tenebræ: anxietas (est,) & lux obtenebrescit in ruinis ejus.
 
 ## CAP. VI.
-{summary omitted}
+*Partes hoc Caput tres habet. Quarum prima habet exhibitam Prophetæ visionem. à v. 1. Altera incussum Prophetæ terrorem. à v. 5. Tertia datum Prophetæ à Jehovah mandatum. à v. 8.*
 IN anno, quo mortuus est Rex Ussijah, vidi ADONAI, sedentem super throno alto & elato: ut fimbriæ ejus implentes (essent) templum.
 2. Seraphim stantes (erant) desuper Illo; senæ alæ unicuique; duabus tegebat facies suas, & duabus tegebat pedes suos, & duabus volabat.
 3. Clamavit autem hic ad illum, dixitque; [a] Sanctus, Sanctus, Sanctus, JEHOVAH Zebaoth; plenitudo omnis terræ (est) gloria Ejus.
@@ -162,7 +162,7 @@ dicentem; quem mittam, & quis iturus est Nobis? cui dixi; Ecce me, mitte me.
 13. Vix amplius in ea (erit) pars decima, quæ revertetur, & tamen erit ad exterminandum. Sicut enim quercus & ilex, quando abscinditur, stirps (manet) de iis: (ita tantùm supererit) stirps ejus (terræ,) semen (scilicet) sanctitatis.
 
 ## CAP. VII.
-{summary omitted}
+*Capitis hujus duæ sunt Partes. Prior habet Regis Achasi in Hierosolymis obsessi consolationem. ubi (1) Historica belli narratio. v. 1. 2. (2) ipsa ad Achasum consolatio. à v. 3. Posterior habet Regis Achasi Domino non credentis redargutionem: factam (1) per signi oblationem. à v. 10. (2) per signi propositionem & expositionem. à v. 14.*
 CÆterùm factum est in diebus Achasi, filii Jothami, filii Ussijæ, Regis Jehudæ: [a] ascendit Rezinus, Rex Syriæ, & Pekachus, filius Remaljæ, Rex Jisraëlis, Hierosolymam, in bellum contra hanc; sed non valuit expugnare eam.
 2. Nuntiatum autem est domui Davidis, dicendo; acquiescit Syria super Ephrajimo: unde titubavit cor ejus, & cor populi ejus, sicut titubant arbores sylvæ coram vento.
 3. Quare dixit JEHOVAH ad Jeschajam; Exi, age, obviam Achaso, tu & Schearjaschub, filius tuus, ad extremitatem aquæductus piscinæ superioris, ad semitam agri fullonis.
@@ -192,7 +192,7 @@ CÆterùm factum est in diebus Achasi, filii Jothami, filii Ussijæ, Regis Jehud
 25. Contrà omnes montes, qui sarculo sarrientur, (quod attinet:) non veniet eò timor senticeti & vepreti; sed erit missio bovis, & calcatio ovis.
 
 ## CAP. IIX.
-{summary omitted}
+*Duplex in hoc Capite Prophetia. Prior prædicit interitum Damasci, & deprædationem regni Israëlitici, confirmatam novo signo, nomine filij Prophetæ. à v. 1. Posterior continet (1) comminationem divinam contra totum populum Israëliticum. à v. 5. (2) consolationem divinam pro piis in populo. à v. 11.*
 Prætereà dixit JEHOVAH ad me, sume tibi volumen grande, & scribe super illud stylo hominis; Lemaher-schalal-chasch-basus (Ad festinandum prædam festinavit, prædatus est.)
 2. In testimonium autem vocabo mihi testes fideles, Urijam, Sacerdotem, & Secharjam, filium Jeberechjæ.
 3. Quare accessi ad Prophetissam: quæ concepit, & peperit filium. Tum dixit JEHOVAH ad me; Voca nomen ejus, Maher-schalal-chasch-basus (ad festinandum prædam festinavit, prædatus est.)
@@ -221,7 +221,7 @@ larum ejus plenitudo latitudinis terræ tuæ, ô Immanuel.
 23. Non enim (erit quid) obscuratum ei, cui angustatum fuit juxta tempus prius; (sed) alleviabit in terra Sebulunis, & in terra Naphthali: at posteriori (tempore) aggravabit versus mare, (terræ) trans Jordanem, Galileæ gentium.
 
 ## CAP. IX.
-{summary omitted}
+*Hujus iterùm Capitis duæ partes sunt. In priori continuatur Prophetia. v. 5. super Cap. IIX. inchoata: ita ut exponatur ratio ejus, quod ibi dictum, leviorem fore pœnam quarundam Jisraëlis tribuum, quam Juda. Idq; (1) obscurius. à v. 1. (2) clarius. à v. 5. In posteriori verò incipit prophetica comminatio, & repetita malorum futurorum prædictio. à v 7.*
 Populus [a] hic (enim) ambulantes in tenebris, viderunt lucem magnam: (& quod ad) habitantes in terra umbræ mortis, lux effulsit super eos.
 2. (Quum) multiplicasti gentem, illi magnum reddidisti gaudium: lætabuntur (enim) coram te juxta gaudium in messe; (&) quemadmodum exultant, quando dividunt spolium.
 3. Nam jugum oneris ejus, & baculum humeri ejus, virgam exigentis eum, confregisti juxta diem [b] Midianis.
@@ -247,7 +247,7 @@ sanguinibus; eritque in combustionem, (in) cibum ignis.
 20. Menascheh (nimirum) Ephrajimum, & Ephrajimus Menaschen; unà (enim) illi (sunt) contra Jehudam. (Sed tamen) per omne hoc non revertetur ira Ejus, sed adhuc manus Ejus extensa (est.)
 
 ## CAP. X.
-{summary omitted}
+*Capitis hujus partes tres sunt. Prima continuat comminationem Jisraëli factam. à v. 1. Secunda continet vindictam divinam de Assyriis ob Jisraëlem crudeliter oppressum. à v 5. Tertia habet consolationem Jisraëlis & Jacobi. à v. 20.*
 VÆ statuentibus statuta iniquitatis; & scribentibus, (qui) molestiam scripserunt:
 2. Ad declinandum à judicio pauperes, & ad rapiendum judicium miserorum populi mei: ut sint viduæ spolium eorum, & pupillos deprædentur.
 3. Quid verò facietis diei visitationis; & devastationi, (quæ) è longinquo veniet? Ad quem fugietis pro auxilio? Et ubi deponetis gloriam vestram?
@@ -287,7 +287,7 @@ habitator Zijonis, ab Aschure: (qui) virga percutiet te, & baculum suum tollet s
 34. Excidet etiam implexa silvæ ferro, ac Libanus per Magnificum cadet.
 
 ## CAP. XI.
-{summary omitted}
+*Partes hoc Caput habet duas. I. Habet descriptionem Messiæ egregiam. à v 1. tum ratione personæ. v. 1. 2. tum ratione officij. v. 3. 4. II. Vaticinatur de congregatione Ecclesiæ. à. v. 6.*
 Posteà tamen exibit [a] virga de trunco Jischaji, & surculus è radicibus Ejus fructum feret.
 2. Quiescet enim super eo spiritus JEHOVÆ, spiritus sapientiæ & intelligentiæ, spiritus consilii & virtutis, spiritus scientiæ & timoris JEHOVÆ.
 3. Unde suffire Ejus (erit) in timore JEHOVÆ, & non ad aspectum oculorum suorum judicabit, neque juxta auditum aurium suarum corripiet:
@@ -308,7 +308,7 @@ Suam, ad acquirendum reliquias populi Sui; qui relicti fuerint ab Aschure, & ab 
 16. Tum erit semita reliquiis populi Ejus, quæ residuæ erunt ab Aschure: quemadmodum fuit [e] Jisraëli in die, quum ascenderet è terra Ægypti.
 
 ## CAP. XII.
-{summary omitted}
+*Breve hoc Caput duas habet partes. I. Prophetæ de Cantico Zijonis prædictionem. v. 1. 3. 4. II. Ipsum Canticum: quod est gratiarum actio. v. 1. 2. 4. 5. 6.*
 Dices itaq in die illo: Confitebor tibi JEHOVAH, quòd succensuisti mihi: reversa (tamen) est ira Tua, & consolatus es me.
 2. Ecce, [a] DEUS salutis meæ (es; ideò) confidam, & non timebo: quia robur meum, & Canticum (meum) JAH JEHOVAH; fuit enim mihi in salutem.
 3. Tum haurietis aquas cum lætitia de fontibus salutis.
@@ -317,7 +317,7 @@ Dices itaq in die illo: Confitebor tibi JEHOVAH, quòd succensuisti mihi: revers
 6. Exclama & jubila, habitatrix Zijonis; quia magnus (est) in medio tui Sanctus Jisraëlis.
 
 ## CAP. XIII.
-{summary omitted}
+*Capitis hujus (quod est Prophetia contra Babylonem,) Partes duæ sunt. Quarum I. est, Hostium contra Babylonem adventus à v. 1. Ubi (1) divinum de adventu decretum. v. 3. (2) Hostium præparatio. v. 2. (3) Ipse hostium adventus. à v. 4. (4) Babyloniorum consternatio. v. 7. 8. II. Babylonis per hostes devastatio. à v. 9.*
 ONus [a] Babelis, quod vidit Jeschajah, filius Amozi.
 2. Super monte eminente tollite signum: extollite vocem illis: agitate manum; ut veniant portæ principum.
 3. Ego præcepi sanctificatis meis: etiam vocavi heroës meos in ira mea; lætos magnificentiæ meæ.
@@ -343,7 +343,7 @@ ONus [a] Babelis, quod vidit Jeschajah, filius Amozi.
 22. Respondeant etiam Ijim in palatiis ejus, & dracones in palatiis deliciarum. Propinquum autem (est) tempus ejus, ut veniat, & dies ejus non extrahentur.
 
 ## CAP. XIV.
-{summary omitted}
+*Agit adhuc hoc Caput, de interitu & vastatione Babelis. Præcipuè Partes ejus facimus tres. I. Est promissio populo Judaico facta, de liberatione ejus è captivitate Babylonica. à v. 1. II. Habet motus animorum varios super excidio Babylonis: tum in populo Judaico. à v. 3. tum in inferno. à v 9. III. Complectitur prophetiæ de Babel repetitionem, variato stylo. à v. 12.*
 Nam miserebitur JEHOVAH Jacobi, & eliget denuò JIsraëlem: ut ponat eos super terram eorum: ubi adhærebit peregrinus eis, & adjungent se ad domum Jacobi.
 2. Accipient enim eos populi, & deducent eos ad locum suum; in hereditatem autem tenebunt illos domus JIsraël super terra JEHOVÆ, in servos & in ancillas: ita ut sint captivantes captivantes ipsos, dominenturque exactoribus suis.
 3. Fiet itaque in die, qua quietem daturus est JEHOVAH tibi à dolore tuo, & à commotione tua, & à servitute gravi, qua servire coactus es:
@@ -377,7 +377,7 @@ cessavit exactor? cessavit auri cupido?
 decrevit; quis ergò irritum reddet? Et manus Ejus extensa (est;) & quis reprimet eam?
 
 ## CAP. XV.
-{summary omitted}
+*Habet hoc Caput Prophetiam contra Philistæam.*
 IN anno, quo mortuus est [a] Rex Achasus, facta est prophetia hæc:
 2. Ne læteris Philisthæa tota, quòd fracta sit [b] virga percutiens te: nam è radice serpentis exibit basiliscus; cujus fructus (erit) prester volans.
 3. Tum pascent primogeniti pauperum, & egeni confidenter cubabunt: occidam enim fame radicem tuam, & residuos tuos occidet.
@@ -385,7 +385,7 @@ IN anno, quo mortuus est [a] Rex Achasus, facta est prophetia hæc:
 5. Quid tum respondebit (respondebunt) legati gentis? (Hoc;) Quod JEHOVAH fundavit Zijonem, & in eâ sperabunt miseri populi Ejus.
 
 ## CAP. XVI.
-{summary omitted}
+*Prophetiam caput hoc habet contra Moabitas. Partes ejus duæ sunt. In I. est futurorum malorum gravitas & super eâ planctus. à v. 1. In II. futurorum malorum immutabilitas. à v. 10.*
 ONus [a] Moabi. Utique noctu vastata est Ar, Moabus excisus est: Utique noctu vastata est Kir Moabi, (&) excisa est.
 2. Ascendit Bajith, & Dibon (in) excelsa ad fletum: super Nebo, & super Medba Moabus ejulabit: in omnibus [b] capitibus ejus (est) calvities, omnis barba rasa.
 3. In plateis ejus accinxerunt saccum: super tectis ejus, & in plateis ejus totus ejulabit, descendens in fletum.
@@ -413,7 +413,7 @@ in veritate in tabernaculo Davidis, judicans & quærens judicium, & festinans ju
 23. Nunc autem locutus est JEHOVAH, dicendo: intra tres annos, quales anni mercenarii, evilescet gloria Moabi in omni multitudine magna: residuum autem (ejus erit) parùm paululum, non validum.
 
 ## CAP. XVII.
-{summary omitted}
+*Capitis hujus sunt tres Partes, I. Habet prophetiam contra Damasci regnum. à v. 1. II. Contra regnum Jisraëlis. a v. 3. III. Contra Assyrium. a v. 12.*
 Onus [a] Damasci: Ecce Damascus rejecta est, ut non sit urbs: sed facta est acervus ruinæ.
 2. Derelictæ (sunt) urbes Aroëris; (&) gregibus erunt, qui cubabunt (ibi,) nec (erit) exterrens.
 3. Tum cessabit munimentum ex Ephrajim, & regnum è Damasco; residui autem Syriæ sicut gloria filiorum Jisraëlis erunt: dictum (est) JEHOVÆ Zebaoth.
@@ -432,7 +432,7 @@ facies, & manè semen tuum efflorescere: (sed) acervus (unus) messis (erit) in d
 14. Circa tempus vesperæ, ecce, terror: antequam (autem fiat) manè, non est (amplius.) Hæc pars deprædantium nos, & fors spoliantium nos.
 
 ## CAP. XIIX.
-{summary omitted}
+*Partes hoc Caput habet duas. I. Habet gentis Æthiopicæ calamitatem. à v. 1. II. Genti Æthiopicæ promissam felicitatem. v. ult.*
 VÆ terræ inumbranti alis, quæ (est) trans flumina Kuschi.
 2. Qui (Rex) mittit in mari legatos, & in vasis junci super faciebus aquarum: ite legati celeres ad gentem distractam, & expilatam, ad populum terribilem, ex (quo) ille (fuit) & deinceps: gentem delineatam & conculcatam, cujus terram deprædati sunt fluvii.
 3. Omnes habitatores orbis, & incolæ terræ, quando tolletur signum montium, aspicite, & cum clangitur buccina, audite.
@@ -442,7 +442,7 @@ VÆ terræ inumbranti alis, quæ (est) trans flumina Kuschi.
 7. In tempore illo adducetur munus JEHOVÆ Zebaoth; (nimirum) populus distractus & expilatus; & de populo (isto) terribili, ex (quo) ille (fuit) & deinceps; gens (inquam) delineata & conculcata; cujus terram deprædati sunt fluvii; ad locum [a] Nominis JEHOVÆ Zebaoth; montem Zijonis.
 
 ## CAP. XIX.
-{summary omitted}
+*Prophetia hæc contra Ægyptum partes habet duas. Quarum I. est Ægyptus humilianda. Cujus notandus (1) motus. v. 1. 2. 3. 4. (2) marcor. à v. 5. (3) mœror. à v. 8. (4) stupor. à v. 11. II. Ægyptus exaltanda: tum conversione ad DEUM & Messiam. à v. 18. tum congregatione ad Ecclesiam. à v. 23.*
 ONus [a] Ægypti. Ecce, JEHOVAH (est) equitans super nube levi, & venit (in) Ægyptum: unde commovebuntur idola Ægypti coram eo, & cor Ægyptii liquefiet in medio ipsius.
 2. Commiscebo enim Ægyptum cum Ægypto, ut pugnent vir contra fratrem suum, & vir contra socium suum, urbs contra urbem, regnum contra regnum.
 3. Et exhaurietur spiritus Ægypti in medio ipsius, consiliumque ejus absorbebo: quærent quidem idola, & præstigiatores, & Pythones, & hariolos.
@@ -474,7 +474,7 @@ dominabitur in eos; dictum (est) Domini JEHOVÆ Zebaoth.
 25. Cui benedicet JEHOVAH Zebaoth, dicendo: Benedictus populum Meus, Ægyptus; & opus manuum Mearum Aschur; & hæreditas Mea Jisraël.
 <!-- p. 20 | phys 914 | good -->
 ## CAP. XX.
-{summary omitted}
+*Continet hoc Caput prophetiam contra Ægyptum & Kuschum seu Æthiopiam: partesque habet duas. In I. habetur typus propheticus. v. 1. 2. In II. typi istius expositio. à v. 3.*
 IN anno, quo venit Tharthan Aschdodem, quum mitteret eum Sargon, Rex Aschuris, pugnavitque contra Aschdodem, ac cepit eam.
 2. In tempore (inquam) illo locutus est JEHOVAH per manum Jeschajæ, filii Amozi, dicendo: Abi, & dissolve saccum desuper lumbis tuis, & calceum tuum exues desuper pede tuo; & fecit sic, eundo nudus & discalceatus.
 3. Insuper dixit JEHOVAH; Quemadmodum ivit servus Meus Jeschajah nudus & discalceatus, (in) tres annos (existens) signum & prodigium super Ægypto & super Kuscho:
@@ -483,7 +483,7 @@ IN anno, quo venit Tharthan Aschdodem, quum mitteret eum Sargon, Rex Aschuris, p
 6. Dicetque habitator insulæ hujus in die illâ: Ecce, sic (est) expectatio nostra, quò fugimus in auxilium, ut eriperemur coram Rege Aschuris: quomodo ergò liberabimur nos?
 
 ## CAP. XXI.
-{summary omitted}
+*Hoc caput de diversis populis agit: habetque partes tres. I. Est prophetia contra Babel. à v. 1. II. Prophetia contra Dumam seu Idumæam. à v. 11. 12. III. Prophetia contra Arabiam. à v. 13.*
 ONus deserti maris: (quod,) sicut turbines in meridie ad transeundum; è deserto venit, (h. e.) è terra terribili.
 2. Visio dura indicata est mihi: (nimirum, quia) perfidus iste (est) perfide agens, & vastator iste (est) vastans: Ascende (igitur) Elam; obside Madaj: (nam) omnem gemitum ejus cessare faciam.
 3. Proptereà (inquit Babel) impleti sunt lumbi mei dolore magno, dolores apprehenderunt me, sicut dolores parturientis: corruptus sum, ut non audiam; perturbatus sum, ut non videam.
@@ -504,7 +504,7 @@ ONus deserti maris: (quod,) sicut turbines in meridie ad transeundum; è deserto
 17. Et reliquiæ numeri arcus fortium filiorum Kedaris paucæ erunt: nam JEHOVAH, DEUS Jisraëlis locutus est.
 
 ## CAP. XXII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet prophetiam universalem contra vallem visionis. à v. 1. II. Prophetiam particularem contra vallis visionis principem, Schebnam. à v. 15.*
 ONus vallis visionis. Quid tibi hic, quòd ascendisti universa in tecta?
 2. O tumultibus plena! urbs tumultuans; civitas hilaris! nec (tamen) confossi tui (sunt) confossi gladio, neque occisi bello.
 3. (Sed) cuncti dominatores tui vagantur unà, præ arcu vincti sunt: omnes, qui inventi sunt in te, vincti sunt unà; à longinquo fugerunt.
@@ -534,7 +534,7 @@ hic sepulchrum. O excidens (in) altitudine sepulchrum suum; incidens in petram h
 25. In die illo [dictum est JEHOVÆ Zebaoth] recedet (tandem) clavus hic fixus in loco fideli; quumque excidetur & cadet, excindetur etiam onus, quod super eo (pependit:) nam JEHOVAH locutus est.
 
 ## CAP. XXIII.
-{summary omitted}
+*Capitis hujus partes duæ sunt. I. Habet Tyri vastationem. à v. 1. II. verò Tyri restitutionem. à v. 15.*
 ONus [a] Tyri. Ejulate naves Tarschifschi; quia devastata est (Tyrus,) ut non sit (illi) domus, nec intret quisquam: è terra Kitthim manifestè veniet (hoc) illis.
 2. Silent habitatores insulæ: (silet) mercator Zidonis, (&) transiens mare, (qui) impleverunt te:
 3. Et per aquas multas semen Schichoris, (&) messis Nili (erant) proventus illius, ut esset mercatura gentium.
@@ -558,7 +558,7 @@ fundavit (DEUS) eam in acervos: erigent (quidem) speculatorias turres suas, exci
 18. Tandem verò erit mercatura ejus & merces meretricia ejus sanctum JEHOVÆ; non reponetur, neque detinebitur: sed habitantibus coram JEHOVAH erit mercatura ejus, ad comedendum ad satietatem, & tegenti se antiquo.
 
 ## CAP. XXIV.
-{summary omitted}
+*Caput hoc de Judæa agit: & partes habet duas. Quarum I. continet comminationem, tum contra terram; tum contra urbem Hierosolymam; tum contra populum. à v. 1. 11. Habet promissionem de liberatione, & regno Domini in Zijone. v. 14. 15. 22. 23.*
 Ecce JEHOVAH (erit) evacuans terram, & exinaniens eam, & evertet facies ejus, ac disperget habitatores ejus.
 2. Tum [a] erit sicut populus, ita Sacerdos; sicut servus, ita Dominus ejus; sicut ancilla, ita domina ejus; sicut emens, ita vendens; sicut mutuo dans, ita mutuo accipiens; sicut in usuram dans, ita in usuram accipiens.
 3. Evacuando evacuabitur terra, & spoliando spoliabitur: quia JEHOVAH locutus est verbum hoc.
@@ -586,7 +586,7 @@ mihi! (Nam) perfidi perfidè agunt, & perfidiam perfidorum perfidè faciunt.
 23. Tum erubescet luna, & pudefiet sol: regnabit enim JEHOVAH Zebaoth in monte Zijonis & in Hierosolyma; & coram Senioribus Ejus (erit) gloria.
 
 ## CAP. XXV.
-{summary omitted}
+*Partes Capitis hujus duæ sunt. I. Est Laus Jehove DEO dicta à populo Judaico. à v. 1. II. Habet laudis dictæ rationes: sparsim.*
 JEHOVAH DEUS meus (es) Tu: (ideò) exaltabo Te; confitebor Nomini Tuo: quia fecisti mirabilia; consilia (Tua sunt) à longinquo, veritas (Tua est) fidelitas.
 2. Posuisti enim de urbe in acervum; urbem munitam in ruinam: palatium alienorum de urbe, (ut) in perpetuum non ædificetur.
 3. Proptereà honorabunt Te populus validus, urbs gentium violentarum timebunt Te.
@@ -601,7 +601,7 @@ JEHOVAH DEUS meus (es) Tu: (ideò) exaltabo Te; confitebor Nomini Tuo: quia feci
 12. Et munimentum refugii murorum tuorum deprimet, dejiciet, prosternet in terram, usque in pulverem.
 <!-- p. 25 | phys 919 | good -->
 ## CAP. XXVI.
-{summary omitted}
+*Partes hujus Capitis sunt tres. Quarum I. habet Canticum Ecclesiæ Judaicæ sub N. T. restitutæ. à v. 1. II. Preces Ecclesiæ Judaicæ sub N. T. pressæ à v. 7. III Divinam, ad Ecclesiam precantem, consolationem. v. 20. 21.*
 IN die illo cantabitur Canticum hoc in terra Judæ. Urbs valida (est) nobis: salutem ponet muros & antemurale.
 2. Aperite portas, ut ingrediatur gens justa custodiens fidelitates.
 3. Figmentum suffultum (quod attinet,) servabis (id) pacem (pacatum,) pacem (pacatam inquam;) quia in Te confisum (est.)
@@ -625,7 +625,7 @@ IN die illo cantabitur Canticum hoc in terra Judæ. Urbs valida (est) nobis: sal
 21. Nam, ecce, JEHOVAH (erit) [c] exiens è loco suo, ad visitandum iniquitatem habitatoris terræ super illum: tum revelabit terra sanguines suos, & non celabit ampliùs occisos suos.
 <!-- p. 26 | phys 920 | good -->
 ## CAP. XXVII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet de liberatione populi seu Ecclesiæ DEI è captivitate suâ promissionem, à v. 1. II. Describit naturam castigationis populi DEI sive Ecclesiæ, à v. 7.*
 IN die illo visitabit JEHOVAH gladio suo duro, & magno, & forti Livjathanem, serpentem oblongum, & super Livjathanem, serpentem tortuosum, occidetque cetos, qui in mari.
 2. In die illo respondete illi, (quod sit) vinea meri.
 3. Ego JEHOVAH (sum) custodiens eam: in momentis irrigabo eam: ne desideret (quis quid) super ea, noctu & interdiu custodiam eam.
@@ -641,7 +641,7 @@ IN die illo visitabit JEHOVAH gladio suo duro, & magno, & forti Livjathanem, ser
 13. Erit porrò in die illo: clangetur buccina magna, venientque pereuntes in terra Aschuris, & expulsi in terra Ægypti: & incurvabunt se JEHOVÆ in monte sanctitatis, in Hierosolyma.
 
 ## CAP. XXIIX.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet prophetiam contra regnum Samariæ sive Jisraëliticum, à. v. 1. II. Habet prophetiam contra regnum Jehuda sive Hierosolymam.*
 VÆ coronæ superbiæ; ebriis Ephrajimi; & (væ) flori decidentis gloriæ (quæ) decoris ejus; quæ (est) super capite vallis pinguium, perturbatorum vino.
 2. Ecce (enim) fortis & robustus (est) ADONAI (Domino: qui) sicut inundatio grandinis, procella cædis: sicut inundatio aquarum validarum inundantium dejiciet in terram manu.
 3. Pedibus conculcabuntur coronæ superbiæ, (&) ebrii Ephrajimi.
@@ -677,7 +677,7 @@ triticum mensuratum, & hordeum designatum; & zea (est) determinata ejus.
 29. Etiam hoc à-cum JEHOVAH Zebaoth exivit; (qui) mirificavit consilium, magnificavit sapientiam.
 
 ## CAP. XXIX.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Habet miseriam populi Judaici sub N. Test. à v. 1. II. Habet miseriæ causas, sparsim. III. Ex miseria reliquias. à v. 17.*
 VÆ, Ariel, Ariel, urbs, (ubi) sedem fixit David! addite annum ad annum, festa definite.
 2. Attamen angustabo Arielem, ut sit mœstitia & mœror. Erit enim mihi sicut Ariel (h. e. Leo Dei.)
 3. Et [a] castra metabor (cum) acie contra te, & obsidebo te statione, erigamque contra te munitiones.
@@ -705,7 +705,7 @@ VÆ, Ariel, Ariel, urbs, (ubi) sedem fixit David! addite annum ad annum, festa d
 23. Quia quum videbit ille natos suos, opus manuum Mearum, in medio ejus sanctificabunt Nomen Meum; & sanctificabunt Sanctum Jacobi, DEUMQUE Jisraëlis timebunt.
 24. Scient namque errantes Spiritu intelligentiam, & obstreperi discent disciplinam.
 ## CAP. XXX.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est prophetica de Judæis incredulis querela. à v. 1. II. Prophetica Judæis credulis facta promissio. à v. 18.*
 VE filiis refractariis! dictum JEHOVÆ: (qui faciunt) faciendo consilium, sed non à me: & (fundunt) fundendo fusile, sed non (à) Spiritu meo: ut addant peccatum super peccatum.
 2. Qui abeunt ad descendendum (in) Ægyptum: sed os meum non interrogarunt: ad roborandum se robore Pharaonis, & ad confidendum in umbra Ægypti.
 3. Ideò fiet vobis robur Pharaonis in pudorem, & fiducia in umbra Ægypti in ignominiam.
@@ -744,7 +744,7 @@ iræ, & flamma ignis comedentis; dispersione & inundatione, & lapide grandinis.
 33. Nam paratum (est) ab heri Thopheth: etiam hoc Regi præparatum est, (qui) in profundum (&) latum descendet: rogus ejus (est) ignis & ligna multa; flatus JEHOVÆ, sicut fluvius sulphuris, accendens est eum.
 
 ## CAP. XXXI.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est comminatio contra Judæos descendentes in Ægyptum. à v. 1. II. Promissio Judæis Hierosolymitanis facta. à v. 4.*
 VÆ descendentibus (in) Ægyptum pro auxilio, & (qui) super equis innituntur, confiduntque super curru, quòd multus; & super equitibus, quòd validi sint valdè: sed non respiciunt ad Sanctum Jisraëlis, & JEHOVAM non quærunt.
 2. Quare etiam Ille (erit) sapiens, & adducet malum, & verba Sua non retrahet: sed surget contra domum malignorum, & contra auxilium operantium iniquitatem.
 3. Nam Ægyptus homo (est,) & non DEUS; & equi ejus caro, non autem Spiritus: quum ergò JEHOVAH extendet manum Suam, impinget auxilians, & cadet adjutus, ut unà omnes consumantur.
@@ -756,7 +756,7 @@ VÆ descendentibus (in) Ægyptum pro auxilio, & (qui) super equis innituntur, co
 9. Etiam petra ejus præ formidine transibit, & consternabuntur à vexillo principes ejus: dictum (hoc est) JEHOVÆ, Cui focus in Zijone, & clibanus Illi in Hierosolyma.
 
 ## CAP. XXXII.
-{summary omitted}
+*Partes Capitis hujus duæ sunt. I. Est de regno Christi spirituali. à v. 1. II. Est prophetia contra mulieres otiosas & superbas. à v. 9.*
 Ecce, ad justitiam regnabit Rex, & quod ad Principes, ad judicium principatum gerent.
 2. Tum erit vir, sicut latibulum venti, & latebra inundationis; sicut rivuli aquarum in loco arido, sicut umbra petræ gravis in terra lassa.
 3. Non enim connivebunt oculi videntium; & aures audientium auscultabunt.
@@ -782,7 +782,7 @@ intelliget ad sciendum, & lingua balborum velox erit ad loquendum elegantia.
 20. Beati (ergò) vos seminantes super omnes aquas, emittentes pedem bovis & asini.
 
 ## CAP. XXXIII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet Assyriorum vastationem, verbis Prophetæ tradictam. à v. 1. II. Verò scandali ex eâ remotionem. à v. 14.*
 VÆ ô vastans, cùm non (esses) vastatus, & ô perfide agens, cùm non perfide egissent contra te: quando (ergò) absolveris vastatorem, (etiam) vastaberis; & quando perfeceris perfidè agere, perfidè (quoq;) agent contra te.
 2. JEHOVAH, miserere nostri, (quia) Te expectavimus: esto brachium eorum singulis matutis, etiam salus nostra in tempore angustiæ.
 3. A voce tumultus (ut) divagentur populi, & præ celsitudine Tua dispergantur gentes.
@@ -811,7 +811,7 @@ foris; angeli pacis amarè flent:
 24. Nec dicet vicinus, æger sum, populus qui habitans in ea, remissionem habebit iniquitatis.
 
 ## CAP. XXXIV.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Continet prophetiam contra varias gentes. à v. 1. II. Verò prophetiam contra Edom: cui horrendum bellum prædicitur. à v. 5.*
 Appropinquate gentes ad audiendum, & populi auscultate; audiat terra & plenitudo ejus; orbis & omnes prognati ejus.
 2. Nam ira (est) JEHOVÆ contra omnes gentes, & excandescentia contra omnem exercitum earum; devovit eas, tradidit eas ad mactationem.
 3. Ita ut confossi earum projiciantur, & cadaverum earum ascendat putor; montes autem liquescant à sanguine earum.
@@ -832,7 +832,7 @@ Appropinquate gentes ad audiendum, & populi auscultate; audiat terra & plenitudo
 17. Idemque jecit illis sortem, & manus Ejus distribuit eam illis per normam, usque in æternum possidebunt eam; in generationem habitabunt in ea.
 
 ## CAP. XXXV.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Habet adventus Messiæ promissionem. à v. 1. II. Adventus Messiæ prædicationem. v. 3. 4. III. Adventus Messiæ effectus. à v. 5.*
 LÆtamini (de) iis desertum & locus aridus; exultetque planities deserti, floreatque sicut rosa.
 2. Florendo floreat, & exultet, etiam exultatione & cantando: (nam) gloria Libani data est illi, honor Carmeli & Scharonis. Illi (enim) videbunt gloriam JEHOVÆ, honorem DEI nostri.
 3. Confirmate manus remissas; & genua nutantia corroborate.
@@ -846,7 +846,7 @@ LÆtamini (de) iis desertum & locus aridus; exultetque planities deserti, florea
 10. Sic redemti JEHOVÆ revertentur, & venient (in) Zijonem cum cantu; & gaudium æternitatis (erit) super capite eorum; lætitia & gaudium assequentur; fugient autem tristitia & gemitus.
 
 ## CAP. XXXVI.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. In I. est Hiskias bello ab Assyrio petitus. v. 1. In II. est Hiskias ad deditionem ab Assyrio sollicitatus. à v. 2.*
 Factum autem est in quarto decimo anno, (qui) Regi Hiskiæ: ascendit [a] Sancheribus, Rex Aschuris, contra omnes urbes Jehudæ munitas, & cepit eas.
 2. Deinde misit Rex Aschuris Rabschaken (præfectum pincernarum) de Lachisch Hierosolymam ad Regem Hiskiam cum exercitu gravi, stetitq; (iste) in aquæductu piscinæ superioris in via strata agri fullonis.
 3. Exivit ergò ad eum Eljakimus filius Chilkijæ, qui super domo (Regis:) & Schebna Scriba, & Joachus, filius Asaphi, commemorator.
@@ -873,7 +873,7 @@ audite verba Regis magni, Regis Aschuris.
 22. Venit autem Eljakimus, filius Chilkijæ, qui super domum, & Schebna Scriba, & Joachus filius Asaphi, qui à commentariis, ad Hiskiam, discissi (quoad) vestes, nuntiaruntque illi (omnia) verba Rabschakes.
 
 ## CAP. XXXVII.
-{summary omitted}
+*Partes hujus Capitis sunt quinq;. Sistitur enim in eo I. Hiskias minis Assyriacis perturbatus. à v. 1. II. Responso Jesaja confirmatus. à v. 5. III. Minis Assyrij iterùm territus. à v. 8. IV. Prophetiâ Jesajæ iterùm confirmatus. à v. 21. V. Ab Assyriis liberatus. à v. 36.*
 FActum verò est: quum audivit Rex [a] Hiskias, discidit vestes suas, & obtexit se sacco, venitque (in) domum JEHOVÆ.
 2. Misit autem Eljakimum, qui super domum, & Schebnam scribam, & seniores Sacerdotum, obtectos saccis ad Jeschajam, filium Amozi, Prophetam:
 3. Qui dixerunt ad eum; Sic dixit Hiskias; dies angustiæ & objurgationis, & contumeliæ (est) dies hic: venerunt enim filii ad os matricis, nec (sunt) vires ad pariendum.
@@ -918,7 +918,7 @@ labia tua, ut reducam te per viam, per quam venisti.
 38. Ubi factum est; cum incurvaret se (in) domo Nisroch, Dei ipsius, Adrammelech & Scharezer, filii ejus, percusserunt eum gladio; ipsi verò evaserunt (in) terram Ararat; ac regnavit Asar-Chaddon, filius ejus, loco ejus.
 
 ## CAP. XXXIIX.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. In I. habemus Hiskiam ægrotantem, & ex morbo convalescentem. à v. 1. In II. habemus Hiskiam ob convalescentiam gratum se sistentem. à v. 9*
 IN diebus illis ægrotavit [a] Hiskias usque ad mori (lethaliter:) venit ergò ad eum Jeschaja, filius Amozi, Propheta, dixitque ad eum: sic dixit JEHOVAH; præcipe domui tuæ, quia moriens (eris) tu, & non vives.
 2. Convertit itaque Hiskias facies suas ad parietem, & precatus est ad JEHOVAM:
 3. Dixitque; quæso, JEHOVAH, recordare, quæso, (hujus,) quòd ambulaverim coram Te in veritate, & in corde perfecto, &, quod bonum in oculis Tuis, fecerim: flevit simul Hiskias fletum magnum.
@@ -946,7 +946,7 @@ Non spectabo hominem amplius cum habitatoribus mundi.
 22. At Hiskias dixerat; quodnam signum? quod ascensurus sim (in) domum JEHOVÆ.
 
 ## CAP. XXXIX.
-{summary omitted}
+*Partes hoc Caput habet duas. In I. habemus Hiskiam à Babylonio per legatos visitatum. à v. 1. II. A DEO per Prophetam Jesaiam reprehensum. à v. 3.*
 IN tempore illo misit Merodach Baladan, filius Baladan, Rex Babelis, literas & munus ad Hiskiam: audiverat enim, quòd ægrotasset & convaluisset.
 2. Lætatus verò est Hiskias super illis: ideò ostendit illis domum thesaurorum suorum; argentum, & aurum, & aromata, & oleum bonum, & totam domum vasorum suorum, & omne, quod inventum est in thesauris ejus: non fuit quicquam, quod non ostenderit illis Hiskias, in domo ipsius, & in toto regno ipsius.
 3. Sed venit Jeschaja Propheta ad Regem Hiskiam, dixitque ad illum; Quid dixerunt viri isti? & unde venerunt ad te? Dixit autem Hiskias; è terra longinqua venerunt ad me, è Babel.
@@ -958,7 +958,7 @@ IN tempore illo misit Merodach Baladan, filius Baladan, Rex Babelis, literas & m
 8. Dixit autem Hiskias ad Jeschajam: Bonum (est) verbum JEHOVÆ, quod locutus es: dixit porrò; utiq; erit pax & veritas in diebus meis.
 
 ## CAP. XL.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est insignis de temporibus N. T. & adventu Messiæ prophetia: inprimis etiam de præcursore Messiæ. à v. 1. II. Est tentationis fidelium discussio. à v. 12.*
 Consolamini, consolamini populum Meum, dixit DEUS vester:
 2. Loquimini super cor Hierosolymæ, & clamate ad eam, quòd impleta sit militia ejus; eo quòd expiata sit iniquitas ejus; accepit namque è manu JEHOVÆ duplum (expiationis) in omnibus peccatis ejus.
 3. Vox [a] clamantis (est) in deserto; parate viam JEHOVÆ, complanate in solitudine semitam DEO nostro.
@@ -992,7 +992,7 @@ Consolamini, consolamini populum Meum, dixit DEUS vester:
 30. Contrà defatigantur juvenes, & delassantur; adolescentes impingendo impingunt.
 31. Sed expectantes JEHOVAM, innovantur robore, ascendunt alâ sicut aquilæ: currunt, & non delassantur; ambulant, & non defatigantur.
 ## CAP. XLI.
-{summary omitted}
+*Partes hujus Capitis sunt tres. In I. habetur gentilium ad Christum conversio. à v. 1. II Habet Ecclesiæ Judaicæ confirmationem. à v. 8. III. Habet gloriationis gentilium adversus DEUM & Ecclesiam confutationem. à v. 21.*
 Tacete erga Me, ô insulæ; & populi innovent vires: appropinquent, tunc loquantur; unà ad judicium accedamus.
 2. Quis [a] excitavit ab oriente, quem (in) justitia vocavit ad sequelam Sui, (&) dedit coram ipso gentes, Regibusque dominari fecit (eum; dum) dedit (eos) sicut pulverem gladio suo, sicut stipulam impulsam arcu suo?
 3. Persequutus est eos, transivit (cum) pace, (per) viam pedibus suis non rediit.
@@ -1026,7 +1026,7 @@ Tacete erga Me, ô insulæ; & populi innovent vires: appropinquent, tunc loquant
 29. Ecce (ergò) omnes, iniquitas (sunt,) nihil opera eorum; ventus & inanitas fusilia eorum.
 
 ## CAP. XLII.
-{summary omitted}
+*Partes hujus Capitis sunt quinq;. In I. est Messiæ commendatio. à v. 1. In II. Messiæ celebratio à v. 10. In III. Messiani adventus descriptio. à v. 13. In IV. Surdorum & cæcorum consolatio à v. 18. In V. Desperandorum erectio. à v. 22.*
 (COntra) ecce, [a] Servus Meus, in quem incumbo (animo,) Electus Meus, (in quo) beneplacitum habet anima Mea: (nam) dedi Spiritum Meum super Illum; (unde) judicium gentibus proferet.
 2. Non clamabit, neque tollet (vocem suam,) neque audiri faciet in platea vocem suam.
 3. Calamum contusum non confringet; & linum fumigans non extinguet:
@@ -1057,7 +1057,7 @@ tinguet: in veritatem (autem) proferet judicium.
 25. Ideò effudit super illum excandescentiam (&) iram Suam & violentiam belli; inflammavitque eum circumcirca, nec agnovit (tamen;) & incendit eum, nec tamen posuit super cor.
 <!-- p. 44 | phys 938 | good -->
 ## CAP. XLIII.
-{summary omitted}
+*Partes hujus Capitis sunt Quatuor. I. Promissionem habet divinam præstantissimam. à v. 1. II. Gloriæ divinæ assertionem. à v. 11. III. Promissionis iterationem, & ulteriorem explicationem. à v. 14. IV. Causæ impulsivæ omnium beneficiorum seriam inculcationem. à v. 22.*
 Jam verò sic dixit JEHOVAH, Creator tuus, ô Jacob, & Formator tuus, ô JIsraël; ne timeto: nam redemi te, vocavi nomine tuo; Mihi tu (es.)
 2. Quum transibis per aquas, tecum Ego (ero;) & (quum) per fluvios, non submergent te: quum ibis per ignem, non (tamen) adureris, & flamma non incendet te.
 3. Nam Ego (sum) JEHOVAH DEUS tuus; Sanctus JIsraëlis, Salvator tuus: (qui) dedi expiationem tui Ægyptum; Kusch (Æthiopiam) & Sebam loco tui.
@@ -1089,7 +1089,7 @@ Jam verò sic dixit JEHOVAH, Creator tuus, ô Jacob, & Formator tuus, ô JIsraë
 28. Ideò profanos reddam principes sanctitatis, & dabo in devotionem Jacobum, & Jisraëlem in opprobria.
 
 ## CAP. XLIV.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Habet Jisraëlis per promissionem N. T. erectionem. à v. 1. II. Jisraëlis per comparationem Jehovæ cum sculptilibus confirmationem. à v. 6. III. Iteratam de liberatione è captivitate Babylonica prophetiam. à v. 24.*
 Porrò tamen audi, Jacob serve Mi; & Jisraël, quem elegi:
 2. Sic dixit JEHOVAH, Factor tuus, & Formator tuus ab utero, (qui) adjuvat te: ne [a] time, serve Mi Jacob; & Jeschurun, quem elegi.
 3. [b] Quia effundam aquas super sitientem, & rivulos super aridam: effundam [c] (inquam) spiritum Meum super semen tuum, & benedictionem Meam super natos tuos.
@@ -1122,7 +1122,7 @@ ornum, ut pluvia crescere faceret (eam,)
 27. Dicens abysso, exiccare; & fluvios tuos arefaciam:
 28. Dicens Korescho, pastor Meus (es;) & (qui) omnem voluntatem Meam perficiet; & (dicens) dicendo Hierosolymæ, ædificare; & templo, fundare.
 ## CAP. XLV.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Est prophetia de Korescho seu Cyro, & bonorum liberationem Judæorum consequentium ulterior explicatio. à v. 1. II. Est populi Judaici ab impatientia dehortatio. à v. 9. III. Majestatis Messiæ, tum per Prophetam, tum per Ipsum Messiam, descriptio. à v. 15.*
 Sic (enim) dixit JEHOVAH uncto Suo, Corescho, cujus apprehendi dextram, ad subjiciendum coram ipso gentes, ut lumbos Regum solvam; ad aperiendum coram illo januas, ut portæ non claudantur.
 2. Ego ante te ibo, & tortuosa rectificabo; januas æris confringam, & vectes ferri concidam.
 3. Daboque tibi thesauros tenebrarum, & occultas opes latibulorum; ut cognoscas, quod Ego (sum) JEHOVAH,
@@ -1155,7 +1155,7 @@ omnes fines terræ: quia Ego (sum) DEUS, & non (est ullus) prætereà.
 25. In JEHOVAH (autem) justificabuntur, & gloriabuntur omne semen Jisraëlis.
 
 ## CAP. XLVI.
-{summary omitted}
+*Partes hujus Capitis sunt duæ. I. Est comparatio DEI veri cum idolis Babyloniorum. à v. 1. II. Autem est severa admonitio ad reliquias Jisraëlis in Babel captivas. à v. 8.*
 INcurvatus est Bel, inflexus est Nebo: (tradita) sunt idola eorum feræ & bestiæ: portanda vestra imposita, (sunt) onûs defessæ (bestiæ.)
 2. Inflexi sunt, incurvati sunt simul: non potuerunt eripere onus, & anima eorum in captivitatem abiit.
 3. Attendite ad Me, domus Jacobi, & omnes reliquiæ domus Jisraëlis: portati ab utero, lati à vulva.
@@ -1171,7 +1171,7 @@ INcurvatus est Bel, inflexus est Nebo: (tradita) sunt idola eorum feræ & besti�
 13. Appropinquare feci justitiam Meam, non procul est; & salus Mea non morabitur: dabo enim in Zijone salutem, Jisraëli decus Meum.
 
 ## CAP. XLVII.
-{summary omitted}
+*Partes hoc Caput habet duas. Quarum I. est, Babylonis eversio. à v. 1. II. Autem habet eversionis Babylonicæ causas. à v. 6.*
 DEscende & sede super pulvere, virgo, filia Babelis; sede in terra, (quia) non (est) thronus, filia Chaldæorum: non enim addes, (ut) dicant tibi; ô mollis, ô delicata!
 2. Sume molam, & mole farinam; revela crines tuos, denuda (te ad) semitam, revela femur, transi flumina.
 3. Reveletur [a] nuditas tua, etiamque videatur opprobrium tuum; (nam) vindictam sumam, nec intercedere sinam hominem.
@@ -1191,7 +1191,7 @@ DEscende & sede super pulvere, virgo, filia Babelis; sede in terra, (quia) non (
 15. Tales facti sunt tibi, pro quibus fatigata es; negotiatores tui à juventute tua, vir è regione sui aberrarunt; non (est) salvans te.
 
 ## CAP. XLIIX.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet querelam Messiæ de Judæis in liberatione è captivitate Babylonica. à v. 1. II. Habet querelam Messiæ de Judæis in liberatione Novi Testamenti. à v. 16.*
 (Verum) audite hoc, ô domus Jacobi, (qui sunt) vocati nomine Jisraëlis, & (qui) ex aquis Jehudæ exiverunt: qui jurant per nomen JEHOVÆ, & DEI Jisraëlis (jurantes) meminerunt, (sed) non in veritate, neque in justitia.
 2. Nam ab urbe sanctitatis vocantur, & super DEO Jisraëlis nituntur; JEHOVAH Zebaoth (est) Nomen Ejus.
 3. Priora ex tunc indicavi, éque ore Meo exiverunt; & audiri feci ea: subitò feci, ut venirent.
@@ -1218,7 +1218,7 @@ tunc; & ante diem, quæ non audivisti; ne dicas, ecce novi ea.
 22. (Sed) non (erit) pax, inquit JEHOVAH, [f] impiis.
 
 ## CAP. XLIX.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est missionis Messiæ descriptio. à v. 1. II. Ecclesiæ querulantis consolatio. à v. 14.*
 Attendite insulæ ad Me, & auscultate populi, (qui estis) è longinquo: JEHOVAH ab utero vocavit Me, à visceribus matris Meæ meminit Nominis Mei.
 2. Posuit autem os Meum sicut gladium acutum; in umbra manus Suæ abscondidit Me: posuitque Me in telum expurgatum, in pharetra Sua occultavit Me;
 3. Ac dixit Mihi, servus Meus Tu (es) Jisraël, in quo gloriosus reddar.
@@ -1251,7 +1251,7 @@ Suum, ad reducendum Jacobum ad Ipsum, & (ut) JIsraël Ipsi congregetur: tum pret
 26. Cibabo autem oppressores tuos carne ipsorum; & sicut musto sanguine ipsorum inebriabuntur: ut sciant omnis caro, quòd Ego JEHOVAH (sim) Salvator tuus, & Redemtor tuus (sit) Fortis Jacobi.
 
 ## CAP. L.
-{summary omitted}
+*Partes Capitis hujus sunt tres. I. Habet Messia cum Judæis contentionem. à v. 1. II. Messia ad judicium DEI Patris provocationem sive appellationem. à v. 8. III. Messia ad Judæos incredulos adhortationem. à v. 10.*
 Sic dixit JEHOVAH; ubi est libellus repudii matris vestræ, quam dimiserim? aut quis (est) de usurariis Meis, cui vendiderim vos? Ecce, ob peccata vestra venditi estis, & ob prævaricationes vestras dimissa est mater vestra.
 2. Quare (namq;) veni, & non (adfuit) vir; clamavi, nec (erat) respondens? num [a] abbreviando abbreviata est manus Mea, ut non sit redemptio? aut num non (est) in Me virtus ad eripiendum? En! per [b] increpationem Meam exicco mare; pono fluvios (in) desertum; (ut) putrescat piscis eorum, eo quòd non sit (illis) aqua, & moriatur siti.
 3. Vestio cœlos atrore, & saccum facio velamen eorum.
@@ -1265,7 +1265,7 @@ Sic dixit JEHOVAH; ubi est libellus repudii matris vestræ, quam dimiserim? aut 
 11. (Sed) ecce, omnes vos, qui accenditis ignem, (&) succingitis vos scintillis: ite (ergò) in focum ignis vestri; & in scintillas, (quas) incendistis! à manu Mea factum est hoc vobis; in dolore jacebitis.
 
 ## CAP. LI.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Continet piorum ad expectationem adhortationem à v. 1. II. Spiritualis Zijonis in expectatione ardens desiderium. à v. 9. III. Spirituali Zijonis in expectatione erectionem. à v. 17.*
 Attendite (tamen) ad Me sectantes justitiam, quærentes JEHOVAM: respicite ad petram, (ex qua) excisi estis: & ad effossionem foveæ, (ex qua) effossi estis.
 <!-- p. 53 | phys 947 | good -->
 2. Respicite ad Abrahamum patrem vestrum, & ad Saram, (quæ) parturivit vos. Nam unicum [a] vocavi eum; sed benedicam illi, & multiplicabo eum.
@@ -1300,7 +1300,7 @@ ut consoler te (satis?)
 23. Sed ponam eum in manum contristantium te, qui dixerunt animæ tuæ; deprime te, ut transeamus; ac pone sicut terram tergum tuum, & sicut plateam transeuntibus.
 
 ## CAP. LII.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Habet Spiritualis Zijonis iteratam erectionem. à v. 1. II. Spiritualis Zijonis per speculatores compellationem. à v. 7. III. Zijonis ad justum exeundi modum instructionem. à. v. 11.*
 Excitare, excitare, indue robur tuum; ô Zijon: indue vestes decoris tui, ô Hierosolyma, urbs sanctitatis; quia non addet, (ut) veniat in te amplius præputiatus & immundus.
 2. Excute te è pulvere, surge, sede, ô Hierosolyma; aperire (ex) vinculis colli tui, ô captiva filia Zijonis.
 3. Sic namque dixit JEHOVAH; gratis venditi estis; ideò non per argentum redimemini.
@@ -1319,7 +1319,7 @@ Excitare, excitare, indue robur tuum; ô Zijon: indue vestes decoris tui, ô Hie
 15. (Sed) sic asperget gentes multas, (&) super eo claudent Reges os suum: quia, [h] quod non enarratum erat illis, viderunt, & quod non audiverunt, intellexerunt.
 
 ## CAP. LIII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. Quarum I. habet scandali ab exinanitione Messiæ sumti remotionem, à v. 1. II. Majestatis per exaltationem Messiæ datæ celebrationem. à v. 8.*
 (AT de populo Tuo, ô JEHOVAH!) Quis [a] credidit audito verbo nostro? & brachium JEHOVÆ super quo revelatum est?
 2. Quia ascendit (tantùm) sicut surculus coram eo (populo,) & sicut radix è terra siccitatis: non forma Illi, neq; honor, vidimus quidem Eum, sed non (Illi) aspectus; ergone desideraremus Eum?
 3. Contemtus (potiùs fuit,) & cessans virorum; vir dolorum, & notus morbi: unde (fuit) quasi occultatio facierum ab Ipso; contemtus (est,) ut non reputaverimus Eum.
@@ -1334,7 +1334,7 @@ Excitare, excitare, indue robur tuum; ô Zijon: indue vestes decoris tui, ô Hie
 12. Ideò (etiam) dividam Illi inter multos, ut cum fortibus dividat spolium; pro eo, quòd exinanivit ad mortem usque animam Suam, & [h] cum prævaricatoribus numeratus est: idemque peccatum multorum tulit, & pro prævaricatoribus intercessit.
 
 ## CAP. LIV.
-{summary omitted}
+*Habet hoc Caput duplicem promissionem. I. Est Ecclesiæ multiplicatio. à v. 1. II. Est Ecclesiæ exornatio. à v. 11.*
 (QUARE) canta, ô [a] sterilis, (quæ) non pepererat; persona cantu, & jubila, (quæ) non parturivit: quia multi (sunt) filii desolatæ, præ filiis maritatæ, dixit JEHOVAH.
 2. Amplifica locum tentorii tui; & (qui) cortinas habitaculorum tuorum expandant, ne prohibeas; longos fac funes tuos, & clavos tuos firma.
 <!-- p. 56 | phys 950 | good -->
@@ -1355,7 +1355,7 @@ Excitare, excitare, indue robur tuum; ô Zijon: indue vestes decoris tui, ô Hie
 17. Omne (etiam) vas, (quod) formabitur contra te, non prosperabitur; & omnem linguam, (quæ) surget tecum in judicium, condemnabis. Hæc (est) hæreditas servorum JEHOVÆ, & (hæc est) justitia eorum à-mecum; dictum JEHOVÆ.
 
 ## CAP. LV.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est Messia coram mundo præsentatio à v. 1. II. Verò est seria ad Messiam præsentatum acceptandum exhortatio. à v. 6.*
 Heus, [a] omnis sitiens, ite ad aquas; & cui non (est) argentum, ite, emite, & comedite; ite, inquam, emite sine argento & sine pretio, vinum & lac.
 2. Quare appenditis argentum pro eo, quod non (est) panis; & laborem vestrum pro eo, quod non (est) ad satietatem? Attendite (itaq́;) attendendo ad Me; & comedite bonum, ut delicietur in pinguedine anima vestra.
 3. Inclinate aurem vestram, & ite ad Me; audite, ut vivat anima vestra:
@@ -1372,7 +1372,7 @@ ita excindam vobis fœdus æternitatis, misericordias Davidis [b] firmas.
 12. Nam cum gaudio exibitis, & cum pace ducemini: montes & colles personabunt coram vobis cantu, & omnia ligna agri complodent manum.
 13. Pro vepreto ascendet abies, & pro paliuro ascendet myrtus. Erit autem JEHOVÆ in Nomen; in signum æternitatis, (quod) non excindetur.
 ## CAP. LVI.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet seriam ad piam vitam exhortationem à v. 1. II. Verò severam Doctorum reprehensionem à v. 10.*
 Sic (ergò) dixit JEHOVAH; [a] custodite judicium, & facite justitiam; quia prope (est) salus Mea, ut veniat; & justitia Mea, ut reveletur.
 2. Beatus (itaq;) homo, (qui) fecerit hoc, & filius hominis, (qui) tenuerit illud: custodiens Sabbatum, ut non profanet illud, & custodiens manum suam, ut non faciat ullum malum.
 3. Neque dicat filius alienigenæ, (etiam) qui adhæsit JEHOVÆ, dicendo; separando separat me JEHOVAH à-cum populo Suo: neque dicat Eunuchus; Ecce, ego (sum) lignum aridum.
@@ -1388,7 +1388,7 @@ Sic (ergò) dixit JEHOVAH; [a] custodite judicium, & facite justitiam; quia prop
 12. (Dicentes;) venite, [d] sumam vinum, & inebriabimur sicera: fiatq; sicut hoc, die crastini; (est enim) magna abundantia valdè.
 
 ## CAP. LVII.
-{summary omitted}
+*Partes hujus Capitis sunt duæ. Quarum I. continet impœnitentium hominum reprehensionem. à v. 1. II. Autem habet pœnitentium consolationem. à v. 13.*
 AT verò) justus periit; nec (est) vir ponens super cor (suum;) & viri sanctitatis colliguntur, ut non (sit) intelligens: nam propter malum (venturum) colligitur justus.
 2. Intrat (in) pacem, quiescunt super cubilibus suis, ambulans (in) rectitudine sua.
 3. Vos autem accedite huc, filii [a] præstigi библиотеis; semen adulteri, & (ejus, quæ) scortata est.
@@ -1413,7 +1413,7 @@ AT verò) justus periit; nec (est) vir ponens super cor (suum;) & viri sanctitat
 21. Non (enim erit) [e] pax, inquit DEUS meus, impiis.
 
 ## CAP. LIIX.
-{summary omitted}
+*Capitis hujus partes duæ sunt. I. Agit de jejunio Judæorum hypocritico. à v. 1. II. Verò, de jejunio Judæis præscripto vero. à v. 6.*
 Clama (itaque) gutture (tuo,) nec inhibe; sicut buccinam extolle vocem tuam, ut indices populo Meo prævaricationem eorum, & domui Jacobi peccata eorum.
 2. Et Me tamen singulis diebus quærunt, & scientiam viarum Mearum desiderant: quasi gens, quæ justitiam fecit, & judicium DEI sui non deseruit, (ut) rogent Me judicia justitiæ; appropinquationem DEI desiderent.
 3. (Inquientes;) quare [a] jejunavimus, & non vidisti; affliximus animam nostram, & non agnovisti? Ecce (inquam) in die jejunii vestri invenitis desiderium, & omnia debita vestra exigitis.
@@ -1431,7 +1431,7 @@ Clama (itaque) gutture (tuo,) nec inhibe; sicut buccinam extolle vocem tuam, ut 
 14. Tunc deliciaberis super JEHOVAH; & (Ego Jehovah) eveham te in excelsa terræ, & cibabo te hæreditate Jacobi Patris tui: quia os JEHOVÆ locutum est.
 
 ## CAP. LIX.
-{summary omitted}
+*Habet Caput hoc partes duas. Quarum I. est reprehensionis Judæorum conclusio. à v. 1. II. Autem est pœnitentium ex reprehensione divina orta confessio. à v. 9.*
 Ecce (ergò) non abbreviata est [a] manus JEHOVÆ, ut non possit salvare: nec gravis (est) auris Ejus, ut non possit audire.
 2. Sed iniquitates vestræ fuerunt dividentes inter vos, & inter DEUM vestrum; & peccata vestra absconderunt facies (Ejus) à vobis, ut non audiverit.
 3. Nam [b] manus vestræ pollutæ sunt sanguine, & digiti vestri iniquitate: labia vestra locuta sunt mendacium; Lingua vestra perversitatem meditata est.
@@ -1457,7 +1457,7 @@ Ecce (ergò) non abbreviata est [a] manus JEHOVÆ, ut non possit salvare: nec gr
 21. Me autem (quod attinet:) Hoc (erit) fœdus Meum cum illis, inquit JEHOVAH, Spiritus Meus, qui super te; & verba Mea, quæ posui in os tuum, non recedent ex ore tuo, & ex ore seminis tui, & ex ore seminis seminis tui, inquit JEHOVAH, ex nunc & usque in æternum.
 
 ## CAP. LX.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est Ecclesiæ Novi Testamenti Lux. à v. 1. II. Verò, Ejusdem Ecclesiæ Majestas. à v. 17.*
 Surge (ergò,) illuminare, quia venit lux tua, & gloria JEHOVÆ super te exorta est.
 2. Nam, ecce, tenebræ (quidem) obtegunt terram, & caligo populos: sed super te exorietur JEHOVAH, & gloria Ejus super te videbitur.
 3. Ambulabuntque gentes ad lucem tuam, & Reges ad splendorem ortus tui.
@@ -1483,7 +1483,7 @@ Surge (ergò,) illuminare, quia venit lux tua, & gloria JEHOVÆ super te exorta 
 22. Minimus erit in mille, & paucissimus in gentem numerosam. Ego JEHOVAH in tempore suo festinabo illud.
 
 ## CAP. LXI.
-{summary omitted}
+*Partes hujus Capitis sunt duæ. Quarum I. est Concio Messiæ: partim de Seipso. à v. 1. partim de fidelibus. à v. 4. II. Pars est fides Ecclesiæ, quæ concioni Messiæ respondet, eamq; fiducialiter acceptat. v. 10. 11.*
 [a] Spiritus ADONAI JEHOVIH (est) super Me: ideò unxit JEHOVAH Me ad Evangelizandum [b] pauperibus, misit Me ad obligandum fractos corde, ad prædicandum captivis libertatem, & vinctis, (&) oculis capto (dimissionem & visus receptionem.)
 2. Ad proclamandum annum beneplaciti JEHOVÆ, & diem vindictæ DEO nostro; ad consolandum omnes lugentes.
 3. Ad imponendum lugentibus Zijonis, (&) ad dandum illis cidarim pro cinere, oleum gaudii loco luctus, pallium laudis loco spiritus contracti, diceturque illis, quercus justitiæ, planta JEHOVÆ, ad reddendum se gloriosum.
@@ -1499,7 +1499,7 @@ urbes vastitatis, desolationes generationis.
 11. Quemadmodum enim terra producit germen suum; & quemadmodum hortus semina sua progerminat: sic ADONAI JEHOVIH progerminare faciet justitiam & laudem, coram omnibus gentibus.
 
 ## CAP. LXII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est promissio DEI Filij sive Messiæ de propaganda Ecclesiæ gloria. à v. 1. II. Autem est promissio DEI Patris de adventu Filij in carne. à v. 8.*
 Propter (itaque) Zijonem non tacebo, & propter Hierosolymam non quiescam; usque dum exeat sicut splendor justitia ejus, & salus ejus sicut lampas (quæ) ardet.
 2. Tum videbunt gentes justitiam tuam, & omnes Reges gloriam tuam: vocabiturque tibi nomen novum, quod os JEHOVÆ enuntiabit.
 3. Erisque corona decoris in manu JEHOVÆ, & cidaris regni in manu DEI tui.
@@ -1517,7 +1517,7 @@ Propter (itaque) Zijonem non tacebo, & propter Hierosolymam non quiescam; usque 
 12. Vocabunt ergò illos, populus sanctitatis, redemti JEHOVÆ: tu autem vocaberis, Quæsita, urbs, (quæ) non deserta (erit.)
 
 ## CAP. LXIII.
-{summary omitted}
+*Arctè cohæret hoc Caput cum sequenti. Possumus tamen ita distinguere, ut huic demus duas partes. Quarum I. est Ecclesiæ sive piorum cum Messia colloquium, constans duabus quæstionibus, & responsionibus ad eas. à v. 1. II. Autem incipit Ecclesiæ sive piorum ad DEUM orationem. à v. 7.*
 SEd) quis hic (est,) qui venit ex Edom, [a] conspersus vestes, ex Bozra: hic (inquam) honorabilis in vestitu suo; incedens in multitudine roboris sui? Ego (sum,) qui loquor in justitia; (&) magnus ad salvandum.
 2. Quare (verò) rubicundus (es) quoad vestem Tuam; & vestes Tuæ (sunt) sicut calcantis in torculari?
 3. Torcular calcavi solus, & de populis non (fuit) vir Mecum: Proptereà calcavi eos in ira Mea, & conculcavi eos in excandescentia Mea; unde sparsa est victoria (sanguis) eorum super vestes Meas, & omne vestimentum Meum pollui.
@@ -1541,7 +1541,7 @@ JEHOVAH (es) Pater noster, Redemtor noster, à seculo (est) Nomen Tuum.
 19. Facti sumus (sicut ij, quibus) ab æterno non dominatus es, nec vocatum est Nomen Tuum super eos. Utinam (ergò) rumperes cœlos, (&) descenderes; (ut) coram Te montes diffluerent.
 
 ## CAP. LXIV.
-{summary omitted}
+*Continuat hoc Caput Ecclesiæ sive piorum orationem ad DEUM: ita ut duo prioribus addat membra. I. De adventu Messiæ suo tempore ostendendo petitam in fide confirmationem. à v. 1. II. Liberationis à Babel iteratam petitionem. à v. 7.*
 Sicut cùm accendit ignis stipulas, aquas ebullire facit ignis, (sic,) ut notum facias Nomen Tuum hostibus Tuis, coram Te gentes commovebuntur.
 2. Quando (inquimus) facies formidabilia, (quæ) non expectavimus; descendes, (ut) coram Te montes diffluant.
 3. Et (quæ) ab [a] æterno non audiverunt, non perceperunt auribus; (quæ) oculus non vidit, (ô) DEUS, præter Te; faciet (facies) speranti in Ipsum (Te.)
@@ -1555,7 +1555,7 @@ Sicut cùm accendit ignis stipulas, aquas ebullire facit ignis, (sic,) ut notum 
 11. Num super his continebis Te, ô JEHOVAH? tacebis, & affliges nos usque adeò?
 
 ## CAP. LXV.
-{summary omitted}
+*Caput hoc agit de impiorum & impœnitentium infelicitate & pœnis ita, ut I. proponantur varia eorum pœna ipsæ. à v. 1. II. Pœnarum istarum causæ multæ: & quidem sparsim.*
 Quæsitus [a] sum iis, (qui) non interrogarunt (de Me:) inventus sum iis, (qui) non quæsiverunt Me: dixi: Ecce Me, ecce Me, ad gentem, (quæ) non vocata est de Nomine Meo.
 <!-- p. 66 | phys 960 | good -->
 2. (Contra) expandi manus Meas toto die ad populum rebellem, qui ambulant (in) via non bona, post cogitationes suas.
@@ -1585,7 +1585,7 @@ Quæsitus [a] sum iis, (qui) non interrogarunt (de Me:) inventus sum iis, (qui) 
 25. [e] Lupus (autem) & agnus pascent simul, & leo sicut bos comedet paleam; serpentis verò pulvis panis (erit:) non (enim) malum facient, nec perdent in toto monte sanctitatis Meæ, inquit JEHOVAH.
 
 ## CAP. LXVI.
-{summary omitted}
+*Caput hoc continuat descriptionem infelicitatis impiorum, ac felicitatis & gloriæ piorum & pœnitentium, superiori capite cœptam; tum ex Judæis, tum ex gentilibus.*
 SIc dixit JEHOVAH; [a] cœli (sunt) thronus Meus, & terra scabellum pedum Meorum: quæ (ergò erit) domus, quam ædificabitis Mihi? & quis locus quietis Meæ?
 2. Atqui omnia ista (quidem) manus Mea fecit, ut facta sint omnia hæc, inquit JEHOVAH: ad [b] hunc verò respicio; ad miserum (scil.) & afflictum spiritu, & timentem sibi super verbo Meo.
 3. (Contrà) qui mactat bovem, (est quasi) percutiens virum; sacrificans pecudem, (quasi) decollans canem; ascendere faciens Mincham, (quasi offerens) sanguinem suis; offerens thus, (quasi) benedicens iniquitati: (nihilominus) etiam ista elegerunt in viis suis, & abominationibus suis anima eorum delectatur.

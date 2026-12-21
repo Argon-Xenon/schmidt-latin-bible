@@ -3,7 +3,7 @@
 <!-- p. (276.) | phys 1680 | good -->
 # AD COLOSSENSES EPISTOLA PAULI.
 ## CAPUT I.
-{summary omitted}
+*Partes habet duas. I. Est Inscriptio Epistolæ cum votiva apprecatione. à v. 1. II. Est captatio Benevolentiæ, comprehendens (1.) Apostolicam gratiarum actionem pro fide Colossensium. à v. 3. (2.) Apostolicas preces pro iisdem. à v. 9. (3.) Apostolicum munus prædicandi Christi. à v. 23.*
 Paulus Apostolus JESU CHRISTI per voluntatem DEI, & Timotheus frater,
 2. Iis, qui in Colossis, Sanctis & fidelibus fratribus in CHRISTO: Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
 
@@ -38,7 +38,7 @@ Paulus Apostolus JESU CHRISTI per voluntatem DEI, & Timotheus frater,
 29. In quod etiam laboro, certans juxta efficaciam Ipsius operantem in me in potentia.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet duas. In I. continuatur & absolvitur captatio benevolentiæ; & quidem à suo pro Colossensibus, & aliis fidelibus certamine & solicitudine. à v. 1. At II. est adhortatio ad cavendum seductores; tum in genere quosvis, tum in specie Pseudo-prophetas. à v. 6.*
 Volo enim vos scire, quantum certamen habeam pro vobis, & iis, qui in Laodiceâ, & quotquot non viderunt faciem meam in carne;
 2. Ut consolationem habeant corda eorum, cohærentium (arctè) in dilectione, & in omnes divitias certitudinis intelligentiæ in cognitionem mysterii DEI & Patris, & CHRISTI,
 3. In quo sunt omnes thesauri sapientiæ & scientiæ absconditi.
@@ -65,7 +65,7 @@ Volo enim vos scire, quantum certamen habeam pro vobis, & iis, qui in Laodiceâ,
 23. Quæ sunt prætextum quidem habentia sapientiæ in voluntario cultu & humilitate, cùm non parcunt corpori, ita ut honorem dent aliquem ad sufficientiam carnis.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet tres. I. Est adhortatio ad quærendum superna, non terrena, à v. 1. II. Est informatio generalis vitæ Christianæ, veterem hominem deponendo, & novum induendo secundùm imprimis partes virtutum nominatas, cum rationibus, à v. 5. III. Specialis vitæ informatio. (1.) quoad officium uxorum. (2.) maritorum. (3.) liberorum. (4.) parentum. (5.) servorum. à v. 18. (6.) dominorum. Cap. IV. v. 1.*
 SI igitur consurrexistis cum CHRISTO, quæ sursum sunt, quærite, ubi CHRISTUS est in dextra DEI sedens.
 2. Quæ sursum sunt sapite, non quæ super terra.
 3. Mortui enim estis, & vita vestra abscondita est cum CHRISTO in DEO.
@@ -95,7 +95,7 @@ SI igitur consurrexistis cum CHRISTO, quæ sursum sunt, quærite, ubi CHRISTUS e
 25. Qui verò injuriam fecerit, portabit, quo injuriam fecerit, & non est acceptio personarum.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet duas. I. Supplet informationem vitæ Christianæ specialem: quoad (1.) officium erga Apostolum doctorem. à v. 2. (2.) erga extraneos. v. 5. 6. II. Continet Epilogum Epistolæ. In quo (1.) fit remissio ad Tychicum & Onesimum. v 7. 8. 9. (2.) salutantur Colossenses ab Aristarcho, Marco, Justo, Epaphra, Luca &c. (3.) dantur mandata Colossensibus & Archippo. (4.) Clauditur Epistola voto. à v. 10.*
 Domini, justitiam & æquitatem servis præstate, scientes, quòd etiam vos habeatis Dominum in cœlis.
 2. [a] Precibus inhærete, vigilantes in iis cum gratiarum actione.
 3. [b] Orantes simul etiam pro nobis, ut DEUS aperiat nobis januam verbi, ad loquendum mysterium CHRISTI, propter quod etiam vinctus sum:

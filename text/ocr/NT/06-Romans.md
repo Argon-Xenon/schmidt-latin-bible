@@ -3,7 +3,7 @@
 <!-- p. 208 | phys 1612 | good -->
 # EPISTOLA D. PAULI AD ROMANOS.
 ## CAPUT I.
-{summary omitted}
+*Partes habet quatuor. I. Est exordium: constans partim inscriptione, partim salutatione per votum. à v. 1. II. Proœmium seu præparatio ad rem tractandam, per captationem benevolentiæ. à v. 8. III. Propositio tractationis seu rei tractandæ. à v. 15. IV. Initium confirmationis per duo argumenta. à v. 16.*
 PAulus servus JESU CHRISTI, vocatus Apostolus, [a] separatus in Evangelium DEI,
 2. [Quod prius promisit per Prophetas suos in Scripturis Sanctis.]
 3. De filio Suo, [nato ex semine Davidis secundùm carnem,
@@ -41,7 +41,7 @@ PAulus servus JESU CHRISTI, vocatus Apostolus, [a] separatus in Evangelium DEI,
 32. Qui cùm Judicium DEI cognoscant, [quòd qui ejusmodi faciunt, digni morte sint,] non tantùm ipsa faciunt, sed etiam applaudunt facientibus (vel, idem cum facientibus sentiunt.)
 
 ## CAP. II.
-{summary omitted}
+*Partes habet tres. In I. occurritur exceptioni tum Judæorum tum gentilium communi, contra id, quod cap. I. dictum, omnes homines extra & ante Evangelium consideratos esse sub ira DEI &c. à v. 1. In II. solvitur specialis gentilium exceptio. à v. 11. In III. solvitur specialis Judæorum exceptio. à v. 17.*
 
 Proptereà inexcusabilis es, ô homo, quisquis es judicans: in quo enim judicas alterum, teipsum damnas; eadem enim facis judicans.
 2. Scimus autem, quòd judicium DEI sit secundùm veritatem super eos, qui talia faciunt.
@@ -75,7 +75,7 @@ Proptereà inexcusabilis es, ô homo, quisquis es judicans: in quo enim judicas 
 29. Sed qui in occulto Judæus, & circumcisio cordis in spiritu, non litera : cujus laus non ex hominibus, sed ex DEO (est.)
 
 ## CAP. III.
-{summary omitted}
+*Partes habet duas. In I. Apostolus novas quasdam objectiones vel falsas potius consequentias occupat; tum quasi nihil prorsus privilegij Judæi habeant; tum quasi nimium. à v. 1. In II. incipit Apostolus verum justificandi modum tradere: tum verum justificandi modum exponendo; tum eum ab exceptionibus vindicando. à v. 21.*
 QUæ est igitur prærogativa Judæi? aut quæ utilitas circumcisionis?
 2. Multum (est) per omnem modum. Primum quidem enim (est,) quòd concredita sunt (ipsis) oracula DEI.
 3. Quid tum enim? si non crediderunt quidam : [a] num incredulitas eorum fidem DEI abrogabit?
@@ -111,7 +111,7 @@ DEI revelata est, testimonium habens à lege & Prophetis.
 31. Ergone legem abrogamus per fidem? absit! sed legem stabilimus.
 
 ## CAP. IV.
-{summary omitted}
+*In hoc Capite præcipua Judæorum contra verum justificationis modum exceptio ab Apostolo solvitur, quasi Abrahamus & ipsam justificationem, & derivationem ejus ad solos posteros secundum carnem promeruerit. Partes itaq; duas habet. In I. Apostolus negat, & probat, Abrahamum sui justificationem non accepisse ex merito, sed ex gratia. à v. 1. In II. probat, accepisse illum eam non pro filiis secundum carnem sed pro omnibus filiis spiritus à v. 9.*
 QUID ergò dicemus, Abrahamum patrem nostrum invenisse secundùm carnem? (Nihil certè.)
 2. Si enim Abrahamus ex operibus justificatus est, habet gloriationem. Atqui non (habet) apud DEUM.
 3. Quid namque scriptura [a] dicit? Credidit verò Abrahamus DEO, & imputatum est illi in justitiam.
@@ -140,7 +140,7 @@ QUID ergò dicemus, Abrahamum patrem nostrum invenisse secundùm carnem? (Nihil 
 25. Qui traditus est propter peccata nostra; sed resuscitatus est propter justificationem nostram.
 
 ## CAP. V.
-{summary omitted}
+*In hoc Capite justificationis materia continuatur, Partes autem habet duas. In I. est thesis doctrinæ Apostolicæ de justificationis continuatione in renatis & fidelibus. à v. 1. In II. est theseos istius Apostolicæ confirmatio, duobus argumentis facta, & ab objectione vindicata. à v. 5.*
 Justificati itaque fide, [a] pacem habemus erga DEUM per Dominum nostrum JESUM CHRISTUM :
 2. Per quem & aditum habuimus fide in gratiam hanc, in qua stamus, & gloriamur super spe gloriæ DEI.
 3. Non solùm autem (hoc:) sed etiam [b] gloriamur in afflictionibus; scientes, quòd afflictio patientiam operatur;
@@ -166,7 +166,7 @@ Justificati itaque fide, [a] pacem habemus erga DEUM per Dominum nostrum JESUM C
 21. Ut sicut regnavit peccatum per mortem, ita etiam gratia regnet per justitiam in vitam æternam per JESUM CHRISTUM Dominum nostrum.
 
 ## CAP. VI.
-{summary omitted}
+*In hoc capite Apostoli scopus est, docere, quòd Evangelium gratiæ novam in justificatis etiam gignat obedientiam & vitam. Partes ejus sunt duæ, juxta duas objectiones, quas artificiosè sibi objicit, solvit, & contrarium infert. Nam I. sibi objicit, licere nobis manere in peccatis, cùm justificati simus ab eis: respondet autem negando consequentiam, & contrarium inferendo. à v. 1. Objicit II. licere; quia non sub lege, sed sub gratiâ simus: respondet eodem modo. à v. 15.*
 Uid ergò dicemus? Manebimusne in peccato, ut gratia abundet?
 2. Absit! Qui mortui sumus peccato, quomodo adhuc vivemus in eo?
 3. Aut, nescitisne, quòd, quotquot baptizati sumus in CHRISTUM JESUM, in mortem Ipsius baptizati simus?
@@ -193,7 +193,7 @@ Uid ergò dicemus? Manebimusne in peccato, ut gratia abundet?
 23. Stipendia namque peccati mors: donum autem DEI vita æterna in CHRISTO JESU Domino nostro.
 
 ## CAP. VII.
-{summary omitted}
+*Docet Apostolus adhuc novam obedientiam ab Evangelio in fidelibus gigni, dum liberat eos à condemnatione legis. Partes duæ sunt Capitis. In I. explicatur liberatio à condemnatione legis ratione & exemplo. à v. 1. In II. objectioni occurritur, quasi lex arguatur ita peccati. à v. 7. aut mortis causa. à v. 13.*
 Aut ignoratisne, fratres? [intelligentibus enim legem loquor] quòd lex dominetur homini, per quantum tempus vivit.
 2. Quæ namque [a] sub viro est mulier, viventi viro obligata est lege: quòd si moriatur vir, absoluta est à lege viri.
 3. Quare vivente viro mœcha vocatur, si fiat (uxor) alius viri: quòd si mortuus fuerit vir, libera est à lege, ita ut non sit mœcha, etiamsi facta fuerit alteri viro (uxor.)
@@ -222,7 +222,7 @@ Aut ignoratisne, fratres? [intelligentibus enim legem loquor] quòd lex dominetu
 25. Gratias ago DEO per JESUM CHRISTUM Dominum nostrum. Quare idem ego mente quidem servio legi DEI; carne verò, legi peccati.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes habet tres. In I. infertur & prolixius exponitur Conclusio ex præced. Cap. quòd nihil condemnationis sit in justificatis fidelibus, secundum spiritum ambulantibus. à v. 1. In II. qui sint ambulantes secundum spiritum? nimirum in quibus spiritus Christi habitat. à v. 9. In III quanta bona ex inhabitatione spiritus Christi fideles habeant? ut sunt (1.) vivificatio mortalium corporum. à v. 11. (2.) adoptio filiorum, ejusq; testimonium. à v. 14. (3.) glorificatio cum Christo post communionem crucis. à v. 17. (4.) cooperatio DEI in omnibus ad bonum. à v. 28. (5.) victoria contra hostes & mala, salutisq; certitudo. à v. 31.*
 Nihil ergò nunc condemnationis (est) iis, qui in CHRISTO JESU non secundùm carnem ambulant, sed secundùm spiritum.
 2. Nam lex Spiritus vitæ in CHRISTO JESU liberavit me à lege peccati & mortis.
 3. Nam impossibile legis, dum infirmata est per carnem, DEUS, qui Sui Ipsius Filium misit in similitudine carnis peccati, & pro peccato, condemnavit peccatum in carne.
@@ -271,7 +271,7 @@ an persecutio? an fames? an nuditas? an periculum? an machæra?
 39. Neque altitudo, neque profunditas, neque aliqua creatura alia poterit nos separare à dilectione DEI, quæ in CHRISTO JESU Domino nostro (est.)
 
 ## CAP. IX.
-{summary omitted}
+*Hoc & sequentibus capitibus X. & XI. Apostolus necessitatem novæ obedientiæ & constantiæ in fide inculcat fidelibus exemplo Israëllitarum; qui propterea rejecti sint. Partes hujus Capitis tres sunt. In I. cum condolentia indicatur rejectio Judæorum. à v. 1. In II. ostenditur id factum esse, quia non erant Israëlitæ spirituales, sed carnales; juxta prædictionem. à v. 6. nec fide agnoverunt gratiam DEI in Christo, sed bonis operibus confisi sunt. à v. 14. In III. objectio de absoluto decreto solvitur. à v. 19. rejectâ in Judæos causâ rejectionis ex prophetis. à v. 26.*
 VEritatem dico in CHRISTO, non mentior, testante mecum conscientia mea in Spiritu Sancto:
 2. Quòd tristitia mihi sit magna, & indesinens cruciatus cordi meo.
 3 Optarim enim ipse ego anathema esse à CHRISTO pro fratribus meis, cognatis meis juxta carnem.
@@ -311,7 +311,7 @@ VEritatem dico in CHRISTO, non mentior, testante mecum conscientia mea in Spirit
 34. Sed omnis credens in Eum, pudore non afficitur.
 
 ## CAP. X.
-{summary omitted}
+*Præcedent. Cap. IX. Apostolus causam rejectionis Judæorum in ipsos Judæos rejecit. Hoc capite quænam sit ista causa docet, scil. quòd ex ignorantia Justitiam DEI in Evangelio non agnoverunt. Partes Caput hoc duas habet. In I. ostenditur, quænam sit ista justitia DEI non agnita. à v. 1. In II. exponitur, causa, quare non agnoverint eam: scil. quia non audiverunt, nec crediderunt verbo Evangelij prædicato. à v. 14. simulq; objectioni occurritur. à v. 18.*
 FRatres, beneplacitum cordis mei, & precatio ad DEUM super Israële est ad salutem.
 2. Testimonium enim do illis, quòd zelum DEI habeant: sed non secundùm agnitionem.
 3. Ignorantes enim DEI justitiam, & propriam justitiam quærentes stabilire, justitiæ DEI non subjecti sunt.
@@ -336,7 +336,7 @@ FRatres, beneplacitum cordis mei, & precatio ad DEUM super Israële est ad salut
 21. De Israële verò [k] dicit; Totâ Die extendi manus Meas ad populum qui non credit, & contradicit.
 
 ## CAP. XI.
-{summary omitted}
+*Docet hoc Capite Apostolus, rejectionem Judæorum adeò non esse absolutæ voluntatis & decreti divini, ut etiam in gratiam DEI redire possint: sicut è contrario gentiles eâ excidere. Partes quatuor habet. In I. Apostolus probat, Judæos non esse absolutè rejectos, à v. 1. In II. solvit objectionem, quasi necessaria fuerit ista rejectio, ut gentiles acceptarentur eorum loco: cum contrarij illatione. à v. 11. In III. docet, quòd etiam gentiles non absolutè assumti sint, sed rejici etiam possint, si in fide & nova ejus obedientia non permaneant. à v. 17. In IV. certò etiam Judæos reassumtum iri. à v. 25.*
 Dico igitur; num reprobavit DEUS populum suum? Absit! Nam etiam ego Israëlita sum, ex semine Abrahami, tribus Benjaminis.
 2. Non reprobavit DEUS populum suum, quem præscivit. Aut, annon scitis in Elia quid dicat scriptura? quando precatus est DEUM contra Israëlem, dicens;
 3. [a] Domine Prophetas Tuos occiderunt, & altaria tua destruxerunt: ego autem solus relictus sum, & (tamen) quærunt animam meam.
@@ -377,7 +377,7 @@ videant, & dorsum eorum semper incurva.
 36. Quia ex Ipso, & per Ipsum, & in Ipsum omnia: Ipsi gloria in secula, Amen.
 
 ## CAP. XII.
-{summary omitted}
+*Postquam docuit Apostolus novæ obedientiæ ex Evangelio oriundæ necessitatem, ostendit nunc, nunc, qualis esse debeat. Et hoc quidem Caput duas habet partes. In I. dicitur, qualis esse erga DEUM debeat. à v. 1. In II. Regulæ generales, quomodo se quivis in suo officio & statu, inprimis etiam erga inimicos gerere debeat, traduntur. à v. 3.*
 <!-- p. 222 | phys 1626 | good -->
 Hortor itaque vos, fratres, per miserationes DEI, ut sistatis corpora vestra sacrificium vivum, sanctum, acceptum DEO, (nempe) vestrum secundùm Verbum cultum.
 2. Et ne conformamini mundo huic, sed transformamini renovatione mentis vestræ, ut probetis vos, quænam [a] voluntas DEI bona, & acceptum, ac perfectum.
@@ -402,7 +402,7 @@ Hortor itaque vos, fratres, per miserationes DEI, ut sistatis corpora vestra sac
 21. Ne vincitor à malo; sed vince malum per bonum.
 
 ## CAP. XIII.
-{summary omitted}
+*Partes habet tres. I. Quomodo fidelis se gerere debeat erga Magistratum. à v. 1. II. Quòd nemini secundùm legem quicquam debeat, nisi charitatem. à v. 8. III. Quòd tempus lucis dignâ vitâ observandum sit. à v. 11.*
 Omnis anima Potestatibus supereminentibus [a] subdita esto: non enim est [b] potestas, nisi à DEO: sed quæ sunt potestates, à DEO ordinatæ sunt.
 2. Quare qui se opponit potestati, DEI ordinationi resistit: qui verò resistunt, sibi ipsis judicium accipient.
 3. Nam magistratus non sunt timor bonorum operum, sed malorum. Visne verò non timere Potestatem?
@@ -421,7 +421,7 @@ bonum fac, tum habebis laudem ex ipsa.
 14. Sed induite Dominum JESUM CHRISTUM, & carnis providentiam facite, ut (tamen id) non faciatis ad concupiscentias.
 
 ## CAP. XIV.
-{summary omitted}
+*Partes habet duas. I. Quòd infirmi fide assumendi & tolerandi, non judicandi sint in rebus adiaphoris. à v. 1. II. Quòd in iisdem imprudenti usu scandalizandi non sint. à v. 14.*
 Infirmum fide accipite, non ad dubitationes cogitationum.
 2. Hic quidem (enim) credit, comedere (posse) omnia; infirmus verò olera comedit.
 3. Qui comedit, non comedentem ne despícito, & qui non comedit; comedentem ne judicato: DEUS enim illum suscepit.
@@ -449,7 +449,7 @@ omne genu, & omnis lingua confitebitur DEO.
 23. Qui verò dubitat, si comedat, condemnatur: quia non ex fide (facit.) Omne autem, quod non ex fide, peccatum est.
 
 ## CAP. XV.
-{summary omitted}
+*Partes habet quinq,. In I. commendat tolerantiam infirmorum fide exemplo Christi. à v. 1. In II. est votum pro Romanis. à v. 13. In III. causa redditur, quare hactenus ad eos non venerit, sed scripserit potius. à v. 15. In IV. Romanis iter suum Hierosolymitanum significat, post quod ad ipsos venturus sit. à v. 25. In V. preces pro se petit. à v. 30.*
 Debemus verò nos, qui possumus, infirmitates eorum, qui non possunt, portare & non nobis ipsis placere.
 2. Quilibet enim nostrûm proximo placeat in bonum in ædificationem.
 3. Nam etiam CHRISTUS non Sibi Ipsi placuit, sed sicut [a] scriptum est, opprobria opprobrantium Tibi ceciderunt super Me.
@@ -486,7 +486,7 @@ Debemus verò nos, qui possumus, infirmitates eorum, qui non possunt, portare & 
 33. DEUS verò pacis (sit) cum omnibus vobis, Amen.
 
 ## CAP. XVI.
-{summary omitted}
+*Partes habet quinq. In I. Apostolus Romanis commendat Phœben. à v. 1. In II. salutationes transcribit suas ad fideles Romæ. à v. 3. In III. hortatur, ut Romani caveant falsos doctores. à v. 17. In IV. aliorum fratrum salutationes subjicit, à v. 21. In V. Epistolam concludit voto, & gratiarum actione. à v. 25.*
 <!-- p. 226 | phys 1630 | good -->
 Commendo verò vobis Phœben, sororem nostram, quæ est diaconissa Ecclesiæ, quæ in Cenchreis.
 2. Ut eam suscipiatis in Domino dignè sanctis, & adsitis illi, in qua vobis opus habebit re: nam & hæc præstò fuit multis, etiamque mihi ipsi.

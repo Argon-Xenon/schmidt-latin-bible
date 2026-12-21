@@ -4,7 +4,7 @@
 # MALACHIÆ.
 
 ## CAPUT I.
-{summary omitted}
+*Partes hoc Caput habet duas. I. Est brevis titulus prophetiæ. v. 1. II Exprobratio ingratitudinis Judæorum. (1.) Amorem DEI singularem non agnoscentium. à v. 2. (2.) Nomen Jehova olim in toto mundo invocandum. v. 11. per inepta sacrificia profanantium, ex maledicta avaritia. à v. 5.*
 Prophetia: Verbum JEHOVÆ contra Jisraëlem, per manum Maleachi.
 2. Amavi vos, dixit JEHOVAH; dicitis verò; in quo amasti nos? Nonne frater Esau (fuit) Jacobo, dictum JEHOVÆ? [a] Atqui dilexi Jacobum:
 3. Esavum autem odio habui; posuique montes ejus vastitatem, & hæreditatem ejus draconibus deserti.
@@ -24,7 +24,7 @@ Prophetia: Verbum JEHOVÆ contra Jisraëlem, per manum Maleachi.
 cujus in grege (est) masculus; (ille) autem vovens & sacrificans (est) corruptum ADONAJO: quia Rex magnus Ego; dixit JEHOVAH Zebaoth, & Nomen Meum venerabile (erit) inter gentes.
 
 ## CAP. II.
-{summary omitted}
+*Caput hoc partes habet quatuor. Quarum I. est redargutio Sacerdotum ob festa, doctrinam, sacrificia, respectum personarum. à v. 1. II. Ducentium uxores ex alienigenis. v. 11. 12. III. Affligentium uxores innocentes. à v. 13. IV. Blasphemantium verbis Jehovam. v. ult.*
 Jam ergò ad vos (pertinet) præceptum hoc, ô Sacerdotes.
 2. Si non audiveritis, aut si non posueritis super cor, ad dandum gloriam Nomini Meo, dixit JEHOVAH Zebaoth: [a] mittam in vos maledictionem, ut maledicam benedictionibus vestris; etiamque maledicam huic, eò quòd vos non (sitis) ponentes super cor.
 3. Ecce, Ego increpabo vobis semen, & spargam stercus super facies vestras; stercus (nimirum) festorum vestrorum; & auferet vos ad se:
@@ -46,7 +46,7 @@ vos per spiritum vestrum, nec agite perfidè.
 17. Defatigastis JEHOVAM per verba vestra: sed dicitis; per quid defatigavimus? Per hoc, quòd dicitis; omnis faciens malum, bonus (est) in oculis JEHOVÆ, & istis ille delectatur: aut, ubi (est) DEUS judicii?
 
 ## CAP. III.
-{summary omitted}
+*Caput hoc Partes habet quatuor. I. Est prophetia Angeli præcursoris, Joh. Baptistæ, & concionis ejus. à v. 1. II. Redargutio Judæorum ob defraudationem decimarum. à v. 7. III. Blasphemantium Jehovam, quòd nihil discernat inter bonos & malos. à v. 13. IV. Refutatio eorum per adventum Christi, & præcursoris Eliæ. à v. 19.*
 (VErumenimverò) ecce, Ego (sum) mittens [a] Angelum Meum, qui parabit viam ante Me, & subitò veniet ad templum Suum Dominus, quem vos quærentes, & Angelus fœderis, quem vos desideratis: ecce, venit, inquit JEHOVAH Zebaoth.
 2. Quis verò sustinens (erit) diem adventus Ejus? & quis consistet, quum apparuerit? Ille enim (erit) sicut ignis conflatoris, & sicut smegma fullonum.
 3. Sedebit itaque conflans & purgans argentum, & purificabit filios Levi, & defecabit eos, sicut aurum, & sicut argentum; ut sint adferentes JEHOVÆ Mincham in justitia.

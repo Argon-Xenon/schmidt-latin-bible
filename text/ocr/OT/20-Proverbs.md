@@ -4,7 +4,7 @@
 # PROVERBIA.
 
 ## CAPUT I.
-{summary omitted}
+*Habet hoc Caput primum I. Titulum Libri: in quo ejus Autor & Autoris Finis. à v. 1. II. Admonitionem ad obediendum parentibus. v. 7. 8. 9. III. Dehortationem à societate malorum. à v. 10. IV. Sapientiæ invitationem ad se. à v. 20. V. Ejusdem de contemtu stultorum querelam. v. 24. 25. Eorundemq; pœnam; piorum verò commodum. à v. 26.*
 Sententiæ Schelomonis, Filii Davidis, Regis Jisraëlis;
 2. (Scriptæ) ad dandum Sapientiam & eruditionem; ad faciendum intelligere sermones intelligentiæ:
 3. Ad capiendum eruditionem intellectus; justitiam, & judicium, & rectitudines;
@@ -44,7 +44,7 @@ li;) Ito nobiscum, insidiabimur sanguini: occultabimus nos contra innocentem gra
 33. Verùm, qui obedit mihi, habitabit confidenter, & tranquillus erit à pavore malo.
 
 ## CAP. II.
-{summary omitted}
+*Caput hoc continet I. commoda obedientium sapientiæ vocanti ad se. à v. 1. Quæ sunt (1) Timor & scientia DEI. à v. 5. (2) Intelligentia Justitiæ & Judicii. à v. 9. (3) Liberatio à via mala, & hominibus malis. à v. 12. (4) Liberatio à muliere alienâ. à v. 16. II. Admonitionem ad viam bonorum. à v. 20.*
 SI (ergò,) fili mi, acceperis sermones meos, & præcepta mea repones tecum:
 2. Ut advertas sapientiæ aurem tuam; inclines cor tuum intelligentiæ.
 3. Quin si intelligentiam vocabis; (&) prudentiæ dabis vocem tuam.
@@ -70,7 +70,7 @@ SI (ergò,) fili mi, acceperis sermones meos, & præcepta mea repones tecum:
 22. At [b] impii è terra excindentur, & perfidi extirpabuntur ex eâ.
 
 ## CAP. III.
-{summary omitted}
+*Sapientia I. dehortatur ab oblivione præceptorum suorum. à v. 1. Hortatur II. ad confidendum DEO & honorandum Eum de opibus, tolerandamq; disciplinam Ejus. à v. 5. III. Beatum prædicat virum, qui invenit sapientiam; utpote quæ DEO etiam similem faciat. à v. 13. IV. Dat egregia vitæ & morum præcepta. à v. 21.*
 Fili mi, legis (itaque) meæ ne obliviscere, & præcepta mea cor tuum observet.
 2. Nam [a] longitudinem dierum, & annos vitæ, & pacem addent tibi.
 3. Misericordia & veritas ne deserant te: (ideò) liga ea super fauces tuas; scribe ea super tabulam cordis tui:
@@ -109,7 +109,7 @@ Fili mi, legis (itaque) meæ ne obliviscere, & præcepta mea cor tuum observet.
 35. Gloriam sapientes hæreditabunt: at stultos tollet ignominia.
 
 ## CAP. IV.
-{summary omitted}
+*Hortatur sapiens I. ad Paternæ disciplinæ attentionem; proponendo similem admonitionem sibi olim a parentibus datam. à v. 1. Dehortatur II. à semita impiorum. à v. 14. At III semitam justorum suis verbis commendat. à v. 18 Tandem IV. aliquot vitæ præcepta adjungit. à v. 23.*
 Audite, filii, disciplinam Patris; & attendite ad cognoscendum intelligentiam.
 2. Nam doctrinam bonam dabo vobis; legem (itaq;) meam ne deserite.
 3. Nam (etiam) filius fui Patri meo; tener & unicus coràm matre mea.
@@ -140,7 +140,7 @@ Audite, filii, disciplinam Patris; & attendite ad cognoscendum intelligentiam.
 27. Ne declina (ad) dextram aut sinistram: remove pedem tuum à malo.
 
 ## CAP. V.
-{summary omitted}
+*Vocatos ad se filios. v. 1. 2. Sapiens I. dehortatur a muliere aliena seu meretrice aliquot rationibus, imprimis finis infelici & seria pœnitentia a v. 3. Contrà II. hortatur ad constantem amorem uxoris juventutis. à v. 15. III. Ad vitanda mala ex amore alienæ mulieris. v. 20. sqq.*
 Fili mi, sapientiæ meæ ausculta: ad intelligentiam meam inclina aurem tuam:
 2. Ut custodias solertias: & scientiam labia tua servent.
 3. Nam stacte (quidem) stillant labia alienæ, & lævis (est) præ oleo palatus ejus.
@@ -167,7 +167,7 @@ Fili mi, sapientiæ meæ ausculta: ad intelligentiam meam inclina aurem tuam:
 23. Ille morietur sine disciplina: & in multitudine stultitiæ suæ errabit.
 
 ## CAP. VI.
-{summary omitted}
+*Præcepta porrò aliquot vitæ Caput hoc habet. I. De se liberando à temeraria pro socio sponsione. à v. 1. II. De pigritia tùm vitanda tùm deponenda. à v. 6. III. De cavendo viro fraudulento. à v. 12. IV. De vitandis septem vitiis DEO exosis. à v. 16. V. De obedientia erga parentes. v. 10. Inprimis VI. à muliere mala & alienâ dehortantia. à v. 24.*
 Fili mi, si [a] spopondisti pro socio tuo; obligasti alieno manum tuam:
 2. Illaqueasti te sermonibus oris tui; captus es sermonibus oris tui:
 3. Fac hoc, age, fili mi, ut libereris; venisti enim in manum socii tui: (ideò) abi, subjice te, ut robores socium tuum.
@@ -210,7 +210,7 @@ Fili mi, si [a] spopondisti pro socio tuo; obligasti alieno manum tuam:
 35. Non facies accipiet omnis expiationis; nec acquiescet, si multiplicaveris donum.
 
 ## CAP. VII.
-{summary omitted}
+*Est in hoc Capite iterata Sapientis ad vitandam mulierem alienam admonitio. In quâ I. observanda, ad attendendum & obediendum præparatio. à v. 1. II. Seductio nis muliebris exemplum. à v. 6. III. Juvenis per eam seducti tristis exitus. v. 21. IV. Inde deducta seria dehortatio. à v. 24.*
 Fili mi, custodi sermones meos, & præcepta mea repone apud te.
 2. Custodi præcepta mea, ut vivas; & legem meam sicut pupillam oculorum tuorum.
 3. Liga ea super digitos tuos: scribe ea super tabulam cordis tui.
@@ -242,7 +242,7 @@ in domo sua; abiit in viam à longinquo.
 27. Viæ inferni (sunt) domus ejus, descendentes ad conclavia mortis.
 
 ## CAP. IIX.
-{summary omitted}
+*Introducitur I. Sapientia cœlestis ad se omnes publicè invitans homines. à v. 1. II. Longa proponitur Ejus ad omnes Oratio, suo constans Exordio. à v. 4. propositione. v. 10. confirmatione per multas rationes. à v. 11. & Conclusione per admonitionem seriam. à v. 32.*
 Nonne sapientia clamat, & intelligentia edit vocem suam?
 2. In capite excelsorum, super via, (in) bivio semitarum consistit?
 3. Ad latus portarum, ad os urbis, (in) ingressu ostiorum vociferatur?
@@ -282,7 +282,7 @@ Nonne sapientia clamat, & intelligentia edit vocem suam?
 36. Qui autem peccat contra Me, vim facit animæ suæ: (&) omnes odio habentes Me, amant mortem.
 
 ## CAP. IX.
-{summary omitted}
+*Laudatur I. sapientia cælestis: quòd (1) domum & mensam h. e. omnia ad vitam & salutem pertinentia præparaverit. v. 1. 2. Ad qua II. per puellas suas h. e. ministros invitat omnes. à v. 3. Et ipsa eos amplius instruit. à v. 7. Contrà III. seducendi studium reprehenditur. à v. 13.*
 Sapientia (dicta) ædificavit domum suam: excîdit columnas suas septem.
 2. Mactavit mactationem suam, miscuit vinum suum; etiam ordinavit mensam suam.
 3. Misit (deinde) puellas suas, (&) clamavit super alis excelsorum urbis; (inquiens:)
@@ -303,7 +303,7 @@ Sapientia (dicta) ædificavit domum suam: excîdit columnas suas septem.
 18. Sed non scit (ille;) quòd Rephaim ibi; in vallibus inferni invitati ejus.
 <!-- p. 831 | phys 855 | good -->
 ## CAP. X.
-{summary omitted}
+*Hoc capite incipiunt sententiæ Salomonis miscellaneæ.*
 Sententiæ Schelomonis. Filius [a] sapiens lætificat patrem: sed filius stultus (est) mœstitia matris suæ:
 2. Non prosunt thesauri impietatis: sed justitia liberat à morte.
 3. Non esurire sinet JEHOVAH animam justi: verùm perversitatem impiorum impellet.
@@ -338,7 +338,7 @@ Sententiæ Schelomonis. Filius [a] sapiens lætificat patrem: sed filius stultus
 32. Labia justi noverunt beneplacitum: at os impiorum perversitates.
 <!-- p. 832 | phys 856 | good -->
 ## CAP. XI.
-{summary omitted}
+*Continuantur hoc Capite sententiæ Salomonis Miscellaneæ.*
 LAnces doli (sunt) abominatio JEHOVÆ: sed pondus perfectum beneplacitum Ejus.
 2. Quum venit superbia, venit ignominia: sed cum modestis (est) sapientia.
 3. Integritas rectorum ducet illos: sed perversitas perfidorum devastabit eos.
@@ -372,7 +372,7 @@ LAnces doli (sunt) abominatio JEHOVÆ: sed pondus perfectum beneplacitum Ejus.
 31. Ecce, [e] justus in terra retributionem accipit: quantò magis impius & peccator.
 
 ## CAP. XII.
-{summary omitted}
+*Eadem hujus, quæ præcedentis, Capitis ratio est.*
 AMans disciplinam (est) amans scientiam: sed qui odit correptionem, bardus.
 <!-- p. 833 | phys 857 | good -->
 2. Bonus proferet beneplacitum à JEHOVAH; sed vir machinationum impiè aget.
@@ -404,7 +404,7 @@ AMans disciplinam (est) amans scientiam: sed qui odit correptionem, bardus.
 28. In via justitiæ vita (est:) & (in) via semitæ (rectæ) non (est) mors.
 
 ## CAP. XIII.
-{summary omitted}
+*Pergitur hoc Capite in sententiis Salomonis miscellaneis.*
 FIlius sapiens (audit) disciplinam Patris: sed irrisor non audit increpationem.
 2. Ex fructu oris viri, comedet (idem) bonum: sed anima perfidorum (est) vis.
 3. Qui custodit os suum, custodit animam suam; divaricanti labia sua consternatio (veniet.)
@@ -433,7 +433,7 @@ FIlius sapiens (audit) disciplinam Patris: sed irrisor non audit increpationem.
 25. Justus comedit ad satietatem animæ suæ: sed ventri impiorum deerit.
 
 ## CAP. XIV.
-{summary omitted}
+*Hoc etiam Capite sunt sententiæ Salomonis miscellaneæ.*
 Prudentes mulierum ædificant domum suam: sed stultitia manibus suis destruit eam.
 2. Ambulans in rectitudine sua (est) timens JEHOVAM: sed perversus viis suis contemnit Eum.
 3. In ore stulti (est) virga superbiæ: sed labia sapientum servant ipsos.
@@ -472,7 +472,7 @@ Prudentes mulierum ædificant domum suam: sed stultitia manibus suis destruit ea
 35. Beneplacitum Regis (venit) servo intelligenti; sed ira ejus obveniet pudefacienti.
 
 ## CAP. XV.
-{summary omitted}
+*Eodem modo se habet Caput hoc, quo præcedens.*
 Responsum lene retrahit iram: sed verbum doloris ascendere facit iram.
 2. Lingua sapientum bonam dabit scientiam: sed os stultorum eructat stultitiam.
 3. In omni loco (sunt) oculi [a] JEHOVÆ; spectantes malos & bonos.
@@ -509,7 +509,7 @@ Responsum lene retrahit iram: sed verbum doloris ascendere facit iram.
 33. Timor JEHOVÆ (est) disciplina sapientiæ: & ante gloriam afflictio.
 
 ## CAP. XVI.
-{summary omitted}
+*Eadem hujus, quæ præcedentium Capitum, ratio est.*
 Hominis (sunt) [a] dispositiones cordis; sed à JEHOVAH responsum linguæ.
 2. Omnes viæ viri (sunt) puræ in oculis ejus: sed disponens spiritus (est) JEHOVAH.
 3. Volve [b] super JEHOVAM opera tua; tùm confirmabuntur cogitationes tuæ.
@@ -547,7 +547,7 @@ JEHOVÆ (est) recedere à malo.
 33. In sinum projicitur fors: sed à JEHOVAH (est) omne judicium ejus.
 
 ## CAP. XVII.
-{summary omitted}
+*Sententias Salomonis miscellaneas Caput hoc continuat.*
 Bonum (est) [a] frustum panis ficci, quando tranquillitas cum eo, præ domo plena mactatis litis.
 2. Servus [b] intelligens dominabitur in filium pudefacientem: & in medio fratrum dividet hæreditatem.
 3. Conflatorium pro argento, &
@@ -580,7 +580,7 @@ catinus pro auro (est:) sed probans corda (est) JEHOVAH.
 28. Etiam stultus tacens sapiens reputatur: (nam) claudens labia sua (est) intelligens.
 
 ## CAP. XIIX.
-{summary omitted}
+*Simile prorsus Caput hoc est præcedentibus.*
 Desiderium (suum) quærit separans se: (&) in omnem sapientiam immiscebit se.
 2. Non desiderabit stultus intelligentiam: sed ut se revelet cor suum.
 3. Cùm advenit impius, advenit contemtus etiam; & cum ignominia opprobrium.
@@ -607,7 +607,7 @@ Desiderium (suum) quærit separans se: (&) in omnem sapientiam immiscebit se.
 23. Preces loquetur pauper: sed dives respondebit audacia.
 24. Vir sociorum dignus societate est: est namque amicus magis adhærens, quàm frater.
 ## CAP. XIX.
-{summary omitted}
+*Pergit hoc Caput in propositione sententiarum Salomonis miscellaneâ.*
 Bonus (est) [a] pauper, ambulans in integritate sua, præ perverso labiis suis, qui stultus est.
 2. Omninò (qui) sine scientia animæ non bonus (est:) & præceps pedibus (est) peccator.
 3. Stultitia hominis pervertet viam ejus; & contra JEHOVAM indignabitur cor ejus.
@@ -641,7 +641,7 @@ Bonus (est) [a] pauper, ambulans in integritate sua, præ perverso labiis suis, 
 29. Parata sunt irrisoribus judicia: & contusiones tergo stultorum.
 
 ## CAP. XX.
-{summary omitted}
+*Observatur porrò hoc Capite propositio sententiarum Salomonis miscellanea.*
 Irrisor vinum (est; &) tumultuans sicera: unde ullus errans in eo non fiet sapiens.
 2. Rugitus, sicut leonis, (est) terror Regis: qui excandescere facit eum, peccat (contra) animam suam.
 3. Gloria viro (est,) abstinere à lite: sed omnis stultus immiscet se.
@@ -676,7 +676,7 @@ sed abiens sibi tunc gloriabitur.
 30. Plagæ vulneris (est) mundatio in malo; & plagæ penetralium ventris.
 
 ## CAP. XXI.
-{summary omitted}
+*Non alium, quàm miscellaneum, proponendi sententias Salomonis modum hoc Caput habet.*
 Rivuli aquarum (est) cor Regis in manu JEHOVÆ: ad omne, quò voluerit, inclinabit illud.
 2. Omnis via viri recta (est) in oculis ejus: sed dirigens corda (est) JEHOVAH.
 3. Facere justitiam & judicium electum JEHOVÆ (est) præ sacrificio.
@@ -712,7 +712,7 @@ sed terror (erit) operantibus iniquitatem.
 31. Equus comparatur in diem prælii; sed JEHOVÆ salus (est.)
 
 ## CAP. XXII.
-{summary omitted}
+*Continuantur hoc Capite sententiæ adhuc Salomonis miscellaneæ.*
 Electum (est) nomen [a] præ divitiis multis: præ argento & auro gratia bona.
 2. Dives & pauper obviant: faciens omnes (est) JEHOVAH.
 3. Prudens prævidet malum, & occultat se: sed simplices transeunt, & puniuntur.
@@ -745,7 +745,7 @@ Electum (est) nomen [a] præ divitiis multis: præ argento & auro gratia bona.
 29. (Si) videris virum expeditum in opere suo, coràm Regibus stabit: non (autem) stabit ante obscuros.
 
 ## CAP. XXIII.
-{summary omitted}
+*Par hujus quoq; Capitis cum præcedentibus ratio est in proponendis sententiis Salomonis*
 CUm sederis ad comedendum cum dominante; attendendo attendes ad eum, qui coràm te:
 2. Ut ponas cultrum ad guttur tuum; si vir animæ (prudens fueris) tu.
 3. Ne appetas cupedias ejus: (est) enim hic panis mendaciorum.
@@ -784,7 +784,7 @@ CUm sederis ad comedendum cum dominante; attendendo attendes ad eum, qui coràm 
 35. (Dicesque;) percusserunt me, (tamen) non dolui; contuderunt me, (tamen) non novi; quando evigilabo? additurus sum, (ut) quæram illud amplius?
 
 ## CAP XXIV.
-{summary omitted}
+*Ejusdem hoc Caput cum præcedentibus argumenti est.*
 NE æmulare cum [a] viris malitiæ: & ne desidera esse cum illis.
 2. Nam devastationem meditatur cor eorum; & molestiam labia eorum loquentur.
 3. Per sapientiam ædificatur domus; & per intelligentiam firmatur.
@@ -823,7 +823,7 @@ lætare: & cùm impegerit, ne exultet cor tuum.
 34. Sed venit (sicut) viator paupertas tua; & egestas tua sicut vir scuti.
 
 ## CAP. XXV.
-{summary omitted}
+*Hoc Capite Additamentum sententiarum Salomonis incipit.*
 ETiam hæ (sunt) sententiæ Schelomonis: quas congesserunt viri Chiskijæ, Regis Jehudæ.
 2. Gloria DEI (est) occultare verbum: sed gloria Regum investigare verbum.
 3. Cœli quoad altitudinem, & terræ quoad profunditatem; & cordis Regum non (est) investigatio.
@@ -855,7 +855,7 @@ ETiam hæ (sunt) sententiæ Schelomonis: quas congesserunt viri Chiskijæ, Regis
 28. Urbs perrupta, (cui) non (est) murus, (est) vir, cui non (est) coërcitio spiritus sui.
 
 ## PSALM. XXVI.
-{summary omitted}
+*Continuatur hoc Capite additamentum sententiarum Salomonis.*
 Sicut nix in æstate, & sicut pluvia in messe: sic non convenit stulto gloria.
 2. Sicut avis ad vagandum; sicut hirundo ad volandum: sic maledictio gratis non venit.
 3. Scutica equo, (&) frenum asino, & baculus tergo stultorum (convenit.)
@@ -888,7 +888,7 @@ Sicut nix in æstate, & sicut pluvia in messe: sic non convenit stulto gloria.
 28. Lingua mendacii odit attritos suos: & os blandum faciet impulsionem.
 
 ## CAP. XXVII.
-{summary omitted}
+*Eadem hujus, quæ præcedentis Capitis, ratio.*
 NE glorieris [a] de die crastini: quia nescis, quid (hic) dies pariturus sit.
 2. Laudet te alius, & non os tuum: alienigena, & non labia tua.
 3. Grave (quid est) [b] lapis, & onus arena: sed ira stulti gravior ambobus.
@@ -919,7 +919,7 @@ NE glorieris [a] de die crastini: quia nescis, quid (hic) dies pariturus sit.
 27. Et sufficientia lactis caprarum pro cibo tuo, pro cibo domus tuæ; & vita puellis tuis.
 
 ## CAP. XXIIX.
-{summary omitted}
+*Adhuc continuatur additamentum sententiarum Salomonis.*
 Fugiunt, ubi non (est) persequens, [a] impii: sed justi sicut leo confidunt.
 2. Ob prævaricationem terræ multi (fiunt) Principes ejus: sed per hominem intelligentem (&) scientem rectitudo durabit.
 3. Vir pauper, opprimens tamen pauperes, (est) pluvia abstrahens, ut non (sit) panis.
@@ -951,7 +951,7 @@ Fugiunt, ubi non (est) persequens, [a] impii: sed justi sicut leo confidunt.
 28. Quum surrexerint impii, occultabit se homo: sed quando peribunt illi, multiplicabuntur justi.
 
 ## CAP. XXIX.
-{summary omitted}
+*Finitur hoc Capite Additamentum sententiarum Salomonis.*
 Vir correptionum, qui obdurat cervicem, subitò frangetur, ut non (sit) medicina.
 2. Cùm multiplicantur justi, gaudebit populus: quum autem [a] dominatur impius, gemet populus.
 3. Vir amans sapientiam lætificabit patrem suum: qui autem pascet [b] meretrices, perdet opes.
@@ -983,7 +983,7 @@ qui autem confidit JEHOVÆ, exaltabitur.
 27. Abominatio justorum (est) vir perversitatis: sed abominatio impii (est) rectus via.
 
 ## CAP. XXX.
-{summary omitted}
+*Caput hoc varias habet sententias & doctrinas sub nomine Aguri, Leïthielis & Ukalis.*
 Verba Aguris, filii Jakæi, doctrina; dictum viri Leïthielis, Leïthielis & Ukalis.
 2. Omninò bardus ego (sum) præ viro; nec intelligentia hominis mihi.
 3. Neque didici sapientiam: sed scientiam sanctorum scio.
@@ -1028,7 +1028,7 @@ Verba Aguris, filii Jakæi, doctrina; dictum viri Leïthielis, Leïthielis & Uka
 33. Nam expressio lactis educit butyrum; & expressio nasi educit sanguinem; & expressio irarum educit litem.
 
 ## CAP. XXXI.
-{summary omitted}
+*Caput hoc verba Lemuelis habet, ex doctrina matris ipsius. Habetq, I. varias aliquot egregiasq, sententias, à v. 1. Inprimis verò II. laudat & describit prudentem Matrem-familias, à v. 10.*
 VErba Lemuelis Regis; doctrina, qua erudiit eum mater ejus.
 2. Quid, fili mi? & quid, fili ventris mei? & quid, fili votorum meorum?
 3. Ne des mulieribus vires tuas: & vias tuas ad extinguendum Reges.

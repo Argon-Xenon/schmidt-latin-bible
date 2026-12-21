@@ -3,7 +3,7 @@
 <!-- p. 253 | phys 1149 | good -->
 # AMOS.
 ## CAPUT I.
-{summary omitted}
+*Caput hoc partes habet duas. Estq; I. Inscriptio libri prophetiarum. v. 1. II. Prophetia contra varios populos. v. 2. (1.) contra Damascum. v. 3. (2.) contra Gasam. à v. 6. (3.) contra Tyrum, v. 9, 10. (4.) contra Edomum. v. 11. 12. (5.) contra filios Ammonis. à v. 13.*
 Verba Amosi, qui fuit inter armentarios de Thekoa; quæ vidit super Jisraële, in [a] diebus Usijæ, Regis Jehudæ, & in diebus Jarobeami, filii
 <!-- p. 254 | phys 1150 | good -->
 Joaschi, Regis Jisraëlis, biennium ante terræ motum.
@@ -23,7 +23,7 @@ Joaschi, Regis Jisraëlis, biennium ante terræ motum.
 15. Ita ut abeat Rex eorum in exilium; ipse & Principes ipsius simul, inquit JEHOVAH.
 
 ## CAP. II.
-{summary omitted}
+*Continuantur hoc Capite prophetiæ contra populos sup. Cap. cœptæ. Partes ejus tres sunt. I. Prophetia contra Moabum. à v. 1. II. Prophetia contra Jehudam. v. 4. 5. III. Prophetia contra Jisraëlem. à v. 6.*
 Sic dixit JEHOVAH; propter tres prævaricationes Moabi, & propter quatuor, non avertam illud: proptereà quòd combussit ossa Regis Edomi in calcem.
 2. Ideò mittam ignem in Moabum, qui comedet palatia Kerijoth: ut moriatur in tumultu Moabus; cum conclamatione, cum voce buccinæ.
 3. Insuper excindam Judicem è medio ejus; & omnes Principes ejus occidam cum illo: inquit JEHOVAH.
@@ -43,7 +43,7 @@ Sic dixit JEHOVAH; propter tres prævaricationes Moabi, & propter quatuor, non a
 16. Sed fortis corde suo inter Heroës, fugiat nudus in die isto, inquit JEHOVAH.
 
 ## CAP. III.
-{summary omitted}
+*Habet hoc Caput prophetiam contra Jisraëlem. Partes autem ejus sunt tres. Earum I. est compellatio & excusatio Prophetæ. à v. 1. II. Malitia & violentia Jisraëlis plusquam gentilis. v. 9. 10. III. Ejusdem pœna gravissima. à v. 11.*
 Audite verbum hoc, quod locutus est JEHOVAH super vos, ô filii Jisraëlis; super omnem familiam, quam ascendere feci è terra Ægypti, dicendo;
 2. Tantum vos agnovi ex omnibus familiis terræ: proptereà visitabo super vos omnes iniquitates vestras.
 3. Num (enim) ibunt duo unà, si non convenerit ipsis?
@@ -62,7 +62,7 @@ Audite verbum hoc, quod locutus est JEHOVAH super vos, ô filii Jisraëlis; supe
 15. Et percussurus sim domum hyemis, cum domo æstatis; ut pereant domus eboris, & desinant domus magnæ, inquit JEHOVAH.
 
 ## CAP. IV.
-{summary omitted}
+*Caput hoc prophetiam habet contra vaccas Baschanis seu potentes Samariæ. Ubi I. compellatio. v. 1. II. Indicitur pœna. v. 2. Ob III. idololatriam in Bethele. v. 4. 5. IV. Impœnitentia & neglectio castigationum per famem & sitim &c. exprobratur. à v. 6. V. Ulterior pœna prædicitur. v. 12. 13.*
 Audite verbum hoc, ô vaccæ Baschanis, quæ in monte Samariæ (estis,) opprimentes attritos, contundentes pauperes, dicentes dominis suis; adduc, ut ebibamus.
 2. Juravit Adonai JEHOVIH per Sanctitatem Suam; quòd, ecce, dies venientes (erunt) super vos, quibus extrahat (extrahant) vos aculeis, & posteritatem vestram hamis piscationis.
 3. Tum (per) rupturas exibitis quælibet è regione sui, & dejicietis palatium (ad exeundum;) dictum JEHOVÆ.
@@ -80,7 +80,7 @@ sum tibi, dispone te erga DEUM tuum, ô Jisraël.
 13. (Ille) namque, ecce, (est) Formator montium, & creator spiritus, & enuntians homini, quæ cogitatio ipsius, faciens auroram (in) obscuritatem, & calcans super excelsa terræ: JEHOVAH DEUS exercituum Nomen Ejus (est.)
 
 ## CAP. V.
-{summary omitted}
+*Prophetia contra domum Jisraëlis hoc capite continetur. In quâ I. compellatio. v. 1. II. Prædictio pœnæ. v. 2. 3. III. Hortatio ad quærendum Jehovam ab idololatria. à v. 4. IV. Querela de comtemtu redarguentium. à v. 8. V. Contemtorum pœna, à v. 11. VI. Repetita adhortatio ad pœnitentiam. v. 14. 15. VII. Impœnitentium pœna, à v. 16. IIX. Repudiatio falsæ pœnitentiæ. à v. 21.*
 Audite verbum hoc: quo ego extollens (sum) super vos planctum, ô domus Jisraëlis.
 2. Cecidit, nec addet resurgere virgo Jisraëlis: dejecta est super terram suam, nec (est) erigens eam.
 3. Sic namque dixit ADONAI JEHOVIH; urbs exiens (cum) millenis, residuos faciet centum; & exiens (cum) centenis, residuos faciet decem domui Jisraëlis.
@@ -113,7 +113,7 @@ aut (si quis) veniat domum, nitaturque manu sua super parietem, mordeat verò eu
 27. Ideò migrare faciam vos ultra Damascum; dixit JEHOVAH: DEUS Zebaoth (est) Nomen Ejus.
 
 ## CAP. VI.
-{summary omitted}
+*Continet hoc Caput prophetiam contra varia peccata Jisraëlis & Zijonis, adjectis pœnis. I. Contra securitatem. à v. 1. II. Luxum. à v. 4. III. Superbiam. v. 8. IV. Injustitiam. v. 12. V. Vanam spem. v. 13. 14.*
 VÆ securis in Zijone, & confidentibus in monte Samariæ; nominatis, primitiæ gentium, & ad quos veniunt domus Jisraëlis!
 2. Transite (ad) Calnen, & videte; ac pergite inde (ad) Chamath magnam descendite etiam (in) Gath Philisthæorum: num meliores (sitis) regnis istis? annon major (sit) terminus eorum, quam terminus vester?
 3. O! qui procul putatis abesse diem malum; ideoque attrahitis habitationem violentiæ!
@@ -132,7 +132,7 @@ VÆ securis in Zijone, & confidentibus in monte Samariæ; nominatis, primitiæ g
 opprimant vos inde, ubi venitur (in) Chamath, usque ad flumen planitiei.
 
 ## CAP. VII.
-{summary omitted}
+*Capitis hujus partes duæ sunt. I. Visiones Amosi (1.) de Formatore locustarum, cum deprecatione Prophetæ. à v. 1. (2.) de contendente per ignem, cum deprecatione. à v. 4. (3.) de perpendiculo, sine deprecatione. v. 8. 9. II. Acta Amazjæ, Sacerdotis falsi, contra & cum Amoso propheta. à v. 10.*
 Sic videre fecit me ADONAI JEHOVIH: Et, ecce, (erat) formator locustarum, in principio (temporis,) quo ascendit cordum: (est) autem, ecce, cordum, (quod nascitur) post fœnisecia Regis.
 2. Factum ergò est; quando consummavit comedere herbam terræ: dixi; ADONAI JEHOVIH, condona, quæso: qualis (enim) stabit Jacob, cùm parvus ille (sit?)
 3. (Unde) pœnituit JEHOVAM hujus (rei:) non fiet, dixit JEHOVAH.
@@ -153,7 +153,7 @@ Sic videre fecit me ADONAI JEHOVIH: Et, ecce, (erat) formator locustarum, in pri
 17. Quare sic dixit JEHOVAH; uxor tua in urbe scortabitur, filii autem tui filiæque tuæ gladio cadent; at terra tua fune dividetur: tu denique super terra immunda morieris, & JIsraël migrando migrabit è terra sua.
 
 ## CAP. IIX.
-{summary omitted}
+*Habet hoc Caput Partes tres: I. Continet visionem fructuum maturorum in calatho, de interitu JIsraëlis finali. à v. 1. II. Prophetias speciales: quarum (1.) contra absorbentes pauperes miseros. à v. 4. (2.) de fame verbi Jehovæ. à v. 8.*
 <!-- p. 260 | phys 1156 | good -->
 Sic videre fecit me ADONAI JEHOVIH; & ecce, calathus fructuum æstivorum.
 2. Dixit autem; Quid tu videns (es,) Amos? cui dixi; calathum fructuum æstivorum: dixit ergò JEHOVAH ad me; venit finis super populum Meum, Jisraëlem: non (enim) addam amplius transire illi.
@@ -171,7 +171,7 @@ Sic videre fecit me ADONAI JEHOVIH; & ecce, calathus fructuum æstivorum.
 14. Qui juraverant per reatum Samariæ; dixerantque; Per vitam Dei tui, Dan, & per vitam viæ Beerscheba: sic cadent, nec resurgent amplius.
 
 ## CAP. IX.
-{summary omitted}
+*Caput hoc partes habet duas. I. Continet prophetias contra populum Jisraëlis. Quarum (1.) est visio Jehovæ super altari percutiendo. à v. 1. (2.) Repudiatio populi & dispersio inter gentes. à v. 5. II. Continet promissionem de erectione tentorij Davidis sub Novo Testamento. à v. 11.*
 Vidi ADONAI stantem super altari, qui dixit; percute malogranatum, ut contremiscant postes: hoc est, divide eos in capite omnes; postrema autem eorum gladio occidam: non effugiet illis fugiens, nec evadet illis evulsor.
 2. Sive [a] perfoderint in infernum, inde manus Mea recipiet eos: sive ascenderint in cœlos, inde dejiciam eos.
 3. Sive [b] absconderint se in vertice Carmelis, inde perscrutabor, & retraham eos: sive occultaverint se à coram oculis Meis in fundo maris, inde præcipiam serpenti, ut mordeat eos.

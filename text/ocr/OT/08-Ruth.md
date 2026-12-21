@@ -3,7 +3,7 @@
 <!-- p. (366) | phys 390 | good -->
 # R U T H.
 ## CAPUT I.
-{summary omitted}
+*Elimelechus I. Bethlechemita ob famem in agro Moabi peregrinatur, cum uxore Noomia, & duobus filiis, ibique moritur. à v. 1. II. Moriuntur etiam ambo filij post ductas uxores, Orpah & Ruth. v. 4. 5. Unde III. Noomia cum duabus nuribus domum revertitur. à v. 6. Dimissa tamen IV. in via Orpah, cum sola Rutha Bethlechemum venit, & cum gaudio, ipsa tristis, excipitur. à v. 8.*
 FActum est in diebus, quibus judicarunt judices, ut esset fames in terra (Jisraëlis.) Abiit itaque vir de Beth-lechem Jehudæ, ad peregrinandum in agris Moabi; ipse, & uxor éjus, & duo filii ejus.
 2. Nomen autem viri (fuit) Elimelech; & nomen uxoris ejus Noomi; nomen verò duorum filiorum ejus Machlon & Kiljon, Ephrathæi, de Beth-lechem Jehudæ. Venerunt ergò (in) agros Moabi, fueruntq; ibi.
 3. Sed mortuus est Elimelech, maritus Noomi: relictaque est ipsa, & duo filii ipsius.
@@ -30,7 +30,7 @@ te: nam quo iveris (tu,) ibo; & ubi pernoctaveris, pernoctabo: populus tuus (eri
 22. Rediit itaque Noomi & Ruth Moabitis, nurus ejus, cum illa, reversa ex agro Moabi: venerunt autem illæ Beth-lechemum in initio messis hordeorum.
 
 ## CAP. II.
-{summary omitted}
+*Rutha I. in agro Boasi aristas colligit. à v. 1. II. A Boaso humanissimè compellatur, prandio adhibetur, & veniam obtinet colligendi per totam messem. à v. 4. Et III. pueris Boasi commendatur. v. 15. 16. Tandem IV. domum ad socrum reversa cum spicilegio, ab hac laudatur, & porrò de Boaso instruitur. à v. 17.*
 CÆterùm Noomiæ (fuit) consanguineus, (qui) marito ejus, vir potens strenuitate, de familia Elimelechi; cujus nomen Boas.
 2. Dixit verò Ruth Moabitis Noomiæ; ibo, quæso, in agrum, & colligam aristas, post quemcunque invenero gratiam in oculis ejus: quæ dixit illi; ito, filia mea.
 3. Ivit itaque, venitque, & collegit in agro post messores: fortè autem contigit illi, (ut) agri pars (esset) Boasi, qui de familia (erat) Elimelechi.
@@ -58,7 +58,7 @@ nativitatis tuæ, ac ivisti ad populum, quem non novisti heri (&) nudius tertius
 23. Quare associavit se puellis Boasi ad colligendum, usque dum consummata est messis hordei, & messis tritici: deinde habitavit cum socru sua.
 
 ## CAP. III.
-{summary omitted}
+*Noomia Ruthæ consilium dat de ambiendo matrimonio cum Boaso. à v 1. Quod II. Rutha secuta in aream Boasi descendit, idq; ab ipso noctu modestè ex jure Redemtionis petit. à v. 6. Nec III. Boasus, cum æquâ tamen conditione renuit, spem verò illius facit. à v. 10. Atq; sic IV. sub auroram ad socrum dimittitur, cum dono. à v. 14.*
 Posteà dixit illi Noomi, socrus ejus; Filia mea, nonne quæsiverim tibi quietem, quæ tibi bona sit?
 2. Nunc ergò, nonne Boas, cognatus noster (est,) cum cujus puellis fuisti? Ecce, ille ventilans (erit) aream hordeorum nocte hac.
 3. Quare lava, & unge te, & pone vestes tuas super te, ac descende in aream: (sed) ne cognoscaris viro (illi,) donec ille desierit comedere & bibere.
@@ -81,7 +81,7 @@ fecitque juxta omne, quod præceperat ei focrus ejus.
 18. Dixit ergò; Mane, filia mea, donec cognoveris, quomodo ceciderit verbum: non enim quiescet vir, nisi ad finem perduxerit verbum hodiè.
 
 ## CAP. IV.
-{summary omitted}
+*Agri Elimelechi emtio Redemtori priori à Boaso in porta offertur. à v. 1. Redemtor II. annuit quidem; sed audita conditione matrimonij cum Ruthâ mox renuit. à v. 4. Unde III. Boasus & agrum & Rutham redimit, cum gratulatione & benedictione omnium. à v. 9. Cui Rutha IV. parit filium, & Obedum vocat cum gratulabundis Vicinis. à v. 13. Tandem V. Obedi Genealogia subjicitur.*
 Boas verò ascendit ad portam, seditque ibi, cùm, ecce, Redemtor ille transiens, de quo locutus fuerat Boas: cui dixit; Accede, sede hic; Peloni Almoni: accessit ergò, & sedit.
 2. Tùm assumsit decem viros de senioribus urbis, dixitque; sedete hic: sederunt ergò.
 3. Tùm dixit Redemtori; Portionem agri, quæ (fuit) fratri nostro, Elimelecho, vendidit Noomi, reversa ex agro Moabi.

@@ -3,7 +3,7 @@
 <!-- p. 137 | phys 161 | good -->
 # LEVITICUS.
 ## CAPUT I.
-{summary omitted}
+*Hoc Capite DEUS de sacrificiis offerendis præcipere incipiens, docet de Holocausto I. de bestiis tum de bobus tum de grege sumendis. à v. 1. II. De avibus, scil. de turturibus & filiis columbæ. à v. 14.*
 <!-- p. 138 | phys 162 | good -->
 CÆterùm clamavit ad Mosen, & locutus est JEHOVAH ad eum è Tabernaculo Conventus, dicendo;
 2. Loquere ad filios Jisraëlis, & dic ad illos; Homo quando adduxerit de vobis munus JEHOVÆ: (si) de bestia (fuerit;) de bobus aut de grege adducetis munus vestrum.
@@ -24,7 +24,7 @@ CÆterùm clamavit ad Mosen, & locutus est JEHOVAH ad eum è Tabernaculo Convent
 17. Dein diffindet illud cum alis illius, (ita tamen, ut) non separet (has.) Tandem adolebit illud Sacerdos super altari, super lignis, quæ super igni. Holocaustum hoc (erit,) ignitum odoris quietationis JEHOVÆ.
 
 ## CAP. II.
-{summary omitted}
+*Præcipit hoc Capite de Munere Mincha. I. simplici; unde sumendum, & quomodo offerendum. à v. 1. II. Cocti clibani v. 4. III. Sartaginis. v. 5. 6. IV. Cacabi. v. 7. V. De residuo ejus Sacerdoti dando. à v 10. VI. De eo non fermentando. v. 11. 12. Sed VII. saliendo. v. 13. IIX. De Minchâ primitiarum. à v. 14.*
 QUando autem anima adferre voluerit [a] munus Minchæ JEHOVÆ; similago erit munus ejus; super quam effundet oleum, dabitque super illam thus.
 <!-- p. 139 | phys 163 | good -->
 2. Tunc adferet illam ad filios Aharonis, Sacerdotes; facietq; accipi pugillo inde plenitudinem pugilli ipsius de similagine ejus, & de oleo ejus, unà cum omni thure ejus: Sacerdos autem adolebit memoriale ejus super altari; Ignitum (erit) odoris quietationis JEHOVÆ.
@@ -43,7 +43,7 @@ QUando autem anima adferre voluerit [a] munus Minchæ JEHOVÆ; similago erit mun
 15. Dabis autem super eam oleum, & pones super eam thus: (tùm erit grata) Minchah illa.
 16. Sacerdos autem adolebit memoriale ejus de contuso ejus, & de oleo ejus, unà cum omni thure ejus; ignitum (hoc erit) JEHOVÆ.
 ## CAP. III.
-{summary omitted}
+*Hoc capite sacrificium Pacificorum instituitur. I. De bobus sumendum: & quomodo offerendum. à v. 1. II. De grege: & (1) quidem de agnis. à v. 6. (2) De capris. à v. 12. cum modo offerendi.*
 Sin sacrificium Pacificorum (fuerit) munus ejus: (tùm,) si de bobus ille (fuerit) offerens, sive masculum sive fœmellam; integrum illud offerat coràm JEHOVAH.
 2. Imponet autem manum suam super caput muneris sui, & mactari faciet illud, (ad) ostium Tentorii Conventus: spargentque filii Aharonis, Sacerdotes, sanguinem super altare circumcirca.
 3. Deinde offerri faciet de sacrificio pacificorum, Ignitum JEHOVÆ; (nimirum) adipem tegentem intestina, & omnem [a] adipem, qui super intestinis.
@@ -65,7 +65,7 @@ Sin sacrificium Pacificorum (fuerit) munus ejus: (tùm,) si de bobus ille (fueri
 17. (Ided hoc) statutum æternitatis in generationes vestras in omnibus habitationibus vestris (erit:) [b] ullum adipem aut ullum sanguinem non comedetis.
 
 ## CAP. IV.
-{summary omitted}
+*Sacrificium hic instituitur pro peccato Errantium, in genere. v. 1. 2. II. In specie, (1) Sacerdotis uncti, ex juvencis. à v. 3. (2) Totius Congregationis, etiam ex Juvencis. à v. 13. (3) Principis, ex hircis caprarum. à v. 22. (4) Animæ de populo, tùm ex capellis caprarum. à v. 27. tùm ex agnis fœmellis. à v. 32. sumendum, & ritè offerendum quodlibet.*
 Præterea locutus est JEHOVAH ad Mosen, dicendo:
 2. Loquere ad filios Jisraëlis, dicendo; Anima quando peccaverit (aliqua) per errorem (contra quodcunque,) de omnibus præceptis JEHOVÆ, quæ non fieri debent; feceritque (quid) de ullo ex illis:
 3. (Et quidem) si Sacerdos unctus peccaverit juxta reatum populi: tùm offeret pro peccato suo, quod peccavit, Juvencum, filium bovis integrum JEHOVÆ in Peccatum (in sacrificium pro peccato.)
@@ -111,7 +111,7 @@ dum faciet unum ex præceptis JEHOVÆ, quæ fieri non debent, adeoque rea erit:
 35. Tandem omnem adipem ejus separabit, quemadmodum separatus est adeps agni de sacrificio pacificorum; quem adolebit Sacerdos super altari, super ignitis JEHOVÆ. Sic expiabit ipsum Sacerdos à peccato ipsius, quod peccavit; condonabiturque ipsi.
 
 ## CAP. V.
-{summary omitted}
+*Habet hoc Caput sacrificium pro reatu. I. Hominis (1) Testis negantis. v. 1. (2) Attingentis immunda. v. 2. 3. (3) jurantis temerè: v. 4. sumendum vel de grege; vel de turturibus & pullis columbarum; vel de similagine. à v. 5. II. Hominis prævaricantis in Sancto. à v. 14. III. Hominis transgredientis præceptum negativum. v. 17. 18. IV. Hominis jurantis cum mendacio, contra DEUM vel proximum. à v. 20.*
 Quando porrò anima peccaverit, dum audivit vocem maledictionis, ita ut testis ille (sit interrogatus,) aut vidit, aut novit, nec tamen indicavit: portabit iniquitatem suam.
 2. Aut anima (si peccaverit;) quæ attigerit (quid) de omni re immunda, aut cadaver feræ immundæ, aut cadaver bestiæ immundæ, aut cadaver reptilis immundi, ita ut ipsum lateat: immundus tamen ille, & reus (erit.)
 3. Aut quando attigerit immunditiem hominis, quoad quamcunque immunditiem ejus, quâ immundus fuerit factus, etsi ipsum latuerit; quum tamen cognoverit, reus erit.
@@ -146,7 +146,7 @@ peccet (quis,) & reus fiat: tum restituet rapinam, quam rapuit; aut vi ablatum, 
 26. Sacerdos autem expiabit eum coram JEHOVAH; condonabiturque illi; quodcunque (etiam fuerit) de omnibus, quæ fecerit, reum se constituendo per illud.
 
 ## CAP. VI.
-{summary omitted}
+*Leges dantur Sacerdotibus, quomodo offerre debeant. I. Holocaustum. à v. 1. II. Mincham. à v. 7. III. Munus Aharonis & filiorum ejus. à v. 12. IV. Sacrificium pro peccato. à v. 17.*
 Locutus etiam est JEHOVAH ad Mosen, dicendo;
 2. Præcipe Aharoni, & filiis ejus, dicendo; Hæc (est) [a] lex holocausti. Ascendere hoc debet super focum, (qui) super altari tota nocte usque ad auroram; & ignis altaris accendi in illud.
 3. Deinde induet Sacerdos amictum suum lini, & femoralia lini induet super carnem suam, tolletque cinerem, (in) quem combussit ignis holocaustum super altari; ac ponet eum juxta altare.
@@ -174,7 +174,7 @@ Locutus etiam est JEHOVAH ad Mosen, dicendo;
 23. Veruntamen omne Peccatum (sacrificium pro peccato,) de cujus [d] sanguine (aliquid) inferetur in Tentorium Conventus, ad expiandum in sancto, non comedetur: (sed) igne comburetur.
 
 ## CAP. VII.
-{summary omitted}
+*Continuantur Leges Sacerdotibus datæ; quomodo scil. offerre debeant V. Sacrificium pro reatu. à v. 1. VI. Sacrificium Pacificorum. à v. 11. tùm Confessionis. à v. 12. tùm votivum & voluntarium. à v. 16. VII. Munus impletionum. à v. 29. Adduntur tandem Leges VIII. pro populo (1) de adipe. à v. 23. (2) sanguine. à v. 26. non comedendis.*
 Porrò hæc (est) Lex Reatus (sacrificij pro reatu:) sanctum sanctorum illud (est:)
 2. In loco, quo mactant holocaustum, mactabunt Reatum (sacrificium pro reatu;) sanguinem autem ejus sparget (Sacerdos) super altare circumcirca.
 3. At omnem adipem ejus offeret de illo; (scil.) caudam, & (omnem) adipem tegentem exta.
@@ -222,7 +222,7 @@ erit armus dexter in portionem.
 38. Quam præcepit JEHOVAH Mosi in monte Sinaj, in die, quo præcepit filiis Jisraëlis ad offerendum munera ipsorum JEHOVÆ, in deserto Sinaj.
 
 ## CAP. IIX.
-{summary omitted}
+*Habet hoc Caput Investituram Aharonis & filiorum ejus, factam à Mose coram toto cœtu Jisraëlis: I. Lavando Aharonem & filios aquis. v. 1. II. Induendo vestibus, tùm Aharonem, scil. Tunica, baltheo, amiculo, Ephodo, Pectorali, cidari; à v. 7. tùm filios ejus, Tunicis, baltheis, tiaris. v. 13. III. Ungendo tùm habitaculum, & quæ in eo. v. 10. tùm altare. v. 11. tùm caput Aharonis. v. 12. IV. Sacrificando tùm juvencum pro peccato. à v. 14. tùm arietem holocausti. à v. 18. tùm arietem impletionum. à v. 22. cum Azymis. v. 26. V. Aspergendo oleo Aharonem & filios. v. 30. cum mandato de comedendo carnem, & manendo ad ostium Tentorij Conventus septem dies. à v. 31.*
 Porrò locutus est JEHOVAH ad Mosen, dicendo;
 2. Sume Aharonem & filios ejus cum eo; vestes item, & oleum unctionis, & juvencum Peccati (sacrificij pro peccato,) & duos arietes, & calathum azymorum.
 3. Deinde universam concionem congrega ad ostium Tentorii Conventus.
@@ -265,7 +265,7 @@ carnem (ad) ostium Tentorii Conventus; ibidemq; comedetis eam, ut & panem, qui i
 36. Fecit itaque Aharon & filii ejus omnia verba, quæ præcepit JEHOVAH per manum Mosis.
 
 ## CAP. IX.
-{summary omitted}
+*Quæ octavo Investituræ die facta sint, narrantur. Nimirum I. Moses Aharoni & Senioribus Jisraëlis sacrificia adducere jubet. à v. 1. II. Adducentes informat. à v. 5. III. Aharon offert (1) vitulum pro peccato. à v. 8. (2) Holocaustum. à v 12. (3) Munus populi: tùm hircum pro peccato. v. 15. tùm holocaustum. v. 16. tùm Mincham. v. 17. tùm bovem & arietem Pacificorum. à v. 18. IV. Benedicunt populo (1) Aharon v. 22. (2) Moses cum Aharone. v. 23. Tandem V. apparet gloria Jehovæ, consumentis igne super altari omnia. v. 23 24.*
 Æterùm factum est in die octavo: vocavit Moses [a] Aharonem & filios ejus, & Seniores Jisraëlis:
 2. Dixitque ad Aharonem; Sume tibi vitulum, filium bovis, in Peccatum (sacrificium pro peccato,) & arietem in holocaustum, (utrumq;) integros, & adduc ante JEHOVAM.
 3. Ad filios autem Jisraëlis loqueris, dicendo; Sumite hircum caprarum in Peccatum (sacrificium pro peccato;) & vitulum agnumque, filios anni, integros, in holocaustum:
@@ -294,7 +294,7 @@ quem sparsit super altare circumcirca.
 24. Exivitque [b] ignis à-coram JEHOVAH, âc comedit super altari holocaustum & adipes. Vidit autem universus populus, applauseruntque, & ceciderunt super facies suas.
 
 ## CAP. X.
-{summary omitted}
+*Nadab I. & Abihu, filij Aharonis, ignem alienum ante Jehovam adferunt; ideò igne à DEO comeduntur. à v. 1. II. Extra castra à cognatis exportati à v. 4. Lugeri III. ab Aharone per Mosem prohibentur. v. 6. 7. Cui IV. etiam & filiis, in Tentorium ingressuris, vinum & sicera non permittuntur. à v. 7. Ubi V. Mincha de ignitis Jehova comedenda sit, præscribitur. à v. 12. Tandem VI. Moses succensens ob non comestum hircum sacrificij pro peccato in excusatione Aharonis acquiescit. à v. 16.*
 Verùm sumserant filii Aharonis, Nadab & Abihu, vir thuribulum suum; dederantque in ea ignem, super quem posuerant suffimentum, atque ita attulerant ante JEHOVAM ignem alienum; de quo non præceperat illis.
 2. Ideò exivit ignis à-coram JEHOVAH, [a] comeditque illos, ut morerentur coràm JEHOVAH.
 3. Dixit verò Moses ad Aharonem; Hoc (est,) quod locutus est JEHOVAH; dicendo; In vicinis Meis sanctificabor; & coràm faciebus totius populi venerabilis ero. Acquievit ergò Aharon.
@@ -322,7 +322,7 @@ tota domus Jisraëlis deplorabunt incendium, quod incendit JEHOVAH.
 20. Quod quum audivit Moses, bonum fuit in oculis ejus.
 
 ## CAP. XI.
-{summary omitted}
+*Habentur hoc Capite Leges de animalibus immundis, & attingentibus, portantibus, comedentibus illa. Et quidem I. de omni bestia super terra. à v. 1. II. De omni anima in aquis. à v. 9. III. De avibus. à v. 13. IV. De reptilibus. terræ. à v. 29. Quibus V. Ratio à sanctitate DEI subjicitur. à v. 43.*
 Prætereà locutus est JEHOVAH ad Mosen & ad Aharonem, dicendo ad illos;
 2. Loquimini ad filios Jisraëlis, dicendo; Hoc [a] animal (est,) quod comedetis, de omni bestia, quæ (est) super terra.
 3. Quicquid habet ungulam, & bisidas facit ungulas, ascendere faciens (simul) rumen, inter bestias: illud comedetis.
@@ -378,7 +378,7 @@ Prætereà locutus est JEHOVAH ad Mosen & ad Aharonem, dicendo ad illos;
 47. Ad distinguendum inter immundum & inter mundum; & inter animal, quod comeditur, & inter animal, quod non comeditur.
 
 ## CAP. XII.
-{summary omitted}
+*Leges traduntur pro puerperio. Et quidem I. pro parientibus masculum. v. 1. 2. Quoad immunditiem earum. à v. 2. II. Pro parientibus fæmellam, quoad immunditiem harum. v. 5. III. Quoad utrarumq; mundationem per sacrificia. à v. 6.*
 <!-- p. 154 | phys 178 | good -->
 Locutus quoque est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad filios Israëlidis, dicendo; Mulier, quando conceperit, & pepererit masculum, immunda erit [a] septem dies: juxta (enim) dies separationis languoris ipsius immunda erit.
@@ -390,7 +390,7 @@ Locutus quoque est JEHOVAH ad Mosen, dicendo;
 8. Quòd si [c] non inveniet manus ejus pretium pecudis: accipiet duos turtures aut duos filios columbæ; unum in holocaustum, & unum in Peccatum (sacrificium pro peccato:) ita expiabit eam Sacerdos, ac munda erit.
 
 ## CAP. XIII.
-{summary omitted}
+*Leges de Lepra. I. Hominis; habentis (1) in cute carnis tumorem, abscessum, papulam. à v. 1. (2) plagam lepræ. à v. 9. (3) ulcus sanatum. à v. 18. (4) adustionem ignis. à v. 24. (5) plagam in capite aut barba. à v. 29. (6) papulas albas. v. 38. 39. (7) calvitiem. v. 40. Quibus subjungitur leprosorum habitus. v. 45, 46. II. Vestis sive linea, sive lanea, sive pellicea. à v. 47.*
 Locutus porrò est JEHOVAH ad Mosen, & ad Aharonem, dicendo;
 2. (Quod ad) hominem: cùm fuerit in cute carnis ejus tumor aut abscessus aut papula, quæ evaserit in cute carnis ejus in plagam lepræ: tùm adducetur ad Aharonem Sacerdotem, aut ad unum de filiis ejus Sacerdotibus:
 3. Videbit autem Sacerdos plagam in cute carnis; si pilus in plaga conversus est (in) album, & aspectus plagæ profundus præ cute carnis ejus, plaga lepræ hæc (est:) ideò cùm viderit eum Sacerdos, immundum pronuntiabit eum.
@@ -461,7 +461,7 @@ ce, non extenderit se plaga in veste, aut in stamine, aut in trama, aut in quocu
 59. Hæc (est) lex plagæ lepræ vestis (sive) laneæ sive lini; aut staminis, aut tramæ, aut cujuscunq; vasis pellis, ad mundum aut immundum pronuntiandum illud.
 
 ## CAP. XIV.
-{summary omitted}
+*Leges hoc Capite traduntur pro mundatione à leprâ. I. Hominis leprosi; tùm (1) non pauperis. à v. 1. tùm (2) pauperis. à v. 21. II. Domus lepra infectæ. à v. 34.*
 Porrò locutus est JEHOVAH ad Mosen, dicendo;
 2. Hæc erit Lex leprosi, in die mundationis ejus. Nimirum, adducetur ad [a] Sacerdotem:
 3. Exibit autem Sacerdos extra castra; cumq; videbit Sacerdos, quòd, ecce, sanata sit plaga lepræ è leproso:
@@ -527,7 +527,7 @@ Porrò locutus est JEHOVAH ad Mosen, dicendo;
 57. Ad docendum, de die immundi, & de die mundi. Hæc (inquam est) Lex lepræ.
 
 ## CAP. XV.
-{summary omitted}
+*Leges hoc Caput habet: 1. De Viris, (1) fluxu è carne suâ affecto. à v. 1. (2) concubitum seminis emittente. à v. 16. II. De mulieribus, (1) fluxum menstruum patiente. à v. 19. (2) fluxum è carne diuturnum. à v. 25.*
 <!-- p. 160 | phys 184 | good -->
 Præterea locutus est JEHOVAH ad Mosen, & ad Aharonem, dicendo;
 2. Loquimini ad filios Jisraëlis, & dicite ad eos; Quicunque vir fuerit fluxu affectus è carne sua: (quia) fluxus ejus (est; ideò) immundus ille (est.)
@@ -568,7 +568,7 @@ suas, & abluet se in aquis, immundusque erit usque ad vesperam.
 33. Et languidæ in separatione suâ, & fluentis fluxu suo; maris & fœminæ, & viri concumbentis cum immunda.
 
 ## CAP. XVI.
-{summary omitted}
+*Leges de introitu Sacerdotis magni in sanctum sanctorum. Cujus præscribuntur. I. Tempus. v. 2, 29. & 34. II. Sacrificia: (1) pro se. v. 3. (2) pro toto populo. v. 5. III. Vestitus. v. 4. IV. Agenda: (1) ante introitum. à v. 6. (2) post introitum, intra velum. à v. 13. (3) post exitum. à v. 18. tùm expiando altare. v. eod. & 19. tùm emittendo hircum Asaselem. à v. 20. tùm comburendo sacrificia. v. 27. 28. V. Adjunctum; afflictio animarum, seu jejunium. à v. 29.*
 Prætereà locutus est JEHOVAH ad Mosen, post mortem [a] duorum filiorum Aharonis, quum accessissent ante JEHOVAM, & mortui essent.
 2. Dixit, inquam, JEHOVAH ad Mosen; Loquere ad Aharonem, fratrem tuum, ut [b] non intret omni tempore in Sanctum intra velum, ante Propitiatorium, quod (est) super Arca, ut non moriatur: quia in nube apparebo super Propitiatorio.
 3. Cum hoc (licitè) intrabit Aharon in Sanctum; cum Juvenco (scil.) filio bovis in Peccatum (sacrificium pro peccato,) & ariete in holocaustum.
@@ -609,7 +609,7 @@ in Sanctum: relinquetque eas ibi.
 34. Erit ergò hoc vobis in statutum æternitatis, ad expiandum (omnes) filios Jisraëlis ab omnibus peccatis eorum, [g] semel in anno. Fecit itaque (Aharon,) quemadmodum præcepit JEHOVAH Mosi.
 
 ## CAP. XVII.
-{summary omitted}
+*Leges feruntur. I. De omnibus sacrificiis ad ostium Tentorij adducendis, & Jehove soli, non dæmonibus, offerendis. à v. 1. II. De non comedendo sanguine in tota terra Jisraëlis. à v. 10. III. De non comedendo cadavere aut discerpto. à v. 15.*
 Porrò locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad Aharonem, & ad filios ejus, & ad omnes filios Jisraëlis, & dic ad eos; Hoc (est) verbum, quod præcepit JEHOVAH, dicendo;
 3. Quisquis vir de domo Jisraëlis (fuerit,) qui mactaverit (in sacrificium) bovem, aut ovem, aut capram in castris; aut qui mactaverit foris extra castra;
@@ -630,7 +630,7 @@ sacrificia sua dæmonibus, post quos scortantes illi. Statutum æternitatis erit
 16. Quòd si tamen non lavabit (illas,) nec carnem suam abluet, portabit iniquitatem suam.
 
 ## CAP. XIIX.
-{summary omitted}
+*Habentur hîc Leges in conjugio contrahendo, & extra illud observandis. Ubi I. Exordium ad leges has seriò adstringens. à v. 1. II. Leges ipsæ: (1) de gradibus prohibitis à v. 6. (2) Congressibus abominabilibus: à v. 18. & à v. 22. (3) liberis non immolandis Molecho. v, 21. III. Conclusio, per comminationes. à v. 24.*
 Locutus quoque est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad filios Jisraëlis, & dic ad eos; Ego (sum) JEHOVAH, DEUS vester.
 3. (Ideò) secundùm opus terræ Ægypti, in qua habitavistis, non facietis; & secundùm opus terræ Canaanis, quò Ego (sum) adducens vos, non facietis, & in statutis eorum non ambulabitis.
@@ -664,7 +664,7 @@ Locutus quoque est JEHOVAH ad Mosen, dicendo;
 30. Quare custodietis custodiam Meam, ut non faciatis (quicquam) de statutis abominationum, quæ facta sunt ante vos; neq; polluemini istis: Ego (enim sum) JEHOVAH DEUS vester.
 
 ## CAP. XIX.
-{summary omitted}
+*Leges variæ. I. De sanctitate Jisraëlis. v. 1. 2. II. Timore parentum. v. 3. III. Servandis Sabbatis, ibid. IV. Vitandis idolis. v. 4. V. Comestione pacificorum. à v. 5. VI. Angulo agri, spicilegio, & racematione vineæ. à v. 9. VII. Non furando, aut mentiendo, etiam jam in jurando. à v. 11. IIX. De proximo, mercenario, surdo, cæco, calumnia, testimonio, odio, mixtu. à v. 13. IX. Ancilla stuprata. à v. 20. X. Præputio arborum. à v. 23. &c.*
 <!-- p. 166 | phys 190 | good -->
 PRætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad universam concionem filiorum Israëlisl & dic ad eos; [a] sancti eritis: nam sanctus (sum) Ego, JEHOVAH DEUS vester.
@@ -707,7 +707,7 @@ illi remissio à peccato ejus, quod peccavit.
 37. Ideò observabitis omnia statuta Mea, & omnia judicia Mea, ut faciatis ea: Ego (enim) JEHOVAH.
 
 ## CAP. XX.
-{summary omitted}
+*Dictantur hoc Capite I. pœnæ transgressoribus. Et quidem (1) Molechi cultoribus. à v. 1. (2) consulentibus pythones & hariolos. à v. 6. (3) Maledicenti parentibus. v. 9. (4) Adulteris. v. 10. (5) incestuosis, ἀρσενοκοίταις, bestiariis. à v. 11. (6) Pythonibus & hariolis. v. ult. II. Fit adhortatio ad servanda præcepta Jehovæ. à v. 22.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Ad filios etiam Jisraëlis dices; Quicunque vir de filiis Jisraëlis, & de peregrino peregrinante in Jisraële (fuerit,) qui dederit de [a] semine suo Molecho, moriendo occidetur: populus terræ lapidabunt eum lapide:
 3. Ego verò dabo facies Meas contra virum hunc, & excindam eum è medio populi sui; eò quòd de semine suo dedit Molecho, ut pollueret Sanctuarium Meum, & profanaret nomen sanctitatis Meæ.
@@ -741,7 +741,7 @@ vobis: quia (enim) omnia ista fecerunt; ideò fastidivi eos;
 27. Quare (etiam) vir aut fœmina, quando erit in illis [o] pytho aut hariolus (spiritus,) occidendo occidentur; lapide (enim) lapidabunt eos, (&) sanguines eorum (erunt) super illis.
 
 ## CAP. XXI.
-{summary omitted}
+*Leges feruntur familiis Sacerdotalibus: (1) quoad luctum super mortuis. à v. 1. (2) quoad conjugium. v. 7. 8. II. Filiabus Sacerdotum; de non scortando. v. 9. III. Sacerdoti magno; de luctu & conjugio. à v. 10. IV. Sacerdotibus, in quibus macula & defectus. à v. 16.*
 PRætereà dixit JEHOVAH ad Mosen; Dic ad Sacerdotes, filios Aharonis; dic, inquam, ad illos; Ob animam non imundus fiet (quisquam vestrū) inter populos suos:
 2. Nisi ob reliquias (carnis) ipsius, quæ proximæ ipsi (sunt: scil.) ob matrem suam, & ob patrem suum, & ob filium suum, & ob filiam suam, & ob fratrem suum:
 3. Et ob sororem suam virginem, propinquam ipsi (adhuc,) dum non fuit viro; ob hanc polluetur.
@@ -770,7 +770,7 @@ aut corruptam, (aut) meretricem, has (inquam) non accipiet: sed virginem de popu
 24. Locutus itaque est Moses (omnia hæc) ad Aharonem, & ad filios ejus, & ad omnes filios Jisraëlis.
 
 ## CAP. XXII.
-{summary omitted}
+*Leges hîc habentur. I. De comestione sanctorum; (1) non licita; tùm immundis. à v. 1. sicut cadaver & discerptum. v. 8. tùm alienis. v. 10. tùm filiæ Sacerdotis nuptæ. v. 12. (2) Licitâ, tùm servo emto & verna. v. 11. tùm filiæ Sacerdotis viduæ aut repudiatæ. v. 13. cum errantis dehortatione. v. 1. & à v. 14. II. De sacrificiis votivis & spontaneis. à v. 17. III. De sacrificio Confessionis. à v. 25.*
 PRætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad Aharonem & ad filios ejus, ut abstineant sibi à sanctis filiorum Jisraëlis, ne profanent nomen sanctitatis Meæ; quæ (nimirum) illi (sunt) sanctificantes Mihi: Ego (enim sum) JEHOVAH.
 3. Dic (ergò) ad eos; In generationes vestras, (quod ad) omnem virum, qui accesserit de omni semine vestro, ad sancta, quæ sanctificabunt filii Jisraëlis JEHOVÆ, dum immunditia ejus super ipso (est:) excindetur anima hæc à-coràm me; Ego (enim sum) JEHOVAH.
@@ -808,7 +808,7 @@ PRætereà locutus est JEHOVAH ad Mosen, dicendo;
 33. Qui eduxi vos è terra Ægypti, ut sim vobis in DEUM: Ego, (inquam,) sum) JEHOVAH.
 
 ## CAP. XXIII.
-{summary omitted}
+*Leges inculcantur de Sabbatis, eorumq; sacrificijs & cultu. I. Sabbatho hebdomadario, in genere. v. 3. II. De statis festis, in specie. v. 1. 2. 4. Et quidem (1) Festo Paschatis & azymorum. à v. 5. cum oblatione manipuli primitiarum, à v. 9. (2) Festo Pentecostes. à v. 15. (3) Festo primi diei mensis septimi. à v. 23. (4) Festo expiationum. v. 26. (5) Festo Tabernaculorum. à v. 33.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad filios JIsraëlis, & dic ad eos; Festa-stata JEHOVÆ, quæ vocabitis convocationes sanctitatis, (quod attinet:) Hæc (sunt) Festa-stata Mea.
 3. Sex [a] diebus fiet opus; sed in die septimo Sabbathum Sabbathi, convocatio sanctitatis (erit:) ullum opus non facietis: Sabbathum (enim seu quies erit) ille JEHOVÆ in omnibus habitationibus vestris.
@@ -860,7 +860,7 @@ fructum terræ, feriabimini festum JEHOVÆ (supra dictum) septem dies; in die pr
 44. Locutus ergò est Moses festastata JEHOVÆ ad filios JIsraëlis.
 
 ## CAP. XXIV.
-{summary omitted}
+*Leges hîc sunt. I. Datæ (1) de adornatione Candelabri & lucernarum ejus in Sanctuario. à v. 1. (2) Mensæ & panum propositionis. à v. 5. II. Historia blasphemi hominis. Ubi (1) ejus peccatum. v. 10. 11. (2) custodia. v. 11. 12, (3) Pœna. à v. 13. v. 23. III. Leges de homicidio, & damno corpori proximi dato. à v. 17.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Præcipe filiis JIsraëlis, ut [a] adferant ad te oleum olivæ purum contusum pro candelabro; ad ascendere faciendum lucernam jugiter.
 3. Foris extra velum Testimonii in Tentorio Conventus ordinabit illud Aharon à vespera usque ad manè coràm JEHOVAH jugiter: statutum æternitatis (hoc erit) in generationes vestras.
@@ -888,7 +888,7 @@ Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 
 23. Locutus ergò (hoc) est Moses ad filios Jisraëlis: qui eduxerunt maledicum foràs extra castra, lapidarûntque eum lapide. Atque ita filii Jisraëlis fecerunt, quemadmodum præceperat JEHOVAH Mosi.
 ## CAP. XXV.
-{summary omitted}
+*Præcipitur hîc I. Annus dimissionis terræ septimus. à v. 1. cui benedictio addita. à v. 20. II. Annus Jubilæi quinquagesimus. à v. 8. Ubi (1) de venditione & emtione, in genere. à v. 14. (2) venditione, redemtione & reditu in Jubilæo, in specie: tùm terræ. à v. 23. tùm domus in urbe. à v. 29. vel in villis. v. 31. tùm urbium & suburbiorum Levitarum. à v. 32. tùm pauperum Jisraëlitarum. à v. 35. sive fratribus sive peregrinis in terra venditorum. à v. 47.*
 Locutus etiam est JEHOVAH ad Mosen in monte Sinaj, dicendo;
 2. Loquere ad filios Jisraëlis, & dic ad eos; Quando veneritis in terram, quam Ego (sum) dans vobis; feriabitur terra Sabbathum, JEHOVÆ.
 3. [a] Sex annos conseres agrum tuum, & sex annos putabis vineam tuam, colligesque proventum ejus.
@@ -951,7 +951,7 @@ Locutus etiam est JEHOVAH ad Mosen in monte Sinaj, dicendo;
 55. Mei enim (sunt) filii Israëlis servi; servi (inquam) Mei illi, quos eduxi è terra Ægypti: (ideò) Ego (sum) JEHOVAH DEUS vester.
 
 ## CAP. XXVI.
-{summary omitted}
+*Hoc Capite habentur I. Benedictiones populi Israëlitici, non idola, sed solum Jehovam colentis, & præcepta ejus servantis. à v. 1. II. Maledictiones ejusdem inobedientis & pertinacis. à v. 14. III. Promissiones ad Jehovam se convertentis, à v. 40.*
 <!-- p. 178 | phys 202 | good -->
 (Unde etiam) non facietis vobis [a] idola; nec sculptile, aut statuam erigetis vobis; nec lapidem imaginis dabitis in terra vestra, ad incurvandum vos illi: quia Ego JEHOVAH (sum) DEUS vester.
 2. Sabbatha (etiam) Mea observabitis, & Sanctuarium Meum reverebimini; Ego (enim sum) JEHOVAH.
@@ -1005,7 +1005,7 @@ proptereà quòd judicia Mea reprobaverint, & statuta Mea fastidiverit anima ips
 46. Hæc (sunt) statuta, & judicia, & leges, quas dedit JEHOVAH inter Se, & inter filios Jisraëlis, in monte Sinaj per manum Mosis.
 
 ## CAP. XXVII.
-{summary omitted}
+*Leges de singularibus Votis. Iisq; (1) vel redimendis juxta æstimationem Sacerdotis: v. 1. 2. partim hominis, tùm à vigesimo anno. v. 3. 4. tùm ab anno quinto. v. 5. tùm à mense uno. v. 6. tùm à sexaginta annis. v. 7. tùm pauperis. v. 8. partim bestiæ, sive mundæ, sive immundæ. à v. 9. partim domus. v. 14. 15. partim agri. à v. 16. Vel (2) non redimendis: scil. tùm primogenitorum. à v. 26. tùm rerum devotarum. v. 28. 29. tùm decimarum, seminis agri & bestiarum. à v. 30.*
 Denique locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad filios Jisraëlis, & dic ad eos; quando vir (aliquis) singulare fecerit votum: juxta æstimationem tuam (erunt) animæ, JEHOVÆ.
 3. Erit autem æstimatio tua, (quantùm ad) marem, à filio viginti annorum, usque ad filium sexaginta annorum: erit, inquam, æstimatio tua, quinquaginta sicli argenti, in pondere sanctitatis.

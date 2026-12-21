@@ -3,7 +3,7 @@
 <!-- p. 249 | phys 1145 | good -->
 # JOEL.
 ## CAPUT I.
-{summary omitted}
+*Primi hujus Capitis partes sunt quatuor. I. Inscriptio libri. v. 1. II. Narratio de plaga terræ per insecta. à v. 2. III. Invitatio ad luctum & pœnitentiam. à v. 8. IV. Deprecationis forma. à v. 15.*
 <!-- p. 250 | phys 1146 | good -->
 Verbum JEHOVÆ, quod factum est ad Joëlem, filium Pethuelis.
 2. Audite hoc, ô Seniores, & auribus percipite, omnes habitatores terræ: num factum est hoc in diebus vestris? aut num in diebus Patrum vestrorum?
@@ -27,7 +27,7 @@ Verbum JEHOVÆ, quod factum est ad Joëlem, filium Pethuelis.
 20. Etiam bestiæ agri glocitavit (quæq;) ad Te: quia exsiccati sunt rivi aquarum, & ignis comedit habitacula deserti.
 
 ## CAP. II.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Est prædictio & descriptio plagæ locustarum & insectorum. à v. 1. II. Adhortatio ad pœnitentiam & preces. à v. 12. III. Promissio tum exauditionis. à v. 18. tum compensationis. à v. 21.*
 Clangite buccina in Zijone, & vociferamini in monte Sanctitatis Meæ: cohorrescant omnes habitatores terræ: quia venit dies JEHOVÆ; propinquus enim (est.)
 2. Dies (inquam) tenebrarum & caliginis; dies nubis, & obscuritatis;
 <!-- p. 251 | phys 1147 | good -->
@@ -62,7 +62,7 @@ habitacula deserti: quia arbor feret fructum suum; (&) ficus atque vitis dabunt 
 27. Tum cognoscetis, quod in medio Jisraëlis Ego; & Ego JEHOVAH DEUS vester (sim,) nec (quisquam) amplius: ideò (inquam) non pudefient populus Meus in æternum.
 
 ## CAP. III.
-{summary omitted}
+*Partes hujus Capitis duæ sunt, juxta duplicem promissionem. Quarum I. Effusio Spiritus Sancti super Apostolos in N. Test. à v. 1. II. Ereptio credentium in Zijone N. T. v. ult.*
 Fiet etiam posteà: Effundam [a] Spiritum Meum super omnem carnem, ita ut (etiam) prophetent filii vestri, & filiæ vestræ: Senes vestri somnia somnient; juvenes vestri visiones videant.
 2. Etiamque super servos, & superancillas, in diebus illis effundam Spiritum Meum.
 3. Quin dabo prodigia in cœlis & in terra; sanguinem, & ignem, & columnas fumi.
@@ -70,7 +70,7 @@ Fiet etiam posteà: Effundam [a] Spiritum Meum super omnem carnem, ita ut (etiam
 5. Fiet [c] autem; omnis qui invocaverit Nomen JEHOVÆ, eripietur: quia in monte Zijonis, & in Hierosolyma erit evasio, sicut dixit JEHOVAH, & inter residuos, quos JEHOVAH (erit) vocans.
 
 ## CAP. IV.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Liberatio Israëlis & Juda è captivitate, & ab hostibus. à v. 1. II. Conversio gentium per judicium in valle Jehoschaphati. v. 2. Ubi (1.) citatio ad judicium. à v. 9. (2.) Judicij processus. à v. 12. (3.) Eventus. à v. 17.*
 Ecce enim in diebus istis, & in tempore isto (fiet,) quibus reducam captivitatem Jehudæ & Hierosolymæ:
 2. Congregabo omnes gentes, & descendere faciam eas ad vallem Jehoschaphati; ut disceptem cum illis ibi super populo Meo, & super hæreditate Mea, Jisraële, quem disperserunt inter gentes, & terram Meam diviserunt.
 3. Super autem populum Meum jecerunt sortem, quin dederunt puerum pro scorto, & puellam vendiderunt vino, quod biberunt.

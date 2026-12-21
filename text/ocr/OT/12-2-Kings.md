@@ -4,6 +4,7 @@
 # II. REGUM.
 <!-- p. 505 | phys 529 | good -->
 ## CAP. I.
+*Moabus I. à JIsraële deficit. v. 1. II. Achasja Rex ex lapsu decumbens legatos ad Baalsebubum mittit. v. 2. Sed III. Elias jussu Angeli Jehovæ intervenit, & mortem illi renuntiat. à v. 3. Quem IV. Achasjah vult vi sibi adduci per duces & milites: at duos cum quinquagenis militibus insolenter agentes de cœlo ignis comedit. à v. 7. Tertius verò V. se humiliat, quem Propheta ultrò sequitur, & Achasjæ mortem denuò denuntiat. à v. 13. Ita VI. moritur Achasja, & frater Jehoramus ei succedit. à v. 17.*
 CÆterùm defecit Moabus ab Jisraële post mortem Achabi.
 2. Cecidit autem (ipse) Achasjah per cancellos in hyperoo suo, quod in Samaria (erat,) & decumbebat: unde misit legatos, dixitque ad eos; abite, consulite Baal-Sebubum, Deum Ekronis; num convaliturus sim à morbo hoc?
 3. Sed Angelus JEHOVÆ locutus est ad Eliam Thischbitam; Surge, ascende obviam legatis Regis Samariæ, & loquere ad eos; num quòd non (sit) DEUS in Jisraële, vos (estis) abeuntes ad consulendum Baal-Sebubum, Deum Ekronis?
@@ -26,7 +27,7 @@ regnavitque Jehoramus loco ejus; in anno secundo, (qui) Jehoramo, filio Jehoscha
 18. (Quod) autem (ad) reliquum verborum Achasjæ, quæ fecit; nonne hæc scripta (sunt) super [b] libro verborum dierum, (qui) Regibus Jisraëlis?
 
 ## CAP. II.
-{summary omitted}
+*Elias I. Propheta mox in cœlum ascensurus, in tribus locis, Gilgale, Bethele, propè Jordanem, voluit post se remanere Elischam: Elischa verò rei gnarus, & à filiis Prophetarum monitus renuit. à v. 1. Elias ergò II. divisum pallio Jordanem transgressus, post benedictionem Elisæ valedictoriam per tunicam demissam, in cœlum curru & equis ignis ascendit. à v. 8. III. Elischa, diviso iterùm per Eliæ tunicam Jordane, regressus, pro magno Propheta agnoscitur à filiis Prophetarum Jerichuntinis, eorumq; aquas salsas & terram sterilem sanat. à v. 13. At IV. pueri Bethelici illum irridentes à duabus ursis discerpuntnr, quadraginta & duo numero. à v. 23.*
 Posteà factum est: cùm ascendere facturus esset JEHOVAH Eliam in turbine in cœlum: ivit Elias & Elischa è Gilgale.
 2. Dixerat quidem Elias ad Elischam; mane, quæso, hîc (in Gilgale,) quia JEHOVAH misit me Bethelem usque: sed dixit Elischa; Per vivum JEHOVAM, & per vitam animæ tuæ! si deseram te. Itaque descenderunt Bethelem.
 3. Ubi exiverunt filii Prophetarum, qui (in) Bethele, ad Elischam, dixeruntque ad eum; num nosti, quòd hodiè JEHOVAH ablaturus (sit) Dominum tuum, à-supra caput tuum? qui dixit; Etiam ego novi: silete (modò.)
@@ -55,7 +56,7 @@ Posteà factum est: cùm ascendere facturus esset JEHOVAH Eliam in turbine in c�
 25. Ivit autem inde ad montem Carmelis: denique inde reversus est Samariam.
 
 ## CAP. III.
-{summary omitted}
+*Jehoramus, I. Rex JIsraëlis, Moabum, qui ab ipso defecerat, ad se reducturus, non tantùm JIsraëlem recenset: sed etiam Regem Jehoschaphatum ad societatem belli trahit, assumto Rege Edomi. à v. 1. Sed II. in deserto destituti, consulto Elischâ Propheta, Jehoschaphatum unum honorante, tàm aquarum abundantiam à Jehovah, quàm victoriam contra hostes consequuntur, totamque terram eorum devastant miserè. à v. 9. Donec tandem III. ob sacrificatum à Rege Moabi primogenitum, indignabundi domum redierunt. v. 27.*
 Intereà Jehoramus, filius Achabi, Rex factus est super JIsraëlem in Samaria, in anno octavo decimo, (qui) Jehoschaphato, Regi Jehudæ: regnavitque duodecim annis.
 2. Fecit autem malum in oculis JEHOVÆ: non tamen sicut Pater ejus, & sicut mater ejus: removit enim statuam Baalis, quam fecit Pater ejus.
 3. Tantùm peccatis Jerobeami, filii Nebati, qui peccare fecit JIsraëlem, inhæsit: non recessit ab ullo.
@@ -88,7 +89,7 @@ dejecerunt: donec reliquerunt (tantùm) lapides ejus in pariete Chareschethæ. (
 27. Quare sumsit filium suum primogenitum, qui regnaturus erat loco ejus, obtulitque eum (in) holocaustum super muro: quod fuit indignationi magnæ super Jisraële; ut profecti sint à-contra eum, & reversi in terram (suam.)
 
 ## CAP. IV.
-{summary omitted}
+*Miracula Elischæ quædam recensentur. Quorum I. liberatio mulieris viduæ & filiorum à debitoribus, solutione per miraculosè auctum lecythi oleum facta. à v. 1. II. Mulieris benefactricis Schunammitidis fœcundatio & filij mortui resuscitatio. à v. 8. III. Miraculosa pulmenti pro filiis prophetarum tempore famis cocti, sed colocynthidum mixtura corrupti, correctio. à v. 39. IV. Centum virorum per viginti panes primitiarum exiguos cibatio. à v. 42.*
 Porrò mulier quædam de uxoribus filiorum prophetarum clamavit ad Elischam, dicendo; servus tuus, maritus meus, mortuus est: jam tu nosti, quòd servus tuus fuerit timens JEHOVAM. Atqui creditor venit ad auferendum duos pueros meos sibi in servos.
 2. Dixit autem ad eam Elischa; quid facere debeo tibi? indica mihi, quid est tibi in domo? Dixit contrà (illa;) non (est) ancillæ tuæ quicquam in domo, nisi lecythus olei.
 3. Dixit ergò; Abi, mutua tibi vasa de-foris à-cum omnibus vicinis tuis, vasa vacua ne facias pauca.
@@ -141,7 +142,7 @@ semel huc, & semel illuc; deinde ascendit, ac extendit se super illum. Tùm ster
 44. Dedit itaque ante eos: qui [d] comederunt, & reliquias fecerunt, juxta verbum JEHOVÆ.
 
 ## CAP. V.
-{summary omitted}
+*Naaman Syrus ab Elischa sanatur. Quem I. Rex Syriæ, ex indicio ancillæ JIsraëlitidis de Elischa, Regi JIsraëlis commendat literis ad sanandum. à v. 1. Quod II. Rege JIsraëlis sinistrè interpretante, ad illud Elischa ultrò se offert. à v. 7. Venientem III. Naamanem Elischa jubet, septies in Jordane, lavare per nuntium: quod indignabundo & jam domum reversuro tandem servi persuadent; atque ita sanatur. à v. 9. Reversus itaque IV. ad Prophetam egregium honorarium illi offert: quod Propheta non accipiens cum pace benè instructum domum dimittit. à v. 15. Sed Gechasius V. doloso aliquid mendacio recepit: ob quod verò Prophetæ non latens lepra punitus est cum semine suo. à v. 20.*
 CÆterùm Naaman, Princeps exercitus Regis Syriæ, fuit vir magnus coràm Domino suo, & honoratus faciebus: quia per eum dederat JEHOVAH salutem Syris. Insuper vir fuit potens robore; (sed) leprosus.
 2. Syri autem exiverant turmis (prædatoriis,) & ceperant è terra JIsraëlis puellam parvam; quæ fuit ante uxorem Naamanis:
 3. Dixitque ad heram suam, utinam Dominus meus (esset) coràm Propheta, qui (est) in Samaria: tunc liberaret eum à lepra ipsius.
@@ -175,7 +176,7 @@ da, quæso, illis talentum argenti, & duas mutationes vestium.
 27. Lepra itaque Naamanis adhæreat tibi & semini tuo in perpetuum. Ita abivit à-coràm ipso leprosus, sicut nix.
 
 ## CAP. VI.
-{summary omitted}
+*Elischa ferrum I. filij Prophetarum commodatò acceptum, sed aquis immersum natare facit, & restituit. à v. 1. II. Idem occulta Regis JIsraëlis manifestat. à v. 8. Propterea III. Rex Syriæ exercitu suo eum quærit, & in Dothane urbe circumdat. à v. 13. Ille verò IV. exercitum per preces cæcitatibus percussum in mediam Samariam traducit. à v. 18 Non tamen V. permittit Regi JIsraëlis, ut eum gladio percuteret, sed cibatum hospitaliter dimitteret. à v. 21. Tandem VI. Samaria à Rege Syriæ obsidetur, & fame gravissima premitur. à v. 24.*
 Porrò dixerunt filii Prophetarum ad Elischam; Ecce, quæso, locus, ubi nos habitantes (sumus) coràm te, angustus (est) præ nobis.
 2. Eamùs, quæso, ad Jordanem, & sumamus inde vir trabem unam: ut faciamus nobis ibi locum ad habitandum ibi. Qui dixit; abite.
 3. Sed dixit unus; consenti, quæso, & abi cum servis tuis; qui dixit; Ego abibo.
@@ -217,7 +218,7 @@ claudite januam, & reprimite eum januâ: nonne vox pedum Domini ejus post eum?
 33. Cùm adhuc ipse loquens (esset) cum illis: ecce, legatus descendens (erat) ad ipsum, dicebatque; Ecce, hoc malum à-cum JEHOVAH: quid expectem JEHOVAM amplius?
 
 ## CAP. VII.
-{summary omitted}
+*Elischa I. pro fame Samariæ extremâ ingentem annonæ vilitatem prædicit contradicente Regis Tertiano. à v. 1. Mox II. castra Syrorum Samariam obsidentia à JEHOVAH mirè territa aufugiunt; nuntiis leprosis. à v. 3. Quæ III. explorata & omnibus opibus referta populus Jisraëliticus egressus, conculcato in porta Regis Tertiano, exspoliat: unde prædicta ab Elischa vilitas annonæ & Tertiani mors. à v. 12.*
 VErùm dixit Elischa; audite verbum JEHOVÆ; sic dixit JEHOVAH; juxta tempus hoc cras Seah similæ pro siclo, & duæ Seæ hordeorum pro siclo (venibunt) in porta Samariæ.
 2. Contrà respondit Princeps tertianus, qui (erat) Regi, nitenti super manum ejus, viro DEI, dixitque; En! (si sit) JEHOVAH faciens fenestras in cœlis; num futurum fuerit verbum hoc? Cui dixit; Ecce, tu videns (eris) oculis tuis, sed inde non comedes.
 3. Quatuor autem viri fuerunt leprosi ante portam; dixeruntque vir ad socium suum; quid nos sedentes hîc usque dum morimur?
@@ -241,7 +242,7 @@ nos (simus;) ideò exiverunt è castris, ut occultarent se in agro, dicendo; si 
 19. Cumque responderet Princeps tertianus viro DEI, diceretque; Ecce, (si) JEHOVAH faciens (sit) fenestras in cœlis, num futurum esset juxta verbum hoc? dixit; Ecce, tu videns (eris) oculis tuis, sed inde non comedes. Factum itaque illi est sic: nam conculcarunt eum populus in porta, ut mortuus sit.
 
 ## CAP. IIX.
-{summary omitted}
+*Elischa I. Schunammitidem cum filio revivificato peregrinari jubet, ob famem, quam prædixit, septennem. à v. 1. Post quos annos II. illa cum filio reversa omnia bona & agros à Rege Jisraëlis, ob narratum à Gechasio revivificationis miraculum, recipit. à v. 3. Elischa III. Damascum veniens & à Benhadado de morbo interrogatus, Benhadadi mortem, regnum Chasaëli prædicit tristissimus ob futura Jisraëlis inde mala. à v. 7. IV. In regno Jehuda Jehoramus impius succedit Patri pio Jehoshaphato. à v. 17. à quo ideò defecit Edom. à v. 20. Ei V. succedit mortuo æquè impius filius Achasjah: qui cum Joramo Rege Jisraëlis in bellum contrà Chasaëlem Syrum egressus, eum ex vulneribus decumbentem in Jisreele etiam visitavit infeliciter à v. 25.*
 CÆterùm Elischa locutus erat ad mulierem, cujus revivificaverat filium, dicendo; Surge, & abi tu & domus tua, & peregrinare, ubi peregrinari licuerit tibi: quia vocavit JEHOVAH famem, etiamque veniet super terram septem annos.
 2. Surrexit itaque mulier, fecitque juxta verbum viri DEI, ivitque ipsa & domus ejus, ac peregrinata est, in terra Philisthæorum septem annis.
 3. Factum autem est, à fine septem annorum; reversa est mulier à terra Philisthæorum, & exivit ad clamandum ad Regem, super domo sua, & super agro suo.
@@ -277,7 +278,7 @@ suis in urbe Davidis; regnavit autem [e] Achasjah, filius ejus, loco ejus.
 29. Cumque reversus esset Joramus Rex, [f] ut sanaretur in Jisreele à plagis, quibus percusserunt eum Syri in Ramah, cùm pugnaret cum Chasaële, Rege Syriæ: Achasjah, filius Jehorami, Rex Jehudæ, descendit ad visendum Joramum, filium Achabi, in Jisreele; quia decumbebat iste.
 
 ## CAP. IX.
-{summary omitted}
+*Elischa per filium aliquem Prophetarum Principem Jehu in Ramoth Gileadis in Regem Jisraëlis ungit. à v. 1. Qui II. cum Principibus exercitus, eum pro Rege agnoscentibus, contra Joramum conjurat, & statim persequitur. à v. 14. Quem III. in agro Nabothi occurrentem cum Achasjah, Rege Jehuda, ibidem telo trajectum occidit, & in agrum Nabothi projicit. à v. 24. Achasjam autem IV. persequens occidi jubet, & Hierosolymam dimitti. à v. 27. Tandem V. Jisreelem perveniens Isebelem per fenestram in terram dejici jubet; quam canes devorarunt. à v. 30. Atq; sic prophetia Eliæ contra domum Achabi exactè impleta est. v. 25. 36. 37.*
 TUm Elischa Propheta vocavit unum de filiis Prophetarum, & dixit illi; Accinge lumbos tuos, & sume lenticulam olei hujus in manum tuam; ac abi (in) Ramoth Gileadis.
 2. Cúmq; veneris eò, circumspice ibi Jehu, filiū Jehoschaphati, filii Nimschii; ac veni, & surgere fac eum è medio fratrum ejus, ac introduc eum (è) conclavi in conclave (secretum.)
 3. Tùm sume lenticulam olei, & effunde super caput ejus, ac dic; sic dixit JEHOVAH; Unxi te in Regem super Jisraëlem: dein aperies januam, & fugies, nec moraberis.
@@ -320,7 +321,7 @@ ad te? qui dixit ad eos; vos novistis virum & sensum ejus.
 37. Eritque cadaver Isebelis, sicut [l] stercus super faciebus agri in parte Jisreelis; de qua non dicant; hæc Isebel (est.)
 
 ## CAP. X.
-{summary omitted}
+*Jehu I. ad Samaritanos literas mittit bellum denuntiantes: ad quas illi se submittunt, tanquam Regi. à v. 1. Qui iidem II. ad secundùm missas capita filiorum Achabi ei mittunt. à v. 6. Mox Jehu III. omnes superstites & notos Achabi occidit. v. 11, 17. Et IV. omnes fratres Achasja, Regis Jehuda. à v. 12. V. Jonadabum Rechabitam in amicum recipit. à v. 15. VI. In Samaria dolo congregat ad proclamatum Baalis cultum omnes Sacerdotes & cultores, & occidit, destructis domo & statuis Baalis. à v. 18. Sed VII. licet acceptâ promissione Jehova de posteris egregiâ, à peccatis Jerobeami non recedit; ideò per Chasaëlem magna damna passus. à v. 29. Donec IIX. mortuus est, successore Jehoascho filio. à v 34.*
 Porrò Achabo (erant) septuaginta filii in Samaria. Scripsit itaque Jehu literas, misitque Samariam ad Principes Jisreelis, Seniores, & ad nutritios Achabi, dicendo;
 2. Jam ergò, ubi venerint literæ hæ ad vos: cum vobiscum (sint) filii Domini vestri, & vobiscum currus & equites, & urbs munimenti, & armamentarium:
 3. Videbitis, ut bonum & rectum de filiis Domini vestri ponatis super thronum Patris ipsius; ac pugnetis pro domo Domini vestri.
@@ -363,7 +364,7 @@ sibi Jehu foris octoginta viros, dixitque ; (Quod ad) virum, (à) quo eripiet se
 36. Dies autem, quibus regnavit Jehu super Jisraëlem, (sunt) viginti & octo anni, in Samaria.
 
 ## CAP. XI.
-{summary omitted}
+*Athaljah perdidit omne semen regni Jehudæ, erepto solo à Jehoscheba Joascho: & regnum ad se rapit: à v. 1. Sed II. Jehojada Sacerdos Joascho septenni omnes principes & satellites regios conciliat fœdere juramento, adq; custodiam ejus armatos ordinat. à v. 4. Ita III. in Regem toti populo sistit & ungit: v. 12. Athaliam autem IV. tumultuantem occidi fecit. à v. 13. Tandem V. pacto fœdere, tùm inter Jehovam, Regem & populum, tùm inter Regem & populum, eum in domo Regia super throno Regis sedere facit. à v. 17.*
 CUm verò Athaljah, mater Achasjæ, videret, quòd mortuus esset filius suus; surrexit, & [a] perdidit omne semen regni.
 2. Accepit tamen Jehoscheba, filia Regis Jorami, soror Achasjæ, Joaschum, filium Achasjæ, & suffurata est eum è medio filiorum Regis occisorum; ipsum & nutricem ejus, in conclavi lectorum: absconderuntq; eum coràm Athaljah, ut non occisus sit.
 3. Fuit autem cum ea (in) domo JEHOVÆ absconsus sex annis: intereà Athaljah regnabat super terram.
@@ -388,7 +389,7 @@ domum JEHOVÆ, & pepigit cum iis fœdus, ac adjuravit eos in domo JEHOVÆ, & ost
 20. Lætatus verò est omnis populus terræ, & urbs pacata fuit: at Athaljam occiderant gladio (apud) domum Regis.
 <!-- p. 524 | phys 548 | good -->
 ## CAP. XII.
-{summary omitted}
+*Jehoaschus I. puer septennis benè vivit & regnat, duce Jehojada Sacerdote. à v. 1. II. Inprimis per Sacerdotes pro reparandi templi rupturis pecuniam colligit & erogat. v. 5. 6. Et III. ob illorum segnitiem aliter disponit. à v. 7. relictis tamen Sacerdotibus, quæ ipsis competebant. v. 17. Sed IV. impius tandem factus partim à Chajaële Syro gravi exactione mulctatur. v. 18. 19. Partim V. à servis occiditur, succedente Amazjah filio. à v. 20.*
 Filius septem annorum Jehoaschus, cùm regnaret.
 2. In anno septimo Jehu, Rex factus est [a] Jehoaschus, & quadraginta annos regnavit in Hierosolyma: nomen autem matris ejus Zibjah de Beer-Scheba.
 3. Fecit autem Jehoaschus bonum in oculis JEHOVÆ omnibus diebus suis, quibus docuit eum Jehojada Sacerdos.
@@ -415,7 +416,7 @@ reatu, & argentum sacrificiorum pro peccatis non adductum est (in) domum JEHOVÆ
 22. Nimirum Josacharus, filius Schimeathæ, & Jehosabadus, filius Schomeri servi ejus, percusserunt eum, ut moreretur: sepeliverunt autem eum cum Patribus ejus in urbe Davidis: ac regnavit Amazjah, filius ejus, loco ejus.
 
 ## CAP. XIII.
-{summary omitted}
+*Jehoachasus I. filius Jehu regnat in Jisraële impiè. v. 1. 2. Unde II. à Jehovah in manus Chasaëlis Syri traditur, & Jehovam deprecatus vix servatur. à v. 3. Donec III. moritur, & filio Jehoascho regnum relinquit. à v. 8. Qui IV. æquè malum in oculis Jehovæ facit: & ita moritur. à v. 10. Elija tamen V. ægrotus, & à Rege Joascho tristi visitatus, huic victorias contra Syros prædicit, & moritur. à v. 14. Post cujus VI. mortem mortuus in sepulchrum ejus conjectus reviviscit. à v. 20. Et Rex VII. Joaschus prædictas victorias de Syris obtinet. à v. 22.*
 IN anno (extremo) viginti & trium annorum, (qui) Joascho filio Achasjæ, Regi Jehudæ, regnavit Jehoachasus, filius Jehu, super Jisraëlem in Samaria, septendecim annos.
 2. Fecit autem malum in oculis JEHOVÆ: ivit enim post peccata Jerobeami, filii Nebati, quæ peccare fecit Jisraëlem; non recessit ab ullo.
 3. Ideò exarsit ira JEHOVÆ contra Jisraëlem; deditq; eos in manum [a] Chasaëlis, Regis Syriæ, & in manum Benhadadi, filii Chasaëlis, omnibus diebus.
@@ -446,7 +447,7 @@ Jehudæ, regnavit Jehoaschus, filius Jehoachasi, super JIsraëlem in Samaria, se
 25. Reversus est Jehoaschus, filius Jehoachasi, & recepit urbes è manu Benhadadi, filii Chasaëlis, quas ceperat è manu Jehoachasi, Patris sui, bello: tribus vicibus percussit eum Joaschus, & restituit urbes JIsraëlis.
 
 ## CAP. XIV.
-{summary omitted}
+*Amazjah I. Rex Jehuda fit, & initio piè se gerit. à v. 1. Inde percussores Patris juxta legem percutit. à v. 5. Idem III. Edomitas cædit. v. 7. Mox IV. superbus & impius bellum Joascho Regi JIsraëlis, dehortanti licet, infert, capitur cum Hierosolyma, & graviter mulctatur. à v. 8. Jehoaschus V. moritur, successore Jerobeamo filio. à v. 15. Amazjah autem à conjuratis occiditur, nactus successorem Asariam filium. à v. 17. Jerobeamus VI. licet impius, terminum tamen JIsraëli restituit, miserto Jehovah afflicti populi. Obit VII. eique succedit Secharjah, filius. à v. 28.*
 <!-- p. 527 | phys 551 | good -->
 IN anno secundo, (qui) Joascho, filio Joachasi, Regi Jisraëlis, Rex factus est Amazjah, filius Joaschi, Rex Jehudæ.
 2. [a] Filius viginti & quinque annorum fuit, cùm Rex factus est: & viginti ac novem annos regnavit in Hierosolyma: nomen autem matris ejus Jehoaddan de Hierosolyma.
@@ -481,7 +482,7 @@ equis, sepultusque est in Hierosolyma cum Patribus suis, in urbe Davidis.
 29. Occubuit itaque Jerobeamus cum Patribus suis, cum Regibus JIsraëlis: regnavit autem Secharjah, filius ejus, loco ejus.
 
 ## CAP. XV.
-{summary omitted}
+*Asarjah, Rex Jehuda factus I. fecit bonum in oculis Jehova, à v. 1. Leprosus tamen II. factus usq; ad diem mortis: sic occubuit & sepultus est. à v. 5. In JIsraële verò III. Secharjah Rex factus, mox à Schallum per conjurationem occisus est. à v. 8. Et mox Schallum IV. etiam à Menachemo interfectus est. à v. 13. Menachemus V. Rex factus agrè Phulem Assyrium auro & argento placavit, & mortuus est. à v. 17. Successit ei VI. filius Pekachjah: qui à Pekach per conjurationem occisus est. à v. 23. Sed VII. simili modo interiit Pekachus. à v. 27. Tandem IIX. Jothamus Rex Jehuda factus fecit bonum in oculis Jehova: cui mortuo successit Achasus filius. à v. 32.*
 IN anno vigesimo septimo, anno, (qui) Jerobeamo, Regi JIsraëlis; Rex factus est Asarjah, filius Amazjæ, Rex Jehudæ.
 2. Filius sedecim annorum fuit, cùm Rex factus est, & quinquaginta duos annos regnavit in Hierosolyma: nomenque matris ejus, Jecholjah de Hierosolyma.
 3. Fecit autem bonum in oculis JEHOVÆ, juxta omne, quod fecit Amazjah, Pater ejus.
@@ -524,7 +525,7 @@ verborum dierum, (qui) Regibus Jisraëlis.
 37. In diebus illis cœpit JEHOVAH mittere in Jehudam, [e] Rezinem, Regem Syriæ, & Pekachum, filium Remaljæ.
 38. Occubuit itaque Jothamus cum Patribus suis, sepultusque est cum Patribus suis, in urbe Davidis Patris sui: regnavit autem Achasus, filius ejus, loco ejus.
 ## CAP. XVI.
-{summary omitted}
+*Achasus I. Rex Jehuda constitutus idololatra impiissimus factus est. à v. 1. Contra quem cùm II. Rezin & Pekachus bellum moverent, eumq; obsiderent, emit argento liberatorem Thiglath-Pileserem Assyriæ. à v. 5. Mox III. stultè diis Damasci devictis in Hierosolymâ altare erexit, & superstitiosissimè eos coluit: altari Jehovæ è loco remoto; & cultu ejus mutato. à v. 10 Ei IV. mortuo successit filius Chiskijah. à v. 19.*
 IN anno (ultimo) septendecim annorum, (qui) Pekacho, filio Remaljæ: Rex factus est [a] Achasus, filius Jothami, Regis Jehudæ.
 2. Filius viginti annorum (erat) Achasus, cùm Rex factus est; & sedecim annos regnavit in Hierosolyma: sed non fecit rectum in oculis JEHOVÆ, DEI sui, sicut David, Pater ejus.
 3. Ivit enim in via Regum Jisraëlis; [b] etiamque filium suum transire fecit per ignem; juxta abominationes gentium; quas expulit JEHOVAH coràm filiis Jisraëlis.
@@ -548,7 +549,7 @@ IN anno (ultimo) septendecim annorum, (qui) Pekacho, filio Remaljæ: Rex factus 
 20. Occubuit itaque Achasus cum Patribus suis, sepultusq; est cum Patribus suis, in urbe Davidis: regnavit autem Chiskijah, filius ejus, loco ejus.
 
 ## CAP. XVII.
-{summary omitted}
+*Rex I. Hoschea in Samaria factus, licet aliis melior, ipse tamen malus mansit. v. 1. 2. Unde II. Schalmanæseri primò servus factus; mox ob conjurationem cum Rege Ægyptio ab isto in Samaria obsessus, captus, & in carcerem conjectus est. à v. 3. Populus verò III. Jisraëlis è terra sua transportatus, & in varias dispersus est, ob impœnitentiam & pertinacem multiplicemq; impietatem contra Jehovam. à v. 6. In cujus IV. terram à Rege Assyriæ introducti sunt populi idololatrici: qui, postquam Jehovah misit in illos leones, à Sacerdote quidem Jisraëlitico de cultu Jehove informati sunt. à v. 24. Sed V. eo eventu, ut turpissima religionum mixtura inde nata sit, & permanserit. à v. 29.*
 <!-- p. 532 | phys 556 | good -->
 IN anno duodecimo, (qui) Achaso, Regi Jehudæ, regnavit Hoschea, filius Elæ, in Samaria super Jisraëlem, novem annos.
 2. Fecit autem malum in oculis JEHOVÆ: non tamen sicut Reges Jisraëlis, qui fuerunt ante eum.
@@ -596,7 +597,7 @@ Hunc timebitis, & Huic incurvabitis vos, & Huic sacrificabitis:
 41. Ita fuerunt gentes hæ timentes JEHOVAM, & sculptilibus suis fuerunt servientes; etiam filii eorum, & filii filiorum eorum, sicut fecerunt Patres eorum, ipsi (sunt) facientes usque ad diem hunc.
 
 ## CAP. XIIX.
-{summary omitted}
+*Chiskijah I. filius Achasi Rex fit super Jehudam. v. 1. 2. Hic II. piissimus fuit, sicut David, & reformator cultus Jehovæ. à v. 3. Unde III. Prudens & felix. v. 7. Contra eum tamen IV. sicut prius contra Samariam Schalmaneser, ita nunc Sancheribus Assyrius ascendit usq; ad Hierosolymam. à v. 9. Cúmq; V. coram eo Chiskijah ad tributi servitium usq; se humiliaret, frustrà fuit: à v. 14. Nihilominus enim VI. Sancheribus per legatos non tantùm Chiskijam & populum contemtim terruit: sed ipsum etiam Jehovam maledicentissimè blasphemavit. à v. 17.*
 Cæterùm factum est in anno tertio, (qui) Hoscheæ, filio Elæ, Regi Jisraëlis: Rex factus est [a] Chiskijah, filius Achasi, Regis Jehudæ.
 2. Filius viginti quinque annorum fuit, cum Rex factus est; & viginti ac novem annos regnavit in Hierosolyma: nomenque matris ejus, Abi, filia Secharjæ.
 3. Fecit autem rectum in oculis JEHOVÆ; juxta omne, quod fecit David, Pater ejus.
@@ -639,7 +640,7 @@ JEHOVÆ; non inquam obediverunt, neque fecerunt:
 37. Venit autem Eljakimus, filius Chilkjæ, qui super domum, & Schebnah, scriba, & Joachus, filius Asaphi, Commemorator, ad Chiskjam, rupti vestes, ac annuntiarunt illi verba præfecti pincernarum.
 
 ## CAP. XIX.
-{summary omitted}
+*Chiskijah Rex, auditis I. verbis Legatorum Sancheribi, rupit vestes, & sacco indutus in domum Jehova venit. v. 1. Legatos II. ad Prophetam Jeschaiam mittit: à quo bonum responsum accipit. à v. 2. At III. Sancheribus iterat legationem cum blasphemis literis. à v. 8. Quas Chiskijah IV. acceptas coràm Jehovah exponit, & pro liberatione preces fundit fide plenas. à v. 14. Ad quas V. Jeschaia prophetiam contra Sancheribum prolixam Chiskijæ mittit, & signo eam confirmat, cum liberationis promissione & protectionis. à v. 20. Quæ VI. ita impleta est, ut per Angelum Jehova occisis in castris Assyriorum 180000. millibus, Sancheribus domum fugerit, & à filiis duobus occisus sit, succedente tertio Asarchaddone. à v. 36.*
 Factum verò est: [a] cum audivit Rex Chiskijah, rupit vestes suas, & obtexit se sacco, venitq; in domum JEHOVÆ.
 2. Misit autem Eljakimum, qui super domum, & Schebnam scribam, & Seniores Sacerdotum, indutos saccis, ad Jeschajam Prophetam, filium Amozi:
 3. Qui dixerunt ad eum; sic dixit Chiskijah; dies angustiæ, & objurgationis, & contumeliæ (est) dies hic: quia venerunt filii ad os uteri (quidem;) sed vires non (sunt) ad partum.
@@ -682,7 +683,7 @@ in terram suam: cadere autem faciam eum gladio in terra ejus.
 37. Ubi factum est; (cùm) ille (esset) incurvans se (in) domo Nisrochi, Dei sui, Adrammelech & Scharezer, filii ejus, percusserunt eum gladio; illi autem evaserunt (in) terram Ararat: at regnavit Asarchaddon, filius ejus, loco ejus.
 
 ## CAP. XX.
-{summary omitted}
+*Chiskijæ I. ægrotanti Propheta Jeschajah finem vitæ indicat. v. 1. Deprecanti tamen II. JEHOVAM, hujus jussu, quindecim vitæ annos addit. à v. 2. Et III. signo miraculoso in sciaterio confirmatum sanat. à v. 7. Mox IV. Chiskias Legatis Berodachi Babylonii, de reconvalescentia gratulantis, omnes suos thesauros jactabundus ostentat. à v. 12. Quare V. ipsi à Jeschajah tristis eorundem in Babelem translatio prædicitur. à v. 14. Tandem VI. Chiskias moritur, succedente in regno Menascheh filio. v. 20. 21.*
 IN diebus istis [a] ægrotavit Chiskijah ad moriendum: ideò venit ad eum Jeschajah, filius Amozi, Propheta, & dixit ad eum; Sic dixit JEHOVAH; præcipe domui tuæ; quia moriens (eris) tu, neque vives.
 2. Quare convertit facies suas ad parietem, precatusque est ad JEHOVAM, dicendo;
 3. Quæso, JEHOVAH; memento, quæso, (hujus,) quòd ambulaverim coràm Te in veritate, & in corde perfecto, & bonum in oculis Tuis fecerim: flevit etiam Chiskijah fletum magnum.
@@ -707,7 +708,7 @@ IN diebus istis [a] ægrotavit Chiskijah ad moriendum: ideò venit ad eum Jescha
 21. Occubuit itaque Chiskijah cum Patribus suis: regnavit autem Menascheh, filius ejus, loco ejus.
 
 ## CAP. XXI.
-{summary omitted}
+*Menascheh I. Rex Jehuda factus impiissimè regnat, & crudelissimè, seq. & populum omnis generis idololatriis coinquinat. à v. 1. Unde II. gravissima ipsi & Hierosolymæ miseria à Prophetis Jehova prædicitur. à v. 10. Eidem III. mortuo succedit in regno filius æquè impius Amon. à v 17. Qui IV. à servis suis conspirantibus occiditur in domo sua. v. 23. Conspirantes tamen V. etiam à populo terræ percutiuntur, & filius Joschijah loco ipsius Rex constituitur. à v. 24.*
 Filius duodecim annorum (fuit) Menascheh, quum [a] Rex factus est: ac quinquaginta & quinque annos regnavit in Hierosolyma;
 <!-- p. 540 | phys 564 | good -->
 nomenque matris ejus Chephzibah.
@@ -740,7 +741,7 @@ nomenque matris ejus Chephzibah.
 26. Sepeliverunt autem eum in sepulchro ejus in horto Ussæ: regnavit ergò Joschijah, filius ejus, loco ejus.
 
 ## CAP. XXII.
-{summary omitted}
+*Joschijah I. filius octo annorum Rex factus rectum fecit in oculis Jehovæ. v. 1. 2. Per Schaphanem II. cum Sacerdote magno Chilkijah agit de reparandis rupturis templi. à v. 3. Chilkijah autem III. Regi mittit librum Legis inventum: cujus verbis Rex territus vestes suas rumpit. à v. 8. Ideoque IV. Chilkijam legatosq; ad Chuldam prophetissam ablegat ad quærendum Jehovam. à v. 12. Qui V. per Chuldam Hierosolymæ & populo tristissima comminatur: Regi tamen ipsi pio lætiora usq; ad mortem prædicit. à v. 15.*
 Filius octo annorum [a] Joschijah, cùm Rex factus est: & triginta ac unum annum regnavit in Hierosolyma: nomenque matris ejus Jedidah, filia Adajæ de Bozkath.
 2. Fecit autem rectum in oculis JEHOVÆ: dum ivit in omni via Davidis, Patris sui, nec recessit (ad) dextram vel sinistram.
 3. Cæterùm factum est in octavo decimo anno, (qui) Regi Joschijæ: misit Rex Schaphanem, filium Azaljæ, filii Meschullami, scribam, (in) domum JEHOVÆ, dicendo;
@@ -764,7 +765,7 @@ Filius octo annorum [a] Joschijah, cùm Rex factus est: & triginta ac unum annum
 20. Quapropter, ecce, Ego (ero) colligens te ad Patres tuos, & colligeris in sepulchrum tuum cum pace; neque videbunt oculi tui omne malum, quod Ego (ero) adducens super locum hunc. Retulerunt autem Regi verbum.
 
 ## CAP. XXIII.
-{summary omitted}
+*Rex Joschija I. cum congregatis Senioribus, Sacerdotibus, Prophetis, populo, fœdus ad serviendum Jehovæ facit, prælecto Libro Legis. à v. 1. Mox II. cultum divinum reformat, abrogato omni idololatrico è templo, urbe & terra; vero autem ubique restituto cum Sacerdotio. à v. 4. Quâ III. reformatione progressus etiam est usq; in Bethel, servato tamen sepulchro Prophetæ ibi sepulti. à v. 15. & usq; in urbes Samariæ. v. 19. 20. Posteà IV. Pascha celebrat insigne in Hierosolyma. à v. 21. Unde V. ipse Rex egregium encomium nactus est; non tamen ira Jehovæ ab Hierosolyma & Jehuda aversa. à v. 24. Tandem VI. à Nechone occisus Hierosolymæ sepultus est. à v. 28. Et VII. populus successorem Jehoachasum, at Necho, isto abducto, Jehojakimum dedit. à v. 30.*
 Posteà misit Rex, & [a] congregârunt ad eum omnes Seniores Jehudæ & Hierosolymæ:
 2. Ascenditque Rex (in) domum JEHOVÆ, & omnis vir Jehudæ, omnesque habitatores Hierosolymæ cum eo; (omnes) item Sacerdotes & Prophetæ, & totus populus à parvo usq; ad magnum: legit autem in auribus eorum omnia verba libri fœderis, inventi in domo JEHOVÆ.
 3. Deinde stetit Rex ad columnam, & pepigit fœdus coràm JEHOVAH, ad eundum post JEHOVAM, & ad custodiendum præcepta Ejus, & testimonia Ejus, & statuta Ejus in omni corde, & in omni anima, ad stabiliendum verba fœderis hujus, scripta super libro hoc: stetitque omnis populus in fœdere.
@@ -809,7 +810,7 @@ autem cepit, ac venit (in) Ægyptum, ubi mortuus est.
 37. Fecit autem malum in oculis JEHOVÆ: juxta omne, quod fecerant Patres ejus.
 
 ## CAP. XXIV.
-{summary omitted}
+*Jehojakimus I. Rex Jehuda à Nebucadnezare Rege Babelis fit servus: cui cùm rebellat, variis turmis infestatur, & Jehuda perditur, juxta os Jehova; tandemq; moritur. à v. 1. Ejus loco II. Rex factus Jehojachinus, quia etiam malus, à Nebucadnezare Hierosolymis obsidetur: cui se dedens cum matre uxoribusq;, & magno Principum captivorum numero, in Babel transportatur. à v. 6. Et III. substituitur Rex à Nebucadnezare patruus Mattanjah sive Zidkijah. v. 17. Qui IV. non tantùm malum etiam facit in oculis Jehova: sed contra Regem Babelis etiam rebellat. à v. 10.*
 IN diebus ejus ascendit Nebucadnezar, Rex Babelis: cui quum factus esset Jehojakimus servus tribus annis; reversus est, & rebellavit contra eum.
 2. Tùm misit JEHOVAH contra eum turmas (prædatorias) Chaldæorum, & turmas Syrorum, & turmas Moabi, & turmas filiorum Ammonis; misit, inquam, eas in Jehudam, ad perdendum eum; juxta verbum JEHOVÆ, quod locutus erat per manum servorum Suorum, Prophetarum.
 3. Utique juxta [a] os JEHOVÆ factum est in Jehudah, ad removendum (eum) à-coràm faciebus Ipsius; ob peccata Menascheh, juxta omne, quod fecerat:
@@ -835,7 +836,7 @@ thesauros domus Regis: amputavitque omnia vasa auri, quæ fecerat Schelomoh, Rex
 20. Quia ob iram JEHOVÆ factum est in Hierosolyma, & in Jehudah, usque dum projecit eos à-coràm faciebus Ipsius: rebellavit autem Zidkijah contra Regem Babelis.
 
 ## CAP. XXV.
-{summary omitted}
+*Zidkijah I. ob rebellionem Hierosolymis obsidetur, & urbe expugnata fugiens capitur, & in Riblam ad Nebucadnezarem deductus, post occisos in conspectu ejus liberos excœcatur, vinctusq; Babelem abducitur. à v. 1. Nebusaradan II. Hierosolymam veniens Templum DEI, urbemq; comburit, muros destruit, populum, excepta ejus tenuitate, captivum abducit: columnas autem, vasa & instrumenta Templi Babelem portat. à v. 8. Nebucadnezar III. post occisos præcipuos urbis viros reliquo populo Gedaliam præficit: quo occiso populus in Ægyptum fugit. à v. 18. Tandem IV. Jehojachinus ab Evilmerodacho è carcere evehitur. à v. 27.*
 Unde factum est in anno nono, ex quo [a] regnavit, in mense decimo, in (die) decimo mensis: venit Nebucadnezar, Rex Babelis; ipse & omnis exercitus ejus, contra Hierosolymam, & castra posuit contra illam, ædificaruntq; contra illam vallum circumcirca.
 2. Venit autem urbs in obsidionem usque ad undecimum annum, (qui) Regi Zidkijæ.
 3. In nono (die) mensis, cum invaluit fames in urbe, nec fuit panis populo terræ:

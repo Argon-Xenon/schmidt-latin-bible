@@ -3,7 +3,7 @@
 <!-- p. (287.) | phys 1691 | good -->
 # EPISTOLA PAULI AD TIMOTHEUM I.
 ## CAPUT I.
-{summary omitted}
+*Partes habet quinq;. I. Est Epistola notabilis inscriptio cum voto. v. 1. 2. II. Redargutio falsorum legis doctorum, inter quos Timotheus apud Ephesios relictus. à v. 3. III. Vera doctrina de usu legis. à v. 8. IV. Confessio & gratiarum actio Apostoli pro sui conversione in exemplum aliis. à v. 12. Admonitio Timothei de servando præcepto. à v. 18. meliùs, quam Hymenæus & Alexander. à v. ult.*
 PAulus Apostolus JESU CHRISTI, juxta ordinationem DEI Salvatoris nostri, & Domini JESU CHRISTI, spei nostræ,
 2. Timotheo, germano filio in fide, gratia, misericordia, pax à DEO Patre nostro, & CHRISTO JESU, Domino nostro.
 3. (Ita facito:) sicut hortatus sum te, ut maneres in Epheso, cùm abirem in Macedoniam, ut præciperes quibusdam, ne aliter docerent.
@@ -28,7 +28,7 @@ fili Timothee, juxta prægressas de te prophetias, ut milites in illis bonam mil
 20. Quorum (unus) est Hymenæus, & Alexander, quos tradidi Satanæ, ut castigentur, nec (amplius) blasphement.
 
 ## CAP. II.
-{summary omitted}
+*Agit de precibus: Partes habet tres. I. Est, pro quibus orandum. à v. 1. II. Quibus, & quo habitu orandum: viris scil. & mulieribus. à v. 8. III. Mulieribus simul in quiete discendum. à v. 11.*
 Hortor igitur primò omnium fieri supplicationes, precationes, intercessiones, gratiarum actiones pro omnibus hominibus:
 2. Pro Regibus, & omnibus, qui in supereminentia sunt: ut tranquillam & quietam vitam transigamus in omni pietate & gravitate.
 3. Hoc enim bonum (est) & acceptum coram Salvatore nostro, DEO:
@@ -46,7 +46,7 @@ Hortor igitur primò omnium fieri supplicationes, precationes, intercessiones, g
 15. Salvabitur tamen per generationem liberorum, si manserint in fide, & charitate, & sanctitate cum modestia!
 
 ## CAP. III.
-{summary omitted}
+*Agit de constituendo Ministerio Ecclesiastico: & partes habet quinq;. In I. docetur, qualis esse debeat Episcopus. à v. 1. In II. qualis diaconus, à v. 8. In III. quales diaconissæ. à v. 11. In IV. benè ministrantes ulteriùs promovendos esse. v. 12. In V. monetur ipse Timotheus, quomodo ipsi in Ecclesia DEI versandum. à v. 14.*
 Fide dignum verbum (est,) si quis Episcopatum desiderat, bonum opus desiderat.
 2. Oportet itaque [a] Episcopum irreprehensibilem esse, unius mulieris maritum, sobrium, temperantem, compositum, hospitalem, aptum ad docendum.
 3. Non vinolentum, non percussorem, non turpis lucri cupidum; sed æquum, non litigiosum, non avarum;
@@ -66,7 +66,7 @@ in probrum incidat & laqueum diaboli:
 15. Si verò tardem, ut scias, quomodo oporteat in domo DEI conversari, quæ est Ecclesia DEI viventis, columna & fundamentum veritatis.
 16. Cæterùm in confesso magnum est pietatis mysterium (hoc;) DEUS manifestatus est in carne, justificatus est in spiritu, visus est Angelis, prædicatus est inter gentes, creditus est in mundo, assumtus est in gloria.
 ## CAP. IV.
-{summary omitted}
+*Partes habet duas. I. Est prophetia Spiritus de pruritu auditorum verbi, & apostasia, falsisq; doctoribus, de cibis, conjugio &c. sub ultima tempora. à v. 1. In II. Apostolus Regulas præscribit salutares vivendi & agendi in ministerio Ecclesiastico. à v. 5.*
 Spiritus autem disertè dicit, [a] quòd in extremis temporibus defecturi quidam sint à fide, attendentes spiritibus erroneis, & doctrinis dæmoniorum.
 2. In hypocrisi falsiloquorum, cauterio notatorum propria conscientia;
 3. Præcipientium non nubere, abstinere cibis, quos DEUS creavit ad perceptionem cum gratiarum actione fidelibus, & iis, qui cognoverunt veritatem.
@@ -87,7 +87,7 @@ Spiritus autem disertè dicit, [a] quòd in extremis temporibus defecturi quidam
 teipsum salvum facies, quàm eos, qui audiunt te.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet quinq;. Instruit enim Apostolus Timotheum I. quomodo in officio suo agere cum hominibus omnis ætatis, sexus, & status debeat. à v. 1. inprimis, quales viduæ esse debeant. à v. 3. II. Qualis vidua ad ministrandum Ecclesiæ eligi debeat. à v. 9. Quæ III. à sua familia sustentanda. à v. 16. IV. Quomodo presbyteri in Ecclesia tractandi & sustentandi. à v. 17. V. Quomodo cum peccantibus agendum. à v. 20.*
 Presbyterum ne increpes, sed adhortare, ut patrem: juniores, ut fratres.
 2. Presbyteras, ut matres; juniores, ut sorores, in omni castitate.
 3. Viduas honora, quæ verè viduæ (sunt:)
@@ -116,7 +116,7 @@ Presbyterum ne increpes, sed adhortare, ut patrem: juniores, ut fratres.
 25. Similiter etiam bona opera manifesta sunt, & quæ aliter habent, occultari non possunt.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet sex. In I. est præscripta servis obedientia, inprimis erga dominos fideles. à v. 1. In II. est admonitio ad Timotheum, ut secundùm sanos sermones & pietatem doceat, & falsos inflatosq; doctores vitet & arguat. à v. 3. f. In III. laudat αὐτάρκειαν & ab avaritia dehortatur. à v. 6. In IV. hortatur ad justitiam aliasq; virtutes, cum confessione bonâ ad exemplum Christi, etiamque adjurat. à v. 11. V. Ad divites dat mandatum. à v. 17. In VI. concludit cum iteratâ admonitione. à v. 20.*
 Quotquot sunt sub jugo servi, proprios Dominos omni honore dignos æstimanto: ne Nomen DEI & doctrina blasphemetur.
 2. Qui verò fideles habent dominos; ne contemnunto (eos,) quòd fratres sint; sed magis serviant, quòd fideles sint & dilecti, qui benè facta retributuri sunt. Hæc doce & exhortare.
 3. Si quis aliter docet, & non accedit [a] ad sanos sermones, qui (sunt) Domini nostri JESU CHRISTI, & doctrinæ, quæ secundùm pietatem (est,)

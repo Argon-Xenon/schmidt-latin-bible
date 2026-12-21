@@ -2,7 +2,7 @@
 
 <!-- p. 298 | phys 1702 | good -->
 # EPISTOLA PAULI AD PHILEMONEM.
-{summary omitted}
+*Partes hæc Epistola habet sex. I. Est Inscriptio ac salutatio. à v. 1. II. Gratiarum actio pro profectibus inprimis in charitatis officio erga fratres. à v. 4. In III. commendat Philemoni Onesimum. à v. 8. In IV. rationem reddit, cur hunc miserit ipsi. à v. 13. In V. pro eodem spondet. à v. 18. Claudit in VI. spe adventus sui, & salutationibus. votoque. à v. 22.*
 Paulus vinctus JESU CHRISTI, & Timotheus frater, Philemoni dilecto & cooperario nostro;
 2. Et Apphiæ dilectæ, & Archippo commilitoni nostro, & ei, quæ in domo tua, Ecclesiæ:
 3. Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.

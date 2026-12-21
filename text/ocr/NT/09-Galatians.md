@@ -3,7 +3,7 @@
 <!-- p. 258 | phys 1662 | good -->
 # EPISTOLA PAULI AD GALATAS.
 ## CAPUT I.
-{summary omitted}
+*Partes habet tres. I. Est ἐπιγραφὴ seu inscriptio Epistolæ. à v. 1. II. Propositio contenta. v. 6. Malè transferri Galatas in aliud Evangelium. III. Propositionis confirmatio. à v. 7. ubi continetur etiam historia conversionis Pauli & revelationis Evangelij ipsi factæ.*
 <!-- p. 259 | phys 1663 | good -->
 PAulus Apostolus, [non ab hominibus, neque per hominem, sed per JESUM CHRISTUM, & DEUM Patrem, qui suscitavit ipsum ex mortuis; ]
 2. Et qui mecum omnes fratres; Ecclesiis Galatiæ:
@@ -33,7 +33,7 @@ PAulus Apostolus, [non ab hominibus, neque per hominem, sed per JESUM CHRISTUM, 
 24. Et glorificabant super me DEUM.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet duas. In I. continuatur historia conversionis Pauli, & revelationis Evangelij ipsi factæ, totiusque prædicationis Evangelicæ peractæ, à v. 1. II. Habet solutionem Objectionis, si quærentes justificari &c. à v. 17.*
 Deinde post quatuordecim annos iterùm ascendi in Hierosolyma cum Barnaba, unà sumens etiam Titum.
 2. Ascendi autem juxta revelationem, & contuli illis Evangelium, quod prædico inter gentes: privatim
 <!-- p. 260 | phys 1664 | good -->
@@ -60,7 +60,7 @@ autem iis, qui æstimabantur, ne fortè in vanum currerem, aut cucurrissem.
 21. Non rejicio gratiam DEI: si enim per legem (est) justitia, utique CHRISTUS frustrà mortuus est.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet duas. In I. refutatur novum Pseudo-Apostolorum dogma, ad quod Galatæ transferebantur, quasi homo justificetur ex operibus legis. à v. 1. In II. occurritur quibusdam Exceptionibus. à v. 19.*
 O Insipientes Galatæ! quis fascinavit vos, ut veritati non obediatis? quibus ante oculos JESUS CHRISTUS præscriptus est in vobis crucifixus.
 <!-- p. 261 | phys 1665 | good -->
 2. Hoc solum volo discere à vobis, ex operibusne legis Spiritum accepistis, an ex auditu fidei?
@@ -94,7 +94,7 @@ O Insipientes Galatæ! quis fascinavit vos, ut veritati non obediatis? quibus an
 29. Si autem vos (estis) CHRISTI, utique Abrahami semen estis, & secundùm promissionem heredes.
 
 ## CAP. IV.
-{summary omitted}
+*Post intermixtas exceptionum locutiones, pergitur in refutatione dogmatis Pseudapostolorum. Partes capitis quatuor. Nam in I. post præmissa Cap. tertio jam sex argumenta, sequitur hîc argumentum septimum, à finita servitute legali. à v. 1. In II. argumentum octavum, à turpi rerum inversione. à v 8. In III. argumentum nonum à κακοζηλίᾳ Pseudapostolorum. à v. 13. In IV. Argumentum decimum, à typo filiorum Abrahami, Isanci & Jismaëlis. à v. 21.*
 Dico autem, quanto tempore heres infans est, non differt à servo; licet Dominus omnium (bonorum) sit:
 2. Sed sub Tutoribus & Curatoribus est usque ad præfinitum tempus Patris.
 3. Sic etiam nos, cum essemus infantes, sub elementis mundi eramus servituti traditi.
@@ -130,7 +130,7 @@ est, Hierosolymam, servit autem cum liberis suis.
 31. Quare, fratres, non sumus ancillæ liberi, sed liberæ.
 
 ## CAP. V.
-{summary omitted}
+*Duas habet partes. I. Est exhortatio ad constantiam in libertate seu fide Evangelicâ. à v. 1. II. Habet duo vitæ præcepta. (1.) generalissimum. à v. 13. (2.) speciale primum de vitanda vanæ gloriæ cupidine. à v. 25.*
 Libertate ergò, quâ CHRISTUS liberavit nos, state, & non iterùm jugo servitutis constringimini.
 2. Ecce, ego Paulus dico vobis, quòd, si circumcidamini, CHRISTUS vobis nihil profuturus sit.
 3. Testor verò iterùm omni homini, qui circumciditur, quòd debitor sit, ad totam legem faciendam.
@@ -161,7 +161,7 @@ quòd qui talia faciunt, regnum DEI non sint in hereditatem accepturi.
 26. Ne simus vanæ gloriæ cupidi, ut alter alterum provocemus, & alteri alter invideamus.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet duas. Quarum I. continuat præcepta vitæ Christianæ specialia : quorum primum cum Cap. V. in fine positum sit, hîc adduntur alia tria de lapsorum restitutione, de Catechizantium honesta sustentatione, & communi benignitate. à v. 1. II. Est totius Epistolæ Epilogus. à v. 11.*
 FRatres, si etiam præoccupatus fuerit homo in aliquo lapsu, vos, qui spirituales (estis,) restaurate talem Spiritu mansuetudinis, respiciens teipsum, ne etiam tu tenteris.
 2. Alter alterius onus portate, & sic implete legem CHRISTI.
 3. Si enim videtur sibi quis esse aliquid, cùm nihil sit, seipsum decipit.

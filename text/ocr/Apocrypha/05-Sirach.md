@@ -48,7 +48,7 @@ Fili, si accedas servire Domino DEO, præpara animam tuam ad tentationem.
 7. Qui timetis Dominum, expectate misericordiam Ejus, & ne declinate, ne cadatis.
 8. Qui timetis Dominum, credite Ipsi, tum non cadet merces vestra.
 9. Qui timetis Dominum, sperate bona, & lætitiam seculi & misericordiæ.
-10. Spectate veteres generationes, & videte, quis credidit in Dominum, & pudefactus est? aut quis mansit in timore Domini, & derelictus est? aut quis invocavit Eum, & despexit Eum?
+10. Spectate veteres generationes, & videte, quis credidit in Dominum, & pudefactus est? aut quis mansit in timore Ejus, & derelictus est? aut quis invocavit Eum, & despexit Eum?
 11. Quia misericors & miserator (est) Dominus, & remittit peccata, & servat in tempore afflictionis.
 12. Væ cordibus meticulosis, & manibus remissis, & peccatori transcendenti in duas semitas.
 13. Væ cordi remisso, quoniam non credit, proptereà non obtegetur.

@@ -1,0 +1,125 @@
+# Schmidt Latin Bible (1708) — USFM 3.0 Conversion Report
+
+## Summary Statistics
+- **Books converted:** 80 (39 OT + 14 Apocrypha + 27 NT; front matter `00-Prooemium-and-Contents.md` and `00-Titulus.md` excluded)
+- **Chapters:** 1,344
+- **Verses:** 35,749
+- **Lossless verse verification errors:** **0**
+- **Chapter summaries processed:** 1,182 (all 1,182 italicized summaries placed into `\s1` headers)
+  - Total `\s1` section headers generated: **4,912**
+  - Chapters split into multiple verse-level `\s1` headers: **1,135**
+  - Chapters with a single `\s1` header before `\v 1`: **47**
+  - Chapters with no summary in 1708 print (Apocrypha): **162**
+- **Structural formatting copied from `engwebu` (World English Bible Updated, Public Domain):**
+  - Prose paragraphs (`\p`): **9,094**
+  - Poetry lines opened (`\q1`/`\q2`): **8,652**
+  - Poetry parallel half-line splits (`\q2`): **3,271**
+  - Stanza breaks (`\b`): **771**
+  - Psalm superscriptions (`\d`): **79**
+  - Epistle subscriptions / Revelation colophon (`\m` / `\pc`): **14**
+  - Fallback verses (no direct `engwebu` verse match, e.g. `ESG` Vulgate ch. 10-16 or minor versification offsets): **264**
+
+## 1708 Print Verse-Number Typo Fixes (4)
+Four duplicate/out-of-sequence verse numbers in the 1708 print/OCR were normalized to their sequential USFM verse numbers (zero Latin words altered):
+- PSA 137: printed v.6 after v.6 -> \v 7
+- ISA 37: printed v.17 after v.18 -> \v 19
+- MAT 15: printed v.2 after v.2 -> \v 3
+- EPH 6: printed v.23 after v.23 -> \v 24
+
+## Chapter Summary Edge Cases (84)
+Any summary verse reference that exceeded a chapter's verse range or appeared out of order was clamped/placed without losing a single word:
+- GEN 4: non-monotonic summary v.6 after v.8 (placed before v.6)
+- GEN 10: non-monotonic summary v.5 after v.8 (placed before v.5)
+- GEN 24: non-monotonic summary v.23 after v.24 (placed before v.23)
+- EXO 32: non-monotonic summary v.7 after v.35 (placed before v.7)
+- EXO 39: non-monotonic summary v.27 after v.28 (placed before v.27)
+- LEV 7: non-monotonic summary v.23 after v.29 (placed before v.23)
+- LEV 8: non-monotonic summary v.10 after v.13 (placed before v.10)
+- LEV 16: non-monotonic summary v.4 after v.5 (placed before v.4)
+- LEV 20: non-monotonic summary v.22 after v.27 (placed before v.22)
+- LEV 22: non-monotonic summary v.11 after v.12 (placed before v.11)
+- LEV 22: non-monotonic summary v.1 after v.13 (placed before v.1)
+- LEV 23: non-monotonic summary v.1 after v.3 (placed before v.1)
+- LEV 25: non-monotonic summary v.8 after v.20 (placed before v.8)
+- NUM 2: non-monotonic summary v.17 after v.25 (placed before v.17)
+- NUM 11: non-monotonic summary v.11 after v.18 (placed before v.11)
+- NUM 14: non-monotonic summary v.10 after v.45 (placed before v.10)
+- JOS 13: non-monotonic summary v.14 after v.29 (placed before v.14)
+- JOS 17: non-monotonic summary v.2 after v.3 (placed before v.2)
+- JDG 1: non-monotonic summary v.21 after v.22 (placed before v.21)
+- 1SA 14: non-monotonic summary v.35 after v.52 (placed before v.35)
+- 1SA 22: non-monotonic summary v.17 after v.23 (placed before v.17)
+- 2SA 8: non-monotonic summary v.9 after v.14 (placed before v.9)
+- 2SA 8: non-monotonic summary v.7 after v.9 (placed before v.7)
+- 2SA 20: non-monotonic summary v.13 after v.15 (placed before v.13)
+- 2SA 21: non-monotonic summary v.7 after v.10 (placed before v.7)
+- 1KI 13: non-monotonic summary v.4 after v.34 (placed before v.4)
+- 1KI 16: non-monotonic summary v.1 after v.6 (placed before v.1)
+- 2KI 1: non-monotonic summary v.7 after v.18 (placed before v.7)
+- 2KI 9: non-monotonic summary v.25 after v.30 (placed before v.25)
+- 2KI 24: non-monotonic summary v.10 after v.17 (placed before v.10)
+- 1CH 6: non-monotonic summary v.47 after v.51 (placed before v.47)
+- 1CH 6: non-monotonic summary v.48 after v.56 (placed before v.48)
+- 1CH 9: non-monotonic summary v.3 after v.7 (placed before v.3)
+- 1CH 11: non-monotonic summary v.6 after v.10 (placed before v.6)
+- 1CH 18: non-monotonic summary v.9 after v.12 (placed before v.9)
+- 1CH 18: non-monotonic summary v.7 after v.9 (placed before v.7)
+- JOB 15: non-monotonic summary v.17 after v.18 (placed before v.17)
+- JOB 17: summary v.22 out of range [1..16] -> clamped to v.16
+- JOB 17: non-monotonic summary v.1 after v.16 (placed before v.1)
+- JOB 19: non-monotonic summary v.2 after v.3 (placed before v.2)
+- JOB 25: non-monotonic summary v.2 after v.4 (placed before v.2)
+- JOB 32: non-monotonic summary v.1 after v.21 (placed before v.1)
+- JOB 41: summary v.26 out of range [1..25] -> clamped to v.25
+- PSA 6: non-monotonic summary v.2 after v.3 (placed before v.2)
+- PSA 10: non-monotonic summary v.1 after v.2 (placed before v.1)
+- PSA 11: non-monotonic summary v.1 after v.2 (placed before v.1)
+- PSA 29: non-monotonic summary v.1 after v.8 (placed before v.1)
+- PSA 32: non-monotonic summary v.1 after v.3 (placed before v.1)
+- PSA 38: non-monotonic summary v.3 after v.23 (placed before v.3)
+- PSA 39: non-monotonic summary v.2 after v.11 (placed before v.2)
+- ... and 34 more
+
+## Versification Notes (Non-Psalm Chapters with Different Max Verse vs `engwebu`: 111)
+Schmidt's exact verse numbering was preserved everywhere (never renumbered or dropped). Psalms Hebrew-vs-English superscription offsets (+1/+2) were automatically aligned per Psalm.
+- GEN 31: verse count diff S=54 E=55
+- GEN 32: verse count diff S=33 E=32
+- EXO 7: verse count diff S=29 E=25
+- EXO 8: verse count diff S=28 E=32
+- EXO 20: verse count diff S=23 E=26
+- EXO 21: verse count diff S=37 E=36
+- EXO 22: verse count diff S=30 E=31
+- LEV 5: verse count diff S=26 E=19
+- LEV 6: verse count diff S=23 E=30
+- NUM 16: verse count diff S=35 E=50
+- NUM 17: verse count diff S=28 E=13
+- NUM 25: verse count diff S=19 E=18
+- NUM 29: verse count diff S=39 E=40
+- NUM 30: verse count diff S=17 E=16
+- DEU 5: verse count diff S=30 E=33
+- DEU 12: verse count diff S=31 E=32
+- DEU 13: verse count diff S=19 E=18
+- DEU 22: verse count diff S=29 E=30
+- DEU 23: verse count diff S=26 E=25
+- DEU 28: verse count diff S=69 E=68
+- DEU 29: verse count diff S=28 E=29
+- JOS 21: verse count diff S=43 E=45
+- 1SA 21: verse count diff S=16 E=15
+- 1SA 23: verse count diff S=28 E=29
+- 1SA 24: verse count diff S=23 E=22
+- 2SA 18: verse count diff S=32 E=33
+- 2SA 19: verse count diff S=44 E=43
+- 1KI 4: verse count diff S=20 E=34
+- 1KI 5: verse count diff S=32 E=18
+- 1KI 22: verse count diff S=54 E=53
+- 2KI 7: verse count diff S=19 E=20
+- 2KI 11: verse count diff S=20 E=21
+- 2KI 12: verse count diff S=22 E=21
+- 1CH 5: verse count diff S=41 E=26
+- 1CH 6: verse count diff S=66 E=81
+- 2CH 1: verse count diff S=18 E=17
+- 2CH 2: verse count diff S=17 E=18
+- 2CH 13: verse count diff S=23 E=22
+- 2CH 14: verse count diff S=14 E=15
+- NEH 3: verse count diff S=38 E=32
+- ... and 71 more

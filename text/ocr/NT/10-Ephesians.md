@@ -3,7 +3,7 @@
 <!-- p. (265.) | phys 1669 | good -->
 # AD EPHESIOS EPISTOLA PAULI.
 ## CAPUT I.
-{summary omitted}
+*Partes habet tres. I. Est inscriptio totius Epistolæ. v. 1. II. Apostolica salutatio per votum facta. v. 2. III. Exordij Epistolæ pars prior: quæ est gratiarum actio, tum generalis pro omnibus divinis beneficiis; tum specialis pro certis quibusdam. à v. 3. ad sin.*
 PAulus Apostolus JESU CHRISTI per voluntatem DEI, Sanctis, qui sunt in Epheso, & fidelibus in CHRISTO JESU:
 2. Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
 3. Benedictus DEUS & Pater Domini nostri JESU CHRISTI, qui benedixit nobis omni benedictione spirituali in supracoelestibus in CHRISTO.
@@ -30,7 +30,7 @@ PAulus Apostolus JESU CHRISTI per voluntatem DEI, Sanctis, qui sunt in Epheso, &
 23. Quæ est corpus Illius, plenitudo ejus, qui omnia in omnibus implet.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet duas. I. Est altera Exordij Epistolæ pars, continuns celebrationem potentiæ DEI in opere redemtionis & salutis exhibitæ. à v. 1. II. Adhortatio Apostolica, quæ inde incipit, estq; præcipua totius Epistolæ pars. à v. 11.*
 Atque vos, qui [a] eratis mortui in lapsibus & peccatis,
 2. In quibus quondam ambulastis juxta seculum mundi hujus, juxta principem potestatis aëris, spiritus, qui nunc operatur in filiis incredulitatis.
 3. In quibus etiam nos omnes conversati sumus quondam in concupiscentiis carnis nostræ, facientes voluntates carnis & cogitationum, eramusque filii iræ naturâ, sicut & reliqui.
@@ -56,7 +56,7 @@ Atque vos, qui [a] eratis mortui in lapsibus & peccatis,
 22. Per quem etiam vos unà ædificamini in habitaculum DEI in spiritu.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet duas I. Commendatio Apostoli Ephesios adhortantis ab officio ipsius. à v. 1. II. Commendatio ejusdem à precibus fusis ad Dominum DEUM pro Ephesiis adhortandis. à v. 14.*
 Hujus gratia ego Paulus (sum) vinctus CHRISTI JESU pro vobis gentibus:
 2. Si modò audivistis dispensationem gratiæ DEI, quæ data est mihi erga vos.
 3. Quòd (nimirum) per revelationem notum fecerit mihi mysterium, quemadmodum (paulò) ante scripsi paucis.
@@ -81,7 +81,7 @@ Hujus gratia ego Paulus (sum) vinctus CHRISTI JESU pro vobis gentibus:
 21. Illi (inquam) sit gloria in Ecclesia in CHRISTO JESU, in omnes generationes seculi seculorum, Amen.
 
 ## CAP. IV.
-{summary omitted}
+*Caput hoc incipit adhortationis Apostolicæ præcepta. Habet autem partes septem; juxta præcepta generalia. Quorum I. de humili mansuetudine. v. 2. II. De unitate Spiritus. v. 3. Ubi prolixa Objectiones prolixè solvuntur. III. De veracitate. v. 25. IV. De iræ moderatione. v. 26. V. De laboriositate. à v. 28. VI. De sermonis omnis honestate. v. 29. sq. VII. De misericordia. v. 31. sq.*
 Hortor itaque vos ego vinctus in Domino, ut dignè ambuletis vocatione, quâ vocati estis,
 <!-- p. 268 | phys 1672 | good -->
 2. Cum omni humilitate & mansuetudine, ita ut cum longanimitate toleretis alii alios in dilectione.
@@ -119,7 +119,7 @@ Hortor itaque vos ego vinctus in Domino, ut dignè ambuletis vocatione, quâ voc
 32. Estote verò [e] invicem benigni, misericordes, vobis ipsis condonantes, sicut etiam DEUS in Christo condonavit vobis.
 
 ## CAP. V.
-{summary omitted}
+*Caput hoc Partes habet duas. I. Continuat præcepta Apostoli ita, ut septem prioribus Cap. IV. positis addat quina, alia: de dilectione. v.2. de castitate & munditie contra scortationem & immunditiem &c. de perspecta ambulatione, de vitanda ebrietate, de impletione Spiritus. II. Incipit præcepta specialia, ita ut, quod primum est, agat de maritis & uxoribus. à v.21.*
 Estote itaque imitatores DEI, sicut liberi dilecti.
 2. Et ambulate in dilectione, sicut etiam Christus dilexit nos, & tradidit Seipsum pro nobis oblationem & sacrificium DEO, in odorem fragrantiæ.
 3. [a] Scortatio verò & quæcunque immunditia, aut avaritia neque nominator inter vos, sicut decet Sanctos,
@@ -157,7 +157,7 @@ sicut etiam CHRISTUS dilexit Ecclesiam, & Seipsum tradidit pro illa:
 33. Veruntamen etiam vos singuli, quilibet suam uxorem ita diligito sicut seipsum: uxor verò (ita se gerat) ut timeat maritum.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet tres. I. Est continuatio specialium adhortationum; ad liberos & parentes, servos & dominos. à v. 1. II. Instructio fidelium armis ad Christianam & spiritualem militiam contra hostes necessariis. à v. 10. III. Conclusio totius epistolæ, per commendationem Tychici, votum, & apprecationem gratiæ. à v. 21.*
 [a] Liberi obedite parentibus vestris in Domino: hoc enim justum est.
 2. Honora patrem tuum & matrem: [quòd est præceptum primum cum promissione.]
 3. Ut benè tibi sit, & sis longævus super terra.

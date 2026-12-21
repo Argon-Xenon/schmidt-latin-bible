@@ -2,7 +2,7 @@
 
 <!-- p. 336 | phys 1738 | good -->
 # EPISTOLA JUDÆ CATHOLICA.
-{summary omitted}
+*Partes hæc Judæ Epistola habet septem. I. Est Inscriptio à v 1. II. Necessitas scribendi ob ingressos falsos doctores. à v.3. Quibus III. prædicitur gravis interitus cum Angelis lapsis, Sodoma & Gomorrhâ, quibus isti ob blasphemias pejores, viâ Kajni, Bileamo, hominibus seculi Enochi. à v.5. IV. Eorum mores passim describit. v.5. v.8. à v.10. à v.16. V. Est revocatio in memoriam præmonitionis Apostolorum. v.17.18. VI. Adhortatio ipsius Apostoli Judæ, quomodo gerere se oporteat. à v.20. VII. Conclusio cum δοξολογίᾳ voto Apostolico. à v.24.*
 Judas JESU CHRISTI servus, frater verò Jacobi, iis, qui in DEO Patre sanctificati, & JESU CHRISTO servati, vocatis:
 2. Misericordia vobis, & pax, & dilectio multiplicetur.
 3. Dilecti, quum omnem operam facerem, ut scriberem vobis de communi salute, opus habui scribere vobis ita, ut adhortarer (vos,) quò decertaretis pro semel traditâ sanctis fide.

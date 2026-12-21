@@ -4,7 +4,7 @@
 # APOCALYPSIS JOANNIS THEOLOGI.
 
 ## CAPUT I.
-{summary omitted}
+*Partes habet quinq. I. Est commendatio libri. à v. 1. II. Inscriptio & salutatio. à v. 4. III. Vox mandans Joanni scribere. à v. 10. IV. Descriptio Viri apparentis, cujus vox illa erat. à v. 12. m. V. Viri hujus alloquium, iteratumq; mandatum. à v. 17.*
 
 Revelatio JESU CHRISTI, quam dedit Ipsi DEUS, ut ostenderet servis Suis, quæ oportet fieri in brevi (tempore:) ideoque significavit mittens per Angelum Suum servo Suo Joanni,
 2. Qui testificatus est Verbum DEI, & testimonium JESU CHRISTI, & quæcunque vidit.
@@ -32,7 +32,7 @@ at vox Ejus sicut sonitus aquarum multarum.
 20. (Nempe) mysteria septem stellarum, quas vidisti super dextra Mea, & septem candelabra aurea. Septem Stellæ Angeli septem Ecclesiarum sunt: septem autem candelabra, quæ vidisti, septem Ecclesiæ sunt.
 
 ## CAP. II.
-{summary omitted}
+*In hoc Capite dictantur Joanni Epistolæ ad Ecclesias scribendæ quatuor: unde partes etiam Capitis sunt quatuor. Quarum I. est Epistola ad Ephesios. à v. 1. II. Epistola ad Smyrnenses. à v. 8. III. Epistola ad Pergamenses. à v. 12. IV. Epistola ad Thyatirenses. à v. 18.*
 Angelo (itaque) Ephesinæ Ecclesiæ scribe. Hæc dicit, qui tenet septem stellas in dextra Sua, qui ambulat in medio septem candelabrorum aureorum.
 2. Novi opera tua, & laborem tuum, & patientiam tuam, & quòd non possis ferre malos, & exploraveris eos, qui dicunt, se esse Apostolos, cùm non sint; & inveneris eos mendaces.
 3. Sed & portasti, & patientiam habes, & propter Nomen Meum laborasti, & non defatigatus es.
@@ -68,7 +68,7 @@ Angelo (itaque) Ephesinæ Ecclesiæ scribe. Hæc dicit, qui tenet septem stellas
 29. Qui habet aurem, audiat, quid Spiritus dicat Ecclesiis.
 
 ## CAP. III.
-{summary omitted}
+*Habet hoc Caput reliquas dictatas tres Epistolas: quæ tres faciunt ejus partes. Quarum I. est Epistola ad Angelum Ecclesiæ Sardicensis. à v. 1. II. Epistola ad Angelum Ecclesiæ Philadelphiensis. à v. 7. III. Epistola ad Angelum Ecclesiæ Laodicensis. à v. 14.*
 Angelo porrò ejus, quæ in Sardibus est, Ecclesiæ, Scribe. Hæc dicit, qui habet septem Spiritus DEI, & septem stellas, novi opera tua, quòd nomen habeas, quòd vivas: sed mortuus es.
 2. Esto vigilans, & stabili reliqua, quæ moribunda sunt: non enim inveni tua opera perfecta coram DEO.
 3. Recordare ergò, quomodo acceperis & audiveris, & tene, & pœnitentiam age. Nisi ergò evigilaveris, veniam [a] super te sicut fur, & non cognosces, quâ horâ venturus sim super te.
@@ -97,7 +97,7 @@ ejus è libro vitæ, [b] confiteborque nomen ejus coram Patre Meo, & coram Angel
 22. Qui habet aurem, audiat, quid Spiritus dicat Ecclesiis.
 
 ## CAP. IV.
-{summary omitted}
+*Habet hoc Caput novam visionem: partes autem ejus Tres sunt. I. Habet mandatum videndi. v. 1. II. Ipsam visionem. In qua Joannes videt (1.) Thronum & sedentem super eo. v. 2. (2.) viginti quatuor thronos, & tot super iis Seniores. à v. 4. (3.) fulgura, tonitrua, voces septem Spirituum DEI. v. 5. (4) mare vitreum. v. 6. (5.) quatuor animalia à v. 6. m. III. Cantica animalium, & Seniorum. à v. 8. m.*
 Post hæc vidi, & ecce, janua aperta (erat) in cœlo: prima autem vox, quam audivi quasi tubæ loquentis mecum, dicens; ascende huc, ut ostendam tibi, quæ oportet fieri post hæc.
 2. Fui ergò statim in Spiritu: cùm,
 <!-- p. 342 | phys 1744 | good -->
@@ -113,7 +113,7 @@ ecce, [a] thronus positus erat in cœlo, & super throno sedens (quis.)
 11. Dignus es, Domine, qui accipias gloriam, & honorem, & potentiam, quia Tu creasti omnia, ac secundum voluntatem Tuam sunt, & creata sunt.
 
 ## CAP. V.
-{summary omitted}
+*Continuat hoc Caput Visionem: partes autem habet septem. Quarum I. est liber, in dextris sedentis super throno. v. 1. II. Angelus fortis proclamans. v. 2. III. Tristitia & Solamen Joannis. à v. 3. IV. Agnus quasi occisus. à v. 6. V. Agni hujus laus cantata ab animalibus & Senioribus à v. 8. VI. Angelorum innumerorum plausus. à v. 11. VII. Omnium creaturarum concentus. à v. 13.*
 Posteà vidi super dextera Sedentis super throno librum scriptum intus & à tergo, (&) obsignatum septem sigillis.
 2. Deinde vidi Angelum fortem proclamantem voce magna; quis est dignus, ut aperiat librum, & solvat sigilla ejus?
 3. Sed nemo poterat in cœlo, neque super terrâ, neque infra terram, aperire librum, neque videre illum.
@@ -132,7 +132,7 @@ aureas plenas suffimentis, quæ sunt preces Sanctorum.
 14. Quatuor autem animalia dixerunt, Amen. Et viginti quatuor Seniores ceciderunt; & adorarunt viventem in secula seculorum.
 
 ## CAP. VI.
-{summary omitted}
+*Hoc Capite incipit apertio sigillorum libri per Agnum. Partes habet sex. I. Est apertio sigilli primi. v. 1.2. II. Sigilli secundi. v. 3.4. III. Sigilli tertij. 5.6. IV. Sigilli quarti. v. 7.8. V. Sigilli quinti. à v. 9. VI. Sigilli sexti. à v. 12.*
 Postea vidi, cùm aperuit Agnus primum ex sigillis, & audivi unum ex quatuor animalibus, dicens, quasi vocem tonitru; Veni, & vide.
 2. Vidi ergò: cùm, ecce, equus albus (adfuit) & sedens super illo (erat), habens arcum: cui data est corona. Hic exivit vincens, & ut vinceret.
 
@@ -159,7 +159,7 @@ sextum, cùm ecce terræmotus magnus factus est, & Sol factus est niger, sicut s
 17. Quia venit dies magna iræ Ejus; quis ergò poterit consistere?
 
 ## CAP. VII.
-{summary omitted}
+*Hoc Capite continuatur sigillum sextum. Partes habet quinque. In I. apparent quatuor Angeli inhibentes omnem ventum. v. 1. In II. obsignantur servi DEI per Angelum ab oriente solis. à v. 2. In III. Multitudo ingens stolis albis induta, celebransque sedentem in throno, & Agnum. v 9. 10. IV. Angelorum omnium concentus v. 11. 12. In V. expositio, qua sit illa multitudo stolis induta. à v. 13.*
 Cæterùm post hæc vidi quatuor Angelos stantes super quatuor angulis terræ, retinentes quatuor ventos terræ, ut non flaret ventus super terram, neque super mare, neque super ullam arborem.
 2. Deinde vidi alium Angelum ascendentem ab ortu solis, habentem sigillum DEI viventis: qui acclamavit voce magna quatuor Angelos, quibus datum est damno afficere terram & mare,
 3. Dicens; Ne damno afficiatis terram, neque mare, neque arbores, donec [a] obsignaverimus servos DEI nostri, super frontibus eorum.
@@ -181,7 +181,7 @@ Cæterùm post hæc vidi quatuor Angelos stantes super quatuor angulis terræ, r
 17. Quia Agnus, qui in medio throni, pascet eos, & deducet eos ad vivos fontes aquarum : & delebit [c] DEUS omnem lachrymam ab oculis eorum.
 
 ## CAP. IIX.
-{summary omitted}
+*Habet hoc Caput apertionem septimi sigilli; & partes Tres. In I. septem Angelis dantur septem tubæ v. 1. 2. In II. Angelus ad altare stans accipit & offert Thymiamata. à v. 3. In III. quatuor ex septem Angelis tubis canunt. à v. 8.*
 Quando tandem aperuit sigillum septimum, factum est silentium in cœlo, tanquam semihoram.
 2. Tùm vidi septem Angelos, qui coràm DEO steterunt: quibus datæ sunt septem tubæ.
 3. Alius verò Angelus venit, & constitit ad altare, habens thuribulum aureum, & dati sunt illi suffitus multi, ut daret precibus Sanctorum omnium super altare aureum, quod (erat) coràm throno.
@@ -197,7 +197,7 @@ Quando tandem aperuit sigillum septimum, factum est silentium in cœlo, tanquam 
 13. Tunc vidi, & audivi unum Angelum volantem per medium cœli, dicentem voce magna; Væ, væ,væ habitantibus super terra, ex reliquis vocibus tubæ trium Angelorum, qui clangent.
 
 ## CAP. IX.
-{summary omitted}
+*Partes hoc Caput habet duas. In I. Angelus quintus tuba sua canit. à v. 1. In II. Angelus etiam sextus sua tuba canit. à v. 13.*
 Quintus itaque Angelus clanxit: tùm vidi stellam è cœlo lapsam in
 <!-- p. 346 | phys 1748 | good -->
 terram; cui data est clavis putei abyssi.
@@ -224,7 +224,7 @@ terram; cui data est clavis putei abyssi.
 21. Non, inquam, egerunt pœnitentiam ex homicidiis suis, neque ex incantationibus suis, neque ex scortationibus suis, neque ex furtis suis.
 <!-- p. 347 | phys 1749 | good -->
 ## CAP. X.
-{summary omitted}
+*Partes habet quinq;. In I. apparet Angelus fortis stans super arida & mari cum libro aperto. à v. 1. In II. septem tonitrua & voces non scriptæ. à v. 3. In III. Juramentum Angeli. à v. 5. In IV. vox è cælo ad Joannem, ad accipiendum librum Angeli. à v. 8. In V. liber à Joanne acceptus & absorptus. à v. 10.*
 DEinde vidi alium Angelum fortem descendentem è cœlo, circumdatum nube, & iris circa caput, faciesque Ejus sicut Sol, ac pedes Ejus sicut columnæ ignis.
 2. Habebat autem in manu Suâ libellum apertum, posuitque pedem Suum dextrum super mare, sinistrum verò super terram.
 3. Clamavit tum voce magna, sicut leo rugit: quumque clamavit locuta sunt septem tonitrua voces suas.
@@ -238,7 +238,7 @@ DEinde vidi alium Angelum fortem descendentem è cœlo, circumdatum nube, & iris
 11. Tunc dixit mihi; Oportet te rursus prophetare super populos, & gentes, & linguas, & Reges multos.
 
 ## CAP. XI.
-{summary omitted}
+*Partes habet tres. In I. est mensuratio Templi & altaris per Joannem. v. 1, 2. In II. duo Prophetæ occisi & resuscitati, inq; cælum rapti. à v. 3. In III. Angelus septimus cum tuba sua canit. à v. 14. cum gratiarum actione Seniorum. à v. 16.*
 POsteà datus est mihi calamus similis baculo, & astitit Angelus, dixitque (mihi;) surge, & metire templum DEI, & altare, & adorantes in eo:
 2. Sed atrium, quod intrà templum (est,) ejice foràs, ut illud non metiaris, quia datum est gentibus: quæ civitatem sanctam conculcabunt menses quadraginta duos.
 3. Dabo autem duobus testibus meis, ut prophetent dies mille ducentos sexaginta, induti saccis.
@@ -262,7 +262,7 @@ terram omni plaga, quoties voluerint.
 19. Tum apertum est templum DEI in cœlo, & visa est arca fœderis Ejus in templo Ejus: factaque sunt fulgura, & voces, & tonitrua, & terræmotus, & grando magna.
 
 ## CAP. XII.
-{summary omitted}
+*Partes habet quatuor: In I. est signum mulieris gravidæ, à v. 1. In II. Ejus fuga in desertum post in cælum raptum filium, à v. 6. In III. Michaëlis pugna cum Dracone, à v. 7. In IV. Draco victus mulierem persequens, à v. 13.*
 CÆterùm signum magnum visum est in cœlo; mulier circumdata solem, & luna sub pedibus ejus, & super capite ejus corona stellarum duodecim.
 2. In ventre autem gerens, clamavit parturiens, & cruciata ad pariendum.
 3. Sed visum est aliud signum in cœlo: ecce, enim draco magnus rufus, habens capita septem, & cornua decem, & super capitibus ejus diademata septem.
@@ -284,7 +284,7 @@ CÆterùm signum magnum visum est in cœlo; mulier circumdata solem, & luna sub 
 18. Tunc stare factus sum juxta arenam maris.
 
 ## CAP. XIII.
-{summary omitted}
+*Partes habet Tres: In I. ascendit è mari bestia septiceps, cum decem cornibus: quæ prolixè describitur cum potestate à dracone accepta. à v. 1. In II. Animal bicorne ascendit è terra, bestiæ parastata. à v. 11. In III. habetur Imago bestiæ, & character ejus. à v. 14.*
 ET vidi ex mari bestiam ascendentem, quæ habebat capita septem, & cornua decem, & super cornibus suis decem diademata, super capitibus autem suis nomen blasphemiæ.
 2. Bestia verò, quam vidi, erat similis pardali: pedes tamen ejus quasi ursi, at os ejus sicut os leonis: cui dedit draco virtutem suam, & thronum suum, & potestatem magnam.
 3. Posteà vidi unum capitum illius, quasi sauciatum ad mortem: sed plaga mortis ejus sanata est, ita ut admiratione capti sint in totâ terrâ post bestiam (euntes.)
@@ -307,7 +307,7 @@ illi potestas faciendi (illud) menses quadraginta duos.
 18. Hîc sapientia est. Qui habet intelligentiam, computato numerum bestiæ. Numerus enim hominis est, nempe, numerus ejus est sexcenta sexaginta sex.
 
 ## CAP. XIV.
-{summary omitted}
+*Partes habet septem. I. Est agnus stans super monte Sion cum 144000, habentibus nomen Patris in frontibus scriptum; eorum canticum, & descriptio, à v. 1. In II. Angelus volans cum æterno Evangelio. à v. 6. In III. Angelus nuntius casûs Babylonis. v. 8. In IV. Angelus prohibens adorationem & characterem bestiæ & Imaginis ejus. à v. 9. In V. prædicantur beati in Domino mortui. v. 13. In VI. est Angelus cum falce messoria. à v. 14. In VII. Angelus cum falce vindemiatoria. à v. 18.*
 Posteà vidi; cùm, ecce, Agnus stans super monte Sion, & cum Eo centum quadraginta quatuor millia, habentia Nomen Patris Ipsius scriptum super frontibus suis.
 2. Et audivi vocem è cœlo tanquam vocem aquarum multarum, & tanquam vocem tonitrui magni. Audivi etiam vocem citharœdorum pulsantium in citharis suis:
 3. Canebant autem tanquam canticum novum coram throno, & coram quatuor animalibus & Senioribus; & nemo poterat discere canticum, nisi centum quadraginta quatuor millia, emta de terra.
@@ -331,7 +331,7 @@ Posteà vidi; cùm, ecce, Agnus stans super monte Sion, & cum Eo centum quadragi
 20. Calcatumque est torcular extra urbem, exivitque sanguis è torculari usque ad frena equorum, à stadiis mille sexcentis.
 
 ## CAP. XV.
-{summary omitted}
+*Partes habet tres. In I. apparent Angeli septem cum septem phialis plagarum. v. 1. In II. mare vitreum; & juxta illud victores bestiæ, canentes citharis canticum Mosis & Agni. à v. 2. In III. Angeli cum phialis egredientes è templo DEI. à v. 5.*
 Posteà vidi aliud signum in cœlo magnum & mirabile; Angelos (nempe) septem, habentes plagas septem ultimas: quia per eas consummanda erat ira DEI.
 2. Vidi, inquam, quasi mare vitreum mixtum igne, & qui victoriam habebant de bestia, & de imagine ejus, & de charactere ejus, & de numero nominis ejus, stantes juxta
 <!-- p. 352 | phys 1754 | good -->
@@ -344,7 +344,7 @@ mare vitreum, habentes citharas DEI,
 8. Impletumque est templum fumo ex gloria DEI, & ex virtute Ejus, ita ut nemo posset ingredi in templum, donec perficerentur septem plagæ septem Angelorum.
 
 ## CAP. XVI.
-{summary omitted}
+*Partes habet septem; juxta phialas effusas. I. à v. 1. II. v. 3. III. à v. 4. IV. à v. 8. 9. V. v. 10. 11. VI. à v. 12. VII. à v. 17.*
 DEinde audivi vocem magnam è templo, dicentem septem Angelis; Ite, & effundite phialas iræ DEI in terram.
 2. Abivit itaque primus, & effudit phialam suam super terram: factumque est ulcus malum & noxium in hominibus, qui habebant characterem bestiæ, & qui imaginem ejus adorabant.
 3. Deinde secundus Angelus effudit phialam suam in mare: factumque est sanguis sicut mortui: unde omnis anima vivens mortua est in mari.
@@ -369,7 +369,7 @@ DEinde audivi vocem magnam è templo, dicentem septem Angelis; Ite, & effundite 
 21. Grando etiam magna quasi talenti pondo descendit è cœlo super homines. Quare blasphemarunt homines DEUM præ plaga grandinis: quia magna erat plaga Ejus valdè.
 
 ## CAP. XVII.
-{summary omitted}
+*Partes habet Tres. I. Est ostensio scorti ab Angelo Joanni facta. à v 1. II. Ejusdem scorti descriptio super bestia. à v. 3. III. Mysterij mulieris ejusdem, & bestiæ eam portantis expositio per Angelum Joanni admiranti facta. à v. 7.*
 POsteà venit unus ex septem Angelis, habentibus septem phialas, locutusque est mecum, dicens mihi; Veni, monstrabo tibi judicium meretricis magnæ, sedentis super aquis multis:
 2. Cum qua scortati sunt Reges terræ, & inebriati sunt ex vino scortationis ejus habitantes terram.
 3. Mox detulit me in desertum in spiritu. Ubi vidi mulierem sedentem super bestia coccinea, plenam nominibus blasphemiæ, & habebat capita septem & cornua decem.
@@ -391,7 +391,7 @@ POsteà venit unus ex septem Angelis, habentibus septem phialas, locutusque est 
 18. Cæterùm mulier, quam vidisti, est urbs magna, quæ habet regnum super Reges terræ.
 
 ## CAP. XIIX.
-{summary omitted}
+*Partes hujus Capitis Tres sunt. In I. est Angelus Casum Babylonis annuntians, à v. 1. In II. vox è cœlo, jubens (1.) exire ex Babylone à v. 4. prædicens (2.) luctum Regum, mercatorum &c. casu Babylonis. à v. 9. gaudium verò (3.) super eo cœlorum. v. 20. In III. Angelus projecto in mare molari casum ejusdem confirmans. à v. 21.*
 POsthæc verò vidi Angelum descendentem è cœlo, habentem potestatem magnam. Terra itaque illustrata est à gloria ejus.
 2. Clamavitque cum virtute, voce magna dicens; [a] Cecidit, cecidit Babylon magna, & facta est habitaculum dæmonum, & custodia omnis spiritus immundi, & custodia omnis avis immundæ, & exosæ.
 3. Quia ex vino furoris scortationis suæ potavit omnes gentes, & Reges terræ cum ea scortati sunt, & mercatores terræ ex facultatibus deliciarum ejus ditati sunt.
@@ -420,7 +420,7 @@ POsthæc verò vidi Angelum descendentem è cœlo, habentem potestatem magnam. T
 24. Inprimis in ea sanguis prophetarum & sanctorum inventus est, & omnium occisorum super terrâ.
 
 ## CAP. XIX.
-{summary omitted}
+*Partes habet Octo. In I. est Canticum multitudinis in cœlo super judicio Meretricis. à v. 1. In II. Canticum Seniorum & animalium. v. 4. In III. Vox vocans ad nuptias Agni instantes. à v. 6. In IV. Joannes Angelum scribere mandantem prohibetur adorare. v. 10. In V. apparet equus albus & sedens in eo bellator. à v. 11. In VI. Angelus in sole invitans aves ad comedendum. à v. 17. In VII. pugna bellatoris cum bestia & Regibus terræ. v. 19. In IIX. pugnæ exitus. à v. 20.*
 Sed post hæc audivi vocem turbæ multæ magnam in cœlo, dicentis; Alleluja, salus, & gloria, & honor, & potentia Domino DEO nostro;
 2. Quia vera & justa judicia Ejus: quia judicavit meretricem magnam, quæ corrupit terram scortatione sua; vindicavitque sanguinem servorum Suorum de manu ejus.
 3. Secundùmque dixerunt; Alleluja: Fumus autem ejus ascendit in secula seculorum.
@@ -446,7 +446,7 @@ Sed post hæc audivi vocem turbæ multæ magnam in cœlo, dicentis; Alleluja, sa
 21. Reliqui verò occisi sunt romphæâ sedentis super equo, quæ exibat ex ore ejus: omnes verò aves satiatæ sunt ex carnibus eorum.
 
 ## CAP. XX.
-{summary omitted}
+*Partes habet Tres. In I. diabolus ab Angelo in abysso vinctus, & post mille annos solutus est. à v. 1. in II. Ejus impulsu Gogus & Magogus civitatem DEI obsident; sed igne de cœlo consumuntur, diabolus autem in stagnum ignis conjicitur à v. 7. In III. est thronus altus & judicium omnium mortuorum, à v. 12.*
 <!-- p. 357 | phys 1759 | good -->
 Posteà vidi Angelum descendentem è cœlo, qui habebat clavem abyssi, & catenam magnam super manu sua.
 2. Hic comprehendit draconem, serpentem antiquum, qui est diabolus & Satanas: vinxitque eum mille annos:
@@ -465,7 +465,7 @@ Posteà vidi Angelum descendentem è cœlo, qui habebat clavem abyssi, & catenam
 15. Et si quis non inventus est in libro vitæ scriptus, ejectus est in stagnum ignis.
 
 ## CAP. XXI.
-{summary omitted}
+*Partes sunt tres. In I. apparet novum cœlum, & nova terra, & nova Jerusalem, & novus status civium ejus à v. 1. In II. jubetur à DEO Joannes scribere, qui ingressuri Hierosolymam novam; qui non, à v. 5. In III. describitur ipsa nova Jerusalem, à v. 9.*
 DEinde vidi [a] cœlum novum & terram novam. [prius enim cœlum, & prior terra transiit: ] & mare non erat amplius.
 2. Insuper ego Joannes vidi urbem
 <!-- p. 358 | phys 1760 | good -->
@@ -497,7 +497,7 @@ sanctam Jerusalem novam descendentem à DEO è cœlo, paratam sicut sponsam orna
 26. Adferentque gloriam & honorem gentium in eam. Sed non ingredietur in eam ullum immundum, & faciens abominationem & mendacium; nisi qui scripti in libro vitæ Agni.
 
 ## CAP. XXII.
-{summary omitted}
+*Partes sunt quinq,. In I. describuntur fluvius, ligna, & universus status novæ Hierosolymæ. à v. 1. In II. Joannes Angelum adoraturus prohibetur ab illo. à v. 8. In III. idem instruitur de libro Apocalypseos. v 10. 11. In IV. est valedictio JEsu absunt. v. 16. In V. Conclusio libri totius. à v. 17.*
 Prætereà ostendit mihi purum fluvium aquæ vitæ, splendidum sicut Crystallum, exeuntem è throno DEI, & Agni.
 2. In medio plateæ ejus & fluvii hinc & illinc lignum vitæ, faciens fructus duodecim, juxta mensem quemvis reddens fructum suum: & folia ligni (sunt) in medicinam gentium.
 3. Ullum verò devotum non est amplius: sed thronus DEI & Agni in eâ erit: at servi ejus ministrabunt Illi:

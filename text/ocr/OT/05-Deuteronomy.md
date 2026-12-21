@@ -3,7 +3,7 @@
 <!-- p. (243) | phys 267 | good -->
 # DEUTERONOMIUM.
 ## CAPUT I.
-{summary omitted}
+*Deuteronomium Orationem Mosis ad populum valedictoriam continet, & inprimis repetitionem Legis. Cujus hoc Capite habetur I. Exordium. à v. 1. Post quod II. incipitur narratio historica rerum ab exitu ex Ægypto gestarum. Et (1) quidem, itineris à Chorebo. à v. 6. (2) electorum 70. Seniorum. à v. 9. (3) Rerum in Kadesch-Barneâ actarum super exploratione terræ. à v. 20.*
 Hæc (sunt) verba, quæ locutus est Moses ad omnes filios JIsraëlis trans Jordanem, in deserto, in planitie, è regione Suph, inter Paran, & inter Thophel, & Laban, & Chazeroth, & Di-Sahab;
 2. Undecim dies à Chorebo, viâ montis Seïr, usque ad Kadesch-Barnéam.
 3. Factum itaque est in quadragesimo anno, in undecimo mense, in primo (die) mensis: locutus est Moses ad filios JIsraëlis, juxta omne, quod præcepit JEHOVAH ipsi ad illos.
@@ -56,7 +56,7 @@ ejus: proptereà quòd implevit (ire) post JEHOVAM.
 46. Ita consedistis in Kadesch diebus multis: juxta dies, quibus sedistis.
 
 ## CAP. II.
-{summary omitted}
+*Continuatur Historia Exitus; narraturq; iter I. circa terminos Edomitarum illæsos. à v. 1. II. Item circa terminos terræ Moabi cùm pace. à v. 8. III. Nec non circa terminos filiorum Ammonis. à v. 17. IV. Cædes Sichonis, & occupatio regni ejus. à v. 24.*
 Posteà respeximus, [a] & profecti sumus in desertum, via maris Suph; quemadmodum locutus est JEHOVAH ad me: circumivimus autem montem Seïr, dies multos.
 2. Donec dixit JEHOVAH ad me, dicendo;
 3. Nimium vobis: circumito montem hunc, (ac) respicite vobis versùs septentrionem.
@@ -98,7 +98,7 @@ Posteà respeximus, [a] & profecti sumus in desertum, via maris Suph; quemadmodu
 37. Verùm ad terram filiorum Ammonis non accessisti; (quoad) omnem ripam fluvii Jabboki, & urbes montis, & omne, quod præcepit JEHOVAH DEUS noster.
 
 ## CAP. III.
-{summary omitted}
+*Habetur hoc Capite. I. historia casi & devoti Ogi, Regis Baschanis, & occupatio terræ ejus. à v. 1. II. Quæ cum regno Sichonis tribubus Reubenis, Gadis, & dimidiæ Menascheh in hæreditatem data, & qua conditione. à v. 9. III. Preces Mosis pro introitu suo in terram Canaan repudiatæ. à v. 25.*
 Posteà respeximus, ascendimusq; via Baschanis: ubi exivit [a] Ogus, Rex Baschanis, adversus nos, ipse & omnis populus ejus in bellum (in) Edrëi.
 2. Dixit autem JEHOVAH ad me; ne timeto eum; quia in manum tuam dedi eum, & omnem populum ejus, & terram ejus, ut facias illi, sicut fecisti [b] Sichoni, Regi Emoræi, qui habitans (erat) in Cheschbone.
 3. Dedit itaque JEHOVAH DEUS noster in manum nostram etiam [c] Ogum, Regem Baschanis, & omnem populum ejus: ut percusserimus eum, usque dum non reliquimus illi residuum.
@@ -132,7 +132,7 @@ sponda ferri (est:) nonne illa in Rabbath filiorum Ammonis; cujus longitudo nove
 29. Ita consedimus in valle è regione domus Peoris.
 <!-- p. 249 | phys 273 | good -->
 ## CAP. IV.
-{summary omitted}
+*Moses I. hortatur populum Jisraëliticum ad observandum præcepta Jehova omnia sine additamento & diminutione; inprimis ad serviendum soli Jehova, non diis alienis ullis. à v. 1. Idq, II. variis argumentis, tùm beneficiorum Jehova, & promissionum; tùm comminationum, & exemplorum pœna. à v. 3. III. Separat tres urbes refugi trans Jordanem. à 41.*
 Jam ergò, ô Jisraël, audi statuta, & judicia, quæ ego (sum) docturus vos, ut faciatis : quò vivatis, & veniatis, & in hæreditatem possideatis terram, quam JEHOVAH, DEUS Patrum vestrorum, (est) daturus vobis.
 2. Non [a] addetis super verbum, quod ego (sum) præcipiens vobis, neque diminuetis de eo, ut observetis præcepta JEHOVÆ, DEI vestri, quæ ego (sum) præcipiens vobis.
 3. Oculi vestri videntes (fuerunt,) quod [b] fecit JEHOVAH in Baal-Peor; quod omnem virum, qui iverat post Baal-Peorem, perdiderit JE-HOVAH DEUS tuus è medio tui.
@@ -189,7 +189,7 @@ nec ampliùs (quisquam) præter Jllum.
 49. Et omnem planitiem trans Jordanem versùs ortum usque ad mare planitiei, infrà aquæductus Pisgæ.
 
 ## CAP. V.
-{summary omitted}
+*Moses I. coram JIsraële Decalogum de monte Sinaj datum repetit, & inculcat. à v. 1. Post quem II. refert, quomodo populus deprecatus sit, ne amplius audiret vocem Jehova, ideoq; Mosen internuntium petiverit. à v. 20. DEUS autem III. eum exaudiverit, & deprecationem approbaverit. à v. 25.*
 CLamavit nimirum Moses ad omnem JIsraëlem, dixitq; ad eos; Audi, ô JIsraël, statuta & judicia, quæ ego (sum) loquens in auribus vestris hodiè, ut discatis ea, & custodiatis (ea) faciendo ea.
 2. JEHOVAH, DEUS noster, [a] excidit nobiscum fœdus in Chorebo.
 3. Non cum Patribus nostris excidit JEHOVAH fœdus hoc; sed nobiscum; nos (sumus) illi hic hodiè omnes vivi.
@@ -225,7 +225,7 @@ nec ascendistis in montem: (locutus, inquam, est) dicendo;
 30. In omni via, quam præcepit JEHOVAH, DEUS vester, vobis, ibitis, ut vivatis, & benè sit vobis, ac prolongetis dies in terra, quam possidebitis.
 
 ## CAP. VI.
-{summary omitted}
+*Moses I. reliqua DEI præcepta, statuta & judicia populo Israëlitico expositurus, denuò eum ad constantem eorum observationem adhortatur. Inprimis II. ut Jehovam solum timeat, colatq;, nec eum tentet. à v. 10. III. Præcipit, ut filios quoq; suos præcepta Jehovæ doceat, eademq; iis inculcet. à v. 20.*
 CÆterùm hoc (est) præceptum, statuta & judicia, quæ præcepit JEHOVAH, DEUS vester, ad docendum vos, ut faciatis in terra, in quam vos (estis) transituri, ad possidendum eam:
 2. Ut timeas JEHOVAM DEUM tuum, ad custodiendum omnia statuta Ejus, & præcepta Ejus, quæ ego (sum) præcipiens tibi; tu, & filius tuus, filiúsque filii tui, omnibus diebus vitæ tuæ; & ut prolongent se dies tui.
 3. Audies itaque, ô Jisraël, ut custodias facere, ut benè sit tibi, & ut multiplicemini valdè: quemadmodum locutus est JEHOVAH, DEUS Patrum tuorum, tibi, terram fluentem lacte & melle.
@@ -254,7 +254,7 @@ CÆterùm hoc (est) præceptum, statuta & judicia, quæ præcepit JEHOVAH, DEUS 
 24. Ideò præcepit nobis JEHOVAH facere omnia statuta hæc, ad timendum JEHOVAM, DEUM nostrum; ut benè sit nobis omnibus diebus, (&) ut vivificet nos, juxta diem hunc:
 25. Et justitia sit nobis, si custodiverimus facere omne præceptum hoc coràm JEHOVAH, DEO nostro; quemadmodum præcepit nobis.
 ## CAP. VII.
-{summary omitted}
+*Præcipitur I. populo Israëlitico, ut excindat Canaanæos, nec fœdus aut affinitatem cum iis ineat. à v. 1. II. Electio DEI gratuita eidem inculcatur. à v. 6. III. Amor & benedictio DEI, malorum autem aversio servanti præcepta ipsius promittitur. à v. 11. Omnis IV. timor Canaanæorum eximitur, promissâ DEI præsentia & auxilio, usq; dum exciderit & Reges eorum, & Deos eorum. à v. 16.*
 CUm introduxerit te JEHOVAH, DEUS tuus, in terram, ad quam venies ad possidendum eam; & [a] excusserit gentes magnas coràm te; Chitthæum (scil.) & Girgaschæum, & Emoræum, & Canaanæum, & Perisæum, & Chivvæum, & Jebusæum, septem gentes magnas, & numerosiores te;
 2. Dederitque eos JEHOVAH, DEUS tuus, coràm te, ut percutias eos, devovendo devovebis eos: non (enim) excides cum iis [b] fœdus, neque misereberis eorum:
 3. Neq; affinitatem contrahes cum illis; filiam tuam non dabis filio illius, & filiam illius non accipies filio tuo.
@@ -287,7 +287,7 @@ namque JEHOVÆ, DEI tui, illud:
 26. Ideò non inferes abominationem in domum tuam, ut fias devotio, sicut illud; (sed) abominando abominaberis illud, & abhorrendo abhorrebis ab illo; eò quòd devotio illud (sit.)
 
 ## CAP. IIX.
-{summary omitted}
+*Moses adhortatur I. populum Jisraëliticum ad observationem præceptorum DEI, argumento (1) prægressarum DEI tentationum. à v. 1. (2) terræ optimæ ipsi dandæ. à v. 6. Dehortatur II. ab oblivione DEI & præceptorum ejus ex elatione animi; argumento (1) beneficiorum DEI. à v. 10. (2) periculi excisionis. à v. 19.*
 Omne præceptum, quod ego (sum) præcipiens tibi hodiè, custodietis facere: ut vivatis & multiplicemini, ingrediaminique, & possideatis terram, quam juravit JEHOVAH, Patribus vestris.
 2. Recordaberis enim omnis viæ, [a] quâ duxit te JEHOVAH, DEUS tuus, his quadraginta annis in deserto; ut affligeret te, (&) ut tentaret te, ut cognosceret, quod in corde tuo: num custoditurus esses præcepta Ipsius; necne?
 3. Afflixit itaque te, & esurire fecit te, ut [b] cibaret te Mane, quod non noveras, nec noverant Patres tui: ut doceret te, quòd [c] non per panem solum vivat homo; sed per omne enuntiatum oris JEHOVÆ vivat homo.
@@ -311,7 +311,7 @@ Omne præceptum, quod ego (sum) præcipiens tibi hodiè, custodietis facere: ut 
 20. Sicut gentes, quas JEHOVAH (est) perdens coram vobis, ita peribitis; proptereà quòd non obedietis voci JEHOVÆ, DEI vestri.
 
 ## CAP. IX.
-{summary omitted}
+*Dehortatur porrò Moses populum à præsumtione propria justitiæ; inculcando I. quòd DEUS sit, qui propter promissionem suam gratuitam gentes expellat, & terram Jisraëli det. à v. 1. II. Quòd populus nullam habeat justitiam. à v. 4. III. Adeò ut contrà indignum se fecerit provocato ad iram Jehovah, nisi Moses intercessisset. à v. 6.*
 Audi Jisraël, tu (es) transiens (quidem) hodiè Jordanem, ut venias ad possidendum gentes magnas, & numerosas præ te; urbes magnas, & munitas usque in cœlum:
 2. Gentem (inquam) magnam & excelsam, filios Enakim; quam tu nosti, & (de qua) tu audisti; Quis consistet coram filiis Enak?
 3. Verùm scies hodiè, quòd JEHOVAH, DEUS tuus, Ipse (sit) transiens ante te, [a] ignis comedens: Ille perdet eos, Idemque humiliabit eos coram te, ut expellas eos, & perdas eos citò; quemadmodum locutus est JEHOVAH tibi.
@@ -344,7 +344,7 @@ Audi Jisraël, tu (es) transiens (quidem) hodiè Jordanem, ut venias ad possiden
 29. Atqui illi (sunt) populus Tuus, & hæreditas Tua, quam eduxisti virtute Tua magna, & brachio Tuo extenso.
 
 ## CAP. X.
-{summary omitted}
+*Pergit Moses hortari populum ad observationem præceptorum DEI; argumento (1) reconciliati, intercessione Mosis, Jehovæ. à v. 1. (2.) restituti cultus divini per successionem Eleazaris, & dispositionem Levitarum. à v. 6. (3) Majestatis Jehovæ, à v. 14. qui (4.) futurus deinceps laus ipsius, sicut hactenus. à v. 20.*
 <!-- p. 259 | phys 283 | good -->
 IN tempore isto dixit JEHOVAH ad me; [a] dola tibi tuas tabulas lapidum, sicut priores (fuerunt,) & ascende ad Me in montem; fac etiam tibi arcam ligni:
 2. Ut [b] scribam super tabulas verba, quæ fuerunt super tabulis prioribus, quas [c] fregisti: ponas autem eas in arca.
@@ -372,7 +372,7 @@ IN tempore isto dixit JEHOVAH ad me; [a] dola tibi tuas tabulas lapidum, sicut p
 22. In [k] septuaginta animabus descenderunt Patres tui in Ægyptum : Jam verò posuit te JEHOVAH, Deus tuus, sicut stellas cœlorum, quod ad multitudinem.
 
 ## CAP. XI.
-{summary omitted}
+*Idem agit Moses adhortans populum, commonefaciendo I. de gestis JEHOVÆ in eductione ex Ægypto, & ad mare Suph. à v. 1. II. Contra Dathanem & Abiramum. à v. 6. III. De bonitate terræ dandæ. à v. 8. IV. De futuris beneficiis vel periculis. à v. 13. in monte Gerisim solenniter confirmandis. à vers. 29.*
 Diliges itaque JEHOVAM, DEUM tuum, & custodies custodiam Ejus, & statuta Ejus & judicia Ejus, & præcepta Ejus omnibus diebus.
 2. Agnoscetis verò hodiè, quòd non cum filiis vestris, qui non noverint, & qui non viderint disciplinam JEHOVÆ DEI vestri, magnificentiam Ejus, manum Ejus fortem, & brachium Ejus extensum :
 3. Et signa Ejus, & opera Ejus, quæ fecit in medio Ægypti, Pharaoni Regi Ægypti, & toti terræ ejus :
@@ -409,7 +409,7 @@ contra vos, & concludet cœlum, ut non sit pluvia, & terra non det proventum suu
 32. Custodietis facere omnia statuta, & (omnia) judicia, quæ Ego (sum) dans coram vobis hodiè.
 
 ## CAP. XII.
-{summary omitted}
+*Post narrationem historicam, & præmittendas adhortationes, Moses præcepta DEI populo repetit. Et hoc Capite quidem I. De eversione cultus idololatrici gentium. à v. 1. II. De loco cultus Jehovæ in terra eligendo, & visitando. à v. 5. III. De discrimine mactationis & comestionis sacrorum profanorumque, à v. 15. IV. De non colendis unquam Diis gentium. à v. 29.*
 HÆc (autem sunt) statuta & judicia, quæ custodietis facere in terra, quam dedit JEHOVAH, DEUS Patrum tuorum, tibi ad possidendum eam omnibus diebus, quibus vos vivi super terra.
 2. Perdendo perdetis [a] omnia loca, ubi serviverunt gentes, quas vos
 <!-- p. 262 | phys 286 | good -->
@@ -446,7 +446,7 @@ HÆc (autem sunt) statuta & judicia, quæ custodietis facere in terra, quam dedi
 31. Non (enim) facies sic JEHOVÆ, DEO tuo: quia omnem abominationem JEHOVÆ, quam odit, fecerunt Diis suis: quin etiam filios suos & filias suas combusserunt igne Diis suis.
 
 ## CAP. XIII.
-{summary omitted}
+*Cultus Jehova divinus, in populo solus conservandus, ita stabilitur, ut pœnæ gravissimæ constituantur omnibus seductoribus. I. Falsis Prophetis. à v. 1. II. Proximis etiam cognatis. à v. 7. III. Integris urbibus. à v. 13.*
 Omne (tantùm) verbum, quod Ego (sum) præcipiens vobis; hoc (inquam) custodietis faciendo: [a] non addes super illud (quicquam,) nec diminues de eo.
 2. Quando (etiam) surget in medio tui propheta, aut somnians somnium, qui dederit tibi signum aut prodigium:
 3. Venietque signum aut prodigium, quod locutus est ad te, dicendo; eamus (ergò) ad Deos alios, quos non novisti, & serviamus illis:
@@ -471,7 +471,7 @@ Omne (tantùm) verbum, quod Ego (sum) præcipiens vobis; hoc (inquam) custodieti
 19. Eò quòd obedias voci JEHOVÆ, DEI tui, custodiendo omnia præcepta Ejus, quæ ego (sum) præcipiens tibi hodiè; ad faciendum rectum in oculis JEHOVÆ, DEI tui.
 
 ## CAP. XIV.
-{summary omitted}
+*Inculcatur I. discrimen Ciborum: tum (1.) de bestiis. à v. 1. (2.) de piscibus. à v. 9. 10. (3.) de avibus. à v. 11. II. Locus dandarum comedendarum deponendarumq; decimarum: de proventibus terræ. à v. 22.*
 Filii vos (estis) JEHOVÆ, DEI vestri: (ideò) non incidetis vos, neque [a] ponetis calvitiem inter oculos vestros super mortuo.
 2. Populus namque [b] sanctus tu (es) JEHOVÆ, DEO tuo; teque elegit JEHOVAH, ut sis Ipsi in populum peculii ex omnibus populis; qui super faciebus terræ.
 
@@ -507,7 +507,7 @@ bos, pecus ovium, & pecus caprarum:
 <!-- p. 266 | phys 290 | good -->
 
 ## CAP. XV.
-{summary omitted}
+*Traduntur I. præcepta de septimo intermissionis anno, quomodo inprimis ob eum erga fratrem egenum gerere quis se debeat. à v. 1. II. De servo aut ancilla Hebræis dimittendis aut retinendis. à v. 12. III. De loco comestionis primogenitorum: integrorum, in loco sancto; vitiosorum, in portis profanis. à ver. 19.*
 AFine septem annorum facies [a] intermissionem.
 2. Hæc autem ratio intermissionis: ut remittat omnis creditor manum suam, quando credidit (quid) socio suo; non urgeat socium suum vel fratrem suum, eò quòd proclamata sit intermissio JEHOVÆ.
 3. Alienigenam urgebis (quidem:) sed (quantum ad id,) quod fuerit tibi apud fratrem tuum, remittes manum tuam.
@@ -537,7 +537,7 @@ tibi in servum æternitatis: etiamque ancillæ tuæ facies sic.
 23. Modò [h] sanguinem ejus non comederis; (sed) super terram effuderis eum, sicut aquam.
 
 ## CAP. XVI.
-{summary omitted}
+*Mandatur I. observatio Festorum Jehovæ (1.) Paschatis. à v. 1. (2.) septem septimanarum. à v. 9. (3.) Tabernaculorum. à v 13. II. Comparitio masculi omnis coram Jehovah trinâ in anno v. 16. 17. III. Constitutio Judicum justorum in portis à v. 18. IV. Prohibetur autem plantatio Lucorum, & statuarum erectio. v. 21. 22.*
 Custodi mensem Abib, ut facias [a] Pascha JEHOVÆ, DEO tuo; nam in mense Abib eduxit te JEHOVAH, DEUS tuus, ex Ægypto noctu.
 2. Mactabis autem Pæsach JEHOVÆ, DEO tuo, (itemque) pecudem & bovem (quemcunque) in loco, quem elegerit JEHOVAH, ad habitare faciendum nomen Suum ibi.
 3. Non comedes cum eo fermentatum: (sed) septem diebus comedes præter illud azyma, panem miseriæ: nam cum festinatione exivisti è terra Ægypti: ut memineris diem exitus tui è terra Ægypti, omnibus diebus vitæ tuæ.
@@ -564,7 +564,7 @@ Custodi mensem Abib, ut facias [a] Pascha JEHOVÆ, DEO tuo; nam in mense Abib ed
 22. Neque eriges tibi statuam; quippe quam odit JEHOVAH, Deus tuus.
 
 ## CAP. XVII.
-{summary omitted}
+*Nullum I. vitiosum DEO offerendum. v. 1. II. Vir aut fœmina Deos alienos, inprimis astra, colens, judicialiter lapidandi. à v. 2. III. Causa judicii sublimiores ad locum à DEO electum deferendæ, ibid. decidendæ, sub pœna inobedientium à v. 8. IV. Rex non nisi Israëlitæ eligendus, & à DEO quidem vocatus: cui etiam leges præscribuntur. à v. 14.*
 Non sacrificabis JEHOVÆ, DEO tuo, bovem, vel pecudem, in qua fuerit [a] macula ullius rei malæ: quia abominatio JEHOVÆ, DEO tuo, hoc.
 2. Quando invenietur in medio tui, in aliqua portarum tuarum, quas JEHOVAH, Deus tuus, daturus tibi, vir aut fœmina, qui fecerit malum in oculis JEHOVÆ, DEI tui, transgrediendo fœdus Ipsius.
 3. Dum abiverit, & serviverit Diis aliis, & incurvaverit se illis: inprimis Soli aut Lunæ, aut universo exercitui cœlorum; quod non præcepi:
@@ -590,7 +590,7 @@ ad occidendum eum; manus verò totius populi posteà: ita removebis malum è med
 20. Ut non efferat se cor ipsius præ fratribus ipsius; & ut non recedat à præcepto (ad) dextram vel sinistram: quò prolonget dies super regno suo, ipse & filii ipsius, in medio JIsraëlis.
 
 ## CAP. XIIX.
-{summary omitted}
+*Agitur I. de hæreditate Levitarum & Sacerdotum ex DEO dicatis, ejusque fruitione. à v. 1. II. De vitandis gentilium incantatoribus, & falsis Prophetis. à v. 9. Promittitur III. Propheta magnus, qui omnibus audiendus. à v. 15. IV. Traditur regula de cognoscendis falsis Prophetis. v. 21. 22.*
 Non erit [a] Sacerdotibus Levitis, (&) toti tribui Levi, pars & hæreditas cum JIsraële: (nam) ignita JEHOVÆ & hæreditatem illius comedent;
 2. Ideò non erit ipsi in medio fratrum ipsius hæreditas: JEHOVAH (inquam) Ipse hæreditas ipsius (est,) sicut locutus est ipsi.
 3. Cæterùm hoc erit Jus Sacerdotum à-cum populo, à-cum sacrificantibus sacrificium, sive bovem sive pecudem: dabit scil. (quilibet) Sacerdoti armum, & maxillas, & ingluviem.
@@ -617,7 +617,7 @@ Non erit [a] Sacerdotibus Levitis, (&) toti tribui Levi, pars & hæreditas cum J
 22. Quando locutus fuerit Propheta in nomine JEHOVÆ; sed non factum fuerit verbum, neque venerit; hoc (est) verbum, quod non locutus est JEHOVAH: petulanter locutus est illud Propheta: (ideò) non timebis tibi ab illo.
 
 ## CAP. XIX.
-{summary omitted}
+*Præceptum hîc I. habetur de Urbibus refugii tribus in terra seligendis; & addendis tribus alijs, aucto termino. à v. 1. II. De non movendo termino. à v. 14. III. De Testibus in judicio adhibendis, examinandis, &, si falsi fuerint, puniendis. à v. 15.*
 Quando exciderit JEHOVAH, DEUS tuus, gentes, quarum JEHOVAH, DEUS tuus, daturus (est) tibi terram; expulerisque eas, & habitaveris in urbibus earum & in domibus earum:
 <!-- p. 271 | phys 295 | good -->
 2. [a] Tres urbes separabis tibi, in medio terræ tuæ, quam JEHOVAH, DEUS tuus, daturus (est) tibi ad possidendum eam.
@@ -644,7 +644,7 @@ meant sibi; nec addant facere ampliùs juxta verbum malum hoc in medio tui.
 21. Non enim parcet oculus tuus: (sed) [g] anima pro anima, oculus pro oculo, dens pro dente, manus pro manu, pes pro pede (esto.)
 
 ## CAP. XX.
-{summary omitted}
+*Præscribitur I. modus Jisraëlitis exeundi in bellum. à v. 1. II. Oppugnandi urbes hostiles longiùs dissitas. à v. 10. III. Evertendi urbes Canaanæas. à v. 16. IV. Parcendi arboribus fructiferis in obsidionibus urbium v. 19. 20.*
 QUando exibis in bellum contrà hostes tuos, viderisque equum & currum, (&) populum multum præ te: non timebis tibi ab illis: quia JEHOVAH, DEUS tuus, tecum (est;) qui ascendere fecit te è terra Ægypti.
 2. Quando ergò appropinquabitis ad bellum: accedet Sacerdos, & loquetur ad populum;
 3. Dicetque ad eos; Audi Jisraël, vos (estis) appropinquantes hodiè ad bellum contrà hostes vestros; ne emollescat cor vestrum, neque timeatis vobis, neque trepidetis, neque consternemini coràm illis.
@@ -668,7 +668,7 @@ QUando exibis in bellum contrà hostes tuos, viderisque equum & currum, (&) popu
 20. De qua tamen arbore sciveris, quod non sit arbor cibi; perdes, & excindes eam, ut ædifices vallum contra urbem, quæ tecum gerit bellum, usquedum dejiciatur.
 
 ## CAP. XXI.
-{summary omitted}
+*Traditur I. Expiatio terræ ob inventum confossum ab ignoto homicida. à v. 1. II. Receptio mulieris de hostibus captæ in uxorem, ejusdemq; dimissio. v. 10. III. Prælatio primogeniti ex uxore minùs dilecta. à v. 15. IV. Lapidatio filij parentibus immorigeri. à v. 18. V. Suspensi de ligno ablatio sub vesperam. v. 22. 23.*
 CUm invenietur confossus in terrâ, quam JEHOVAH, DEUS tuus, daturus (est) tibi ad possidendum eam, jacens in agro; nec scietur, quis percusserit eum:
 2. Tum exibunt Seniores tui, & Judices tui, metienturque versùs urbes, quæ circa confossum.
 3. Fiet autem: (quantum ad) urbem proximam confosso; sument Seniores urbis hujus, vitulam bovis, per quam labor non factus, (&) quæ non traxit in jugo;
@@ -700,10 +700,10 @@ osa; fuerit autem filius primogenitus exosæ:
 23. Non pernoctabit cadaver ejus super ligno, sed sepeliendo sepelies eum in die eodem: nam [a] maledictio DEI (est) suspensus: non ergò pollues terram tuam, quam JEHOVAH, DEUS tuus, daturus (est) tibi (in) hæreditatem.
 
 ## CAP. XXII.
-{summary omitted}
+*Leges hoc loco habentur varia. I De rebus proximi amissis, inventis, restituendis. à v. 1. II. De vestibus utriusque sexus non permutandis. à v. 5. III. De nido cum matre non capiendo. v. 6. 7. IV. Ambitu tecti faciendo domui. v. 8. V. Non miscendis diversis generibus. à v. 9. VI. Institis tegumenti. v. 12. VII. Virgine ducta & diffamata, tum innocente, tum rea. à v. 13. IIX. Adulterij pœnâ. v. 22. IX. Comprimente desponsatam in urbe vel agro. à v. 23. X. Comprimente virginem. v. 28. 29.*
 Non videbis [a] bovem fratris tui, aut pecudem ejus, impulsos, & occultabis te ab illis: (sed) reducendo reduces illos fratri tuo.
 2. Si verò non propinquus (sit) frater tuus apud te, aut non nosti eum: colliges id in medium domus tuæ, ut sit tecum, donec quæsiverit id frater tuus; tum restitues id illi.
-3. Sic etiam facies asino ejus: sic etiam facies vesti ejus: sic etiam facies omni rei amissæ fratris tui, quæ amissa fuerit illi, tu verò eam inveneris: non (enim) poteris, te subtrahere.
+3. Sic etiam facies asino ejus: sic etiam facies vesti ejus: sic etiam facies omni rei amissæ fratris tui, quæ amissa fuerit illi, (tu) verò eam inveneris: non (enim) poteris, te subtrahere.
 4. Non videbis [b] asinum fratris tui, aut bovem ejus, jacentes in via, & subtrahes te ab iis: (sed) erigendo eriges cum illo.
 
 5. Non erit vestis viri super muliere: neque induet vir vestem mulieris: nam abominatio (est) JEHOVÆ, DEI tui, quisquis faciens (est) ista.
@@ -741,7 +741,7 @@ Non videbis [a] bovem fratris tui, aut pecudem ejus, impulsos, & occultabis te a
 29. Dabit vir, concumbens cum eâ, patri puellæ, quinquaginta (siclos) argenti; eritque illi in uxorem, pro (eo,) quòd compressit eam, nec poterit repudiare eam omnibus diebus suis.
 
 ## CAP. XXIII.
-{summary omitted}
+*Sequuntur Leges. I. De non ducenda noverca. v. 1. II. De non admittendis vel admittendis in congregationem (1.) contuso. v. 2. (2.) spurio v. 3. (3.) Ammonita & Moabita. à v. 4. (4.) Edomita. v. 8. 9. III. Munditie castrorum in bello. à v. 10. IV. Non concludendo servo in manum domini, v. 16. 17. V. Non ferendo prostibulo & meritorio. v. 18. VI. Non inferendâ in domum DEI mercede meretricis & pretio canis. v. 19. VII. De Usuris. à v. 20. 21. IIX. De votis. à v. 22. IX. De itinere per agrum vel vineam. v. 25. 26.*
 <!-- p. 276 | phys 300 | good -->
 Non accipiet [a] vir uxorem Patris sui: non enim revelabit alam Patris sui.
 2. Non veniet contusus contritione; aut excisus teste, in congregationem JEHOVÆ.
@@ -773,7 +773,7 @@ DEO tuo, non differes exsolvere illud: nam quærendo quæret hoc JEHOVAH, DEUS t
 26. (Sic) cùm [g] veneris in segetem socii tui, abripies spicas manu tua: sed falcem non mittes in segetem socii tui.
 
 ## CAP. XXIV.
-{summary omitted}
+*Leges iterum variæ. I. De non reducenda uxore repudiata. à v. 1. II. De privilegiis novimariti. v. 5. III. Pignore molæ, v. 6. IV. Plagiario, v. 7. V Cavenda lepra. v. 8, 9. VI. Capiendo vel restituendo pignore mutui. à v. 10. VII. De non opprimendis mercenario, peregrino, orphano, vidua, servo, à v. 14. IIX. De Spicilegio, excussione olivarum & racematione. à v. 19.*
 SI duxerit vir uxorem, & cognoverit eam: fiet autem; si non invenerit gratiam in oculis ipsius; eò quòd invenerit in eâ nuditatem rei; ut [a] scribat illi libellum repudii, detque in manum ejus, ac dimittat (sic) eam è domo suâ;
 2. Exeat itaque è domo ipsius, eatque, & fiat alius viri;
 3. Oderit autem eam vir posterior (etiam,) scripseritque illi libellum repudii, ac dederit in manum ejus, atque dimiserit eam è domo sua; aut si moriatur vir posterior, qui duxerat eam sibi in uxorem;
@@ -800,7 +800,7 @@ SI duxerit vir uxorem, & cognoverit eam: fiet autem; si non invenerit gratiam in
 22. Memento enim, quòd servus fueris in terra Ægypti: quamobrem ego (sum) præcipiens tibi ad faciendum verbum hoc.
 
 ## CAP. XXV.
-{summary omitted}
+*Leges aliæ. I. De lite forensi. v. 1. II. Filio impio. v. 2. 3. III. Bove triturante. v. 4. IV. Leviratu præstito vel negato. à v. 5. V. Muliere pudenda viri lædente. v. 11. 12. VI. Justo pondere & mensura. à v. 13. VII. Exscindenda memoria Amaleki. à v. 17.*
 CUm fuerit lis inter viros, accedent ad judicium, ut judicent eos: ubi justificabunt justum, & condemnabunt impium.
 2. Fiet verò: si filius (reus) percussionum (fuerit) impius: dejici eum faciet Judex, & percutiet eum coram se, juxta meritum malitiæ ejus, quoad numerum.
 3. [a] Quadragies (tamen tantùm) percutiet eum, nec addet: ne fortè addat percutiendo eum super istas plagas plures, & vilis habeatur frater tuus in oculis tuis.
@@ -824,7 +824,7 @@ CUm fuerit lis inter viros, accedent ad judicium, ut judicent eos: ubi justifica
 19. Fiet itaque: quum quietem dederit JEHOVAH, DEUS tuus, tibi ab omnibus hostibus tuis circumcirca, in terra, quam JEHOVAH, DEUS tuus, daturus (est) tibi (in) hæreditatem, ad possidendum eam: delebis memoriam [g] Amaleki de-sub cœlo: non oblivisceris.
 
 ## CAP. XXVI.
-{summary omitted}
+*Præscribitur hîc I. Modus offerendi primitias fructuum terræ in loco à DEO electo, cum pia confessione coram Jehovah, & cum lætitia. à v. 1. II. Modus decimas separandi in anno tertio, dandique Levitis & pauperibus. à v. 12. III. Inculcatur mutuum inter Jehovam & populum ipsius fœdus. à v. 16.*
 Fiet etiam: quum veneris in terram, quam JEHOVAH, DEUS tuus, daturus (est) tibi (in) hæreditatem, possederisque eam, & habitaveris in eâ:
 2. Sumes [a] de primitiis omnis fructus terræ, quas adduces de terra tua, quam JEHOVAH, DEUS tuus, daturus (est) tibi; ponesque in calatho, & ibis ad locum, quem elegerit JEHOVAH, DEUS tuus, ad faciendum habitare nomen Suum ibi.
 3. Quumque veneris ad Sacerdotem, qui erit in diebus istis, dices ad eum, indico hodiè JEHOVÆ, DEO tuo, quòd venerim in terram, quam juravit JEHOVAH, Patribus nostris, daturum nobis.
@@ -848,7 +848,7 @@ Fiet etiam: quum veneris in terram, quam JEHOVAH, DEUS tuus, daturus (est) tibi 
 19. Ita daturum te excelsum super omnes gentes, quas fecit, in laudem, & in nomen & in decus; & ut sis populus sanctus JEHOVÆ, DEO tuo; sicuti locutus est.
 
 ## CAP. XXVII.
-{summary omitted}
+*Describitur, quomodo fœdus cum Jehovah in montibus Gerisim & Ebal ineundum. Ubi est I. erectio lapidum in monte Ebal. à v. 1. II. Ædificatio altaris, & oblatio sacrificiorum super illo. à v. 5. III. Inscriptio legis super lapides. v. 8. IV. Obligatio populi ad obedientiam. v. 9. 10. V. Statio tribuum super montibus, sex super Gerisim, & sex super monte Ebal à v. 11. VI. Mutua Levitarum & populi responsio. à v. 14.*
 Posteà præcepit Moses & Seniores Jisraëlis populo, dicendo; custodi omne præceptum, quod ego (sum) præcipiens vobis hodiè.
 2. Fiet ergò: In die, quo transibitis Jordanem in terram, quam JEHOVAH, DEUS tuus, daturus (est) tibi; eriges tibi lapides magnos, & incrustabis eos calce:
 3. Deinde scribes super illos omnia verba legis hujus; quum (nimirum) transiveris; ut venias in terram, quam JEHOVAH, DEUS tuus, daturus (est) tibi; terram fluentem lacte & melle; quemadmodum locutus est JEHOVAH, DEUS Patrum tuorum, tibi:
@@ -879,7 +879,7 @@ Sacerdotes Levitæ, ad universum Jisraëlem, dicendo; Ausculta, & audi, ô Jisra
 26. Maledictus, qui non stabiliverit verba Legis hujus, ad faciendum illa: dicetque omnis populus; Amen.
 
 ## CAP. XXVIII.
-{summary omitted}
+*Proponuntur hoc Capite populo Jisraëlitico. I. Promissiones omnis generis, tum spirituales, tum corporales, si præceptis divinis obediverint, eaq; fecerint. à v. 1. II. Comminationes pœnarum variarum gravissimæ, si præceptis divinis non obediverint, eaq; neglexerint. à v. 15.*
 Fiet ergò: si obediendo [a] obediveris voci JEHOVÆ, DEI tui, custodiendo ad faciendum omnia præcepta ejus, quæ ego (sum) præcipiens tibi hodiè: dabit te JEHOVAH, DEUS tuus, excelsum super omnes gentes terræ.
 2. Venient enim super te omnes benedictiones hæ, & assequentur te; si (nimirum) obediveris voci JEHOVÆ, DEI tui.
 3. Benedictus tu (eris) in urbe; & benedictus tu in agro.
@@ -956,7 +956,7 @@ ulcere Ægypti, & hæmorrhoidibus, & scabie, & prurigine, ut non possis sanari.
 69. Hæc (sunt) verba fœderis, quod præcepit JEHOVAH Mosi, ad excîdendum cum filiis Israëlis, in terra Moabi; præter fœdus, quod excidit cum illis in Chorebo.
 
 ## CAP. XXIX.
-{summary omitted}
+*Exprobrat Moses populo Israëlitico I. duritiem cordis ad hoc usq; tempus durantem: licet viderint miracula & facta Jehovæ, in Ægypto, in deserto, in Regibus Sichone & Ogo. à v. 1. II. Hortatur ad observantiam fœderis Jehovæ renovati in posterum. à v. 8. III. Comminatur inobedientibus denuò gravissimas, & posteris stupendas pœnas. à v. 17.*
 Porrò clamavit Moses ad universum Israëllem, dixitque ad eos; Vos vidistis [a] omnia, quæ fecit JEHOVAH in oculis vestris, in terra Ægypti; Pharaoni & omnibus servis ejus, & omni terræ ejus:
 2. Tentationes (scilicet) magnas, [b] quas viderunt oculi tui; signa & prodigia magna illa:
 3. Non tamen dedit JEHOVAH vobis [c] cor, ad agnoscendum, & oculos ad videndum, ac aures ad audiendum, usque ad diem hunc.
@@ -988,7 +988,7 @@ Porrò clamavit Moses ad universum Israëllem, dixitque ad eos; Vos vidistis [a]
 28. Abscondita (etiam) JEHOVÆ, DEO nostro (nota sunt;) at revelata (sunt dicta) nobis, & filiis nostris in æternum usque, ad faciendum omnia verba legis hujus.
 
 ## CAP. XXX.
-{summary omitted}
+*Moses I. Jisraëlitis, si aliquando in captivitatem & exilium è terra sua abducantur, pœnitentiam autem tandem agant, certam spem veniæ & restitutionis à DEO facit. à v. 1. II. Exceptioni eorum de difficultate præceptorum DEI occurrit. à v. 10. III. Vitam & mortem cum seriâ obtestatione proponit. à v. 15.*
 FIet tamen: quando venerint super te omnia verba hæc, benedictio & maledictio, quæ dedi coràm te; reduxerisque ad cor tuum inter omnes gentes, quò expulerit te JEHOVAH, DEUS tuus;
 2. Ut convertas te ad JEHOVAM, DEUM tuum, obediasque voci Ejus, juxta omne, quod ego (sum) præcipiens tibi hodiè, tu & filii tui, ex toto corde tuo, & ex tota anima tua:
 3. Reducet etiam [a] JEHOVAH, DEUS tuus, captivitatem tuam, & miserebitur tui; ita ut revertatur, & congreget te ex omnibus populis, quò dispersit te JEHOVAH, DEUS tuus.
@@ -1013,7 +1013,7 @@ in extremitate cœlorum; inde (tamen) congregabit te JEHOVAH, Deus tuus, & inde 
 20. Ut ames (nimirum) JEHOVAM, DEUM tuum, ad obediendum voci Ejus, & ad adhærendum Illi: quia Ille (est) vita tua, & longitudo dierum tuorum, ad habitandum super terra, quam juravit JEHOVAH Patribus tuis, Abrahamo, Jizchako, & Jacobo, daturum illis:
 
 ## CAP. XXXI.
-{summary omitted}
+*Moses I. non transiturus Jordanem, ad transeundum & occupandum terram animat tùm populum, tùm Jehoschuam à v. 1. II. Librum Legis scriptum commendat, ejusque lectionem solennem Sacerdotibus & Senioribus. à v. 9. III. DEUS Mosi & Jehoschuæ mandat scribere & docere filios Jisraëlis Canticum contra futuram eorum rebellionem. à v. 14. Ad quod IV. audiendum, post confirmationem Jehoschuæ, & repositionem libri Legis apud Arcam, congregantur Seniores. à v. 23.*
 <!-- p. 288 | phys 312 | good -->
 
 CÆterùm cum ivisset Moses, & locutus fuisset (omnia) verba ista ad universum JIsraëlem:
@@ -1048,7 +1048,7 @@ CÆterùm cum ivisset Moses, & locutus fuisset (omnia) verba ista ad universum J
 29. Novi enim, quòd post mortem meam corrumpendo corrupturi sitis vos, & recessuri à via, quam præcepi vobis; unde obventurum sit vobis malum in extremitate dierum; eò quòd feceritis malum in oculis JEHOVÆ, provocando Eum ad iram per opus manuum vestrarum.
 30. Locutus itaque est Moses in auribus omnis congregationis Jisraëlis verba cantici hujus, usque dum consummavit ea,
 ## CAP. XXXII.
-{summary omitted}
+*Moses I. cum Jehoshua Canticum à DEO mandatum in auribus Seniorum & populi eloquitur. In quo (1) Extollitur Majestas & beneficia DEI erga Jisraëlem. à v. 1. (2) Ingratitudo & rebellio exprobratur populo. à v. 15. (3) Ira & pœna divina prædicuntur. à v. 19. (4) Miseratio & vindicta DEI promittitur. à v. 35. II. Moses canticum universo denuò Jisraëli commendat. à v. 46. III. Jubetur à DEO ascendere in montem Abarim ad moriendum. à v. 48.*
 AUscultate cœli; loquar enim: audiatque terra sermones oris mei.
 2. Defluet (namq;) sicut pluvia doctrina
 <!-- p. 290 | phys 314 | good -->
@@ -1109,7 +1109,7 @@ daturus (sum) filiis Jisraëlis in possessionem:
 51. Proptereà quòd [m] prævaricati estis in Me in medio filiorum Jisraëlis, apud aquas contentionis Kadesch, (in) deserto Zin: proptereà (nimirum) quòd non sanctificastis Me in medio filiorum Jisraëlis.
 52. Nam è regione (quidem) videbis terram: sed eò non venies; in terram (inquam,) quam Ego daturus (sum) filiis Jisraëlis.
 ## CAP. XXXIII.
-{summary omitted}
+*Moses ante mortem suam I. valedicit & benedicit singulis duodecim tribubus Jisraëlis. à v. 1. II. Majestatem Jehovæ extollit, & Jisraëli de singulari gratia, auxilio & protectione ejus gratulatur. à v. 26.*
 CÆterùm hæc (est) benedictio, quà benedixit Moses, vir DEI, filiis Jisraëlis ante mortem suam.
 2. Dixit nimirum; JEHOVAH de Sinai venit, & exortus est de Seir illis; exsplenduit de monte Paran, & venit ex myriadibus sanctitatis; à dextra Ipsius (datus est) ignis legis illis.
 3. Etiam qui amat populos, in [a] Tua manu (sunt) omnes Sancti ejus: illi verò prosternuntur ad pedem Tuum, accipiet de verbis Tuis (quisq.)
@@ -1142,7 +1142,7 @@ CÆterùm hæc (est) benedictio, quà benedixit Moses, vir DEI, filiis Jisraëli
 29. Beatus tu, ô Jisraël! quis sicut tu, populus salvatus per JEHOVAM, (qui) scutum auxilii tui, & qui gladius magnificentiæ tuæ! ac fallentur hostes tui circà te; tu verò super excelsa eorum calcabis.
 
 ## CAP. XXXIV.
-{summary omitted}
+*Moses I. in montem Nebo ad Jehovam ascendit. v. 1. Qui ipsi II. inde totam terram Canaan ostendit. v. 1. 2. 3. 4. Posteà III. Moses ibi moritur, & à DEO sepelitur ipso. v. 5. 6. 7. IV. A populo Jisraëlitico lugetur, succedente ipsi Jehoshua. v. 8. 9. V. Encomium Mosis à v. 10.*
 DEinde ascendit Moses ex planitiebus Moabi super, montem Nebo, (qui) caput Pisgæ, qui versùs Jerichuntem: ubi [a] ostendit illi JEHOVAH totam terram, Gileadem, usque ad Danem;
 2. Et omnem Naphthali, ac terram Ephrajim & Menascheh; omnem etiam terram Jehudæ, usque ad mare posterius;
 3. Item meridiem, & planitiem, (&) vallem Jerichuntis, urbis palmarum, usque ad Zoár:

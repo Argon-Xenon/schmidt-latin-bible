@@ -4,7 +4,7 @@
 # JEREMIÆ.
 
 ## CAPUT I.
-{summary omitted}
+*Partes hoc Caput habet duas. I. Est titulus Libri. In quo Prophetæ nomen: Auctor primarius, & secundarius: ut & terminus Prophetationis & Ministerij. à v. 1. II. Prophetæ Vocatio, secundùm suas circumstantias. à v. 4.*
 <!-- p. 69 | phys 963 | good -->
 Verba Jeremiæ, filii Chilkijæ, de Sacerdotibus, qui in Anathoth, in terra Benjaminis.
 2. Ad quem factum est verbum JEHOVÆ in diebus Josijæ, filii Amonis, Regis Juhudæ: in tertio decimo anno, ex quo regnavit.
@@ -27,7 +27,7 @@ Verba Jeremiæ, filii Chilkijæ, de Sacerdotibus, qui in Anathoth, in terra Benj
 19. Ut pugnent (quidem) contra te; sed non prævaleant tibi; quia tecum Ego [dictum JEHOVÆ,] ad eripiendum te.
 
 ## CAP. II.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet primam Jeremiæ adversus populum Judaicum concionem Legalem, in quâ ipsi futurum DEI judicium & pœnam indicat. à v. 1. II. Habet populi Judaici objectionum quinque solutionem. à v. 10.*
 Porrò factum est verbum JEHOVÆ ad me, dicendo.
 <!-- p. 70 | phys 964 | good -->
 2. Eundo (ito,) & clamato in auribus Hierosolymæ, dicendo: Sic dixit JEHOVAH; Recordatus sum tibi misericordiam Juventutis tuæ, amorem desponsationum tuarum: quum ivisti post Me in deserto, in terra non consita.
@@ -70,7 +70,7 @@ Mihi (in) palmites degeneres vitis alienæ?
 37. Etiam ex illa exibis, & manus tuæ (erunt) super capite tuo; eò quòd abominatus est JEHOVAH præsidia tua; neque prosperaberis illis.
 
 ## CAP. III.
-{summary omitted}
+*Duas hoc Caput habet partes, juxta duas ipsius promissiones. Habet enim I. exprobrationem quidem impœnitentiæ Judæorum: quibus tamen pœnitentibus promittitur gratia. à v. 1. Habet II. concionem ejusdem argumenti tempore Josiæ editam. à v. 6.*
 Dicere (solent:) En! (si) dimiserit [a] vir uxorem suam, & abiverit ab eo, fueritque viro alii: num revertetur ad eam denuò? nonne profanando profanabitur terra ista? sed tu scortata es (cum) sociis multis: revertere tamen ad Me; dictum JEHOVÆ:
 2. Tolle oculos tuos ad colles, & vide: ubi non stuprata es? super viis
 <!-- p. 72 | phys 966 | good -->
@@ -103,7 +103,7 @@ est, fletus precum filiorum Jisraëlis: quòd perverterint viam suam, obliti sin
 25. Jacemus in pudore nostro, & operit nos ignominia nostra; quia JEHOVÆ DEO nostro peccavimus nos, & Patres nostri; à pueritia nostra usque ad diem hunc; nec obedivimus voci JEHOVÆ DEI nostri.
 
 ## CAP. IV.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. In I. Judæi ad pœnitentiam revocantur. v. 1. 2. 3. 4. 14. In II. pœnæ impœnitentibus prædicuntur, per totum reliquum Caput.*
 SI reverti vis, Jisraël, [dictum JEHOVÆ;] ad Me revertere (rectè:) & si vis removere abominationes tuas à faciebus Meis, ne vacilla.
 2. Et jura per Vivum JEHOVAM, in veritate, in judicio, & in justitia: & (dic:) benedicent sibi in Eo gentes, & in Eo gloriabuntur.
 3. Sic namq; dixit JEHOVAH viro Jehudaæ, & Hierosolymæ; [a] novate vobis novale: neque serite inter spinas.
@@ -139,7 +139,7 @@ Dane; & audiri facientis iniquitatem è monte Ephrajimi :
 31. Vocem namque quasi ægrotantis audivi; angustiam, quasi primogenitum parturientis; vocem filiæ Zijonis, (quæ) suspirat, expandit manus suas; Væ jam mihi; quia delassata est anima mea occisoribus.
 
 ## CAP. V.
-{summary omitted}
+*Partes hujus Capitis sunt quinq;. I. Agit de peccato infidelitatis, & injustitiæ seu impietatis. à v. 1. II. De peccato idololatriæ & apostasiæ ad Deos alienos. v. 7. III. De peccato scortationis corporalis. v. 7. 8 9. IV. De peccato perfidiæ, & abnegationis Jehovæ per contemtum verbi Illius. à v. 9. V. De mendacio Prophetarum, dominio Sacerdotum, approbatione populi. à v. 30.*
 Discurrite per plateas Hierosolymæ, & videte, quæso, ac cognoscite, quæriteq; in vicis ejus ; si inveniatis virum; si sit faciens judicium, quærens veritatem : tum condonabo illi.
 2. Et si, per Vivum JEHOVAM, dixerint, utique per mendacium jurant.
 3. (At) ô JEHOVAH, oculi Tui nonne ad veritatem ? percussisti eos, sed non indoluerunt: consumsisti eos, renuerunt (tamen) accipere disciplinam: obfirmarunt facies suas præ petra; renuerunt converti.
@@ -177,7 +177,7 @@ timeamus, agite, JEHOVAM DEUM nostrum, dantem [g] pluviam, & imbrem tempestivum 
 31. Prophetæ prophetarunt mendacium; & Sacerdotes dominantur per manus suas, (per vim s. violenter;) & populus Meus amant ita: quid verò facietis (facient) posteriori tempori ejus?
 
 ## CAP. VI.
-{summary omitted}
+*Partes hoc Caput habet quatuor. I. Est Judææ & Hierosolymæ prædicta devastatio. à v. 1. II. Hierosolymorum & Judææ ad pœnitentiam invitatio. à v. 8. III. Jehovæ adversus populum querela. à v. 16. IV. Populi à DEO facta probatio. à v. 27.*
 Convenite, filii Benjaminis, è medio Hierosolymæ, & in Thekoa clangite buccinâ, ac super Beth-Kerem accendite incendium [attollite signum elatum:] quia malum prospicit ex septentrione, & confractio magna.
 2. Formosæ & delicatæ assimilabo filiam Zijonis.
 3. Ad eam venient pastores, & greges eorum; figent contra eam tentoria circumcirca, depascent vir spatium suum.
@@ -212,7 +212,7 @@ habitatores terræ; dictum JEHOVÆ.
 30. (Ideò) argentum reprobatum vocabunt eos: quia reprobavit JEHOVAH eos.
 
 ## CAP. VII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt: juxta duas Prophetæ in eo contentas conciones. Quarum I. Habet (1) adhortationem populi Judaici ad pœnitentiam. à v. 1. (2) promissionem pœnitentibus factam. à v. 3. (3) exceptionum refutationem. à v. 4. II. Habet (1) populi reprehensionem. v. 28. (2) pœnam. v. 29. sqq. (3) pœnæ causas. v. 30. 31.*
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, dicendo;
 <!-- p. 78 | phys 972 | good -->
 2. Sta in porta domus JEHOVÆ, & proclama ibi verbum hoc, & dic; Audite verbum JEHOVÆ universa Jehuda, intrantes per portas has, ad incurvandum vos JEHOVÆ:
@@ -252,7 +252,7 @@ addite super sacrificia vestra, & comedite carnem.
 34. Cessare [h] insuper faciam ex urbibus Jehudæ, & ex plateis Hierosolymæ, vocem gaudii, & vocem lætitiæ; vocem sponsi, & vocem sponsæ: quia in vastitatem evadet terra.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes hujus Capitis sunt quatuor. I. Est superioris Concionis de pœnis Judæorum idololatricorum continuatio. à v. 1. II. Nova de impœnitentia Judæorum concio. à v. 4. III. Pœna impœnitentiæ. à v. 12. IV. Prophetæ super captivis lamentatio. à v. 19.*
 IN tempore isto [dictum JEHOVÆ,] extrahent ossa Regum Jehudæ, & ossa Principum ejus, & ossa Sacerdotum, & ossa Prophetarum, & ossa habitatorum Hierosolymæ è sepulcris eorum:
 2. Et expandent ea soli, & lunæ, & omni exercitui cœlorum, quæ adamaverant, & quibus serviverant, & post quæ iverant, & quæ quæsiverant, & quibus se incurvaverant: non colligentur, neque sepelientur; in stercus super faciebus terræ erunt.
 3. Prætereà eligetur mors præ vita omnibus reliquiis, qui relinquentur de familia prava hac in omnibus locis reliquis, quo expulero eos; dictum JEHOVÆ Zebaoth.
@@ -280,7 +280,7 @@ num avertuntur, ut non revertántur?
 23. Quis dabit caput meum (esse) aquas? & oculum meum scaturiginem lachrymæ? ut deplorem diu noctuque confossos filiæ populi mei.
 <!-- p. 81 | phys 975 | good -->
 ## CAP. IX.
-{summary omitted}
+*Caput hoc Partes habet quatuor. In I. Propheta sibi ipsi ad querelam de calamitatibus Judæorum superiorem respondet. à v. 1. In II. calamitates populi proponuntur & prædicuntur à v. 6. sparsim. In III. excitantur tum intelligentes. v. 11. sqq. tum lamentantes. v. 9. 16. sqq. In IV. est seria concio, constans dehortatione & adhortatione. à v. 22.*
 Quis dabit me (esse) in deserto; diversorio viatorum? relinquerem enim populum meum, & abirem ab illis: quoniam omnes (sunt) mœchantes, conventus perfidorum.
 2. Qui tendunt linguam suam; arcus eorum (est) mendacium; neq; in veritatem prævaluerunt in terra; quin à malo ad malum exeunt, nec Me noverunt; dictum JEHOVÆ.
 3. Vir à socio suo cavete vobis; & super ullo fratre ne confidite: omnis namque [a] frater supplantando supplantat; & omnis socius calumniatur.
@@ -310,7 +310,7 @@ vestras luctum, & mulier sociam suam lamentationem.
 25. Ægyptum, & Jehudam, & Edomum, & filios Ammonis, & Moabum, & omnes abscissos anguli, habitantes in deserto: nam omnes gentes (sunt) præputiatæ (carne;) omnis verò domus JIsraëlis præputiati corde.
 
 ## CAP. X.
-{summary omitted}
+*Capitis hujus Partes duæ sunt. I. Est prædictionis futurorum malorum & captivitatis Babylonicæ continuatio. v. 17. 18. 22. II. Judæorum in miseria captivitatis Babylonicæ constitutorum informatio. à v. 1.*
 Audite verbum, quod locutus est JEHOVAH super vobis, ô domus JIsraëlis.
 2. Sic dixit JEHOVAH; viam gentium ne discite, & à signis cœlorum ne consternemini, consternantur namque gentes ab illis.
 3. At statuta gentium vanitas illa: siquidem lignum de silva [a] excidit (aliquis illorum;) (&) opus manuum fabri (excidit illud) per securim.
@@ -341,7 +341,7 @@ Audite verbum, quod locutus est JEHOVAH super vobis, ô domus JIsraëlis.
 25. Effunde [g] furorem Tuum super gentes, quæ non noverunt Te; & super familias, quæ Nomen Tuum non invocant: quoniam comederunt Jacobum, comederunt, inquam, eum, & consumserunt eum, & habitationem ejus devastarunt.
 
 ## CAP. XI.
-{summary omitted}
+*Partes hujus Capitis quatuor sunt. I. Est Concio pœnitentialis. à v. 1. II. Melior Prophetæ informatio. à v. 6. III. Clarior malitiæ Judæorum revelatio. à v. 9. IV. Periculi Jeremiæ ab insidiis virorum Anathoth expositio. à v. 19.*
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, dicendo;
 2. Audite verba fœderis hujus, & loquimini ad virum Jehudæ, & ad habitatores Hierosolymæ.
 3. Et dices ad eos; sic dixit JEHOVAH, DEUS JIsraëlis; [a] maledictus vir, qui non audierit verba fœderis hujus:
@@ -369,7 +369,7 @@ Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, dicendo;
 23. Et reliquiæ non erunt eis; adducam enim malum super viros Anathoth, anno visitationis eorum.
 
 ## CAP. XII.
-{summary omitted}
+*Partes hoc Caput habet tres. I. Est Prophetæ Jeremiæ apud Jehovam querela. à v. 1. II. Nova adversus Judæos prophetia. à v. 7. III. Prophetia contra Judæorum malos vicinos. à v. 14.*
 Justus Tu (es,) ô JEHOVAH, quando contendo Tecum: attamen judicia loquar Tecum: Quare via
 <!-- p. 85 | phys 979 | good -->
 impiorum [a] prosperatur? quieti vivunt omnes perfidè facientes perfidiam.
@@ -391,7 +391,7 @@ impiorum [a] prosperatur? quieti vivunt omnes perfidè facientes perfidiam.
 17. Quòd si non obediverint; evellam gentem hanc evellendo & perdendo, dictum JEHOVÆ.
 
 ## CAP. XIII.
-{summary omitted}
+*Caput hoc Partes habet quatuor: juxta quadruplicem contra populum Israëliticum Prophetiam. I. Prophetia Hieroglyphica, populum Judaicum in cingulo repræsentans. à v. 1. II. Prophetia allegorica eundem in utribus figurans. à v. 12. III. Prophetia brevissima contra Regem & Reginam. v 18. IV. Prophetia contra tribum Juda, Hierosolymam & urbes ejus. à v. 19.*
 Sic dixit JEHOVAH ad me; (ito) eundo, & emito tibi cingulum lini,
 <!-- p. 86 | phys 980 | good -->
 & ponito ipsum super lumbos tuos: sed per aquam non duces illud.
@@ -424,7 +424,7 @@ Sic dixit JEHOVAH ad me; (ito) eundo, & emito tibi cingulum lini,
 27. O adulteria tua, & hinnitus tui, scelus scortationis tuæ! super collibus in agro vidi abominationes tuas: Væ tibi, Hierosolyma! non mundaberis; quousque adhuc?
 
 ## CAP. XIV.
-{summary omitted}
+*Partes hujus Capitis sunt sex. I. Est prophetia de siccitate & fame ingenti. à v. 1. II. Prophetæ pro populo suo intercessio. à v. 7. III. Jehovæ ad intercessionem Prophetæ responsum. à v. 10. IV. Prophetæ ad responsum Jehovæ exceptio. v. 13. V. Jehovæ ad exceptionem Prophetæ responsum. à v. 14. VI. Iterata Prophetæ intercessio. à v. 19.*
 Quod factum est verbum JEHOVÆ ad Jeremiam super verbis siccitatis.
 2. Luxit Jehuda, & portæ ejus languescentes factæ; atrati sunt usque in terram; & clamor Hierosolymæ ascendit (in cœlum.)
 3. Nam magnates eorum miserunt minores suos aquæ causa: (sed) venerunt ad foveas, nec invenerunt aquas: (ideò) reversa sunt vasa eorum vacua; pudefacti sunt, & ignominia affecti, ac obtexerunt caput suum.
@@ -451,7 +451,7 @@ gladium, & fames non erit vobis; sed pacem veritatis dabo vobis in loco hoc.
 22. Num (sunt) inter vanitates gentium reddentes pluviam? aut num cœli dabunt imbres? Nonne Tu (es) Ille, JEHOVAH DEUS noster, ut expectemus Te? quia Tu fecisti omnia ista.
 
 ## CAP. XV.
-{summary omitted}
+*Tres sunt hujus Capitis partes. I. Habet responsum Jehova ad iteratam sup. cap. Prophetæ intercessionem. à v. 1. II. Prophetæ adversus Judæos apud Jehovam querelam. III. Prophetæ preces pro vindicta ab hostibus. à v. 15.*
 Prætereà dixit JEHOVAH ad me; si staret Moses & Samuel coram Me: non (foret) anima Mea erga populum hunc: (quare) ejice (eos) àcùm facie Mea, ut exeant.
 2. Eritque, si dixerint ad te; quo exibimus: dices ad eos: sic dixit JEHOVAH; qui [a] ad mortem (pestem,) ad mortem (pestem;) & qui ad famem, ad famem; & qui in captivitatem, in captivitatem (exeant.)
 3. Visitabo enim super eos quatuor generibus (pœnæ,) dictum JEHOVÆ; gladio ad occidendum, & canibus ad trahendum; & avibus cœlorum, & bestiis terræ ad devorandum & ad perdendum.
@@ -477,7 +477,7 @@ retrorsum ivisti: ideò inclinavi manum Meam contra te, ut perdiderim te: lassus
 21. Et liberabo te è manu malorum, & redimam te è manu violentorum.
 
 ## CAP. XVI.
-{summary omitted}
+*Partes hoc Caput habet quatuor. I. Est Prophetia comminatoria triplici ad Prophetam mandato constans. à v. 1. II. Causæ prophetiæ istius revelatio. à v. 10. III. Prophetiæ ejusdem expositio. à v. 16. IV. Prophetæ ad Jehovam confessio. à v. 19.*
 Porrò factum est verbum JEHOVÆ ad me, dicendo:
 2. Non accipies tibi uxorem, neq; erunt tibi filii aut filiæ in loco hoc:
 3. Sic namque dixit JEHOVAH super filiis, & super filiabus, qui nascuntur
@@ -504,7 +504,7 @@ in loco hoc; & super matribus eorum, quæ pariunt eos; & super patribus eorum, q
 21. Quare, ecce, Ego (ero) notificans iis hac vice; notificabo (inquam) iis manum Meam & potentiam Meam; ut cognoscant, quòd Nomen Meum (sit) JEHOVAH.
 
 ## CAP. XVII.
-{summary omitted}
+*Capitis hujus Partes sunt tres. In I. continuatur prophetia capitis præcedentis. à v. 1. In II. est prophetia contra confidentes super hominibus & humanis. à v. 5. In III. est nova prophetia adversus sabbati profanationem. à v. 19.*
 Peccatum Jehudæ scriptum est stylo ferri, (imò) scalpro adamantis; Sculptum est super tabulam cordis eorum,& in cornua altarium vestrorum
 2. Sicut recordor filiorum eorum, altarium eorum, & lucorum eorum, cum arbore viridi, (quæ) super collibus altis.
 3. O Mons mi in agro, (omnes) facultates tuas, omnes thesauros tuos in prædam dabo; (&) excelsa tua, propter peccatum in omnibus terminis tuis.
@@ -536,7 +536,7 @@ Tu novisti: eloquium labiorum meorum coram faciebus Tuis fuit.
 27. Quòd si non obediveritis Mihi, ut sanctificetis diem Sabbati, & ut non portetis onus, & intretis per portas Hierosolymæ in die Sabbati: incendam ignem in portis ejus, qui comedet palatia Hierosolymæ, nec extinguetur.
 
 ## CAP. XIIX.
-{summary omitted}
+*Partes hujus Capitis sunt duæ. I. Est prophetia per Jeremiam in domo figuli edita. à v. 1. II. Prophetæ Jeremiæ adversus Judæos querela de structis insidiis. à v. 18.*
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, dicendo;
 2. Surge & descende (in) domum figuli: ibi enim audire faciam te verba Mea.
 3. Descendi itaque (in) domum figuli; cum, ecce, ille fecit opus super tabula.
@@ -564,7 +564,7 @@ aut contra regnum, ad evellendum, & ad destruendum, & ad perdendum.
 23. Tu verò JEHOVAH nosti omne consilium eorum contra me ad mortem (cædem:) ne (itaq;) expies iniquitatem eorum, & peccatum eorum à-coram Te ne deleas; sed sint impulsi coram Te; in tempore iræ Tuæ age cum eis.
 
 ## CAP. XIX.
-{summary omitted}
+*Partes hujus Capitis sunt duæ. I. Prophetia Jeremiæ in valle ben-Hinnom edita. à v. 1. II. Prophetia Jeremiæ in templo. v. 14. 15.*
 Sic dixit JEHOVAH; (ito) eundo, & emito (tibi) lagenam figuli testæ (figulinæ,) (tuito) & de Senioribus populi, & de Senioribus Sacerdotum:
 2. Et exi ad vallem filii Hinnomi, quæ (est) ante portam Charsith, &
 <!-- p. 94 | phys 988 | good -->
@@ -584,7 +584,7 @@ proclama ibi verba, quæ loquar ad te:
 15. Sic dixit JEHOVAH Zebaoth, Deus Jisraëlis; Ecce, Ego (sum) adducens super urbem hanc, & super omnes urbes ejus, omne malum, quod locutus sum contra eam: quia indurarunt cervicem suam, ad non audiendum verba Mea.
 
 ## CAP. XX.
-{summary omitted}
+*Partes Capitis hujus duæ sunt. I. Est actio prophetæ Jeremiæ cum Paschchure. à v. 1. II. Actio Prophetæ Jeremiæ cum DEO. à v. 7.*
 Audivit autem Paschchurus, filius Immeri Sacerdotis, qui erat præfectus primarius in domo JEHOVÆ, Jeremiam prophetantem verba hæc:
 2. Percussit ergò Paschchurus Jeremiam Prophetam, & tradidit eum in carcerem, qui in porta Benjaminis superiori, quæ in domo JEHOVÆ.
 3. Factum tamen est postridie, ut educeret
@@ -609,7 +609,7 @@ Paschchurus Jeremiam ex carcere: sed dixit ad eum Jeremias; Non, Paschchur, voca
 18. Quare ex utero egressus sum, ad videndum laborem & tristitiam, ut consumantur in pudore dies mei.
 
 ## CAP. XXI.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Prophetia à Propheta Jeremia requisitio, per Regem Zedekijam facta. à v. 1. II. Prophetia ad petitionem Regis Zedekijæ requirentis edita, & Zedekijæ per legatos ejus remissa. à v. 3.*
 <!-- p. 96 | phys 990 | good -->
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, quum mitteret ad eum Rex Zedekijas Paschchurum, filium Malkijæ, & Zephanjam, filium Maasejæ, Sacerdotem, dicendo;
 2. Consule, quæso, pro nobis JEHOVAM, quia Nebucadrezar, Rex Babelis, pugnat contra nos: fortè faciet JEHOVAH nobiscum juxta omnia mirabilia sua, ut ascendat à-contra nos.
@@ -627,7 +627,7 @@ Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, quum mitteret ad eum Rex Zed
 14. Visitabo itaque super vos juxta fructum operum vestrorum, dictum JEHOVÆ; & accendam ignem in sylva ejus, qui consumat omnes circuitus ejus.
 
 ## CAP. XXII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est Prophetia generalis ad domum Regis Judæ. à v. 1. II. Habet prophetias speciales contra diversos filios Regis Josijæ. à v. 10.*
 Sic dixit JEHOVAH; descende (in) domum Regis Jehudæ, & loquere ibi verbum hoc:
 2. Ac dic; Audi Verbum JEHOVÆ, ô Rex Jehudæ, qui sedes super throno Davidis; tu, & servi tui, & populus tuus, ingredientes per portas has:
 3. Sic dixit JEHOVAH; [a] facite judicium & justitiam, & eripite spoliatum è manu oppressoris: ac peregrinum (&) pupillum, & viduam ne defraudate, neque vim facite, neq; sanguinem innocentem effundite in loco hoc.
@@ -663,7 +663,7 @@ Jojakimi, Rex Jehudæ, sigillum super manu dextra mea; quòd (inquam) indè avel
 30. Sic dixit JEHOVAH; scribite virum hunc solitarium; virum, (qui) non prosperetur in diebus suis; quia non prosperabitur de semine ejus vir, qui sedeat super throno Davidis, & dominetur amplius in Juda.
 
 ## CAP. XXIII.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est concio contra Pastores, ut vocantur, populi Judaici. à v. 1. II. Concio contra Pseudoprophetas. à v. 9.*
 VÆ [a] Pastoribus, perdentibus, & dispergentibus gregem pascui Mei; dictum JEHOVÆ.
 2. Proptereà sic dixit JEHOVAH, DEUS JIsraëlis, contra Pastores pascentes populum Meum; vos dispersistis gregem Meum, & impulistis eos, neque visitastis eos: (ideò) ecce, Ego (sum) visitans super vos malitiam operum vestrorum; dictum JEHOVÆ.
 3. Ego tamen congregabo reliquias gregis Mei ex omnibus terris, quò dispuli eos, & reducam eas ad caulas earum, ut fœtificent, & multiplicentur.
@@ -710,7 +710,7 @@ reddentes linguam suam, & dicentes; oraculum (est.)
 40. Et ponam super vos ignominiam seculi, & opprobrium seculi, quòd non tradetur oblivioni.
 
 ## CAP. XXIV.
-{summary omitted}
+*Partes hoc Caput habet duas. I. Est Visionis duorum calathorum descriptio. à v. 1. II. Est visionis duorum calathorum expositio. à v. 3.*
 Ostendit mihi JEHOVAH, cùm, ecce, (essent) duæ corbes ficuum, constitutæ ante templum JEHOVÆ; postquam transportaverat Nebucadrezar, Rex Babelis, Jechonjam, filium Jojakimi, Regem Jehudæ, & Principes Jehudæ, & fabrum, & claustrarium ex Hierosolymis, & deduxerat eos Babelem.
 2. Una corbis (erant) ficus bonæ valdè, sicut ficus primitias ferentium; altera autem corbis ficus (erant) malæ valdè, quæ comedi non poterant præ malitia.
 3. Dixit itaq; JEHOVAH ad me; quid tu vides, Jirmejahu? Cui dixi; Ficus: ficus bonæ, (sunt) bonæ valdè; at malæ, (sunt) malæ valdè, quæ non comeduntur præ malitia.
@@ -725,7 +725,7 @@ sic dabo Zedekjam, Regem Jehudæ, & Principes ejus, & reliquias Hierosolymæ, re
 10. Aut mittam in eos gladium, famem & pestem, donec consumentur à-super terra, quam dedi ipsis & Patribus eorum.
 
 ## CAP. XXV.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet prophetiam de divina variorum populorum per Babylonios pœna. à v. 1. II. Prophetiæ hujus per similia & imagines illustrationem. à v. 15.*
 Verbum, quod factum est ad Jeremiam super universum populum Jehudæ, in anno quarto, (qui) Jojakimo, filio Josijæ, Regi Jehudæ: hic annus primus (erat, qui) Nebucadrezari, Regi Babelis.
 2. (Et) quod locutus est Jeremias Propheta super universum populum Jehudæ, & super omnes habitatores Hierosolymæ, dicendo:
 3. A tertio decimo anno, (qui) Josijæ, filio Amonis, Regi Jehudæ, usq; ad diem hunc, hos tres & viginti annos, factum est verbum JEHOVÆ ad me: & locutus sum ad vos matutinando & loquendo; non tamen audivistis.
@@ -770,7 +770,7 @@ potentes gregis; quia impleti sunt dies vestri ad mactandum; & dispersiones vest
 38. Deseruit, sicut leo juvenis, tabernaculum suum: quia redacta est terra eorum in desolationem, propter ardorem defraudationis (defraudati Jehova,) & propter ardorem iræ ejus.
 
 ## CAP. XXVI.
-{summary omitted}
+*Partes Caput hoc tres habet. I. Est Concio Legalis prophetæ contra populum Judaicum. à v. 1. II. Sacerdotum Hierosolymitanorum, falsorum prophetarum, & populi pessimus contra Prophetam Jeremiam conatus: à v. 7. III. Principum Judæ interventio pro propheta. à v. 10.*
 IN principio regni Jojakimi, filii Josiæ, Regis Jehudæ, factum est verbum hoc à-cum JEHOVAH, dicendo;
 2. Sic dixit JEHOVAH; sta in atrio domus JEHOVÆ, & loquere super omnes urbes Jehudæ, ingredientes ad incurvandum se (in) domo JEHOVÆ, omnia verba, quæ præcepi tibi, ad loquendum ad eos; ne diminuas verbum.
 3. Fortè audient, & revertentur vir à via sua prava, ut pœniteat Me mali; quod Ego (sum) cogitans facere illis ob malitiam operum eorum.
@@ -800,7 +800,7 @@ IN principio regni Jojakimi, filii Josiæ, Regis Jehudæ, factum est verbum hoc 
 24. Veruntamen manus Achikami, filii Schaphanis, fuit cum Jeremia, ut non daret eum in manum populi ad occidendum eum.
 
 ## CAP. XXVII.
-{summary omitted}
+*Partes hujus Capitis sunt quatuor. I. Est brevis totius Capitis titulus. v. 1. II. Prophetia Jeremiæ ad diversos Reges missa. à v. 2. III. Prophetia ad Regem Zedekiam, ejusdem argumenti. à v. 12. IV. Similis prophetia ad Sacerdotes & populum, maximè contra falsos prophetas. à v. 16.*
 IN principio regni Jojakimi, filii Josijæ, Regis Jehudæ, factum est verbum hoc ad Jeremiam à-cum JEHOVAH, dicendo:
 2. Sic dixit JEHOVAH ad me; fac tibi vincula & juga; & dato ea super collum tuum;
 3. Deinde mittito ea ad Regem Edomi, & ad Regem Moabi, & ad Regem filiorum Ammonis, & ad Regem Tyri, & ad Regem Zidonis, per manum legatorum, venientium Hierosolymam ad Zedekijam, Regem Jehudæ:
@@ -826,7 +826,7 @@ IN principio regni Jojakimi, filii Josijæ, Regis Jehudæ, factum est verbum hoc
 22. Babelem abducentur, ibique erunt usque ad diem, quo visitavero eos, dictum JEHOVÆ: tum ascendere faciam ea, & reducam ea ad locum hunc.
 <!-- p. 106 | phys 1000 | good -->
 ## CAP. XXIIX.
-{summary omitted}
+*Partes hujus Capitis sunt duæ. I. Habet contentionem Chananja, prophetæ falsi, cum Jeremia, propheta vero. v. 1. II. Prophetiam Jeremiæ contra Chananjam. à v. 12.*
 CÆterùm factum est in eodem anno, in principio regni Zedekijæ, Regis Jehudæ, in anno quarto, in mense quinto; dixit ad me Chananjah, filius Assuris, Propheta, qui de Gibeone, in domo JEHOVÆ, coram oculis Sacerdotum, & universi populi, dicendo;
 2. Sic dixit JEHOVAH Zebaoth, DEUS Jisraëlis, dicendo; fregi jugum Regis Babelis.
 3. Intra adhuc biennium dierum, Ego reducam ad locum hunc omnia vasa domus JEHOVÆ, quæ sumsit Nebucadnezar, Rex Babelis, ex loco hoc, abduxitque ea Babelem.
@@ -846,7 +846,7 @@ CÆterùm factum est in eodem anno, in principio regni Zedekijæ, Regis Jehudæ,
 17. Mortuus itaque est Chananjah Propheta in anno hoc, mense septimo.
 <!-- p. 107 | phys 1001 | good -->
 ## CAP. XXIX.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Est titulus Epistolæ Jeremiæ ad captivos in Babel missæ. à v. 1. II. Epistolæ Exordium. v. 4. III. Res seu contenta Epistolæ. à v. 5.*
 Porrò hæc (sunt) verba epistolæ, quam misit Jeremias Propheta ex Hierosolyma, ad residuum Seniorum migrationis, & ad Sacerdotes, & ad Prophetas, & ad universum populum, quem transportavit Nebucadnezar ex Hierosolyma Babelem:
 2. Postquam exivit Jechonja Rex, & Domina & Eunuchi, Principes Jehuda & Hierosolyma, & faber, & claustrarius ex Hierosolyma:
 3. Per manum Elasa, filii Schaphanis, & Gemarja, filii Chilkijæ, quos misit Zedekija, Rex Jehuda, ad Nebucadnezarem, Regem Babelis, Babelem, dicendo;
@@ -883,7 +883,7 @@ ad verba Mea, [dictum JEHOVÆ] quòd misi ad eos servos Meos, Prophetas, matutin
 32. Proptereà (inquam) sic dixit JEHOVAH: Ecce, Ego (sum) visitans super Schemajam Nechelamitam, & super semen ejus; non erit illi vir habitans in medio populi hujus; neque videbit bonum, quod Ego (sum) facturus populo Meo, dictum JEHOVÆ: quia rebellionem locutus est contra JEHOVAM.
 
 ## CAP. XXX.
-{summary omitted}
+*Caput hoc Partes duas habet. I. Continet brevem totius prophetiæ, hoc & sequenti capite contentæ, inscriptionem seu exordium. à v. 1. II. Incipit ipsam prophetiam, sequenti capite absolvendam. à v. 5.*
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, dicendo;
 2. Sic dixit JEHOVAH, DEUS Jisraëlis, dicendo; scribe tibi omnia verba, quæ locutus eram ad te, super librum.
 3. Quia, ecce, dies (sunt) venturi, [dictum JEHOVÆ] quibus conversurus sum captivitatem populi Mei, Jisraëlis & Jehudæ, dixit JEHOVAH; & reducturus eos in terram, quam dedi patribus eorum, ac hæreditariò possidebunt eam.
@@ -912,7 +912,7 @@ Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, dicendo;
 24. Non avertetur ardor iræ JEHOVÆ, donec fecerit Ille, & donec stabiliverit Ille cogitationes cordis Sui: in posteritate dierum intelligetis illud.
 
 ## CAP. XXXI.
-{summary omitted}
+*Continuat hoc Caput prophetiam sup. Cap. cœptam, habetq; partes septem. I. Est promissio populi Jisraëlitici in gratiam recipiendi. à v. 1. II. Promissio ejusdem congregandi. à v. 8. III. Gentilium ad Jisraëlem congregatio. à v. 10. IV. Determinatio temporis adventûs Messiæ. à v. 15. V. Promissio liberationis Ephrajimi, in specie. à v. 18. VI. Promissio specialis Judæ facta. à v. 23. VII Promissio utriq; domui communis. à v. 27.*
 IN tempore illo [dictum JEHOVÆ] ero in DEUM omnibus familiis Jisraëlis, & illi (Jisraëlitæ) erunt Mihi in populum.
 2. Sic dixit JEHOVAH; invenit gratiam in deserto populus residuorum gladii: (invenit) ire (hoc, ut abiturus sim) ad quietem dandum illi, Jisraël.
 3. (Dicit itaq; ô Jisraël:) Elonginquo JEHOVAH apparuit mihi: & quòd amore seculi (æterno) amaverim te; proptereà (etiam nunc) tracturus sim te (ex) misericordia.
@@ -930,6 +930,8 @@ IN tempore illo [dictum JEHOVÆ] ero in DEUM omnibus familiis Jisraëlis, & illi
 15. Sic dixit JEHOVAH; [b] vox in Ramah (quidem) audita est, (vox) planctus, (vox) fletus amaritudinum: Rachel (est) deplorans filios suos: renuit consolationem accipere super filiis suis; eò quòd non (sit) ullus.
 16. (Sed) sic dixit JEHOVAH (ad eam;) inhibe vocem tuam à fletu, & oculos tuos à lachryma: quia est merces labori tuo, dictum JEHOVÆ; nam revertentur è terra hostis.
 <!-- p. 111 | phys 1005 | good -->
+<!-- v. 17 supplied from Schmidt 1696 1st ed. (MDZ bsb11116211, p. 818, img 842); omitted in 1708 print -->
+17. Estque spes extremitati tuæ, dictum JEHOVÆ, revertentur enim filii in terminum suum.
 18. Audiendo audivi Ephrajimum lugentem; castigasti me, & castigatus sum; sicut vitulus, (qui) non assuetus est: converte me, ut convertar; quia Tu (es) JEHOVAH, DEUS meus.
 19. Post namque, quum conversus fuero (à Te,) pœnitentiam acturus sum; & postquam agnitus fuero (à Te,) plaudam super femur: pudebit me, & pudore etiam suffundar; quia portavi opprobrium juventutis meæ.
 20. Num filius pretiosus Mihi Ephrajimus? num natus deliciarum, quòd postquam locutus fuero contra eum, recordando recordabor (recordari debeo) ejus iterùm? proptereà conturbata sunt viscera Mea illi (erga illum;) miserando miserabor eum, dictum JEHOVÆ.
@@ -958,7 +960,7 @@ Jisraëlis cessabunt, ut non sint gens coram Me omnibus diebus.
 40. Et tota vallis cadaverum, & cineris, & omnes agri usque ad torrentem Kidronis, (&) usque ad angulum portæ equorum, ortum versus, sanctum (erunt) JEHOVÆ: non evelletur, neque evertetur amplius in seculum.
 
 ## CAP. XXXII.
-{summary omitted}
+*Partes hujus Capitis præcipuè duæ sunt. I. Habet prophetiæ titulum. à v. 1. II. Prophetiam super emtione agri Chanameelis editam. In qua continentur (1.) emtionis antecedentia. à v. 6. (2.) ipsæ emtionis contractus. à v. 9. (3.) consequentia contractus emtionis. à v. 16.*
 VErbum, quod factum est ad Jeremiam à-cum JEHOVAH, in anno decimo, (qui) Zedekijæ, Regi Jehudæ: hic annus (erat) octavus decimus annus Nebucadnezaris.
 2. Et tunc exercitus Regis Babelis (erant) obsidentes Hierosolymam; Jeremias autem Propheta fuit conclusus in atrio custodiæ, quæ (in) domo Regis Jehudæ.
 3. Concluserat enim eum Zedekija, Rex Jehudæ, dicendo: quare tu (es) prophetans, dicendo; sic dixit JEHOVAH; Ecce, [a] Ego (sum) dans urbem hanc in manum Regis Babelis, ut capiat eam?
@@ -1010,7 +1012,7 @@ inprimis vir Jehudæ, & habitatores Hierosolymæ:
 44. Agros argento ement, idque scribendo in libello, & obsignando, & attestari faciendo testes; in terra Binjaminis, & in circuitibus Hierosolymæ, & in urbibus Jehudæ, & in urbibus montis (montanis,) & in urbibus planitiei, & in urbibus meridiei: quia convertam captivitatem eorum, dictum JEHOVÆ.
 
 ## CAP. XXXIII.
-{summary omitted}
+*Partes hoc Caput habet tres. I. Brevis est, & titulum habet. v. 1. II. Brevis etiam est, habetq; alloquium DEI ad prophetam, fidem & alacritatem ejus excitans. v. 2. 3. III. Præcipua Capitis pars est, ipsa scil. prophetia à v. 4.*
 Prætereà factum est verbum JEHOVÆ ad Jeremiam secundùm; cum ille adhuc esset conclusus in atrio custodiæ, dicendo;
 2. Sic dixit JEHOVAH, faciens hoc; JEHOVAH formans id, ad stabiliendum id; JEHOVAH (est) Nomen Ejus.
 3. Clama ad Me: respondebo enim tibi; & indicabo tibi magna, & firma, quæ non novisti.
@@ -1045,7 +1047,7 @@ Meum irritant, ut non sit amplius gens coram iis.
 26. Etiam semen Jacobi & Davidis, servi Mei, reprobabo, ut non sumam de semine ejus dominantes super semen Abrahami, Jischaki & Jacobi: reducam enim captivitatem eorum, & miserebor eorum.
 
 ## CAP. XXXIV.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est prophetia ad Regem Zedekijam, de se & urbe Nebucadnezari tradendâ, nisi mori velit. à v. 1. II. Prophetia super negotio dimissionis servorum & ancillarum Hebræarum in libertatem. à v. 8.*
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, cum Nebucadnezar Rex Babelis, & omnis exercitus ejus, & omnia regna terræ dominii potentiæ ejus, & omnes populi pugnarent contra Hierosolymam, & contra omnes urbes ejus, dicendo;
 2. Sic dixit JEHOVAH, DEUS Jisraëlis; (ito) eundo, & dicito ad Zedekijam, Regem Jehudæ; dicito, inquam, ad eum; sic dixit JEHOVAH; Ecce, Ego (sum) traditurus urbem hanc in manum Regis Babelis, & comburet eam igne.
 3. Tu verò non evades è manu ejus, sed capiendo capieris, & in manum ejus traderis, & oculi tui oculos Regis Babelis videbunt, & os ejus cum ore tuo loquetur, ac Babelem venies.
@@ -1072,7 +1074,7 @@ Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, cum Nebucadnezar Rex Babelis
 22. Ecce, Ego (ero) præcipiens, [dictum JEHOVÆ] & reducam eos ad urbem hanc, ut pugnent contra eam, capiantque eam, ac comburant eam igne: urbes autem Jehudæ tradam (in) desolationem, ut non (sit) habitator.
 
 ## CAP. XXXV.
-{summary omitted}
+*Prophetia hujus Capitis partes habet duas. I. Continet rem Jeremiæ cum filiis domus Rechabi gestam, à v 1. II. Verba prophetiæ, occasione istius rei gestæ, edita, à v. 12.*
 
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, in diebus Jojakimi, filii Josijæ, Regis Jehudæ, dicendo:
 2. (Ito) eundo ad domum Rechabitarum, & loquitor ad eos, & ducito eos (in) domum JEHOVÆ, in unum cubiculorum; & bibendum da illis vinum.
@@ -1097,7 +1099,7 @@ filii Rechabi, Patris nostri, quoad omne, quod præcepit nobis: ut non bibamus v
 19. Ideò (inquam) sic dixit JEHOVAH Zebaoth, DEUS JIsraëlis; non excidetur vir Jonadabo, filio Rechabi, stans coram Me omnibus diebus.
 
 ## CAP. XXXVI.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Continet historiam voluminis Prophetiarum scriptarum per Baruchum, & prælectarum. à v. 1. II. Historiam alterius voluminis, loco prioris combusti, scripti per eundem. à v. 27.*
 PRætereà factum est in anno quarto Jojakimi, filii Josijæ, Regis Jehudæ: factum est verbum hoc ad Jeremiam à-cum JEHOVAH, dicendo;
 2. Sume tibi volumen libri, & scribe super illud omnia verba, quæ locutus sum ad te de JIsraële, & de Jehuda, & de omnibus gentibus, à die, (quo) locutus sum ad te, à diebus (nempe) Josijæ usque ad diem hunc:
 3. Fortè audient domus Jehudæ omne malum, quod Ego (sum) cogitans facere illis; ut convertantur vir à via sua mala, & condonem iniquitatem eorum, & peccatum eorum.
@@ -1110,7 +1112,7 @@ PRætereà factum est in anno quarto Jojakimi, filii Josijæ, Regis Jehudæ: fac
 9. Factum autem est in anno quinto Jojakimi, filii Josijæ, Regis Jehudæ, in mense nono : proclamarunt jejunium coram JEHOVAH, omnis populus in Hierosolyma, & omnis populus, ingredientes ex urbibus Jehudæ in Hierosolymam.
 10. Quum ergò legeret Baruchus in libro verba Jeremiæ, (in) domo JEHOVÆ, in cubiculo Gemarjæ, filii Schaphanis, scribæ, in atrio superiori (ad) ostium portæ domus JEHOVÆ novæ, in auribus universi populi :
 11. Audivit Michas, filius Gemarjæ, filii Schaphanis, omnia verba JEHOVÆ desuper libro ;
-12. Descenditque (in) domum Regis, ad cubiculum scribæ ; cum, ecce, (essent) ibi omnes Principes sedentes ; Elischama scriba, & Delaja, filius Schemajæ, & Elnathan, filius Achboris, & Gemarja, filius Schaphanis, & Zedekija, filius Chananijæ, & omnes (reliqui) Principes.
+12. Descenditque (in) domum Regis, ad cubiculum scribæ ; cum, ecce, (essent) ibi omnes Principes sedentes ; Elischama scriba, & Delaja, filius Schemajæ, & Elnathan, filius Achboris, & Gemarja, filius Schaphanis, & Zedekija, filius Chananjæ, & omnes (reliqui) Principes.
 13. Indicavit ergò illis Michas omnia verba, quæ audiverat, cum legeret Baruchus in libro in auribus populi.
 14. Quare miserunt omnes Principes ad Baruchum, Jehudium, filium Nethanjæ, filii Schelemjæ, filii Kuschii, dicendo ; (Quod ad) volumen, in quo legisti in auribus populi, sume illud in manum tuam, & ito. Sumsit ergò Baruchus, filius Nerijæ, volumen in manum suam, venitque ad eos.
 15. Qui dixerunt ad eum ; sede, quæso, & lege illud in auribus nostris : legitque Baruchus in auribus eorum.
@@ -1135,7 +1137,7 @@ hyemis, in mense nono, & focus coram eo ardens.
 32. Jeremias itaque accepit volumen aliud, deditque illud Barucho, filio Nerijæ, scribæ; qui scripsit super illud ex ore Jeremiæ omnia verba libri, quem combussit Jojakimus, Rex Jehudæ, igne: & amplius addita sunt præter illa verba multa, sicut illa.
 
 ## CAP. XXXVII.
-{summary omitted}
+*Habet Caput hoc partes tres. In I est petita à Rege Zedekija intercessio Jeremiæ. a v. 1. In II. Prophetæ Jeremiæ captivitas in domo carceris. a v. 11. In III. Regis Zedekijæ cum prophetæ Jeremia colloquium. a v. 17.*
 CÆterùm regnavit Rex Zedekija, filius Josijæ, loco Chonjæ, filii Jojakimi; quem regnare fecit Nebucadrezar, Rex Babelis, in terra Jehudæ.
 2. Sed non obedivit, ipse & servi ejus, & populus terræ, verbis JEHOVÆ, quæ locutus est per manum Jeremiæ Prophetæ.
 3. Misit quidem Rex Zedekija, Jehuchalem, filium Schelemjæ, & Zephanjam, filium Maasejæ, Sacerdotem, ad Jeremiam Prophetam, dicendo; ora, quæso, pro nobis ad JEHOVAM, DEUM nostrum.
@@ -1161,7 +1163,7 @@ Me; Ecce, exercitus Pharaonis exiens vobis in auxilium, revertetur in terram sua
 21. Præcepit itaque Rex Zedekija, ut constituerent Jeremiam in atrium custodiæ; & (darent) dando illi tractam panis in die è platea pistorum; usque dum consumtus est omnis panis ex urbe: Cæterùm sedit (aliquandiu) Jeremias in atrio custodiæ.
 
 ## CAP. XXXIIX.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Habet prophetæ Jeremiæ persecutionem per confectionem in foveam sordidam, & ex eadem per Ebedmelechum extractionem. à v. 1. II. Regis Zedekijæ cum propheta Jeremia colloquium. à v. 14.*
 QUum autem audivit Schephatja, filius Matthanis, & Gedalja, filius Paschchuris, & Juchal, filius Schelemjæ, & Paschchur, filius Malkijæ, verba, quæ Jeremias (erat) loquens ad universum populum, dicendo;
 2. Sic dixit JEHOVAH; [a] qui manebit in urbe hac, morietur gladio, fame aut peste: qui autem exibit ad Chaldæos, vivet, & erit ipsi anima ipsius in prædam, vivusque (erit.)
 3. (Item:) Sic dixit JEHOVAH; tradendo
@@ -1195,7 +1197,7 @@ tradetur urbs hæc in manum exercitus Regis Babelis, ut capiat eam:
 28. Mansit itaque Jeremias in atrio custodiæ usque ad diem, quo capta est Hierosolyma: Ita autem factum est (res gesta est,) cum caperetur Hierosolyma.
 
 ## CAP. XXXIX.
-{summary omitted}
+*Habet hoc Caput historiam expugnatæ à Chaldæis urbis Hierosolymæ. Habet autem partes tres. In I. continetur antecedens Vrbis diuturna obsidio. à v. 1. In II. describitur ipsa urbis expugnatio. à v. 2. 3. In III. habentur expugnationis consequentia. à v. 4.*
 IN [a]anno nono, (qui) Zedekijæ, Regi Judæ, in mense decimo, venit Nebucadrezar, Rex Babelis, & omnis exercitus ejus ad Hierosolymam, & obsederunt eam.
 2. In undecimo anno, (qui) Zedekijæ, in mense quarto, in nona mensis (die) perrupta est urbs.
 3. Tum venerunt omnes Principes Regis Babelis, sederuntque in porta medietatis; Nergal-Sarezer, Samgar, Nebu, Sarsechim, Princeps Eunuchorum, Nergal-Sarezer, Princeps Magorum, & omne residuum Principum Regis Babelis.
@@ -1219,7 +1221,7 @@ transportavit Nebusaradan, Princeps Satellitum, Babelem.
 18. Nam eripiendo eripiam te, ut per gladium non cadas; sed sit tibi anima tua in spolium; ideo quod confisus es in Me; dictum JEHOVÆ.
 
 ## CAP. XL.
-{summary omitted}
+*Habet hoc Caput Partes duas. I. Continet actorum Nebusaradanis cum Jeremiâ repetitionem ampliorem. à v. 1. II. Recenset Judæorum in Judæa sub Gedalja incrementa. à v. 7.*
 Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, postquam dimisit eum Nebusaradan, princeps Satellitum, ex Ramah; cùm accepisset eum (ex Hierosolyma,) isque vinctus (esset) catenis in medio totius migrationis Hierosolymæ, & Jehudæ, transportandorum Babelem.
 2. Accepit autem Princeps Satellitum Jeremiam, dixitque ad eum; JEHOVAH, Deus tuus, locutus est malum hoc super locum hunc.
 3. Adduxitque, & fecit JEHOVAH, sicut locutus est, quia peccastis JEHO-VÆ, nec obedivistis voci ejus: unde factum est vobis verbum hoc:
@@ -1239,7 +1241,7 @@ Verbum, quod factum est ad Jeremiam à-cum JEHOVAH, postquam dimisit eum Nebusar
 16. Dixit tamen Gedalja, filius Achikami, ad Jochananem, filium Kareachi; ne facias verbum hoc: quia mendacium tu (es) loquens contra Jismaëlem.
 
 ## CAP. XLI.
-{summary omitted}
+*Habet Caput hoc Partes duas. I. Continet facinora Jismaëlis, filij Nethanjæ, in Mizpah perpetrata. à v. 1. II. Habet persecutionem Jismaëlis profugi, à principibus reliquis factam. à v. 11.*
 Factum ergò est in mense septimo: venit Jismaël, filius Nethanjæ, filii Elischamæ, de semine regni, & magnatibus Regis, & decem viri cum eo, ad Gedaljam, filium Achikami, in Mizpam, comederuntque ibi panem unà, in Mizpa.
 2. Sed surrexit Jismaël, filius Nethanjæ, & decem viri, qui fuerunt cum eo, percusseruntque Gedaljam, filium Achikami, filii Schaphanis, gladio, ac occidit eum: quia præfectum fecerat Rex Babelis in terra.
 3. Omnes etiam Judæos, qui fuerunt cum eo, cum Gedalja (nempe,) in Mizpa, & Chaldæos, qui inventi sunt ibi, viros belli, percussit Jismaël.
@@ -1261,7 +1263,7 @@ Factum ergò est in mense septimo: venit Jismaël, filius Nethanjæ, filii Elisc
 18. Propter Chaldæos; quia timuerunt sibi ab his: ideò quòd percussisset Jismaël, filius Nethanjæ, Gedaljam, filium Achikami, quem præfectum fecerat Rex Babelis in terra.
 
 ## CAP. XLII.
-{summary omitted}
+*Capitis hujus Partes duæ sunt. I. Habet interrogationem Jehovæ pro consilio à principibus Judæorum per Jeremiam prophetam factam. à v.1. II. Jeremiæ ad principes & populum de divino responso relationem. à v.8.*
 Tum accesserunt omnes Principes exercituum, inprimis Jochanan, filius Kareachi, & Jesanja, filius Hoschajæ; & omnis populus, à minimo usque ad maximum;
 2. Dixeruntque ad Jeremiam Prophetam; cadat, quæso, deprecatio nostra coram te, ut ores pro nobis ad JEHOVAM, DEUM tuum; pro omnibus
 <!-- p. 127 | phys 1021 | good -->
@@ -1291,7 +1293,7 @@ contra animas vestras [h. e. in exitium animarum :] nam vos misistis me ad JEHOV
 22. Jam ergò sciendo scietis, quòd gladio, fame ac peste morituri sitis in loco, quo voluistis venire, ad peregrinandum ibi.
 
 ## CAP. XLIII.
-{summary omitted}
+*Partes hujus Capitis tres sunt. I. Est responsio principum & reliquiarum ex Judæis ad Jeremiæ relationem responsi divini. à v. 1. II. Iter Judæorum in Ægyptum. à v. 5. III. Prophetia Jeremiæ in Ægypto. à v 7.*
 SEd factum est: cùm absolvisset Jeremias loqui ad universum populum omnia verba JEHOVÆ, DEI eorum, (cùm) quibus miserat eum JEHOVAH, DEUS eorum, ad eos; omnia (inquam) verba hæc:
 2. Dixit Asarja, filius Hoschajæ, & Jochanan, filius Kareachi, & omnes viri contumaces; dicentes ad Jeremiam; mendacium tu (es) loquens; non misit te JEHOVAH, DEUS noster, dicendo; ne veniatis (in) Ægyptum ad peregrinandum ibi:
 3. Sed Baruchus, filius Nerijæ, (est) incitans te contra nos, ut des nos in manum Chaldæorum, ad occidendum nos, vel ad transportandum nos Babelem.
@@ -1307,7 +1309,7 @@ SEd factum est: cùm absolvisset Jeremias loqui ad universum populum omnia verba
 13. Tum confringet statuas domus solis, quæ in terra Ægypti, & domos Deorum Ægypti comburet igne.
 <!-- p. 129 | phys 1023 | good -->
 ## CAP. XLIV.
-{summary omitted}
+*Partes hujus Capitis tres sunt. I. Est concio Jeremiæ prophetica ad omnes Judæos in Ægypto. a v. 1. II. Responsio Judæorum ad concionem Jeremiæ. à v. 15. III. Replica Jeremiæ contra omnes in universum, viros, mulieres, & omnem populum: a v. 20.*
 VErbum, quod factum est ad Jeremiam, ad omnes Judæos, habitantes in terrâ Ægypti; habitantes (nimirum) in Migdol, & in Thachpanchesō, & in Nopho, & in terra Pathrosi, dicendo;
 2. Sic dixit JEHOVAH Zebaoth, DEUS Jisraçlis; vos vidistis omne malum, quod adduxi super Hierosolymam, & super omnes urbes Jehudæ, ita ut illæ, ecce, (sint) desolatio die hoc, nec (sit) in iis habitator:
 3. Propter malitiam eorum, quam fecerunt ad provocandum Me ad iram, eundo ad suffiendum, (&) ad serviendum Diis aliis, quos non noverant, illi; vos & patres vestri.
@@ -1344,7 +1346,7 @@ mulieres stantes, cœtus magnus, & omnis populus, habitantes in terra Ægypti, i
 Regem Ægypti, in manum hostium ejus, & in manum quærentium animam ejus: sicut dedi Zedekijam, Regem Jehudæ, in manum Nebucadrezaris, Regis Babelis, hostis ejus, & quærentis animam ejus.
 
 ## CAP. XLV.
-{summary omitted}
+*Brevem habet Caput hoc prophetiam Jeremiæ ad Baruchum: in qua duæ sunt partes. I. Titulus prophetiæ. v. 1. II. Contenta prophetiæ: tum querela Baruchi. v. 3. tum ad querelam ejus responsio. v. 4. 5.*
 Verbum, quod locutus est Jeremias Propheta ad Baruchum, filium Nerijæ, quum scriberet hic verba hæc super librum ex ore Jeremiæ, in anno quarto, (qui erat) Jojakimo, filio Josijæ, Regi Jehudæ, dicendo;
 2. Sic dixit JEHOVAH, DEUS JIsraëlis, de te, ô Baruche;
 3. Dixisti; heu nunc mihi! quia addit JEHOVAH tristitiam super dolorem meum; laboravi in suspirio meo; sed quietem non inveni.
@@ -1352,7 +1354,7 @@ Verbum, quod locutus est Jeremias Propheta ad Baruchum, filium Nerijæ, quum scr
 5. Tu ergò quæres tibi magna? ne quæras. Nam, ecce, Ego (sum) adducens malum super omnem carnem, dictum JEHOVÆ: sed dabo tibi animam tuam in prædam, super omnibus locis, quò abibis.
 
 ## CAP. XLVI.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Habet titulum duplicem: unum generalem pro hoc & sequentibus Capitibus. v. 1. alterum pro hoc Capite. v. 2. II. Est prophetia contra exercitum Pharaonis Nechonis. à v. 2. III. Cladis Ægyptiacæ prædictio. à v. 13.*
 Quod factum est verbum JEHOVÆ ad Jeremiam Prophetam contra gentes.
 2. [a] Contra Ægyptum: contra exercitum Pharaonis Necho, Regis Ægypti, qui fuit apud fluvium Euphratem in Carchemisch: quem percussit Nebucadrezar, Rex Babelis, in anno quarto Jojakimi, filii Josijæ, Regis Jehudæ.
 3. Disponite scutum & clypeum, & accedite in prælium.
@@ -1385,7 +1387,7 @@ tuam, & clamore tuo impleta est terra: quia fortis in fortem impegit, unà cecid
 28. Tu ne timeas, serve Mi, Jacob, dictum JEHOVÆ: quia tecum Ego (sum;) faciam enim (quidem) consummationem [c] cum omnibus gentibus, quo depuli te; sed tecum non faciam consummationem; tantùm castigabo te juxta judicium; at innocentem relinquendo non relinquam te innocentem.
 
 ## CAP. XLVII.
-{summary omitted}
+*Partes hujus Capitis tres sunt. I. Habet titulum prophetiæ. v. 1. II. Ipsam prophetiam, seu futurorum prædictionem, contra Philisthæos. à v. 2. III. Conclusionem ejus per significationem condolentiæ. à v. 2. 6. 7.*
 Quod factum est verbum JEHOVÆ ad Jeremiam Prophetam [a] contra Philisthæos, antequam percuteret Pharao Gazam.
 <!-- p. 133 | phys 1027 | good -->
 2. Sic dixit JEHOVAH; Ecce, aquæ ascendentes (sunt) à septentrione, quæ fient in flumen inundans, & inundabunt terram plenitudinemque ejus, urbem & habitantes in ea: ut clament homines; & ejulet omnis habitator terræ.
@@ -1396,7 +1398,7 @@ Quod factum est verbum JEHOVÆ ad Jeremiam Prophetam [a] contra Philisthæos, an
 7. (Sed) quomodo quiesces? quum JEHOVAH præceperit illi: ad Aschkelonem, & ad tractum maris, eò (inquam) destinavit illum.
 
 ## CAP. XLIIX.
-{summary omitted}
+*Prophetia Capitis hujus contra Moabum duas habet partes. I. Est devastationis Moabitica prædictio simplex, à v. 1. II. Devastationis Moabitica prædictio figurata. à v. 31.*
 Contra Moabum. Sic [a] dixit JEHOVAH Zebaoth, DEUS Jisraëlis; Væ super Nebo; quia devastata est: pudefacta est, capta est Kirjathajim: pudefacta est Misgab, & consternata.
 2. Non (est) amplius gloria Moabi in Cheschbone; cogitarunt contra eam malum; ite, ut excidamus eam, ut non (sit) gens. Etiam Madmen excideris; post te ibit gladius.
 3. Vox clamoris ex Choronajim; devastatio & confractio magna.
@@ -1449,7 +1451,7 @@ ad mactationem; dictum Regis, JEHOVAH Zebaoth (est) nomen Ejus.
 47. Reducam tamen captivitatem Moabi in extremitate dierum, dictum JEHOVÆ. Hucusque judicium Moabi.
 
 ## CAP. XLIX.
-{summary omitted}
+*Capitis hujus quinq. partes sunt. I. Est prophetia contra filios Ammonis. à v. 1. II. Prophetia contra Edomum de devastatione ejus. à v. 7. III. Prophetia contra Damascum seu regnum Syriæ. à v. 23. IV. Prophetia contra Arabiam & regna Chazoris. à v. 28. V. Prophetia contra Elamum. à v 34.*
 Contra filios [a] Ammonis. Sic dixit JEHOVAH; num filii non (sunt) Jisraëli? num hæres non (est) illi? Quare ergò hæreditavit Rex eorum Gadem, & populus ejus in urbibus illius habitavit?
 2. Proptereà, ecce, dies (sunt) venientes [dictum JEHOVÆ,] quibus audiri faciam contra Rabbath filiorum Ammonis clangorem belli, fietque in acervum desolationis, & filiæ ejus igne comburentur; hæreditabitque Jisraël hæredes suos, dixit JEHOVAH.
 3. Ejula Cheschbon, quia devastata est Aj: clamate filiæ Rabbæ, accingite saccos, plangite, & vagamini inter macerias: quia Rex eorum in exilium abibit, Sacerdotes ejus & Principes ejus simul.
@@ -1496,7 +1498,7 @@ demiserunt se ad habitandum, habitatores Chazoris, dictum JEHOVÆ: quia consulta
 39. Fiet tamen in postremitate dierum; reducam captivitatem Elami, dictum JEHOVÆ.
 
 ## CAP. L.
-{summary omitted}
+*Incipit hoc Caput prophetiam contra Babelem, sequenti capite continuandam: habetq; partes quatuor. I. Generalis quodammodo est, & summa totius prophetiæ. à v. 1. In II. animat Jehovah hostes Babelis ad alacritatem. à v. 14. III. Habet contentionem Jehovæ cum Babele. à v. 31. IV. Habet descriptionem hostis contra Babelem venturi. à v. 41.*
 Verbum, quod locutus est JEHOVAH contra [a] Babelem, contra terram Chaldæorum, per manum Jeremiæ Prophetæ.
 2. Annuntiate inter gentes, & audiri facite, ac tollite signum; audiri facite, nec celate: dicite; capta est Babel, pudefactus est Bel, consternatus est Merodachus; pudefacta sunt idola ejus, consternata sunt simulacra ejus.
 3. Quia ascendit contra eam gens à septentrione; hæc ponet terram ejus in desolationem, ut non sit habitans in ea: ab homine usque ad bestiam se dimoverunt, abiverunt.
@@ -1548,7 +1550,7 @@ JEHOVÆ, DEI nostri, vindictam templi Ipsius.
 46. A voce, capta est Babel, contremuit terra, & clamor inter gentes auditus est.
 
 ## CAP. LI.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. In 1. continuatur prophetia contra Babelem sup. cap. cœpta. à v. 1 per quadruplicem sermocinationem Jehovæ. Quarum (1.) à v. 2. (2.) à (2.) à v. 13. (3.) à v. 21. (4.) à v. 36. cum conclusione DEI. v. 52. In II. est Prophetia Babelem missa. à v. 59.*
 <!-- p. 140 | phys 1034 | good -->
 Sic dixit JEHOVAH; Ecce, Ego (sum) excitans contra Babelem, & contra habitatores cordis insurgentium adversus Me, spiritum perdentem:
 2. Mittamque contra Babelem ventilatores, qui ventilabunt eam, & evacuabunt terram ejus: quia erunt contra eam circumcirca in die mali.
@@ -1623,7 +1625,7 @@ Sic dixit JEHOVAH; Ecce, Ego (sum) excitans contra Babelem, & contra habitatores
 bel, nec resurget; propter malum, quod Ego (sum) adducens super eam, ut deficiant. Huc usque verba Jeremiæ.
 
 ## CAP. LII.
-{summary omitted}
+*Caput hoc Partes duas continet. I. Habet Regnum Zedekijæ, Regis ante captivitatem Babylonicam ultimi, cum excidio urbis Hierosolymæ, ejusq; spoliis. à v. 1. II. Habet Regem Jojachinum è carcere exaltatum. à v. 31.*
 Fllius viginti & unius anni (erat) [a] Zedekija, quum Rex fieret: & undecim annis regnavit in Hierosolyma: nomenque matris ejus (erat) Chamutal, filia Jeremiæ de Libna.
 2. Fecit autem malum in oculis JEHOVÆ; juxta omne, quod fecit Jojakimus.
 3. Nam propter iram JEHOVÆ factum est in Hierosolyma & Jehuda, usque dum projecit eos à-coram faciebus Suis; ut rebellaret Zedekija contra Regem Babelis.

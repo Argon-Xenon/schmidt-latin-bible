@@ -3,7 +3,7 @@
 <!-- p. 277 | phys 1173 | good -->
 # ZEPHANJAH.
 ## CAPUT I.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est Inscriptio libri. v. 1. II. Prophetia contra Jehu-dam & Hierosolymam. à v. 2. (1.) generalis contra idololatras. à v. 4. (2.) specialis contra filios Regis & aulicos. à v. 8. (3.) contra Machtesch & Hierosolymam. à v. 11. (4.) de propinquitate diei mali. à v. 14.*
 
 Verbum JEHOVÆ, quod fa-ctum est ad Zephanjam, filium Kuschii, filii Gedaljæ, filii Amarjæ, filii Chis-kijæ; in diebus Joschijæ, filii Amo-nis, Regis Jehudæ.
 2. Consumendo consumam omnia de-super superficiebus terræ, dictum JEHOVÆ.
@@ -26,7 +26,7 @@ Verbum JEHOVÆ, quod fa-ctum est ad Zephanjam, filium Kuschii, filii Gedaljæ, f
 17. In angustias enim redigam homines, ut eant sicut cœci, eò quòd JEHOVÆ peccarunt: effundaturque sanguis eorum sicut pulvis, & caro eorum sicut stercora.
 18. Tam [c] argentum eorum, quàm aurum eorum non poterit eripere eos in die excandescentiæ JEHO-VÆ; & igne zeli Ejus comedetur tota terra: quia [d] consummationem, & quidem festinatam, faciet cum omnibus habitatoribus terræ.
 ## CAP. II.
-{summary omitted}
+*Caput hoc Partes habet duas. I. Adhortatio populi Judaici ad pœnitentiam in tempore, v. 2. 3. II. Prophetia contra varias gentes. (1.) Philisthæos, à v. 4. (2.) Moabum & Ammonitas, à v. 8. (3.) Æthiopes, v. 12. (4.) Aschurem, à v. 13.*
 EXcutite vos, excutite vos, inquam, ó gens non desiderabilis:
 2. Dum nondum conceptum decretum, (quo) sicut palea transibit dies; dum nondum venit super vos excandescentia iræ JEHOVÆ; dum nondum venit super vos dies iræ JEHOVÆ.
 3. Quærite JEHOVAM omnes mansueti terræ, qui judicium Ejus fecerunt: quærite justitiam, quærite mansuetudinem; fortè abscondemini in die iræ JEHOVÆ.
@@ -46,7 +46,7 @@ vastitas in æternum: reliquiæ populi Mei deprædabuntur eos, & residui gentis 
 15. Talis (erit) urbs lætabunda, habitans securè, dicens in corde suo ; ego (sum,) & præter me non (est alia) amplius. Quomodo (ergo) facta est in vastitatem, cubile feræ, (ut) omnis transiens super ea sibilet, moveat-(que) manum suam?
 
 ## CAP. III.
-{summary omitted}
+*Partes hujus Capitis duæ sunt. I. Est Prophetia contra Judæos impœnitentes, principes & Prophetas. à v. 1. II. Prophetia de conversione & restitutione sub Novo Testamento. à v. 9.*
 VÆ (tibi,) inquinata & polluta, urbs opprimens.
 2. Non (enim) audivit vocem, non admisit disciplinam: in JEHOVAH non confisa est, (&) ad DEUM suum non accessit.
 3. [a] Principes ejus in medio ejus (sunt) leones rugientes : Judices ejus (sunt) lupi vesperæ, (qui) non exosfant usque ad matutam.

@@ -3,7 +3,7 @@
 <!-- p. 371 | phys 395 | good -->
 # I. SAMUELIS.
 ## CAPUT I.
-{summary omitted}
+*Narratur I. consuetudo Elkanæ Ephrathæi, ascendendi ad domum Jehovæ cum duabus uxoribus, Channah & Peninnah, hujusq; liberis. à v. 1. Ex quo II. cùm aliquando ascenderet, Channah ab æmula contristata exoravit à Jehovah cum voto filium. à v. 7. Domum ergò III. reversa concepit peperitq; filium, quem vocavit Schemuelem. à v. 19. Quem IV. ex voto post ablactationem ad domum DEI cum sacrificiis deduxit, ibid; in ministerium DEI sub Eli, sacerdote magno, reliquit. à v. 21.*
 ET fuit Vir unus de Ramathajim Zophim de monte Ephrajim; nomen autem ejus (erat) Elkanah, filius Jerochami, filii Elihu, filii Tochu, filii Zuph, Ephrathæus.
 2. (Erant)que illi duæ uxores: nomen unius Channah; & nomen alterius Peninnah: erantque Peninnæ liberi; Channæ verò non (erant) liberi.
 3. Ascendit autem Vir hic ex urbe sua de anno in annum, ad adorandum, & ad sacrificandum JEHOVÆ Zebaoth in Schilunte: ibi verò duo filii Eli, Chophni & Pinehas, (erant) Sacerdotes JEHOVÆ.
@@ -36,7 +36,7 @@ Non, Domine mi; mulier gravata spiritu ego (sum:) vinum enim & siceram non bibi;
 28. Ideoque ego comodabo eum JEHOVÆ: omnibus diebus, quibus victurus est, ille (erit) commodatus JEHOVÆ. Adoravitque ibi JEHOVAM.
 
 ## CAP. II.
-{summary omitted}
+*Channah I. cum gratiarum actione pro filio Jehovam devotè extollit. à v. 1. Filii II. Eli viri Belialis erant, & gravissimè peccabant circa sacrificia Jehovæ à v. 12. At III. Schemuel optimè se gessit: cujus parentibus etiam Jehovah plures dedit liberos. à v. 18. Eli IV. filios suos nimis leviter castigat à v. 22. Proptereà V. à Viro DEI reprehenditur, illiq; interitus filiorum, & mala domui ejus prædicuntur à v. 27.*
 Oravit autem Channah, dixitque; Exultavit cor meum in JEHOVAH: exaltavit se cornu meum in JEHOVAH: dilatatum est os meum contra inimicos meos; quia lætata sum in salute Tua.
 2. Non (est) sanctus sicut JEHOVAH; quia non (est) præter Te; & non (est) petra sicut DEUS noster.
 3. Ne multiplicate, loquimini altum, altum: exeat antiquum ab ore vestro: quia DEUS scientiarum JEHOVAH; & ipsi succedunt opera.
@@ -71,7 +71,7 @@ Sed non audiverunt vocem patris sui, quòd vellet JEHOVAH eos occidere.
 
 27. Venit itaque Vir DEI ad Eli, dixitque ad eum; sic dixit JEHOVAH; An(non) revelando revelavi me domui patris tui, quum essent in Ægypto apud domum Pharaonis?
 28. Et elegi eum ex omnibus tribubus Jisraëlis Mihi in Sacerdotem, ad ascendere faciendum super altari Meo, (&) ad suffiendum suffimentum; ad portandum Ephodum coràm me? dedique domui patris tui omnia ignita filiorum Jisraëlis?
-29. Quare (ergò) calcitrastis contra sacrificium Meum, & contra munus Meum, quod præcepi (in) habitaculo? Et honorasti filios tuos præ Me, ad saginandum vos ex primitiis omnis muneris Jisraëlis, (quæ populo Meo?)
+29. Quare (ergò) calcitrastis contra sacrificium Meum, & contra munus Meum, quod præcepi (in) habitaculo? Et honorasti filios tuos præ Me, ad saginandum vos ex primitiis omnis muneris Jisraëlis, (quæ) populo Meo?
 30. Proptereà dictum JEHOVÆ, DEI Jisraëlis; dicendo [c] dixeram; domus tua, & domus patris tui ambulabunt coràm me, usque in seculum: nunc autem dictum JEHOVÆ; Absit (istud) à Me: quia honorantem Me, honorabo; sed spernentes Me, spreti erunt.
 31. Ecce, dies venientes (sunt,) quibus excidam brachium tuum, & brachium domus Patris tui, ut non sit senex in domo tuâ:
 32. Videbisque angustiam in habitaculo (Meo) in omnibus, quibus benefacturus est (DEUS) Jisraëli: neque erit senex in domo tuâ omnibus diebus.
@@ -81,7 +81,7 @@ Sed non audiverunt vocem patris sui, quòd vellet JEHOVAH eos occidere.
 36. Eritque; omnis residuus, in domo tua, veniet, ad incurvandum se illi pro nummo argenti, & (pro) tortâ panis, dicetque (ei:) coopta me, quæso, in aliquod Sacerdotiorum, ad comedendum frustum panis.
 
 ## CAP. III.
-{summary omitted}
+*Schemueli I. ministranti Jehove in Schilunte coràm Eli Jehovah revelari incipit: qui ab ipso nescio pro Eli habetur. à v. 1. Sed II. ab Eli informatus, Jehove respondet, & ab hoc prophetiam contra Eli & domum ejus accipit. à v. 10. Quam III. Eli à Schemuele reticente exquirit, & judicio Jehove se submittit. à v. 16. Jehovah verò IV. Schemueli apparere pergit, & quæri à Jisraële, in Schilunte. à v. 19.*
 Puer itaque Schemuel ministrabat JEHOVÆ coràm Eli. Verbum autem JEHOVÆ fuit rarum in diebus illis; non erat visio multiplicata.
 2. Cæterùm factum est in die isto: cum Eli jaceret in loco suo [oculi autem ejus cœperunt esse caligantes, nec poterat videre;]
 3. Et lucerna DEI nondum extincta esset; ac Schemuel cubaret, in templo JEHOVÆ, ubi (erat) arca fœderis:
@@ -108,7 +108,7 @@ Puer itaque Schemuel ministrabat JEHOVÆ coràm Eli. Verbum autem JEHOVÆ fuit r
 21. Perrexit itaque JEHOVAH apparere in Schilunte: quoniam revelavit se JEHOVAH Schemueli in Schilunte per verbum JEHOVÆ.
 
 ## CAP. IV.
-{summary omitted}
+*Bellum I. oritur inter Jisraëlem & Philisthæos: in quo Jisraël stragem patitur. v. 1, 2. Unde II. Seniores Jisraëlis Arcam fœderis cum filiis Eli in castra deducunt applaudentea. à v. 3. Ob cujus III. adventum Philisthæi valdè cohorrescunt; ad fortitudinem tamen se invicem cohortantur. à v. 6. Unde IV. fit pugna: in qua Jisraël caditur filii Eli duo moriuntur, & arca capitur. à v. 10. V. Quo nuntio Schiluntem allato urbs perturbatur, Eli cervicem casu frangit, & nurus ejus in partu filii perit. à v. 12.*
 Impletum autem est verbum Schemuëlis toti Jisraëli. Exivit enim
 <!-- p. 376 | phys 400 | good -->
 Jisraël adversus Philisthæos in bellum, castraque metati sunt juxta Eben-Eser: Philisthæi autem castra metati erant in Aphek.
@@ -137,7 +137,7 @@ famam de capta Arca DEI, (quod)que mortuus esset socer suus, & maritus suus, inc
 22. Inprimis tamen dixit; migravit gloria ab Jisraële: quia capta erat Arca DEI.
 
 ## CAP. V.
-{summary omitted}
+*Arca DEI capta à Philisthæis deducitur I. Aschdodum in ædem deastri Dagonis: ubi (1) Dagonem dejicit in terram, & mox etiam detruncat. (2) Urbem devastat, & hæmorrhoidibus percutit. à v. 1. Quâ plaga II. in Gath transducta idem facit. v. 8. 9. Nec non III. Ekronem translata. à v. 10.*
 CÆterùm Philisthæi sumserunt Arcam DEI, deduxeruntque eam ab Eben-Eser Aschdodum.
 2. Ubi sumserunt Philisthæi Arcam DEI, & deduxerunt eam (in) ædem Dagonis; posueruntque eam juxta Dagonem.
 3. Cùm verò manè surgerent Aschdodæi à crastino, ecce Dagon jacebat super faciebus suis in terra ante Arcam JEHOVÆ. Sumseruntque quidem Dagonem, & reposuerunt eum in locum ejus:
@@ -152,7 +152,7 @@ CÆterùm Philisthæi sumserunt Arcam DEI, deduxeruntque eam ab Eben-Eser Aschdo
 12. Adeò ut viri, qui non mortui sunt, percussi (tamen) sint hæmorrhoidibus: unde ascendit clamor urbis in cœlum usque.
 <!-- p. 380 | phys 402 | good -->
 ## CAP. VI.
-{summary omitted}
+*Philisthæi de restituenda I. Arca fœderis Jehovæ cum sacerdotibus & hariolis suis deliberant. v. 1. 2. Sacerdotes II. eorum remissionis modum cum donariis addendis suadent. à v. 3. Ex quorum III. consilio Philisthæi eam dimittunt euntem ultrò & sine duce usq; ad Bethschemesch. à v. 10. At Bethschemeschitæ IV. minus honorificè eam, cum sacrificiis licet, recipiunt. Philisthæi satrapæ V. relictis suis donariis domum abeunt. à v. 16. Beth-Schemeschitæ verò VI. ob temerè visam arcam graviter puniti, eam in Kirjathjearim mittunt. à v. 19.*
 
 CUum itaque fuisset Arca JEHOVÆ in agro Philisthæorum septem mensibus:
 2. Vocaverunt Philisthæi Sacerdotes, & Hariolos, dicendo; Quid faciemus Arcæ JEHOVÆ? notum facite nobis; quomodo dimittemus eam in locum suum?
@@ -178,7 +178,7 @@ JEHOVÆ, & capsam, quæ cum ea, in qua (erant) vasa auri, posueruntque super lap
 20. Tùm dixerunt viri Beth-Schemesch; quis poterit stare coràm JEHOVAH DEO sancto hoc? & ad quem ascendet à-nobiscum?
 21. Miserunt ergò legatos ad habitatores Kirjath-Jearim, dicendo; Remiserunt Philisthæi Arcam JEHOVÆ; descendite, ascendere facite eam ad vos.
 ## CAP. VII.
-{summary omitted}
+*Viri I. Kirjath-Jearim Arcam Jehovæ ad se & in domum Abinadabi Beth-schemescho traducunt. v. 1. II. Filii JIsraëlis, postquam 20. annis ob idololatriam Philisthæis serviverunt, pœnitentiam ex consilio Schemuelis agunt. à v. 3. III. Schemuel eos in Mizpam congregat ad orandum & jejunandum: ubi deinceps eos judicavit. v. 5. 6. Philisthæi IV. contra JIsraëlem in bellum exeunt. v. 7 Qui V. ad preces & sacrificium Schemuelis à Jehovah in fugam tonando conjiciuntur, & ab JIsraëlitis persequentibus caduntur, humilianturque, receptis terminis JIsraëlis. à v. 8. VI. Itaq; pace populo redditâ Schemuel deinceps JIsraëlem judicat. à v. 15.*
 Venerunt itaque viri Kirjath-Jearim, & ascendere fecerunt Arcam JEHOVÆ, & introduxerunt eam in domum Abinadabi in Gibea: Eleasarum autem filium ejus sanctificarunt, ut custodiret Arcam JEHOVÆ.
 2. Cæterùm factum est; à die, (ex) quo mansit Arca (Jehovæ) in Kirjath-Jearim, multiplicati sunt dies, factiq; sunt anni viginti. Intereà planxerunt omnis domus JIsraëlis post JEHOVAM.
 3. Tùm dixit Schemuel ad omnem domum JIsraëlis, dicendo; si toto corde vestro vos revertentes (estis) ad JEHOVAM; removete Deos alienigenæ è medio vestri, & (inprimis) Astharoth: præparate autem cor vestrum [a] erga JEHOVAM, & servite Ei soli: tùm liberabit vos è manu Philisthæorum.
@@ -221,7 +221,7 @@ pax fuit inter Jisraëlem, & inter Emoræum.
 etiam ibi altare JEHOVÆ.
 
 ## CAP. IIX.
-{summary omitted}
+*Filij I. Schemuelis à Patre constituti Judices à Patris via in pejorem abeunt. à v. 1. Unde II. Jisraëlitæ à Schemuele Regem petunt v. 4. 5. III. Schemuel rem, visam sibi malam, ad Jehovam defert: qui Se rejici etiam conqueritur, proposito tamen jure Regio indulget. à v. 6. Ita IV. dissuasioni non parentibus Rex promittitur. à v. 19.*
 
 Verùm factum est; quum consenuisset Schemuel, posuit filios
 suos judices Jisraëli.
@@ -265,7 +265,7 @@ tibi.
 22. Dixit ergò JEHOVAH ad Schemuelem; obedi voci eorum, & regnare fac ipsis Regem. Tùm dixit Schemuel ad viros Jisraëlis; ite vir in urbem suam.
 
 ## CAP. IX.
-{summary omitted}
+*Schaul Benjaminita asinas quærens, & jam reditum cogitans, suadente puero, ad Schemuelem consulendum abit. à v. 1. Quem II. puellis indicantibus in tempore offendit. à v. 11. Ita Schemuel III. illi occurrens, à Jehovah revelatum priùs, humaniter excipit, & regnum prædicit. à v. 14. Postea IV. convivio sacrificiali solenni adhibitum honorificè tractat. à v. 22. V. Nocturno hospitio exceptum manè dimittens aliquò usq; comitatur. à. v. 25.*
 CÆterùm erat vir de Binjamine; nomenque ejus Kisch, filius Abiel, filii Zeror, filii Bechorath, filii Aphiach, filii viri Jeminitæ; potens robore.
 2. Erat autem ei filius, nomenque ejus Schaul, juvenis & pulcher, nec vir de filiis Jisraëlis pulcher præ illo: ab humero ejus & sursum, procerus præ omni populo.
 3. Amissæ verò fuerunt asinæ Kischo, patri Schaulis: unde dixit Kischus Schauli filio suo; sume nunc tecum unum de pueris, & surge, abi, quære asinas.
@@ -300,7 +300,7 @@ da partem, quam dedi tibi: de qua dixi tibi; depone eam apud te:
 27. Ipsi descenderunt in extremitate urbis, cum Schemuel dixit ad Schaulem; dic puero, ut transeat ante nos; transivitque: tu verò subsiste hoc diei momento, ut audire faciam te verbum DEI.
 
 ## CAP. X.
-{summary omitted}
+*Schemuel I. Schaulem, solus solum, in Regem super JIsraëlem ungit, eventura in reditu prædicit, & de se in Gilgal expectando instruit. à v. 1. Schauli mox II. converso à Jehovah corde ejus signa prædicta in via eveniunt. à v. 9. III. Reversus domum Schaul Patruo de Schemuele expiscanti de regno nihil revelat. à v. 14. IV. Schemuel populo nomine Jehova congregato & reprehenso, Regem à DEO electum per sortem revelat & publicat. à v. 17. Ubi V. Schaul sorte captus, à Jehovah interrogato revelatus, & populo propositus atq; commendatus est. à v. 21. Tandem VI. dimisso populo etiam Schaul domum abiit, à bonis viris cum honore; à malis cum contemtu exceptus. à v. 25.*
 Tum accepit Schemuel lenticulam olei, effuditque super caput ejus, & osculatus est eum, ac dixit; Nonne (ita est,) [a] quod unxit Te JEHOVAH super hæreditatem Suam in ducem?
 2. Quum abiveris hodiè à me, invenies duos viros juxta sepulchrum Rachelis [b] in termino Binjaminis in Zelzach; qui dicent ad te; inventæ sunt asinæ, ad quas ivisti quærendas: ecce verò, destitit pater tuus à rebus asinarum, & solicitus est de vobis, dicendo; quid faciam filio meo?
 3. Quumque præterieris inde, & ultra, venerisque ad planitiem Taboris, invenient te ibi tres viri, ascendentes ad DEUM Bethelem: unus, portans tres hædos; & unus, portans tres tortas panis; unus autem, portans utrem vini.
@@ -312,7 +312,7 @@ Tum accepit Schemuel lenticulam olei, effuditque super caput ejus, & osculatus e
 9. Cæterùm factum est; quum convertit (Schaul) humerum suum ad abeundum à-cum Schemuele; convertit illi DEUS cor (in) aliud, veneruntque omnia signa ista eodem die:
 <!-- p. 384 | phys 408 | good -->
 10. Inprimis, cum venerunt ibi in Gibeam, ecce, caterva Prophetarum obvia (facta) ei: venitq; super eum Spiritus DEI, ut prophetaverit in medio eorum.
-11. Factum verò est; omnis, qui noverat eum ab heri (&) nudius tertius (antrorsum,) quum viderent, quòd, ecce, cum Prophetis prophetaret: dixerunt (inquam) populus, vir ad proximum suum; [c] Quî hoc factum est filio Kifschi? num etiam Schaul (est) inter Prophetas?
+11. Factum verò est; omnis, qui noverat eum ab heri (&) nudius tertius (antrorsum,) quum viderent, quòd, ecce, cum Prophetis prophetaret: dixerunt (inquam) populus, vir ad proximum suum; [c] Quî hoc factum est filio Kischi? num etiam Schaul (est) inter Prophetas?
 12. Sed respondit vir inde, dixitque; Atqui quis Pater eorum (est?) proptereà abiit in proverbium; Num etiam Schaul inter Prophetas?
 13. Postquàm autem desiit prophetare, venit in excelsum.
 14. Dixit verò patruus Schaulis ad ipsum, & ad puerum ipsius; quò abiistis? qui dixit; ad quærendum asinas: cumque videremus, quòd non (essent ullibi:) venimus ad Schemuelem.
@@ -323,7 +323,7 @@ Tum accepit Schemuel lenticulam olei, effuditque super caput ejus, & osculatus e
 18. Dixitque ad filios Jisraëlis; sic dixit JEHOVAH, DEUS Jisraëlis; Ego ascendere feci Jisraëlem ex Ægypto, & eripui vos è manu Ægypti, & è manu omnium regnorum, quæ presserunt vos.
 19. Vos autem hodiè repudiastis DEUM vestrum, qui est liberans vos, ex omnibus malis vestris, & angustiis vestris, dum dixistis Illi; quia regem pones super nos. Nunc ergò consistite coràm JEHOVAH, juxta tribus vestras & juxta Chiliadas vestras.
 20. Tunc appropinquare fecit Schemuel omnes tribus Jisraëlis, captaque est tribus Binjaminis.
-21. Pòst appropinquare fecit tribum Binjaminis juxta familias ejus: captaque est familia Matritæ: tandem captus est Schaul, filius Kifschi; quem quæsiverunt, sed non inventus est.
+21. Pòst appropinquare fecit tribum Binjaminis juxta familias ejus: captaque est familia Matritæ: tandem captus est Schaul, filius Kischi; quem quæsiverunt, sed non inventus est.
 22. Interrogarunt itaque amplius JEHOVAM; num veniens (erit) adhuc huc vir (hic?) dixitque JEHOVAH; Ecce, ille (hîc est, sed) occultatus apud vasa.
 23. Tùm cucurrerunt, sumseruntque eum inde, qui stetit in medio populi: procerus autem erat præ omni populo ab humero ejus & sursum.
 24. Quare dixit Schemuel ad totum populum; num vidistis, quem elegerit JEHOVAH? quia non (est) similis ei in toto populo. Tùm verò acclamaverunt totus populus, dixeruntque; Vivat Rex.
@@ -332,7 +332,7 @@ Tum accepit Schemuel lenticulam olei, effuditque super caput ejus, & osculatus e
 27. Sed viri [e] Belialis dixerunt; Quî liberabit nos hic? contemseruntque eum, nec attulerunt illi munus: fuit autem (ille,) quasi non audiens.
 
 ## CAP. XI.
-{summary omitted}
+*Nachaschas I. Ammonita obsidet Jabesch Gileadis, & durissimas deditionis conditiones præscribit. à v. 1. Proptereà Jabeschitæ auxilium à Jisraële petunt. à v. 3. Quod III. illis Rex Schaul promittit, & congregato populo ita Legatos remittit. à v. 5. Ammonitas mox IV. cædit, & Jabeschitas liberat. v. 11. V. Schemuel fœdus cum populo in Gilgal cum sacrificiis & lætitia renovat. à v. 12.*
 <!-- p. 385 | phys 409 | good -->
 Ntereà ascendit Nachaschus Ammonita, & castra metatus est contra Jabesch Gileadis: tùm dixerunt omnes viri (cives) Jabesch ad Nachaschum; pange nobis fœdus (præscribe nobis conditiones pacis,) & serviemus (ut serviamus) tibi.
 2. Dixit autem ad eos Nachaschus Ammonita; in hoc (hac conditione) pangam vobis (fœdus; nempe) in effodiendo, (ut effodiam) vobis omnem oculum dextrum; & ponam (ut ponam) hoc (in) ignominiam super universum Jisraëlem.
@@ -351,7 +351,7 @@ Ntereà ascendit Nachaschus Ammonita, & castra metatus est contra Jabesch Gilead
 15. Iverunt itaque omnis populus Gilgalem, & regnare fecerunt ibi Schaulem coràm JEHOVAH in Gilgal, sacrificaruntque ibi sacrificia pacifica coràm JEHOVAH; ac lætatus est ibi Schaul; & omnes viri Jisraëlis usque valdè.
 
 ## CAP. XII.
-{summary omitted}
+*Schemuel I. officium Judicis, renovato Schaulis regno, publicè coràm populo resignat, & à populo testimonium fidelitatis & innocentiæ obtinet. à v. 1. Disceptat II. cum populo super beneficiis Jehovæ, & ingratitudinem erga illa in petendo Rege exprobrat. à v. 6. Cujus III. eum etiam per miraculum tonitruum convincit. v. 16. Quem tamen IV. tandem consolatur, & ad timendum constanter Jehovam adhortatur. à v. 20.*
 Post dixit Schemuel ad universum Jisraëlem; Ecce, obtemperavi voci
 <!-- p. 386 | phys 410 | good -->
 vestræ quoad omnia, quæ dixistis mihi: & regnare feci super vos Regem.
@@ -383,13 +383,13 @@ vestræ quoad omnia, quæ dixistis mihi: & regnare feci super vos Regem.
 25. Quòd si faciendo malè feceritis malè: tàm vos, quàm Rex vester consumemini.
 
 ## CAP. XIII.
-{summary omitted}
+*Schaul I. dimisso populo, tria millia secum & cum Jonathane retinet. v. 1. 2. Jonathan II. Philisthæos cædit. v. 3. 4. Proptereà hi III. contra Jisraëlem exeunt: Jisraël autem dispergitur. à v. 5. Unde IV. Schaul non expectato in Gilgale Schemuele sacrificat. v. 8. 9. Sed V. à Schemuele superveniente reprehenditur, eique regni ablatio prædicitur. à v. 10. VI. Schaul & Jonathan cum sexcentis viris in Gibea consident inermibus; Philisthæis terram vastantibus. à v. 15.*
 Filius anni (tùm erat) Schaul in regnare ipsum: cumque duobus annis regnaret super Jisraëlem;
 2. Elegit sibi Schaul tria millia ex Jisraële, ut essent cum Schaule duo millia in Michmasch & in monte Bethel; mille autem essent cum Jonathane in Gibea Binjaminis: reliquum verò populi, dimisit virum in tentoria sua.
 3. Cæterùm percussit Jonathan stationarium (militem) Philisthæorum, qui in Gibea (erat.) Quod audiverunt Philisthæi: Schaul autem clanxit buccina in universa terra, dicendo; audiant Hebræi.
 4. Omnis itaque Jisraël audivit, dicendo; Percussit Schaul stationarium Philisthæorum; unde etiam putidus factus est Jisraël apud Philisthæos: ideò convocati sunt populus post Schaulem in Gilgal.
 5. Philisthæi autem congregati sunt ad pugnandum cum Jisraële; triginta millia curruum, & sex millia equitum, populusque sicut arena, quæ super litore maris quoad multitudinem: ac ascenderunt, castrametatique sunt in Michmasch, (ab) oriente Beth-Aven.
-6. Sed vir Jisraëlis viderunt, quòd angustia sibi (esset,) nam premebatur (operis & tributis) populus; ideò occultarunt se in speluncas, & in vepreta, & in petras, & in propugnacula, & in foveas.
+6. Sed vir Jisraëlis viderunt, quòd angustia sibi (esset,) nam premebatur (operis & tributis) populus; ideò occultarunt se populus in speluncas, & in vepreta, & in petras, & in propugnacula, & in foveas.
 7. Hebræi autem (reliqui) transiverunt Jordanem, (in) terram Gad & Gilead: Schaul quidem adhuc erat in Gilgal; omnis tamen populus trepidabant post eum.
 8. Cæterùm cùm expectasset septem dies juxta statutum tempus, quod Schemueli (erat,) nec venisset Shemuel Gilgalem: dispergeretque se populus à-cum ipso:
 9. Dixit Schaul; adducite ad me holocaustum & pacifica; & obtulit holocaustum.
@@ -410,7 +410,7 @@ Filius anni (tùm erat) Schaul in regnare ipsum: cumque duobus annis regnaret su
 23. Cæterùm exivit stationarius Philisthæorum ad transitum Michmasch.
 
 ## CAP. XIV.
-{summary omitted}
+*Jonathan I. inscio Patre è castris contra Philisthæos exit. à v. 1. II. Cum Armigero ad stationem Philisthæorum irridentem adscendit eamq; cædit. à v. 4. III. Schaul, non expectato Jehovæ responso, Philisthæos persequitur: quod & alij Hebræi faciunt: ità Israël servatur. à v. 16. IV. Schaul imprudenter adjurat, ne fessus licet, quicquam gustet. à v. 24. Contra quod ejus juramentum V. Jonathan inscius peccat. à v. 27. Populus autem VI. nimis defatigatus vix à sanguine comesto abstinetur. à v. 32. Schaul VII. vult Jonathanem occisum: qui verò à populo illi eripitur. à v. 35. Tandem IIX. Status regni Schaulis describitur. à v. 47.*
 Fuit autem dies, quo dixit Jonathan filius Schaulis, ad puerum portantem arma ejus, ito, & transibimus ad stationarium Philisthæorum, qui (est) in transitu isthoc. Patri tamen suo non annuntiavit.
 <!-- p. 389 | phys 413 | good -->
 2. Schaul verò morabatur in extremitate Gibeæ, sub (petra) Rimmone, quæ in Migron; populusque, qui cum ipso, sicut sexcenti viri.
@@ -468,7 +468,7 @@ Fuit autem dies, quo dixit Jonathan filius Schaulis, ad puerum portantem arma ej
 52. Fuit tamen bellum grave contra Philisthæos omnibus diebus Schaulis: unde circumspexit Schaul omnem virum fortem, & omnem filium roboris, & aggregavit eum ad se.
 
 ## CAP. XV.
-{summary omitted}
+*Jehovah I. per Schemuelem mittit Schaulem ad devovendum Amalekum, cum severo mandato. à v. 1. Schaul II. cum recensito populo abit quidem, &, dimisso Kenita, Amalekum percutit; sed parcit Regi Agago, & opimæ prædæ. à v. 4. Quare III. pœnituit Jehovam super Schaule, & per Schemuelem illi, nequicquam se excusanti, regni ablatio prædicitur. à v. 10. Schaul IV. Schemuelem ad sacrificium Jehovæ invitat, & à volente abire tandem quidem obtinet. à v. 24. Ubi verò V. Schemuel Regem Agagum dissecuit, & à Schaule, non reversus ad eum, abiit. à v. 32.*
 Cæterùm dixit Schemuel ad Schaulem, me misit JEHOVAH ad ungendum te in Regem super populum ipsius, super Jisraëlem: nunc ergò obtempera voci verborum JEHOVÆ.
 2. Sic dixit JEHOVAH Zebaoth; visitare constitui, quod fecit [a] Amalek JIsraëli, qui (nimirum) posuit (insidias) huic in viâ, quum ascenderet ex Ægypto.
 <!-- p. 392 | phys 416 | good -->
@@ -508,7 +508,7 @@ Cæterùm dixit Schemuel ad Schaulem, me misit JEHOVAH ad ungendum te in Regem s
 35. Neque addidit Schemuel videre Schaulem usque ad diem mortis suæ: quia luxit Schemuel super Schaule: verùm JEHOVAM pœnituit, quòd Regem fecisset Schaulem super Israëlem.
 
 ## CAP. XVI.
-{summary omitted}
+*Jehovah I. Schemuelem super Schaule lugentem mittit Bethlechemum, ad ungendum ex filiis Jischaij Regem, & de modo abeundi instruit. à v. 1. II. Schemuelem abeuntem Seniores Bethlechemi reverenter excipiunt. v. 4. Quos III ille, & inprimis Jischaium cum filiis ad sacrificium invitat. v. 5. Post-eà IV. Uncto in Regem Davide, domum abit. v. 13. Cumque V. Spiritus malus à DEO perturbavit Schaulem, petitur David ad pulsandum coràm eo, quietis causa, citharam. à v. 14. Mittitur VI. David à Patre, & citharâ Schaulem perturbatum reficit. à v. 20.*
 Deò dixit JEHOVAH ad Schemuelem; Quousque tu (es) lugens super Schaule; cum tamen Ego rejecerim illum, ut non regnet super Israëlem? imple cornu tuum oleo, & abi, mittam te ad Jischai Bethlechemitam; quoniam vidi Mihi in filiis ejus [a] Regem.
 2. Sed dixit Schemuel; quomodo ibo? atqui audiet Schaul, & occidet me. Dixit verò JEHOVAH; vitulum bovis accipies in manum tuam, dicesque; ad sacrificandum JEHOVÆ veni.
 <!-- p. 394 | phys 418 | good -->
@@ -536,7 +536,7 @@ Deò dixit JEHOVAH ad Schemuelem; Quousque tu (es) lugens super Schaule; cum tam
 23. Factum itaque est; quum fuit Spiritus DEI super Schaule, sumsitq; David citharam, & pulsavit manu suâ, quies data est Schauli, & melius (fuit) ei, dum recessit à-super eo spiritus malus.
 
 ## CAP. XVII.
-{summary omitted}
+*Philisthæi I. contra Jisraëlem in bellum exeunt: quibus Jisraël se opponit. à v. 1. Inter II. in aciem progredientes medius prodit Goliathus insigni cum armatura, duellum Jisraëli cum opprobrio offerens, adversarium verò non nactus. à v. 3. Donec III. David à Patre in castra missus, populo se obtulit, & Schauli persuasit, ut adversus Goliathum mitteretur armatus. à v. 12. Qui verò IV. exutis armis, funda & lapide Goliathum prosternit, & occidit Goliathi gladio. à v 39. Postea V. Jisraël Philisthæos persequitur: David verò caput & arma Goliathi Hierosolymam, & in tabernaculum portat. à v. 52. Tandem VI. Schaul, quis David, expiscatur, & ex ipso Davide audit. à v. 55.*
 (Ridem) autem congregaverant Philisthæi castra sua ad bellum; congregati verò fuerunt (ad) Socho, quæ Jehudæ (est;) ita ut castra metati sint inter Socho, & inter Asekam, in Ephes-dammim.
 2. Unde Schaul, & vir Jisraëlis congregati sunt, & castra metati in valle Quercus; disposueruntque bellum contra Philisthæos.
 3. Cùm verò Philisthæi starent ad montem hinc, ac Jisraëlitæ starent ad montem illinc, ita ut vallis (esset) inter illos:
@@ -602,7 +602,7 @@ mam, arma autem ejus posuit in tentorio suo.
 58. Tùm dixit ad eum Schaul; Cujus filius (es) tu, puer? David autem dixit; filius (sum) servi tui Jischaji, Bethlechemitæ.
 
 ## CAP. XIIX.
-{summary omitted}
+*Jonathan I. Davidem adamat, & cum eo fœdus facit. à v. 1. II. David à Schaule missus contra hostes in bellum rem feliciter agit, cum plausu & choreis mulierum: à v. 5. Sed III. cum invidia suspiciosa & insidiosa Schaulis, à v. 8. Ex qua IV. eum è domo sua removet, & principem chiliadis facit, eventu Schauli adverso. à v. 13. Unde V. insidias ipsi struit simulato & eluso conjugio cum filia Meraba. à v. 17. Et mox VI. oblato per servos Davidi conjugio Michalis, ex quo ipsi major timor à Davide. à v. 20.*
 Cæterùm factum est, quum absolvisset ille loqui ad Schaulem: anima Jonathanis devinxit se cum anima Davidis; ut amaret eum Jonathan sicut animam suam.
 2. Ubi verò accepit eum Schaul die (tempore) illo, nec permisit ei reverti domum patris ejus:
 3. Percussit Jonathan & [a] David fœdus: eò quòd amaret eum, sicut animam suam.
@@ -640,6 +640,7 @@ suis viis prudenter se gereret, & JEHOVAH cum eo (esset ;)
 
 <!-- p. 400 | phys 424 | good -->
 ## CAP. XIX.
+*Schaul I. consilium suum de occidendo Davide Jonathani filio & servis suis revelat. à v. 1. Sed II. à Jonathane Davidem excusante mitigatus eum priori loco restituit. à v. 4. Mox tamen III. à spiritu malo agitatus citharam pulsantem transfigere conatur frustra. à v. 8. Fugientem IV. domum capere quærens à Michale eluditur. à v. 11. David V. interea in Najoth ad Schemuelem evadit. à v. 18. Quò eum VI. Schaul persequens per legatos, & tandem seipsum, à Spiritu prophetiæ superveniente impeditur. à v. 19.*
 VErumenimverò locutus est Schaul ad Jonathanem, filium suum, & ad omnes servos suos, occisurum esse Davidem. Sed Jonathan, filius Schaulis, complectebatur Davidem valdè.
 2. Unde indicavit Jonathan Davidi, dicendo; quærit Schaul, Pater meus, occidere te. Quare cave tibi, quæso, sub auroram, & conside in latibulo, & occulta te.
 3. Ego verò exibo, & stabo ad manum Patris mei in agro, ubi tu (eris;) egoque loquar de te ad Patrem meum; & videbo quid (animi ipsi sit,) indicaboque tibi.
@@ -668,7 +669,7 @@ stabatque Schemuel præfectus super eos; ac venit super legatos Schaulis Spiritu
 24. Ubi exuit etiam ipse vestes suas, & prophetavit etiam ipse coràm Schemuele, ceciditque nudus toto die illo, & tota nocte: proptereà (denuò) dicunt, [b] num etiam Schaul inter Prophetas?
 
 ## CAP. XX.
-{summary omitted}
+*David I. è Najoth ad Jonathanem venit, eiq; de patris Schaulis persecutione conqueritur. à v. 1. Jonathan II. omnem ei offert amicitiæ operam. v. 4. Et III. petente Davide, ut animum patris certò exploraret & revelaret, negotium in se suscipit. à v. 5. Quod etiam IV. eo, quo David petiit, modo fideliter explorando & revelando præstat. à v. 24. Tandemq; V. Davidem, pacto cum ipso perpetuo fœdere, cum pace dimittit. v. 41. & 42.*
 Intereà fugit David è Najoth in Ramah, venitque & locutus est coràm Jonathane; Quid feci? quæ iniquitas mea? quodque peccatum meum coràm Patre tuo? quód quærit animam meam.
 2. Qui dixit illi; absit, non morieris! Ecce, non facit Pater meus verbum magnum aut verbum parvum, ut non revelet auri meæ: cur ergò occultasset pater meus à me verbum hoc? non (est) hoc.
 3. Verùm juravit etiam David, & dixit; sciendo scivit Pater tuus, quòd invenerim gratiam in oculis tuis: ideò dixit; nesciat hoc Jonathan, ne fortè dolore afficiatur: Veruntamen vivus JEHOVAH (est,) & vivit anima tua, quòd quasi passus (sit) inter me, & inter mortem.
@@ -717,7 +718,7 @@ itaq; mitte, & accipe eum ad me; quia filius mortis ille.
 42. Tùm dixit Jonathan Davidi; Abi in pace: quod juravimus ambo nos in nomine JEHOVÆ, dicendo; JEHOVAH erit (testis) inter me & inter te, & inter semen meum, & inter semen tuum, usque in seculum (firmum esto.)
 
 ## CAP. XXI.
-{summary omitted}
+*David I. à Jonathane abiens venit in Nob ad Achimelechum Sacerdotem. v. 1. & 2. A quo II. simulata Regis Schaulis arcana missione, pro se & sociis impetrat, partim panes propositionis sanctos, partim verò gladium Goliathi; observante omnia proditorio animo Doëgo Edomita. à v. 3. Unde III. fugit David ad Achischum, Regem Gath. v. 11. Ad quem IV. à servis introductus & malè recommendatus mente insanum agit, vita sua timens. à v. 12. Unde V. ab Achischo, tanquam insanus, ejectus est. v. 15. & 16.*
 Surrexit itaque (David,) & abivit: Jonathan autem rediit in urbem.
 2. Cæterùm venit David in Nob ad Achimelechum Sacerdotem: cùm trepidatione autem Achimelechus ivit obviam Davidi, dixitque ei; quare tu solus (es;) & vir non (est) tecum?
 3. Sed dixit David Achimelecho Sacerdoti; Rex præcepit mihi verbum, ac dixit ad me; vir ne sciat quicquam, quod ad verbum attinet, ad quod mittens sum te, & quod præcepi tibi: pueris autem indixi ad locum istum & istum.
@@ -762,7 +763,7 @@ suos; En! videtis virum insanientem: quare adduxistis eum ad me?
 quòd adduxistis hunc, ut insanum agat coràm me? num hic veniet in domum meam?
 
 ## CAP. XXII.
-{summary omitted}
+*David I. è Gath ad speluncam Adullam venit, quò descendunt ad ipsum fratres & domus patris, congreganturq; viri quasi quadringenti, ut princeps eorum esset. v. 1. & 2. Ipse II. patre & matre Regi Moabi commendatis, in propugnaculo rupis considet. v. 3. & 4. Unde III. jubente Propheta Gad in sylvam Chereth venit v. 5. Interea IV. Schaul, sedens in Gibea, servos suos accusat, quasi contra ipsum cum Davide fœdus pepigissent. à v. 6. Cui V. Doëg, tacentibus reliquis, calumniatur Achimelechum Sacerdotem in Nob, quasi Davidis conscium à v. 9. Quare Schaul VI. accitum Achimelechum cum tota domo patris reum conjurationis facit, nec justam ejus excusationem admittit. à v. 11. Et à satellitibus VII. vult occidi cum tota familiâ. v. 17. Quibus IIX. renuentibus, impiissimus Doëg crudele imperium exequitur, & urbs Nob excinditur, v. 18. 19. Solus tamen IX. Abjathar ad Davidem evadit, & ab hoc in tutelam recipitur. à v. 20.*
 [a] speluncam Adullam: quod ubi audiverunt fratres ejus, & omnis domus patris ejus, descenderunt
 ad eum eò.
 2. Congregati quoq; ad eum sunt
@@ -802,7 +803,7 @@ Propheta ad Davidem; non sedebis (diutius) in propugnaculo hoc: abi, & veni tibi
 23. Mane mecum, ne timeas: nam qui quæsiverit animam meam, quæret animam tuam: tu namque depositum (eris) apud me.
 
 ## CAP. XXIII.
-{summary omitted}
+*Urbe I. Keïla à Philisthæis obsessâ, David de liberanda Jehovam interrogans bis confirmatus Philisthæos cædit, eamq; liberat. à v. 1. Unde tùm II. intellecta Schaulis futura obsidione, & Keïlanorum proditione discedit in desertum Siph. à v. 7. Ubi III. Jonathan cum eo fœdus renovat. à v. 15. Sed IV. Siphitæ eum Schauli produnt. à v. 19. A quo V. ferè interceptus miro hostium irrumpentium casu evadit. à v. 25.*
 Posteà annuntiaverunt Davidi, dicendo; Ecce Philisthæi (sunt) pugnantes contra Keïlam: iidemque depopulantur horrea.
 2. Ideò interrogavit David JEHOVAM, dicendo; num abire debeo, & percutere Philisthæos istos? dixit autem JEHOVAH ad Davidem; abi, & percute Philisthæos, & libera Keïlam.
 3. Cumque dicerent viri Davidis ad eum; Ecce, nos hîc in Jehudah timentes nobis; quantò minus abire poterimus Keïlam adversus ordines Philisthæorum?
@@ -834,7 +835,7 @@ Posteà annuntiaverunt Davidi, dicendo; Ecce Philisthæi (sunt) pugnantes contra
 28. Ideò reversus est Schaul à persequendo post Davidem, ivitq; contra Philisthæos: proptereà vocarunt locum hunc petram divisionum.
 
 ## CAP. XXIV.
-{summary omitted}
+*David I. considet in Engedi: ubi quæritur à Schaule. v. 1. Cui II. speluncam ingresso David, cùm occidere posset, pepercit, & alam amiculi tantùm abscidit. à v. 4. Per quam III. Schaulem iniquitatis convincit. à v. 9. Qui IV. convictus & confessus, accepto de non ulciscendo juramento, eum cum pace dimittit. à v. 17.*
 David autem ascendit inde: & consedit in munimentis Engedi.
 2. Sed factum est: postquam reversus est Schaul à-post Philisthæos, annuntiaruntque ei, dicendo; ecce, David (est) in deserto Engedi:
 3. Sumsit Schaul tria millia virorum electorum ex omni Jisraële, ivitque ad quærendum Davidem & viros ejus, super faciebus petrarum damarum.
@@ -863,7 +864,7 @@ prout bonum erit in oculis tuis. Et surrexerat quidem David, abscideratque alam 
 
 <!-- p. 409 | phys 433 | good -->
 ## CAP. XXV.
-{summary omitted}
+*Post mortem I. Schemuelis David in desertum Paran venit. v. 1. Unde II. à Nabale tondente dente in Maon oves petit beneficiorum præstitorum præmium liberale. à v. 2. A quo III. data ignominiosa repulsa ad vindictam se accingit. à v. 9. Sed IV. à prudenti Abigajile occurrente inhibetur & placatur. à v. 14. Intereà V. Nabal lautè convivatus & ab Abigajile obstupefactus post decem dies moritur. à v. 36. Quo VI. mortuo David Abigajilem cum Achinoama in uxorem ducit; ereptâ ipsi contrà Michale à Schaule. à v. 39.*
 Posteà mortuus est [a] Schemuel, congregatique sunt universus Jisraël, & luxerunt eum, ac sepeliverunt eum in domo ejus in Ramah. David autem surrexit, & descendit in desertum Paran.
 2. Cæterùm vir (erat) in Maon, negotiumque ejus in Carmel. Et vir hic (erat) magnus valdè: (erant) enim illi ovium tria millia, & mille caprarum; (occupatus) verò fuit in tondendo oves suas in Carmel.
 3. Et nomen quidem viri Nabal: nomen autem uxoris ejus Abigajil: quæ fœmina proba intellectu, & pulchra forma; at vir durus &, malus actionibus; isque Kalebita.
@@ -914,7 +915,7 @@ nisi festinasses, & venisses obviam mihi, si relictus fuisset Nabali usque ad lu
 44. Schaul enim dederat Michalem, filiam suam, uxorem Davidis, Paltio, filio Lajisch, qui è Gallim (erat.)
 
 ## CAP. XXVI.
-{summary omitted}
+*Siphita I. Davidem iterum Schauli produnt. v. 1. Qui II. eum persequens castra ponit in colle Chachila. à v. 2. Ubi III. David in ea noctu ingressus dormienti parcit, & cum hasta tantùm ejus & scypho regreditur. à v. 5. Quæ tamen III. iniqua persecutionis manifestè convicto restituit. à v. 13. Unde IV. benedictionem Schaulis confessi consecutus, causam Jehova committit: sicque utrinque disceditur. à v. 23.*
 Posteà venerunt [a] Siphitæ ad Schaulem in Gibeam, dicendo; Nonne David (est) latens in colle Chachilah, versùs facies Jeschimonis?
 2. Surrexit ergò Schaul, & descendit ad desertum Siph; cumque eo tria millia virorum, electorum Jisraëlis, ad quærendum Davidem in deserto Siph.
 3. Castra autem posuit Schaul in colle Chachilah, qui versùs facies Jeschimonis, juxta viam. Cùm verò David sederet in deserto, & vidisset, quòd venisset Schaul post se in desertum:
@@ -946,7 +947,7 @@ ecce, hasta Regis! sed transeat unus de pueris, & recipiat eam.
 25. Denique dixit Schaul ad Davidem; benedictus tu (es) fili mi, David, tàm faciendo facies, quàm prævalendo etiam prævalebis. Sic abiit David in viam suam: Schaul autem reversus est in locum suum.
 
 ## CAP. XXVII.
-{summary omitted}
+*David I. ad Achischum tandem Philisthæorum Regem evadit, & sic persecutionem Schaulis declinat. à v. 1. Dein II. ab Achischo Ziklagam in habitationem cum suis obtinet. à v. 5. Inde verò III. in vicinas hostiles gentium, quasi JIsraëliticas, terras irruptiones faciens, adductis prædis Achischo se fidemq; suam probat. à v. 8.*
 VEruntamen dixit David ad cor suum; utique peribo die uno per manum Schaulis: (ideò) non mihi melius, quàm ut evadendo evadam in terram Philisthæorum; ut desperet de me Schaul, ut non quærat me amplius in omni termino Jisraëlis, & eripiar è manu ejus.
 2. Surrexit itaque David; & transiit ipse & sexcenti viri, qui cum ipso, ad Achischum, filium Maoch, Regem Gath.
 3. Mansit itáque David apud Achischum in Gath; ipse & viri ipsius; vir & domus ejus: David (inprimis,) & duæ uxores ejus, Achinoam Jisraëlitica, & Abigajil, uxor Nabalis, Carmelitica.
@@ -961,7 +962,7 @@ VEruntamen dixit David ad cor suum; utique peribo die uno per manum Schaulis: (i
 12. Unde confisus est Achischus in [b] Davide, dicendo; putidum faciendo putidum fecit se in populo suo, in JIsraële: ideò erit mihi in servum perpetuum.
 <!-- p. 414 | phys 438 | good -->
 ## CAP. XXIIX.
-{summary omitted}
+*Philisthæi Satrapæ I. & inter eos Achischus, Davidem secum ducens, exeunt in bellum contra JIsraëlem; post mortem Schemuelis, & expulsos à Schaule Pythones. à v. 1. Schaul II. trepidans, non respondente ipsi Jehovah, Pythonissam Endoræam consulit. à v. 5. Quæ III. illi educit Pythonicum Schemuelem. à v. 11. Hic verò IV. sub ficta veri Schemuelis persona justam illi DEI iram, cladem & interitum prædicit. à v. 15. Unde V. adeò consternatus est, ut ægrè cibo sumto in castra redierit. à v. 20.*
 VErùm factum est in diebus istis, ut congregarent Philisthæi sua castra in exercitum, ad bellum inferendum JIsraëli. Dixit itaque Achischus ad Davidem; sciendo scies, quòd mecum exiturus sis in castra; tu & viri tui.
 2. Dixit verò David ad Achischum; Tu ergò cognosces id, quod facturus est servus tuus. Quare dixit Achischus ad Davidem; custodem ideò capiti meo ponam te omnibus diebus.
 3. Schemuel autem [a] mortuus erat, luxerantque eum totus JIsraël, ac sepeliverant eum in Ramah, & quidem in urbe ipsius: jam Schaul removerat Pythones, & divinatores è terra.
@@ -990,7 +991,7 @@ VErùm factum est in diebus istis, ut congregarent Philisthæi sua castra in exe
 25. Dein attulit ante Schaulem & ante servos ejus, qui comederunt; & surrexerunt, iveruntque nocte ista.
 
 ## CAP. XXIX.
-{summary omitted}
+*Satrapæ I. Philisthæorum, exercitum suum recensentes, ab Achischo Davidem exauctoratum volunt à v. 1. Quem II. Achischus, de exauctoratione se solicitè excusans, è castris Ziklagam remittit. à v. 6. Quò III. David abit: Philisthæi autem in Jisreel ascendunt. v. 10.*
 Ntereà congregarunt Philisthæi omnia castra sua in Aphekam: Jisraël autem castrametantes in Ajin, quæ in Jisreel.
 2. Cùm verò Satrapæ Philisthæorum (essent) prætereuntes, juxta Centurias, & juxta Chiliadas; David autem & viri ejus prætereuntes ultimo loco cum Achischo:
 3. Dixerunt Principes Philisthæorum; quid Hebræi hi? ubi dixit (quidem) Achischus ad Principes Philisthæorum; nonne hic (est) David, servus Schaulis, Regis Jisraëlis, qui fuit mecum his diebus, imò his annis, nec inveni in eo quicquam, à die, quo descivit ille, usque ad diem hunc?
@@ -1006,7 +1007,7 @@ in oculis meis exire tuum & intrare tuum mecum in castris: quia non inveni in te
 11. Surrexit ergò manè David, ipse & viri ejus, ad abeundum cum aurora, ad redeundum in terram Philisthæorum. Philisthæi autem ascenderunt (in) Jisreelem.
 
 ## CAP. XXX.
-{summary omitted}
+*Ziklaga I. dum David in castris Philisthæorum abest, ab Amalekitis capitur, & abductâ omni prædâ comburitur. à v. 1. David II reversus & perturbatus Jehovam consulit; à quo optimum responsum obtinet. à v. 6. Unde III. hostes persequens, capto servo Ægyptio duce, eos cædit, & receptis suis cum ingenti prædâ triumphans redit. à v. 9. Quam IV. summâ cum æquitate inter viros suos dividit. à v. 21. De quâ quidem V. Senioribus etiam Jehuda, amicis suis, larga munera mittit. à v. 26.*
 Factum interim est, dum venit David & viri ejus (in) Ziklag in die tertio; ut se Amalekitæ effuderint versùs meridiem, & versùs Ziklag, percusserintque Ziklag, & combusserint eam igne:
 2. Ceperint tamen mulieres, quæ in ea, (&) à parvo usque ad magnum; nec interfecerint virum; sed abduxerint, & abiverint in viam suam.
 3. Ubi ergò venit David & viri ejus ad urbem, cùm, ecce, combusta (esset) igne, uxoresque eorum, & filii eorum, ac filiæ eorum, in captivitatem abductæ essent:
@@ -1043,7 +1044,7 @@ in urbibus Jerachmeelitæ; & iis, qui in urbibus Kenitæ;
 31. Et iis, qui in Chebron; & omnibus locis, ubi versatus fuit David, ipse & viri ejus.
 
 ## CAP. XXXI.
-{summary omitted}
+*Prælium I. inter Schaulem & Philisthæos: in quo JIsraëlitæ caduntur. v. 1. Schaul autem II. in persecutione, amissis tribus filiis, proprio suo gladio se confodit: quem imitatur armiger. à v. 2. Mortuo III. Schaule JIsraëlitæ agros & urbes deserunt. v 7. Philisthæi IV. inventis inter occisos Schauli & filiis capita abscindunt, arma, corpora in muro Bethschan suspendunt. à v. 8. Unde V. Jabeschitæ ea auferunt, comburunt & sepeliunt. à v. 11.*
 CÆterùm [a] Philisthæi prælium commiserunt cum JIsraële: fugerunt autem viri JIsraëlis coràm Philisthæis, cecideruntque confossi in monte Gilboa.
 2. Persecuti verò sunt Philisthæi (inprimis) Schaulem & filios ejus; percusseruntque Philisthæi Jonathanem; & Abinadabum, & Malkischuam, filios Schaulis.
 3. Cùm itaque grave esset prælium contra Schaulem, invenissentq; eum jaculatores, viri cùm arcu, & laboraret valdè à jaculatoribus:

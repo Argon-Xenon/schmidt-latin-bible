@@ -3,7 +3,7 @@
 <!-- p. 280 | phys 1176 | good -->
 # CHAGGAI.
 ## CAPUT I.
-{summary omitted}
+*Caput hoc partes habet duas. I. Est prophetia Chaggaji ad populum Judaicum. Cujus notatur (1.) tempus, v. 1. (2.) solvitur Objectio, v. 2. 3. (3.) præteriti mali inculcatio, à v. 5. (4.) de futuris mandatum, à v. 7. II. Principum & populi obedientia mandato præstita, à v. 12.*
 IN anno secundo Darii Regis, in mense sexto, in die primo mensis, factum est verbum JEHOVÆ per manum Chaggaji Prophetæ ad Serubbabelem, filium Schealthielis, ducem Jehudæ, & ad Jehoschuam filium Jehozadak, Sacerdotem magnum, dicendo :
 2. Sic dixit JEHOVAH Zebaoth, dicendo; Populus hic dicunt; non tempus (est) veniendi, tempus (scil.) domus JEHOVÆ, ut ædificetur.
 3. Factum itaque est (porrò) verbum JEHOVÆ per manum Chaggaji Prophetæ, dicendo;
@@ -23,7 +23,7 @@ Zebaoth; apponite cor vestrum ad vias vestras.
 15. In die vigesimo quarto mensis, in sexto (mense,) in anno secundo Darii Regis.
 
 ## CAP. II.
-{summary omitted}
+*Partes hoc Caput tres habet. In I. promittitur Præcellentia templi secundi, non in auro & argento, sed adventu Messiæ. à v. 1. In II. promittitur mutatio sterilitatis in fertilitatem. à v. 10. In III. Constituitur Serubbabel typus Christi, pro tempore Novi Testamenti. à v. 20.*
 IN septimo (mense,) in vigesimo primo (die) mensis, factum est verbum JEHOVÆ per manum Chaggaji Prophetæ, dicendo;
 2. Dic, age, ad Serubbabelem, filium Schalthielis, ducem Jehudæ, & ad Jehoschuam, filium Jehozadaki, Sacerdotem magnum, & ad reliquias populi, dicendo;
 3. Quis (est) in vobis relictus, qui vidit domum hanc in gloria sua priori? qualem verò vos (estis) videntes eam nunc? nonne respectu illius quasi nihil (est) in oculis vestris?

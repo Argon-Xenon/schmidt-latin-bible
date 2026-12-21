@@ -4,7 +4,7 @@
 # Secundum MARCUM SANCTUM EVANGELIUM.
 
 ## CAPUT I.
-{summary omitted}
+*Partes habet sex. I. Est Joannis vocatio, habitus, diæta, concio & baptismus. à v. 1. II. Christi baptismus, tentatio in deserto, concio pœnitentiæ in Galilæa. à v. 9. III. Vocatio Petri, Andreæ, & filiorum Zebedæi. à v. 16. IV. Christi in Kapernaum doctrina & dæmoniaci sanatio. à v. 21. V. Sanatio socrus Petri, & multorum malè habentium. à v. 29. VI. Secessus Christi in desertum, & sanatio leprosi. à v. 35.*
 Nitium Evangelii JESU CHRISTI, Filii DEI, (de JEsu Christo, Filio DEI, publicè prædicato, hoc est:)
 2. (Nimirum) quemadmodum [a] scriptum est in Prophetis, (uno quidem Malachia;) Ecce, Ego mitto Angelum Meum ante faciem Tuam, qui præparabit viam tuam ante Te.
 3. In altero verò, Jesaia;) [b] Vox clamantis in deserto (est;) Præparate viam Domini, rectas facite vias Ipsius.
@@ -55,7 +55,7 @@ Nitium Evangelii JESU CHRISTI, Filii DEI, (de JEsu Christo, Filio DEI, publicè 
 45. Ille verò egressus (nihilominus) cœpit deprædicare multa, & divulgare verbum; ita ut non amplius Ipse posset manifestè in urbem intrare, sed foris in desertis locis erat; attamen veniebant ad Ipsum undiquaque.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet quatuor. In I. Christus sanat paralyticum. à v. 1. II. Vocat Levi seu Matthæum: cum quo & publicanis comedit, factumq; contra Pharisæos defendit. à v. 13. III. Discipulos Joannis de jejunio informat. à v. 18. IV. Discipulos suos aristas vellentes excusat, & Pharisæos redarguit. à v. 23.*
 DEinde iterùm intravit in Capernaum per dies (aliquot ibi commoraturus.)
 <!-- p. 50 | phys 1454 | good -->
 Sed auditum est, quod in domo esset:
@@ -90,7 +90,7 @@ rudis affuit vestimento veteri: Sin verò, tollit supplementum hujus novum veter
 28. Quare Dominus est Filius hominis etiam Sabbati (ad servandum vel non servandum; imperandum & solvendum.)
 
 ## CAP. III.
-{summary omitted}
+*Partes habet quinq. In I. Christus sanat manum aridam in Sabbato. à v. 1. II. Docet & miracula facit ad mare Galilææ. à v. 7. III. Duodecim facit Apostolos. à v. 13. IV. Pharisæos coram populo Ipsum blasphemantes de spiritu immundo redarguit. à v. 20. V. Docet, quæ mater & fratres sui. à v. 32.*
 Posteà iterùm intravit in Synagogam; [a] eratque ibi homo arefactam habens manum.
 2. Observabant verò (Pharisæi) Ipsum, num (in) Sabbatis sanaturus esset eum, ut accusarent Ipsum.
 3. Tum dicit homini arefactam habenti manum; Surge (& prodi) in medium.
@@ -129,7 +129,7 @@ Posteà iterùm intravit in Synagogam; [a] eratque ibi homo arefactam habens man
 35. Quisquis namque fecerit voluntatem DEI, hic frater Meus, & soror Mea, & mater (Mea) est.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet quinq;. I. Parabola de semine & quadruplici terra. à v. 1. II. Ejus expositio privata. à v. 10. III. Semen seminatum sponte crescens. à v. 26. IV. Parabola grani sinapis. à v. 30. V. Sedatio maris & venti. à v. 35.*
 Cæterùm rursus [a] cœpit (JESUS) docere juxta mare, & congregata est ad Ipsum turba multa, ita ut Ipse ingressus in navim, sederit in mari:
 <!-- p. 53 | phys 1457 | good -->
 at omnis turba juxta mare super terra erat.
@@ -176,7 +176,7 @@ at omnis turba juxta mare super terra erat.
 41. Timuerunt verò timore magno, dixeruntque ad se invicem; Quis ergò hic est? (nonne Filius DEI est, quem se esse dicit?) Quoniam tum ventus tum mare obediunt Ipsi.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet tres. I. Adventus Christi in terram Gadarenorum, & in ea dæmoniaci sanatio. à v. 1. II. Discessus inde Christi ad preces Gadarenorum. à v. 17. III. Filia Jairi à Christo ex morte resuscitata, & mulier à profluvio liberata. à v. 22.*
 [a] pervenerunt in id (terræ) trans mare, in regionem (usq;) Gadarenorum.
 <!-- p. 55 | phys 1459 | good -->
 2. Ubi egresso Ipsi è navi, statim occurrit, Ipsi, (inquam) è monumentis homo cum spiritu immundo.
@@ -225,7 +225,7 @@ in turba à tergo tetigit vestimentum Ipsius :
 43. Imperavit verò iis multis, ut nemo hoc rescisceret : jussitque ei dari, quod comederet, (ut viderent verè eam vivere.)
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet sex. In I. Christus in patria Nazareth docet in Sabbatho, sed negligitur. à v. 2. In II. duodecim Apostolos in Judæam emittit ad prædicandam pœnitentiam. & sanandum ægrotos oleo unctos, à v. 7. In III. Joannis Bapt. cædes ab Herode facta, & sepultura describitur. à v. 17. In IV. Christus post discipulorum reditum in desertum secedit : in quo docet, & cibat quinq; panibus 5000. hominum. à v. 30. In V. post preces in monte ad discipulos in mari periclitantes venit super aquis ambulans. à v. 45. In VI. terra Genesareth ægrotis obruitur, eosq; sanat etiam fimbria vestium. à v. 53.*
 Deinde exivit inde, [a] & venit in patriam Suam, secutique sunt Ipsum discipuli Ipsius.
 2. Cumque factum esset Sabbathum, cœpit in Synagoga docere, ita ut multi audientes obstupescerent, dicentes; unde huic hæc ? & quæ sapientia data Ipsi ? quòd etiam potestates hujusmodi per manus Ipsius fiunt ?
 3. Nonne hic est faber Ille, filius Mariæ, frater verò Jacobi, & Joses, & Judæ, & Simonis ? Et nonne sunt sorores Ipsius hîc apud nos ? scandalizabantur nimirum in Ipso.
@@ -288,7 +288,7 @@ venerunt, & sustulerunt corpus ejus, posueruntque illud in sepulchro.
 regionem, & cœperunt super grabatis malè habentes circumferre, ubi audiverunt, quòd ibi esset.
 56. Et quocunque ingressus est in pagos, aut urbes, aut agros, in foris posuerunt infirmos, rogaruntque Ipsum, ut saltem fimbriam vestimenti Ipsius tangerent: & quotquot tetigerant Ipsum, sanati sunt.
 ## CAP. VII.
-{summary omitted}
+*Partes habet quatuor. In I. Christus discipulos panem illotis manibus comedentes contra Pharisæos & traditiones patrum defendit. à v. 1. In II. populum & discipulos, quæ homines immundos DEO reddant, docet. à v. 14. In III filiam Syrophœnissæ à dæmone absens liberat. à v. 25. In IV. surdum & penè mutum audire & rectè loqui facit. à v. 31.*
 CÆterùm [a] congregati sunt ad Ipsum Pharisæi, & quidam Scribarum, qui venerunt ab Hierosolymis.
 2. Qui videntes quosdam discipulorum Ipsius communibus [h. e. illotis] manibus comedentes panes, suggillarunt.
 3. Nam Pharisæi & omnes Judæi, nisi pugnotenus laverint manus, non comedunt, tenentes traditionem Seniorum.
@@ -331,7 +331,7 @@ CÆterùm [a] congregati sunt ad Ipsum Pharisæi, & quidam Scribarum, qui veneru
 37. Et supra modum percellebantur, dicentes; Benè omnia fecit: nam surdos facit audire, & mutos loqui.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes habet sex. In I. Christus septem panibus 4000. hominum cibat. à v. 1. In II. discipulos, ut à Pharisæorum signum petentium fermento sibi caveant, monet. à v 11. In III. Cæco, spuendo in oculos, & ponendo super eos manus, dat visum. à v. 22. In IV. discipulos, quem Se esse credant, interrogat, & probat, imperato silentio. à v. 27. In V. de futura sua passione & morte prædicat, & Petrum dehortantem castigat. à v. 31. In VI. ad sui sub cruce sequelam omnes adhortatur. à v. 34.*
 IN illis diebus [a] cum plurimus populus adesset, & non haberent, quòd comederent, advocans JESUS discipulos Suos, dicit illis;
 2. Visceribus moveor super populo, quia jam dies tres permanserunt apud Me, & non habent, quod comedant:
 3. Et si dimittam eos jejunos in domum illorum, deficient in viâ: quidam enim illorum è longinquo venerant.
@@ -375,7 +375,7 @@ quòd oporteat Filium hominis multa pati, & reprobari à Senioribus, & principib
 38. [k] Quemcunque enim pudebit Mei & sermonum Meorum in generatione hac adulterina & peccatrice, Filium etiam hominis pudebit illius, quando venerit in gloria Patris Sui cum Angelis Sanctis.
 
 ## CAP. IX.
-{summary omitted}
+*Partes habet septem. I. Est transfiguratio Christi in monte. à v. 1. II. Colloquium discipulorum de adventu Eliæ. à v. 11. III. Sanatio pueri Lunatici frustrà à discipulis tentata, à Christo facile peracta. à v. 17. IV. Christi de suâ passione iterata prædictio. à v. 30. V. Discipulorum ad humilitatem adhortatio. à v. 33. VI. Homo Christum non secutus, dæmonia ejiciens. à v. 38. VII. Seria à scandalo dehortatio. à v. 42.*
 Dicebat etiam illis; [a] Amen dico vobis, quòd sint quidam, qui hic steterunt, qui neutiquam gustabunt mortem, usque dum viderint regnum DEI, venisse in virtute.
 2. Et [b] post dies sex assumit JESUS Petrum, & Jacobum, & Joannem, & subducit eos in montem altum seorsim solos: transformatus ubi est coram illis.
 3. Ita ut vestimenta Ipsius facta sint splendentia, alba valdè sicut nix, cujusmodi fullo super terra non potest dealbare.
@@ -430,7 +430,7 @@ Dicebat etiam illis; [a] Amen dico vobis, quòd sint quidam, qui hic steterunt, 
 50. [o] Bonum est sal. Si autem sal insulsus fiat, quonam illum condietis? Habete in vobis ipsis salem, & pacem colite inter vos invicem.
 
 ## CAP. X.
-{summary omitted}
+*Partes habet novem. I. Est quæstio Pharisæorum de repudio & libello ejus. à v. 1. II. Colloquium Christi privatum cum discipulis de eadem re. à v. 10. III. Pueri ad Christum allati & benedicti. à v. 13. IV. Juvenis Pharisæus ob divitiarum amorem Christi sequelam renuens. à v. 17. V. Colloquium Christi cum discipulis super salute divitum. à v. 23. VI. Præmium cum Apostolis Christum sequentibus omnibus promissum. à v. 28. VII. Prædictio Christi Hierosolymam ascendentis de Suâ passione & morte propinquâ. à v. 32. .IIX Filiorum Zebedæi petitio, & ob eam Apostolorum contentio. à v. 35. IX. Bartimæus cæcus à Christo sanatus. à v. 46.*
 DEinde inde surgens [a] venit in fines Judææ per (terram) trans Jordanem: ubi coëunt rursus turbæ ad Ipsum, quas, ut consueve- rat, rursus docebat.
 2. Accedentes verò Pharisæi interrogaverunt Ipsum, (dicentes;) num licet viro uxorem dimittere, tentantes (inquam) Ipsum.
 3. Ipse autem respondens dixit illis; quid vobis præcepit Moses?
@@ -490,7 +490,7 @@ DEinde inde surgens [a] venit in fines Judææ per (terram) trans Jordanem: ubi 
 52. JESUS itaque dixit illi; Abi: fides tua salvum fecit te. Statim ergò vidit, & secutus est JESUM in via.
 
 ## CAP. XI.
-{summary omitted}
+*Partes habet quinq;. I. Est ingressus Christi in Hierosolymam super asino, acclamante populo. à v. 1. II. Ficus a Christo maledictione arefacta. à v. 11. III. Reformatio templi. à v. 15. IV. Colloquium Christi cum discipulis super ficu arefacta. à v. 20. V. Quæstio Pharisæorum de potestate Christi delata. à v. 27.*
 Quum verò [a] appropinquarunt Hierosolymam, ad Beth-phage
 <!-- p. 67 | phys 1471 | good -->
 & Bethaniam, ad montem olivarum, mittit (JESUS) duos discipulorum Suorum.
@@ -532,7 +532,7 @@ cœlis, dimittat vobis lapsus vestros.
 33. Respondentes itaque dicunt ad JESUM; Non scimus. Quare JESUS respondens dicit illis; Neque Ego (ergò) dico vobis, in quali potestate hæc faciam.
 
 ## CAP. XII.
-{summary omitted}
+*Partes habet septem. I. Parabola est de Domino vineæ, & filio ejus à vinitoribus occiso, cum defensione contra Pharisæos. à v. 1. II. Quæstio de censu Cæsaris. à v. 13. III. Disputatio cum Sadducæis de resurrectione mortuorum. à v. 18. IV. Quæstio de maximo præcepto. à v. 28. V. Christus Filius Davidis. à v. 35. VI. Querela Christi de Pharisæorum moribus. à v. 38. VII. Vidua in Gazophylacium duos scrupulos injiciens. à v. 41.*
 Deinde cœpit illis per parabolas dicere; [a] Vineam plantavit homo, & circumposuit sepem, foditq; torcular: extruxit etiam turrim, & elocavit illam colonis: posteà peregrè abiit.
 2. Misit autem ad colonos tempore (suo) servum, ut à colonis acciperet de fructu vineæ.
 3. Isti verò accipientes eum, ceciderunt, & dimiserunt inanem.
@@ -586,7 +586,7 @@ Scribæ dicunt, quòd CHRISTUS Filius sit (tantùm) Davidis?
 44. Omnes enim ex eo, quod abundat ipsis, injecerunt: hæc verò ex penuria sua, omnia, quæ habebat, injecit, totam substantiam suam.
 
 ## CAP. XIII.
-{summary omitted}
+*Partes habet tres. I. Est prædictio eversionis templi Hierosolymæ & terræ Judææ. à v. 1. II. Adventus Christi secundus & præcedentia ejus tempora & signa. à v. 24. III. Adhortatio ad constantiam & vigilantiam sub tribulationibus. à v. 9, 21. 28.*
 Quum verò [a] exivit è templo, dicit Ipsi unus discipulorum Ipsius; Magister, vide, quanti lapides, & quantæ structuræ.
 2. JESUS verò respondens dixit illi; videsne has magnas structuras? non relinquetur lapis super lapide, qui non dissolvatur.
 3. Quum ergò Ipse sederet in monte olivarum è regione templi: interrogarunt Ipsum seorsim Petrus, & Jacobus, & Joannes & Andreas:
@@ -628,7 +628,7 @@ mortem, & pater liberos, & consurgent liberi contra parentes, occidentque eos.
 37. Quod verò vobis dico, omnibus dico; vigilate.
 
 ## CAP. XIV.
-{summary omitted}
+*Partes habet septem. I. Est consilium Sacerdotum & seniorum de Christo occidendo, ac contractus cum Juda proditore, cum occasione ejus, functione Christi in Bethania. à v. 1. II. Ultimum Christi pascha & S. C. institutio. à v. 12. III. Egressus in montem oliveti, & prædictio passionis, scandalum ac desertio discipulorum. à v. 26. IV. Passio Christi in horto Gethsemane, & preces. à v. 32. V. Christi captivitas & discipulorum fuga. à v. 42. VI. Christi ad Sacerdotem magnum deductio, examinatio, condemnatio & illusio. à v. 53. VII. Petri abnegatio. à v. 66.*
 <!-- p. 72 | phys 1476 | good -->
 (Futurum) [a] autem erat Pascha & azyma post duos dies: quærebantque (quidem) Principes Sacerdotum & Scribæ, quomodo Eum per dolum comprehendentes occiderent.
 2. Sed dicebant (tamen;) Ne in festo (faciamus:) ne forte tumultus fiat in populo.
@@ -711,7 +711,7 @@ cœpit dicere adstantibus; Utique hic ex illis est.
 72. Tunc secundâ vice gallus cecinit: unde recordatus est Petrus verbi, [p] quod dixerat illi JESUS; quia antequam gallus cecinerit bis, abnegabis Me ter. Ideò incepit flere.
 
 ## CAP. XV.
-{summary omitted}
+*Partes habet quinq;. I. Est Christi ad Pilatum deductio, accusatio, examen, & condemnatio. à v. 1. II. In prætorio flagellatio. à v. 16. III. Eductio & crucifixio cum duobus maleficis. à v. 20. IV. In cruce illusio, verba & mors. à v. 29. V. Miracula & sepultura. à v. 38.*
 Statim porrò sub [a] manè (crepusculum) consilium inierunt principes Sacerdotum cum Senioribus & Scribis, totumq; Synedrium; vincientesque JESUM, abduxerunt, & tradiderunt Pilato.
 2. Interrogavit ergò Ipsum Pilatus; Tune es Rex Judæorum? Ipse verò respondens dixit illi; Tu dicis.
 3. Cumque accusarent ipsum principes Sacerdotum multis:
@@ -763,7 +763,7 @@ locum, quod est, si interpreteris, Cranii locus.
 47. Maria autem Magdalena, & Maria Joses videbant, ubi positus erat.
 <!-- p. 77 | phys 1481 | good -->
 ## CAP. XVI.
-{summary omitted}
+*Partes habet tres. I. Est historia resurrectionis Christi. à v. 1. II. Apparitiones duæ, Mariæ & discipulis duobus, factæ. à v. 9. III. Emissio discipulorum in mundum, & in cœlos ascensio. à v. 15.*
 Posteà exacto Sabbatho [a] Maria Magdalena & Maria Jacobi, & Salome emerunt aromata, ut venientes ungerent Ipsum.
 2. Et valdè manè primæ Sabbatorum veniunt ad monumentum exorto Sole.
 3. Dixerunt autem inter se invicem; quis devolvet nobis lapidem de ostio monumenti?

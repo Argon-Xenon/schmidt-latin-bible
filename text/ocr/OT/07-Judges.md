@@ -3,7 +3,7 @@
 <!-- p. 330 | phys 354 | good -->
 # JUDICUM.
 ## CAPUT I.
-{summary omitted}
+*Jehovah I. interrogatus tribum Juda declarat principem. v. 1. 2. Tribus Juda II. inito pacto cum tribu Schimeonis (1) in sorte sua cadit & capit Adonibezekum, Hierosolymam comburit, montem, Austrum & planitiem occupat. à v. 3. Per Kalebium autem expugnat Chebronem Debiramq;, & Kenitis dat locum in deserto. à v. 10. (2) Schimeonem in sorte ipsius juvat. à v. 17. III. Tribus Ephrajim occupat Bethelem. à v. 22. IV. Canaanaos non expulerunt Benjamin. v. 21. Menascheh: v. 27, 28. Ephrajim. v. 29. Sebulun. v. 30. Ascher. v. 31, 32. Naphthali. v. 33. Dan. à v. 34.*
 <!-- p. 331 | phys 355 | good -->
 FActum autem est post mortem Jehoschuæ (id, quod sequitur:) interrogaverant (pridem) filii Jisraël JEHOVAM, dicendo; Quis ascendet nobis ad Canaanæum in principio ad pugnandum contra eum?
 2. Et dixit JEHOVAH; Jehuda ascendet: ecce dedi terram in manum ejus.
@@ -44,7 +44,7 @@ FActum autem est post mortem Jehoschuæ (id, quod sequitur:) interrogaverant (pr
 36. Terminus autem Emoræi ab ascensu Akrabbim, à petra & sursum.
 
 ## CAP. II.
-{summary omitted}
+*Angelus Jehova I. in Bochim reprehendit filios Jisraëlis ob non expulsos Canaanæos à v. 1. II. Filii Jisraëlis Jehova servierunt, dum Jehoschua & coævi Seniores vixerunt, postea verò Eum deseruerunt, & hostibus traditi sunt. à v. 6. III. Liberati à Jehovah per Judices, his mortuis ad vomitum redierunt. à v. 16. Unde IV. Jehovah ira accensus residuos Canaanæos non expulit amplius. à v. 20.*
 IDeò ascendit Angelus JEHOVÆ ex Gilgal ad Bochim: dixitque; ascendere feci vos ex Ægypto, & adduxi vos ad terram, quam juratò promisi Patribus vestris: ac dixi; non irritum faciam fœdus Meum vobiscum in æternum.
 2. Vos autem [a] ne ferite fœdus cum habitatoribus terræ hujus; [b] altaria eorum destruite: sed non obedivistis
 <!-- p. 333 | phys 357 | good -->
@@ -75,7 +75,7 @@ voci Meæ : quare hoc fecistis?
 23. Reliquitque JEHOVAH gentes istas, ut non expelleret eas citò: quas nimirum non dederat in manum Jehoschuæ.
 
 ## CAP. III.
-{summary omitted}
+*Recensentur I. populi in terrâ relicti. à v. 1. II. Filii JIsraëlis Canaanæis mixti & Bealim servientes, à Jehovah irato traduntur in manum Kuschan-Rischathajim octo annos. à v. 5. E qua III pœnitentes per Othnielem liberantur. à v. 9. Sed IV. denuò malum facientes Egloni, Regi Moabi, servire coguntur octodecim annos. à v. 12. Pœnitentes iterùm V. per Ehudem, occiso Eglone, liberantur. à v. 15. VI. Posteà à Philistæis etiam per Samgarem servantur. v. 31.*
 HÆ autem (sunt) [a] gentes, quas reliquit JEHOVAH, ad tentandum per eas JIsraëlem; omnes, qui non cognoverunt omnia bella Canaanis:
 2. [Veruntamen ut cognoscerent generationes filiorum JIsraëlis, ad docendum eos bellum; cum (ii,) qui prius (fuerunt,) non cognoverint eas (gentes.)]
 3. Quinque Satrapæ Philistæorum, & omnis Canaanæus, & Zidonius, & Chivvæus, habitans montem Libanum, [b] à monte Baal-Chermon, usque dum venitur Chamatham.
@@ -110,7 +110,7 @@ HÆ autem (sunt) [a] gentes, quas reliquit JEHOVAH, ad tentandum per eas JIsraë
 31. Post eum autem fuit Schamgar (Samgar,) [c] filius Anathi: & [c] percussit Philistæos, sexcentos viros, stimulo bovis: & servavit etiam ipse Jisraëlem.
 
 ## CAP. IV.
-{summary omitted}
+*Filii Jisraëlis I. addunt malum facere, & traduntur in manum Jabini: ób quem tamen ad Jehovam clamant. à v. 1. II. Ideò Debora nomine Jehovæ Barakum ad arma vocat: qui sine illa ire renuit. à v. 4. Unde III. Debora cum ipso pergit. à v. 9. Contra quos IV. Sisera exit in bellum, à Jehovah conturbatur, & vincitur. à v. 12. Barakus V. fugientem persequitur usq; ad tentorium Jaëlis: in quo à Jaële occiditur. à v. 16. Ita VI. Jisraël liberatur. v. 23. 24.*
 SEd addiderunt filii Jisraël facere malum in oculis JEHOVÆ: [Ehud autem erat mortuus:]
 2. Ideò [a] vendidit eos JEHO-VAH in manum Jabini, Regis Canaanis, qui regnavit in Chazor: princeps
 <!-- p. 336 | phys 360 | good -->
@@ -141,7 +141,7 @@ paxillum tentorii, & posuit malleum in manu sua, intravitque ad eum sensim, ac f
 24. Ivitque manus filiorum JIsraëlis eundo ingravescendoque super Jabinum, Regem Canaanis, usque dum exciderunt Jabinum, Regem Canaanis.
 
 ## CAP. V.
-{summary omitted}
+*Est in hoc Capite Canticum Deboræ & Baraki. In quo I. indicatur miser status terræ & populi, post exordium. à v. 6. II. Excitantur tùm ad laudandum DEUM, tùm ad succurrendum cum Deborâ & Barako tribus JIsraëliticæ, laudanturq;, & quies iis promittitur. à v. 9. III. Mirabilis pugna describitur contra hostes. à v. 19. IV. Sicut pugnam abnuentibus maledicitur: ita Jaëli benedicitur. à v. 23. V. Insultatur Matri Siseræ, & mulieribus ejus. à v. 28.*
 
 Tum cecinit Debora, & Barakus, filius Abinoami, in die istoc, dicendo;
 2. Pro ulciscendo ultiones in JIsraële, pro offerendo spontè se populi, benedicite JEHOVÆ.
@@ -177,7 +177,7 @@ Tum cecinit Debora, & Barakus, filius Abinoami, in die istoc, dicendo;
 31. Sic pereant omnes inimici Tui, JEHOVAH: sed amantes Eum (sint) sicut oriri solis in robore ipsius. Quievit verò terra quadraginta annos.
 
 ## CAP. VI.
-{summary omitted}
+*JIsraël I. à Jehovah deficiens traditur in manus Midjanitarum, & miserè atteritur. à v. 1. Cujus rei causam II. Jehovah populo per Prophetam exprobrat à v. 8. III. Angelus Jehovæ apparet Gideoni, eumq; ad liberandum JIsraëlem vocat. à v. 12. IV. Idem petenti Gideoni signum dat in sacrificio, & salvum præstat à v. 17. V. Jehovah Gideoni destructionem altaris & luci Baalis, & exstructionem altaris Jehovæ mandat. v. 25. 26. Quod hic VI. facit nocte, & à patre contra insultantes defenditur, inde Jerubbaal dictus. à v. 27. Tandem VII. Spiritu Jehovæ contra hostes induitur, exercitum convocat, & signo velleris duplici confirmatur. à v. 33.*
 Fecerunt autem (porrò) filii JIsraëlis malum in oculis JEHOVÆ: ideò dedit eos JEHOVAH in manum Midjanis septem annos.
 2. Et invaluit manus Midjanis super JIsraëlem: (ideò) propter Midjanem fecerunt sibi filii JIsraëlis speluncas, quæ in montibus, & antra, & munitiones.
 3. Factum enim est; quando sementim fecit JIsraël; mox ascendit Midjan, & Amalek, & filii Orientis, ascenderunt, inquam, adversus illum.
@@ -224,7 +224,7 @@ instar locustarum, quoad multitudinem, ita ut ipsis & camelis ipsorum non (esset
 40. Fecit itaque DEUS sic in nocte ista: facta enim est siccitas super vellere solo, sed super tota terra fuit ros.
 
 ## CAP. VII.
-{summary omitted}
+*Jehovah I. exauctorat exercitum Gideonis ita, ut trecentos tantùm viros illi relinquat; cum promissione tamen, liberaturum per eos JIsraëlem. à v. 1. Quam II. illi confirmat per somnium ejusq; interpretationem in castris hostilibus. à v. 9. Sic III. Gideon confirmatus hostes stratagemate aggreditur, & fugat. à v. 15. Fugatos IV. persequitur Jisraël, & Ephrajim, captis Seebo & Orebo Regibus. à v. 23.*
 <!-- p. 341 | phys 365 | good -->
 Manè itaque surrexit Jerubbaal [hic (est) Gideon,] & totus populus, qui cum ipso, castraque metati sunt juxta En-Charod: castra autem Midjanis fuerunt ipsi à Septentrione, à Gibeath hammoreh in valle.
 2. Tùm dixit JEHOVAH ad Gideonem; numerosior (est) populus, qui tecum (est,) quàm ut dem Midjanem in manum eorum: ne fortè glorietur contra Me Jisraël, dicendo; manus mea servavit me.
@@ -256,7 +256,7 @@ interpretationemque ejus, incurvavit se, reversusque est ad castra Jisraëlis, d
 25. Et ceperunt duos Principes Midjanis, [c] Orebum & Seebum; occideruntque Orebum in petra Orebi; & Seebum occiderunt in torculari Seebi; ac persecuti sunt Midjanem: caput autem Orebi & Seebi attulerunt ad Gideonem cis Jordanem.
 
 ## CAP. IIX.
-{summary omitted}
+*Ephrajimitæ I. cum Gideone contendunt: quos hic bonis verbis mitigat. à v. 1. Dein II. Midjanitas persequens petit à Succothitis & Penuelitis commeatum, & negantibus comminatur. à v. 4. III. In persecutione capit Sebachum & Zalmunam, fuso eorum exercitu residuo. à v. 10. Reversus IV. Succothitas & Penuelitas graviter punit. à v. 13. V. Reges etiam Sebachum & Zalmunam ipse occidit. à v. 18. VI. Regnum oblatum repudiat, contentus munere inaurium hostilium à v. 22. Ex quibus VII. facto Ephodo scandalum præbet Jisraëli. à v. 27. Tandem IIX. Gideoni mortuo Jisraël ingratus est, & Jehovæ, serviendo Bealim. à v. 30.*
 TUm dixerunt ad eum viri Ephrajimi; Quare rem hanc fecisti nobis, ut non vocaveris nos, quum ivisti ad pugnandum contra Midjanem; contenderuntq; cum eo cum vehementia.
 2. Sed dixit ad illos; Quid feci nunc, sicut vos? nonne melius (quid sunt) racemationes Ephrajimi, quàm vindemia Abiezeris?
 3. In manum vestram dedit DEUS
@@ -298,7 +298,7 @@ quoniam liberasti nos è manu Midjanis.
 35. Neque etiam fecerunt misericordiam cum domo Jerubbaalis Gideonis; juxta omne bonum, quod fecerat cum Jisraële:
 
 ## CAP. IX.
-{summary omitted}
+*Abimelechus I. regnum in Jisraële affectat, & à Schechemitis, & domo Millo, obtinet; occisis 70. fratribus, excepto Jothamo. à v. 1. Quare II. à Jothamo redarguitur, eiq; & Schechemitis maledicitur. à v. 7. Unde III. orto inter Abimelechum & Schechemitas odio & bello, Schechemitæ cæduntur & evertuntur cum domo Millo. à v. 22. Abimelechus verò IV. Thebezum expugnans à muliere, fracto per injectum lapidem cranio, vulneratur, & ab armigero occiditur. à v. 50.*
 ABivit enim Abimelechus, filius Jerubbaalis, in Schechem, ad fratres matris suæ; locutusque est ad eos, & ad universam familiam domus patris matris suæ, dicendo;
 2. Loquimini, quæso; in auribus omnium civium Schechemi; quid bonum vobis? num dominari in vos septuaginta viros, omnes filios Jerubbaalis; an dominari super vos virum unum? & recordamini, quòd os vestrum & caro vestra ego (sim.)
 3. Locuti ergò sunt fratres matris ejus de eo in auribus omnium civium Schechemi omnia verba ista: inclinavitque se cor eorum post Abimelechum; quia dixerunt; frater noster ille (est.)
@@ -363,7 +363,7 @@ qui occiderat eos, & super cives Schechemi, qui confirmaverant manus ejus, ut oc
 57. Etiam omne malum virorum Schechemi reduxit DEUS in caput eorum: atque sic venit super eos maledictio Jothami, filii Jerubbaalis.
 
 ## CAP. X.
-{summary omitted}
+*Post interfectum Abimelechum, judicavit JIsraëlem Thola. v. 1. 2. Post hunc II. Jair Gileadita. à v. 3. Sed III. denuò fecit malum populus JIsraël, deserendo Jehovam, & serviendo Diis alienis; proptereà traditus in manus Philistæorum & filiorum Ammonis. à v. 6. Pœnitentiam tamen IV. agens, & ad Jehovam clamans tandem exauditus est, & contra Ammonitas in bellum exivit. à v. 10.*
 Surrexit autem post Abimelechum ad servandum JIsraëlem Thola, filius Puah, filii Dodo, vir Jissacharis: isque habitavit in Schamir, in monte Ephrajim.
 2. Judicavit autem JIsraëlem viginti & tribus annis: mortuusq; est, & sepultus in Schamir.
 3. Cæterùm surrexit post eum Jair, Gileadita: judicavitque JIsraëlem viginti & duobus annis.
@@ -387,7 +387,7 @@ vocarunt villas Jairi usque ad diem hunc; quæ (sunt) in terra Gileadis.
 18. Dixerunt verò populus, Principes Gileadis, vir ad socium suum; quis (est) vir, qui incipiet pugnare contra filios Ammonis? Erit (ille) in caput omnibus habitatoribus Gileadis.
 
 ## CAP. XI.
-{summary omitted}
+*Jiphthachus I. prius è domo patris ejectus, à Senioribus Gileadis in Caput & ducem belli contra Ammonitas petitur, & obtinetur. à v. 1. Qui II. pacis causa legatos ad hos mittit bis. à v. 12. Quâ non obtentâ III. à Spiritu DEI impulsus in bellum exit, cum voto præcipitato, & Ammonitas magna clade afficit. à v. 28. Sed domum V. rediens occurrentem habet filiam unicam gratulabundam, eamq;, ingenti quidem cum dolore & gemitu, tandem ex opinione voti Jehovæ in sacrificium offert. à v. 34.*
 Cæterùm Jiphthachus Gileadita erat fortis robore: verùm ille filius mulieris meretricis, genuitque Gilead Jiphthachum.
 2. Genuit autem uxor Gileadis ipsi filios: adoleveruntque filii uxoris, & expulerunt Jiphthachum, ac dixerunt ei; non hæreditabis in domo patris nostri; quia filius mulieris alienæ tu (es.)
 3. Fugit ergò Jiphthachus coràm fratribus suis, habitavitque in terra Tob: congregati sunt autem ad Jiphthachum viri vacui, exiveruntq; cum eo.
@@ -433,7 +433,7 @@ Cæterùm Jiphthachus Gileadita erat fortis robore: verùm ille filius mulieris 
 40. Ab anno in annum abeunt filiæ JIsraëlis ad meditandum (lugubria) super filia Jiphthachi Gileaditæ, quatuor dies in anno.
 
 ## CAP. XII.
-{summary omitted}
+*Ephrajimitæ bellum non justum ex insolentia movent Jiphthacho & Gileaditis: in quo 42000. millia virorum amittunt. à v. 1. II. Post autem Jiphthachum judicat JIsraëlem Ibzan Bethlechemita. à v. 8. III. Post hunc, Elon Sebulonita. à v. 11. 12. IV. Post Elonem verò, Abdon Pireathonita. à v. 13.*
 Cæterùm convocatus est vir Ephrajim; & pertransivit versùs Septentrionem: dixeruntque Jiphthacho; Quare transivisti ad pugnandum contra filios Ammonis, & nos non vocasti, ad eundum tecum? domum tuam comburemus super te igne.
 2. Dixit autem Jiphthachus ad eos; Vir litis fui ego & populus meus, & filii Ammonis valdè, & vocavi vos, sed non servastis me è manu eorum.
 3. Vidi ergò, quòd tu non (esses) servator: ideò posui animam meam in volam meam, & transivi ad filios Ammonis, deditque eos JEHOVAH in manum meam: Quare ergò ascendistis contra me die hoc ad pugnandum contra me?
@@ -453,7 +453,7 @@ Cæterùm convocatus est vir Ephrajim; & pertransivit versùs Septentrionem: dix
 
 <!-- p. 352 | phys 376 | good -->
 ## CAP. XIII.
-{summary omitted}
+*JIsraël I. iterùm malum faciens in oculis Jehovicæ, ab hoc in manus Philisthæorum traditur. v. 1. II. Angelus Jehovæ uxori Manoachi nativitatem Schimschonis promittit. à v. 2. Quam III. etiam Manoacho ad preces ejus confirmat. à v. 8. Cui IV. in oblati sacrificii flamma abiens se, quis esset, revelavit. à v. 15. Manoachum autem V. propterea consternatum uxor consolatur. à v. 22. Postea VI. Schimschon nascitur, & in castris a Spiritu DEI impellitur. v. 24. 25.*
 
 Addiderunt verò filii Jisraëlis facere malum in oculis JEHOVÆ: ideò dedit eos JEHOVAH in manum Philisthæorum quadraginta annos.
 2. Et fuit vir unus de Zoreah, de familia Danitæ; nomenque ejus Manoach: uxor autem ejus sterilis (fuit,) nec peperit.
@@ -484,7 +484,7 @@ atque uxor ejus videntes (erant.)
 25. Cœpit autem Spiritus JEHOVÆ impellere eum in castris Danis, inter Zoreah & inter Eschthaol.
 
 ## CAP. XIV.
-{summary omitted}
+*Schimschon I. mulieris Thimnathææ matrimonium ambit, & consensum parentum ægrè impetrat. à v. 1. II. Cum quibus eam sibi desponsans in via leonem discerpit. à v. 5. In cujus III. cadavere inventum mel, cum iisdem ad nuptias descendens, comedit. v. 8. 9. Mox IV Convivium nuptiale instituit: in quo convivis ænigma proponit. à v. 10. V. Quo ab his per dolum soluto, per spolia Philisthæorum satisfacit. à v. 15. Tandem VI. domum regresso uxor alij in matrimonium data rapitur. v. 19. 20.*
 Descendit posteà Schimschon in Thimnath, viditque mulierem in Thimnath de filiabus Philisthæorum.
 2. Ascendit ergò, & indicavit patri suo, matrique suæ, ac dixit; mulierem vidi in Thimnath, de filiabus Philisthæorum: itaque accipite eam mihi in uxorem.
 3. Sed dixit ei pater ejus, & mater ejus; Num non (est) inter filias fratrum tuorum, vel in toto populo meo mulier? quòd tu abis ad accipiendam uxorem è Philisthæis incircumcisis. Dixit verò Schimschon ad patrem suum; istam accipe mihi, quia hæc recta est in oculis meis.
@@ -509,7 +509,7 @@ sic namque faciebant juvenes.
 20. Intereà data est uxor Schimschonis socio ejus: qui socium se ei adjunxerat.
 
 ## CAP. XV.
-{summary omitted}
+*Schimschon raptum uxoris combustione frugum astuta in Philisthæis ulciscitur. à v. 1. Philisthæi autem II. uxorem Schimschonis & patrem ejus comburunt; proptereà à Schimschone egregiè mulctati à v. 6. Schimschonem III. Philisthæi à tribu Juda sibi tradi faciunt. à v. 9. Qui IV. vinctus traditus, ruptis funibus, maxilla asini mille de illis viros occidit, & se eripit. à v. 14. Siti V. afflictus mirabiliter à DEO recreatur. à v. 18.*
 Sed factum est post dies, in diebus messis tritici; ut visitaret Schimschon uxorem suam cum hædo caprarum: dixit namque; intrabo ad uxorem meam in conclave: verùm non permisit illi pater ejus intrare.
 2. Ac dixit pater ejus; dicendo dixi; quia odiendo odisti eam: ideò dedi eam sodali tuo. Nonne soror ejus minor bona præ illa (est?) Sit, quæso, (hæc) tibi loco illius.
 3. Tùm dixit illis Schimschon; purus sum hac vice à Philisthæis; quando faciens ego (sum) iis malum.
@@ -533,7 +533,7 @@ Sed factum est post dies, in diebus messis tritici; ut visitaret Schimschon uxor
 20. Judicavit autem Jisraëlem in diebus Philisthæorum viginti annos.
 
 ## CAP. XVI.
-{summary omitted}
+*Schimschon I. meretricem Gazæam adamans, intra urbis portas verò conclusus, januis & vectibus portæ evulsis & absportatis, se eripit. à v. 1. Delilæ II. amore captus, ab hac aliquoties elusa licet, tandem prodito stultè Nasiræatu suo, Philisthæis venditur, excæcatur, & in pistrinum detruditur. à v. 4. In domo tamen III. festivitatis Philisthæorum ludens, subrutis columnis domus, oppressione trium millium ultionem sumit, moritur & sepelitur. à v. 22.*
 Posteà abiit Schimschon Gazam, viditque ibi mulierem meretricem, intravitque ad eam.
 2. Gazæis (autem) dicendo (dictum est;) venit Schimschon huc. Tùm circumdederunt, & insidiati sunt ei tota nocte in porta urbis: quieverunt tamen tota nocte, dicendo; usque ad
 <!-- p. 356 | phys 380 | good -->
@@ -571,7 +571,7 @@ lucem matutæ (expectabimus,) & occidemus eum (tum.)
 31. Descenderunt autem fratres ejus, & omnis domus patris ejus, deportaveruntque eum, & ascendere fecerunt, ac sepelierunt eum inter Zoreah & inter Eschthaol in sepulcro Manoachi patris ejus, ille verò judicavit Jisraëlem viginti annis.
 
 ## CAP. XVII.
-{summary omitted}
+*Micha I. furtum suum matri restituit. v. 1. 2. Mater II. ex furto restituto vovet, & fieri curat sculptile & fusile. v. 3. 4. Micha III. ea, addito Ephodo & Theraphim, in domo collocat, facto etiam ex filio sacerdote. v. 4. 5. Nactus IV. Levitam nequam & vagum, in sacerdotem eum conducit, & jam valdè sibi gratulatur de re. à v. 6.*
 FUit autem vir de monte Ephrajim, nomenque ejus Michajehu.
 2. Ac dixit matri suæ; mille & centum (sicli) argenti, qui ablati tibi, & tu execrata es, etiamque dixisti in auribus meis; Ecce, hoc argentum mecum; ego abstuli id: dixit vero mater ejus; Benedictus (esto) fili mi, JEHOVÆ.
 3. Restituit itaque mille & centum
@@ -589,7 +589,7 @@ FUit autem vir de monte Ephrajim, nomenque ejus Michajehu.
 13. Unde dixit Michah; nunc novi, quòd benefacturus sit JEHOVAH mihi; quia contigit mihi Levita in Sacerdotem.
 
 ## CAP. XIIX.
-{summary omitted}
+*Danitæ I. quinq; viros ad explorandum terram emittunt. v. 1. 2. Qui II. de via sua Levitam Michæ interrogant, Lajisch explorant & ad suos revertuntur. à v. 3. III. Cum reversis sexcenti viri persuasi, exeunt, èq; domo Michæ Levitam & omnia sacra ejus fraude & vi abducunt. à v. 9. Posteà IV. Urbem Lajisch quietam expugnant. à v. 26. Ubi V. sculptile Michæ & idololatricum cultum erigunt. v. 30. 31.*
 IN diebus illis non (erat) Rex in Jisraële; & in diebus illis tribus Danitæ quærens (erat) sibi hæreditatem ad habitandum: quia non ceciderat illi usque ad diem hunc in medio tribuum Jisraëlis in hæreditatem.
 2. Miserunt ergò filii Dan de familia sua quinque viros ab extremitatibus suis, viros fortes robore è Zoreah & ex Eschthaol, ad explorandum terram, & ad pervestigandum eam, dixeruntque ad eos; ite, pervestigate terram: veneruntq; (in) montem Ephrajim, usque ad domum Michæ, pernoctaveruntque ibi.
 3. Ipsi (erant) cum domo Michæ, cum iidem agnoverunt vocem pueri Levitæ, secesseruntque eò, ac dixerunt ei; quis duxit te huc? & quid tu faciens hic? & quid tibi hic?
@@ -626,7 +626,7 @@ juxta morem Zidoniorum securè, quietum & confidentem; neque (erat,) qui redargu
 31. Posueruntq; sibi sculptile Michæ, quod fecerat; omnibus diebus, quibus fuit Domus DEI in Schilunte.
 
 ## CAP. XIX.
-{summary omitted}
+*Caput hoc habet I. Occasionem belli intestini tribuum JIsraëliticarum contra tribum Benjaminis, scil. fugam & reductionem pellicis Levitæ cujusdam usq; in Gibeam. à v. 1. 11. Veram ejus causam: quæ est, pellicis istius ad mortem usq; constupratio, à Gibeonitis patrata. à v. 22. III. Levitæ mariti ob tantum scelus querelam, & contra Gibeonitas ad tribus JIsraëliticas delationem. v. 29. 30.*
 CÆterùm factum est in diebus istis, quibus Rex non (fuit) in JIsraële; ut esset vir Levita, peregrinus in lateribus montis Ephrajim, qui acceperat sibi mulierem pellicem è Beth-lehem Jehudæ.
 2. Scortata autem est contra eum pellex ejus, abivitque à-cum ipso ad domum patris sui, ad Beth-lehem Jehudæ, ac fuit ibi annum (&) quatuor menses.
 3. Surrexit autem maritus ejus, & ivit post eam, ad loquendum super cor ejus, ut reduceret illud; (erat)que puer ejus cum ipso, & par asinorum: introduxit itaque eum (in) domum patris sui: cumque videret eum pater puellæ, lætatus est in occursum ejus.
@@ -662,7 +662,7 @@ CÆterùm factum est in diebus istis, quibus Rex non (fuit) in JIsraële; ut ess
 [a] usque ad diem hunc: ponite vobis [cor] super id, consultate & loquimini.
 
 ## CAP. XX.
-{summary omitted}
+*Hoc caput complectitur. I. Tribuum JIsraëliticarum super scelere Gibeonitarum consilium bellicum & comitiale, decretumq; contra totam tribum Benjaminis. à v. 1. II. Tribuum ad Gibeam accessum ad obsidendum eam, propositâ tamen tribui Benjaminis conditione pacis. à v. 12. III. Utriusq; partis ad bellum instructionem seu præparationem. à v. 14. IV. Ipsius belli descriptionem: in quo (1) triplex partium prælium. à v. 20. (2) duo tribubus infelicissima. à v. 21. 25. tertium (3) tribui Benjaminis exitiale. à v. 35.*
 EXiverunt itaque omnes filii JIsraëlis, & congregatus est cœtus, sicut vir unus, inde à Dane & usque ad Beer-Scheba, terramq; Gileadis; ad JEHOVAM Mizpam.
 2. Et constiterunt anguli (h. e. Principes) omnis populi, omnes tribus JIsraëlis, in congregatione populi DEI, quadringenta millia virorum peditum, educentium gladium.
 3. Audiverunt autem filii Binjaminis, quòd adscendissent filii JIsraëlis Mizpam. Tùm dixerunt filii JIsraëlis; dicite, quomodo factum sit malum hoc.
@@ -715,7 +715,7 @@ EXiverunt itaque omnes filii JIsraëlis, & congregatus est cœtus, sicut vir unu
 48. Vir autem JIsraëlis reversi sunt ad filios Binjaminis, & percusserunt eos ore gladii ab urbe hominis usque ad bestiam, usque ad omne inventum: etiam omnes urbes inventas miserunt in ignem.
 
 ## CAP. XXI.
-{summary omitted}
+*Sequitur hoc capite I. Tribuum JIsraëliticarum super interitu Tribus Benjaminiticæ imminenti pœnitentia & tristitia. à v. 1. II. Duplex restituendæ tribus Benjaminiticæ consilium & duo inventa media. Quorum (1) prius, per virgines devotæ urbis Jabesch Benjaminitis datas. à v. 5. Posterius (2) per raptas ex Choreis à Benjaminitis virgines JIsraëliticas. à v. 15. III. Tribus Benjaminiticæ pax & restitutio. à v. 23.*
 CÆterùm vir JIsraëlis juraverat in Mizpah, dicendo; vir de nobis non dabit filiam suam Binjamini in uxorem.
 2. Venit itaque populus Bethelem, sederuntque ibi usque ad vesperam coràm DEO; ac sustulerunt vocem suam, & fleverunt fletu magno;
 3. Et dixerunt; Quare, JEHOVAH, DEUS JIsraëlis, factum est hoc in JIsraële, ut desideretur hodiè de JIsraële tribus una?

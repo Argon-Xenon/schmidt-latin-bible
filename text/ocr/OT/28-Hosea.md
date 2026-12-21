@@ -3,7 +3,7 @@
 <!-- p. 446 | phys 1136 | good -->
 # HOSEÆ.
 ## CAPUT I.
-{summary omitted}
+*Primam Prophetæ Hoscheæ prophetiam hoc & sequens Caput continent. Et hoc quidem Caput duas habet Partes. Quarum I. est inscriptio totius prophetiæ libri. v. 1. II. Prima prophetiæ pars, de matrimonio prophetæ, & duobus liberis. à v. 2.*
 VErbum JEHOVÆ, quod factum est ad Hoscheam, filium Beëri, in diebus Usijæ, Jothami, Achasi, Jechiskijæ, Regum Jehudæ; & in diebus Jarobeami, filii Joaschi, Regis Jisraëlis.
 2. Principio locutus est JEHOVAH per Hoscheam: & dixit JEHOVAH ad Hoscheam; Abi, accipe tibi mulierem scortationum, & liberos scortationum: quia scortando scortatur terra, à-post JEHOVAM (esse.)
 3. Et abivit, & accepit Gomer, filiam Diblajim: & concepit, & peperit ei filium.
@@ -17,7 +17,7 @@ VErbum JEHOVÆ, quod factum est ad Hoscheam, filium Beëri, in diebus Usijæ, Jo
 11. Et congregabuntur filii Jehudæ, & filii Jisraël unà, & ponent sibi caput unum, & ascendent è terra: quia magnus dies Jisreëlis.
 
 ## CAP. II.
-{summary omitted}
+*Caput hoc posteriorem primæ prophetiæ partem habet: sc. adhortationem populi Jisraëlitici ad pœnitentiam. Potest dividi in sex partes speciales. I. Mandatum redargutionis mutuæ. v. 1. 2. II. Redargutionis summam. v. 2. III. Redargutionis Finem. ibid. IV. Redargutionis rationem. v. 3. 4. V. Pœnarum uberiorem expositionem. à v. 5. VI. Consolationem. à v. 14.*
 DIcite fratribus vestris, populo Meo; & sororibus vestris, misericordiam consecutæ.
 <!-- p. 241 | phys 1137 | good -->
 2. Contendite cùm matre vestra, contendite : quoniam illa non (est) uxor Mea, & Ego non maritus ejus: ut removeat scortationes suas à faciebus suis, & adulteria sua ab-inter ubera sua:
@@ -45,7 +45,7 @@ DIcite fratribus vestris, populo Meo; & sororibus vestris, misericordiam consecu
 23. Ac seminabo eam Mihi in terra, [c] & miserabor non-consecutam misericordiam, & dicam non-populo Meo, populus Meus tu (es,) & ille dicet, DEUS mi.
 <!-- p. 242 | phys 1138 | good -->
 ## CAP. III.
-{summary omitted}
+*Caput hoc novam habet contra decem Tribus prophetiam: Partes duæ sunt. I. Mandatum Jehovæ ad Hoscheam. v. 1. II. Mandati executionem per prophetam. à v. 2.*
 ET dixit JEHOVAH ad me; Denuò abi, ama mulierem, amatam socio, & adulterantem; juxta amorem JEHOVÆ erga filios Jisraëlis; & hi respicientes ad Deos alios, amantesque (sunt) lagenas uvarum.
 2. Et comparavi eam mihi per quindecim (nummos) argenti, & Corum hordeorum, & semicorum hordeorum.
 3. Et dixi ad illam; dies multos sedebis mihi, non scortaberis, & non eris viro: etiamque ego erga te.
@@ -53,7 +53,7 @@ ET dixit JEHOVAH ad me; Denuò abi, ama mulierem, amatam socio, & adulterantem; 
 5. Dein revertentur filii Jisraëlis, & quærent JEHOVAM, DEUM suum, [a] & Davidem, Regem suum, & cum timore venient ad JEHOVAM, & ad bonum Ejus, in extremitate dierum.
 
 ## CAP. IV.
-{summary omitted}
+*Prophetia Capitis hujus partes habet tres. I. Continet compellationem filiorum Jisraëlis. v. 1. II. Redargutionem universalem totius populi per omnes status. à v. 1. III. Redargutionem specialem certorum statuum. à v. 4.*
 AUdite verbum JEHOVÆ, filii Jisraëlis: quia lis JEHOVÆ cum habitatoribus terræ: quia non veritas, & non misericordia, & non cognitio DEI in terra.
 2. Pejerare, & mentiri, & occidere, & furari, & adulterare: latrocinantur, & sanguines sanguines attingunt.
 3. Proptereà lugebit terra, & contabescet omnis habitans in ea, inter feram agri, & inter avem cœlorum: etiamque pisces maris colligentur.
@@ -77,7 +77,7 @@ sacrificant, & populus non intelligens scandalizatur?
 19. Ligavit ventus eam (Ephrajim) in alis ejus; & pudefient à sacrificiis suis.
 
 ## CAP V.
-{summary omitted}
+*Habet Caput hoc peculiarem prophetiam seq. Cap. VI. finiendam. Partes Capitis sunt quatuor. I. Est compellatio. v. 1. II. Redargutio peccatorum. v. 3. sqq. III. Indictio pœnæ. v. 5. sqq. IV. Promissio & spes veniæ facta. à v. 15.*
 Audite hoc, Sacerdotes; & auscultate, domus Jisraëlis; & domus Regis aures arrigite; quia vobis judicium: quia laqueus fuistis Mizpæ, & rete expansum super Thabore.
 2. Et mactare declinationes, profundarunt: & Ego, disciplina omnibus illis.
 3. Ego novi Ephrajimum, & Jisraël non latet Me; quòd omninò scortatus sis Ephrajim, (&) pollutus sit Jisraël.
@@ -95,7 +95,7 @@ Audite hoc, Sacerdotes; & auscultate, domus Jisraëlis; & domus Regis aures arri
 15. Ibo, revertar ad locum Meum; donec reos se agnoscant, & quærant facies Meas: quum angustia ipsis (erit,) manè quærent Me.
 
 ## CAP. VI.
-{summary omitted}
+*Caput hoc Concionem Cap. V. cœptam continuat, & partes habet duas. Quarum I. est Cohortatio pœnitentium, ad revertendum ad Jehovam. à v. 1. II. Responsio Jehovæ ad pœnitentes. à v. 4.*
 ITe, & revertemur ad JEHOVAM, quia Ille sauciavit (nos,) & sanabit nos; percussit, & obligabit nos.
 <!-- p. 244 | phys 1140 | good -->
 2. Vivificabit nos post biduum, (&) in die tertio eriget nos, ut vivamus coram Ipso.
@@ -110,7 +110,7 @@ ITe, & revertemur ad JEHOVAM, quia Ille sauciavit (nos,) & sanabit nos; percussi
 11. Etiam Jehudah posuit messem tibi; quum reduxero captivitatem populi Mei.
 
 ## CAP. VII.
-{summary omitted}
+*Novam Caput hoc concionem habet contra populum JIsraëlem. Cujus duæ partes sunt: I. Querela Jehovæ contra populum JIsraëliticum ob plurima & maxima ejus peccata. à v. 1. II. Prædictio pœnarum peccatis tantis promeritarum. à v. 7.*
 Quando sanavi JIsraëlem, tunc revelata est iniquitas Ephrajimi, & mala Samariæ: quia fecerunt mendacium; & fur venit, diffundit se turma foris.
 2. Et non dicunt cordi suo, (quòd) omnis malitiæ eorum meminerim; nunc circumdent eos opera eorum, coram faciebus Meis sint.
 3. Per malitiam suam lætificant Regem; & per mendacia sua Principes.
@@ -131,7 +131,7 @@ sunt contra Me; & Ego redemi eos, ac illi loquuti sunt contra Me mendacia.
 16. Revertuntur; (ideò) non excelsus (i.e. Rex:) facti sunt sicut arcus dolosus; (ideò) cadent gladio Principes eorum ex indignatione linguæ eorum. hæc subsannatio eorum in terra Ægypti.
 
 ## CAP. IIX.
-{summary omitted}
+*Caput hoc prophetiam habet propriè contra JIsraëlem, occasionaliter contra Judam. Partes duæ sunt. I. Reprehensio ingentium peccatorum populi. à v. 1. II. Comminatio pœnarum peccatis debitarum. à v. 7. sparsim.*
 AD palatum tuum [a] buccinam (pone;) sicut aquila (veni) super domum JEHOVÆ: quia transgressi sunt fœdus Meum, & contra legem Meam prævaricati sunt.
 2. Mihi vocant; DEUS mi, cognovimus (cognoscimus) Te JIsraël.
 3. Deseruit JIsraël bonum: hostis persequetur eum.
@@ -148,7 +148,7 @@ AD palatum tuum [a] buccinam (pone;) sicut aquila (veni) super domum JEHOVÆ: qu
 14. Et oblitus est JIsraël Factoris sui, & ædificavit palatia, ac Jehudah multiplicavit urbes munitas: ideò mittam ignem in urbes hujus, & comedet palatia illius.
 
 ## CAP. IX.
-{summary omitted}
+*Partes Capitis hujus duæ sunt. Quarum I. continet contra JIsraëlem comminationem gravissimarum pœnarum. à v. 1. II. Comminationis & pœnarum causas, sparsim.*
 NE læteris, JIsraël, super similitudine, sicut gentes: quia scortatus es à-sub DEO tuo, dilexisti mercedem meretriciam super omnibus areis frumenti.
 2. Area & torcular non pascet eos: & mustum mentietur illi.
 3. Non habitabunt in terra JEHOVÆ: & revertetur Ephrajim (in) Ægyptum, & in Assyria immundum comedent.
@@ -169,7 +169,7 @@ NE læteris, JIsraël, super similitudine, sicut gentes: quia scortatus es à-su
 17. Rejiciet eos DEUS meus, quia non audiverunt Eum, & erunt vagabundi inter gentes.
 
 ## CAP. X.
-{summary omitted}
+*Cohæret hoc Caput cum præced. tanq. novæ ejus pars. Partes ejus duæ sunt. I. Repetita pœnarum comminatio. à v. 1. II. Comminationis & pœnarum iterum causa; sparsim.*
 Vitis evacuans Jisraël, (quæ) fructum facit similem sibi: quando multum est (abundantia accidit) fructui ipsius, multiplicat altaribus (fructum istum suum;) quandò benè est terræ ipsius, bonas faciunt statuas.
 2. Adblanditur cor eorum, (postquam) jam rei sunt: (ideò) ille evertet altaria eorum, devastabit statuas eorum.
 3. Quia omnino dicent; Non Rex nobis? quia non timuimus JEHOVAM, & Rex quid faciet nobis?
@@ -188,7 +188,7 @@ jimum capiet, & pudefiet Jisraël à consilio suo.
 14. Et stabit devastatio in populis tuis, & omnes munitiones tuæ, (quæque) vastabitur, juxta vastare Salmanem Beth-Arbelem, in die belli: mater cum filiis allisa est (terræ.)
 15. Sic fecit vobis Bethel, propter malitiam malitiæ vestræ, in matuta excindendo excindetur Rex Jisraëlis.
 ## CAP. XI.
-{summary omitted}
+*Caput hoc justam Jehovæ querelam habet contra Jisraëlem. Partes ejus quatuor sunt. I. Beneficia Jehovæ Jisraëli facta. à v. 1. II. Ingratitudo populi summa. v. 2. sqq. III. Pœnæ generales & speciales. v. 4. sqq. IV. Promissio misericordiæ. à v. 8.*
 QUum puer (esset) Jisraël, tum dilexi eum: [a] & ex Ægypto vocavi filium Meum.
 2. Vocaverunt seipsos, sic iverunt propter seipsos: Baalim sacrificant, & sculptilibus suffiunt.
 3. Et Ego assuefeci ire Meum Ephrajimo, accepit eos super brachia sua: & non agnoscunt, quod sanaverim eos.
@@ -201,7 +201,7 @@ QUum puer (esset) Jisraël, tum dilexi eum: [a] & ex Ægypto vocavi filium Meum.
 10. Post JEHOVAM ibunt; sicut leo rugiet: quia ille rugiet, & cum honore accedent filii à mari.
 11. Cum honore advenient, sicut avis, ex Ægypto, & sicut columba è terra Assyriæ: & habitare faciam eos super domibus suis, inquit JEHOVAH.
 ## CAP. XII.
-{summary omitted}
+*Caput hoc duas Partes habet. I. Continet concionem contra Regnum Juda. à v. 1. II. Revocationem Judæ ad pœnitentiam. à v. 3.*
 <!-- p. 248 | phys 1144 | good -->
 Circumdederunt Me mendacio Ephrajim, & dolo domus JIsraëlis: & Jehudah adhuc dominans (erat) cum DEO, & cum Sanctis fidelis.
 2. Ephrajim pascens ventum, & persequitur eurum: omni die mendacium & vastationem multiplicat: & fœdus cum Assyrio pangunt, oleumque in Ægyptum defertur.
@@ -220,7 +220,7 @@ Circumdederunt Me mendacio Ephrajim, & dolo domus JIsraëlis: & Jehudah adhuc do
 15. Provocavit ad iram Ephrajim (cum) amaritudinibus: ideò sanguines ejus super eo relinquet, & ignominiam ipsius retribuet ipsi dominus ipsius.
 
 ## CAP. XIII.
-{summary omitted}
+*Habet Caput hoc concionem contra Ephrajimum. Partes ejus sunt duæ. I. Est Redargutio peccatorum. à v. 1. II. Comminatio pœnarum. v. 3. 7. sqq.*
 QUum locutus est Ephrajim horrorem, portavit ipse in JIsraële: & (quum) reus factus est in Baale, tum mortuus est.
 2. Nihilominus nunc addunt peccare, & faciunt sibi fusile ex argento suo in intelligentia sua idola (h.e. in idola,) opus artificum totum; ipsis illi dicentes: sacrificantes hominem, vitulos osculabuntur.
 3. Propterea erunt sicut nubes matutæ, & sicut ros mane cadens, abiens; [a] sicut gluma, (quæ) à turbine abigitur ex area, & sicut fumus è fumario.
@@ -240,7 +240,7 @@ Me, in auxilium tuum (te perdidisti, h.e. peccasti, petendo Regem.)
 15. Quia ille inter fratres ferox est, veniet Eurus, ventus JEHOVÆ à deserto ascendens, & exarescet scaturigo ejus, & exsiccabitur fons ejus; ipse deprædabitur thesaurum omnis vasis desiderii.
 
 ## CAP. XIV.
-{summary omitted}
+*Est hoc Capite Adhortatio ad pœnitentiam, JIsraëli facta. Partes ejus tres sunt I. Ipsa ad pœnitentiam adhortatio. à v. 2. II. Promissiones gratiæ. à v. 5. III. Conclusio Prophetæ, & finis libri. v. 10.*
 DEsolabitur Samaria, quia rebellavit contra DEUM suum: gladio cadent; infantes eorum allidentur; & gravidæ eorum discindentur.
 2. [a] Revertere, JIsraël, usque ad JEHOVAM DEUM tuum : quia offendisti per iniquitatem tuam.
 3. Sumite vobiscum verba, & revertimini ad JEHOVAM, (&) dicite ad Eum; omnem aufer iniquitatem, & accipe bonum : & [b] retribuemus juvencos labiorum nostrorum.

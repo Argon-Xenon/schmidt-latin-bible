@@ -3,7 +3,7 @@
 <!-- p. 271 | phys 1167 | good -->
 # NACHUM,
 ## CAPUT I.
-{summary omitted}
+*Partes Caput hoc habet quatuor. I. Est Inscriptio libri. v. 1. II. Continet descriptionem Jehovæ, tanquam vindicis severi, & boni valdè. à v. 2. III. Comminationem contra Nineven. à v. 8. IV. Consolationem Jisraëlis, inprimis de Novo Testamento. à v. 12.*
 Prophetia (contra) Nineven: Liber visionis Nachumi Elkoschæi.
 2. DEUS zelotes & vindex (est) JEHOVAH: vindex (est) JEHOVAH, & magnus excandescentia: vindex (est) JEHOVAH hostium Suorum, & tenens Ipse (iram) inimicis Suis.
 3. JEHOVAH (quidem est) longanimis, & magnus virtute; non tamen (non mundum) pronuntiando pronuntiabit mundum: JEHOVÆ enim in procella & in tempestate via (est,) & nubes (est) pulvis pedum Ejus.
@@ -21,7 +21,7 @@ Prophetia (contra) Nineven: Liber visionis Nachumi Elkoschæi.
 14. Super te autem mandabit JEHOVAH; non disseminabitur de nomine tuo amplius (quisquam: sed) è domo DEI tui exscindam sculptile, & fusile ponam sepulcrum tuum, quòd levis factus fueris.
 
 ## CAP. II.
-{summary omitted}
+*Capitis hujus Partes duæ sunt. I. Est continuatio consolationis Israëlis & Jehuda de Novo Testamento. à v. 1. II. Prophetia contra Nineven, de expugnatione, direptione & interitu ejus. à v. 4.*
 EN! [a] super montibus pedes evangelizantis, proclamantis pacem, (dicentisq́;) Feriare, ô Jehudah, festa tua, redde vota tua; quia non addet amplius transire per te (vir) Belial, (sed) omnis excindetur.
 2. Ascendet (enim) dispergens coram faciebus tuis; custodiendo munitionem, speculando viam, confirmando lumbos, corroborando virtutem valdè.
 3. Quia restituet JEHOVAH excellentiam Jacobi, sicut (etiam) excellentiam JIsraëlis: eò quòd evacuarunt eos evacuantes, & palmites eorum perdiderunt.
@@ -39,7 +39,7 @@ aurum: nec (sit) finis apparatus; (finis) gloriæ ex omni vase (omnibus vasis) d
 13. O (qui es) leo rapiens satis pro catulis suis, & strangulans veteribus leænis suis, implensque præda cavernas suas, & habitacula sua rapto.
 14. Ecce, Ego contra te, dictum JEHOVÆ Zebaoth, & accendam fumo currum ejus; leones autem juvenes tuos comedet gladius: atque (sic) excindam è terra prædam tuam, nec audietur amplius vox nuntiorum tuorum.
 ## CAP. III.
-{summary omitted}
+*Continuatur hoc Capite prophetia contra Nineven seu Assyriam, & graphicè describitur. I. Quoad peccata, sanguinolentiam & idololatriam: contra quæ se hostis præparat, & Jehovah insurgit. à v. 1. II. Quoad frustraneam resistentiam. à v. 12. III. Quoad interitum potentium, consiliariorum, & ipsius Regis. à v. 16.*
 VÆ [a] urbi sanguinum: tota (enim) mendacio (&) rapina plena (est;) nec recedet præda (inde.)
 2. Vox scuticæ (ibi est,) & vox sonitus rotæ: & equus hinniens, & currus saltitans.
 3. Eques ascendere faciens, & splendor gladii, & fulgor hastæ, & multitudo confossorum, & acervus cadaveris; nec finis (est) corporis, (ut) impingant in corpore eorum:

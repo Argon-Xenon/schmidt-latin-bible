@@ -4,7 +4,7 @@
 # NUMERI.
 
 ## CAPUT I.
-{summary omitted}
+*Jehovah I. præcipit Mosi, ut recenseat omnes Jisraëlitas juxta tribus suas. à v. 1. Cui II. adjungit recensentem (1) Aharonem, fratrem. v. 3. (2) Duodecim principes tribuum; quorum expressa sunt nomina. à v. 4. Recensita itaq; III. sunt singulæ tribus: (1) Rubenis. à v. 20. (2) Schimeonis. à v. 22. (3) Gadis. à v. 24. (4) Judæ. à v. 26. (5) Jissacharis. à v. 28. (6) Sebulunis. à v. 30. (7) Ephrajimi. à v. 32. (8) Menascheh. à v. 34. (9) Binjaminis. à v. 36. (10) Danis. à v. 38. (11) Ascheris. à v. 40. (12) Naphthali. à v. 42. exceptis Levitis, à v. 47.*
 CÆterùm locutus est JEHOVAH ad Mosen in deserto Sinaj, in Tentorio Conventus; in primo (die) mensis secundi, in anno secundo, postquàm exiverant è terra Ægypti, dicendo;
 2. Tollite [a] summam omnis congregationis filiorum Jisraëlis, juxta familias eorum, (&) juxta domum patrum eorum, in numero nominum: omnem masculum, juxta capita eorum;
 3. A filio viginti annorum & suprà; omnem exeuntem (in) exercitum in Jisraële; recensebitis eos juxta exercitus eorum, tu & Aharon.
@@ -63,7 +63,7 @@ CÆterùm locutus est JEHOVAH ad Mosen in deserto Sinaj, in Tentorio Conventus; 
 54. Fecerunt ergò filii Jisraëlis; juxta omne, quod præcepit JEHOVAH Mosi; ita fecerunt.
 
 ## CAP. II.
-{summary omitted}
+*Disponuntur Jisraëlita recensiti in castra sua & castrorum vexilla: ita ut castra metentur I. ab Oriente, Judah, Jissachar & Sebulun. v. 3. II. A Meridie, Ruben, Schimeon & Gad. à v. 10. III. Ab Occidente, Ephrajim, Menascheh & Binjamin. à v. 18. IV. A Septentrione, Dan, Ascher & Naphthali. à v. 25. V. In medio castrorum, Tentorium Conventus & Levitæ. v. 17. 33.*
 PRætereà locutus est JEHOVAH ad Mosen, & ad Aharonem, dicendo;
 2. Vir sub vexillo suo, in signis juxta domum patrum ipsorum, castra metabuntur, filii Jisraëlis: è regione circa Tentorium Conventus castra metabuntur.
 3. Nimirum qui castra metabuntur Orientem versùs ad ortum, (erit) vexillum castrorum Jehudæ, juxta exercitus ipsorum. Princeps autem filiis Jehudæ (erit) Nachschon, filius Amminadabi.
@@ -104,7 +104,7 @@ Postremò (hi) proficiscentur juxta vexilla sua.
 34. Fecerunt ergò filii Jisraëlis: juxta omne (inquam,) quod præcepit JEHOVAH Mosi; sic castra metati sunt, secundùm vexilla eorum, & sic profecti sunt, vir secundùm familias suas, sub domo patrum suorum.
 
 ## CAP. III.
-{summary omitted}
+*Hoc Capite I. Indicatur familia Aharonis. à v. 1. II. Seligitur ad ministerium sacrum tribus Levi. à v. 5. III. Familia Levitarum recensentur. à v. 14. cum officiis & oneribus earum. Et quidem (1) Gerschonitarum. à v. 21. (2) Kehathitarum. à v. 27. (3) Meraritarum. à v. 33. IV. Primogeniti Jisraëlis cum Levitis permutantur, & redimuntur. à v. 40.*
 CÆterùm hæ (sunt) generationes [a] Aharonis & Mosis in die, quo locutus est JEHOVAH cum Mose in monte Sinaj.
 2. Hæc nimirum (sunt) nomina filiorum Aharonis, primogenitus Nadabus: dein Abihu, Eleasar & Ithamar.
 3. Hæc (inquam sunt) nomina filiorum Aharonis, Sacerdotum unctorum, quorum implevit (Jehovah) manus ad fungendum Sacerdotio:
@@ -161,7 +161,7 @@ primogeniti in bestia filiorum Jisraëlis.
 51. Deditq; Moses argentum redemtorum Aharoni & filiis ejus juxta os JEHOVÆ, sicut præcepit JEHOVAH Mosi.
 
 ## CAP. IV.
-{summary omitted}
+*Distribuuntur I. familiis Levitarum in castrorum profectione officia & onera. Et quidem (1) Kehathitis. à v. 1. (2) Gerschonitis. à v. 21. (3) Meraritis. à v. 29. II. Recensentur viritim (1) Kehathitæ à v. 34. (2) Gerschonitæ à v. 38. (3) Meraritæ à v. 42. III. In summam rediguntur. à v. 45.*
 Prætereà locutus est JEHOVAH ad Mosen & ad Aharonem, dicendo;
 2. Tolle summam filiorum Kehathi è medio filiorum Levi; juxta familias eorum, (&) juxta domum patrum eorum:
 3. A filio triginta annorum, & suprà, usque ad filium quinquaginta annorum: omnem (scil.) venientem ad militiam, ad faciendum opus in Tentorio Conventus.
@@ -220,7 +220,7 @@ in Tentorio Conventus; (nimirum) asseres Habitaculi, & vectes ejus, & columnæ e
 49. Juxta os JEHOVÆ recensuit eos per manum Mosis, virum quemque super opus ipsius, & super onus ipsius. Hi (ergò sunt) recensiti ejus; quos (recenseri) præcepit JEHOVAH Mosi.
 
 ## CAP. V.
-{summary omitted}
+*Jubentur I. è castris Jisraëlis emitti viri & fœminæ leprosi ac immundi à v. 1. II. Præcipitur restitutio prævaricationis; & quid de ea esse debeat Sacerdotis. à v. 5. III. Lex & ceremoniæ de uxore Viri declinante præscribuntur. à v. 11.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Præcipe filiis Jisraçlis, ut [a] emittant è castris omnem leprosum, & omnem fluxum patientem; omnem item immundum propter animam.
 <!-- p. 191 | phys 215 | good -->
@@ -258,7 +258,7 @@ Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 31. Liber tamen erit maritus ab iniquitate; uxor autem ipsa portabit iniquitatem suam.
 
 ## CAP. VI.
-{summary omitted}
+*Leges I. [Nasiræis dantur: tùm (1) quoad abstinentiam, à cibo, potu & pollutionibus. à v. 1. (2) tùm quoad mundationem à pollutione. à v. 9. (3) tùm quoad impletionem Nasiræatus, & ab eo expiationem. à v. 13. II. Præscribitur benedictio Sacerdotalis. à v. 22.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad filios Jisraëlis, & dic ad eos; Vir aut fœmina si singulare quid in se susceperit vovendo votum Nasiræi, ad abstinendum se, JEHOVÆ.
 3. A vino & sicera abstinebit se, acetum vini & acetum siceræ non bibet; itemque omnem macerationem uvarum non bibet: uvas quoque recentes aut aridas non comedet.
@@ -289,7 +289,7 @@ Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 26. Tollet JEHOVAH facies Suas super te, & ponet tibi pacem.
 27. Ita ponent nomen Meum super filios Jisraëlis; Ego autem benedicam illis.
 ## CAP. VII.
-{summary omitted}
+*Principibus duodecim tribuum Jisraëliticarum munera in ministerium Tentorij Conventus præcipiuntur, & à Mose acceptantur. Quæ sunt I. plaustra cum binis bobus, Levitis distributa. à v. 1. II. Sacrificia & vasa aurei argentique sacrata, in singulos principes diesque singulos, in initiationem altaris. à v. 10.*
 <!-- p. 194 | phys 218 | good -->
 CÆterùm factum est : in die, quo absolvit Moses erigere Habitaculum, unxitque illud, ac sanctificavit illud, [a] & omnia vasa ejus, & altare, ac omnia vasa ejus; unxit, inquam, ea, & sanctificavit ea:
 2. Accesserunt Principes Jisraëlis, capita domus patrum suorum; [ hi (sunt) principes tribuum, iidem(que) constituti super recensitis. ]
@@ -395,7 +395,7 @@ filiorum Naphthali, Achira, filius Enanis.
 
 89. Cæterùm quando ingressus est Moses in Tentorium Conventus, ut loqueretur (Jehovah) [c] cum ipso, audivit vocem loquentem ad ipsum, desuper Propitiatorio, quod super Arca testimonii (erat,) ab-inter duos Cherubim. Ita (nimirum) locutus est ad ipsum.
 ## CAP. IIX.
-{summary omitted}
+*Præcipitur Aharoni I. Candelabri in Tentorio Conventus cura, & lucernarum accensio. à v. 1. II. Levitarum purificatio ad ministerium obeundum. à v. 6 Quibus III. Officium officijq; tempus præscribitur, à v. 23.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad Aharonem, & dic ad eum; cùm accendere feceris lucernas è regione candelabri; lucebunt septem lucernæ.
 3. Fecit itaque sic Aharon: è regione (enim) candelabri ascendere fecit lucernas ejus, quemadmodum præcepit JEHOVAH Mosi.
@@ -426,7 +426,7 @@ Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 26. Ministrabit quidem in Tentorio Conventus cum fratribus suis custodiendo custodiam; at opus non faciet. Sic facies Levitis in custodia eorum.
 
 ## CAP. IX.
-{summary omitted}
+*Celebratur hoc capite I. Pascha ordinarium & annuum in deserto Sinaj. a v 1. II. Pascha secundi mensis pro immundis mensis primi instituitur. a v 6 III. Quomodo Nubes, in quâ Jehovah habitavit, obtexerit Habitaculum, superq; eo manserit, aut profecta viam populo monstraverit, præiveritq;. a v. 15.*
 Prætereà locutus est JEHOVAH ad Mosen in deserto Sinaj, in anno secundo, ex quo exiverant ex terra Ægypti, in mense primo, dicendo;
 2. Facient, inquam, [a] filii Jisraël Pæsach in stato tempore suo.
 3. (Nempe) in quarto decimo die in mense hoc inter vesperas facietis illud in stato tempore ejus: juxta omnia statuta ejus, & juxta omnia judicia ejus facietis illud.
@@ -455,7 +455,7 @@ sunt; at quando sublata est, profecti sunt.
 23. (Atq; ita) juxta os JEHOVÆ castra metati sunt, & juxta os JEHOVÆ profecti sunt; custodiam (enim) JEHOVÆ observarunt, juxta os JEHOVÆ, per manum Mosis.
 
 ## CAP. X.
-{summary omitted}
+*In hoc Capite I. Duæ Tubæ, diversusq; earum clangor præcipiuntur, & Sacerdotibus committuntur, pro tempore belli & festorum. à v. 1. II. Populus Jisraëliticus è deserto Sinaj usq; in Paran, eleganti ordine proficiscitur. à v. 11. III. Moses Chobabo iter in terram Canaan, & ductum in via persuadet. à v. 29. IV. Nubes proficiscitur & quiescit ad verba & preces Mosis. à v. 33.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Fac tibi duas tubas argenti; (opus) continens facies illas: ut sint tibi pro convocatione concionis, & pro profectione castrorum.
 3. Quando clangent (ambabus) illis, congregabuntur ad te universa concio ad ostium Tentorii Conventus.
@@ -499,7 +499,7 @@ Gadis, Eljasaphus, filius Deuelis.
 36. Quando autem quiescebat illa, dixit; Redi, JEHOVAH, (qui es) myriades millium Jisraëlis.
 
 ## CAP. XI.
-{summary omitted}
+*Populus I. queribundus ab igne Jehova accenditur in Tabeëra. à v. 1. Iterùm tamen carnem appetens II. saturatur coturnicibus mirabiliter; sed usq; ad nauseam, & plagam magnam. à v. 18. III. Moses apud Jehovam conqueritur de nimio suo ob populum onere. à v. 11. Cui propterea IV. Adjunguntur ad regendum populum Seniores septuaginta. à v. 24.*
 IBi factus est populus sicut queribundi, malus in auribus JEHOVÆ: cumque audivit JEHOVAH, exarsit ira ejus, accensusque est in eos ignis JEHOVÆ, comeditque extremitatem castrorum.
 2. Ideò clamavit populus ad Mosen; Moses autem precatus est JEHOVAM; unde extinctus est ignis.
 3. Quare vocavit nomen loci illius, Tabeëra, (h. e. incendium:) quia accensus est in eos ignis JEHOVÆ.
@@ -579,7 +579,7 @@ circa Tentorium.
 35. A sepulchris Concupiscentiæ profecti sunt populus (posteà in) Chazeroth. Dum fuerunt in Chazeroth:
 
 ## CAP. XII.
-{summary omitted}
+*Mirjam I. & Aharon contra Mosen murmurant, ob uxorem Mosis Æthiopissam. à v. 1. Sed II. à Jehovah apparente redarguuntur. à v. 4. Et III. Mirjam etiam septiduana lepra percutitur. à v. 10. Posteà IV. Populus à Chazeroth proficiscitur. v. ult.*
 Locuta est Mirjam & Aharon contra Mosen, ob causas uxoris (ejus) Æthiopicæ, quam acceperat: nam uxorem Æthiopicam acceperat.
 2. Dixerunt autem; num tantummodò per Mosen locutus est JEHOVAH? Annòn etiam per nos locutus est? Quod audivit JEHOVAH.
 3. (Erat) autem Vir hic Moses mansuetus valdè, præ omni homine, qui super faciebus terræ.
@@ -600,7 +600,7 @@ ut speciem JEHOVÆ conspiciat: quare ergò non timuistis loqui contra servum Meu
 16. Posteà verò profecti sunt populus à Chazeroth, & castrametati sunt in deserto Paran.
 
 ## CAP. XIII.
-{summary omitted}
+*Moses I. è Chazeroth emittit duodecim Principes ad explorandum terram Canaanis. à v. 1. Qui II. explorantes accuratè optimam inveniunt & fructus ejus secum referunt. à v. 21. Nihilominus III. reversi apud populum eam diffamant. à v. 25. Contradicentibus licet Josua & Kalebo. v. 30.*
 UBi locutus est JEHOVAH ad Mosen, dicendo;
 2. Mitte tibi [a] viros, qui explorent terram Canaan, quam Ego (sum) dans filiis JIsraëlis; viros singulos in tribum Patrum eorum mittetis, (qui) omnes Principes inter eos.
 3. Misit itaque eos Moses è deserto Paran, juxta os JEHOVÆ: qui omnes viri erant capita filiorum JIsraëlis.
@@ -638,7 +638,7 @@ quales urbes, in quibus ille habitat, num in castris, an in munimentis?
 33. Ibi enim vidimus Nephilim, filios Enaki, de Nephilim (antiquis:) fuimusque in oculis nostris sicut cicadæ, sicque fuimus in oculis eorum.
 
 ## CAP. XIV.
-{summary omitted}
+*Populus I. JIsraëliticus ob diffamatam terram flet & murmurat. à v. 1. Josuam II. & Kalebum dehortantes & consolantes lapidare vult. à v. 6. Quare III. Jehovah eum delevisset, nisi à Mose placatus esset. à v. 10. Placatus nihilominus IV. pœnam quadraginta annorum in deserto indicit. à v. 36. Nec VI. lugentem populum, & temerè ascendentem exaudit. à v. 39.*
 SUstulit [a] ergò omnis concio, & edidit vocem suam: fleveruntque populus nocte ista.
 2. Mox murmurarunt contra Mosen & contra Aharonem omnes filii JIsraëlis: dixeruntque ad eos universa concio; Utinam mortui essemus in terra Ægypti, aut in deserto hoc utinam mortui essemus!
 3. Quare enim JEHOVAH adducens (est) nos in terram hanc, ut
@@ -695,7 +695,7 @@ cadamus gladio? uxores nostræ & infantes nostri erunt in prædam. Nonne melius 
 & Canaanita, habitans in monte isto, percusseruntque eos, & contuderunt eos usque ad Chormam.
 
 ## CAP. XV.
-{summary omitted}
+*Leges I. præscribuntur (1) de Minchah similaginis, cum oleo miscendo, & libamine vini, in singula sacrificia, offerendâ. à v. 1. (2) de primitiis massarum, placenta. à v. 17. (3) de peccantium contra præcepta Jehova per errorem expiatione. v. 22. tùm totius concionis, tùm singularum animarum. à v. 24. (4) de malitiosi peccatoris pœna. v. 30. 31. II. Colligens ligna in Sabbatho lapidatur. à v. 32. Quâ III. occasione peniculamentum vestium præcipitur. à v. 37.*
 Posteà locutus est JEHOVAH ad Mosen, dicendo;
 2. Loquere ad filios Israëlism, & dic ad illos; quando veneritis ad terram habitationum vestrarum, quam Ego (sum) dans vobis;
 3. Feceritisque ignitum JEHOVÆ, holocaustum aut sacrificium, singulariter edendo votum, aut ex voluntate libera, aut in festis statis vestris; ad faciendum odorem quietationis, JEHOVÆ, de armento vel de grege:
@@ -743,7 +743,7 @@ Posteà locutus est JEHOVAH ad Mosen, dicendo;
 
 <!-- p. 210 | phys 234 | good -->
 ## CAP. XVI.
-{summary omitted}
+*Korach I. Dathan & Abiram cum secta sua contra Mosen & Aharonem murmurant. à v. 1. II. Quare Moses Korachum redarguit, & concionem ejus; & ad judicem Jehovam provocat. à v. 5. III. Dathanem & Abiramum judicium Jehovæ repudiantes terra vivos cum tentoriis eorum & Korachi absorbet. à v. 12. Korachum verò IV. & sectam ejus suffientes ignis Jehova consumit. v. ult.*
 
 CÆterùm sumsit [a] Korachus, filius Jizharis, filii Kehathi, filii Levi, & Dathanem, & Abiramum, filios Eliabi, & Onem, filium Pelet, filios Rëubenis:
 2. Constiteruntque ante Mosen; itemq; viri de filiis Jisraëlis quinquaginta & ducenti, principes concionis, vocati Conventus, viri nominis.
@@ -784,7 +784,7 @@ Tùm verò apparuit gloria JEHOVÆ coràm universa concione.
 35. Insuper ignis exiverat à-cum JEHOVAH, comeditque quinquaginta & ducentos viros, offerentes suffimentum.
 
 ## CAP. XVII.
-{summary omitted}
+*Acerra I. Korachi & sectæ ejus rebellis expanduntur, & altari circumponuntur in memoriale. à v. 1. II. Populum denuò rebellantem accenso jam in eo igne Jehovæ excidisset, nisi Aharon suffimento suo intervenisset. à v. 6. III. Moses jussu DEI duodecim tribuum baculos in Tentorium Conventûs deponit: ex quibus reflorescit baculus Aharonis. à v. 16. Qui IV. ibidem ante Testimonium in memoriale reponitur. à v. 25.*
 Posteà locutus est JEHOVAH ad Mosen, dicendo;
 2. Dic ad Eleasarem, filium Aharonis Sacerdotis, ut tollat acerras istas ab-inter combustionem; ignem autem sparge horsum, quia sancta sunt.
 3. Acerras (quidem tolle) peccatorum istorum contra animas eorum: ut faciant illas expansiones laminarum, tegumentum altari; quia attulerunt eas ante JEHOVAM, ideò sanctificatæ sunt; ut sint in signum filiis Jisraëlis.
@@ -819,7 +819,7 @@ ante Testimonium, in custodiam, in signum filiis rebellionis, ut desinant murmur
 28. Omnis (enim) appropinquans, appropinquans ad Habitaculum JEHOVÆ, moritur: num ergò consumemur emoriendo?
 
 ## CAP. XIIX.
-{summary omitted}
+*Distribuuntur & distinguuntur officia Sacerdotum, & Levitarum. à v. 1. II. Præscribuntur sancta, quæ Aharoni & filiis pro salariis & hæreditate assignantur. à v. 8. Sicut & III. Levitis. à v. 21.*
 Quare dixit JEHOVAH ad Aharonem; Tu & filii tui, & domus patris tui tecum, portabitis iniquitatem Sanctuarii: Tu etiam, & filii tui tecum portabitis iniquitatem sacerdotii vestri.
 2. Equidem etiam fratres tuos, tribum Levi, tribum patris tui, appropinquare fac tecum, ut adjungantur tibi, & ministrent tibi: sed tu, & filii tui tecum (estote) coràm Tentorio testimonii.
 3. Custodient itaque custodiam tui, & custodiam totius Tentorii: verùm ad vasa Sancti, & ad altare non accedent, ne moriantur tàm illi, quàm vos.
@@ -858,7 +858,7 @@ quoad omnem carnem, quam adducent JEHOVÆ, de hominibus & de bestiis, tibi erit:
 32. Ideò non portabitis propter illud peccatum, quùm sustuleritis (modò) adipem ejus de illo, & sancta filiorum Jisraëlis non pollueritis, ut non moriamini.
 <!-- p. 215 | phys 239 | good -->
 ## CAP. XIX.
-{summary omitted}
+*Agitur hoc Capite de Vacca rufa. Ejusq; I. mactatione & combustione in cinerem. à v. 1. II. Cineris collectione & asservatione. v. 9. 10. III. Cineris usu in expiandis immundis hominibus, tabernaculis & vasis. à v. 10. ad sin.*
 Prætereà locutus est JEHOVAH ad Mosen, & ad Aharonem, dicendo;
 2. Hoc (est) statutum Legis, quod præcepit JEHOVAH, dicendo; Loquere ad filios Israëlis, ut accipiant ad te [a] vaccam rufam integram, in qua non (sit) macula, (&) super quam non ascenderit jugum.
 3. Dabitis autem eam Eleasari Sacerdoti; qui educet eam foràs extra castra, mactabitque (aliquis) eam coràm ipso.
@@ -886,7 +886,7 @@ lavabit vestes suas, & intinget se in aquas, mundusque erit in vespera.
 22. Quin omne, quod tetigerit immundus, immundum fiet, & anima, quæ tetigerit, immunda erit usque ad vesperam.
 
 ## CAP. XX.
-{summary omitted}
+*Moritur I. Mirjam, & sepulta in deserto Zin. v. 1. Ubi II. contendit populus Jisraëliticus contra Mosen & Aharonem, ob defectum aquæ. à v. 2. Moses III. & Aharon ad Jehovam confugiunt. v. 6. Qui IV. eos jubet baculo petram percutere ad educendas inde aquas. v. 7. Quod illi V. quidem faciunt: sed cum incredulitate & populi scandalo. à v. 9. Quare VI. in terram Canaan non veniunt. v. 12. Mosis VII. Legati ab Edomitis repudiantur. à v. 14. IIX. Aharon moritur. à v. 23.*
 QÙum verò venerunt filii Jisraëlis, tota congregatio, (in) desertum Zin in mense primo, conseditq; populus in Kadesch: mortua est ibi Mirjam, & sepulta est ibi.
 2. Cæterùm non fuit aqua concioni: ideò congregati sunt contra Mosen, & contra Aharonem:
 3. [a] Contenditq; populus cum Mose, ac dixerunt dicendo; Utinam verò emortui essemus, quùm mortui sunt fratres nostri coràm JEHOVAH!
@@ -921,7 +921,7 @@ QÙum verò venerunt filii Jisraëlis, tota congregatio, (in) desertum Zin in me
 29. Videruntque omnis concio, quòd expirasset Aharon: deflerunt Aharonem triginta diebus universa domus Jisraëlis.
 
 ## CAP. XXI.
-{summary omitted}
+*Arad I. Rex Canaanæus pugnat cum Jisraële, & devotione excinditur. à v. 1. II. Populus Jisraëliticus in via contra DEUM & Mosen murmurat: ideoq; per Presteres punitur. à v. 4. Pœnitens tamen III. erecti serpentis ænei adspectu sanatur à v. 7. IV. Narrantur Jisraëlitarum itinera usq; ad regnum Sichonis. à v. 10. Rex Sichon V. pugnat, excinditur, & terra ejus occupatur. à v. 21. Quod idem VI. fit Ogo Regi Baschanis. à v. 33.*
 Ntereà audivit Canaanæus, [a] Rex Arad, habitans (in) meridie, quòd venisset Jisraël viâ Atharim: ideò pugnavit cum Jisraële, abduxitque de eo captivitatem.
 2. Quare vovit Jisraël votum JEHOVÆ, ac dixit; Si dando dederis populum hunc in manum meam, devotioni dabo urbes eorum.
 3. Exaudivit ergò JEHOVAH vocem Jisraëlis, tradiditq; Canaanæum; unde devotioni dedit illos & urbes eorum; vocavitq; nomen loci, Chormah (h. e. Devotionem.)
@@ -962,7 +962,7 @@ Regis Emoræorum, erat: hic enim pugnaverat cum Rege Moabi priori, ceperatque om
 35. Percusserunt itaque eum, & filios ejus, usque dum non reliquerunt illi residuum; possederuntque terram ejus.
 
 ## CAP. XXII.
-{summary omitted}
+*Balakus I. Midjanitas ad societatem belli contra JIsraëlem trahit. à v. 1. Et vocat frustrà Bileamum, ad maledicendum. à v. 5. Iteratâ II. Legatione Bileamum obtinet. à v. 15. III. Bileamo verò proficiscenti in via Angelus Jehova resistit, & asina loquens eum redarguit. à v. 21. Dimissum IV. ab Angelo cum comminatione Balakus lætus suscipit. à v. 36.*
 
 INde profecti sunt filii JIsraëlis, & castrametati sunt in planitiebus Moabi, trans Jordanem (versùs) Jerichuntem.
 2. Cùm autem vidisset Balakus, filius Zipporis, omne, quod fecit Israël Emoræo;
@@ -1011,7 +1011,7 @@ Nonne ego (sum) asina tua, super qua equitasti, ex quo tu (es equitans) usque ad
 41. Factum autem est sub auroram, accepit Balakus Bileamum, & ascendere eum fecit (ad) excelsa Baalis, unde vidit extremitatem populi.
 
 ## CAP. XXIII.
-{summary omitted}
+*Bileamus I. primâ vice, ut Jisraëli malediceret, ad incantationes confugit: sed benedicere eidem cogitur. à v. 1. Quod II. secundâ etiam vice contingit. à v. 13. Sed ut III. fieret tertiâ vice idem, Balakus frustrà tentat & parat. à v. 27. sicut cap. seq. patebit.*
 Tum dixit Bileamus ad Balakum; ædifica mihi hîc septem altaria, & para mihi hîc septem juvencos & septem arietes.
 2. Fecit ergò Balakus, quemadmodum locutus est Bileamus: & ascendere fecerunt Balakus & Bileamus juvencum & arietem in altari (quoq;)
 3. Tunc dixit Bileamus ad Balakum; Consiste apud holocaustum tuum; (ego) autem abibo: fortè (enim) occurret JEHOVAH obviam mihi, & verbum aliquod monstrabit mihi, quod indicem tibi: ita abivit (in) clivum.
@@ -1048,7 +1048,7 @@ oculis DEI; ut maledicas illi mihi inde.
 30. Fecitque Balakus, sicut dixit Bileamus, ut ascendere fecerit juvencum & arietem super altari (unoquoque.)
 
 ## CAP. XXIV.
-{summary omitted}
+*Bileamus I. omissis Balaki suisq; prioribus præstigiis Jisraëli in spiritu DEI benedicit tertiâ vice. à v. 1. Ob quod II. Balako cum ipso contendente, à v. 10. Ipse III. De Jisraële contra Moabum prophetat. à v. 14. Itemq; IV. contra Edomitas, Amalekitas, Kenitas. à v. 17.*
 SEd cùm videret Bileamus tamen, quòd bonum (esset) in oculis JEHOVÆ benedicere Jisraëli, non ivit, sicut prioribus vicibus, obviam divinationibus; verùm direxit versùs desertum facies suas.
 2. Cùmque tolleret Bileamus oculos suos, videretque Jisraëlem habitantem juxta tribus suas; venit super eum Spiritus DEI:
 3. Quare edidit enuntiatum suum, dixitque; Dictum Bileami, filii Beoris; dictum, inquam, viri aperti oculos:
@@ -1078,7 +1078,7 @@ SEd cùm videret Bileamus tamen, quòd bonum (esset) in oculis JEHOVÆ benedicer
 25. Posteà surrexit Bileamus, abivitque, ut reverteretur in locum suum; sed & Balakus abivit in viam suam.
 
 ## CAP. XXV.
-{summary omitted}
+*Populus Jisraël I. in Schittim scortatur, & Baal-Peori sacrificat. à. v. 1. Ideò II. Capita suspenduntur, & sacrificantes occiduntur. v. 4. 5. III. Pinchasus verò Simrium & Cosbiam hastâ transfodit. à v. 6. Unde IV. fœdus æterni Sacerdotij consequitur. à v. 10. Midjanitæ V. cædi ab Jisraëlitis jubentur. à v. 16.*
 Intereà consedit Jisraël in Schittim: ubi cœpit populus scortari cum filiabus Moabi.
 2. Vocarunt enim populum ad sacrificia Deorum suorum: comedit autem populus, incurvavitq; se Diis earum.
 3. Inprimis adjunxit se Jisraël [a] Baal-Peori: Ideò accensa est ira JEHOVÆ contra Jisraëlem.
@@ -1103,7 +1103,7 @@ DEO suo, expiavitque filios Jisraëlis.
 19. Cæterùm factum est post plagam:
 
 ## CAP. XXVI.
-{summary omitted}
+*Tribus Jisraëliticæ per Mosen & Eleasarem jussu DEI propè Jordanem Jerichuntis recensentur. Et I. duodecim tribus, quibus terra Canaan distribuenda. à v. 1. II. Tribus Levitica seorsim. à v. 57.*
 Dixit JEHOVAH ad Mosen, & ad Eleasarem, filium Aharonis Sacerdotis, dicendo;
 2. Tollite summam totius concionis filiorum Jisraëlis, à filio viginti annorum & suprà, juxta domum Patrum eorum; omnis exeuntis (in) militiam in Jisraële.
 3: Locutus itaque est Moses & Eleasar Sacerdos cum illis in planitiebus Moabi, propè Jordanem Jerichuntis, dicendo;
@@ -1176,7 +1176,7 @@ Dixit JEHOVAH ad Mosen, & ad Eleasarem, filium Aharonis Sacerdotis, dicendo;
 65. Dixerat enim JEHOVAH [k] illis; moriendo morientur in deserto: non itaque relictus est de illis vir (ullus,) nisi Kalebus filius Jephunneh, & Jehoschua filius Nunis.
 
 ## CAP. XXVII.
-{summary omitted}
+*Filia I. Zelophchadis hæreditatem paternam in terra Canaan petunt. à v. 1. II. Causa ad Jehovam delata pro ipsis & generationibus definitur. à v. 5. Moses III. jubetur in montem Abarim ascendere ad moriendum ibi. à v. 12. Qui IV. in sui locum jussu Jehovæ Jehoschuam populo ducem præficit. à v. 15.*
 
 Tum accesserunt [a] filiæ Zelophchadis, filii Chepheri, filii Gileadis, filii Machiris, filii Menascheh, inter familias Menascheh filii Josephi: hæc autem (sunt) nomina filiarum ejus, Machlah, Noah, & Choglah, & Milkah, & Thirzah.
 2. Steterunt itaque coràm Mose & coràm Eleasare Sacerdote, & coràm Principibus atque omni concione, (ad) ostium Tentorii Conventus, dicendo;
@@ -1206,7 +1206,7 @@ Tum accesserunt [a] filiæ Zelophchadis, filii Chepheri, filii Gileadis, filii M
 
 <!-- p. 229 | phys 253 | good -->
 ## CAP. XXIIX.
-{summary omitted}
+*Ignita Jehovæ in sua tempora distribuuntur, & determinantur. I. In singulos dies. à v. 1. II. In diem Sabbathi. v. 9. 10. III. In novilunia. à v. 11. IV. In festum Paschatis. à v. 16. V. In diem primitiarum. à v. 26.*
 Posteà locutus est JEHOVAH ad Mosen, dicendo;
 2. Præcipe filiis Jisraëlis, & dic ad eos; Munus Meum, panem Meum, in ignita odoris quietationis observabitis, ut offeratis Mihi in stato tempore suo.
 3. Dic porrò ad eos; Hoc (est) ignitum, quod offeretis JEHOVÆ; agnos, filios anni, integros, duos in diem, holocaustum Jugis.
@@ -1244,7 +1244,7 @@ Posteà locutus est JEHOVAH ad Mosen, dicendo;
 31. Præter holocaustum Jugis, & Mincham ejus, facietis. Integri erunt vobis. Tandem libamina eorum.
 
 ## CAP. XXIX.
-{summary omitted}
+*Continuatur hoc capite determinatio Ignitorum Jehovæ. Et I. quidem, in diem primum mensis septimi. à v. 1. II. In diem decimum ejusdem mensis. à v. 7. III. In singulos octo dierum Scenopegiæ. à v. 12.*
 Porrò [a] in mense septimo, in primo (die) mensis, convocatio sanctitatis erit vobis; ullum (enim) laborem operis non facietis: (quia) dies conclamationis erit vobis.
 2. Facietis autem holocaustum in odorem quietationis, JEHOVÆ; Juvencum, filium bovis unum, arietem unum; agnos, filios anni, septem, integros.
 3. Cum Minchah eorum, (de) similagine, mixtâ oleo; tribus decimis in Juvencum; duabus decimis in arietem;
@@ -1289,7 +1289,7 @@ Porrò [a] in mense septimo, in primo (die) mensis, convocatio sanctitatis erit 
 vestras, & quantum ad libamina vestra, & quantum ad pacifica vestra.
 
 ## CAP. XXX.
-{summary omitted}
+*De obligatione votorum hoc capite agitur. I. Viri, qui suæ potestatis est. à v. 1. II. Mulieris, quæ in domo patris sui. à v. 4. III. Mulieris, quæ in domo mariti sui. à v. 7. IV. Mulieris viduæ vel repudiatæ. à v. 10.*
 Dixit itaque Moses ad filios Israëlisa, juxta omne, quod præcepit JEHOVAH Mosi.
 2. Prætereà locutus est Moses ad capita tribuum, (quæ) filiis Israëlis, dicendo; Hoc (est) verbum, quod præcepit JEHOVAH.
 3. Vir (quis) quando (a) voverit votum JEHOVÆ, aut juraverit juramentum ad ligandum vinculum super animam suam, non profanabit verbum suum: (sed) juxta omne, quod exivit ex ore ejus, faciet.
@@ -1309,7 +1309,7 @@ Dixit itaque Moses ad filios Israëlisa, juxta omne, quod præcepit JEHOVAH Mosi
 17. Hæc (sunt) statuta; quæ præcepit JEHOVAH Mosi, inter maritum & uxorem ejus; inter patrem & filiam ejus, in adolescentia ejus, (in) domo patris ejus.
 <!-- p. 233 | phys 257 | good -->
 ## CAP. XXXI.
-{summary omitted}
+*Moses I. jussu DEI emittit exercitum ad sumendum vindictam de Midjanitis. à v. 1. Exercitus II. parcit etiam prædæ mulierum, quæ à viris cognita, & infantium masculorum: quos propterea occidere jubentur. à v. 13. Et III. se atq; prædam reliquam purificare. à v. 18. Posteà IV. præda purificata dividitur. à v. 25. Tandem V. Principes exercitus spontaneum munus adferunt Jehovæ. à v. 48.*
 Posteà locutus est JEHOVAH ad Mosen, dicendo;
 2. Sume [a] vindictam filiorum Jisraëlis de Midjanitis: posteà colligeris ad populos tuos.
 3. Locutus itaque est Moses ad populum, dicendo; Armamini de vobiscum viri in exercitum, ut sint contra Midjanem, ad reddendam vindictam JEHOVÆ in Midjane.
@@ -1370,7 +1370,7 @@ JEHOVÆ; quemadmodum præceperat JEHOVAH Mosi.
 54. Accepit, inquam, Moses & Eleasar Sacerdos aurum à-cum Principibus chiliadum & centuriarum; intuleruntq; illud in Tentorium Conventus, (in) memoriale filiis Jisraëlis coràm JEHOVAH.
 
 ## CAP. XXXII.
-{summary omitted}
+*Filii Rubenis, & Gadis cum dimidio tribu Menascheh petunt à Mose in hæreditatem terram trans-Jordanicam. à v. 1. Moses II. proptereà eos reprehendit. à v. 6. Sed tamen III. sub conditionibus utrinq; initis mox concedit. à v. 16. Unde IV. eam occupant, & ædificant. à v. 34.*
 Cæterùm pecus multum fuit filiis Réubenis, & filiis Gadis; numerosum valdè: viderunt autem terram Jaëser, & terram Gileadis, quòd, ecce, locus (esset) locus pecoris.
 2. Quare venerunt filii Gadis & filii Réubenis, dixeruntque ad Mosen & ad Eleasarem Sacerdotem, & ad Principes concionis, dicendo;
 3. Ataroth, & Dibon, & Jaëser, & Nimrah, & Chescbon, & Elealeh, & Sebam, & Nebo, & Beon;
@@ -1427,7 +1427,7 @@ Kenatham, & filias ejus, vocavitque
 eam Nobach de nomine suo.
 
 ## CAP. XXXIII.
-{summary omitted}
+*Duo hoc Capite habentur. I. Itinera populi Jisraëlitici ex Ægypto usq; ad Jordanem, cum quibusdam in illis contingentibus, enarrantur. à v. 1. Mandatum II. serium de expellendis & excindendis Canaanais eidem populo datur. à v. 50.*
 HÆc (sunt) itinera filiorum Jisraëlis, qui exiverunt è terra
 Ægypti; secundùm exercitus
 suos, per manum Mosis & Aharonis.
@@ -1514,7 +1514,7 @@ Abel-Schittim in planitiebus Moabi.
 56. Imò fiet: quemadmodum cogitavi facere illis, faciam vobis.
 
 ## CAP. XXXIV.
-{summary omitted}
+*Fines & termini I. terræ Canaanis populo Jisraëlitico distribuendæ ad quatuor mundi plagas accuratè definiuntur. à. v. 1. Capita II. tribuum duodecim denominantur, à quibus cum Eleasare Sacerdote & Josua divisio per sortem fieri debeat. à v. 17.*
 Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 2. Præcipe filiis Jisraëlis, & dic ad eos; Quando vos venientes (eritis) in terram Canaanis, hæc (erit) terra, quæ cadet vobis in hæreditatem: terra (scil.) Canaanis juxta terminos ipsius.
 3. Erit ergò vobis angulus meridiei [a] à deserto Zin, juxta latera Edomi; ut sit vobis terminus meridiei ab extremitate maris salis versùs ortum.
@@ -1548,7 +1548,7 @@ Prætereà locutus est JEHOVAH ad Mosen, dicendo;
 29. Hi (sunt,) quibus præcepit JEHOVAH, ut hæreditatem darent filiis Jisraëlis in terrâ Canaanis.
 
 ## CAP. XXXV.
-{summary omitted}
+*Ut I. urbes quadraginta octo in terra Jisraëlitica tàm cis, quàm ultra Jordanem, cum suburbiis suis, Levitis assignentur, præcipitur: ex quibus utrinq; sex urbes refugij. à v. 1. Quis II. urbium refugij usus esse debeat, exponitur. à v. 9. Fugienti eò III. leges præscribuntur. à 25.*
 Prætereà locutus est JEHOVAH ad Mosen in planitiebus Moabi, juxta Jordanem Jerichuntis, dicendo;
 2. [a] Præcipe filiis Jisraëlis, ut dent Levitis de hæreditate possessionis ipsorum urbes ad habitandum; & suburbium urbibus circa illas dabitis Levitis.
 3. Ut sint urbes illis ad habitandum; at suburbia eorum sint pro bestia eorum, & pro facultatibus eorum; & pro omni animali eorum.
@@ -1588,7 +1588,7 @@ Prætereà locutus est JEHOVAH ad Mosen in planitiebus Moabi, juxta Jordanem Jer
 34. Quare non polluas terram, in quâ vos (eritis) habitantes, (imò) in cujus medio Ego (sum) habitans; Ego enim JEHOVAH (sum) habitans in medio filiorum JIsraëlis.
 
 ## CAP. XXXVI.
-{summary omitted}
+*Quæritur I. occasione filiorum Zelophchadis, quibus filiæ hæreditatis paternæ in populo nubere debeant. à v. 1. Quæstio II. à DEO per Mosen deciditur. à v. 5 Cui III. decisioni filiæ Zelophchadis parent, & cognatis familiæ & tribus suæ nubunt. à v. 10.*
 Veruntámen accesserunt capita Patrum, (quæ erant) familiæ filiorum Gileadis, filii Machiris, filii Menascheh; de familiis filiorum Josephi; dixeruntque coràm Mose, & coràm Principibus, capitibus Patrum, (qui erant) filiis JIsraëlis;
 2. Dixeruntque; domino meo præcepit JEHOVAH, ut detur terra in hæreditatem per sortem filiis JIsraëlis. Jam [a] dominus meus præceptum accepit à JEHOVAH, ut dent hæreditatem Zelophchadis, fratris nostri, filiabus ejus.
 3. Si ergò fuerint alicui de filiis tribuum filiorum JIsraëlis in uxores: diminuetur hæreditas earum de hæreditate Patrum nostrorum, & addetur ad hæreditatem tribus, quibus contingent: adeoque de forte hæreditatis nostræ diminuetur.

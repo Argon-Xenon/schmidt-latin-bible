@@ -3,7 +3,7 @@
 <!-- p. 262 | phys 1158 | good -->
 # JONÆ.
 ## CAPUT I.
-{summary omitted}
+*Caput hoc partes habet Quinque. Quarum I. est Mandatum Jehova Jona ad Nineven datum. v. 1. 2. II. Fuga Jona ad Tharschisch. v. 3. III. Procella in mari ingens. à v. 4. IV. Sors & confessio Jona. à v. 7. V. Projectio Jona in mare. à v. 11.*
 <!-- p. 263 | phys 1159 | good -->
 Factum autem est verbum JEHOVÆ ad Jonam, filium Amitthai, dicendo;
 2. Surge, abi ad Nineven, urbem magnam, & clama contra eam: quia ascendit malitia eorum coram Me.
@@ -22,7 +22,7 @@ Factum autem est verbum JEHOVÆ ad Jonam, filium Amitthai, dicendo;
 15. Tumque sustulerunt Jonam, projeceruntque eum in mare: destitit autem mare à furore suo.
 16. Quare timuerunt viri timore magno JEHOVAM; sacrificaruntque sacrificium JEHOVÆ, ac voverunt vota.
 ## CAP. II.
-{summary omitted}
+*Partes hujus Capitis sunt tres. I. Deglutitio Jonæ à pisce. v. 1. II. Preces Jonæ in ventre piscis. à v. 2. III. Ejectio Jonæ in aridam. v. ult.*
 VErùm JEHOVAH præparavit piscem magnum, ad absorbendum Jonam: [a] fuitque Jonah in visceribus piscis, tres dies & tres noctes.
 2. Tum oravit Jonah ad JEHOVAM DEUM suum, è visceribus piscis:
 3. Dixitque, [b] clamavi ex angustia, (quæ) mihi, ad JEHOVAM, qui respondit mihi: è ventre inferni vociferatus
@@ -38,7 +38,7 @@ sum, (ac) exaudivisti vocem meam.
 11. Dixit verò JEHOVAH pisci, ut exspueret Jonam in aridam.
 
 ## CAP. III.
-{summary omitted}
+*Quatuor hujus Capitis partes sunt. I. Iteratum super Nineve mandatum Jehovæ ad Jonam. v. 1. 2. II. Jonæ paritio & Concio in Nineve. v. 3. 4. III. Ninevitarum cum Rege suo pœnitentia. à v. 5. IV. Jehovæ acceptatio & condonatio. v. ult.*
 Tumque factum est verbum JEHOVÆ ad Jonam secundùm, dicendo;
 2. Surge, abi in Nineven, urbem magnam, & concionare contra eam concionem, quam Ego loquens (ero) ad te.
 3. Surrexit ergò Jonah, abivitque in Nineven, juxta verbum JEHOVÆ: Nineve autem fuit urbs magna DEO, itineris trium dierum.
@@ -51,7 +51,7 @@ Tumque factum est verbum JEHOVÆ ad Jonam secundùm, dicendo;
 10. Respexit itaque DEUS opera eorum, quòd reversi essent à via sua mala: ideoque pœnituit DEUM super malo, quod dixerat facturum illis, ut non faceret.
 
 ## CAP. IV.
-{summary omitted}
+*Capitis hujus sunt quatuor partes. I. Jonæ indignatio super Nineve, & preces impatientiæ, à v 1. II. Jehovæ redargutio. v. 4. III. Jonæ Kikajon crescens & exarescens. à v. 5. IV. Jehovæ ex Kikajone contra Jonam argumentatio. à v. 9.*
 <!-- p. 265 | phys 1161 | good -->
 SEd ægrè fuit (hoc) Jonæ ægritudine magna, ita ut (ira) exarserit illi.
 2. Quare oravit ad JEHOVAM, dixitque; quæso, JEHOVAH! nonne hoc (fuit) verbum meum, quum adhuc essem super terra mea? quapropter præveni fugere in Tharschisch: novi enim, quòd [a] Tu (sis) DEUS (nimis) gratiosus & misericors, longanimis & magnus benignitate, quemque pœnitet super malo.

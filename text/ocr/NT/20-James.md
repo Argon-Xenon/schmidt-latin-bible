@@ -3,7 +3,7 @@
 <!-- p. 313 | phys 1717 | good -->
 # JACOBI EPISTOLA CATHOLICA.
 ## CAPUT I.
-{summary omitted}
+*Apostolus Jacobus observavit certa quædam circa fidem & mores Christianos puncta, contra quæ suo inprimis tempore peccabatur: ideoq; in sua Epistola sibi proposuit, illa ante omnia breviter & simpliciter secundùm veritatem ponere; deinde errores contra illa notare & refutare. In hoc itaq; Capite primum habentur partes tres. Quarum I. est Epistolæ inscriptio. v. 1. In II. proponuntur puncta, de quibus agendum: (1.) de tentationibus ad malum. v. 2. (2.) de fidei operibus seu fructibus. v. 4. (3.) de sapientia Christiana. v. 5. sqq. (4.) de duplicitate. à v. 8. (5.) de perseverantia & patientia fideli. à v. 12. In III. instituitur refutatio erroris contra primum punctum; quasi DEUS tentaret ad malum, adeog, mali autor esset. à v. 13. idq; quinq; argumentis, quibus in contrarium adduntur utilissimæ doctrinæ. à v. 19.*
 <!-- p. 308 | phys 1718 | good -->
 JAcobus DEI & Domini JESU CHRISTI servus, duodecim tribubus, quæ in dispersione (sunt) gaudere.
 2. [a] Omne gaudium (esse) existimate, fratres mei, quando tentationibus circumdati fueritis variis:
@@ -34,7 +34,7 @@ JAcobus DEI & Domini JESU CHRISTI servus, duodecim tribubus, quæ in dispersione
 27. Religio pura & immaculata apud DEUM & Patrem hæc est; visitare orphanos & viduas in afflictione eorum, impollutum seipsum servare à mundo.
 <!-- p. 309 | phys 1719 | good -->
 ## CAP. II.
-{summary omitted}
+*Hoc Capite refutatur error contra secundum punctum quem Apostolus προσωποληψίαν h. e. respectum personarum vocat, habetq; opus hypocriticum contra sincerum opus fidei, fidemq; ipsam veram. Partes autem tres Caput habet. In I. Apostolus proponit ita errorem, ut simul ab eo dehortetur. v. 1. In II. casum ejus aliquem indicat. à v. 3. In III. Eum refutat aliquot argumentis, & objectiones simul solvit. à v. 4. ad sin.*
 FRatres mei, ne cum acceptationibus personarum habete fidem Domini nostri JESU CHRISTI gloriæ.
 2. Si namque ingrediatur in Synagogam (conventum) vestram vir cum annulo aureo in veste splendida; ingrediatur verò etiam pauper in veste sordida:
 3. Sed respiciatis ad eum, qui gerat vestem splendidam, dicatisque illi, Tu sede huc benè; pauperi verò dicatis, Tu sta ibi, aut sede hic ad subsellium pedum meum:
@@ -65,7 +65,7 @@ argumento) justificatus est, dum obtulit [c] Isaacum filium suum (usq;) super al
 26. Sicut enim corpus sine spiritu mortuum est : sic etiam fides sine operibus mortua est (& pro mortua agnoscitur.)
 
 ## CAP. III.
-{summary omitted}
+*Agit contra errores cum puncto tertio, Christiana sapientia pugnantes: qui duo sunt; ambitio honorum & officiorum in Ecclesia, &, invidiosa æmulatio & contentio, qua alter alterum insipientia erronea incusabat. Adeòq; Caput partes habet duas. In quarum I. refutatur error prior ambitionis. à v. 1. In II. error posterior æmulationis seu contentionis. à v. 9.*
 NE multi doctores estote, fratres mei, scientes, quòd majus judicium accipiamus.
 2. Sæpè enim labimur omnes. Si quis verò nec in Verbo lapsus fuerit, hic (est) perfectus vir, qui potest frenare etiam totum corpus.
 3. Ecce, equorum frena in ora injicimus, ut obediant illi nobis, & totum corpus eorum circumagimus:
@@ -87,7 +87,7 @@ NE multi doctores estote, fratres mei, scientes, quòd majus judicium accipiamus
 18. Fructus verò justitiæ in pace seminatur facientibus pacem.
 
 ## CAP. IV.
-{summary omitted}
+*Acceditur ad errores peccantes contra quartum supra propositum punctum, qui sunt homines duplicitate cordis seu animi laborantes: quorum quinq; Classes, adeog, & quinq; hujus Cap. partes inveniuntur. I. Pauperes, non tantùm DEUM, sed voluptates mundi amantes à v. 1. II. Dividentes cor suum inter DEUM & adulteria amicitiamq; mundi. v. 4. III. Studentes & superbientes honoribus & vana gloria hujus mundi à v. 5. IV. Detrahentes famæ proximi, judicantes & condemnantes temerè. v. 11. 12. V. Avaritiæ, lucro, adeoque negotiis hujus mundi dediti. à v. 13. Sexta enim classis Cap. V. reservata est.*
 Unde bella & pugnæ inter vos (sunt?) nonne inde; ex voluptatibus (scil.) vestris militantibus in membris vestris?
 2. Concupiscitis; at non habetis, (quod concupiscitis,) occiditis & æmulamini; sed non potestis adipisci: pugnatis, & bella habetis; non habetis verò, proptereà quòd non petitis vos.
 3. Petitis; sed non accipitis: proptereà quòd malè petitis, ut in voluptatibus vestris insumatis.
@@ -107,7 +107,7 @@ Unde bella & pugnæ inter vos (sunt?) nonne inde; ex voluptatibus (scil.) vestri
 17. Ei ergò qui scit bonum facere, sed non facit, peccatum est.
 
 ## CAP. V.
-{summary omitted}
+*Habet partes tres. In I. est sexta errantium contra quartum punctum classis: qui sunt divites suis divitiis confidentes & pauperes opprimentes. à v. 1. In II. errantes contra quintum punctum per impatientiam: cujus species ponuntur aliquot. à v. 7. In III. Conclusio subjicitur totius Epistolæ, per salutarem admonitionem ad studium convertendi peccantes. à v. 19.*
 <!-- p. 320 | phys 1722 | good -->
 Agite nunc, Divites. Plorate ejulantes super miseriis vestris superventuris.
 2. Divitiæ vestræ putrefactæ sunt, & vestimenta vestra à tineis exesa sunt.

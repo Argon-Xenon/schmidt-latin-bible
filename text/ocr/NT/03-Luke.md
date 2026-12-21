@@ -3,7 +3,7 @@
 <!-- p. 78 | phys 1482 | good -->
 # SANCTUM EVANGELIUM Secundùm LUCAM.
 ## CAPUT I.
-{summary omitted}
+*Partes habet post exordium Evangelista quinq;. Quarum I. est annuntiatio conceptionis Joannis Baptistæ, Zachariæ patri facta, & ipsa conceptio. à v. 1. II. Annuntiatio conceptionis Filii DEI, Mariæ facta. à v. 26. III. Visitatio Mariæ & salutatio Elisabethæ cum exultatione Joannis in utero ejus. à v. 39. IV. Nativitas & circumcisio Joannis. à v. 57. V. Canticum Zachariæ. à v. 67.*
 Quandoquidem multi susceperunt componere expositionem de rebus inter nos certò exploratis;
 2. Quemadmodum tradiderunt nobis, qui ab initio Spectatores & ministri facti sunt verbi:
 3. Visum etiam est mihi, persecuto à summo omnia accuratè, secundùm ordinem tibi scribere, optimè Theophile:
@@ -92,7 +92,7 @@ senex, & uxor mea provecta in diebus suis?
 80. Puer autem crevit, & corroboratus est spiritu: erat tamen in desertis usque ad dies apparitionis illius ad Israëlern.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet quinq;. I. Est Nativitas Christi Filii DEI, pastoribus annunciata. à v. 1. II. Pastorum iter in Bethlehem, & de invento puero revelatio. à v. 15. III. Purificatio Mariæ cum puero in templo, cantico in brachia suscipientis Simeonis, & prophetia Hannæ nobilitata. à v. 22. IV. Circumcisio pueri Christi v. 21. V. Educatio pueri in Nazareth, & duodecennis Disputatio in templo Hierosolymitano. à v. 40.*
 
 Factum autem erat in diebus illis: promulgatum est decretum à Cæsare Augusto, ut describeretur totus orbis.
 2. Hæc descriptio prima, (primùm) facta est, cum præfectus Syriæ esset Cyrenius.
@@ -166,7 +166,7 @@ verba hæc in corde suo.
 & homines.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet quinq. I. Est initium prædicationis Joannis Baptistæ, juxta tempus & prophetiam Jesajæ. à v. 1. II. Concio ejus ad populum, publicanos, milites. à v. 7. III. De Christo præsente testimonium. à v. 15. IV. Captivitas ejusdem. à v. 19. V. Baptismus Christi per eundem. à v. 21.*
 IN anno autem quinto decimo Regiminis Tiberii Cæsaris, Præfecto
 Pontio Pilato, Judææ, & Tetrarcha
 Galilææ Herode, Philippo autem fratre ejus Tetrarcha Iturææ & Trachonitidis regionis, Lysania denique
@@ -231,7 +231,7 @@ quid facere debemus? Ad quos dixit, neminem concutite, neque (quenquam) dolosè 
 38. Qui Enosi, qui Sethi, qui Adami, qui DEI.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet quinq; I. Est Christus à diabolo tentatus in deserto, & inde in Galilæam profectus. à v. 1. II. Docens in patria Nazareth, & persecutionem passus. à v. 16. III. Kapernaumi, quò ad habitandum concessit, docens in Synagoga & dæmonium ejiciens. à v. 31. IV. In domo socrum Petri, & adductos ad se multos ægrotos sanans, etiamq; dæmonia expellens. à v. 38. V. In desertum secedens, & mox in scholis Galilææ docens. à v. 42.*
 CÆterùm JESUS plenus Spiritu Sancto reversus est à Jordane, & [a] ductus in Spiritu in desertum,
 2. Quadraginta dies (ibi) tentatus à diabolo, ita ut non comederet quicquam in diebus istis, consummatis autem istis tandem esurierit.
 3. Quare dixit Illi diabolus; Si Filius
@@ -284,7 +284,7 @@ es DEI, dic lapidi huic, ut fiat panis.
 44. Erat itaque prædicans in Synagogis Galilææ.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet quinq. In I. Christus docet è navi, & Petro dat ingentem piscium capturam. à v. 1. In II. sanat leprosum, quem ad sacerdotem mittit. à v. 12. In III. docet præsentibus Pharisæis; paralyticumq; sanat cum remissione peccatorum, quod contra eos defendit. à v. 17. In IV. jubet Levi seu Matthæum publicanum se sequi, & ab eo convivio exceptus cum publicanis comedit; quod contra Pharisæos defendit. à v. 27. In V. quare discipulos suos non faciat jejunare docet. à v. 33.*
 Deinde factum est, [a] quum populus urgeret Ipsum, ad audiendum Verbum DEI, & Ipse esset stans ad lacum Gennesaret;
 2. Ut videret duo navigia stantia ad lacum; quorum piscatores descenderant ab illis, & abluebant retia.
 3. Tum ingressus in unum navigiorum, quod Simonis erat, rogavit illum, ut à terra abduceret paululum: Ita cum consedisset, docebat à navigio turbam.
@@ -333,7 +333,7 @@ apud telonium; cui dixit, sequere Me.
 39. Nemo etiam bibens vetustum (vinum) statim vult novum: dicit enim; vetustum utilius (suavius) est.
 
 ## CAP. VI.
-{summary omitted}
+*Partes habet quinq;. In I. Christus discipulos Sabbatho spicas evellentes contra Pharisæos defendit. à v. 1. In II. aridam hominis manum Sabbatho sanat. à v. 6. In III. duodecim Apostolos eligit. à v. 12. In IV. populi magni ad ipsum à multis locis venientis ægrotos & dæmoniacos sanat. à v. 17. In V. ad eundem populum & discipulos suos longam concionem habet. à v. 20.*
 CÆterùm [a] factum est in Sabbatho secundo-primo, ut Ipse pertransiret per sata, & evellerent discipuli Ipsius spicas, comederentque conterentes manibus.
 2. Quidam autem Pharisæorum dixerunt illis; Cur facitis, quod non licet facere, in Sabbathis?
 3. Sed respondens dixit ad eos JESUS; Neque hoc [b] legistis, quod fecit David, cum esurivit ipse, & qui cum ipso erant.
@@ -390,7 +390,7 @@ an malefacere? Animam servare, an perdere?
 49 Qui verò audit, nec facit, similis est homini ædificanti domum super humum sine fundamento: cui illisit flumen, statimque concidit, ac facta est ruina domus istius magna.
 
 ## CAP. VII.
-{summary omitted}
+*Partes habet quinq;. In I. Christus servum Centurionis Kapernaitici egregiè commendati paralyticum sanat absens. à v. 1. In II. adolescentem Nainiticum mortuum resuscitat. à v. 11. In III. Joannes discipulos ad Christum mittit. à v. 18. In IV. Christus Joannem verâ laude mactat. à v. 24. Et de comtemtoribus Pharisæis conqueritur. à v. 30. In V. Mulierem peccatricem in domo Simonis Pharisæi absolvit à v. 36.*
 QUum verò absolvisset omnia verba Sua in auribus populi, intravit in Capernaum:
 2. [a] Ubi Centurionis cujusdam servus malè habens erat moribundus, qui (verò) illi erat in pretio.
 3. Audiens itaque de JESU misit ad Ipsum presbyteros Judæorum, rogans Ipsum, ut veniens servaret servum suum.
@@ -449,7 +449,7 @@ Baptista nullus est: minor tamen in Regno DEI major illo est.
 50. At (JESUS) dixit ad mulierem; Fides tua te salvam fecit: abi in pacem.
 
 ## CAP. IIX.
-{summary omitted}
+*Partes habet septem. In I. est laus mulierum Christo ministrantium. à v. 1. In II. Parabola Seminantis semen in diversam terram. à v. 4. In III. modus prædicandi & audiendi verbum DEI. à v. 16. In IV. Mater & fratres Christi quinam? à v. 19. In V. Tempestas maris sedata. à v. 22. In VI. dæmoniacus Gadarenorum. à v. 26. In VII. Jairi filia è mortuis resuscitata. à v. 40.*
 <!-- p. 93 | phys 1497 | good -->
 Factum deinde est insequenti tempore, ut ipse iter faceret secundùm urbes & pagos, prædicans & Evangelizans regnum DEI, & duodecim cum Ipso:
 2. Et mulieres quædam, quæ fuerant sanatæ à spiritibus malis & infirmitatibus, Maria (inprimis) quæ vocabatur Magdalena, à qua dæmonia septem exiverant.
@@ -512,7 +512,7 @@ ad eos; transeamus in (terram) trans lacum. Et provecti sunt.
 56. Unde obstupuerunt parentes ejus. Ipse verò mandavit illis, ut nemini dicerent, quid factum (esset.)
 
 ## CAP. IX.
-{summary omitted}
+*Partes habet novem. In I. duodecim Apostoli emittuntur in Judæam ad prædicandum. à v. 1. In II. est Herodis de Christo opinio. à v. 6. In III. Cibantur 5000. hominum quinq; panibus. à v. 10. In IV. Apostoli per Petrum confitentur Christum. à v. 18. In V. glorificatur Christus coram discipulis. à v. 27. In VI. Puer lunaticus sanatur. à v. 37. In VII. discipuli de præcellentia contendentes ad humilitatem admonentur. à v. 46. In IIX. Christus per Samariam proficiscitur mansuetus. à v. 51. IX. Tres viri Christum volunt sequi. à v. 57.*
 [a] COnvocans posteà duodecim discipulos suos dedit illis virtutem & potestatem super omnia dæmonia, & ut morbos sanarent.
 2. Misitque illos ad prædicandum regnum DEI, & sanandum ægrotos.
 3. Dixit autem ad illos [b] nihil sumite in viam, neque baculos, neque peram, neque panem, neque argentum; neque ut singuli duas tunicas haberent.
@@ -582,7 +582,7 @@ ad servandum. Quare abiverunt in alium pagum.
 62. Verùm dixit ad eum JESUS; Nemo injiciens manum suam in aratrum, sed videns retrorsum, dispositus (ritè) est ad regnum DEI.
 
 ## CAP. X.
-{summary omitted}
+*Partes habet quinq. In I. à Christo emittuntur septuaginta discipuli cum instructione. à v. 1. In II. illis lætantibus Christus maius gaudium ex nominibus in cælo inscriptis ostendit. à v. 17. In III. Christus DEO Patri gratias agit pro discipulis: hosq; beatos prædicat. à v. 21. In IV. à Legisperito tentatus, parabola Samaritani quis proximus sit docet. à v. 25. In V. à Martha convivio excipitur. à v. 38.*
 Post verò hæc designavit Dominus etiam alios Septuaginta, & misit eos binos ante faciem Suam in omnem urbem & locum, quo Ipse venturus erat.
 2. Dixit ergò ad illos; [a] Messis quidem magna (est,) operarii autem pauci. Rogate igitur Dominum messis, ut emittat operarios in messem suam. Abite.
 3. Ecce, Ego mitto vos sicut agnos in medium luporum.
@@ -632,7 +632,7 @@ etiam dæmonia obediunt nobis in Nomine Tuo.
 42. Unum verò necessarium est. Maria bonam partem elegit, quæ non auferetur ab illa.
 
 ## CAP. XI.
-{summary omitted}
+*Partes habet quinq. In I. Christus orat, & discipulos docet orare. à v. 1. In II. dæmonem ejiciens à Pharisæis blasphematur. à v. 14. III. Signum petentes redarguit, cum blasphemantibus. à v. 16. In IV. à tenebris spiritualibus dehortatur. à v. 33. In V. à Pharisæo ad convivium invitatus, tam Pharisæorum, quam Scribarum hypocrisin accusat, & Væ illis dicit. à v. 37.*
 Cæterùm factum est: cum ipse esset in loco aliquo orans, ubi desiit, dixit aliquis discipulorum Ipsius ad Ipsum, Domine, doce nos orare, quemadmodum etiam Joannes docuit discipulos suos.
 2. Dixit ergò illis, quum oraveritis, [a] dicite; Pater noster, qui (es) in cœlis, sanctificetur Nomen Tuum, veniat regnum Tuum, fiat voluntas Tua, sicut in cœlo, etiam in terra.
 3. Panem nostrum supersubstantialem da nobis quotidie.
@@ -696,7 +696,7 @@ Cæterùm factum est: cum ipse esset in loco aliquo orans, ubi desiit, dixit ali
 54. Insidiantes Ipsi, & quærentes venari aliquid ex ore Ipsius, ut accusarent Ipsum.
 
 ## CAP. XII.
-{summary omitted}
+*Partes habet quatuor. In I. Christus dehortatur à fermento Pharisæorum, hypocrisi, sine timore; & cum constantia in confessione veritatis. à v. 1. In II. detrectat dividere hereditatem, & dehortatur ab avaritia parabola rustici divitis. à v. 13. Quia in III. dehortatur ab omni nimia cura terrenorum: & hortatur ad quærendos thesauros cœlestes. à v. 22. In IV. hortatur ad vigilantiam, & expectationem adventus domini à v. 35.*
 IN quibus (temporibus) congregatis myriadibus populi, ita ut conculcarent se invicem, incepit dicere discipulis Suis; Primò (præcipuè) [a] cavete vobis ipsis à fermento Pharisæorum, quod est hypocrisis.
 2. Nihil verò [b] occultatum est, quod non revelabitur: aut absconditum, quod non cognoscetur.
 3. Ideò quæcunque in tenebris dixeritis, in luce audientur: & quod in aurem locuti fueritis in cubiculis, prædicabitur super tectis.
@@ -762,7 +762,7 @@ hominibus, abnegabitur coram Angelis DEI.
 59. Dico tibi, non exibis inde, donec etiam ultimum minutum reddideris.
 <!-- p. 105 | phys 1509 | good -->
 ## CAP. XIII.
-{summary omitted}
+*Partes habet quinq. I. Galilæi sacrificantes à Pilato occisi; & inde concio Christi contra impœnitentiam cum parabola ficus infrugiferæ à v. 1. II. Mulier obstipa à Christo in Sabbatho sanata. à v. 10. III. Parabola Christi de grano sinapis & fermento. à v. 18. IV. Qu. An pauci salvi fiant? à v. 22. V. Herodis vulpis minæ à Christo neglectæ. à v. 31.*
 ADerant verò quidam eodem tempore, renunciantes Ipsi de Galilæis, quorum sanguinem Pilatus miscuerat cum sacrificiis eorum.
 2. Verùm respondens JESUS dixit illis; putatisne, quòd Galilæi hi peccatores præ omnibus Galilæis fuerint, eò quòd talia passi sint?
 3. Non: dico vobis; imò verò, nisi pœnitentiam egeritis; omnes similiter peribitis.
@@ -806,7 +806,7 @@ pagos docens, & iter fecit Hierosolymam.
 35. Ecce, relinquetur vobis domus vestra deserta. Amen verò dico vobis; quia non Me videbitis, usque dum veniat, ut dicatis; Benedictus, qui venit in Nomine Domini.
 
 ## CAP. XIV.
-{summary omitted}
+*Partes habet quatuor. I. Est Hydropicus coram Pharisæis in Sabbatho a Christo sanatus. à v. 1. II. Regulæ duæ Christi convivales. à v. 7. III. Parabola de magna Cœna, & ad eam invitatis. à v. 16. IV. Concio de Christo rectè & constanter sequendo, parabolâ duorum Regum concertantium illustrata. à v. 25.*
 Prætereà factum est: quum veniret Ipse in domum cujusdam Principum Pharisæorum Sabbato, ad comedendum panem, illi verò essent observantes Ipsum (per insidias.)
 2. Ecce, tum homo aliquis erat hydropicus coram Ipso.
 3. Ideò respondens JESUS dixit ad Legisperitos & Pharisæos, dicens; num licet Sabbato sanare?
@@ -850,7 +850,7 @@ cavit, dicat tibi; da huic locum: tuncque incipias cum pudore ultimum locum poss
 35. Neque in terram, neque in sterquilinium commodus est: foràs (ergò) projiciunt eum. Qui habet aures ad audiendum, audito.
 
 ## CAP. XV.
-{summary omitted}
+*Partes habet duas. Quarum I. parabola pœnitentiales de amissa ove, & drachma, tandem inventis. à v. 1. II. Parabola de filio perdito & fratre ejus. à v. 11.*
 Erant verò Ipsi accedentes omnes publicani, & peccatores, ad audiendum Ipsum.
 2. Sed murmurarunt Pharisæi & Scribæ, dicentes; quia hic peccatores suscipit, & comedit cum illis.
 3. Dixit itaque ad illos parabolam hanc, dicens;
@@ -887,7 +887,7 @@ Efferte stolam primariam, & induite eum, & date annulum in manum ejus, & calceos
 32. Hilarem verò esse & lætari oportebat, quia frater tuus hic mortuus erat, sed revixit; & perditus erat, sed inventus est.
 
 ## CAP. XVI.
-{summary omitted}
+*Partes habet tres. I. De Oeconomo injustitiæ pro Eleemosynis ex Mammona, à v. 1. II. Redargutio avaritiæ & aliorum vitiorum Pharisæorum. à v. 14. III. Dives Epulo, & mendicus Lazarus. à v. 19.*
 Dixit verò etiam ad discipulos suos; Homo quidam erat dives, qui habebat Oeconomum: hic verò delatus est illi, quòd dissiparet facultates illius.
 2. Quare vocans eum, dixit ei; Quî hoc audio de te? redde rationem Oeconomiæ tuæ: non enim poteris amplius Oeconomus esse.
 3. Dixit verò intra seipsum Oeconomus; Quid faciam? quia Dominus meus aufert Oeconomiam à me: fodere non valeo, mendicare pudet me.
@@ -903,7 +903,7 @@ Dixit verò etiam ad discipulos suos; Homo quidam erat dives, qui habebat Oecono
 13. [a] Nullus servus potest duobus
 <!-- p. 110 | phys 1514 | good -->
 dominis servire. Aut enim unum odio habebit, & alterum amabit: aut unum præferet, & alterum contemnet. (Sic) non potestis DEO servire, & Mammonæ.
-14. Audiebant verò hæc omnia Pharisæi, qui avari erant: ideò irridebant Ipsum;
+14. Audiebant verò hæc omnia etiam Pharisæi, qui avari erant: ideò irridebant Ipsum;
 15. Qui dixit illis; Vos estis justificantes vos ipsos coram hominibus: Deus autem cognoscit corda vestra. Nam quod inter homines altum (est,) abominatio coram DEO est.
 16. [b] Lex & Prophetæ usque ad Joannem (fuerunt:) abhinc regnum DEI Evangelizatur, & quivis in illud vim infert.
 17. [c] Facilius tamen est, cœlum & terram transire, quàm legis unum apicem cadere.
@@ -924,7 +924,7 @@ dominis servire. Aut enim unum odio habebit, & alterum amabit: aut unum præfere
 31. At dixit illi; Si Mosen & Prophetas non audiunt, neque si quis ex mortuis resurrexerit, (ad fidem) persuadebuntur.
 
 ## CAP. XVII.
-{summary omitted}
+*Partes habet quatuor. I. Admonitio Christi ad cavendum scandalum, & remittendum fratri. à v. 1. II. Incrementum fidei; sine tamen merito, juxta parabolam servi arantis vel pascentis. à v. 5. III. Decem leprosi à Christo sanati. à v. 12. IV. Adventus regni DEI sine observatione, tum spiritualis, tum extremus Christi. à v. 20.*
 Dixit verò (etiam) ad discipulos; Impossibile est, ut non veniant scandala: [a] væ autem (ei,) per quem veniunt.
 2. [b] Tolerabilius illi esset, si molaris asinarius (maximus) circumdaret collum ejus, & projiceretur in mare, quàm ut scandalizaret unum ex parvis his.
 3. Attendite vobis ipsis. Quòd si peccaverit in te [c] frater tuus, redargue
@@ -968,7 +968,7 @@ eum: & si pœnitentiam egerit, remitte illi.
 37. Tunc respondentes dicunt Ipsi; Ubi Domine? Ipse verò dixit illis; [o] Ubi corpus, ibi congregabuntur aquilæ.
 
 ## CAP. XIIX.
-{summary omitted}
+*Partes habet sex. I. Semper orandum esse, juxta parabolam iniqui judicis & viduæ. à v. 1. II. Pharisæus & publicanus in templo orantes. à v. 9. III. Infantes ad Christum allati. à v. 15. IV. Juvenis Pharisæus dives, & concio inde Christi de divitum in regnum DEI ingressu. à v. 18. V. Ascensus Christi Hierosolymam ad patiendum. à v. 31. VI. Bartimæus cæcus sanatus. à v. 35.*
 CÆterùm dicebat etiam (JESUS) parabolam illis de eo, quòd [a] oporteat semper orare, & non segnem fieri.
 2. Dicens; Judex quidam erat in urbe aliqua, DEUM non timens, & hominem (ullum) non reverenter habens.
 3. Vidua verò erat in urbe ista, quæ venit ad illum, dicens; Vindica me ab adversario meo.
@@ -1018,7 +1018,7 @@ dixit; Sinite parvulos venire ad Me, & ne prohibete eos: talium enim est regnum 
 42. Cui JESUS dixit; Visum recipe; fides tua salvum te fecit.
 43. Extemplò itaque videre potuit; ideò secutus Ipsum est, glorificans DEUM. Sed & omnis populus videns laudavit DEUM.
 ## CAP. XIX.
-{summary omitted}
+*Partes habet quatuor. In I est Zacchæus publicanus à Christo conversus, à v. 1. In II. Parabola Domini talenta servis concredentis, à v. 11. In III. ingressus Christi in Hierosolymam; cui lachrymis excidium prædicit. à v. 28. In IV. Dein ingressus templum purgat, & in eo docet. à v. 45.*
 <!-- p. 114 | phys 1518 | good -->
 Ingressus deinde pertransiit Jerichuntem.
 2. Ubi, ecce, vir nomine vocatus Zacchæus, qui idem erat primarius publicanus; hic verò dives erat.
@@ -1073,7 +1073,7 @@ quòd omni, [c] qui habet, dabitur: ab eo autem, qui non habet (cum fructu,) eti
 48. Non tamen invenerunt, quid facerent. Populus namque omnis dependebat ab Ipso audiens.
 
 ## CAP. XX.
-{summary omitted}
+*Partes habet quinq;. In I. est quæstio de potestate Christo data. à v. 1. II. Parabola de Domino vineæ, & ejus filio à vinitoribus occiso. à v. 9. In III. Tentatio Christi per quæstionem de Censu Cæsaris. à v. 20. In IV. Disputatio cum Sadducæis super resurrectione mortuorum. à v. 27. V. Quæstio de Filio Davidis. à v. 41.*
 Factum porrò est [a] in quodam dierum istorum: cùm Ipse doceret
 <!-- p. 116 | phys 1520 | good -->
 populum in templo, & Evangelizaret, supervenerunt principes Sacerdotum, & Scribæ cum Senioribus.
@@ -1129,7 +1129,7 @@ populum in templo, & Evangelizaret, supervenerunt principes Sacerdotum, & Scrib�
 47. Qui (verò) comedunt domos viduarum prætextuque longo precantur. Hi accipient abundantius judicium.
 
 ## CAP. XXI.
-{summary omitted}
+*Partes habet tres. In I. Vidua pauper injicit in Gazophylacium. à v. 1. II. Devastatio templi, & urbis Hierosolyma prædicitur à Christo. à v. 5. III. Ut & finis mundi. à v. 25.*
 Conspiciens autem [a] vidit jacientes dona sua in Gazophylacium divites.
 2. Vidit verò etiam quandam viduam pauperem injicientem eò duo minuta.
 3. Tum dixit; Verè dico vobis, quòd vidua pauper hæc plus omnibus injecerit.
@@ -1173,7 +1173,7 @@ Conspiciens autem [a] vidit jacientes dona sua in Gazophylacium divites.
 38. Ideò omnis populus diluculo veniebat ad Ipsum in templo ad audiendum Ipsum.
 
 ## CAP. XXII.
-{summary omitted}
+*Partes habet novem. In I. Sacerdotes & Seniores deliberant de occidendo Christo, & Judam proditorem emunt. à v. 1. In II. Christus ultimum pascha celebrat, & S. Cœnam instituit. à v. 7. In III. Proditionem sui revelat. à v. 21. In IV. Apostoli de præcellentia contendunt. à v. 24. In V. Cribratio Satanæ Petro & Apostolis significatur. à v. 31. In VI. Christus in horto patitur & precatur. à v. 39. In VII. à turma Sacerdotum capitur. à v. 47. In IIX. à Petro abnegatur. à v. 55. In IX. à Synedrio condemnatur, & à servis ejus illuditur. à v. 63.*
 Appropinquabat [a] autem dies azymorum, quæ dicitur Pascha.
 2. Quærebantque (ut suprà) principes Sacerdotum & Scribæ, quomodo è medio tollerent Ipsum: timebant enim populum.
 3. [b] Intraverat autem Satanas in Judam, qui cognominabatur Iscariotes, qui erat è numero Duodecimvirorum.
@@ -1251,7 +1251,7 @@ Ecce [k] turba, & qui dicitur, Judas, unus ex Duodecimviris præivit illis, appr
 71. Illi ergò dixerunt; Quid amplius opus habemus testimonio? Ipsi namque audivimus ab ore Ipsius.
 
 ## CAP. XXIII.
-{summary omitted}
+*Partes habet octo. In I. Christus coram Pilato accusatur. à v. 1. In II. ad Herodem mittitur. à v. 6. In III. à Pilato examinatur & condemnatur. à v. 13. In IV. in locum Golgothâ educitur, à mulieribus deploratus. à v. 26. In V. cum maleficis crucifigitur. à v. 33. In VI. Latro alter convertitur, & promissionem paradisi accipit. à v. 39. In VII. Christus moritur inter magna miracula. à v. 44. In IIX. sepelitur. à v. 50.*
 <!-- p. 122 | phys 1526 | good -->
 Quare surgens tota multitudo illorum, duxerunt Ipsum ad Pilatum.
 2. Ubi inceperunt accusare Ipsum, dicentes; Hunc invenimus pervertentem gentem, & prohibentem Cæsari census dare, dum dicit; Seipsum CHRISTUM Regem esse.
@@ -1314,7 +1314,7 @@ quæ plangebant, & lamentabantur Ipsum.
 56. Sed reversæ pararunt aromata, & unguenta: sed tamen Sabbato quieverunt juxta præceptum.
 
 ## CAP. XXIV.
-{summary omitted}
+*Partes habet quatuor. In I. describitur & revelatur resurrectio Christi mulieribus. à v. 1. In II. discipulis Emaunticis. à v. 13. In III. Undecim Apostolis in vespera januis clausis. à v. 36. In IV. Coram illis edit, valedicit instruens, & in cœlum ascendit. à v. 44.*
 VErùm [a] prima Sabbatorum diluculo profundo venerunt ad monumentum, portantes, quæ paraverant aromata, & aliquæ cum illis.
 2. Invenerunt autem lapidem devolutum à monumento.
 3. Ingressæ itaque non invenerunt corpus Domini JESU.

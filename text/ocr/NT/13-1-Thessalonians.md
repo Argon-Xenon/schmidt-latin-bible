@@ -4,7 +4,7 @@
 # EPISTOLA PAULI AD THESSALONICENSES I.
 
 ## CAPUT I.
-{summary omitted}
+*Partes habet quatuor. I. Est inscriptio. v. 1. In II. Agit DEO gratias pro fide Thessalonicensium & spe electionis. à v. 2. In III. laudat eorum patientiam in afflictionibus, ut aliis etiam exemplo esse possint. à v. 6. In IV. prædicat eorum bonam famam apud alios. à v. 8.*
 Paulus, & Silvanus, & Timotheus Ecclesiæ Thessalonicensium, in DEO Patre, & Domino JESU CHRISTO, Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
 
 2. Gratias agimus DEO semper pro omnibus vobis, mentionem vestri facientes in precibus nostris indesinenter.
@@ -21,7 +21,7 @@ Paulus, & Silvanus, & Timotheus Ecclesiæ Thessalonicensium, in DEO Patre, & Dom
 Ipsius è cœlo, quem suscitavit è mortuis, JESUM, qui eripuit vos ab ira ventura.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet etiam quatuor. In I. deprædicat suum ad Thessalonicenses ingressum cum Evangelio. à v. 1. In II. laudat illorum obedientiam tanquam erga verbum DEI. à v. 13. Ut & in III. illorum patientiam in persecutione contribulium. In IV. significat suum illos videndi desiderium. à v. 17.*
 IPsi enim scitis, fratres, introitum nostrum apud vos illum, quòd non vanus fuerit,
 2. Sed priùs licet passi, [a] & contumelia affecti, sicut nostis, in Philippis, confidenter (tamen) locuti sumus in DEO nostro, loquendo apud vos Evangelium DEI cum multo certamine.
 3. Solatium enim nostrum non (est) ex errore, neque ex immunditie, neque cum dolo.
@@ -43,7 +43,7 @@ IPsi enim scitis, fratres, introitum nostrum apud vos illum, quòd non vanus fue
 19. Quæ enim (est) spes nostra, aut gaudium, aut corona gloriationis? Annon etiam vos coram Domino nostro JESU CHRISTO, in Ipsius adventu? Vos enim estis gloria nostra & gaudium,
 <!-- p. 282 | phys 1686 | good -->
 ## CAP. III.
-{summary omitted}
+*Partes habet tres. I. Est de misso ad illos Timotheo, ad consolandum illos sub afflictionibus. à v. 1. II. Gaudium & solamen super illis ex nuntio reversi Timothei. à v. 6. Pro quo III. gratias DEO agit, & precatur, ut ipsi detur ad illos venire, ad confirmanda corda illorum. à v. 9.*
 Proptereà cùm non amplius sustineremus, maluimus relinqui in Athenis soli;
 2. Misimusque Timotheum fratrem nostrum, & ministrum DEI, cooperariumque nostrum in Evangelio CHRISTI: Ut confirmaret vos, & consolaretur vos circa fidem vestram,
 3. Ne quis dimoveretur per afflictiones has: Ipsi enim scitis, quòd in hoc positi simus.
@@ -58,7 +58,7 @@ Proptereà cùm non amplius sustineremus, maluimus relinqui in Athenis soli;
 12. Vos autem Dominus impleat & abundare faciat dilectione erga vos invicem, & erga omnes, sicut etiam nos erga vos (abundamus.)
 13. Ut confirmet vestra corda (ut sint) irreprehensibilia in sanctitate coram DEO & Patre nostro, in adventu Domini nostri JESU CHRISTI cum omnibus Sanctis Ipsius.
 ## CAP. IV.
-{summary omitted}
+*Partes habet quatuor. I. Est admonitio ad sanctimoniam etiam corporis sine fraude. à v. 1. II. Ad dilectionis fraternæ augmentum à v. 9. III. Ad quietem & laborem honestum. à v. 11. IV. De mortuis, eorumque futura resurrectione. à v. 13.*
 Quòddigitur superest, fratres, rogamus vos & hortamur in Domino JESU, sicut accepistis à nobis, quomodo vos oporteat ambulare, & placere DEO, ut abundetis magis.
 2. (In eo:) Scitis enim, quæ præcepta dederimus vobis per Dominum JESUM.
 3. Hæc enim est [a] voluntas DEI, sanctificatio vestra, ut abstineatis ab (omni) scortatione;
@@ -81,7 +81,7 @@ Quòddigitur superest, fratres, rogamus vos & hortamur in Domino JESU, sicut acc
 18. Quare consolamini vos invicem verbis hisce.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet quinque. I. Est de tempore adventus Christi secundi, & in eo resurrectionis mortuorum. à v. 1. II. Debitum vigilantiæ in diem illius ad possidendum salutem à Christo partam. à v. 6. III. Agnitio doctorum Ecclesiæ, & antistitum ad faciendum illis bonum. à v. 12. IV. Habet varias & egregias vitæ morumq; regulas. à v. 14. V. Est Epilogus epistolæ, in votis & salutationibus. à v. 23.*
 DE temporibus verò & (eorum) articulis, fratres, non opus habetis, ut scribatur vobis.
 2. Ipsi enim accuratè scitis, quòd dies Domini, [a] sicut fur in nocte, etiam venturus sit.
 3. Quando enim dixerint; pax (est) & securitas, tum subitanea ipsis superveniet perditio: sicut dolor ei, quæ gravida est, nec effugient.

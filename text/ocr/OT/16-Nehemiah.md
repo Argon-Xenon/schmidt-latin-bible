@@ -3,7 +3,7 @@
 <!-- p. (656) | phys 680 | good -->
 # NEHEMIÆ.
 ## CAPUT I.
-{summary omitted}
+*Nechemjah I. ex Chanani & fratribus è terra Jehuda venientibus afflictum statum Hierosolymæ & populi terræ è captivitate reversi percipit. à v. 1. Unde II luxit aliquot dies, jejunavit, & orans longas ad Jehovam preces fundit, ut cor Regis Arthachschaschtha ad se inclinet. à v. 4.*
 Verba Nechemjæ, filii Chachaljæ. Factum est in mense Kislev, anno vigesimo, ut ego essem in Schuschan arcis.
 2. Quum venit Chanani, unus de fratribus meis, ipse & viri ex Jehudah. Quos quum interrogarem de Judæis, evasione, qui relicti fuerunt de captivitate; & de Jerusalem:
 3. Dixerunt mihi; Residui, qui residui sunt de captivitate, ibi in provincia, in magno malo & in ignominia (sunt:) & murus Jerusalem perruptus, portæque ejus exustæ igne.
@@ -18,6 +18,7 @@ Verba Nechemjæ, filii Chachaljæ. Factum est in mense Kislev, anno vigesimo, ut
 
 <!-- p. 657 | phys 681 | good -->
 ## CAP. II.
+*Nechemjah I. Regi Arthachschaschtha vinum tristis ministrat. v. 1. Cui II. tristitiæ causam exquirenti eandem exponit. à v. 2. Et III. ab illo veniam eundi Hierosolymam, ædificandiq; eam, & ligna impetrat. à v. 4. Ita IV. abit Hierosolymam, comitantibus principibus exercitus & equitibus Regis: invidentibus autem Sanballato & sociis v. 9 10. Ubi V. noctu murorum & portarum rudera perlustrat. à v. 11. Et mox VI. Antistites ad reædificandum hortatur. à v. 16. Sanballatum autem VII. impediturum vix responso dignatur. v. 19. 20.*
 POst factum est in mense Nisan, anno vigesimo Arthachschasthæ Regis: vinum (erat) coràm eo; & sumsi vinum, dedique Regi. [Non autem solebam tristis esse coràm ipso.]
 2. Tùm dixit mihi Rex; quare vultus tui (sunt) tristes, cùm tu (tamen) non sis ægrotus? non (est) hæc nisi tristitia cordis. Itaque extimui plurimum:
 3. Et dixi Regi; Rex in æternum vivat! quare non tristes forent vultus mei? cùm urbs, domus sepulcrorum Patrum meorum desolata (sit,) & portæ ejus exustæ sint per ignem.
@@ -42,7 +43,7 @@ POst factum est in mense Nisan, anno vigesimo Arthachschasthæ Regis: vinum (era
 20. Sed respondi ipsis verbum, & dixi ipsis; DEUS cœlorum, Ille secundum det successum nobis; nos autem, servi Ipsius, surgemus & ædificabimus: at vobis non (est) pars, & jus, & memoria in Hierosolyma.
 
 ## CAP. III.
-{summary omitted}
+*Quid I. Quisq; Judæorum de muris & portis Hierosolymæ ædificarit & confirmârit ordine exponitur prolixo. à v. 1. II. Ædificantes quidem Sanballatus & Tobijah irrident, & excandescunt. à v. 33. Contra quos verò III. Nechemjah precibus apud DEUM pugnat. v. 36. 37. IV. Populus autem interea ædificando pergit. v. ult.*
 Surrexit itaque Eljaschib, Sacerdos magnus, & fratres ejus Sacerdotes, ædificaruntq; portam gregis: hi sanctificarunt eam, & statuerunt januas ejus: & quidem usque ad turrim Meah (h. e. centenariam) sanctificarunt eam, (&) usque ad turrim Chananeel.
 2. Et juxta locum ejus ædificarunt viri Jerichuntis: & juxta locum horum ædificavit Saccur, filius Imri.
 3. Portam autem piscium ædificarunt filii Senaæ: hi contignarunt eam, & statuerunt januas ejus, feras ejus, & vectes ejus.
@@ -87,7 +88,7 @@ num vivificabunt lapides ex cumulis pulveris, cum combusti sint?
 38. Sic ædificavimus murum, & cohæsit totus murus usque ad dimidium ejus: fuitque cor populo ad faciendum (reliquum.)
 
 ## CAP. IV.
-{summary omitted}
+*Sanballat I. & socii contra Judæos murum Hierosolymæ ædificantes conjurant. v. 1. 2. Contra quos II. Nechemja cum suis orat & excubias constituit. v. 3. III. Cum Jehudah laboris impatiens, hostes insidiantes, Judæi exteri avocantes sunt: Nechemjah contra populum armat, disponit, opus urget, ipse cum suis diu noctuq; vigilat; atq; sic hostium consilium irritum facit. à v 4.*
 Sed factum est; quum audivit Sanballat, & Tobijah, & Arabes, & Ammonitæ, & Aschdodæi, quòd ascendisset sanitas muris Hierosolymæ: [quia cœperunt perrupta obstrui,] excanduit ipsis (ira) valdè.
 2. Ideò conjurarunt omnes simul, ut venirent ad oppugnandum Hierosolymam, & ad faciendum ei impedimentum.
 3. Sed oravimus ad DEUM nostrum: & constituimus excubias adversus illos diu noctuque, propter illos.
@@ -108,7 +109,7 @@ Sed factum est; quum audivit Sanballat, & Tobijah, & Arabes, & Ammonitæ, & Asch
 17. Neque verò ego, & fratres mei, & pueri mei, & viri custodiæ, qui post me (erant;) neque (inquam) nos exuebamus vestes nostras: viro spiculum ejus pro aquis (balnei erat.)
 
 ## CAP. V.
-{summary omitted}
+*Populus I. Judæorum clamat contra divitum usuras & oppressiones. à v. 1. Ideò II. iratus Nechemjah contra nobiles & antistites concionem congregat, eosque reprehendit, & dehortatur. à v. 6. Et III. restitutionem promittentes juramento suâque maledictione obligat. à v. 12. Ipse IV. Nechemjah duodecim annis præfecturæ suæ nihil à populo exegit; sed maximis suis sumtibus, se, suos & aulam suam sustentavit: à v. 14.*
 
 Actus posteà est clamor populi & uxorum eorum magnus: contra fratres eorum Judæos.
 2. Erant namque, qui dicebant; filii nostri, & filiæ nostræ, nos multi (sumus:) unde sumemus frumentum, ut comedamus, & vivamus?
@@ -133,7 +134,7 @@ JEHOVAM. Fecit itaque populus juxta verbum hoc.
 19. Memento mihi, DEUS mi, in bonum, omne, quod feci propter populum hunc.
 
 ## CAP. VI.
-{summary omitted}
+*Sanballatus I. mittit ad Nehemiam, & per insidias colloquium in pagis petit: sed Nehemiah prudenter recusat. à v. 1. Per epistolam II. accusantem & terrentem Nehemiah refutat, & DEO se committit. à v. 5. III. Schemajæ etiam ingressum in templum securitatis causa per dolum suadenti non paret. à v. 10. Sic IV. intereà muro absoluto hostes consiliis & animis ceciderunt. à v. 15 Judæi etiam V. cum Tobijah conspirantes frustra fuerunt proditione sua. à v. 17.*
 Posteà factum est; cùm auditum esset Sanballato, & Tobijæ, & Geschemo, Arabi, & reliquis hostibus nostris, quòd ædificassem murum, nec superesset in eo ruptura [etiamsi usque ad tempus istud januas nondum statuissem in portis:]
 2. Misit Sanballatus & Geschemus ad me, dicendo; age, conveniemus unà in pagis in valle Ononis [cogitabant autem illi facere mihi malum.]
 3. Sed misi ad eos nuntios, dicendo; opus magnum ego facio; ideò non possum descendere: quare (enim) cessaret opus; dum desisterem ab eo, & descenderem ad vos?
@@ -157,9 +158,9 @@ in domum DEI, in medium templi, & claudamus januas templi; quia venient ad occid
 19. Unde & optima (quæque) de eo locuti sunt coràm me; verba autem mea prodiderunt illi. (Unde) epistolas misit Tobijah ad terrendum me.
 
 ## CAP. VII.
-{summary omitted}
+*Nechemjah I. post ædificatum murum, & portas positas, constituit Janitores, Cantores & Levitas. v. 1. II. Mandatum dat de aperiendis & claudendis portis Hierosolymæ. à v. 2. III. Ad augendum urbis habitatores quærit Genealogias, easq; invenit, & recenset. à v. 4.*
 CÆterùm factum est: [a] postquam ædificatus est murus, statuique januas (ejus:) constituti sunt Janitores, & Cantores, & Levitæ.
-2. Chanani autem fratri meo præcepi, & Chananijæ principi palatii, super Hierosolyma: [quia hic (erat) tanquam vir veritatis, & timens DEUM præ multis.]
+2. Chanani autem fratri meo præcepi, & Chananjæ principi palatii, super Hierosolyma: [quia hic (erat) tanquam vir veritatis, & timens DEUM præ multis.]
 3. Et dixi illis; Non aperientur portæ Hierosolymæ, usque dum incaluerit Sol; & dum adhuc isti (sunt) stantes, occludant januas, & (vos) contrectate (eas:) & (tu frater) constitue custodias habitatorum Hierosolymæ, virum in custodia sua, & virum è regione domus suæ.
 4. Cùm autem urbs (esset) ampla spatiis, & magna; populus verò rarus in medio ejus; nec domus ædificatæ:
 5. Indidit DEUS meus cordi meo, ut congregarem nobiles, & antistites, & populum, ad consignandas genealogias: inveni autem librum genealogiæ ascendentium initio; invenique scriptum in eo:
@@ -236,7 +237,7 @@ Baanah: numerus virorum populi Jisraëlis.
 73. Cæterùm sederunt Sacerdotes, Levitæque, & Janitores, & Cantores, & de populo, & Nethinæi, & omnis Jisraël in urbibus eorum. Cumque appropinquasset mensis septimus, & filii Jisraëlis (essent) in urbibus suis:
 
 ## CAP. IIX.
-{summary omitted}
+*Populus I. universus Jehudaorum ab Esra petit, ut adferat librum Legis. v. 1. Esra II. adfert, & cum Levitis stans in eo legit: populus autem attentè audit, & Amen dicit. à v. 2. Lecta III. ex libro interpretes exponunt. v. 7. & 8. Posteà IV. dies sanctificatus convivando & gaudendo. à v. 9. V. Festum Tabernaculorum, juxta id, quod in Lege scriptum inventum est, celebratur cum gaudio magno, & quotidiana legis lectione. à v. 13.*
 <!-- p. 666 | phys 690 | good -->
 Congregati sunt universus populus, quasi vir unus, ad plateam, quæ (est) ante portam aquarum: dixeruntque Esræ, Scribæ, ut adferret librum Legis Mosis, quam præcepit JEHOVAH JIsraëli.
 2. Attulit itaque Esra Sacerdos Legem ante cœtum, à viro usque ad fœminam, & omnem intelligentem ad audiendum; in die primo mensis septimi:
@@ -260,7 +261,7 @@ nacula, vir super tecto suo, & in vestibulis suis, & in atriis domus DEI; & in p
 18. Legit verò (Esra) in libro Legis DEI singulis diebus, à die primo usque ad diem ultimum, & fecerunt festum septem diebus: in die autem octavo (fuit) clausula pro more.
 
 ## CAP. IX.
-{summary omitted}
+*Filij Jisraëlis I. congregati in jejunio & saccis se ab alienigenis separarunt: inq; libro Legis legerunt, confitentes & incurvantes se Jehove. à v. 1. Quibus II. Jeschua & Levitæ prolixas preces præeunt. à v. 4.*
 Posteà in die vigesimo & quarto mensis hujus congregati sunt filii Jisraël, in jejunio & in saccis, & terra (erat) super illis.
 2. Separaruntque se semen Jisraël ab omnibus filiis alienigenæ: & steterunt, ac confessi sunt peccata sua, & iniquitates Patrum suorum.
 3. Deinde constiterunt super statione sua, & legerunt in libro Legis JEHOVÆ, DEI sui, quarta diei (parte:) & quarta (parte) confessi sunt, & incurvarunt se JEHOVÆ DEO suo.
@@ -303,7 +304,7 @@ miserationes Tuas multas sæpissimè.
 37. Proventum autem suum multiplicat Regibus; quos posuisti super nos propter peccata nostra; & super corpora nostra dominantur, & super bestias nostras, juxta placitum suum; nosque in angustia magna (sumus.)
 
 ## CAP. X.
-{summary omitted}
+*Universus I populus fœdus super Lege DEI facit, scribit & obsignat. v. 1. Cui II. obsignato subscribunt (1) Principes & Sacerdotes. à v. 2. (2) Levitæ. à v. 10. (3) Capita populi. à v. 15. Populus verò III. in verba ejus jurat. à v. 29. IV. Et quidem in specie (1) non contracturos affinitates cum gentibus. v. 31. (2) Sabbatha servaturos. v. 32. (3) daturos tertiam partem Sicli pro Templo. v. 33. 34. (4) adducturos ligna Templo. v. 35. (5) primitias. v. 36. (6) primogenita. v. 37. (7) alia debita cum decimis. à v. 38.*
 CÆterùm post hoc omne nos pepigimus stabilitatem, & scripsimus: ac super obsignatum, Principes nostri, Levitæ nostri, Sacerdotes nostri (scripserunt.)
 2. Inter verò obsignatos (obsignatione se obligantes erant ex Principibus) Nechemjah Thirschatha, filius Chachaljæ, & Zidkijah:
 3. Serajah, Asarjah, Jirmejah:
@@ -325,7 +326,7 @@ CÆterùm post hoc omne nos pepigimus stabilitatem, & scripsimus: ac super obsig
 18. Ater, Chiskijah, Assur:
 19. Hodijah, Chaschum, Bezaj:
 20. Chariph, Anathoth, Nebaj:
-21. Magpiasch, Meschullam, Chefir:
+21. Magpiasch, Meschullam, Chesir:
 22. Meschesabeel, Zadok, Jaddua:
 23. Pelatjah, Chanan, Anajah:
 24. Hoschea, Chananjah, Chaschub:
@@ -349,7 +350,7 @@ CÆterùm post hoc omne nos pepigimus stabilitatem, & scripsimus: ac super obsig
 40. Quia ad cellas adducere deberent filii Jisraël & filii Levi Thrumam frumenti, musti, & olei, ubi (essent) vasa Sanctuarii, & Sacerdotes ministrantes, & Janitores, & Cantores:] & (quòd) non deserturi essemus domum DEI nostri.
 
 ## CAP. XI.
-{summary omitted}
+*Hierosolyma I. habitatoribus ferè vacua dati sunt plures, spontanei & selecti. à v. 1. Qui II. distinctiùs recensentur. Et quidem (1) de filiis Jehuda à v. 4. (2) de filiis Binjaminis. à v. 7. (3) de Sacerdotibus. à v. 10. (4) de Levitis. à v. 15. (5) de Janitoribus. v. 19. Recensentur III. etiam habitatores urbium, cum aliquot præfectis. à v. 20. Ut & IV. Habitatores villarum, in agris. à v. 25.*
 CÆterùm habitarunt Principes populi in Hierosolyma: reliquus autem populus jecerunt sortes ad adducendum unum de denis, ut habitaret in Hierosolyma, urbe sanctitatis, novem autem partes in urbibus.
 2. Prætereà benedixerunt populus omnibus viris, qui spontè se obtulerunt ad habitandum in Hierosolyma.
 
@@ -390,7 +391,7 @@ CÆterùm habitarunt Principes populi in Hierosolyma: reliquus autem populus jec
 36. Tandem de Levitis; divisiones (erant eorum) in Jehudam & Binjamin.
 
 ## CAP. XII.
-{summary omitted}
+*Recensentur I. Capita Patrum, tùm Sacerdotum, tùm Levitarum, tempore Serubbabelis, & Jeschua, ac deinceps. à v. 1. Describitur II. initiatio murorum splendida & læta. à v. 27. Posteà III. constituti sunt viri super cellas thesaurorum pro Sacerdotibus & Levitis; Cantoribus etiam & Janitoribus. à v. 44.*
 Porrò hi (sunt) Sacerdotes & Levitæ, qui ascenderunt cum Serubbabele, filio Schealthiel, & Jeschua; Serajah, Jirmejah, Esra:
 2. Amarjah, Malluch, Chattusch:
 3. Schechanjah, Rechum, Meremoth:
@@ -444,7 +445,7 @@ portam pecuariam; substiteruntque in porta custodiæ.
 47. Ideò omnis (quoq;) Jisraël in diebus Serubbabel, & in diebus Nechemjæ dederunt portiones Cantorum & Janitorum, destinatum singulis diebus: sanctificabant etiam (portiones) Levitis, & Levitæ sanctificabant filiis Aharonis.
 
 ## CAP. XIII.
-{summary omitted}
+*Mixtura I. Ammonitarum & Moabitarum ex Jisraële separatur. à v. 1. II. Eljaschib Sacerdos, absente Nechemja, dat cellam in domo Tobijæ alienigenæ pro vasis ejus: quæ Nechemja reversus inde ejicit. à v. 4. III. Idem Nechemja portiones Levitis restituit, & thesaurarios illis reddit. à v. 10. IV. Sabbatho quoq; quicquam laboris fieri, quicquam in Hierosolymam importari vel exportari, emi vel vendi vetat, & custodias portarum templi & urbis ponit. à v. 15. Deniq; V. Mulieres exteras duci severè prohibet: contrà custodias Sacerdotum & Levitarum disponit. à v. 23.*
 IN die isto lectum est in libro Mosis in auribus populi, inventumq; est [a] scriptum in eo, quòd non venire debeat Ammonita aut Moabita in cœtum DEI usque in seculum:
 2. Eò quòd non prævenissent filios Jisraël pane & aquis; sed [b] conduxissent contra eum (Jisraëlem) Bileamum, ad maledicendum ei; quanquam convertit DEUS noster maledictionem in benedictionem.
 3. Factum itaque est: cum audirent Legem, separarunt omnem mixturam ex Jisraële.

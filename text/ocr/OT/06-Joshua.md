@@ -3,7 +3,7 @@
 <!-- p. 294 | phys 318 | good -->
 # JOSUAH.
 ## CAPUT I.
-{summary omitted}
+*Jehovah I. Jehoschua præcipit, ut Jordanem cum populo transeat: animumq, ad hoc faciendum larga sua promissione confirmat, commendato seriò legis libro. à v. 1. Jehoschua II. Rubenitas, Gaditas & Menaschitas admonet conditionis cum Mose initæ, adeóq, officij. à v. 10. Qui III. promtos se offerunt, simulq, Jehoschuam confirmant. à v. 16.*
 CÆterùm factum est post mortem Mosis, servi JEHOVÆ, ut dixerit JEHOVAH ad Jehoschuam, filium Nunis, ministrum Mosis, dicendo:
 2. Moses, servus Meus, mortuus est: quare jam surge, transi Jordanem hunc, tu & universus populus hic, ad terram, quam Ego (sum) dans illis, filiis (inquam) Jisraëlis.
 3. Omnem (enim) locum, quem calcabit planta pedis vestri, vobis dedi: quemadmodum locutus sum ad Mosen.
@@ -27,7 +27,7 @@ trés dies vos (eritis) transeuntes Jordanem hunc, ut veniatis hæreditaturi ter
 18. Omnis (itaque) vir, qui rebellaverit ori tuo, nec audiverit verba tua, quoad omnia, quæ præceperis ei, occidetur: confirma modò te, & corroborate.
 
 ## CAP. II.
-{summary omitted}
+*Jehoschua I. duos Exploratores Jerichuntem mittit. v. 1. Eos II. urbem ingressos & proditos Rahaba suscipit, abscondit, & quærentes eludit. à v. 1. III. Postea eosdem Rahaba cum pace, pacto jurato, & instructione dimittit. à v. 8. Ita illi ad Jehoschuam redierunt, & facta gestorum relatione, eum ad transeundum Jordanem hortantur. à v. 22.*
 Deinde misit Jehoschua, filius Nunis, ex Schittim duos viros exploratores clàm, dicendo; Ite, videte terram; inprimis Jerichuntem; qui iverunt, veneruntque (ibi in) domum mulieris [a] meretricis, cujus nomen Rachab; cubueruntque ibi.
 2. Sed dictum est Regi Jerichuntis, dicendo; Ecce viri venerunt huc sub noctem de filiis Jisraëlis, ad perscrutandum terram.
 3. Quare misit Rex Jerichuntis ad Rachabam, dicendo; Produc viros, qui venerunt ad te, qui (etiam) ingressi sunt in domum tuam: venerunt enim ad perscrutandum terram universam.
@@ -55,7 +55,7 @@ Deinde misit Jehoschua, filius Nunis, ex Schittim duos viros exploratores clàm,
 24. Insuper dixerunt ad Jehoschuam; Certè dedit JEHOVAH in manum nostram universam terram: quin etiam liquefacti sunt omnes habitatores terræ coram nobis.
 
 ## CAP. III.
-{summary omitted}
+*Jehoschua I. ad Jordanem proficiscitur cum populo. v. 1. II. Populum monet, ut se ad transeundum Jordanem præparent, & sacerdotes. à v. 2. III. Sacerdotes & populus à Jehovah & Jehoschuah ad transitum instruuntur. à v. 6. Ita IV. transit Arca cum Sacerdotibus, & universus populus per exiccatum fluvium. à v. 14.*
 <!-- p. 297 | phys 321 | good -->
 Quare manè surrexit Jehoschua sub auroram; profectiq; sunt ex Schittim, veneruntque ad Jordanem usque, ipse & omnes filii Jisraëlis. Pernoctarunt tamen ibi, antequàm transirent.
 2. Sed à fine trium dierum factum est, ut transirent moderatores per medium castrorum;
@@ -78,7 +78,7 @@ Quare manè surrexit Jehoschua sub auroram; profectiq; sunt ex Schittim, venerun
 (viam;) universus autem Jisraël (fuerunt) transeuntes in sicco, usque dum consumarunt tota gens transire Jordanem.
 
 ## CAP. IV.
-{summary omitted}
+*Jehovah I. præcipit Jehoschuæ, ut tollantur duodecim lapides, in Gilgale mox erigendi, ex Jordane: quod & factum est. à v. 1. Eriguntur II. etiam duodecim in ipso Jordane. v. 9. Subsistentibus III. adhuc Sacerdotibus in Jordane. v. 10. Qui IV. post populum etiam transeunt. à v. 11. Et V. ex Jordane in aridam adscendere jubentur. à v. 15. Statimq; aquæ Jordanis redeunt. v. 18. VI. Tempus transitus notatur. v. 19. Et VII. duodecim lapides in Gilgale eriguntur. à v. 20.*
 CUm verò consummassent omnis gens transire Jordanem, factum est, ut diceret JEHOVAH ad Jehoschuam, dicendo;
 2. Accipite vobis (selectos) de populo, duodecim viros, virum unum virum unum ex tribu (quavis:)
 3. Et præcipite illis, dicendo; tollite vobis hinc è medio Jordanis, de statione pedum Sacerdotum, præparando duodecim lapides; quos transferetis vobiscum, & relinquetis in loco pernoctationis, in quo pernoctabitis noctu.
@@ -106,7 +106,7 @@ CUm verò consummassent omnis gens transire Jordanem, factum est, ut diceret JEH
 24. Ut sciant omnes populi terræ manum JEHOVÆ, quòd fortis sit; (in primis) ut timeatis (vos) JEHOVAM, DEUM vestrum, omnibus diebus.
 
 ## CAP. V.
-{summary omitted}
+*Canaanæi Reges I. transitu Jisraëlis per Jordanem perterriti sunt. v. 1. II. Populus secundùm circumcisus est. à v. 2. Cujus rei III. Causa redditur. à v 4. IV. Populo de proventibus terræ comedente, Man desiit. à v. 10. V. Princeps exercitus Jehovæ apparet Jehoschuæ, eumq; confirmat adventu suo. à v, 13.*
 Factum etiam est; quum audiverunt omnes Reges Amoræorum, qui trans Jordanem versùs mare, & omnes Reges Canaanæorum, qui juxta mare, quòd exiccasset JEHOVAH aquas Jordanis coràm filiis Jisraëlis, usque dum transivissent; [a] liquefactum est cor eorum, ita ut non esset amplius in illis spiritus coràm filiis Jisraëlis.
 2. In tempore isto dixit JEHOVAH ad Jehoschuam; Fac tibi gladiolos petrarum, & itera, circumcide filios Jisraëlis secundùm.
 3. Fecit ergò sibi Jehoschua gladiolos petrarum, circumciditque filios Jisraëlis super colle præputiorum.
@@ -126,7 +126,7 @@ Factum etiam est; quum audiverunt omnes Reges Amoræorum, qui trans Jordanem ver
 15. Dixit verò princeps exercitus JEHOVÆ ad Jehoschuam; [d] exue calceum tuum à-super pede tuo; quoniam locus, super quo (es) stans, sanctitas ille (est:) fecit ergò Jehoschua sic.
 
 ## CAP. VI.
-{summary omitted}
+*Urbem Jerichuntem, portas claudentem, quomodo excindere debeat I. instruit Jehovah Jehoschuam, à v. 1. Jehoschuah II. Mandatum exequitur Jehovæ, circumeundo urbem, cum arca, sacerdotibus & populo per dies septem. à v. 6 III. Die septimo muri urbis subsidunt, & urbs capitur devoveturq; à v. 16. IV. Rachaba verò cum suis servatur. v. 22. 23. 25. V. Urbs tandem exuritur; & reædificatori maledicitur. v. 24. 26.*
 Cæterùm Jericho claudens (se erat) & clausa (mansit) coram filiis Jisraëlis; (ita ut) nec (esset) exiens, nec intrans (quisquam.)
 2. Verùm dixit JEHOVAH ad Jehoschuam; Vide, dedi in manum tuam Jerichuntem & Regem ejus, (licet) fortes robore.
 3. Circumibitis autem urbem omnes viri belli, circumdando urbem vice unâ: sic facies sex dies.
@@ -161,7 +161,7 @@ vir coràm JEHOVAH, qui surget, & ædificabit urbem hanc, Jerichuntem: [f] pro (
 27. Fuit ergò JEHOVAH cum Jehoshua, & facta est fama ejus (magna) in omni terra.
 
 ## CAP. VII.
-{summary omitted}
+*Achan I. de devotione Jerichuntis aliquid furatus iram DEI contra Jisraëlitas accendit. v. 1. Unde hi II. Ajam oppugnantes caduntur & fugantur. à v. 2. Propter quod III. Jehoshua cum Senioribus coram Jehova luget. à v. 6. Cui IV. Jehovah causam aperit, & quomodo removenda instruit. à v. 10. Jehoshua V. mandatum Jehova exequitur, & deprehensus forte est reus Achan. à v. 16. Qui VI. examinatus & confessus cum invento furto omnibusq;, quæ illi erant, lapidatur & comburitur. à v. 19.*
 Sed transgressi sunt filii Jisraëlis transgressionem in devotione: sumsit enim [a] Achan, filius Karmi, filii Sabdi, filii Serachi, de tribu Jehudæ, de devotione: quare accensa est ira JEHOVÆ adversus filios Jisraëlis.
 2. Posteà misit Jehoshua viros à Jerichunte ad Ajam, quæ (est) propè Beth-Aven, ab oriente Bethelis, dixitque illis, dicendo; ascendite & explorate terram. Ascenderunt itaque viri, & explorarunt Ajam:
 3. Redieruntque ad Jehoshuam, ac dixerunt ad illum; ne ascendat universus populus; quasi duo millia virorum aut quasi tria millia virorum ascendant, percutiantque Ajam, ne defatiges eò universum populum; quoniam pauci illi (sunt.)
@@ -192,7 +192,7 @@ appropinquabit juxta familias: iterumque familia, quam deprehendet JEHOVAH, appr
 26. Erexerunt super eo acervum lapidum magnum usque ad diem hunc. Ita reversus est JEHOVAH ab excandescentia iræ Suæ. Proptereà vocavit nomen loci illius, Vallis Achor, usque ad diem hunc.
 
 ## CAP. IIX.
-{summary omitted}
+*Jehovah Jehoschuam I. promissione consolatus, eum cum populo contra Ajam mittit, & de expugnatione per Insidias instruit. v. 1. 2. Jehoschua mandatum Jehovah ita exequitur, ut (1) ponat insidias cum præcepto. à v. 3. (2) ipse cum populo & novis insidiis ad Ajam accedat. à v. 10. (3) Fugam simulet coram Rege Ajæ. à v. 14. (4) urbem per insidias capiat, hostes omnes occidat devoveatq; à v. 18. (5) urbem, servata præda, exurat, Regemq; ejus suspendat. à v. 27. III. Fœdus Jehovah in montibus Ebal & Gerisim renovatur. à v. 30.*
 Posteà dixit JEHOVAH ad Jehoschuam: non [a] timebis, neque consternaberis; sume tecum universum populum belli, & surge, ascende ad Ajam: vide, dedi in manum tuam Regem Ajæ, & populum ejus, & urbem ejus, & terram ejus.
 <!-- p. 304 | phys 328 | good -->
 2. Tunc facies Ajæ & Regi ejus, quemadmodum fecisti [b] Jerichunti & Regi ejus; nisi quòd prædam ejus, & bestiam ejus prædabimini vobis. Pone tibi insidiatorem urbi post illam.
@@ -234,7 +234,7 @@ post se, videruntque, cùm, ecce, ascenderet fumus urbis versùs cœlum, non fui
 35. Non fuit verbum de omnibus, quæ præcepit Moses, quod non legerit Jehoschua coràm universa congregatione Jisraëlis, & mulieribus, & liberis, & peregrino, ambulante in medio eorum.
 
 ## CAP. IX.
-{summary omitted}
+*Reges I. Canaanæi cis-Jordanici consilium belli contra Josuam capiunt. v. 1. 2. Sed Gibeonitæ II. per dolum pacem ab eo juratam quærunt & obtinent. à v. 3. III. Detecto mox dolo, non percutiuntur quidem ab Jisraëlitis ob juramentum. à v. 16. Fiunt tamen IV. ob dolum cæsores lignorum, & haurientes aquas Jisraëli. à v. 19. Quâ etiam V. sorte sua contenti sunt. à v. 24.*
 <!-- p. 306 | phys 330 | good -->
 CÆterùm factum est: Quum audiverunt (hæc) omnes Reges, qui cis Jordanem, in monte, & in planitie, & in omni tractu maris magni, è regione Libani; Chitthæus, & Emoræus, Canaanæus, Perisæus, Chivvæus, & Jebusæus:
 2. Congregati quidem sunt unà ad gerendum bellum cum Jehoshua, & cum Jisraële; uno ore.
@@ -268,7 +268,7 @@ CÆterùm factum est: Quum audiverunt (hæc) omnes Reges, qui cis Jordanem, in m
 27. Dedit, inquam, eos Jehoshua in die hoc, cæsores lignorum, & haurientes aquas congregationi; inprimis altari JEHOVÆ, usque ad diem hunc, ad locum, quem electurus esset.
 
 ## CAP. X.
-{summary omitted}
+*Reges I. Canaani, autore Adonizedeko, Gibeonem, partim ex timore, partim ex odio obsident & oppugnant. à v. 1. II. Gibeonitæ à Josua auxilium petunt. v 6. III Quod Josua illis promissione Jehova fretus fert, & Reges noctu obruit, ac Jehovah fugatos ingenti grandine interficit. à v. 7. sqq. IV. Fugientes persequens etiam Josua stationem Solis & Lunæ a Jehovah obtinet, & Gilgalem revertitur. à v 12. V. Reges Canaanæi in speluncam fugiunt. v 16. In quâ VI. custodiuntur, tandemq, suspenduntur. à v. 17. VII. Urbes Regum quinq, capiuntur. à v. 28. IIX. Alij etiam cæduntur, & terra eorum occupantur. à v. 40.*
 VERùm factum est: ubi audivit Adoni-Zedek, Rex Hierosolymæ, quod cepisset Jehoshua Ajam, devotionique dedisset eam; quemadmodum fecisset Jerichunti & Regi ejus, sic fecisset Ajæ & Regi ejus; item, quòd pacem fecissent habitatores Gibeonis cum Jisraële, ut essent in medio eorum:
 2. Extimuerunt (Hierosolymitani) valdè, nam urbs magna (erat) Gibeon, sicut una urbium regni, quin illa major, quàm Aja, omnesque viri ejus fortes.
 3. Ideò misit Adonizedek, Rex Hierosolymæ ad Hohamum, Regem Chebronis; & ad Pireamum, Regem Jarmuthæ; & ad Japhia, Regem Lachischæ; & ad Debirum, Regem Eglonis, dicendo;
@@ -319,7 +319,7 @@ præceperat [c] JEHOVAH, DEUS Jisraëlis.
 42. Omnes autem Reges istos & terram eorum cepit Jehoschua unâ vice: quia JEHOVAH, DEUS Jisraëlis, pugnabat pro Jisraële.
 43. Post rediit Jehoschua, & universus Jisraël cum eo ad castra in Gilgalem.
 ## CAP. XI.
-{summary omitted}
+*Reliqui I. Reges Canaanis, motore Rege Chazoris, contra Josuam & Jisraëlem exeunt, & castra ponunt. à v. 1. II. Jehovah victoriam Josuæ promittit, & eum, quomodo eâ utendum, instruit. v. 6. III. Obedienti Josuæ Jehovah promissionem præstat. à v. 7. IV. Deinde Josua Chazorem capit, & occiso ejus Rege, devotam comburit. v. 10. 11. V. Quod etiam reliquis Regibus, & eorum urbibus, exceptis in tumulis stantibus & prædâ, facit. à v. 12. Quantum VI. terræ à Josua occupatum, Canaanæis pacem non petentibus, describitur. à v. 17. Tandem VII. post cæsos in montibus Anakim, terra à bello diuturno quiescit. à v. 21.*
 FActum verò est: quum audivit (hæc) Jabin, Rex Chazoris, misit ad Jobabum, Regem Madonis, & ad Regem Schimronis, & ad Regem Achschaphæ;
 2. Et ad Reges, qui (erant) à Septentrione, in monte & in planitie; (à) meridie Cinneroth, & in planitie (hujus;) & in tractibus Doræ à mari:
 3. Canaanæos ab oriente, & à mari; & Emoræos, & Chitthæos, & Perisæos & Jebusæos in monte; & Chivvæos sub Chermone, in terra Mizpæ.
@@ -347,7 +347,7 @@ FActum verò est: quum audivit (hæc) Jabin, Rex Chazoris, misit ad Jobabum, Reg
 23. Occupavit ergò Jehoschua universam terram; juxta omne, quod locutus est JEHOVAH ad Mosen; deditq; eam Jehoschua in hæreditatem JIsraëli, juxta divisiones eorum per tribus eorum. Tùm terra quievit à bello.
 
 ## CAP. XII.
-{summary omitted}
+*Enumerantur Reges terræ ab Israëlitæ percussi, accepta in hæreditatem terra eorum. I. Trans Jordanem; Sichon & Ogus; qui percussi à Mose à v. 1. II. Cis Jordanem; percussi à Josua, qui numero triginta & unus. à v. 9.*
 CÆterùm hi (sunt) Reges terræ; quos percusserunt filii JIsraëlis, in hæreditatemque acceperunt terram eorum; trans Jordanem versùs ortum Solis: à fluvio Arnonis, usque ad montem Chermonis, & totam planitiem versùs ortum.
 2. [a] Sichon (nimirum,) Rex Emoræi, habitans in Cheschbone; dominans ab Aroëre, quæ (est) ad ripam fluvii Arnonis, & medio fluvii, & dimidio Gileadis, usque ad [b] Jabbokum fluvium, terminum filiorum Ammonis.
 3 Item planitiei usque ad mare Cinneroth versùs ortum, & usque ad mare planitiei, (scil.) mare salis, versùs ortum, via Beth-Jeschimoth; & à Themane infrà aquæ ductus Pisgæ.
@@ -375,7 +375,7 @@ CÆterùm hi (sunt) Reges terræ; quos percusserunt filii JIsraëlis, in hæredi
 24. Rex Thirzæ, unus. Omnes Reges, triginta & unus.
 
 ## CAP. XIII.
-{summary omitted}
+*Præcipit Jehovah I. Josuæ, ut novem & dimidiæ tribubus Jisraëlis cis Jordanem terram in hæreditatem sorte dividat. à v. 1. II. Rubenitis autem, Gaditis & dimidiæ tribui Menascheh hæreditatem trans Jordanem denuò confirmat. à v. 8. III. Sicut Moses dedit (1) Rubenitis juxta familias. à v. 15. (2) Gaditis. à v 24. (3) dimidio tribus Menascheh. à v. 29. IV. Exceptis ubique Levitis. v. 14. 33.*
 CUm verò consenuisset Jehoschua, intravisset(que) in dies: dixit JEHOVAH ad eum: Tu consenuisti, (&) intrasti in dies; terra autem superest multa valdè, ad occupandum eam in hæreditatem.
 2. Hæc (namq́; est) terra, quæ superest: Omnes termini Philistæorum, & omnis Geschuræus.
 3. A Schichore, qui (est) ante facies Ægypti, usque ad terminum Ekronis, versùs Septentrionem, Canaanæo deputabatur: (nimir.) quinque Principes Philistæorum, Gazæus, Aschdodæus, Eschkelonæus, Gitthæus, Ekronæus, & Avvim.
@@ -415,7 +415,7 @@ tribus filiorum Menasceh, juxta familias eorum.
 33. Rursus (hîc) tribui [d] Levitæ non dedit Moses hæreditatem: JEHOVAH (enim) Deus Jisraëlis, Ipse (est) hæreditas eorum; quemadmodum locutus est illis.
 
 ## CAP. XIV.
-{summary omitted}
+*Incipit I. divisio hæreditatum filiorum Jisraëlis. Ubi (1) Divisores cum Josua. v. 1. (2) Modus dividendi; per sortem. v. 2. (3) Quibus divisio facta. v. 3. 4. 5. II. Kalebus cum filiis Judæ accedit, petitq; hæreditatem jam olim à Mose promissam. à v. 6. Cui III. datur Chebron, olim Kirjath-Arba. v. 13. 14.*
 HÆc verò (sunt,) quæ in hæreditatem acceperunt filii Jisraëlis (reliqui) in terra Canaanis: quæ in hæreditatem dederunt illis Eleasar, Sacerdos, & Jehoschua, filius Nunis, & capita Patrum tribuum, (quæ) filiis Jisraëlis;
 2. [a] Per sortem (dederunt) hæreditatem eorum: quemadmodum præcepit JEHOVAH, per manum Mosis: (nimirum) novem tribuum, & dimidii Menasceh.
 3. Postquàm dedisset Moses hæreditatem duarum tribuum, & dimidii tribus trans Jordanem. Levitis tamen (iterum) non dedit hæreditatem in medio eorum.
@@ -435,7 +435,7 @@ meum tunc, tale etiam (est) robur meum nunc; quoad bellum, & quoad exeundum, atq
 15. Nomen verò Chebronis prius (erat) Kirjath-Arba, qui (Arba) homo (erat) magnus inter Anakim. Terra autem quieverat (jam) à bello.
 
 ## CAP. XV.
-{summary omitted}
+*Sors I. Tribus Juda describitur secundùm omnes plagas & terminos suos à v. 1. II. Kalebus (1) ex hæreditate sua expellit filios Enaki à v. 13. (2) capit Kirjath-Sepher h. e. Debiram. à v. 15. (3) Dat filiam suam, Achsam, Othnieli cum dote. à v. 17. III. Urbes sortis Juda recensentur. à v. 20.*
 Contigit autem sors (ipsi) tribui filiorum Jehudæ, juxta familias eorum; juxta [a] terminum Edomi, desertum Zinis, versùs Austrum, ab extremitate Themanis.
 2. Contigit, inquam, illis terminus Austri, ab extremitate maris salis, à sinu spectante versùs Austrum.
 3. Inde exivit ad ab Austro respectu ascensus Akrabbim, transivitque ad Zin, & ascendit ab Austro ad Kadesch Barnéa; hinc transiit Chezronem, & ascendit ad Addar, circumivitque ad Karka.
@@ -505,7 +505,7 @@ exivitque (ad) Jabneelem, ut essent exitus termini ad mare.
 63. Verùm Jebusæos, habitatores Hierosolymæ, non potuerunt filii Jehudæ expellere: sed habitavit Jebusæus cum filiis Jehudæ in Hierosolyma, usque ad diem hunc.
 
 ## CAP. XVI.
-{summary omitted}
+*Sors hæreditatis filiorum Josephi describitur. Et quidem I. in genere, juxta communes utriusq; terminos. à v. 1. II. In specie Ephrajimi; juxta terminos proprios, & urbes. à v. 5. Canaanæos quidem non expellentis. v. ult.*
 Porrò exivit sors filiis Josephi: à Jordane (versùs) Jerichuntem, ad aquas Jerichuntis, versùs ortum: desertum (scil.) adscendens à Jerichunte in montem Bethelis.
 2. Inde exivit è Bethele in Lus; & transiit ad terminum Arkæi, (in) Ataroth:
 3. Hinc descendit versùs mare ad terminum Japhlethæi, usque ad terminum Beth-Choronis inferioris, & usque ad Geser; ut essent exitus ejus ad mare.
@@ -520,7 +520,7 @@ Porrò exivit sors filiis Josephi: à Jordane (versùs) Jerichuntem, ad aquas Je
 habitavit Canaanæus in medio Ephrajimi usque ad diem hunc: fuit tamen in tributum serviens.
 
 ## CAP. XVII.
-{summary omitted}
+*Distinctim I. exponitur Sors Menascheh, filij Josephi primogeniti (1) trans Jordanem: tùm Machiri. v. 1. 6. tùm filiabus Zelophchadis. v. 3. 4. (2) Cis Jordanem, filiis Abieferis. v. 2. 5. quorum describuntur termini. à v. 7. è quibus tamen non expulerunt Canaanæos. v. 12. II. Querela filiorum Josephi de sortis angustia; sed frustranea. à v. 14.*
 Contigit verò (distinctim) sors tribui Menascheh; nam (fuit) hic primogenitus Josephi: Machiri (quidem,) [a] primogenito Menascheh, Patri Gileadis; fuit namq; hic vir belli: contigit, inquam, huic, Gilead & Baschan.
 2. Contigit autem filiis Menascheh reliquis juxta familias eorum; filiis (nimirum) Abieferis, & filiis Cheleki, & filiis Asrielis, & filiis Schechemi, & filiis Chepheris, & filiis Schemidæ; Hi (enim fuerunt) filii Menascheh, filii Josephi, masculi, juxta familias eorum.
 3. [b] Zelophchadi verò, filio Chepheris, filii Gileadis, filii Machiris, filii Menascheh, non fuerunt filii, sed filiæ: hæcque (sunt) nomina filiarum ejus; Machlah, & Nöah, Choglah, Milkah & Thirzah.
@@ -543,7 +543,7 @@ tamen (sim) populus magnus, adeò ut huc usque benedixerit mihi JEHOVAH.
 18. Nam mons erit tibi, quippe qui silva (est:) excinde ergò eam, ut sint tibi exitus ejus: expelles enim Canaanæum, licet currus ferri illi, licet fortis ille.
 
 ## CAP. XIIX.
-{summary omitted}
+*Emittuntur I. viri ad describendam pro hæreditatibus, & distribuendam terram reliquam. à v. 1. Viri II. emissi fideliter id exequuntur, & redeunt. à v. 8. III. Sors septem tribuum jacitur in Schilunte. v. 9. Prodit IV. Sors filiorum Benjaminis: quæ describitur (1) quoad terminos. à v. 10. (2) quoad urbes. à v. 21.*
 Posteà congregati sunt omnis congregatio filiorum Jisraëlis (in) Schiluntem; & habitare fecerunt ibi Tabernaculum Conventus: terra enim (jam) subacta erat coràm illis.
 2. Cumque superessent inter filios Jisraëlis, qui partiti non erant hæreditatem suam, septem tribus:
 3. Dixit Jehoschua ad filios Jisraëlis; quousque vos remissi (estis,) ad veniendum ad hæreditatem capiendam in terra, quam dedit vobis JEHOVAH, DEUS Patrum vestrorum?
@@ -576,7 +576,7 @@ angulum septentrionis à Jordane; ascenditque (inde) terminus ad latus Jerichunt
 28. Et Zela, Eleph, & Jebusi, quæ (est) Hierosolyma, collis Kirjath: urbes quatuordecim cum villis suis. Hæc (est) hæreditas (inquam) filiorum Binjaminis juxta familias ipsorum.
 
 ## CAP. XIX.
-{summary omitted}
+*Habetur hoc Capite. I. Sors tribus Schimeonis, juxta Urbes & terminos. à v. 1. II. Sebulunis, juxta terminos & urbes. à v. 10. III. Jissacharis; juxta etiam terminos & urbes. à v 17. Similiter IV. Ascheris à v. 24. Nec non V. Naphthali, à v. 32. Tandemq; VI Danis a v. 40. Ita VII. finita est divisio terræ inter tribus Jisraëliticas. à v. 49.*
 Post exivit sors secunda Schimeoni; tribui (inquam) filiorum Schimeonis, juxta familias eorum: fuitque hæreditas eorum in medio hæreditatis filiorum Jehudæ.
 2. Fuit enim illis in hæreditate eorum, Beer-Scheba, & Scheba, & Moladah:
 <!-- p. 321 | phys 345 | good -->
@@ -636,7 +636,7 @@ ut essent exitus ejus ad mare, à Chebel ad Achsib;
 51. Hæ (sunt) hæreditates, quas distribuerunt hæreditariò Eleasar Sacerdos, & Jehoschua, filius Nunis, & capita Patrum, juxta tribus filiorum JIsraëlis per sortem, in Schilunte ante JEHOVAM, (ad) ostium tabernaculi conventus. Ita absolverunt dividereterram.
 
 ## CAP. XX.
-{summary omitted}
+*Jehovah I. Jehoschuæ præcepit, sanctificari citra & trans Jordanem urbes refugii. v. 1. 2. II. Quibus eò fugere liceat, docet. à v. 3. Sanctificantur ergò III. tùm citra tùm trans Jordanem. à v. 7.*
 Posteà locutus est JEHOVAH ad Jehoschuam, dicendo;
 2. Loquere ad filios JIsraëlis, dicendo; Date vobis urbes refugii, (de) quibus locutus sum ad vos per manum [a] Mosis;
 <!-- p. 323 | phys 347 | good -->
@@ -650,7 +650,7 @@ Posteà locutus est JEHOVAH ad Jehoschuam, dicendo;
 9. Hæ fuerunt urbes constitutionis pro omnibus filiis Jisraëlis; & pro peregrino, peregrinante in medio eorum, ut fugeret eò omnis percutiens animam per errorem; ne moreretur per manum redemptoris sanguinis, usque dum staret coràm congregatione.
 
 ## CAP. XXI.
-{summary omitted}
+*Capita I. Patrum Levitarum ab Eleasare Jehoshua & Senioribus Jisraëlis petunt urbes habitationum. v. 1. 2. Quæ II. illis dantur per sortem, juxta (1) tribus Israëliticas; tumq; Sacerdotibus, tum Kehathitis, tum Gerschonitis, tum Meraritis. à v. 3. (2) juxta urbium nomina per omnes tribus. à v. 9. III. Ita terram totam Jehovah Jisraëli dedit & distribuit. à v. 41.*
 DEinde accesserunt capita Patrum Levitarum ad Eleasarem Sacerdotem, & ad Jehoshuam, filium Nunis, & ad capita Patrum tribuum, (qui erant) filiis Jisraëlis:
 2. Ac locuti sunt ad eos in Schilunte, in terrâ Canaanis, dicendo; [a] JEHOVAH præcepit per manum Mosis, ut dentur nobis urbes ad habitandum, & suburbia earum, pro bestia nostra.
 3. Dederunt ergò filii Jisraëlis Levitis de hæreditate sua, juxta os JEHOVAH, urbes has, & suburbia earum.
@@ -702,7 +702,7 @@ Jehudæ, & de tribu filiorum Schimeonis, urbes has, quas vocavit nomine:
 43. Non (ergò) cecidit verbum (ullum) de omni verbo bono, quod locutus erat JEHOVAH ad domum JIsraëlis; (sed) evenit omne.
 
 ## CAP. XXII.
-{summary omitted}
+*Jehoschua I. Rubenitas, Gaditas, & dimidiam tribus Menascheh domum dimittit, cum laude, admonitione & mandato. à v. 1. Illi II. revertentes ad Jordanem altare extruunt; ideò suspicionem defectionis à DEO incurrunt. à v. 9. Sed III. proptereà à reliquis tribubus valdè commotis per Pinchasum & legatos compellati optimè se excusant. à v. 11. Quæ IV. excusatio cum gaudio ab omnibus admissa est. à v. 30.*
 TUnc vocavit Jehoschua Rëubenitam, & Gaditam, & dimidium tribus Menascheh:
 2. Ac dixit ad illos; Vos custodivistis omne, quod præcepit vobis Moses, servus JEHOVÆ: obedivistis enim voci meæ, quoad omne, quod præcepi vobis:
 3. Non deseruistis (etiam) fratres vestros his diebus multis, usque ad diem hunc: custodivistis, inquam, custodiam præcepti JEHOVÆ, DEI vestri.
@@ -744,7 +744,7 @@ Quomodo cessare facturi essent filii vestri filios nostros, ut non timerent JEHO
 34. Ideò vocarunt filii Rëubenis, & filii Gadis, altare: Omninò testis illud (est) inter nos, quod JEHOVAH (sit) DEUS.
 
 ## CAP. XXIII.
-{summary omitted}
+*Jehoschua jam senex Seniores & capita filiorum Jisraëlis convocatos confirmat I. ad expellendum reliquias gentium Canaanæorum, à v. 1. Ad adhærendum II. soli Jehovæ, non Diis gentium; servandumq; legem Mosis. à v. 6. Additâ gratâ partim promissione. v. 10. partim gravi comminatione. à v. 11.*
 Factum deinde est post dies multos, postquàm quietem dedit JEHOVAH Jisraëli ab omnibus hostibus eorum circumcirca; ac Jehoschua senex (factus) venit in dies:
 2. Vocavit [a] Jehoschua universum Jisraëlem, Seniores ejus, & capita ejus & judices ejus, & moderatores ejus, dixitque ad eos; Ego consenui, intravi in dies:
 3. Vos ergò vidistis omne, quod fecit JEHOVAH, DEUS vester, omnibus gentibus his coràm vobis; quòd (nimirum) JEHOVAH, DEUS vester, Ipse pugnaverit pro vobis.
@@ -765,7 +765,7 @@ pellet eas coràm vobis, ut possideatis terram earum; sicut locutus est JEHOVAH,
 16. Proptereà quòd transgressi fueritis fœdus JEHOVÆ, DEI vestri, quod præcepit vobis, abiveritisque, & serviveritis Diis aliis, ac incurvaveritis vos iis. Exardescet enim ira JEHOVÆ contra vos, ut pereatis citò de-super terra bona, quam dedit vobis.
 
 ## CAP. XXIV.
-{summary omitted}
+*Jehoschua ante mortem suam I. convocat tribus Jisraëliticas cum Senioribus & Capitibus. v. 1. II. Convocatis inculcat ingentia Jehova beneficia, ipsis & Patribus ipsorum præstita. à v. 2. III. Ut Jehova secum serviant, monet, data tamen optione libera. à v. 14. IV. Cum Jehovam in DEUM suum eligentibus fœdus excidit. à v. 24. Ipse postea V. moritur & sepelitur. v. 29. VI. Ossa etiam Josephi sepeliuntur. v. 32. VII. Eleazarus etiam moritur & sepelitur. v. 33.*
 TAndem congregavit Jehoschua omnes tribus Jisraëlis in Schechem; vocavitque Seniores Jisraëlis, & capita ejus, & judices ejus, & moderatores ejus; constiteruntque coràm DEO.
 2. Dixit autem Jehoschua ad universum populum; Sic dixit JEHOVAH, DEUS Jisraëlis; Trans fluvium (Euphratem) habitarunt Patres vestri à seculo; Therachus (inprimis,) Pater Abrahami, & Pater Nachoris; serviveruntque Diis aliis.
 <!-- p. 329 | phys 353 | good -->

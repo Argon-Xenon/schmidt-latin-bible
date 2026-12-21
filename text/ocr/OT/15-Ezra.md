@@ -3,7 +3,7 @@
 <!-- p. 641 | phys 665 | good -->
 # ESRÆ.
 ## CAPUT I.
-{summary omitted}
+*Cyrus I. excitatus à Spiritu Jehova promulgat voce & scripto reditum Judæorum in Hierosolymam. à v. 1. Ita II. Capita Patrum surgunt ad ascendendum. v. 5. Et III. manus eorum confirmantur. v. 6. Inprimis Rex Cyrus vasa sacra à Nebucadnezare abducta restituit. à v. 7.*
 IN anno primo [a] Cyri, Regis Persiæ, ut impleretur verbum JEHOVÆ ex ore [b] Jirmejæ, excitavit JEHOVAH spiritum Cyri, Regis Persiæ; ut pertransire faceret vocem per omne regnum suum, etiamque per scriptum, dicendo;
 2. Sic dixit Cyrus, Rex Persiæ; Omnia regna terræ dedit mihi JEHOVAH, DEUS cœlorum, & Hic mandavit mihi, ut ædificem Ipsi domum, in Hierosolyma, quæ in Jehudah (est).
 3. Quis inter vos (est) de omni populo Ejus? sit DEUS ipsius cum ipso,
@@ -20,7 +20,7 @@ IN anno primo [a] Cyri, Regis Persiæ, ut impleretur verbum JEHOVÆ ex ore [b] J
 11. Omnia vasa (cum istis) quoad aurum, & quoad argentum, (fuerunt) quinque millia, & quadringenta: omnia ascendere fecit Scheschbazar, quum ascenderet migratio ex Babel in Hierosolymam.
 
 ## CAP. II.
-{summary omitted}
+*Recensentur, qui ascenderunt è Babel cum Serubbabele & aliis viris Principibus. I. Viri populi Jisraëlis. à v. 1. II. Sacerdotes. à v. 36. III. Levitæ. à v. 40. IV. Nethinæi. v. 43. V. Filii servorum Schelemonis Regis. v. 55. VI. Sacerdotes repudiati. à v. 59. Ascenderunt VII. cum servis & ancillis; cantoribus & cantatricibus. v. 65. cum equis. v. 66. cum camelis. v. 67. Et reversi IIX. post oblationes pro domo DEI habitarunt quisq; in urbibus suis. à v. 68.*
 HI porrò (sunt), [a] filii provinciæ (Judæi) ascendentes ex captivitate migrationis, quam migrare fecerat Nebucadnezar, Rex Babel, Babelem; reversique sunt in Hierosolymam & Jehudam, vir in urbem suam.
 2. Qui venerunt cum Serubbabele, Jeschua, Nechemjah, Serajah, Reelajah, Mordechaj, Bilschan, Mispar, Bigvaj, Rechum, Baanah: numerus virorum populi Jisraëlis.
 3. Filii Paroschi, bis mille, centum, septuaginta & duo.
@@ -74,7 +74,7 @@ HI porrò (sunt), [a] filii provinciæ (Judæi) ascendentes ex captivitate migra
 45. Filii Lebanæ, filii Chagabæ, filii Akkub:
 46. Filii Chagab, filii Schamlaj, filii Chanan:
 47. Filii Giddel, filii Gachar, filii Reajæ:
-48. Filii Rezin, filii Nekodæ, filii Gasam:
+48. Filii Rezin, filii Nekodæ, filii Gassam:
 49. Filii Ussæ, filii Paseach, filii Besaj:
 50. Filii Asnæ, filii Meunim, filii Nephusim:
 51. Filii Bakbuk, filii Chakuphæ, filii Charchur:
@@ -104,7 +104,7 @@ non potuerunt indicare domum Patrum suorum, & semen suum, num de Jisraële illi.
 70. Habitarunt verò Sacerdotes, & Levitæ, & de populo, & Cantores, & Janitores, & Nethinæi in urbibus suis: omnisque (reliquus) Jisraël in urbibus suis.
 
 ## CAP. III.
-{summary omitted}
+*Mense septimo, congregato ad Hierosolymam populo. I. Jeschua & Serubbabel constituunt altare, ac matutina & vespertina offerunt. à v. 1. II. Festum Tabernaculorum faciunt. à v. 4. III. Fundamenta Templi jaciunt. à v. 6. IV. Super fundatione Templi Jehovam laudant cum toto populo. à v. 10.*
 CUm autem advenisset mensis septimus, & filii Jisraëlis (essent) in urbibus (suis:) congregati sunt populus, sicut vir unus, ad Hierosolymam.
 2. Ubi surrexit Jeschua, filius Jozadak, & fratres ejus Sacerdotes, & Serubbabel, filius Schealthielis, ac fratres ejus, ædificaruntque altare DEI Jisraëlis, ad offerendum super eo holocausta, juxta quod [a] scriptum in Lege Mosis, viri DEI.
 3. Constituerunt, inquam, altare super basibus suis; quia propter timorem super iis (existentem) à populis terrarum (ita oportebat fieri:) ac obtulerunt super eo holocausta JEHOVÆ, holocausta matutina & vespertina.
@@ -122,7 +122,7 @@ ad mare Japho, juxta indulgentiam Cyri, Regis Persarum, super iis.
 13. Populus tamen non dignoscerent vocem vociferationis lætitiæ, à voce fletus populi; etiamsi populus vociferaretur vociferatione magnâ, ut vox audiretur usque in longinquum.
 
 ## CAP. IV.
-{summary omitted}
+*Hostes offerunt I. Serubbabeli & Jeschuæ communem operam in ædificatione Templi. à v. 1. Qui II. eam illis negant. v. 3. Unde III. Judæos in ædificatione perturbant usq; ad annum secundum Darij. v. 4. 5. Ita IV. ut eos apud Achaschveroschum scripto accusaverint. v. 6. Itemq; V. prolixâ epistola idem fecerint apud Arthachschaschtham. à v. 7. A quo VI. rescriptum inhibitorium impetrarunt. à v. 17. Unde VII. cessat opus ædificandi Templi usque in annum secundum Darij. v. 23. 24.*
 CUm verò audivissent hostes Jehudæ, & Binjaminis, quòd filii migrationis ædificarent templum JEHOVÆ DEO Jisraëlis;
 2. Accesserunt ad Serubbabelem, & ad Capita Patrum; dixeruntque iis; ædificabimus vobiscum; quia sicut vos quæremus DEUM vestrum; neque enim nos sacrificavimus (Diis alienis) à diebus Esar-Chaddonis, Regis Assyriæ, qui ascendere fecit nos huc.
 3. Sed dixerunt illis Serubbabel, & Jeschua & reliqua Capita Patrum, (qui) Jisraëli (erant,) nihil vobis & nobis (commune,) ad ædificandum domum DEI nostri: sed nos seorsim ædificabimus JEHOVÆ DEO Jisraëlis: sicut præcepit nobis Rex Cyrus, Rex Persiæ.
@@ -151,7 +151,7 @@ ad Arthachschaschtham, Regem Persiæ: Scriptura autem epistolæ (erat) Syriacè 
 24. Tùm (ergò) cessavit opus domus DEI, quæ in Hierosolyma; & fuit cessans usque ad annum secundum regni Darii, Regis Persiæ.
 <!-- p. 647 | phys 671 | good -->
 ## CAP. V.
-{summary omitted}
+*Serubbabel & Jeschua, hortantibus Prophetis Chaggai & Secharjah, I. rursus incipiunt ædificare domum DEI. à v. 1. In quos propterea II. inquirunt Thathnaj & Socii: non tamen impediunt; sed ad Darium Regem ad impediendum scribunt. à v. 3. Exemplum III. epistolæ exhibetur. à v. 6.*
 CUm (verò) prophetaret [a] Chaggaj, Propheta, & [b] Secharjah, filius Iddo, Prophetæ super Judæis, qui in Jehudah & in Hierosolyma; in nomine DEI Jisraëlis super iis:
 2. Surrexerunt tùm Serubbabel, filius Schealthielis, & Jeschua, filius Jozadak, & inceperunt ædificare domum DEI, quæ in Hierosolyma; & cum iis Prophetæ DEI juvabant eos.
 3. In illo (quidem) tempore venit ad eos Thathnaj, Præfectus trans fluvium (Euphratem,) & Schethar-Bosenaj, & societates eorum, sicque dixerunt iis; Quis disposuit vobis decretum, ad ædificandum domum hanc, & murum hunc ad absolvendum?
@@ -172,7 +172,7 @@ CUm (verò) prophetaret [a] Chaggaj, Propheta, & [b] Secharjah, filius Iddo, Pro
 17. Nunc ergò si super Rege bonum, inquiratur in domo thesaurorum (Archivorum) Regis, ibi in Babel, num (ita) sit, quod à Cyro Rege dispositum sit decretum, ad ædificandum domum DEI hanc in Hierosolyma; & voluntatem Regis super hoc mittat ad nos.
 
 ## CAP. VI.
-{summary omitted}
+*Darius Rex I. quæsitum Cyri decretum de ædificandâ domo DEI invenit. à v. 1. II. Id suis etiam decretis confirmat & auget. à v. 6. Quibus III. Thathnajo & Sociis obedientibus, Judæi domum DEI ædificant, & absolvunt. à v. 13. Quam IV. etiam initiant. à v. 16. Et V. Pascha & Festum azymorum celebrant. à v. 19.*
 
 Tum Darius Rex disposuit decretum, ut inquirerent in domo librorum (Archivorum,) quò thesauros descendere faciebant in Babel.
 2. Inventumque est in capsa in Arce, quæ in Media provincia, volumen unum, & sic scriptum in medio ejus monumentum.
@@ -202,7 +202,7 @@ DEI Jisraëlis, & ex decreto Cyri, & Darii, & Arthachschaschthæ, Regis Persiæ.
 22. Sed & celebrarunt festum azymorum septem diebus cum gaudio: quia gaudium fecit ipsis JEHOVAH, dum convertit cor Regis Assyriæ ad eos, ad confirmandum manus eorum in opere domus DEI, DEI Jisraëlis.
 
 ## CAP. VII.
-{summary omitted}
+*Esra I. Scriba cum decreto Regis Arthachschaschthæ è Babel Hierosolymam cum magno comitatu ascendit, & eò feliciter pervenit. à v. 1. Regium autem II decretum prolixum exponitur à v. 11. III. Pro quibus omnibus Esra Jehova, DEO Jisraëlis, gratias pias agit. à v. 27.*
 POst autem verba hæc (res has) in regno Arthachschaschthæ, Regis Persiæ, Esra filius Serajæ, filii Asarjæ, filii Chilkijæ:
 2. Filii Schallum, filii Zadok, filii Achitub:
 3. Filii Amarjæ, filii Asarjæ, filii Merajoth:
@@ -236,7 +236,7 @@ JEHOVÆ, & statuta Ejus super Jisraëlem.
 
 <!-- p. 651 | phys 675 | good -->
 ## CAP. IIX.
-{summary omitted}
+*Distinctiùs describitur iter Esræ Scribæ à Babel Hierosolymam. Et 1. quidem recensentur Capita Patrum, quæ cum ipso ascenderunt, numerusq; sub ipsis ascendentium. à v. 1. Congregatio II. fit ad flumen ad ascendendum. à v. 15. III. Proclamatio jejunij. à v. 21. IV. Separatio Principum Sacerdotum, quibus Thruma sacra concredita. à v. 24. V. Ipsum iter. v. 31. Adventus VI. in Hierosolyma. à v. 32.*
 Hæc autem (sunt) Capita Patrum eorum, & recensitio genealogica eorum: qui ascenderunt mecum in regno Arthachschaschtæ Regis è Babel.
 2. De filiis Pinechasi, Gerschom: de filiis Ithamaris, Danijel: de filiis Davidis, Chattusch.
 3 De filiis Schechanjæ, de filiis Paroschi, Secharjah; & cum eo genealogicè recensiti juxta mares, centum & quinquaginta.
@@ -278,7 +278,7 @@ exercitum & equites, ad juvandum nos contra hostem in via: eò quòd dixeramus R
 36. Dederuntque mandata Regis Satrapis Regis & præfectis trans fluvium (Euphratem:) qui adjuverunt populum, & domum DEI.
 
 ## CAP. IX.
-{summary omitted}
+*Principes I. Judæorum apud Esram conqueruntur de mixtura populi cum aliis gentibus prohibita. v. 1. 2. Esra II. proptereà vehementer contristatur; vestes discindit, & jejunat usq; ad oblationem vespertinam. à v. 3. III. Sub quam prolixas ad DEUM preces fundit, peccata populi confitetur, & deprecatur. à v. 6.*
 Postquam verò perfecta sunt ista, accesserunt ad me Principes, dicendo; Non separati sunt populus Jisraëlis, & Sacerdotes, & Levitæ, à populis terrarum; juxta abominationes eorum, (quæ sunt) Canaanæis, Chitthæis, Perisæis, Jebusæis, Ammonitis, Moabitis, Ægyptiis & Emoræis.
 <!-- p. 653 | phys 677 | good -->
 2. Quia acceperunt de filiabus eorum sibi & filiis suis; mixtique sunt semen sanctitatis cum populis terrarum: manus autem principum & antistitum fuit, in prævaricatione hac, prima.
@@ -298,7 +298,7 @@ Postquam verò perfecta sunt ista, accesserunt ad me Principes, dicendo; Non sep
 
 <!-- p. 654 | phys 678 | good -->
 ## CAP. X.
-{summary omitted}
+*Congregatio Jisraëlis I. interprete Schechanjâ, se offert Esræ oranti ad emittendum uxores alienas, à v. 1. Unde II. Esra surgens convocari facit populum Hierosolymam. à v. 5. Cui III. congregato Esra emissionem proponit; & consensum ejus obtinet: nisi quod tempus excusat, & negotium Esra cum Principibus committit. à v. 9. Electi itaque IV. reos prævaricationis citant: qui educturos uxores alienas manum dederunt. à v. 16. Iidemq; recensentur, tùm ex Sacerdotibus, tùm Levitis, tùm cantoribus, tùm de Jisraële. à v. 18.*
 VErùm cùm oraret Esra, & cùm confiteretur idem flens, & jaceret ante domum DEI: congregati sunt ad eum ex Jisraële congregatio magna valdè, viri & mulieres & liberi; quia fleverunt populus multo fletu.
 2. Responditque Schechanjah, filius Jechielis, de filiis Elam, dixitque Esræ; nos prævaricati sumus contra DEUM nostrum, dum cohabitare fecimus mulieres alienas de populis terræ: atqui est spes Jisraëli super hoc.
 3. Jam itaque pangamus fœdus DEO nostro, educturos omnes fœminas (istas,) & natum ex iis, ex consilio ADONAI (Domini,) & timentium præceptum DEI nostri; & juxta legem fiat.

@@ -3,7 +3,7 @@
 <!-- p. 271 | phys 1675 | good -->
 # EPISTOLA PAULI AD PHILIPPENSES.
 ## CAPUT I.
-{summary omitted}
+*Partes habet quatuor. I. Est Inscriptio Epistolæ cum voto. v. 1. 2. II. Gratiarum actio erga DEUM pro Philippensium communione in Evangelium, cum spe futuræ DEI gratiæ & constantiæ. à v. 3. III. Narratio status in vinculis, tum sui, tum Evangelij, à v. 12. IV. Adhortatio ad vitam Evangelio dignam, & constantiam. à v. 27.*
 Paulus & Timotheus, servi JESU CHRISTI, omnibus Sanctis in CHRISTO JESU qui sunt in Philippis, cum Episcopis & Diaconis.
 2. Gratia vobis & pax à DEO Patre nostro, & Domino JESU CHRISTO.
 3. Gratias ago DEO meo in omni mentione vestrûm.
@@ -38,7 +38,7 @@ adhuc magis magisque abundet in cognitione & omni sensu :
 30. Dum idem certamen habetis, quale vidistis in me (olim,) & nunc auditis de me.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet quatuor. I. Est Adhortatio ad unanimitatem, sine κενοδοξίᾳ, inprimis ad humilitatem juxta exemplum Christi exinaniti. à v. 1. II. Adhortatio ad piam obedientiam erga Apostolum in operanda salute, sine murmure. à v. 12. III. Promissio futuri adventus Timothei ad ipsos & fortè sui. à v. 19. IV. Missio Epaphroditi, in præsenti. à v. 25.*
 SI qua ergò exhortatio in CHRISTO, si qua consolatio dilectionis, si qua communicatio Spiritus, si qua viscera & miserationes,
 <!-- p. 273 | phys 1677 | good -->
 2. Implete gaudium meum; ut îdem sentiatis, eandem dilectionem habentes, unanimes (sitis,) unum sentientes.
@@ -74,7 +74,7 @@ cum omni gaudio, & qui tales sunt, eos in honore habete.
 30. Nam propter opus CHRISTI usque ad mortem propè fuit. Negligens animam, ut suppleret vestrum defectum ministerii erga me.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet quatuor. I. Est excusatio, quòd eadem semper scribat. v. 1. II. Admonitio ad cavendos falsos de justificatione fidei Apostolos, & de carne gloriantes. à v. 2. III. Confessio fidei ipsius Apostoli de justificatione fidei in Christo. à v. 7. IV. Exemplum probati doctoris, in Apostolo propositum. à v. 17.*
 Quod reliquum, fratres mei, gaudete in Domino. Eadem scribere vobis, mihi quidem non molestum (est,) vobis autem tutum.
 2. Cavete canes, cavete malos operarios, cavete concisionem.
 3. Nos enim sumus circumcisio (vera,) qui spiritu DEO (sumus) servientes, & gloriamur in CHRISTO JESU; non autem in carne confidentes.
@@ -100,7 +100,7 @@ Quod reliquum, fratres mei, gaudete in Domino. Eadem scribere vobis, mihi quidem
 quâ Ille potest etiam subjicere Sibi Ipsi omnia.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet tres. I. Est adhortatio ad diversas virtutes Christianas; cum pace & spirituali gaudio: nominatim facta ad Evodiam, Syntychen, comparem, Clementem & alios cooperarios. à v 1. II. Gratiarum actio erga Philippenses, pro liberali erga Apostolum communicatione, inda ex quo exivit à Macedonia, usque nunc. à vers. 10. III. Conclusio Epistolæ per mutuas salutationes, & votum, à v. 21.*
 Quare, fratres mei, dilecti & desiderati, gaudium & corona mea, ita state in Domino, dilecti.
 2. Evodiam hortor, & Syntychen hortor, ut idem sentiant in Domino.
 3. Et rogo etiam te, socie ingenue, adjuva eas, quæ in Evangelio concertant mecum, cum Clemente, & reliquis cooperatoriis meis, quorum nomina (sunt) in [a] libro vitæ.

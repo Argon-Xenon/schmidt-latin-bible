@@ -3,7 +3,7 @@
 <!-- p. 329 | phys 1731 | good -->
 # EPISTOLA JOANNIS CATHOLICA PRIMA.
 ## CAPUT I.
-{summary omitted}
+*Partes habet tres: est autem Epistola aphoristica. I. Pars est exordium, brevis Evangelij de Christo summa, à v. 1. II. Primus Aphorismus, scil. DEUS lux est, & tenebræ non sunt in eo v. 5. III. Secundus aphorismus Apostoli, qui hic est, Et sanguis JEsu Christi &c. v. 7. ubi simul notanda solutio objectionis, quòd Christiani jam mundi &c.*
 Quod erat ab initio, quod audivimus, quod vidimus oculis nostris, quod spectavimus, & manus nostræ palparunt de Verbo vitæ:
 2. [Nam vita revelata est, & vidimus, & testamur, & annunciamus vobis vitam æternam, quæ erat apud Patrem, & manifestata est nobis:]
 3. Quod (inquam) vidimus & audivimus,
@@ -18,7 +18,7 @@ annuntiamus vobis, ut etiam vos communionem habeatis nobiscum, & communio verò 
 10. Si dixerimus, quòd non peccaverimus, mendacem Ipsum facimus, & verbum Ipsius non est in nobis.
 
 ## CAP. II.
-{summary omitted}
+*Partes habet quatuor. I. Habet reliqua aphorismi secundi, Cap. primo propositi; scil. finem doctrinæ de mundatione à peccatis, & duplicis objectionis occupationem. à v. 1. II. Tertium Apostoli aphorismum, de certitudine fidei & salutis, cognoscimus &c. à v. 3. III. Aphorismum Apostolicum quartum; ne diligamus mundum. à v. 15. IV. Quintum Apostolicum aphorismum, de cavendis falsis doctoribus. à v. 18.*
 Filioli mei, hæc scribo vobis, ut non peccetis: quòd si quis peccaverit Paracletum habemus apud Patrem JESUM CHRISTUM justum.
 2. Et ille est propitiatio pro peccatis nostris: imò non pro nostris tantùm, sed etiam pro totius mundi (peccatis.)
 3. Et in hoc cognoscimus, quòd cognoverimus Ipsum, si mandata Ipsius servemus.
@@ -76,7 +76,7 @@ confidentiloquentiam, & non pudefiamus ab ipso; in adventu Ipsius.
 29. Si scitis, quòd justus sit, cognoscite, quòd omnis, qui facit justitiam, ex Ipso natus sit.
 
 ## CAP. III.
-{summary omitted}
+*Partes habet (relato huc v. ult. Cap. II.) duas. I. Habet aphorismum Apostoli sextum, de conformitate debita fidelium cum DEO in justitia. à v. 19. Cap. secundo huic Cap. tertio addendo. II. Aphorismum Apostoli septimum de manifestatione & cognitione filiorum DEI, & filiorum diaboli. à v. 10.*
 Videte, quantam dilectionem dederit nobis Pater, ut Filii DEI vocemur: proptereà mundus non cognoscit nos, quia non cognoscit Ipsum.
 2. Dilecti, jam Filii DEI sumus, sed
 nondum manifestatum est, quid futuri simus. Scimus tamen, quòd, si manifestabitur, similes Ipsi futuri simus,
@@ -110,7 +110,7 @@ facit justitiam, justus est, quemadmodum Ille justus est.
 24. Et qui servat mandata Ipsius (ista,) in Ipso manet, & Ipse in eo. Et in hoc cognoscimus, quòd maneat in nobis, ex Spiritu, quem dedit nobis.
 
 ## CAP. IV.
-{summary omitted}
+*Partes habet duas. I. Est Aphorismus Apostoli octavus, de spirituum prudenti discretione. à v. 1. II. Aphorismus Apostoli nonus, de dilectione fidelium inter se mutua. à v. 7.*
 Dilecti, ne omni spiritui credite; sed probate spiritus, num ex DEO sint: quia multi Pseudoprophetæ exiverunt in mundum.
 2. In hoc cognoscite Spiritum DEI: omnis Spiritus, qui confitetur JESUM CHRISTUM, qui in carne venit, ex DEO est.
 3. At omnis spiritus, qui non confitetur JESUM CHRISTUM, qui in carne venit, ex DEO non est: sed hic est (spiritus) Antichristi, de quo audivistis, quòd si venturus, & nunc (etiam) in mundo jam est.
@@ -136,7 +136,7 @@ Dilecti, ne omni spiritui credite; sed probate spiritus, num ex DEO sint: quia m
 21. Et hoc [d] mandatum habemus ab Illo, ut qui diligit DEUM, diligat etiam fratrem suum.
 
 ## CAP. V.
-{summary omitted}
+*Partes habet tres. I. Continet reliqua ad nonum Aphorismum præced. Cap. pertinentia. à v. 1. II. Aphorismum Apostoli decimum, de facilitate præceptorum DEI. à v. 3. III. Aphorismum Apostoli undecimum & ultimum, de servatione sui ab idolis. v. 21. & ult.*
 Omnis qui credit, quòd JESUS sit CHRISTUS, ex DEO natus est: & omnis qui diligit Eum, qui generavit (Ipsum,) diligit etiam eum, qui natus est ex Illo.
 2. In hoc cognoscimus, quòd diligamus filios DEI, quando DEUM diligimus, & mandata Illius servamus.
 3. Hæc enim est dilectio DEI, ut mandata Illius servemus; & [a] mandata Illius gravia non sunt:
