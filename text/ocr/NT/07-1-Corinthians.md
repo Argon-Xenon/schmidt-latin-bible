@@ -455,7 +455,7 @@ Cæterùm notum facio vobis, fratres, Evangelium, quod Evangelizavi vobis: quod 
 20. Iam verò CHRISTUS resuscitatus ex mortuis est, primitiæ dormientium factus.
 21. Quoniam enim per hominem mors: etiam per hominem resurrectio mortuorum (est.)
 22. Sicut enim in Adamo omnes moriuntur: sic etiam per CHRISTUM omnes vivificabuntur.
-23. Quilibet verò in proprio ordine: (i) primitiæ CHRISTUS. Deinde qui CHRISTI (erunt) in adventu Ipsius;
+23. Quilibet verò in proprio ordine: primitiæ CHRISTUS. Deinde qui CHRISTI (erunt) in adventu Ipsius;
 24. Dein finis: quando tradet regnum DEO et Patri; postquàm abrogaverit omnem principatum, et omnem potestatem, et virtutem.
 25. Oportet enim Ipsum regnare, donec posuerit omnes hostes sub pedes Suos.
 26. Ultimus hostis abrogatur mors.

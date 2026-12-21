@@ -823,7 +823,7 @@ Prætereà locutus est DOMINUS ad Mosen, dicendo;
 12. Facietis autem in die, quo motitabitis manipulum, agnum integrum, filium anni sui, in holocaustum DOMINO.
 13. Cuius Minchah (erunt) duæ decimæ (partes) similaginis mixtæ oleo, ignitum, DOMINO, odor quietationis; et libamen eius vinum, quarta Hinis.
 14. Panem verò, vel spicam tostam, vel virentem, non comedetis usque ad diem ipsum hunc, donec attuleritis munus DEI vestri. Statutum æternitatis (hoc erit) in generationes vestras in omnibus habitationibus vestris.
-15. Deinde (Secundò) numerabitis vobis à (c) crastino Sabbathi, (h. e.) à die, quo attulistis manipulum motitationis: septem Sabbatha (Septimanæ) integræ erunt:
+15. Deinde (Secundò) numerabitis vobis à crastino Sabbathi, (h. e.) à die, quo attulistis manipulum motitationis: septem Sabbatha (Septimanæ) integræ erunt:
 16. Usque ad crastinum Sabbathi septimi numerabitis quinquaginta dies; offeretisque Mincham novam, DOMINO.
 17. (Nimirum) de habitationibus vestris adferetis panem motitationis: bis duæ decimæ similaginis erunt, (et) fermentatæ coquentur: primitiæ (hæ erunt) DOMINO.
 18. Offeretis simul præter (hunc)

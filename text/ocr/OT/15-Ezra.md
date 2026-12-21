@@ -315,7 +315,7 @@ VErùm cùm oraret Esra, et cùm confiteretur idem flens, et iaceret ante domum 
 14. Consistant ergò Principes nostri pro omni cœtu; omnis autem, qui in civitatibus nostris, qui cohabitare fecerit mulieres alienas, veniat ad tempora definita, cumque his Seniores urbis et urbis, et iudices eius; usque dum reverti faciamus excandescentiam iræ DEI nostri à nobis, usque ad verbum hoc.
 15. [Cæterùm Ionathan, filius Asahel, et Iachseiah, filius Thikvæ, steterunt super hoc (tanquam primarii auctores:) et Meschullam atque Schabbethai Levita adiuverunt eos.
 <!-- p. 655 | phys 679 | good -->
-16. Fecerunt ergò sic filii migrationis, separatique sunt Esra Sacerdos (b) viri Capita Patrum pro domo Patrum suorum; omnes quidem pro nominibus (suis:) sederunt autem in die primo mensis decimi, ad inquirendum in verbum (rem;)
+16. Fecerunt ergò sic filii migrationis, separatique sunt Esra Sacerdos viri Capita Patrum pro domo Patrum suorum; omnes quidem pro nominibus (suis:) sederunt autem in die primo mensis decimi, ad inquirendum in verbum (rem;)
 17. Et absolverunt, quoad omnes viros, qui cohabitare fecerunt mulieres alienas, usque ad diem primum mensis primi.
 18. Ubi deprehensus est de filiis Sacerdotum, qui cohabitare fecerunt mulieres alienas; de filiis Ieschuæ, filii Iozadak, et fratribus eius, Maaseiah, et Elieser, et Iarib, et Gedaliah.
 19. Sed dederunt manum suam, educturos mulieres suas; et reos (fore) arietis gregis pro reatu suo.

@@ -30,7 +30,7 @@ Quare tumultuatæ sunt gentes, et populi meditati vanitatem?
 
 ## PSALM. III.
 *Preces sunt hominis (1) hostibus et adversitatibus, sicut David olim, circumdati. à v. 1. Sed (2) DEO confidentis, et ad Eum clamantis. à v. 3. Adeóque (3) sub scuto eius securi et gloriantis. à v. 6.*
-PSalmus; Davidis; cùm hic (a) fugeret coràm Abschalomo, filio suo.
+PSalmus; Davidis; cùm hic fugeret coràm Abschalomo, filio suo.
 2. DOMINE! quantopere multiplicati sunt hostes mei? (quàm) multi (sunt) insurgentes contra me?
 3. (Quàm) multi (sunt) dicentes de anima mea; non (est) salus illi in DEO? Selah.
 4. Veruntamen Tu DOMINE (es) scutum pro me; gloria mea, et Erigens caput meum.
@@ -271,7 +271,7 @@ nubes Eius transierunt; (à) grandine, et prunis ignis.
 14. Tonavit enim in cœlis DOMINUS; et altissimus dedit vocem Suam, grandinem et prunas ignis:
 15. Ita ut miserit tela Sua, et disperserit illos; et fulmina multa, conturbaveritque illos.
 16. Tùm apparuerunt alvei aquarum, et revelata sunt fundamenta orbis, ab increpatione Tua, DOMINE,
-(b) à flatu spiritus nasi Tui.
+à flatu spiritus nasi Tui.
 17. (Sic) misit de alto, (et) eripuit
 me; extraxit me ex aquis multis.
 18. Liberavit me ab hoste meo

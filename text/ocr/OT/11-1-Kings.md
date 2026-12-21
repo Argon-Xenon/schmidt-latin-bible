@@ -319,7 +319,7 @@ et quatuor angulis eius humeri : subter labro (erant) humeri fusi, (ut) è regio
 49. Et candelabra, quinque à dextra, et quinque à sinistra coràm adyto, (ex) auro clauso, et florem, et lucernas, et forcipes, (ex) auro:
 50. Et pelves, et psalteria, et crateres, et scutellas, et thuribula, (ex) auro clauso; et cardines pro foribus domûs interioris, in Sanctum Sanctorum; (et) pro foribus domûs, in templum, (ex) auro.
 <!-- p. 473 | phys 497 | good -->
-51. Sic absolutum est omne opus, quod fecit Rex Schelomoh (pro) domo DOMINI. Posteà adduxit Schelomoh (residua) sanctificata Davidis Patris sui; argentum, et aurum, et vasa: (d) posuit inter thesauros domus DOMINI.
+51. Sic absolutum est omne opus, quod fecit Rex Schelomoh (pro) domo DOMINI. Posteà adduxit Schelomoh (residua) sanctificata Davidis Patris sui; argentum, et aurum, et vasa: posuit inter thesauros domus DOMINI.
 
 ## CAP. IIX.
 *Schelomoh I. cum Senioribus et populo introducit per Sacerdotes et Levitas Arcam fœderis in domum DOMINI. à v. 1. Quæ II. in suo loco posita, Gloria DOMINI implevit domum: ubi Rex promissionem DEI impletam agnoscit. à v. 10. III. Schelomoh benedixit propterea populo. à v. 14. IV. Preces prolixas precatur coràm DOMINO, pro seipso, pro toto populo, singulisque oraturis, Israëlitis et peregrinis, in domo DOMINI vel versùs eam. à v. 22. Peractis V. precibus, iterum populo benedicit, cum adhortatione ad serviendum DOMINO. à v. 54. Tandem cum populo VI. innumera ferè sacrificia sacrificat; populumque cum benedictione lætum dimittit. à v. 62.*
@@ -893,7 +893,7 @@ CÆterùm Benhadadus, Rex Syriæ, congregavit universum exercitum suum: triginta
 27. At filii israëlis recensiti, et commeatu instructi sunt, iveruntque obviam iis: castrametati tamen sunt filii israëlis respectu eorum, sicut duo greguli caprarum: Syri enim impleverunt terram.
 28. Sed accessit vir DEI, dixitque ad Regem israëlis; dixit, inquam; sic dixit DOMINUS; proptereà quòd dixerunt Syri; DEUS montium (est) DOMINUS, et non DEUS vallium idem: dedi universam multitudinem magnam hanc in manum tuam; ut agnoscatis, quòd Ego (sim) DOMINUS.
 29. Cùm itaque castra habuissent hi contra illos septem diebus: factum est die septimo, ut consereretur prælium, percuterentque filii israëlis Syros, centum millia peditum uno die.
-30. Fugerunt autem superstites Aphekam ad urbem: ubi cecidit murus super viginti et septem millia virorum superstitum: at Benhadadus fugit, venitque in urbem, (a) conclavi in conclave.
+30. Fugerunt autem superstites Aphekam ad urbem: ubi cecidit murus super viginti et septem millia virorum superstitum: at Benhadadus fugit, venitque in urbem, conclavi in conclave.
 31. Tùm dixerunt ad eum servi eius; En! quæso, audivimus, quòd Reges domus israëlis, quòd, (inquimus,) Reges misericordiæ (sint) illi: ponamus, quæso, saccos in lumbos nostros, et funes in caput nostrum (capita nostra:) egrediamurque ad Regem israëlis: fortè vivam relinquet animam tuam.
 32. Circumcinxerunt itaque saccos super lumbos suos, et funes super capita sua (posuerunt:) ac venerunt ad Regem israëlis, dixeruntque; servus tuus, Benhadadus dixit; Vivat, quæso, anima mea: qui dixit; num adhuc ille vivus? frater meus ille.
 33. Viri ergò occuparunt, festinaruntque, ac prudenter scrutati sunt; num ex ipso (esset seriò;) ideoque dixerunt; Frater tuus Benhadadus. Tùm dixit; intrate, assumite eum. Cúmque exiret ad eum Benhadadus, ascendere fecit eum super currum.

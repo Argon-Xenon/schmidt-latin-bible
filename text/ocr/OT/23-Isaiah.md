@@ -1311,7 +1311,7 @@ Excitare, excitare, indue robur tuum; ô Ziion: indue vestes decoris tui, ô Hie
 8. Vox speculatorum tuorum, (qui) tollent vocem (suam,) simul cantabunt; quum oculo ad oculum viderint, quòd revertatur DOMINUS Ziionem, (hæc erit:)
 9. Personate; cantate simul, vastitates Hierosolymæ, quia consolatus est DOMINUS populum Suum, redemit Hierosolymam.
 10. Denudavit DOMINUS brachium Sanctitatis Suæ, in oculis omnium gentium, videruntque omnes fines terræ salutem DEI nostri.
-11. (Ergò) discedite, discedite, (f) exite inde, immundum ne tangite; exite è medio eius, purificamini portantes vasa DOMINI.
+11. (Ergò) discedite, discedite, exite inde, immundum ne tangite; exite è medio eius, purificamini portantes vasa DOMINI.
 12. Sed non cum festinatione exibitis, et cum fuga non abibitis: ibit enim coram vobis DOMINUS, et colligens vos (in ultimo agmine) DEUS Israëlis (est.)
 13. Ecce (tum) prudenter aget Servus Meus; extolletur et exaltabitur, et evehetur valdè.
 14. Quemadmodum (autem) obstupescent super te (ô Israël) multi: ita corruptus erit magis, quam viri, aspectus Eius (Servi Mei;) et forma eius magis, quam filiorum hominis.
@@ -1327,7 +1327,7 @@ Excitare, excitare, indue robur tuum; ô Ziion: indue vestes decoris tui, ô Hie
 5. Atqui Ille confossus (fuit,) ob prævaricationes nostras; contusus ob iniquitates nostras: castigatio pacis nostræ super Eo (fuit,) et vulnere Eius sanitas data est nobis.
 6. Omnes (enim) nos, sicut grex, erravimus; vir ad viam suam respeximus: ideò DOMINUS incurrere fecit in Eum iniquitatem omnium nostrûm.
 7. (Hinc Ille) exactionem sustinuit, idemque afflictus est: non tamen aperuit os Suum, sicut agnus, (qui) ad mactationem ducitur; et sicut ovis, (quæ) coram tonsoribus suis obmutescit: non, inquam, aperuit os suum.
-8. (Sed) postquam ex angustia et ex iudicio acceptatus est: generationem Eius quis enarrabit? quia excisus (quidem) est (f) à terra viventium, ob prævaricationem populi Mei, plagam, (quæ) illis.
+8. (Sed) postquam ex angustia et ex iudicio acceptatus est: generationem Eius quis enarrabit? quia excisus (quidem) est à terra viventium, ob prævaricationem populi Mei, plagam, (quæ) illis.
 9. Ut daret impios (etiam in) sepulcro suo, et divites in mortibus suis; per hoc, quòd non violentiam fecit, nec dolus in ore Eius (fuit.)
 10. Sed DOMINUS voluit conterere Eum; (et) infirmavit; (dicens,) si posueris (posuerit in) reatum animam Suam, videbit semen, prolongabit dies, et voluntas DOMINI per manum Eius prosperabitur.
 11. Ex labore (itaque) animæ Suæ, (quem) videbit, saturabitur; (et) per scientiam Sui iustificabit iustus Servus Meus multos; eo quòd iniquitates eorum Ipse portaverit.

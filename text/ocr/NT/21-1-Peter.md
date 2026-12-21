@@ -110,7 +110,7 @@ parato habet, ut iudicet vivos et mortuos.
 15. Nam ne quis vestrûm patitor, ut homicida, aut fur, aut maleficus, aut ut aliena curans.
 16. Si verò ut Christianus (patitur,) ne erubescito: glorificato potius DEUM in parte hac.
 17. Quia tempus (est,) ut incipiat iudicium à domo DEI: si verò primò à vobis, quisnam finis (erit) eorum, qui non credunt Evangelio DEI?
-18. Et si iustus vix salvus fit, (e) impius et peccator ubi comparebit?
+18. Et si iustus vix salvus fit, impius et peccator ubi comparebit?
 19. Quare etiam qui patiuntur iuxta voluntatem DEI, tanquam fideli Creatori commendanto animas suas in benefaciendo.
 
 ## CAP. V.

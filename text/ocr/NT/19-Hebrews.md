@@ -15,7 +15,7 @@ genui Te? Et rursum: Ego ero Illi in Patrem: et Ipse erit Mihi in Filium?
 7. Et quoad Angelos quidem dicit; Faciens Angelos Suos spiritus, et ministros Suos ignis flammam.
 8. Quod autem ad Filium: Thronus Tuus, DEUS, in seculum seculi, sceptrum rectitudinis, sceptrum regni Tui.
 9. Dilexisti iustitiam, et odio habuisti iniquitatem : propter hoc unxit Te, ô DEUS, Deus tuus oleo lætitiæ præ consortibus Tuis.
-10. Et; Tu (g) in principiis, Domine, terram fundasti et opera manuum Tuarum sunt Cœli.
+10. Et; Tu in principiis, Domine, terram fundasti et opera manuum Tuarum sunt Cœli.
 11. Ipsi peribunt, Tu autem permanes : et omnes sicut vestis veterascent.
 12. Et velut amictum convolves eos, et mutabuntur: Tu autem idem es, et anni Tui non deficient.
 13. Ad quem verò Angelorum dixit unquam; sede à dextris Meis, donec ponam inimicos Tuos scabellum pedum Tuorum?

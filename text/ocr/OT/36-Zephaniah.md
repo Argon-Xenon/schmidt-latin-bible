@@ -67,6 +67,6 @@ es contra Me : tunc enim removebo è medio tui lætabundos insolentiæ tuæ, ut 
 16. In die illo dicetur Hierosolymæ; ne time : Ziioni; ne remittantur manus tuæ.
 17. DOMINUS (enim) DEUS tuus in medio tui (est,) potens servabit (te;) lætabitur super te cum gaudio, acquiescet in amore suo, exultabit super te cum iubilo.
 18. Lugentes ob festum (tuum,) colligam, aberunt à te : onus (nimirum, quod est) super ea, (et) opprobrium.
-19. Ecce Ego conficiens (ero) omnes oppressores tuos in tempore istoc : servabo autem claudicantem (c) (ovem,) et impulsam congregabo, ponamque eas in laudem, et in nomen, in omni terra pudoris earum.
+19. Ecce Ego conficiens (ero) omnes oppressores tuos in tempore istoc : servabo autem claudicantem (ovem,) et impulsam congregabo, ponamque eas in laudem, et in nomen, in omni terra pudoris earum.
 20. In tempore istoc adducam vos, et in tempore (istoc fiet) congregare Me vos : quia dabo vos in nomen, et in laudem in omnibus populis terræ; quum (nimirum) reduxero captivitatem vestram coram oculis vestris, dixit DOMINUS.
 

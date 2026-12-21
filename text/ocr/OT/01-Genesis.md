@@ -41,7 +41,7 @@ fructum, cuius semen in eo secundùm speciem ipsius: viditque DEUS, quòd bonum.
 28. Et benedixit ipsis DEUS, et dixit ipsis DEUS; fructus facite, et multiplicamini, et implete terram, et subicite eam: et dominamini in piscem maris, et in avem cœli, et in omne animal repens super terra.
 29. Prætereà dixit DEUS; Ecce dedi vobis omnem herbam, seminificantem semen, quæ super faciebus totius terræ, et omne lignum, in quo fructus ligni, seminificans semen: vobis erit (omne hoc) in cibum.
 30. Omni autem bestiæ terræ, et omni avi cœli, et omni repenti super terrâ, in quo (est) anima vivens, (dedi) omne olus herbæ in cibum: Et factum est ita.
-31. Tum vidit DEUS omne, quod fecit, (h) et ecce bonum (erat) valdè: et facta est vespera, et factum est manè; dies sextus.
+31. Tum vidit DEUS omne, quod fecit, et ecce bonum (erat) valdè: et facta est vespera, et factum est manè; dies sextus.
 
 <!-- p. 3 | phys 27 | good -->
 ## CAP. II.
@@ -589,7 +589,7 @@ clamor adversùs eos coram DOMINO, misitque nos DOMINUS, ad perdendum eam (Sodom
 21. Dixit ergò ad ipsum; Ecce, acceptavi faciem tuam etiam quoad verbum hoc: ut non evertam urbem, de qua locutus es.
 22. Festina (ergò,) eripe te eò; quia non potero facere quicquam, donèc veneris eò. Proptereà vocavit nomen urbis, Zoar, (h.e. Exigua.)
 23. Sol exortus erat super terram; Lotusque venerat Zoarem:
-24. Quum (f) DOMINUS pluere fecit super Sodomam, et super Amoram, sulphur et ignem, à-cum DOMINO è cœlo:
+24. Quum DOMINUS pluere fecit super Sodomam, et super Amoram, sulphur et ignem, à-cum DOMINO è cœlo:
 25. Evertitque urbes has, et omnem planitiem; item omnes habitatores urbium, germenque terræ.
 26. Sed respexit uxor eius (Loti) à-post ipsum (h. e. à sequendo ipsum:) ideò facta est statua salis.
 27. Cæterùm manè surrexit Abrahamus sub matutam, (progressus) ad locum, ubi stabat coram DOMINO.
@@ -838,7 +838,7 @@ peperit Hagar Ægyptia, ancilla Saræ, Abrahamo.
 30. Dixit ergò Esavus ad Iacobum; da mihi, quæso, ut gustem de rubicundo, rubicundo hoc; quoniam fessus sum: hinc vocavit nomen eius, Edom (h. e. rubicundus.)
 31. Sed dixit Iacobus; vende hodiè (hoc momento) primogenituram tuam mihi.
 32. Cui dixit Esavus; Ecce, ego abeo ad moriendum (antequam promissio Messiæ primogenituræ annexa impleatur:) quid ergò mihi primogenitura (prodest?)
-33. Quumque Iacobus diceret; (h) iura mihi hodiè; iuravit illi: atque sic vendidit primogenituram suam Iacobo.
+33. Quumque Iacobus diceret; iura mihi hodiè; iuravit illi: atque sic vendidit primogenituram suam Iacobo.
 <!-- p. 35 | phys 59 | good -->
 34. Tunc Iacobus dedit Esavo panem et pultem lentium: qui comedit bibitque, et surrexit, atque abiit: ita contemsit Esavus primogenituram (suam.)
 

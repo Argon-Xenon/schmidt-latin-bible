@@ -608,7 +608,7 @@ IN mense tertio ab exitu filiorum Israël è terra Ægypti: in (ipso) die hoc ve
 2. Nimirum, profecti sunt è Rêphidim, et venerunt (in) desertum Sinai, et castra metati sunt in deserto. Cumque castra metatus est Israël ibi è regione Montis:
 3. Ascendit Moses ad DEUM: clamavitque ad eum DOMINUS de monte, dicendo; sic dices domui Iacob, et annuntiabis filiis Israël;
 4. Vos vidistis, quæ fecerim Ægyptiis, et (quòd) tulerim vos super alis aquilarum, et adduxerim vos ad Me.
-5. Iam verò si audiendo audiveritis vocem Meam, et custodiveritis fœdus Meum: eritis Mihi (in) peculium éx omnibus populis. Mea namque (est) (e) omnis terra (quidem:)
+5. Iam verò si audiendo audiveritis vocem Meam, et custodiveritis fœdus Meum: eritis Mihi (in) peculium éx omnibus populis. Mea namque (est) omnis terra (quidem:)
 6. Sed vos tamen eritis Mihi regnum sacerdotum, et populus sanctus. Hæc (sunt) verba, quæ loqueris ad filios Israël.
 7. Venit itaque Moses, et convocavit Seniores populi, et proposuit illis omnia verba ista, quæ præcepit ipsi DOMINUS.
 8. Responderunt verò omnis populus simul, et dixerunt; omne, quod locutus est DOMINUS, faciemus: retulitque Moses verba populi ad DOMINUM.
@@ -682,7 +682,7 @@ maritus mulieris (venit,) exibit uxor eius cum ipso.
 14. At si propositum habuerit vir adversus socium suum occidendi hunc cum dolo: à-cum altari Meo abstrahes eum, ut moriatur.
 15. Qui percusserit patrem suum vel matrem suam, moriendo morietur.
 16. Qui furatus fuerit virum, eumque vendiderit, sed inventus fuerit in manu eius, moriendo morietur.
-17. Si quis (f) maledixerit patri suo vel matri suæ, moriendo morietur.
+17. Si quis maledixerit patri suo vel matri suæ, moriendo morietur.
 18. Quòd si rixati fuerint viri, percusseritque vir socium suum lapide aut pugno, ut non moriatur quidem, sed decumbat tamen in lecto:
 19. Si surrexerit, et ambulaverit foris super scipione suo, infons erit percussor: attamen cessationem eius reddet, et curando curabit.
 20. Quando verò percusserit vir servum suum vel ancillam suam baculo, ut moriatur sub manu ipsius: vindicando vindicabitur.
@@ -1013,7 +1013,7 @@ et super pollicem pedis eorum dextri: at sparges (reliquum) sanguinem super alta
 40. Et decima (Ephæ) similæ, mixta oleo tuso, quadrante Hinis; ac libamen quadrantis Hinis vini, (erit) agno primo.
 <!-- p. 120 | phys 144 | good -->
 41. Agnum autem secundum facies inter vesperas, sicut mincham matutinam, et iuxta libamen eius facies illi; in odorem quietis, ignitum DOMINO.
-42. Holocaustum (g) iugis (erit) in generationes vestras, (ad) ostium Tentorii Conventus coràm DOMINO: ubi conveniam vos, ad loquendum tecum ibi.
+42. Holocaustum iugis (erit) in generationes vestras, (ad) ostium Tentorii Conventus coràm DOMINO: ubi conveniam vos, ad loquendum tecum ibi.
 43. Conveniam, inquam, ibi filios israëlis, et sanctificabitur per gloriam Meam.
 44. Sanctificabo itaque Tentorium Conventus, et altare; et Aharonem et filios eius sanctificabo, ut sacerdotio fungantur Mihi.
 45. Habitaboque in medio filiorum israëlis; ac ero ipsis in DEUM.

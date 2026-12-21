@@ -946,7 +946,7 @@ Ntereà audivit Canaanæus, Rex Arad, habitans (in) meridie, quòd venisset isra
 21. Inde misit israël legatos ad Sichonem, Regem Emoræi, dicendo;
 22. Transibo per terram tuam: non declinabo in agrum aut in vineam; non bibam aquas fontis: (sed) in via Regis ibimus, usque dum transiverimus terminum tuum:
 23. Sed non permisit Sichon israëli transire per terminum suum: quin congregavit Sichon universum populum suum, exivitque contra israëlem in desertum, ac venit Iahzam, pugnavitque cum israële.
-24. Verùm percussit eum israël ore gladii, posseditque terram eius ab Arnone usque ad Iabbokum, (d) usque ad filios Ammonis: quia As (erat) terminus filiorum Amonis.
+24. Verùm percussit eum israël ore gladii, posseditque terram eius ab Arnone usque ad Iabbokum, usque ad filios Ammonis: quia As (erat) terminus filiorum Amonis.
 25. Sic cepit israël omnes urbes istas; habitavitque israël in omnibus urbibus Emoræi, in Cheschbone, et in omnibus filiabus eius.
 26. Nam Cheschbon urbs Sichonis,
 <!-- p. 219 | phys 243 | good -->
@@ -1292,7 +1292,7 @@ vestras, et quantum ad libamina vestra, et quantum ad pacifica vestra.
 *De obligatione votorum hoc capite agitur. I. Viri, qui suæ potestatis est. à v. 1. II. Mulieris, quæ in domo patris sui. à v. 4. III. Mulieris, quæ in domo mariti sui. à v. 7. IV. Mulieris viduæ vel repudiatæ. à v. 10.*
 Dixit itaque Moses ad filios Israëlisa, iuxta omne, quod præcepit DOMINUS Mosi.
 2. Prætereà locutus est Moses ad capita tribuum, (quæ) filiis Israëlis, dicendo; Hoc (est) verbum, quod præcepit DOMINUS.
-3. Vir (quis) quando (a) voverit votum DOMINO, aut iuraverit iuramentum ad ligandum vinculum super animam suam, non profanabit verbum suum: (sed) iuxta omne, quod exivit ex ore eius, faciet.
+3. Vir (quis) quando voverit votum DOMINO, aut iuraverit iuramentum ad ligandum vinculum super animam suam, non profanabit verbum suum: (sed) iuxta omne, quod exivit ex ore eius, faciet.
 4. At mulier, quando voverit votum DOMINO, et ligaverit vinculum, in domo patris sui, in adolescentia sua.
 5. Audiverit tamen pater eius votum eius, et vinculum eius, quod ligavit super animam suam, tacueritque illi pater eius: tùm stabunt omnia vota eius; itemque omne vinculum, quod ligavit super animam suam, stabit.
 6. Quòd si renuerit pater eius illi in die, quo audierit omnia vota eius, et vincula eius, quæ ligavit super animam suam, non stabit: DOMINUS verò propitius erit illi; quia renuit pater eius illi.

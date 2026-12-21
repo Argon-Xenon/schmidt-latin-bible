@@ -161,7 +161,7 @@ Melius enim erit tibi, ut unum membrorum tuorum pereat, et non totum corpus tuum
 37: Esto verò sermo vester, næ næ, non non: Quod ultra hæc est, ex malo est.
 38. Audistis, quod dictum sit: Oculum pro oculo, et dentem pro dente.
 39. Ego verò dico vobis; Non resistendum esse (privata vindicta) malo; sed quicunque tibi impegerit alapam in dexteram tuam maxillam, obverte illi etiam alteram.
-40. Et si (r) quis te velit in ius trahere, et tunicam tuam auferre, permitte illi etiam pallium.
+40. Et si quis te velit in ius trahere, et tunicam tuam auferre, permitte illi etiam pallium.
 41. Et quisquis adegerit te ad milliarium unum, abito cum illo duo.
 42. (Omni) à te petenti, dato: et cupientem mutuum accipere à te, ne averseris.
 43. Audistis, quod dictum sit: Diliges proximum tuum, et odio habebis inimicum tuum.
@@ -923,7 +923,7 @@ Magister, scimus, quod verax sis, et viam DEI in veritate doceas, neque cures qu
 36. Magister, quodnam (est) mandatum magnum (præ omnibus) in Lege?
 37. IESUS verò dixit illi; Diliges Dominum DEUM tuum ex toto corde tuo, et in tota anima tua, et in tota mente tuâ.
 38. Hoc est primum et (præ omnibus) magnum mandatum:
-39. Secundum autem simile (est) illi; (l) Diliges proximum tuum, sicut teipsum.
+39. Secundum autem simile (est) illi; Diliges proximum tuum, sicut teipsum.
 40. In his duobus mandatis, tota Lex et Prophetæ pendent.
 
 41. Congregatis autem Pharisæis, interrogavit eos IESUS,
@@ -1142,7 +1142,7 @@ festo, ne tumultus fiat in populo.
 45. Tunc venit ad discipulos Suos, et dicit illis (reprehendens;) Dormite modò et requiescite (vobis.) (Atqui) ecce adest hora, et Filius hominis traditur in manus peccatorum.
 46. Surgite, eamus: ecce propè est, qui Me tradit.
 
-47. Et adhuc ipso loquente, (l) ecce, Iudas ex duodecim unus venit, et cum ipso turba multa cum gladiis et lignis, à Pontificibus et Senioribus populi (accepta.)
+47. Et adhuc ipso loquente, ecce, Iudas ex duodecim unus venit, et cum ipso turba multa cum gladiis et lignis, à Pontificibus et Senioribus populi (accepta.)
 48. Qui autem tradebat Ipsum, dedit illis signum, dicens; quem (ego) osculatus fuero, Ipse est, prehendite Eum.
 49. Et statim accedens ad IESUM dixit; Salve Rabbi, et osculatus est Ipsum.
 50. IESUS verò dixit illi; Amice, cuius causa ades? tunc accedentes (tandem) iniecerunt manus in IESUM, et prehenderunt Ipsum (permittentem Se illis.)
@@ -1235,7 +1235,7 @@ que ad imum: et terra commota est, ac petræ discissæ sunt.
 54. Centurio verò, et qui cum ipso (erant) custodientes IESUM, videntes terræmotum, et (reliqua) quæ facta sunt, perterriti facti sunt valdè, dicentes; Reverà DEI Filius erat hic.
 55. Erant verò ibi mulieres multæ, è longinquo spectantes, quæ secutæ erant IESUM (inde) à Galilæa, ministrantes Ipsi (necessaria.)
 56. In quibus erat Maria Magdalena, et Maria Iacobi et Ioses mater, et mater filiorum Zebedæi.
-57. (n) Vespera verò facta venit homo dives ab Arimathæâ, cuius nomen Ioseph, qui etiam ipse discipulus fuit IESU.
+57. Vespera verò facta venit homo dives ab Arimathæâ, cuius nomen Ioseph, qui etiam ipse discipulus fuit IESU.
 58. Hic accessit ad Pilatum, et petiit corpus IESU. Tunc Pilatus mandavit, ut redderetur Corpus.
 59. Accipiens itaque corpus Iosephus, involvit illud sindoni mundæ:
 60. Et posuit illud in novo suo monumento, quod inciderat in petra, et advolvens lapidem magnum ostio monumenti abiit.

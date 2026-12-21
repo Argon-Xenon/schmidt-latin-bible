@@ -283,7 +283,7 @@ Dixit verò Sacerdos magnus; num ergò hæc ita se habent?
 45. Quod etiam introduxerunt, qui successerunt, patres nostri cum Iesu in possessione gentium, quas expulit DEUS à facie patrum nostrorum, usque ad dies Davidis.
 46. Qui invenit gratiam coram DEO et petiit invenire tabernaculum DEO Iacobi.
 47. Salomon autem ædificavit Illi domum.
-48. Sed (tamen) (m) Altissimus in manufactis templis non habitat: quemadmodum Propheta dicit;
+48. Sed (tamen) Altissimus in manufactis templis non habitat: quemadmodum Propheta dicit;
 49. Cœlum est Thronus Meus, terra autem scabellum pedum Meorum. Qualem (ergò) domum ædificabitis Mihi, dicit Dominus? aut quis locus requiei Meæ?
 50. Nonne manus Mea fecit hæc omnia ?
 

@@ -848,7 +848,7 @@ NUnc autem derident me parvi præ me quoad dies: quorum repudiavi patres, ad pon
 
 ## CAP. XXXI.
 *Incepit sub finem Cap. XXX. Iiobus removere omnem culpam a se, qua præsentis infelicis status miseriam promeruisset. Continuat ergò, quod incepit, porrò hoc Capite ita, ut plurimas eiusmodi causas promerentes recenseat, omnesque à se removeat. a v. 1. usque ad finem Cap.*
- FOedus pepigi oculis meis, (dicendo ad animum meum; Et (a) quid adverterem (illis) ad virginem?
+ FOedus pepigi oculis meis, (dicendo ad animum meum; Et quid adverterem (illis) ad virginem?
 2. Quæ enim portio DEI (iis, qui advertunt ad virgines) desuper: et hæreditas Fulminatoris (Omnipotentis) ex altis?
 3. Nonne exitium (venit) perverso? Et abalienatio operatoribus iniquitatis?
 4. Nonne Ille videt vias meas? Et omnes gressus meos numerat?
