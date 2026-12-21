@@ -305,19 +305,19 @@ exercitu, & de stellis, & conculcavit eos.
 IN anno primo Darii filii Achaschveroschi de semine Medorum: qui regnare factus est super regnum Chaldæorum.
 2. In anno primo (inquam,) ex quo regnavit, ego Danijel consideravi in libris (sacris) numerum annorum, de
 <!-- p. 234 | phys 1130 | good -->
-quibus factum est verbum JEHOVÆ ad Jeremiam Prophetam, quòd implendi essent vastitatibus Hierosolymæ [a] septuaginta anni.
+quibus factum est verbum DOMINI ad Jeremiam Prophetam, quòd implendi essent vastitatibus Hierosolymæ [a] septuaginta anni.
 3. Dedi ergò facies meas ad ADONAJUM (Dominum) DEUM, ad quærendum orationem & preces, in jejunio, & sacco, & cinere.
-4. Oravi autem JEHOVAM DEUM meum, & confessus sum, dixique, quæso, ADONAI, Deus Magne, & Venerande, custodiens fœdus & misericordiam amantibus Ipsum, & servantibus præcepta Ipsius:
+4. Oravi autem DOMINUM DEUM meum, & confessus sum, dixique, quæso, ADONAI, Deus Magne, & Venerande, custodiens fœdus & misericordiam amantibus Ipsum, & servantibus præcepta Ipsius:
 5. Peccavimus & inique egimus, impii fuimus & rebellavimus, & recedendo (recessimus) à præceptis Tuis & à judiciis Tuis.
 6. Neque audivimus servos Tuos, Prophetas, qui locuti sunt in Nomine Tuo ad Reges nostros, Principes nostros, & Patres nostros, & ad omnem populum terræ.
 7. [b] Tibi, ADONAI, justitia (est:) nobis autem pudor facierum, sicut die hoc; viro Jehudæ, & habitatoribus Hierosolymæ, & omni Jisraëli, propinquis & longinquis, in omnibus terris, quo expulisti eos, propter prævaricationem eorum, qua prævaricati sunt contra Te.
 8. ADONAI, nobis (est) pudor facierum, Regibus nostris, Principibus nostris, & Patribus nostris, quòd peccavimus Tibi.
 9. ADONAJO (verò) DEO nostro (sunt) miserationes, & condonationes: quia rebellavimus contra Ipsum;
-10. Et non obedivimus voci JEHOVÆ DEI nostri, ad eundum in legibus Ejus, quæ dedit coram nobis per manum servorum Suorum Prophetarum.
+10. Et non obedivimus voci DOMINI DEI nostri, ad eundum in legibus Ejus, quæ dedit coram nobis per manum servorum Suorum Prophetarum.
 11. Et omnis Jisraël transgressi sunt legem Tuam, & recedendo (recesserunt,) ut non obedirent voci Tuæ: ita defluxit super nos maledictio & juramentum, [c] quod scriptum (est) in lege Mosis servi DEI; quia peccavimus Ei.
 12. Quare firma reddidit verba Sua, quæ locutus est contra nos, & contra judices nostros, qui judicarunt nos, adducendo super nos malum magnum, quod non factum est sub omnibus cœlis; sicut (scil.) factum est in Hierosolyma.
-13. Sicut scriptum (est) in lege Mosis; omne malum hoc venit super nos: nec tamen deprecati sumus facies JEHOVÆ DEI nostri, revertendo ab iniquitatibus nostris, & attendendo veritati Tuæ.
-14. Vigilavit ergò JEHOVAH super malo, & adduxit illud super nos: quia justus (est) JEHOVAH Deus noster propter omnia opera Sua, quæ fecit, sed non obedivimus voci Ejus.
+13. Sicut scriptum (est) in lege Mosis; omne malum hoc venit super nos: nec tamen deprecati sumus facies DOMINI DEI nostri, revertendo ab iniquitatibus nostris, & attendendo veritati Tuæ.
+14. Vigilavit ergò DOMINUS super malo, & adduxit illud super nos: quia justus (est) DOMINUS Deus noster propter omnia opera Sua, quæ fecit, sed non obedivimus voci Ejus.
 15. Jam ergò [d] ADONAI Deus noster, qui eduxisti populum Tuum è terra Ægypti per manum fortem, & fecisti Tibi Nomen sicut die hoc; peccavimus, impii fuimus.
 16. (Sed) ADONAI, juxta omnes justitias Tuas, revertatur, quæso, ira Tua & excandescentia Tua, à civitate Tua Hierosolyma, monte sanctitatis Tuæ, quia propter peccata nostra, & propter iniquitates Patrum nostrorum Hierosolyma & populus Tuus in ignominiam (sunt) omnibus circuitibus nostris.
 17. Jam ergò (inquam) audi DEUS noster orationem servi Tui & preces ejus, & illumina facies Tuas super Sanctuarium Tuum, quod desolatum est, propter ADONAJUM.
@@ -325,7 +325,7 @@ quibus factum est verbum JEHOVÆ ad Jeremiam Prophetam, quòd implendi essent va
 <!-- p. 235 | phys 1131 | good -->
 nos preces nostras coram Te; sed super miserationibus Tuis multis.
 19. ADONAI, audi; ADONAI, condona; ADONAI, attende, & fac, ne morare; propter Te, DEUS mi, quia Nomen Tuum vocatur super urbem Tuam, & super populum Tuum.
-20. Quum adhuc ego (essem) loquens, & orans, & confitens peccatum meum, & peccatum populi mei Jisraëlis; & deponens preces meas ante JEHOVAM, DEUM meum, pro monte sanctitatis DEI mei.
+20. Quum adhuc ego (essem) loquens, & orans, & confitens peccatum meum, & peccatum populi mei Jisraëlis; & deponens preces meas ante DOMINUM, DEUM meum, pro monte sanctitatis DEI mei.
 21. Quum, inquam, adhuc ego (essem) loquens in precatione (mea:) vir [e] Gabriel, quem vidi in visione ab initio, volare jussus per volatum (celerem,) pertigit ad me, circum tempus oblationis vesperæ.
 22. Qui informavit, & locutus est mecum, dixitque; Danijel, nunc exivi ad docendum te intelligentiam.
 23. In initio precum tuarum exivit verbum, ut ego venirem ad indicandum, quia desideria tu (es:) Attende itaque ad verbum, & percipe visionem.

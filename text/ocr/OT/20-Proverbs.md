@@ -12,7 +12,7 @@ Sententiæ Schelomonis, Filii Davidis, Regis Jisraëlis;
 5. Quin (si etiam) sapiens audiverit, addet (sibi) doctrinam, & intelligens acumina acquiret:
 6. Ad intelligendum sententiam & eloquentiam; verba sapientum, & ænigmata eorum.
 
-7. [a] Timor JEHOVÆ (est) principium scientiæ: sapientiam (verò hanc;) & eruditionem stulti contemnunt.
+7. [a] Timor DOMINI (est) principium scientiæ: sapientiam (verò hanc;) & eruditionem stulti contemnunt.
 8. Audi (ergò,) fili mi, eruditionem patris tui; nec desere legem matris tuæ.
 9. Nam additamentum gratiæ illa capiti tuo (erunt:) & torques ad fauces tuas.
 10. Quando (autem,) fili mi, persuadebunt tibi peccatores, ne acquiescas.
@@ -37,7 +37,7 @@ li;) Ito nobiscum, insidiabimur sanguini: occultabimus nos contra innocentem gra
 26. (Ideò) etiam ego in interitu vestro ridebo: subsannabo, quum veniet timor vester.
 27. Quum sicut devastatio veniet timor vester, & interitus vester sicut procella veniet; quum veniet super vos angor & angustia.
 28. Tunc clamabunt ad me, sed non exaudiam; manè quærent me, sed non invenient me.
-29. Pro (eò) quòd oderunt scientiam; & timorem JEHOVÆ non elegerunt.
+29. Pro (eò) quòd oderunt scientiam; & timorem DOMINI non elegerunt.
 30. Non acquieverunt consilio meo: spreverunt omnem correptionem meam.
 31. Quare comedent de fructu viæ suæ, & ex consiliis suis saturabuntur.
 32. Siquidem aversio simplicium occidet eos; & securitas stultorum perdet eos.
@@ -49,9 +49,9 @@ SI (ergò,) fili mi, acceperis sermones meos, & præcepta mea repones tecum:
 2. Ut advertas sapientiæ aurem tuam; inclines cor tuum intelligentiæ.
 3. Quin si intelligentiam vocabis; (&) prudentiæ dabis vocem tuam.
 4. Si quæres eam, sicut argentum, & sicut thesauros investigabis eam:
-5. Tunc intelliges timorem JEHOVÆ; & scientiam DEI invenies.
+5. Tunc intelliges timorem DOMINI; & scientiam DEI invenies.
 <!-- p. 824 | phys 848 | good -->
-6. Nam JEHOVAH dat scientiam: ex ore Ejus (est) scientia & intelligentia.
+6. Nam DOMINUS dat scientiam: ex ore Ejus (est) scientia & intelligentia.
 7. Reponit rectis sapientiam; scutum (est) ambulantibus in integritate:
 8. Ut servet vias judicii, & viam sanctorum Suorum custodiat.
 9. Tunc intelliges justitiam & judicium: & rectitudines (erit) omnis orbita boni.
@@ -75,14 +75,14 @@ Fili mi, legis (itaque) meæ ne obliviscere, & præcepta mea cor tuum observet.
 2. Nam [a] longitudinem dierum, & annos vitæ, & pacem addent tibi.
 3. Misericordia & veritas ne deserant te: (ideò) liga ea super fauces tuas; scribe ea super tabulam cordis tui:
 4. Ut invenias gratiam & intellectum bonum in oculis DEI & hominis.
-5. Confide [b] super JEHOVAH in omni corde tuo: tuæ autem intelligentiæ ne innitere.
+5. Confide [b] super DOMINO in omni corde tuo: tuæ autem intelligentiæ ne innitere.
 6. In omnibus viis tuis agnosce Illum: tùm Ille diriget semitas tuas.
-7. Ne sis [c] sapiens in oculis tuis; (sed) time JEHOVAM, & recede à malo.
+7. Ne sis [c] sapiens in oculis tuis; (sed) time DOMINUM, & recede à malo.
 8. Sanitas (hoc) erit umbilico tuo, & irrigatio ossibus tuis.
-9. [d] Honora (etiam) JEHOVAM de opibus tuis, & de primitiis omnis proventus tui.
+9. [d] Honora (etiam) DOMINUM de opibus tuis, & de primitiis omnis proventus tui.
 10. Tùm implebuntur horrea tua satietate; & mustum torcularia tua copiosum dabunt.
-11. (Quare) disciplinam JEHOVÆ, fili mi, ne repudia; nec fastidi correptionem Ejus.
-12. Quem [e] enim JEHOVAH diligit, (eum) corripit; & sicut pater filium amplectitur.
+11. (Quare) disciplinam DOMINI, fili mi, ne repudia; nec fastidi correptionem Ejus.
+12. Quem [e] enim DOMINUS diligit, (eum) corripit; & sicut pater filium amplectitur.
 13. Beatus vir, (qui) invenit sapientiam; & homo, (qui) profert intelligentiam.
 14. Nam bona est negotiatio ejus præ negotiatione argenti; & præ auro proventus ejus.
 <!-- p. 825 | phys 849 | good -->
@@ -90,21 +90,21 @@ Fili mi, legis (itaque) meæ ne obliviscere, & præcepta mea cor tuum observet.
 16. Longitudo dierum (vitæ est) in dextra ejus; (&) in sinistra ejus divitiæ & gloria.
 17. Viæ ejus (sunt) viæ deliciarum; & omnes semitæ ejus pax.
 18. Arbor vitæ illa (est) apprehendentibus eam: & tenentes eam beati.
-19. JEHOVAH per sapientiam (Suam) fundavit terram: aptavit cœlos per intelligentiam (Suam.)
+19. DOMINUS per sapientiam (Suam) fundavit terram: aptavit cœlos per intelligentiam (Suam.)
 20. Per scientiam Ejus abyssi discissæ sunt; & cœli stillant rorem.
 21. (Quare,) fili mi, ne recedant ab oculis tuis; (sed) custodi sapientiam & solertiam.
 22. Erunt enim vita animæ tuæ, & gratia faucibus tuis.
 23. Tunc ibis confidenter viam tuam, & pedem tuum non impinges.
 24. Si [f] cubueris, non timebis: sed cubabis ita, ut dulcis sit somnus tuus.
 25. Ne [g] time tibi à timore subito; à & vastatione impiorum, cùm veniet.
-26. Nam JEHOVAH erit in fiduciam tuam, & custodiet pedem tuum à captura.
+26. Nam DOMINUS erit in fiduciam tuam, & custodiet pedem tuum à captura.
 27. Ne prohibe bonum à domino ejus (h.e. digno;) quando fuerit in DEUM manus tua, ad faciendum (h. e. si facere poteris.)
 28. Ne dic socio tuo; abi & redi: cras enim dabo; cum fuerit (jam) tecum.
 29. Ne fabricare contra socium tuum malum: quando ille securè habitabit tecum.
 30. Ne contende cum homine (ullo) frustrà; si non retribuit tibi malum.
 31. Ne zelum exerce contra virum violentiæ; nec elige ullas vias ejus.
-32. Nam abominatio JEHOVÆ (est) perversus: sed cum rectis arcanum Ejus.
-33. Maledictio JEHOVÆ (est) in domo impii; at habitaculo justorum benedicet.
+32. Nam abominatio DOMINI (est) perversus: sed cum rectis arcanum Ejus.
+33. Maledictio DOMINI (est) in domo impii; at habitaculo justorum benedicet.
 34. Quod ad irrisores, Ille irridet (eos;) at miseris dat gratiam.
 35. Gloriam sapientes hæreditabunt: at stultos tollet ignominia.
 
@@ -162,7 +162,7 @@ Fili mi, sapientiæ meæ ausculta: ad intelligentiam meam inclina aurem tuam:
 18. (Quin) erit scaturigo tua benedicta: & lætaberis ex uxore juventutis tuæ.
 19. Hinnula amorum, & rupicapra gratiæ (erunt) ubera ejus, (quæ) irrigabunt te omni tempore: in amoribus ejus oberrabis jugiter.
 20. Quare enim [a] oberrares, fili mi, in aliena; & amplectereris sinum alienigenæ?
-21. Nam [b] coràm oculis JEHOVÆ (sunt) viæ viri; & omnes orbitas ejus expendit.
+21. Nam [b] coràm oculis DOMINI (sunt) viæ viri; & omnes orbitas ejus expendit.
 22. (Unde) iniquitates ejus capient illum, (scil.) impium, & in funibus peccati sui tenebitur.
 23. Ille morietur sine disciplina: & in multitudine stultitiæ suæ errabit.
 
@@ -186,7 +186,7 @@ Fili mi, si [a] spopondisti pro socio tuo; obligasti alieno manum tuam:
 14. Perversitates (enim sunt) in corde ejus; fabricat malum omni tempore; rixas mittit:
 15. Ideò subitò veniet interitus ejus: subitò frangetur, ut non (sit) sanans.
 
-16. Sex sunt, (quæ) odit JEHOVAH; & septem abominatio animæ Ejus.
+16. Sex sunt, (quæ) odit DOMINUS; & septem abominatio animæ Ejus.
 17. (Nimirum;) Oculi elati, lingua mendacii, & manus fundentes sanguinem innocentem;
 18. Cor fabricans cogitationes iniquitatis, pedes festinantes ad currendum ad malum:
 19. (Qui) profert mendacia, testis falsitatis, & mittens rixas inter fratres.
@@ -255,7 +255,7 @@ Nonne sapientia clamat, & intelligentia edit vocem suam?
 10. Accipite (ergò) disciplinam meam, non autem argentum; & scientiam præ auro electo.
 11. Nam bona (est) sapientia præ margaritis; & omnia desideria non æquant eam.
 12. Ego (enim) sapientia habito (cum) prudentia; & scientiam (cum) solertiis invenio.
-13. Timor JEHOVÆ (est) odisse malum, superbiam, & elationem, & viam malam: unde os perversitatum odi.
+13. Timor DOMINI (est) odisse malum, superbiam, & elationem, & viam malam: unde os perversitatum odi.
 14. Mihi (est) consilium, & soliditas: ego (sum) intelligentia, mihi (est) fortitudo.
 15. Per me Reges regnant; & dominatores decernunt justitiam:
 16. Per me Principes principatum gerunt; & omnes judices terræ (sunt) magnates.
@@ -264,7 +264,7 @@ Nonne sapientia clamat, & intelligentia edit vocem suam?
 19. Bonus (est) fructus meus præ auro electo & præ auro solido, & proventus meus præ argento selecto.
 20. In via justitiæ ambulo; in medio semitarum judicii:
 21. Ut hæreditare faciam amantes me solidum; & thesauros eorum impleam.
-22. JEHOVAH [a] possedit me, principium viæ Suæ; ante opera Ejus, ex quo (est.)
+22. DOMINUS [a] possedit me, principium viæ Suæ; ante opera Ejus, ex quo (est.)
 23. Ab æterno effusa sum, è principio, ab antiquitatibus terræ.
 <!-- p. 830 | phys 854 | good -->
 24. Cùm nondum (essent) abyssi, genita sum: cùm nondum (essent) fontes, præcipui aquarum:
@@ -278,7 +278,7 @@ Nonne sapientia clamat, & intelligentia edit vocem suam?
 32. Jam ergò, ô filii, audite Me: beati enim (sunt, qui) vias meas custodiunt.
 33. Audite disciplinam, ut sapiatis: & ne avertite vos.
 34. Beatus homo audiens me, ad vigilandum apud januas meas quotidie: ad observandos postes ostiorum meorum.
-35. Nam inveniens Me, invenit vitam; & educet beneplacitum à JEHOVAH.
+35. Nam inveniens Me, invenit vitam; & educet beneplacitum à DOMINO.
 36. Qui autem peccat contra Me, vim facit animæ suæ: (&) omnes odio habentes Me, amant mortem.
 
 ## CAP. IX.
@@ -292,7 +292,7 @@ Sapientia (dicta) ædificavit domum suam: excîdit columnas suas septem.
 7. Corripiens irrisorem accipit sibi ignominiam, & corripiens impium (accipit) maculam ejus.
 8. Ne (enim) corripe irrisorem, ne oderit te: corripe (potius) sapientem, qui amabit te.
 9. Da sapienti, ut sapiat amplius; informa justum, ut addat doctrinam.
-10. Initium [a] sapientiæ (est) timor JEHOVÆ: & scientia sanctorum (est) intelligentia.
+10. Initium [a] sapientiæ (est) timor DOMINI: & scientia sanctorum (est) intelligentia.
 11. Nam per Me multiplicabuntur dies tui: & addent tibi annos vitæ.
 12. Si sapiens eris, eris sapiens tibi: sin irrisor fueris, solus portabis.
 13. Mulier (contra) stultitiæ tumultuatur; (sit) simplicitas, & non novit quicquam.
@@ -306,7 +306,7 @@ Sapientia (dicta) ædificavit domum suam: excîdit columnas suas septem.
 *Hoc capite incipiunt sententiæ Salomonis miscellaneæ.*
 Sententiæ Schelomonis. Filius [a] sapiens lætificat patrem: sed filius stultus (est) mœstitia matris suæ:
 2. Non prosunt thesauri impietatis: sed justitia liberat à morte.
-3. Non esurire sinet JEHOVAH animam justi: verùm perversitatem impiorum impellet.
+3. Non esurire sinet DOMINUS animam justi: verùm perversitatem impiorum impellet.
 4. Pauper (erit) faciens lancem doli: sed manus industriorum ditat.
 5. Colligens (est) in æstate filius intelligens: dormitans in messe (est) filius pudefaciens.
 6. Benedictiones (sunt) capiti justi: sed os impiorum tegit violentiam.
@@ -325,21 +325,21 @@ Sententiæ Schelomonis. Filius [a] sapiens lætificat patrem: sed filius stultus
 19. In multitudine verborum non cessat prævaricatio: sed qui coërcet labia sua (est) intelligens.
 20. Argentum electum (est) lingua justi; cor impiorum nullius momenti.
 21. Labia justi pascunt multos: sed stulti per vacuum corde moriuntur.
-22. Benedictio JEHOVÆ ditat: nec addet dolorem cum eâ.
+22. Benedictio DOMINI ditat: nec addet dolorem cum eâ.
 23. Sicut lusus (est) stulto facere scelus: sic sapientia (est) viro intelligentiæ.
 24. Pavor impii veniet illi: sed desiderium justorum dabit (DEUS.)
 25. Sicut præterit procella, (sic) etiam non (erit) impius: sed justus (est) fundamentum mundi.
 26. Sicut acetum dentibus, & sicut fumus oculis; sic (est) piger mittentibus illum.
-27. Timor [d] JEHOVÆ addet dies: sed anni impiorum decurtantur.
+27. Timor [d] DOMINI addet dies: sed anni impiorum decurtantur.
 28. Expectatio justorum gaudium (est:) sed spes impiorum peribit.
-29. Munimentum integro (est) via JEHOVÆ: sed terror (venit) operantibus iniquitatem.
+29. Munimentum integro (est) via DOMINI: sed terror (venit) operantibus iniquitatem.
 30. Justus in æternum non dimovetur: sed impii non inhabitabunt terram.
 31. Os justi proferet sapientiam: sed lingua perversitatum excindetur.
 32. Labia justi noverunt beneplacitum: at os impiorum perversitates.
 <!-- p. 832 | phys 856 | good -->
 ## CAP. XI.
 *Continuantur hoc Capite sententiæ Salomonis Miscellaneæ.*
-LAnces doli (sunt) abominatio JEHOVÆ: sed pondus perfectum beneplacitum Ejus.
+LAnces doli (sunt) abominatio DOMINI: sed pondus perfectum beneplacitum Ejus.
 2. Quum venit superbia, venit ignominia: sed cum modestis (est) sapientia.
 3. Integritas rectorum ducet illos: sed perversitas perfidorum devastabit eos.
 4. Non prosunt [b] opes in die iræ: sed justitia eripit è morte.
@@ -358,7 +358,7 @@ LAnces doli (sunt) abominatio JEHOVÆ: sed pondus perfectum beneplacitum Ejus.
 17. Qui retribuit animæ suæ, vir benignitatis (est:) sed qui perturbat carnem suam, crudelis (est.)
 18. Impius facit mercedem mendacii: sed serens justitiam mercedem veritatis.
 19. Sic justitia (est) ad vitam: sed persequens malum, ad mortem suam.
-20. Abominatio JEHOVÆ (sunt) perversi corde: sed beneplacitum Ejus integri via.
+20. Abominatio DOMINI (sunt) perversi corde: sed beneplacitum Ejus integri via.
 21. Manu ad manum, non innocens erit malus: sed semen justorum eripietur.
 22. Monile auri in naso suis, (est) mulier pulchra, sed refractaria mente.
 23. Desiderium justorum tantùm bonum (est: sed) spes impiorum ira.
@@ -375,7 +375,7 @@ LAnces doli (sunt) abominatio JEHOVÆ: sed pondus perfectum beneplacitum Ejus.
 *Eadem hujus, quæ præcedentis, Capitis ratio est.*
 AMans disciplinam (est) amans scientiam: sed qui odit correptionem, bardus.
 <!-- p. 833 | phys 857 | good -->
-2. Bonus proferet beneplacitum à JEHOVAH; sed vir machinationum impiè aget.
+2. Bonus proferet beneplacitum à DOMINO; sed vir machinationum impiè aget.
 3. Non stabilietur homo per malitiam: sed radix justorum non dimovebitur.
 4. Uxor impigra (est) corona mariti sui: sed sicut putredo in ossibus ejus (est) pudefaciens (eum.)
 5. Cogitationes justorum (sunt) judicium: (sed) inventiones impiorum dolus.
@@ -395,7 +395,7 @@ AMans disciplinam (est) amans scientiam: sed qui odit correptionem, bardus.
 19. Labium veritatis consistet in æternum; sed usque dum momentum transigam, lingua mendacii.
 20. Dolus (est) in corde machinantium malum; sed consiliariis pacis gaudium.
 21. Non obtinget justo ulla iniquitas: sed impii implentur malo.
-22. Abominatio JEHOVÆ (sunt) labia mendacii: sed facientes fidelitatem (sunt) beneplacitum ejus.
+22. Abominatio DOMINI (sunt) labia mendacii: sed facientes fidelitatem (sunt) beneplacitum ejus.
 23. Homo prudens tegit scientiam; sed cor stultorum proclamat stultitiam.
 24. Manus industriorum dominabitur: sed dolus erit sub tributo.
 25. Solicitudo in corde viri deprimet illud: sed verbum bonum lætificabit illud.
@@ -435,7 +435,7 @@ FIlius sapiens (audit) disciplinam Patris: sed irrisor non audit increpationem.
 ## CAP. XIV.
 *Hoc etiam Capite sunt sententiæ Salomonis miscellaneæ.*
 Prudentes mulierum ædificant domum suam: sed stultitia manibus suis destruit eam.
-2. Ambulans in rectitudine sua (est) timens JEHOVAM: sed perversus viis suis contemnit Eum.
+2. Ambulans in rectitudine sua (est) timens DOMINUM: sed perversus viis suis contemnit Eum.
 3. In ore stulti (est) virga superbiæ: sed labia sapientum servant ipsos.
 4. Ubi non (sunt) boves, præsepe mundum (est:) sed multitudo proventuum (est) in virtute bovis.
 5. Testis fidelitatum non mentietur: sed profert mendacia testis falsitatis.
@@ -460,8 +460,8 @@ Prudentes mulierum ædificant domum suam: sed stultitia manibus suis destruit ea
 23. In omni dolore erit utilitas: sed verbum labiorum tantùm in defectum.
 24. Corona sapientum (sunt) divitiæ eorum: stultitia stultorum (manet) stultitia.
 25. Eripiens (est) animas testis veritatis: sed proferet (vir) mendaciorum dolum.
-26. In timore [b] JEHOVÆ (est) confidentia roboris: (etiam)que liberis ejus erit refugium.
-27. Timor JEHOVÆ (est) [c] fons vitæ; ad recedendum à laqueis mortis.
+26. In timore [b] DOMINI (est) confidentia roboris: (etiam)que liberis ejus erit refugium.
+27. Timor DOMINI (est) [c] fons vitæ; ad recedendum à laqueis mortis.
 28. In multitudine populi (est) honor Regis: ubi autem non (est) populus, (ibi) terror maciei.
 29. Longus ad iram magnus (est) intelligentia: brevis verò spiritu extollit stultitiam.
 30. Vita carnium cor remedii (est:) sed putredo ossium zelus.
@@ -475,21 +475,21 @@ Prudentes mulierum ædificant domum suam: sed stultitia manibus suis destruit ea
 *Eodem modo se habet Caput hoc, quo præcedens.*
 Responsum lene retrahit iram: sed verbum doloris ascendere facit iram.
 2. Lingua sapientum bonam dabit scientiam: sed os stultorum eructat stultitiam.
-3. In omni loco (sunt) oculi [a] JEHOVÆ; spectantes malos & bonos.
+3. In omni loco (sunt) oculi [a] DOMINI; spectantes malos & bonos.
 4. Remedium linguæ (est) arbor vitæ: sed perversitas ejus confractio spiritus.
 5. Stultus spernit disciplinam Patris sui: sed custodiens correptionem prudens fiet.
 6. Domus justi robur magnum (habet:) sed proventus impii turbatur.
 7. Labia sapientum spargent scientiam: sed cor stultorum non rectum.
-8. Sacrificium impiorum (est) abominatio JEHOVÆ: sed preces rectorum beneplacitum Ejus.
+8. Sacrificium impiorum (est) abominatio DOMINI: sed preces rectorum beneplacitum Ejus.
 <!-- p. 636 | phys 860 | good -->
-9. Abominatio JEHOVÆ (est) via impii: sed persequentem justitiam diliget.
+9. Abominatio DOMINI (est) via impii: sed persequentem justitiam diliget.
 10. Disciplina mala (est) deserenti viam: qui odit correptionem, morietur.
-11. Infernus & interitus (sunt) coràm JEHOVAH: quantò magis corda filiorum hominis?
+11. Infernus & interitus (sunt) coràm DOMINO: quantò magis corda filiorum hominis?
 12. Non amabit irrisor correptionem sui: ad sapientes (ideò) non ibit.
 13. Cor [b] lætum lætas facit facies: sed in dolore cordis spiritus (est) infractus.
 14. Cor intelligentis quæret scientiam: sed os stultorum pascet stultitiam.
 15. Omnes dies pauperis mali (sunt;) sed cor bonum (est) convivium juge.
-16. Bonum parum cum timore JEHOVÆ, præ thesauro magno, in quo conturbatio.
+16. Bonum parum cum timore DOMINI, præ thesauro magno, in quo conturbatio.
 17. Bonus (est) victus oleris, ubi amor; præ bove præsepis, cum quo invidia.
 18. Vir iracundiæ miscebit litem: sed longanimis sedabit contentionem.
 19. Via pigri (est) sicut sepes spinæ: sed via rectorum strata.
@@ -498,31 +498,31 @@ Responsum lene retrahit iram: sed verbum doloris ascendere facit iram.
 22. Irritas reddere cogitationes, (est,) ubi non (est) consilium: sed cum multitudine consiliariorum stabit.
 23. Gaudium viri (est) in responso oris ejus: & verbum in suo tempore quàm bonum!
 24. Via vitæ superius (est) intelligenti; ut recedat ab inferno inferius.
-25. Domum superborum extirpabit JEHOVAH: stabiliet autem terminum viduæ.
-26. Abominatio JEHOVÆ (sunt) cogitationes mali: sed mundi sermones jucunditatis.
+25. Domum superborum extirpabit DOMINUS: stabiliet autem terminum viduæ.
+26. Abominatio DOMINI (sunt) cogitationes mali: sed mundi sermones jucunditatis.
 27. Conturbat domum suam quærens quæstum: qui autem odit munera, vivet.
 28. Cor justi præmeditatur ad respondendum: sed os impiorum eructat mala.
-29. Longè abest JEHOVAH ab impiis: sed preces justorum exaudit.
+29. Longè abest DOMINUS ab impiis: sed preces justorum exaudit.
 30. Lumen oculorum lætificat cor: fama bona impinguabit os.
 31. Auris audiens correptionem vitæ (est:) in visceribus sapientum pernoctabit.
 32. Qui deserit disciplinam, reprobat animam suam: sed audiens correptionem acquirit cor.
-33. Timor JEHOVÆ (est) disciplina sapientiæ: & ante gloriam afflictio.
+33. Timor DOMINI (est) disciplina sapientiæ: & ante gloriam afflictio.
 
 ## CAP. XVI.
 *Eadem hujus, quæ præcedentium Capitum, ratio est.*
-Hominis (sunt) [a] dispositiones cordis; sed à JEHOVAH responsum linguæ.
-2. Omnes viæ viri (sunt) puræ in oculis ejus: sed disponens spiritus (est) JEHOVAH.
-3. Volve [b] super JEHOVAM opera tua; tùm confirmabuntur cogitationes tuæ.
-4. Omnia fecit JEHOVAH, ut sibi respondeant: quin etiam malum in diem mali.
-5. Abominatio JEHOVÆ (est) omnis altus corde: manus in manum non innocens erit.
+Hominis (sunt) [a] dispositiones cordis; sed à DOMINO responsum linguæ.
+2. Omnes viæ viri (sunt) puræ in oculis ejus: sed disponens spiritus (est) DOMINUS.
+3. Volve [b] super DOMINUM opera tua; tùm confirmabuntur cogitationes tuæ.
+4. Omnia fecit DOMINUS, ut sibi respondeant: quin etiam malum in diem mali.
+5. Abominatio DOMINI (est) omnis altus corde: manus in manum non innocens erit.
 6. Per [c] misericordiam & veritatem expiatur iniquitas; sed in timore
 <!-- p. 837 | phys 861 | good -->
-JEHOVÆ (est) recedere à malo.
-7. Quando benè placent JEHOVÆ viæ viri: etiam inimicos ejus pacificos reddit illi.
+DOMINI (est) recedere à malo.
+7. Quando benè placent DOMINO viæ viri: etiam inimicos ejus pacificos reddit illi.
 8. Bonum (est) parum cum justitia, præ multitudine proventuum sine jure.
-9. Cor hominis meditatur viam suam: sed JEHOVAH dirigit gressum ejus.
+9. Cor hominis meditatur viam suam: sed DOMINUS dirigit gressum ejus.
 10. Divinatio (est) super labiis Regis: in judicio non prævaricabitur os ejus.
-11. Libra [d] & lances juris JEHOVÆ (debentur:) opus Ejus (sunt) omnes lapides loculi.
+11. Libra [d] & lances juris DOMINO (debentur:) opus Ejus (sunt) omnes lapides loculi.
 12. Abominatio Regum (est) facere impietatem: nam per justitiam firmatur thronus.
 13. Beneplacitum Regum (sunt) labia justitiæ: & loquentem recta amabunt.
 14. Ira Regis nuntii mortis (sunt:) sed vir sapiens placabit eam.
@@ -531,7 +531,7 @@ JEHOVÆ (est) recedere à malo.
 17. Semita rectorum (est) recedere à malo: custodiens animam suam (est) observans viam suam.
 18. Ante confractionem (est) superbia: & ante offensionem altitudo spiritus.
 19. Bonus (est) humilis spiritu cum mansuetis; præ dividere spolium cum superbis.
-20. Intelligens super verbo inveniet bonum: & confidens JEHOVÆ beatus est.
+20. Intelligens super verbo inveniet bonum: & confidens DOMINO beatus est.
 21. Sapiens corde vocabitur intelligens: & suavitas labiorum addet doctrinam.
 22. Fons vitæ (est) intellectus possessoris sui: sed disciplina stultorum (est) stultitia.
 23. Cor sapiens informabit os suum: & super labia sua addet doctrinam.
@@ -544,7 +544,7 @@ JEHOVÆ (est) recedere à malo.
 30. Comprimens oculos suos (facit id) ad cogitandum perversitates: incidens labia sua, consummavit malum.
 31. Corona decoris (est) senectus: in via justitiæ invenietur.
 32. Bonus longanimis (est) præ forti: & dominans in spiritum suum præ capiente urbem.
-33. In sinum projicitur fors: sed à JEHOVAH (est) omne judicium ejus.
+33. In sinum projicitur fors: sed à DOMINO (est) omne judicium ejus.
 
 ## CAP. XVII.
 *Sententias Salomonis miscellaneas Caput hoc continuat.*
@@ -552,7 +552,7 @@ Bonum (est) [a] frustum panis ficci, quando tranquillitas cum eo, præ domo plen
 2. Servus [b] intelligens dominabitur in filium pudefacientem: & in medio fratrum dividet hæreditatem.
 3. Conflatorium pro argento, &
 <!-- p. 838 | phys 862 | good -->
-catinus pro auro (est:) sed probans corda (est) JEHOVAH.
+catinus pro auro (est:) sed probans corda (est) DOMINUS.
 4. Malus attendit ad labium iniquitatis: mendax præbet aures linguæ pravitatum.
 5. Subsannans [c] pauperem blasphemat factorem ejus: qui lætatur ob interitum (aliorum,) non innocens erit.
 6. Corona [d] senum (sunt) filii filiorum: decus autem filiorum Patres eorum.
@@ -564,7 +564,7 @@ catinus pro auro (est:) sed probans corda (est) JEHOVAH.
 12. Occurrere ursum orbatum contra virum, (idem est) ac stulto (occurrere) in stultitia ejus.
 13. A domo [f] retribuentis malum pro bono non recedet malum.
 14. (Sicut) qui aperit aquas (est) initium rixæ: sed antequam immiscens te, litem desere.
-15. Justificans [g] impium, & condemnans justum, abominatio JEHOVÆ ambo simul (sunt.)
+15. Justificans [g] impium, & condemnans justum, abominatio DOMINI ambo simul (sunt.)
 16. Quid pretium in manu stulti ad emendum sapientiam, cùm cor (illi) non (sit?)
 17. In omni tempore amicus (est) socius: & frater in angustiam natus est.
 18. Homo [h] vacuus corde (est) obligans manum; spondens sponsionem pro socio suo.
@@ -591,7 +591,7 @@ Desiderium (suum) quærit separans se: (&) in omnem sapientiam immiscebit se.
 7. Os stulti terrori ipsi (est;) & labia ejus laqueus animæ ejus.
 8. Verba [b] susurronis (sunt) quasi blandientia: sed illa descendunt (in) conclavia ventris.
 9. Omnino remissus in opere suo, frater est autori perditionis.
-10. Turris roboris (est) nomen JEHOVÆ: in illam decurrit justus, & exaltabitur.
+10. Turris roboris (est) nomen DOMINI: in illam decurrit justus, & exaltabitur.
 11. Opes divitis (sunt) urbs roboris ejus: & sicut murus altus in cogitatione ejus.
 12. Ante [c] ruinam extollitur cor hominis: & ante gloriam (est) afflictio.
 13. Respondenti [d] verbum, antequam audivit, stultitia hoc illi (est) & ignominia.
@@ -603,14 +603,14 @@ Desiderium (suum) quærit separans se: (&) in omnem sapientiam immiscebit se.
 19. Frater læsus (pertinax est) præ urbe roboris: & contentiones (ejus sunt) sicut vectis palatii.
 20. De fructu oris viri satiabitur venter ejus; proventu labiorum suorum satiabitur.
 21. Mors & vita in manu linguæ (sunt;) & amantes eam comedent fructum ejus.
-22. (Qui) invenit uxorem, invenit bonum; & educet beneplacitum à JEHOVAH.
+22. (Qui) invenit uxorem, invenit bonum; & educet beneplacitum à DOMINO.
 23. Preces loquetur pauper: sed dives respondebit audacia.
 24. Vir sociorum dignus societate est: est namque amicus magis adhærens, quàm frater.
 ## CAP. XIX.
 *Pergit hoc Caput in propositione sententiarum Salomonis miscellaneâ.*
 Bonus (est) [a] pauper, ambulans in integritate sua, præ perverso labiis suis, qui stultus est.
 2. Omninò (qui) sine scientia animæ non bonus (est:) & præceps pedibus (est) peccator.
-3. Stultitia hominis pervertet viam ejus; & contra JEHOVAM indignabitur cor ejus.
+3. Stultitia hominis pervertet viam ejus; & contra DOMINUM indignabitur cor ejus.
 4. Divitiæ addunt amicos multos: sed pauper ab amico suo separabitur.
 5. Testis [b] mendaciorum non innocens erit: & (qui) profert mendacia, non eripietur.
 6. Multi deprecantur facies liberalis: & quivis amicus (est) viro doni.
@@ -623,16 +623,16 @@ Bonus (est) [a] pauper, ambulans in integritate sua, præ perverso labiis suis, 
 13. Calamitas Patri suo (est) filius
 <!-- p. 840 | phys 864 | good -->
 [c] stultus: & stilla continuans. [d] contentiones uxoris.
-14. Domus & opes (sunt) hæreditas Patrum: sed à JEHOVAH (est) [e] uxor intelligens.
+14. Domus & opes (sunt) hæreditas Patrum: sed à DOMINO (est) [e] uxor intelligens.
 15. Pigritia facit obrui sopore: & anima doli esuriet.
 16. Custodiens præceptum (est) custodiens animam suam: contemnens vias ejus morietur.
-17. Mutuò dat JEHOVÆ [f] miserescens pauperis: unde retributionem ejus reddet illi.
+17. Mutuò dat DOMINO [f] miserescens pauperis: unde retributionem ejus reddet illi.
 18. Castiga filium tuum, dum est spes: non tamen ad occidendum eum tolle animam tuam.
 19. Magnus ira portabit pœnam: licet enim eripueris, addes tamen amplius.
 20. Audi consilium, & accepta disciplinam; ut sapiens fias in sequenti vita tua.
-21. Multæ (sunt quidem) [g] cogitationes in corde viri: sed consilium tamen JEHOVÆ consistet.
+21. Multæ (sunt quidem) [g] cogitationes in corde viri: sed consilium tamen DOMINI consistet.
 22. Desiderium hominis (est) misericordia ejus: melior autem pauper viro mendacii.
-23. Timor JEHOVÆ (est) ad vitam: (qui) verò satur pernoctabit, non deerit illi malum.
+23. Timor DOMINI (est) ad vitam: (qui) verò satur pernoctabit, non deerit illi malum.
 24. Piger [h] abscondit manum suam in patina: ne ad os quidem suum retrahet eam.
 25. Irrisorem [i] si percutias, simplex astutè aget: at corripere intelligentem intelligere facit scientiam.
 26. Devastans (est) patrem, & fugans matrem filius pudore & ignominia afficiens.
@@ -651,9 +651,9 @@ Irrisor vinum (est; &) tumultuans sicera: unde ullus errans in eo non fiet sapie
 7. Ambulans (est) in integritate sua justus: beati (erunt) filii ejus post illum.
 8. Rex sedens super throno judicii, dispergit oculis suis omnem malum.
 9. Quis dicet? [a] purificavi cor meum; mundus sum à peccato meo.
-10. Pondus diversum, (&) Epha diversa, abominatio JEHOVÆ utique (sunt) ambo.
+10. Pondus diversum, (&) Epha diversa, abominatio DOMINI utique (sunt) ambo.
 11. Utique per opera sua [b] cognoscitur puer; purumne & rectum (sit) opus ejus.
-12. Aurem audientem, & oculum videntem, fecit JEHOVAH utique utrumque.
+12. Aurem audientem, & oculum videntem, fecit DOMINUS utique utrumque.
 13. Ne dilige somnum, ne depaupereris: aperi oculos tuos, (&) saturare pane.
 14. Malum, malum (est,) dicet emens:
 <!-- p. 841 | phys 865 | good -->
@@ -665,21 +665,21 @@ sed abiens sibi tunc gloriabitur.
 19. Revelans arcanum [d] calumniator (est:) & cum persuadente labiis suis ne immiscete.
 20. Si quis [e] maledicit patri suo & matri suæ; extinguetur lucerna ejus in caligine tenebrarum.
 21. Hæreditas accelerata ab initio, in fine suo non benedicetur.
-22. Ne dicas; [f] retribuam malum: expecta JEHOVAM, qui salvabit te.
-23. Abominatio JEHOVÆ (est) pondus diversum; & lances doli non bonum (quid sunt.)
-24. A JEHOVAH (sunt) gressus viri: & (quod ad) hominem; quî intelliget viam suam?
+22. Ne dicas; [f] retribuam malum: expecta DOMINUM, qui salvabit te.
+23. Abominatio DOMINI (est) pondus diversum; & lances doli non bonum (quid sunt.)
+24. A DOMINO (sunt) gressus viri: & (quod ad) hominem; quî intelliget viam suam?
 25. Laqueus homini (est, si) deglutiverit sanctum; & (si) post vota scrutatur.
 26. Dispergit impios Rex sapiens: reducitque super eos rotam.
-27. Lucerna JEHOVÆ (est) anima hominis, perscrutans omnia penetralia ventris.
+27. Lucerna DOMINI (est) anima hominis, perscrutans omnia penetralia ventris.
 28. Misericordia & veritas custodient Regem: & stabiliet per misericordiam thronum suum.
 29. Decus juvenum (est) robur eorum; sed honor senum canities.
 30. Plagæ vulneris (est) mundatio in malo; & plagæ penetralium ventris.
 
 ## CAP. XXI.
 *Non alium, quàm miscellaneum, proponendi sententias Salomonis modum hoc Caput habet.*
-Rivuli aquarum (est) cor Regis in manu JEHOVÆ: ad omne, quò voluerit, inclinabit illud.
-2. Omnis via viri recta (est) in oculis ejus: sed dirigens corda (est) JEHOVAH.
-3. Facere justitiam & judicium electum JEHOVÆ (est) præ sacrificio.
+Rivuli aquarum (est) cor Regis in manu DOMINI: ad omne, quò voluerit, inclinabit illud.
+2. Omnis via viri recta (est) in oculis ejus: sed dirigens corda (est) DOMINUS.
+3. Facere justitiam & judicium electum DOMINO (est) præ sacrificio.
 4. Altitudo oculorum, & amplitudo cordis, lucerna impiorum, (sunt) peccatum.
 5. Cogitationes industrii tantùm (sunt) ad incrementum: sed omnis præceps tantùm in decrementum (abit.)
 6. Comparans thesauros per linguam mendacii (est) fumus impulsus quærentibus mortem.
@@ -708,15 +708,15 @@ sed terror (erit) operantibus iniquitatem.
 27. Sacrificium [e] impiorum abominatio (est:) ideò etiam quia cum scelere adducit illud.
 28. Testis mendaciorum peribit: sed vir obediens in perpetuum loquetur.
 29. Obfirmat vir impius facies suas: sed (qui) rectus, is dirigit viam suam.
-30. Non (est) sapientia, non intelligentia, neque consilium contra JEHOVAM.
-31. Equus comparatur in diem prælii; sed JEHOVÆ salus (est.)
+30. Non (est) sapientia, non intelligentia, neque consilium contra DOMINUM.
+31. Equus comparatur in diem prælii; sed DOMINI salus (est.)
 
 ## CAP. XXII.
 *Continuantur hoc Capite sententiæ adhuc Salomonis miscellaneæ.*
 Electum (est) nomen [a] præ divitiis multis: præ argento & auro gratia bona.
-2. Dives & pauper obviant: faciens omnes (est) JEHOVAH.
+2. Dives & pauper obviant: faciens omnes (est) DOMINUS.
 3. Prudens prævidet malum, & occultat se: sed simplices transeunt, & puniuntur.
-4. Præmium mansuetudinis (est) timor JEHOVÆ, divitiæ, & gloria, & vita.
+4. Præmium mansuetudinis (est) timor DOMINI, divitiæ, & gloria, & vita.
 5. Spinæ (&) laquei (sunt) in via perversi: (ideò) custodiens animam suam procul aberit ab illis.
 6. Initia [b] puerum de via ipsius: (tùm) etsi consenuerit, non recedet ab illa.
 7. Dives in pauperes dominabitur: & servus (erit) mutuo accipiens viro mutuo danti.
@@ -724,19 +724,19 @@ Electum (est) nomen [a] præ divitiis multis: præ argento & auro gratia bona.
 9. Bonus oculo benedictus erit: quia dedit de pane suo pauperi.
 10. Expelle irrisorem, tùm exibit rixa; cessabitque judicium & ignominia.
 11. Amici mundi corde, cui gratia labiorum, socius (erit) Rex.
-12. Oculi JEHOVÆ observant scientiam: sed evertet verba perfidi.
+12. Oculi DOMINI observant scientiam: sed evertet verba perfidi.
 13. Dicit piger; Leo foris (est:) in medio platearum occidar.
-14. Fovea profunda (est) os alienarum; exosus JEHOVÆ cadet ibi.
+14. Fovea profunda (est) os alienarum; exosus DOMINO cadet ibi.
 15. Stultitia alligata (est) cordi pueri: (sed) baculus disciplinæ removebit eam ab illo.
 16. Opprimens pauperem ad multiplicandum sibi, (&) dans diviti, tantùm in decrementum (abeunt.)
 <!-- p. 845 | phys 867 | good -->
 17. Inclina aurem tuam, & audi verba sapientum; & cor tuum appone scientiæ meæ.
 18. Nam jucunda (erunt,) si custodiveris ea, in ventre tuo: recta unà erunt super labiis tuis.
-19. Ut sit in JEHOVAH fiducia tua: notum (hoc) feci hodiè etiam tibi.
+19. Ut sit in DOMINO fiducia tua: notum (hoc) feci hodiè etiam tibi.
 20. Nonne (enim) scripsi egregia tibi per consilia & scientiam?
 21. Ad notam faciendam tibi veritatem, (&) verba veritatis; ad respondendum sermones (cum) veritate mittentibus te.
 22. Ne spolia pauperem, quia pauper ille: & ne contere afflictum in porta.
-23. Nam JEHOVAH litigabit litem eorum; & spoliabit spoliantes eos anima.
+23. Nam DOMINUS litigabit litem eorum; & spoliabit spoliantes eos anima.
 24. Ne sis socius viro bilis, & cum viro irarum ne venias.
 25. Ne fortè discas viam ejus, & accipias laqueum animæ tuæ.
 26. Ne sis inter [c] figentes manum; inter spondentes pro debitis:
@@ -804,10 +804,10 @@ NE æmulare cum [a] viris malitiæ: & ne desidera esse cum illis.
 17. Cùm ceciderit hostis tuus, ne
 <!-- p. 845 | phys 869 | good -->
 lætare: & cùm impegerit, ne exultet cor tuum.
-18. Ne videat JEHOVAH, & malum (sit) in oculis Illius, & retrahat ab eo iram Suam.
+18. Ne videat DOMINUS, & malum (sit) in oculis Illius, & retrahat ab eo iram Suam.
 19. Ne excandesce contra malos: ne æmulare contra impios.
 20. Non enim erit posteritas malo: lucerna impiorum extinguetur.
-21. Time JEHOVAM, fili mi, & Regem: cum variantibus ne immiscete.
+21. Time DOMINUM, fili mi, & Regem: cum variantibus ne immiscete.
 22. Nam subitò exurget interitus eorum: & casum utriusque quis scit?
 23. Etiam hæc sapientibus (dicta sunt:) [c] agnoscere facies in judicio non (est) bonum.
 24. Qui dicit impio; justus tu (es;) ei maledicent populi; indignabuntur illi gentes.
@@ -846,7 +846,7 @@ ETiam hæ (sunt) sententiæ Schelomonis: quas congesserunt viri Chiskijæ, Regis
 19. Dens malus, & pes titubans (est) fiducia perfidi in die angustiæ.
 20. Exuens vestem in die frigoris, acetum super nitro, & canens cantica super cor triste (paria sunt.)
 21. Si esurierit [c] hostis tuus, ciba eum pane: & si sitiverit, pota eum aqua.
-22. Nam prunas tu (eris) accipiens super caput illius: & JEHOVAH retribuet tibi.
+22. Nam prunas tu (eris) accipiens super caput illius: & DOMINUS retribuet tibi.
 23. Ventus septentrionis pariet pluviam: & facies indignabundas lingua latibuli.
 24. Bonum (est) sedere super [d] angulo tecti, præ muliere rixarum, & domo societatis.
 25. (Sicut) aquæ gelidæ super animam lassa: (ita) etiam (est) fama bona è terra longinquitatis.
@@ -924,7 +924,7 @@ Fugiunt, ubi non (est) persequens, [a] impii: sed justi sicut leo confidunt.
 2. Ob prævaricationem terræ multi (fiunt) Principes ejus: sed per hominem intelligentem (&) scientem rectitudo durabit.
 3. Vir pauper, opprimens tamen pauperes, (est) pluvia abstrahens, ut non (sit) panis.
 4. Deserentes legem laudabunt impium: sed custodientes legem contendent contra illos.
-5. Viri malitiæ non intelligent judicium: sed quærentes JEHOVAM intelligent omnia.
+5. Viri malitiæ non intelligent judicium: sed quærentes DOMINUM intelligent omnia.
 6. Bonus (est) [b] pauper ambulans in integritate sua, præ perverso viarum, qui dives.
 7. Custodiens legem (est) filius intelligens; qui verò pascit epulones infamat patrem suum.
 8. Qui multiplicat opes suas per fœnus & usuram, miserenti pauperum congregabit eas.
@@ -945,7 +945,7 @@ Fugiunt, ubi non (est) persequens, [a] impii: sed justi sicut leo confidunt.
 <!-- p. 849 | phys 873 | good -->
 23. Corripiens hominem, posteà gratiam inveniet; præ blandiente linguâ.
 24. Qui spoliat [f] patrem suum & matrem suam, dicitque; Non (est) prævaricatio, socius est viri corrupti.
-25. Latus anima miscebit rixam: sed confidens JEHOVÆ pinguescet.
+25. Latus anima miscebit rixam: sed confidens DOMINO pinguescet.
 26. Confidens cordi suo stultus est: qui verò ambulat in sapientia, eripietur.
 27. Qui dat [g] pauperi, non (erit illi) defectus: qui verò occultat oculos suos (ab eo,) magnus (erit) maledictionibus.
 28. Quum surrexerint impii, occultabit se homo: sed quando peribunt illi, multiplicabuntur justi.
@@ -964,7 +964,7 @@ Vir correptionum, qui obdurat cervicem, subitò frangetur, ut non (sit) medicina
 10. Viri sanguinum oderunt integrum: sed recti quærunt animam ejus.
 11. Omnem spiritum suum educet stultus: sed sapiens tardando laudatum faciet eum.
 12. Dominator si attendit ad verbum mendacii, omnes ministri ejus (redduntur) impii.
-13. Pauper & vir fraudum occurrunt sibi: illuminans utriusq; oculos (est) JEHOVAH.
+13. Pauper & vir fraudum occurrunt sibi: illuminans utriusq; oculos (est) DOMINUS.
 14. Rex si judicat in veritate pauperes, thronus ejus stabilitur in perpetuum.
 15. Baculus & correptio dabit sapientiam: sed puer sibi relictus pudefacit matrem suam.
 16. Quum multiplicabuntur impii, multiplicatur prævaricatio: sed justi ruinam eorum videbunt.
@@ -978,8 +978,8 @@ Vir correptionum, qui obdurat cervicem, subitò frangetur, ut non (sit) medicina
 24. Dividens cum fure, odit animam suam: maledictionem (etiam qui) audit, & non indicat.
 25. Trepidatio hominis dabit laqueum:
 <!-- p. 850 | phys 874 | good -->
-qui autem confidit JEHOVÆ, exaltabitur.
-26. Multi (sunt) quærentes facies dominantis: sed à JEHOVAH (est) judicium viri.
+qui autem confidit DOMINO, exaltabitur.
+26. Multi (sunt) quærentes facies dominantis: sed à DOMINO (est) judicium viri.
 27. Abominatio justorum (est) vir perversitatis: sed abominatio impii (est) rectus via.
 
 ## CAP. XXX.
@@ -994,7 +994,7 @@ Verba Aguris, filii Jakæi, doctrina; dictum viri Leïthielis, Leïthielis & Uka
 
 7. Duo petii à Te: ne prohibeas à me; antequam moriar.
 8. Vanitatem & verbum mendacii procul fac à me: paupertatem & divitias ne des mihi; ale me pane demensi mei.
-9. Ne satur fiam, & abnegem, dicamque; quis (est) JEHOVAH? & ne depauperer, & furer, ac prehendam Nomen DEI mei.
+9. Ne satur fiam, & abnegem, dicamque; quis (est) DOMINUS? & ne depauperer, & furer, ac prehendam Nomen DEI mei.
 
 10. Ne calumnieris servum apud dominum ejus; ne maledicat tibi, & reus fias.
 11. Generatio (est, quæ) patri suo maledicit; & matri suæ non benedicit.
@@ -1059,6 +1059,6 @@ VErba Lemuelis Regis; doctrina, qua erudiit eum mater ejus.
 <!-- p. 852 | phys 876 | good -->
 28. Surgunt filii ipsius, & beatam eam prædicant: maritus ipsius (surgit,) & laudat eam.
 29. Multæ filiæ fecerunt virtutem: tu autem ascendisti supra omnes illas.
-30. Mendacium (est) gratia, & vanitas pulchritudo: mulier timens JEHOVAM, hæc laudabitur.
+30. Mendacium (est) gratia, & vanitas pulchritudo: mulier timens DOMINUM, hæc laudabitur.
 31. Date (ergò) ei de fructu manuum ejus; & laudent eam in portis opera ejus.
 

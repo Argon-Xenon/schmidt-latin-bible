@@ -3,12 +3,12 @@
 <!-- p. (656) | phys 680 | good -->
 # NEHEMIÆ.
 ## CAPUT I.
-*Nechemjah I. ex Chanani & fratribus è terra Jehuda venientibus afflictum statum Hierosolymæ & populi terræ è captivitate reversi percipit. à v. 1. Unde II luxit aliquot dies, jejunavit, & orans longas ad Jehovam preces fundit, ut cor Regis Arthachschaschtha ad se inclinet. à v. 4.*
+*Nechemjah I. ex Chanani & fratribus è terra Jehuda venientibus afflictum statum Hierosolymæ & populi terræ è captivitate reversi percipit. à v. 1. Unde II luxit aliquot dies, jejunavit, & orans longas ad DOMINUM preces fundit, ut cor Regis Arthachschaschtha ad se inclinet. à v. 4.*
 Verba Nechemjæ, filii Chachaljæ. Factum est in mense Kislev, anno vigesimo, ut ego essem in Schuschan arcis.
 2. Quum venit Chanani, unus de fratribus meis, ipse & viri ex Jehudah. Quos quum interrogarem de Judæis, evasione, qui relicti fuerunt de captivitate; & de Jerusalem:
 3. Dixerunt mihi; Residui, qui residui sunt de captivitate, ibi in provincia, in magno malo & in ignominia (sunt:) & murus Jerusalem perruptus, portæque ejus exustæ igne.
 4. Factum itaque est; cum audirem verba hæc, sedi, & flevi, & luxi (aliquot) dies: fui insuper jejunans & orans coràm DEO cœli;
-5. Dixique; quæso, JEHOVAH, DEUS cœlorum, DEUS magne & terribilis, [a] servans fœdus & misericordiam diligentibus Eum, & custodientibus præcepta Ejus:
+5. Dixique; quæso, DOMINE, DEUS cœlorum, DEUS magne & terribilis, [a] servans fœdus & misericordiam diligentibus Eum, & custodientibus præcepta Ejus:
 6. Sit, quæso, auris Tua auscultans, & oculi Tui aperti, ut audias precationem servi Tui, quam ego precor coràm Te hodiè, diu noctuque pro filiis Jisraëlis, servis Tuis; & confiteor peccata filiorum Jisraël, quæ peccavimus Tibi, & (quæ) ego & domus Patris mei peccavimus.
 7. Corrumpendo corrupti sumus Tibi; nec custodivimus præcepta, & statuta, & judicia, quæ præcepisti Mosi, servo Tuo.
 8. Memento, quæso, verbi, quod præcepisti [b] Mosi, servo Tuo, dicendo; Vos prævaricabimini: (ideò) Ego dispergam vos inter populos.
@@ -125,7 +125,7 @@ Actus posteà est clamor populi & uxorum eorum magnus: contra fratres eorum Jud�
 12. Cumque dicerent; Restituemus, & ab iis non repetemus: sic faciemus, quemadmodum tu dixisti: vocavi Sacerdotes, & jurare feci illos ad faciendum juxta verbum hoc.
 13. Simul sinum meum excussi, & dixi; Sic excutiat DEUS omnem virum, qui non stabiliverit verbum hoc, è domo ejus, & è labore ejus, sic ut sit excussus & vacuus. Tùm dixerunt omnis cœtus, Amen; laudaruntque
 <!-- p. 662 | phys 686 | good -->
-JEHOVAM. Fecit itaque populus juxta verbum hoc.
+DOMINUM. Fecit itaque populus juxta verbum hoc.
 14. Quin etiam à die, quo præcepit mihi (Rex,) ut essem præfectus eorum in terra Jehudah, ab anno (scil.) vigesimo, usque ad annum trigesimum secundum Arthachschasthæ Regis, (h.e.) annis duodecim, ego & fratres mei panem præfecti non comedi:
 15. Cùm tamen præfecti priores, qui ante me (fuerunt,) gravia imposuissent populo, & accepissent ab iis de pane & vino præter argentum siclorum quadraginta: etiam pueri eorum dominati essent populo: ego verò non ita feci ex timore DEI.
 16. Sed & in opere muri hoc confirmavi, & agrum non emimus: omnes enim pueri mei congregati ibi (erant) super opere.
@@ -239,20 +239,20 @@ Baanah: numerus virorum populi Jisraëlis.
 ## CAP. IIX.
 *Populus I. universus Jehudaorum ab Esra petit, ut adferat librum Legis. v. 1. Esra II. adfert, & cum Levitis stans in eo legit: populus autem attentè audit, & Amen dicit. à v. 2. Lecta III. ex libro interpretes exponunt. v. 7. & 8. Posteà IV. dies sanctificatus convivando & gaudendo. à v. 9. V. Festum Tabernaculorum, juxta id, quod in Lege scriptum inventum est, celebratur cum gaudio magno, & quotidiana legis lectione. à v. 13.*
 <!-- p. 666 | phys 690 | good -->
-Congregati sunt universus populus, quasi vir unus, ad plateam, quæ (est) ante portam aquarum: dixeruntque Esræ, Scribæ, ut adferret librum Legis Mosis, quam præcepit JEHOVAH JIsraëli.
+Congregati sunt universus populus, quasi vir unus, ad plateam, quæ (est) ante portam aquarum: dixeruntque Esræ, Scribæ, ut adferret librum Legis Mosis, quam præcepit DOMINUS JIsraëli.
 2. Attulit itaque Esra Sacerdos Legem ante cœtum, à viro usque ad fœminam, & omnem intelligentem ad audiendum; in die primo mensis septimi:
 3. Legitque in eo ante plateam, quæ (est) ante portam aquarum, à luce usque ad medium diei, coràm viris & mulieribus, & intelligentibus: aures autem universi populi (attentæ erant) ad librum Legis.
 4. Stetit verò Esra Scriba super suggestu ligni, quem fecerunt huic negotio; stetitque juxta eum Matthithjah, & Schema, & Anajah, & Urijah, & Chilkijah, & Maasejah, ad dextram ejus; à sinistra autem ejus, Pedajah, & Mischael, & Malkijah & Chaschum, & Chaschbaddanah, Secharjah, Meschullam.
 5. Aperuitque Esra librum in oculis universi populi, quia supra universum populum fuit: & quum ille aperuit eum, stetit universus populus.
-6. Quum autem (finiens) benedixit Esra JEHOVÆ DEO Magno: responderunt universus populus, Amen, Amen, cum sublatione manuum suarum, incurvaveruntque se, & adorarunt JEHOVAM (in) facies versùs terram.
+6. Quum autem (finiens) benedixit Esra DOMINO DEO Magno: responderunt universus populus, Amen, Amen, cum sublatione manuum suarum, incurvaveruntque se, & adorarunt DOMINUM (in) facies versùs terram.
 7. Posteà Jeschua, & Bani, & Scherebjah, Jamin, Akkub, Schabbethaj, Hodijah, Maasejah, Kelita, Asarjah, Josabad, Chanan, Pelajah, & Levitæ, intelligere fecerunt populum Legem; cùm populus (adhuc esset) in statione sua:
 8. Ita ut legerint in libro, in Lege DEI, distinctè (textum,) & proposuerint sensum, & intelligere fecerint scripturam.
-9. Denique dixit Nechemjah, qui (est) Thirschatha, & Esra Sacerdos Scriba, & Levitæ, qui intelligere fecerunt populum, universo populo; Hic dies est sanctus JEHOVÆ DEO vestro: ne lugete, & ne flete; [flebant enim universus populus, quum audirent verba Legis.]
-10. Insuper dixit eis; ite, comedite pinguia, & bibite dulcia, & mittite portiones iis, quibus nihil paratum est: quia sanctus (est) hic dies Domino nostro: neque tristes estote, quia gaudium JEHOVÆ est robur vestrum.
+9. Denique dixit Nechemjah, qui (est) Thirschatha, & Esra Sacerdos Scriba, & Levitæ, qui intelligere fecerunt populum, universo populo; Hic dies est sanctus DOMINO DEO vestro: ne lugete, & ne flete; [flebant enim universus populus, quum audirent verba Legis.]
+10. Insuper dixit eis; ite, comedite pinguia, & bibite dulcia, & mittite portiones iis, quibus nihil paratum est: quia sanctus (est) hic dies Domino nostro: neque tristes estote, quia gaudium DOMINI est robur vestrum.
 11. Levitæ quoque silere faciebant universum populum, dicendo; Silete, quia dies hic sanctus (est:) itaque ne tristes sitis.
 12. Tùm abiverunt omnis populus ad comedendum, & ad bibendum, & ad mittendum portiones, & ad faciendum gaudium magnum: quòd intellexissent verba, quæ nota fecerant eis.
 13. Porrò die secundo congregata sunt Capita Patrum, de omni populo, Sacerdotibus & Levitis, ad Esram Scribam, & quidem ad attendendum ad verba Legis.
-14. Inveneruntque [a] scriptum in Lege, quam præcepit JEHOVAH per manum Mosis, ut habitent filii JIsraëlis in tabernaculis in festo, in mense septimo:
+14. Inveneruntque [a] scriptum in Lege, quam præcepit DOMINUS per manum Mosis, ut habitent filii JIsraëlis in tabernaculis in festo, in mense septimo:
 15. Et ut audiri faciant & transire vocem per omnes civitates suas, & per Hierosolymam, dicendo; exite in montem, & apportate folia oleæ, & folia ligni oleagini, & folia myrti, & folia palmarum, & folia ligni umbrosi, ad faciendum tabernacula, juxta quod scriptum (est.)
 16. Exiverunt itaque populus, & apportarunt, & fecerunt sibi tabernacula
 <!-- p. 667 | phys 691 | good -->
@@ -261,14 +261,14 @@ nacula, vir super tecto suo, & in vestibulis suis, & in atriis domus DEI; & in p
 18. Legit verò (Esra) in libro Legis DEI singulis diebus, à die primo usque ad diem ultimum, & fecerunt festum septem diebus: in die autem octavo (fuit) clausula pro more.
 
 ## CAP. IX.
-*Filij Jisraëlis I. congregati in jejunio & saccis se ab alienigenis separarunt: inq; libro Legis legerunt, confitentes & incurvantes se Jehove. à v. 1. Quibus II. Jeschua & Levitæ prolixas preces præeunt. à v. 4.*
+*Filij Jisraëlis I. congregati in jejunio & saccis se ab alienigenis separarunt: inq; libro Legis legerunt, confitentes & incurvantes se DOMINO. à v. 1. Quibus II. Jeschua & Levitæ prolixas preces præeunt. à v. 4.*
 Posteà in die vigesimo & quarto mensis hujus congregati sunt filii Jisraël, in jejunio & in saccis, & terra (erat) super illis.
 2. Separaruntque se semen Jisraël ab omnibus filiis alienigenæ: & steterunt, ac confessi sunt peccata sua, & iniquitates Patrum suorum.
-3. Deinde constiterunt super statione sua, & legerunt in libro Legis JEHOVÆ, DEI sui, quarta diei (parte:) & quarta (parte) confessi sunt, & incurvarunt se JEHOVÆ DEO suo.
-4. Surrexit autem super gradum Levitarum Jeschua, & Bani, Kadmiel, Schebanjah, Bunni, Scherebjah, Bani, Kenani: & clamarunt voce magna ad JEHOVAM DEUM suum.
-5. Dixeruntque Levitæ, Jeschua, & Kadmiel, Bani, Chaschabnejah, Scherebjah, Hodijah, Schebanjah, Pethachjah; Surgite, benedicite JEHOVÆ DEO vestro, à seculo in seculum, & (dicite;) benedicent quidem Nomini Gloriæ Tuæ, sed tamen exaltatum (est) supra omnem benedictionem & laudem.
-6. Tu Ipse (es) JEHOVAH solus: Tu fecisti cœlum, cœlum cœlorum, & omnem exercitum eorum; terram, & omne, quod super illa; maria & omne quod in iis: & Tu vivificas omnia illâ: exercitus autem cœlorum Tibi se incurvant.
-7. Tu Ipse (es) JEHOVAH DEUS, qui elegisti Abramum, & eduxisti [a] eum ex Ur Chaldæorum, & posuisti nomen ejus [b] Abraham.
+3. Deinde constiterunt super statione sua, & legerunt in libro Legis DOMINI, DEI sui, quarta diei (parte:) & quarta (parte) confessi sunt, & incurvarunt se DOMINO DEO suo.
+4. Surrexit autem super gradum Levitarum Jeschua, & Bani, Kadmiel, Schebanjah, Bunni, Scherebjah, Bani, Kenani: & clamarunt voce magna ad DOMINUM DEUM suum.
+5. Dixeruntque Levitæ, Jeschua, & Kadmiel, Bani, Chaschabnejah, Scherebjah, Hodijah, Schebanjah, Pethachjah; Surgite, benedicite DOMINO DEO vestro, à seculo in seculum, & (dicite;) benedicent quidem Nomini Gloriæ Tuæ, sed tamen exaltatum (est) supra omnem benedictionem & laudem.
+6. Tu Ipse (es) DOMINUS solus: Tu fecisti cœlum, cœlum cœlorum, & omnem exercitum eorum; terram, & omne, quod super illa; maria & omne quod in iis: & Tu vivificas omnia illâ: exercitus autem cœlorum Tibi se incurvant.
+7. Tu Ipse (es) DOMINUS DEUS, qui elegisti Abramum, & eduxisti [a] eum ex Ur Chaldæorum, & posuisti nomen ejus [b] Abraham.
 8. Invenisti autem cor ejus fidele coràm Te: unde pangendo (pepigisti) cum eo fœdus, ad dandum terram Canaanæi, Chitthæi, Emoræi, & Perisæi, & Jebusæi, & Girgaschæi; ad dandum (inquam) semini ejus: & confirmasti verba Tua; quia justus Tu (es.)
 9. Vidisti enim [c] afflictionem Patrum nostrorum in Ægypto, & clamorem eorum audivisti juxta mare Suph.
 10. Et dedisti signa & miracula in Pharaone & in omnibus servis ejus, & in omni populo terræ ejus; quia noveras, quòd violentia usi essent contra eos: itaque fecisti Tibi Nomen usque ad diem hunc.
@@ -336,13 +336,13 @@ CÆterùm post hoc omne nos pepigimus stabilitatem, & scripsimus: ac super obsig
 28. Malluch, Charim, Baanah.
 
 29. Reliquus autem populus, Sacerdotes, Levitæ, Janitores, Cantores, Nethinæi, & omnis separatus ex populis terrarum ad Legem DEI, uxores eorum, filii eorum, & filiæ eorum, omnis (inquam) qui sciens (erat, &) intelligens,
-30. Adjungebat se fratribus suis, potentibus suis, ita ut intrarent in execrationem & in juramentum (per verba concepta,) ituros in Lege DEI, quæ data est per manum Mosis, servi DEI; & observaturos ac facturos omnia præcepta JEHOVÆ Domini nostri, & judicia Ejus, & statuta Ejus.
+30. Adjungebat se fratribus suis, potentibus suis, ita ut intrarent in execrationem & in juramentum (per verba concepta,) ituros in Lege DEI, quæ data est per manum Mosis, servi DEI; & observaturos ac facturos omnia præcepta DOMINI Domini nostri, & judicia Ejus, & statuta Ejus.
 31. Et quod non daturi essemus filias nostras populis terræ, & filias eorum non accepturi filiis nostris.
 32. Et (quantum ad) populos terræ, adducentes merces, & quodcunque vendibile in die Sabbathi ad vendendum, (quòd) non emturi ab iis (quicquam) essemus in Sabbatho, & in die sancto: relicturique annum septimum, & omne debitum cujuscunque oneris.
 33. Constituimus etiam super nos præcepta, daturos super nos tertiam (partem) sicli in anno, in ministerium domus DEI nostri:
 34. Pro pane dispositionis, & oblatione jugis, & pro holocausto jugis, Sabbatorum (&) Mensium, juxta stata tempora, & pro sanctis & pro sacrificiis, pro peccato, ad expiandum super Jisraële, & (pro) omni opere domus DEI nostri.
-35. Sortesque jecimus super oblatione lignorum, Sacerdotes, Levitæ, & populus; ad adducendum ad domum DEI nostri, juxta domum Patrum nostrorum ad tempora destinata, singulis annis; ad accendendum super altari JEHOVÆ DEI nostri, secundùm quod [a] scriptum (est) in Lege.
-36. Atque ad adducendum primitias terræ nostræ, & primitias omnis fructus omnis ligni singulis annis ad domum JEHOVÆ.
+35. Sortesque jecimus super oblatione lignorum, Sacerdotes, Levitæ, & populus; ad adducendum ad domum DEI nostri, juxta domum Patrum nostrorum ad tempora destinata, singulis annis; ad accendendum super altari DOMINI DEI nostri, secundùm quod [a] scriptum (est) in Lege.
+36. Atque ad adducendum primitias terræ nostræ, & primitias omnis fructus omnis ligni singulis annis ad domum DOMINI.
 37. Et primogenita filiorum nostrorum, & bestiarum nostrarum, secundùm quod [b] scriptum (est) in Lege; inprimis primogenita armentorum nostrorum, & gregum nostrorum, ut adduceremus ad domum DEI nostri Sacerdotibus, ministrantibus in domo DEI nostri.
 38. (Ut)que primitias massarum nostrarum, & Thrumas nostras, & fructum omnis ligni, musti & olei, adduceremus Sacerdotibus ad cellas domus DEI nostri; decimas autem terræ nostræ Levitis: [qui Levitæ decimas colligere deberent in omnibus urbibus laboris nostri;
 39. Ita ut esset Sacerdos, filius Aaronis, cum Levitis, quum decimas colligerent Levitæ; Levitæque tollerent decimas decimarum in domum DEI nostri, ad cellas in domum thesauri:

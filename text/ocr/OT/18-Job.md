@@ -3,20 +3,20 @@
 <!-- p. (688) | phys 712 | good -->
 # IJOB.
 ## CAPUT I.
-*Commendatur I. Ijobi pietas, & felicitas quoad liberos & facultates. à. v. 1. II. Cura in expiandis & sanctificandis liberis convivantibus. à v. 4. Eum tamen III. Satanas apud Jehovam calumniatur, tanquam hypocritam. à v. 6. Et IV. potestatem in omnia, quæ habebat, obtinet à Jehovah. v 12. Unde V. Ijobo pereunt liberi. v. 13. 18. 19. boves & pueri. v. 14. 15. grex & pueri. v. 16. cameli & pueri. v. 17. super quibus omnibus tamen lugens impatientiâ non peccat. à v. 20.*
+*Commendatur I. Ijobi pietas, & felicitas quoad liberos & facultates. à. v. 1. II. Cura in expiandis & sanctificandis liberis convivantibus. à v. 4. Eum tamen III. Satanas apud DOMINUM calumniatur, tanquam hypocritam. à v. 6. Et IV. potestatem in omnia, quæ habebat, obtinet à DOMINO. v 12. Unde V. Ijobo pereunt liberi. v. 13. 18. 19. boves & pueri. v. 14. 15. grex & pueri. v. 16. cameli & pueri. v. 17. super quibus omnibus tamen lugens impatientiâ non peccat. à v. 20.*
 Vir fuit in terra Uz, Jjob nomen ejus: & fuit vir hic perfectus, & rectus, & timens DEI, & recedens à malo.
 2. Et nati fuerant illi septem filii, & tres filiæ.
 3. Et fuere pecuaria ejus, septem millia pecudum, & tria millia camelorum, & quingenta juga boum, & quingentæ asinæ, & famulitium multum valdè: & fuit vir hic magnus præ omnibus filiis orientis.
 4. Ibant autem filii ejus, & faciebant convivium, (in) domo viri, cujus dies (erat:) & mittebant & vocabant tres sorores suas, ad comedendum & bibendum secum.
 5. Fiebat autem, quando circumiverunt dies convivii: tùm misit Ijob, & sanctificavit illos, & surrexit manè sub matutam, & ascendere fecit holocausta (juxta) numerum omnium: quia dixit Ijob; fortè peccarunt filii mei, & maledixerunt DEO in corde suo: sic fecit Ijob omnibus diebus.
 
-6. Sed fuit dies, quo venerunt filii DEI, ad standum juxta JEHOVAM: & venit etiam Satan in medio eorum.
-7. Dixit ergò JEHOVAH ad Satanam; Unde venis? at respondit Satanas JEHOVÆ, & dixit; à vagando [a] per terram, & ab ambulando per eam.
-8. Tùm dixit JEHOVAH ad Satanam; num posuisti cor tuum super servum Meum Ijobum? quia non (est,) sicut ille, in terra, vir perfectus, & rectus, timens DEI, & recedens à malo.
-9. At respondit Satanas JEHOVÆ, & dixit; num gratis timet Ijobus DEUM?
+6. Sed fuit dies, quo venerunt filii DEI, ad standum juxta DOMINUM: & venit etiam Satan in medio eorum.
+7. Dixit ergò DOMINUS ad Satanam; Unde venis? at respondit Satanas DOMINO, & dixit; à vagando [a] per terram, & ab ambulando per eam.
+8. Tùm dixit DOMINUS ad Satanam; num posuisti cor tuum super servum Meum Ijobum? quia non (est,) sicut ille, in terra, vir perfectus, & rectus, timens DEI, & recedens à malo.
+9. At respondit Satanas DOMINO, & dixit; num gratis timet Ijobus DEUM?
 10. Nonne Tu sepsisti super ipso, & super domo ipsius, & super omnibus, quæ ipsi (sunt,) circumcirca? Operi manuum ipsius benedixisti? & pecus ejus multiplicatum est in terrâ?
 11. Verumenimverò mitte, age, manum Tuam, & tange omnia, quæ ipsi (sunt;) si non in faciem Tuam benedicat Tibi, (fac mihi hoc & istud.)
-12. Dixit itaque JEHOVAH ad Satanam; ecce, omnia, quæ ipsi (sunt, erunt) in manu tua: sed in ipsum ne mitte manum tuam. Ita exivit Satanas à-cum JEHOVAH.
+12. Dixit itaque DOMINUS ad Satanam; ecce, omnia, quæ ipsi (sunt, erunt) in manu tua: sed in ipsum ne mitte manum tuam. Ita exivit Satanas à-cum DOMINO.
 
 13. Pòst fuit dies, quo filii ipsius, & filiæ ipsius (fuerunt) comedentes & bibentes vinum, in domo fratris sui primogeniti.
 14. Sed nuntius venit ad Ijobum, & dixit; boves fuerunt arantes, & asinæ pascentes suis locis:
@@ -28,18 +28,18 @@ cœlo, & succendit gregem & pueros, & comedit illos: & ereptus sum tantùm ego s
 18. Adhuc hic loquens, cùm alius venit, & dixit; filii tui, & filiæ tuæ comedentes, & bibentes (erant) vinum in domo fratris sui primogeniti;
 19. Et ecce ventus magnus venit è transitu deserti, & attigit quatuor angulos domus, & cecidit super pueros, & mortui sunt: & ereptus sum tantùm ego solus ad annuntiandum tibi.
 20. Tùm surrexit Ijob, & scidit tunicam suam, & totondit caput suum, & cecidit in terram, & incurvavit se.
-21. Ac dixit; Nudus egressus sum [] ex utero matris meæ, & nudus revertar eò: JEHOVAH dedit, & JEHOVAH abstulit: sit nomen JEHOVÆ benedictum.
+21. Ac dixit; Nudus egressus sum [] ex utero matris meæ, & nudus revertar eò: DOMINUS dedit, & DOMINUS abstulit: sit nomen DOMINI benedictum.
 22. In omni hoc non peccavit Ijobus; neque reddidit absurditatem DEO.
 
 ## CAP. II.
-*Satanas I. iterùm calumniatur Ijobum apud Jehovam. à v. 1. A quo II. obtinet permissionem percutiendi Ijobum ulcere malo à pede ad verticem usque. à v. 6. Neq, tamen III. Ijobus peccavit impatientia; licet etiam ab uxore impatiente incitatus. à v. 8. Visitatus IV. à tribus amicis, cum illis in cinere sedit lugens & tacitus. à v. 11.*
-POsteà fuit dies, cùm venerunt filii DEI, ad standum juxta JEHOVAM: & venit etiam Satan in medio eorum, ad standum juxta JEHOVAM.
-2. Dixit ergò JEHOVAH ad Satanam; unde venis? Et respondit Satanas JEHOVÆ, & dixit; à vagando per terram, & ab ambulando per eam.
-3. Respondit autem JEHOVAH ad Satanam; num posuisti cor tuum super servum Meum Ijobum? quia non (est) sicut ille in terra, vir perfectus & rectus, timens DEI, & recedens à malo: Et adhuc firmiter tenet perfectionem suam, & (tu) incitasti Me, ut perderem eum frustrà.
-4. Tùm respondit Satanas JEHOVÆ, & dixit; Cutis pro cute, & omne, quod (est) viro, dabit pro anima sua.
+*Satanas I. iterùm calumniatur Ijobum apud DOMINUM. à v. 1. A quo II. obtinet permissionem percutiendi Ijobum ulcere malo à pede ad verticem usque. à v. 6. Neq, tamen III. Ijobus peccavit impatientia; licet etiam ab uxore impatiente incitatus. à v. 8. Visitatus IV. à tribus amicis, cum illis in cinere sedit lugens & tacitus. à v. 11.*
+POsteà fuit dies, cùm venerunt filii DEI, ad standum juxta DOMINUM: & venit etiam Satan in medio eorum, ad standum juxta DOMINUM.
+2. Dixit ergò DOMINUS ad Satanam; unde venis? Et respondit Satanas DOMINO, & dixit; à vagando per terram, & ab ambulando per eam.
+3. Respondit autem DOMINUS ad Satanam; num posuisti cor tuum super servum Meum Ijobum? quia non (est) sicut ille in terra, vir perfectus & rectus, timens DEI, & recedens à malo: Et adhuc firmiter tenet perfectionem suam, & (tu) incitasti Me, ut perderem eum frustrà.
+4. Tùm respondit Satanas DOMINO, & dixit; Cutis pro cute, & omne, quod (est) viro, dabit pro anima sua.
 5. Verùm mitte age manum Tuam, & tange os ejus, & carnem ejus: si non in faciem Tuam benedicet Tibi, (fac mihi hoc & istud.)
-6. Dixit ergò JEHOVAH ad Satanam; ecce, ille in manu tua; tantùm animam illius serva.
-7. Quare exivit Satanas à-cum faciebus JEHOVÆ, & percussit Ijobum ulcere malo, à planta pedis ejus usq; ad verticem ejus.
+6. Dixit ergò DOMINUS ad Satanam; ecce, ille in manu tua; tantùm animam illius serva.
+7. Quare exivit Satanas à-cum faciebus DOMINI, & percussit Ijobum ulcere malo, à planta pedis ejus usq; ad verticem ejus.
 8. Et accepit sibi testam ad scabendum se: & ipse sedebat in cinere.
 9. Dixit quidem ipsi uxor ipsius; (num) adhuc tu retines integritatem tuam? benedic DEO, & morere.
 10. Sed dixit ad eam; juxta loqui unius stultarum loqueris: etiam bonum accipiemus à DEO, & malum non accipiemus? in omni hoc non peccavit Ijob labiis suis.
@@ -320,7 +320,7 @@ ET respondit Ijob, & dixit;
 6. Tranquilla sunt tentoria vastatorum: & securitates (sunt) irritantibus DEUM: ei, qui portat DEUM in manu sua.
 7. Jam verò quære, quæso, bestias, & docebunt te: aut aves cœli, & annunciabunt tibi:
 8. Aut virgultum, terræ (quod est,) & docebit te: & narrabunt tibi pisces maris.
-9. Quis non novit ex his omnibus: quòd manus JEHOVÆ faciat (etiam) istud?
+9. Quis non novit ex his omnibus: quòd manus DOMINI faciat (etiam) istud?
 10. Cujus in manu (est) animâ omnis viventis, & spiritus omnis carnis viri.
 11. Nonne auris verba probat: & palato cibus sapit?
 12. In senibus (est) sapientia: & in longitudine dierum (est) intelligentia?
@@ -1083,8 +1083,8 @@ Etiam ad hoc trepidat cor meum, & subsilit è loco suo.
 24. Proptereà timebunt Eum homines: non respiciet ullos sapientes corde.
 
 ## CAP. XXXIIX.
-*Hoc Cap. XXXIIX. & seq. Cap. XXXIX. prior DEI sermo ad Ijobum comprehenditur. In quo notandus 1. ipse DEI sermo. Ejúsque 1. Exordium breve Cap. XXXIIX. v. 1. 2. 2. Propositio involuta: Tu Ijobe, malè contendis hactenus contra me super ordine ad salutem molesto &c. 3. Confirmatio prolixa, comparatione Jehovæ & Ijobi constans, in rebus, in quibus Ijobus sapientiam DEI nullo modo assequi queat. Ubi producuntur inimitabilia DEI opera. à v. 4. usq; ad sin. h. cap.*
-ET respondit JEHOVAH Ijobo è nube procellosa, & dixit;
+*Hoc Cap. XXXIIX. & seq. Cap. XXXIX. prior DEI sermo ad Ijobum comprehenditur. In quo notandus 1. ipse DEI sermo. Ejúsque 1. Exordium breve Cap. XXXIIX. v. 1. 2. 2. Propositio involuta: Tu Ijobe, malè contendis hactenus contra me super ordine ad salutem molesto &c. 3. Confirmatio prolixa, comparatione DOMINI & Ijobi constans, in rebus, in quibus Ijobus sapientiam DEI nullo modo assequi queat. Ubi producuntur inimitabilia DEI opera. à v. 4. usq; ad sin. h. cap.*
+ET respondit DOMINUS Ijobo è nube procellosa, & dixit;
 2. Quis hic obtenebrans consilium, in verbis, (quæ sunt) sine scientia?
 3. Accinge, quæso, sicut vir, lumbos tuos: interrogabo te, & notifica Mihi.
 4. Ubi fuisti, quum fundarem terram? indica, si nosti intelligentiam.
@@ -1163,9 +1163,9 @@ sua, & super pulvere calefacit illa.
 32. Inde pervestigat cibum: in longinquum oculi ejus prospiciunt.
 33. Et pulli ejus absorbent sanguinem: & in quo (loco) [b] cadavera (sunt,) ibi illa (est.)
 
-34. Et respondit JEHOVAH Ijobo, & dixit;
+34. Et respondit DOMINUS Ijobo, & dixit;
 35. Num contentioni cum Fulminatore (Omnipotente) (est) defensio? (num) arguens DEUM respondebit super hoc?
-36. Et respondit Ijobus JEHOVÆ, & dixit;
+36. Et respondit Ijobus DOMINO, & dixit;
 37. Ecce, levis fui: quid respondebo Tibi? manum meam ponam super os meum.
 38. Semel locutus sum, sed non respondebo (amplius:) & secunda vice, sed non addam.
 
@@ -1232,21 +1232,21 @@ Non(ne) crudelis (est,) quum (quis) excitat illum? & quis est, (qui) coràm Me c
 
 ## CAP. XLII.
 *In hoc Cap. XLII. & ult. continentur Tria. I. Ijobi ad sermonem posteriorem DEI responsio. v. 1. In quâ (1) agnoscit omnipotentiam divinam. v. 2. (2) confitetur suos errores. v. 3. 4. (3) celebrat patientiam & apparitionem DEI. v. 5. (4) aversatur errores. v 6. II. Acta DEI cum sociis Ijobi tribus, reconciliandis per Ijobum. à v. 7. III. Insecuta Ijobi felicitas. à v. 10. (1) quoad restitutionem auctoritatis. à v. 10. (2) bonorum. v. 10. 12. (3) liberorum. à v. 13. (4) quoad longævitatem. v. 16. (5) posteritatem. ibid. (6) mortem beatam. v. ult.*
-ET respondit Ijobus JEHOVÆ, & dixit;
+ET respondit Ijobus DOMINO, & dixit;
 2. Agnosco, quòd omnia possis, nec prohibeatur à Te (ulla) cogitatio:
 3. Quis ille (sit,) qui occultat consilium sine scientia: ideò enuntiavi, quæ non intelligebam; mirabilia præ me, quæ non sciebam, (dicens;)
 4. Audi, quæso, & ego loquar: interrogabo Te, & notifica mihi.
 5. Juxta auditum auris audivi Te: & nunc oculus meus vidit Te.
 6. Ideo aversor, & pœnitentiam ago, super pulvere & cinere.
 
-7. Et factum est, postquam locutus est JEHOVAH verba hæc ad Ijobum; & dixit JEHOVAH ad Eliphasum Themanitam; Exarsit ira Mea in te, & in duos socios tuos: quia non locuti estis de Me rectum, sicut servus Meus Ijobus.
+7. Et factum est, postquam locutus est DOMINUS verba hæc ad Ijobum; & dixit DOMINUS ad Eliphasum Themanitam; Exarsit ira Mea in te, & in duos socios tuos: quia non locuti estis de Me rectum, sicut servus Meus Ijobus.
 8. Nunc ergò sumite vobis septem juvencos, & septem arietes, & ite ad servum Meum, Ijobum, & offerte holocaustum pro vobis: & Ijobus, servus Meus, orabit pro vobis; quia, si facies ejus (aderunt,) accipiam, ut non faciam vobiscum (juxta) stultitiam (vestram:) quia non locuti estis de Me rectum, sicut servus Meus, Ijobus.
-9. Et iverunt Eliphasus Themanita, & Bildadus Schuchita, Zophar Naamathita, & fecerunt, quemadmodum locutus est ad eos JEHOVAH: & accepit JEHOVAH facies Ijobi.
-10. Et reduxit JEHOVAH captivitatem Ijobi, dum oravit pro socio suo: & addidit JEHOVAH omnia, quæ (erant) Ijobo, in duplum.
-11. Et venerunt ad eum omnes fratres ejus, & omnes sorores ejus, & omnes noscentes eum prius, & comederunt cum eo panem in domo ejus, & condoluerunt ei, & consolati sunt eum, super omni malo., quod adduxerat JEHOVAH super eum: & dederunt
+9. Et iverunt Eliphasus Themanita, & Bildadus Schuchita, Zophar Naamathita, & fecerunt, quemadmodum locutus est ad eos DOMINUS: & accepit DOMINUS facies Ijobi.
+10. Et reduxit DOMINUS captivitatem Ijobi, dum oravit pro socio suo: & addidit DOMINUS omnia, quæ (erant) Ijobo, in duplum.
+11. Et venerunt ad eum omnes fratres ejus, & omnes sorores ejus, & omnes noscentes eum prius, & comederunt cum eo panem in domo ejus, & condoluerunt ei, & consolati sunt eum, super omni malo., quod adduxerat DOMINUS super eum: & dederunt
 <!-- p. 727 | phys 751 | good -->
 ei vir Keschitam unam, & vir inaurem auri unam.
-12. Et JEHOVAH benedixit postremo Ijobi præ principio ejus: & fuit (fuerunt) ipsi quatuordecim millia gregis, & sex millia camelorum, & mille juga boum, & mille asinæ.
+12. Et DOMINUS benedixit postremo Ijobi præ principio ejus: & fuit (fuerunt) ipsi quatuordecim millia gregis, & sex millia camelorum, & mille juga boum, & mille asinæ.
 13. Et fuerunt illi septem filii, & tres filiæ.
 14. Et vocavit nomen primæ, Jemimah; & nomen secundæ, Keziah;
 & nomen tertiæ, Kæræn-haphuch.

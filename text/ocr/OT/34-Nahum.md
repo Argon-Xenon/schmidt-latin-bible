@@ -3,28 +3,28 @@
 <!-- p. 271 | phys 1167 | good -->
 # NACHUM,
 ## CAPUT I.
-*Partes Caput hoc habet quatuor. I. Est Inscriptio libri. v. 1. II. Continet descriptionem Jehovæ, tanquam vindicis severi, & boni valdè. à v. 2. III. Comminationem contra Nineven. à v. 8. IV. Consolationem Jisraëlis, inprimis de Novo Testamento. à v. 12.*
+*Partes Caput hoc habet quatuor. I. Est Inscriptio libri. v. 1. II. Continet descriptionem DOMINI, tanquam vindicis severi, & boni valdè. à v. 2. III. Comminationem contra Nineven. à v. 8. IV. Consolationem Jisraëlis, inprimis de Novo Testamento. à v. 12.*
 Prophetia (contra) Nineven: Liber visionis Nachumi Elkoschæi.
-2. DEUS zelotes & vindex (est) JEHOVAH: vindex (est) JEHOVAH, & magnus excandescentia: vindex (est) JEHOVAH hostium Suorum, & tenens Ipse (iram) inimicis Suis.
-3. JEHOVAH (quidem est) longanimis, & magnus virtute; non tamen (non mundum) pronuntiando pronuntiabit mundum: JEHOVÆ enim in procella & in tempestate via (est,) & nubes (est) pulvis pedum Ejus.
+2. DEUS zelotes & vindex (est) DOMINUS: vindex (est) DOMINUS, & magnus excandescentia: vindex (est) DOMINUS hostium Suorum, & tenens Ipse (iram) inimicis Suis.
+3. DOMINUS (quidem est) longanimis, & magnus virtute; non tamen (non mundum) pronuntiando pronuntiabit mundum: DOMINI enim in procella & in tempestate via (est,) & nubes (est) pulvis pedum Ejus.
 <!-- p. 272 | phys 1168 | good -->
 4. Increpans (est) [a] mare, & exiccat illud, ac omnia flumina arefacit: languescit Baschan & Carmel, & flos Libani languescit.
 5. Montes contremiscunt coram Ipso, & colles liquefiunt; combureturque terra coram Ipso, & orbis, ac omnes habitantes in illo.
 6. Coram indignatione Ejus quis consistet? aut quis stabit in excandescentia iræ Ejus? (nam) excandescentia Ejus effunditur sicut ignis, ut petræ evertantur coram Ipso.
-7. Bonus (verò) est JEHOVAH, ut sit propugnaculum in die angustiæ; & agnoscens sperantes in Ipso.
+7. Bonus (verò) est DOMINUS, ut sit propugnaculum in die angustiæ; & agnoscens sperantes in Ipso.
 8. Unde in inundatione supergrediente, consummationem faciet locum ejus, & inimicos Ipsius persequetur caligo.
-9. Quid cogitatis contra JEHOVAM? consummationem Ille (est) faciens: non stabit secundùm angustia.
+9. Quid cogitatis contra DOMINUM? consummationem Ille (est) faciens: non stabit secundùm angustia.
 10. Quum (fuerint) [b] usque (sicut) spinæ implexi, & sicut inebriari eorum inebriati, comedentur sicut palea arida, plenè:
-11. (Eò quòd) ex te exivit cogitans contra JEHOVAM malum, consiliarius Belial.
-12. Sic dixit JEHOVAH; si perfecti (eritis;) similiter etiam multi (eritis;) & (licet) adeò tonsi sint, transibit (jam:) & (licet) afflixerim te, non affligam te amplius.
+11. (Eò quòd) ex te exivit cogitans contra DOMINUM malum, consiliarius Belial.
+12. Sic dixit DOMINUS; si perfecti (eritis;) similiter etiam multi (eritis;) & (licet) adeò tonsi sint, transibit (jam:) & (licet) afflixerim te, non affligam te amplius.
 13. Sed nunc frangam jugum illius de-super te: & vincula tua revellam.
-14. Super te autem mandabit JEHOVAH; non disseminabitur de nomine tuo amplius (quisquam: sed) è domo DEI tui exscindam sculptile, & fusile ponam sepulcrum tuum, quòd levis factus fueris.
+14. Super te autem mandabit DOMINUS; non disseminabitur de nomine tuo amplius (quisquam: sed) è domo DEI tui exscindam sculptile, & fusile ponam sepulcrum tuum, quòd levis factus fueris.
 
 ## CAP. II.
 *Capitis hujus Partes duæ sunt. I. Est continuatio consolationis Israëlis & Jehuda de Novo Testamento. à v. 1. II. Prophetia contra Nineven, de expugnatione, direptione & interitu ejus. à v. 4.*
 EN! [a] super montibus pedes evangelizantis, proclamantis pacem, (dicentisq́;) Feriare, ô Jehudah, festa tua, redde vota tua; quia non addet amplius transire per te (vir) Belial, (sed) omnis excindetur.
 2. Ascendet (enim) dispergens coram faciebus tuis; custodiendo munitionem, speculando viam, confirmando lumbos, corroborando virtutem valdè.
-3. Quia restituet JEHOVAH excellentiam Jacobi, sicut (etiam) excellentiam JIsraëlis: eò quòd evacuarunt eos evacuantes, & palmites eorum perdiderunt.
+3. Quia restituet DOMINUS excellentiam Jacobi, sicut (etiam) excellentiam JIsraëlis: eò quòd evacuarunt eos evacuantes, & palmites eorum perdiderunt.
 4. (Ideò) clypeus fortium ejus (Belialis) rubicundus factus (est;) viri fortitudinis purpurati, in igne facularum currus (constitutus) in die, quo paravit se: abietes autem contremuerunt.
 5. In plateis insaniverunt currus (hostium,) discurrerunt in vicis: aspectus eorum sicut facum, sicut fulmina colliduntur.
 6. (Cùm) recordatur (quisq́;) magnificorum ejus, offendent in incessu suo; (cùm) festinant in murum ejus, jam promtus est obtegens.
@@ -37,14 +37,14 @@ aurum: nec (sit) finis apparatus; (finis) gloriæ ex omni vase (omnibus vasis) d
 11. Vacua, & evacuata, & exinanita (erit:) unde [b] cor liquefiet, & titubatio (erit) genuum, dolorque in omnibus lumbis; facies quoque omnium colligent atrorem.
 12. Ubi est habitaculum leonum, & pascuum leonum juvenum? ubi incessit leo, vetus leo, catulus leonis, nec terrens (eos?)
 13. O (qui es) leo rapiens satis pro catulis suis, & strangulans veteribus leænis suis, implensque præda cavernas suas, & habitacula sua rapto.
-14. Ecce, Ego contra te, dictum JEHOVÆ Zebaoth, & accendam fumo currum ejus; leones autem juvenes tuos comedet gladius: atque (sic) excindam è terra prædam tuam, nec audietur amplius vox nuntiorum tuorum.
+14. Ecce, Ego contra te, dictum DOMINI Zebaoth, & accendam fumo currum ejus; leones autem juvenes tuos comedet gladius: atque (sic) excindam è terra prædam tuam, nec audietur amplius vox nuntiorum tuorum.
 ## CAP. III.
-*Continuatur hoc Capite prophetia contra Nineven seu Assyriam, & graphicè describitur. I. Quoad peccata, sanguinolentiam & idololatriam: contra quæ se hostis præparat, & Jehovah insurgit. à v. 1. II. Quoad frustraneam resistentiam. à v. 12. III. Quoad interitum potentium, consiliariorum, & ipsius Regis. à v. 16.*
+*Continuatur hoc Capite prophetia contra Nineven seu Assyriam, & graphicè describitur. I. Quoad peccata, sanguinolentiam & idololatriam: contra quæ se hostis præparat, & DOMINUS insurgit. à v. 1. II. Quoad frustraneam resistentiam. à v. 12. III. Quoad interitum potentium, consiliariorum, & ipsius Regis. à v. 16.*
 VÆ [a] urbi sanguinum: tota (enim) mendacio (&) rapina plena (est;) nec recedet præda (inde.)
 2. Vox scuticæ (ibi est,) & vox sonitus rotæ: & equus hinniens, & currus saltitans.
 3. Eques ascendere faciens, & splendor gladii, & fulgor hastæ, & multitudo confossorum, & acervus cadaveris; nec finis (est) corporis, (ut) impingant in corpore eorum:
 4. Præ multitudine scortationum scorti, boni gratiâ, magistræ præstigiarum; vendentis gentes per scortationes suas, & familias per præstigias suas.
-5. (Ideò) ecce, [b] Ego contra te, dictum JEHOVÆ Zebaoth; & retegam fimbrias tuas super facies tuas, & ostendam gentibus nuditatem tuam, & regnis ignominiam tuam:
+5. (Ideò) ecce, [b] Ego contra te, dictum DOMINI Zebaoth; & retegam fimbrias tuas super facies tuas, & ostendam gentibus nuditatem tuam, & regnis ignominiam tuam:
 6. Projiciamque super te abominationes, & vilem faciam te; ac ponam te sicut stercus.
 7. Unde fiet: omnes videntes te, fugiet (quisq;) à te, dicetque; devastata est Nineve: quis condolebit ei? unde quæsiverim consolatores tibi?
 8. Num (enim) melior es, quam No Amonis, quæ habitat inter fluvios, (ut) aquæ (sint) circa eam: quæ (est) propugnaculum maris, (& vicissim) è mari (est) murus ejus?

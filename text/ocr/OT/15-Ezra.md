@@ -3,17 +3,17 @@
 <!-- p. 641 | phys 665 | good -->
 # ESRÆ.
 ## CAPUT I.
-*Cyrus I. excitatus à Spiritu Jehova promulgat voce & scripto reditum Judæorum in Hierosolymam. à v. 1. Ita II. Capita Patrum surgunt ad ascendendum. v. 5. Et III. manus eorum confirmantur. v. 6. Inprimis Rex Cyrus vasa sacra à Nebucadnezare abducta restituit. à v. 7.*
-IN anno primo [a] Cyri, Regis Persiæ, ut impleretur verbum JEHOVÆ ex ore [b] Jirmejæ, excitavit JEHOVAH spiritum Cyri, Regis Persiæ; ut pertransire faceret vocem per omne regnum suum, etiamque per scriptum, dicendo;
-2. Sic dixit Cyrus, Rex Persiæ; Omnia regna terræ dedit mihi JEHOVAH, DEUS cœlorum, & Hic mandavit mihi, ut ædificem Ipsi domum, in Hierosolyma, quæ in Jehudah (est).
+*Cyrus I. excitatus à Spiritu DOMINI promulgat voce & scripto reditum Judæorum in Hierosolymam. à v. 1. Ita II. Capita Patrum surgunt ad ascendendum. v. 5. Et III. manus eorum confirmantur. v. 6. Inprimis Rex Cyrus vasa sacra à Nebucadnezare abducta restituit. à v. 7.*
+IN anno primo [a] Cyri, Regis Persiæ, ut impleretur verbum DOMINI ex ore [b] Jirmejæ, excitavit DOMINUS spiritum Cyri, Regis Persiæ; ut pertransire faceret vocem per omne regnum suum, etiamque per scriptum, dicendo;
+2. Sic dixit Cyrus, Rex Persiæ; Omnia regna terræ dedit mihi DOMINUS, DEUS cœlorum, & Hic mandavit mihi, ut ædificem Ipsi domum, in Hierosolyma, quæ in Jehudah (est).
 3. Quis inter vos (est) de omni populo Ejus? sit DEUS ipsius cum ipso,
 <!-- p. 642 | phys 666 | good -->
-& ascendat in Hierosolymam, quæ in Jehudah (est,) & ædificet domum JEHOVÆ DEI Jisraëlis: [hic (est) DEUS, qui in Hierosolyma (est.)]
+& ascendat in Hierosolymam, quæ in Jehudah (est,) & ædificet domum DOMINI DEI Jisraëlis: [hic (est) DEUS, qui in Hierosolyma (est.)]
 4. Omnem namque residuum, ex omnibus locis, ubi ille peregrinatur, sublevábunt viri loci ejus argento, & auro, & opibus, & bestia: cum voluntaria oblatione pro domo DEI, quæ in Hierosolyma (est.)
 
-5. Surrexerunt ergò Capita Patrum, qui Jehudæ & Binjamini, & Sacerdotes, & Levitæ: quoad omnem, cujus excitavit DEUS spiritum, ut ascenderet, ad ædificandum domum JEHOVÆ, quæ in Hierosolyma (erat.)
+5. Surrexerunt ergò Capita Patrum, qui Jehudæ & Binjamini, & Sacerdotes, & Levitæ: quoad omnem, cujus excitavit DEUS spiritum, ut ascenderet, ad ædificandum domum DOMINI, quæ in Hierosolyma (erat.)
 6. Omnes autem circumjacentes confirmabant manus eorum vasis argenti, auro, opibus & bestia, & rebus pretiosis; præter omnem, (qui) voluntariè obtulit.
-7. Prætereà Rex Cyrus eduxit vasa domus JEHOVÆ, quæ abduxerat Nebucadnezar ex Hierosolyma, dederatque ea in domum DEI sui.
+7. Prætereà Rex Cyrus eduxit vasa domus DOMINI, quæ abduxerat Nebucadnezar ex Hierosolyma, dederatque ea in domum DEI sui.
 8. Eduxit, inquam, illa Cyrus Rex Persiæ, (quæ) sub manu Mithredati Thesaurarii; numeravitq ea Scheschbazáro, Principi, (qui) Jehudæ (erat.)
 9. Hic autem (est) numerus eorum: pelves auri, triginta; pelves argenti, mille; cultri, novem & viginti:
 10. Crateres auri, triginta; crateres argenti secundani, quadringenti & decem; vasa alia mille.
@@ -99,33 +99,33 @@ non potuerunt indicare domum Patrum suorum, & semen suum, num de Jisraële illi.
 65. Præter servos eorum & ancillas eorum; hi (erant) septies mille, trecenti, triginta & septem: (erant-) que illis Cantores & Cantatrices ducenti.
 66. Equi eorum, septingenti, triginta & sex: muli eorum, ducenti, quadraginta & quinque.
 67. Cameli eorum, quadringenti, triginta & quinque: asini, sex millia, septingenti & viginti.
-68. Cæterùm de capitibus Patrum, cùm venissent ad domum JEHOVÆ, quæ in Hierosolyma, voluntariò obtulerunt pro domo DEI, ad statuendum eam super sede sua:
+68. Cæterùm de capitibus Patrum, cùm venissent ad domum DOMINI, quæ in Hierosolyma, voluntariò obtulerunt pro domo DEI, ad statuendum eam super sede sua:
 69. Pro facultate suâ dederunt in thesaurum operis; Aurum, drachmarum sex myriades, & mille; argentumque, librarum quinque millia, & tunicas Sacerdotum centum.
 70. Habitarunt verò Sacerdotes, & Levitæ, & de populo, & Cantores, & Janitores, & Nethinæi in urbibus suis: omnisque (reliquus) Jisraël in urbibus suis.
 
 ## CAP. III.
-*Mense septimo, congregato ad Hierosolymam populo. I. Jeschua & Serubbabel constituunt altare, ac matutina & vespertina offerunt. à v. 1. II. Festum Tabernaculorum faciunt. à v. 4. III. Fundamenta Templi jaciunt. à v. 6. IV. Super fundatione Templi Jehovam laudant cum toto populo. à v. 10.*
+*Mense septimo, congregato ad Hierosolymam populo. I. Jeschua & Serubbabel constituunt altare, ac matutina & vespertina offerunt. à v. 1. II. Festum Tabernaculorum faciunt. à v. 4. III. Fundamenta Templi jaciunt. à v. 6. IV. Super fundatione Templi DOMINUM laudant cum toto populo. à v. 10.*
 CUm autem advenisset mensis septimus, & filii Jisraëlis (essent) in urbibus (suis:) congregati sunt populus, sicut vir unus, ad Hierosolymam.
 2. Ubi surrexit Jeschua, filius Jozadak, & fratres ejus Sacerdotes, & Serubbabel, filius Schealthielis, ac fratres ejus, ædificaruntque altare DEI Jisraëlis, ad offerendum super eo holocausta, juxta quod [a] scriptum in Lege Mosis, viri DEI.
-3. Constituerunt, inquam, altare super basibus suis; quia propter timorem super iis (existentem) à populis terrarum (ita oportebat fieri:) ac obtulerunt super eo holocausta JEHOVÆ, holocausta matutina & vespertina.
+3. Constituerunt, inquam, altare super basibus suis; quia propter timorem super iis (existentem) à populis terrarum (ita oportebat fieri:) ac obtulerunt super eo holocausta DOMINO, holocausta matutina & vespertina.
 4. Feceruntque festum [b] Tabernaculorum, juxta quod scriptum; & holocaustum diei in die (suo,) in numero (debito) juxta morem, verbum diei in die suo.
-5. Posteà verò holocaustum juge, & pro mensibus, & pro omnibus statis temporibus JEHOVÆ sanctificatis; & pro omni, qui voluntariò obtulit oblationem voluntariam JEHOVÆ.
-6. A die primo mensis septimi, inceperunt offerre holocausta JEHOVÆ: Templum tamen JEHOVÆ nondum fundatum erat.
+5. Posteà verò holocaustum juge, & pro mensibus, & pro omnibus statis temporibus DOMINI sanctificatis; & pro omni, qui voluntariò obtulit oblationem voluntariam DOMINO.
+6. A die primo mensis septimi, inceperunt offerre holocausta DOMINO: Templum tamen DOMINI nondum fundatum erat.
 7. Dederunt ergò argentum cæsoribus & fabris, & cibum potumque, atque oleum, Zidoniis & Tyriis, ad apportandum ligna cedrorum de Libano
 <!-- p. 645 | phys 669 | good -->
 ad mare Japho, juxta indulgentiam Cyri, Regis Persarum, super iis.
-8. In anno verò secundo, ex quo venerunt ad domum DEI Hierosolymam, in mense secundo, cœperunt Serubbabel, filius Schealthielis, & Jeschua, filius Jozadak, & reliqui fratres eorum, Sacerdotes & Levitæ, & omnes, qui venerunt de captivitate Hierosolymam, constitueruntq; Levitas, à filio viginti annorum & supra, præesse operi domus JEHOVÆ.
+8. In anno verò secundo, ex quo venerunt ad domum DEI Hierosolymam, in mense secundo, cœperunt Serubbabel, filius Schealthielis, & Jeschua, filius Jozadak, & reliqui fratres eorum, Sacerdotes & Levitæ, & omnes, qui venerunt de captivitate Hierosolymam, constitueruntq; Levitas, à filio viginti annorum & supra, præesse operi domus DOMINI.
 9. Surrexit enim Jeschua, filii ejus, & fratres ejus; Kadmiel & filii ejus, filii Jehudæ, sicut unus, ut præessent facientibus opus in domo DEI: (item) filii Chenadad, filii eorum, & fratres eorum, Levitæ.
-10. Fundarunt itaque ædificantes Templum JEHOVÆ, ac constituerunt Sacerdotes vestitos cum tubis; Levitasque, filios Asaph, cum cymbalis, ad laudandum JEHOVAM, juxta manus (ordinationes) Davidis Regis Jisraëlis.
-11. Responderunt autem in laudando & confitendo JEHOVÆ, quòd bonus, quòd in æternum misericordia Ejus super Jisraëlem: ac omnis populus vociferabantur vociferatione magna, quum laudarent JEHOVAM, super eo, quòd fundata esset domus JEHOVÆ.
+10. Fundarunt itaque ædificantes Templum DOMINI, ac constituerunt Sacerdotes vestitos cum tubis; Levitasque, filios Asaph, cum cymbalis, ad laudandum DOMINUM, juxta manus (ordinationes) Davidis Regis Jisraëlis.
+11. Responderunt autem in laudando & confitendo DOMINO, quòd bonus, quòd in æternum misericordia Ejus super Jisraëlem: ac omnis populus vociferabantur vociferatione magna, quum laudarent DOMINUM, super eo, quòd fundata esset domus DOMINI.
 12. Sed multi de Sacerdotibus, & Levitis, & Capitibus Patrum Senibus, qui viderunt domum priorem in fundamento suo, hæc (autem) domus in oculis eorum (erat,) flebant voce magnâ: adeò ut licet multi (essent) in vociferatione, (&) in lætitiâ, ad extollendum vocem;
 13. Populus tamen non dignoscerent vocem vociferationis lætitiæ, à voce fletus populi; etiamsi populus vociferaretur vociferatione magnâ, ut vox audiretur usque in longinquum.
 
 ## CAP. IV.
 *Hostes offerunt I. Serubbabeli & Jeschuæ communem operam in ædificatione Templi. à v. 1. Qui II. eam illis negant. v. 3. Unde III. Judæos in ædificatione perturbant usq; ad annum secundum Darij. v. 4. 5. Ita IV. ut eos apud Achaschveroschum scripto accusaverint. v. 6. Itemq; V. prolixâ epistola idem fecerint apud Arthachschaschtham. à v. 7. A quo VI. rescriptum inhibitorium impetrarunt. à v. 17. Unde VII. cessat opus ædificandi Templi usque in annum secundum Darij. v. 23. 24.*
-CUm verò audivissent hostes Jehudæ, & Binjaminis, quòd filii migrationis ædificarent templum JEHOVÆ DEO Jisraëlis;
+CUm verò audivissent hostes Jehudæ, & Binjaminis, quòd filii migrationis ædificarent templum DOMINO DEO Jisraëlis;
 2. Accesserunt ad Serubbabelem, & ad Capita Patrum; dixeruntque iis; ædificabimus vobiscum; quia sicut vos quæremus DEUM vestrum; neque enim nos sacrificavimus (Diis alienis) à diebus Esar-Chaddonis, Regis Assyriæ, qui ascendere fecit nos huc.
-3. Sed dixerunt illis Serubbabel, & Jeschua & reliqua Capita Patrum, (qui) Jisraëli (erant,) nihil vobis & nobis (commune,) ad ædificandum domum DEI nostri: sed nos seorsim ædificabimus JEHOVÆ DEO Jisraëlis: sicut præcepit nobis Rex Cyrus, Rex Persiæ.
+3. Sed dixerunt illis Serubbabel, & Jeschua & reliqua Capita Patrum, (qui) Jisraëli (erant,) nihil vobis & nobis (commune,) ad ædificandum domum DEI nostri: sed nos seorsim ædificabimus DOMINO DEO Jisraëlis: sicut præcepit nobis Rex Cyrus, Rex Persiæ.
 4. Sed & populus terræ remissas faciebat manus populi Jehudæ, & perturbabat eos in ædificando.
 5. Conducebantque contra eos consiliarios, ad irritum reddendum consilium eorum, omnibus diebus Cyri, Regis Persiæ, usque ad regnum Darii, Regis Persiæ.
 6. Quin etiam in regno Achaschveroschi, in initio regni ejus, scripserunt accusationem contra habitatores Jehudæ & Hierosolymæ.
@@ -198,24 +198,24 @@ DEI Jisraëlis, & ex decreto Cyri, & Darii, & Arthachschaschthæ, Regis Persiæ.
 18. Constituerunt autem Sacerdotes in classibus suis, & Levitas in divisionibus suis, super opere DEI, qui in Hierosolyma, juxta [b] præscriptum libri Mosis.
 19. Deinde fecerunt filii migrationis [c] Pascha, in quarto decimo (die) mensis primi.
 20. Quia sanctificarunt se Sacerdotes & Levitæ sicut unus; omnes erant mundi: mactarunt autem Pascha pro omnibus filiis migrationis, & pro fratribus suis Sacerdotibus, & pro se.
-21. Ita comederunt filii Jisraël, qui reversi erant ex migratione, & omnis qui separaverat se ab immunditie gentium terræ ad ipsos; ad quærendum JEHOVAM, DEUM Jisraëlis.
-22. Sed & celebrarunt festum azymorum septem diebus cum gaudio: quia gaudium fecit ipsis JEHOVAH, dum convertit cor Regis Assyriæ ad eos, ad confirmandum manus eorum in opere domus DEI, DEI Jisraëlis.
+21. Ita comederunt filii Jisraël, qui reversi erant ex migratione, & omnis qui separaverat se ab immunditie gentium terræ ad ipsos; ad quærendum DOMINUM, DEUM Jisraëlis.
+22. Sed & celebrarunt festum azymorum septem diebus cum gaudio: quia gaudium fecit ipsis DOMINUS, dum convertit cor Regis Assyriæ ad eos, ad confirmandum manus eorum in opere domus DEI, DEI Jisraëlis.
 
 ## CAP. VII.
-*Esra I. Scriba cum decreto Regis Arthachschaschthæ è Babel Hierosolymam cum magno comitatu ascendit, & eò feliciter pervenit. à v. 1. Regium autem II decretum prolixum exponitur à v. 11. III. Pro quibus omnibus Esra Jehova, DEO Jisraëlis, gratias pias agit. à v. 27.*
+*Esra I. Scriba cum decreto Regis Arthachschaschthæ è Babel Hierosolymam cum magno comitatu ascendit, & eò feliciter pervenit. à v. 1. Regium autem II decretum prolixum exponitur à v. 11. III. Pro quibus omnibus Esra DOMINO, DEO Jisraëlis, gratias pias agit. à v. 27.*
 POst autem verba hæc (res has) in regno Arthachschaschthæ, Regis Persiæ, Esra filius Serajæ, filii Asarjæ, filii Chilkijæ:
 2. Filii Schallum, filii Zadok, filii Achitub:
 3. Filii Amarjæ, filii Asarjæ, filii Merajoth:
 4. Filii Serachjæ, filii Ussi, filii Bukki:
 5. Filii Abischuæ, filii Pinechasi, filii Eleasar, filii Aharonis Sacerdotis primarii:
-6. Hic (inquam) Esra ascendit è Babel [ (erat) autem ille Scriba velox in lege Mosis, quam dedit JEHOVAH, DEUS Jisraëlis: ] Dedit verò ei Rex, juxta manum JEHOVÆ, DEI ejus, super eo, omnem petitionem ejus.
+6. Hic (inquam) Esra ascendit è Babel [ (erat) autem ille Scriba velox in lege Mosis, quam dedit DOMINUS, DEUS Jisraëlis: ] Dedit verò ei Rex, juxta manum DOMINI, DEI ejus, super eo, omnem petitionem ejus.
 7. Ascenderuntque de filiis Jisraëlis, & de Sacerdotibus, & Levitis, & Cantoribus, & Janitoribus, & Nethinæis in Hierosolymam, in anno septimo Arthachschaschthæ Regis.
 8. Venit autem Hierosolymam in mense quinto: [ hic (erat) idem annus septimus Regis. ]
 9. Nam in primo (die) mensis primi [ hic (est) Jehud ] ascensus (factus est) ex Babel: in (die) verò primo mensis quinti venit Hierosolymam, juxta manum DEI ipsius bonam super ipso.
-10. Quoniam Esra comparaverat cor suum, ad quærendum legem JEHOVÆ, & ad faciendum; & ad docendum in Jisraële statutum & judicium.
+10. Quoniam Esra comparaverat cor suum, ad quærendum legem DOMINI, & ad faciendum; & ad docendum in Jisraële statutum & judicium.
 11. Cæterùm hoc (est) exemplum epistolæ, quam dedit Rex Arthachschastha Esræ Sacerdoti, Scribæ; scribenti (scilicet) verba præceptorum
 <!-- p. 650 | phys 674 | good -->
-JEHOVÆ, & statuta Ejus super Jisraëlem.
+DOMINI, & statuta Ejus super Jisraëlem.
 12. Arthachschastha Rex Regum Esræ Sacerdoti, Scribæ Legis DEI cœlorum perfecto, & cætera:
 13. A me dispositum est decretum, ut omnis, qui spontè voluerit in regno meo de populo Jisraël, & Sacerdotibus ejus, & Levitis (ejus,) abire Hierosolymam tecum, abeat.
 14. Quandoquidem à Rege, & septem Consiliariis ejus (es) legatus, ad visitandum Jehudam & Hierosolymam, juxta Legem DEI tui, quæ in manu tua (est:)
@@ -231,8 +231,8 @@ JEHOVÆ, & statuta Ejus super Jisraëlem.
 24. Porrò vobis notum facientes (sumus,) quòd, (quantum ad) omnes Sacerdotes & Levitas, Cantores, Janitores, Nethinæos, & ministros domus DEI hujus; Canonem, tributum & vectigal non liceat imponere illis.
 25. Tu denique Esra, juxta sapientiam DEI tui, quæ in manu tua (est,) constitue judices & litium decisores, qui judicent omnem populum, qui in transitu fluvii (Euphratis) (est,) quotquot noverint Leges DEI tui; qui verò non noverit, informabitis (eum.)
 26. Quisquis verò non fecerit Legem DEI tui, & Legem Regis ocyus, judicium sumetur de eo, sive ad mortem, sive ad eradicandum, sive ad puniendum opibus, & vinculis.
-27. Benedictus JEHOVAH, DEUS Patrum nostrorum, qui dedit tale quid in cor Regis, ad exornandum domum JEHOVÆ, quæ in Hierosolyma (est:)
-28. Et super me inclinavit gratiam coràm Rege & Consiliariis ejus, & omnibus Principibus Regis potentibus! Ego verò confirmatus sum juxta manum JEHOVÆ, DEI mei, super me, & collegi de Jisraële Capita ad ascendendum mecum.
+27. Benedictus DOMINUS, DEUS Patrum nostrorum, qui dedit tale quid in cor Regis, ad exornandum domum DOMINI, quæ in Hierosolyma (est:)
+28. Et super me inclinavit gratiam coràm Rege & Consiliariis ejus, & omnibus Principibus Regis potentibus! Ego verò confirmatus sum juxta manum DOMINI, DEI mei, super me, & collegi de Jisraële Capita ad ascendendum mecum.
 
 <!-- p. 651 | phys 675 | good -->
 ## CAP. IIX.
@@ -267,14 +267,14 @@ exercitum & equites, ad juvandum nos contra hostem in via: eò quòd dixeramus R
 25. Appendique illis argentum, & aurum, & vasa; Thrumam domus DEI nostri, quam sustulerant Rex, & Consiliarii ejus, & Principes ejus, & omnes Jisraëlitæ, qui inventi erant.
 26. Appendi, inquam, super manum illorum; argentum, talenta sexcenta & quinquaginta; & vasa argenti, centum talenta; aurum centum talenta.
 27. Item, crateres auri, viginti, drachmarum mille; & vasa æris splendidi boni duo, desiderabilia sicut aurum.
-28. Dixi verò ad eos; vos (estis) sanctitas JEHOVÆ, & vasa (sunt) sanctitas: argentum autem & aurum (sunt) voluntaria oblatio JEHOVÆ DEO Patrum vestrorum,
-29. Diligentes ergò estote & custodite, donec appendatis coràm Principibus Sacerdotum, & Levitarum, & principibus Patrum Jisraëlis in Hierosolyma; in cubicula domus JEHOVÆ.
+28. Dixi verò ad eos; vos (estis) sanctitas DOMINI, & vasa (sunt) sanctitas: argentum autem & aurum (sunt) voluntaria oblatio DOMINO DEO Patrum vestrorum,
+29. Diligentes ergò estote & custodite, donec appendatis coràm Principibus Sacerdotum, & Levitarum, & principibus Patrum Jisraëlis in Hierosolyma; in cubicula domus DOMINI.
 30. Ita acceperunt Sacerdotes & Levitæ pondus argenti & auri & vasorum; ad adducendum Hierosolymam ad domum DEI nostri.
 31. Cæterùm profecti sumus à flumine Ahava, in duodecimo (die) mensis primi, ad eundum Hierosolymam: & manus DEI nostri fuit super nobis, eripuitque nos è manu hostis & insidiatoris super viâ.
 32. Cùmque venimus Hierosolymam, sedimus ibi dies tres.
 33. In quarto autem die appendimus argentum & aurum & vasa in domo DEI nostri super manum Meremoth, filii Urijæ, Sacerdotis; & cum eo Eleasar, filius Pinechasi: cumque his Josabad, filius Jeschuæ, & Noadjah, filius Binnuj, Levitæ.
 34. In numero, in pondere, (quod) omnibus (erat:) scriptumque omne pondus est in tempore hoc.
-35. Qui (verò) venerunt ex captivitate, filii migrationis, obtulerunt holocausta DEO Jisraëlis, juvencos duodecim pro toto Jisraële; arietes nonaginta & sex; agnos septuaginta & septem; hircos peccati (sacrificij pro peccato) duodecim: omnia (in) holocaustum JEHOVÆ.
+35. Qui (verò) venerunt ex captivitate, filii migrationis, obtulerunt holocausta DEO Jisraëlis, juvencos duodecim pro toto Jisraële; arietes nonaginta & sex; agnos septuaginta & septem; hircos peccati (sacrificij pro peccato) duodecim: omnia (in) holocaustum DOMINO.
 36. Dederuntque mandata Regis Satrapis Regis & præfectis trans fluvium (Euphratem:) qui adjuverunt populum, & domum DEI.
 
 ## CAP. IX.
@@ -284,17 +284,17 @@ Postquam verò perfecta sunt ista, accesserunt ad me Principes, dicendo; Non sep
 2. Quia acceperunt de filiabus eorum sibi & filiis suis; mixtique sunt semen sanctitatis cum populis terrarum: manus autem principum & antistitum fuit, in prævaricatione hac, prima.
 3. Cùm ergò audirem verbum hoc, discidi vestem meam, & tunicam meam, & evulsi de crine capitis mei, & barbæ meæ; sedique desolatus.
 4. Tùm ad me congregati sunt omnis timens verba DEI Jisraëlis, super prævaricatione migrationis: ego verò sedi desolatus usque ad oblationem vesperæ.
-5. At in oblatione vesperæ surrexi à jejunio meo, in descissione tamen vestis meæ & tunicæ meæ; incurvavique me super genua mea, & expandi manus meas ad JEHOVAM, DEUM meum.
+5. At in oblatione vesperæ surrexi à jejunio meo, in descissione tamen vestis meæ & tunicæ meæ; incurvavique me super genua mea, & expandi manus meas ad DOMINUM, DEUM meum.
 6. Ac dixi; DEUS mi, pudet me, & erubesco attollere, DEUS mi, facies meas ad Te: quia iniquitates nostræ multiplicatæ sunt sursum supra caput, & reatus noster magnus est usq; ad cœlum.
 7. A diebus Patrum nostrorum nos in reatu magno (sumus,) usque ad diem hunc: & propter iniquitates nostras traditi sumus nos, Reges nostri, Sacerdotes nostri in manum Regum terrarum, in gladium (cædem,) in captivitatem, & in prædam, & in pudorem facierum, sicut die hoc.
-8. Jam quidem sicut parùm momenti facta est misericordia à-cum JEHOVAH, DEO nostro, ut reliquerit nobis evasionem, & ut dederit nobis clavum in loco sanctitatis Ejus, illuminaveritque oculos nostros DEUS noster, & dederit nobis reviviscentiam aliqualem in servitute nostra.
+8. Jam quidem sicut parùm momenti facta est misericordia à-cum DOMINO, DEO nostro, ut reliquerit nobis evasionem, & ut dederit nobis clavum in loco sanctitatis Ejus, illuminaveritque oculos nostros DEUS noster, & dederit nobis reviviscentiam aliqualem in servitute nostra.
 9. Quia servi nos, & in servitute nostra non deseruit nos DEUS noster; verùm inclinavit super nos benignitatem coràm Regibus Persiæ, ut daret nobis reviviscentiam, ad erigendum domum DEI nostri, & ad restituendum vastitates ejus, dandumque nobis maceriam in Jehudah & in Hierosolyma.
 10. Sed nunc quid dicemus, DEUS noster, post istud? quoniam deseruimus præcepta Tua:
 11. Quæ præcepisti per manum servorum Tuorum, Prophetarum, [a] dicendo; Terra, (ad) quam vos venitis ad possidendum eam, est terra abominationis, per abominationem populorum terrarum; per abominationes eorum, quibus impleverunt eam ab ore ad os, per immunditiem eorum.
 12. Jam itaque filias vestras ne detis filiis eorum: & filias eorum ne accipiatis filiis vestris; neque quæratis pacem eorum, & bonum eorum, usq; in seculum: ut confirmemini, & comedatis bonum terræ, & hæreditare faciatis filios vestros usque in seculum.
 13. Post ergò omne, quod venit super nos, propter opera nostra mala, & propter reatum nostrum magnum: [quia Tu, DEUS noster, inhibuisti infra iniquitatem nostram, & dedisti nobis evasionem, sicut hanc:]
 14. Num revertemur ad irrita reddenda præcepta Tua, & ad contrahendam affinitatem cum populis abominationum his? nonne irasceris contra nos usque ad consumtionem? ut non (sint nobis) reliquiæ & evasio?
-15. JEHOVAH, DEUS Jisraëlis, justus Tu (es;) quia relicti sumus evasio, sicut die hoc: ecce nos (sumus) coràm te in reatu nostro; quia non (est) consistere coràm te propter hoc.
+15. DOMINE, DEUS Jisraëlis, justus Tu (es;) quia relicti sumus evasio, sicut die hoc: ecce nos (sumus) coràm te in reatu nostro; quia non (est) consistere coràm te propter hoc.
 
 <!-- p. 654 | phys 678 | good -->
 ## CAP. X.
@@ -309,7 +309,7 @@ VErùm cùm oraret Esra, & cùm confiteretur idem flens, & jaceret ante domum DE
 8. Et (ut) omnis, qui non veniret intra tres dies, juxta consilium Principum & Seniorum, devoveretur omnis substantia ejus; ipse autem separaretur à cœtu migrationis:
 9. Congregati sunt omnes viri Jehudæ & Binjaminis Hierosolymam intra tres dies [erat (autem) mensis nonus in vigesimo (die) mensis;] sederuntque omnis populus in platea domus DEI, trepidantes super verbo, & ob pluvias.
 10. Tùm surrexit Esra Sacerdos, & dixit ad eos; Vos prævaricati estis, dum cohabitare fecistis mulieres alienas; ad addendum super reatum Jisraëlis.
-11. Jam ergò date confessionem JEHOVÆ, DEO Patrum vestrorum, & facite voluntatem Ejus, ita ut separetis vos à populis terræ, & à mulieribus alienis (exteris.)
+11. Jam ergò date confessionem DOMINO, DEO Patrum vestrorum, & facite voluntatem Ejus, ita ut separetis vos à populis terræ, & à mulieribus alienis (exteris.)
 12. Cui responderunt omnis cœtus, dixeruntque voce magna; Ita, juxta verbum tuum super nobis (est) facere.
 13. Verùm populus multus (est,) & tempus (est tempus) pluviarum, ut non facultas (sit) consistere in platea; insuper opus (est,) non pro uno die, nec pro duobus: quia multiplicavimus prævaricari in verbo hoc (hac re.)
 14. Consistant ergò Principes nostri pro omni cœtu; omnis autem, qui in civitatibus nostris, qui cohabitare fecerit mulieres alienas, veniat ad tempora definita, cumque his Seniores urbis & urbis, & judices ejus; usque dum reverti faciamus excandescentiam iræ DEI nostri à nobis, usque ad verbum hoc.

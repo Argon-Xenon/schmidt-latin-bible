@@ -16,11 +16,11 @@ Factum est autem post mortem Schaulis: cùm David reversus esset à percutiendo 
 9. Dixit ergò ad me; sta, quæso, contra me, & occide me; quia prohibuit me lorica; unde adhucdum anima mea (est) in me.
 10. Quare steti contra eum, & occidi eum: noveram enim, quòd non victurus esset, post casum ipsius: accepi tamen coronam, quæ super capite ejus, & armillam, quæ super brachio ejus, adduxique ea ad Dominum meum huc.
 11. Tùm apprehendit David vestes suas, & rupit eas: itemque omnes viri, qui cum ipso.
-12. Luxeruntque & fleverunt, & jejunaverunt usque ad vesperam; super Schaule & super Jonathane, filio ejus, & super populo JEHOVÆ, & super domo Jisraëlis; quòd cecidissent gladio.
+12. Luxeruntque & fleverunt, & jejunaverunt usque ad vesperam; super Schaule & super Jonathane, filio ejus, & super populo DOMINI, & super domo Jisraëlis; quòd cecidissent gladio.
 13. Mox dixit David ad puerum annuntiantem ipsi; Unde tu (es?) qui dixit; filius viri, peregrini Amalekitæ, ego.
-14. Porrò dixit ad eum David; quomodo [a] non abhorruisti mittere manum tuam ad perdendum Unctum JEHOVÆ?
+14. Porrò dixit ad eum David; quomodo [a] non abhorruisti mittere manum tuam ad perdendum Unctum DOMINI?
 15. Ideò vocavit David unum de pueris, dixitque; accede, irrue in eum: qui percussit eum, ut mortuus sit.
-16. Dixit namque ad eum David; sanguis tuus (sit) super capite tuo; quoniam os tuum respondit contra te, dicendo; Ego occidi Unctum JEHOVÆ.
+16. Dixit namque ad eum David; sanguis tuus (sit) super capite tuo; quoniam os tuum respondit contra te, dicendo; Ego occidi Unctum DOMINI.
 <!-- p. 420 | phys 444 | good -->
 17. Posteà lamentatus est David hanc lamentationem, super Schaule, & super Jonathane, filio ejus;
 18. Inscripsitque; Ad docendum filios Jehuda arcum. Ecce, scripta (est) super libro Jaschar (h. e. Recti.)
@@ -35,13 +35,13 @@ Factum est autem post mortem Schaulis: cùm David reversus esset à percutiendo 
 27. Quomodo ceciderunt heroës, & perierunt arma prælii?
 
 ## CAP. II.
-*David I. juxta responsum Jehovæ in Chebronem ascendit: ubi Rex ungitur super domum Jehuda. à v. 1. Idem II. missis legatis, Jabeschitis ob sepultum Schaulem & filios benedicit, suamq; offert gratiam. à v. 5. Sed III. Abnerus reliquo JIsraëli persuadet, & dat Regem Ischboschethum. à v. 8. Posteà IV. prælium fit inter Abnerum provocantem, & Joabum vincentem. à v. 12. In quo V. Asahel pertinaciter persequens ab Abnero fugiente occiditur. à v. 18. Tandem V. Abnerus inducias petens consequitur: & utrinque disceditur. à v. 25.*
-Factum posteà est, ut interrogaverit David JEHOVAM, dicendo; Num ascendere debeo in unam urbium Jehuda? Dixit autem JEHOVAH ad eum; ascende. Porrò dixit David; quorsum ascendere debeo? tùm dixit; in Chebronem.
+*David I. juxta responsum DOMINI in Chebronem ascendit: ubi Rex ungitur super domum Jehuda. à v. 1. Idem II. missis legatis, Jabeschitis ob sepultum Schaulem & filios benedicit, suamq; offert gratiam. à v. 5. Sed III. Abnerus reliquo JIsraëli persuadet, & dat Regem Ischboschethum. à v. 8. Posteà IV. prælium fit inter Abnerum provocantem, & Joabum vincentem. à v. 12. In quo V. Asahel pertinaciter persequens ab Abnero fugiente occiditur. à v. 18. Tandem V. Abnerus inducias petens consequitur: & utrinque disceditur. à v. 25.*
+Factum posteà est, ut interrogaverit David DOMINUM, dicendo; Num ascendere debeo in unam urbium Jehuda? Dixit autem DOMINUS ad eum; ascende. Porrò dixit David; quorsum ascendere debeo? tùm dixit; in Chebronem.
 2. Ascendit ergò eò David, etiamque duæ uxores ejus; Achinoam Jisreelitis, & Abigajil, uxor Nabalis Karmelitæ.
 3. Viros quoque suos, qui cum ipso, ascendere fecit David, virum & domum ejus: habitaveruntque in urbibus Chebronis.
 4. Venerunt autem Viri Jehudæ, [a] unxeruntque ibi Davidem in Regem super domum Jehudæ. Tùm indicaverunt Davidi, dicendo; [b] Viri Jabesch Gileadis, quòd sepelivissent Schaulem.
-5. Quare misit David legatos ad Viros Jabesch Gileadis, dixitque ad eos; Benedicti vos JEHOVÆ, quòd fecistis misericordiam hanc cum Domino vestro, cum Schaule, ut sepeliveritis eum.
-6. Jam ergò faciat JEHOVAH vobiscum misericordiam & veritatem: quin etiam ego faciam vobiscum bonum hoc; quòd fecistis verbum hoc.
+5. Quare misit David legatos ad Viros Jabesch Gileadis, dixitque ad eos; Benedicti vos DOMINI, quòd fecistis misericordiam hanc cum Domino vestro, cum Schaule, ut sepeliveritis eum.
+6. Jam ergò faciat DOMINUS vobiscum misericordiam & veritatem: quin etiam ego faciam vobiscum bonum hoc; quòd fecistis verbum hoc.
 7. Quare confortentur manus vestræ: sitisque in filios roboris: nam mortuus (quidem) est Dominus vester Schaul: sed me quoque unxerunt domus Jehudæ in Regem super se.
 <!-- p. 421 | phys 445 | good -->
 8. Verùm Abner, filius Neri, Princeps exercitus, qui Schauli (erat,) sumpsit Ischboschethum, filium Schaulis, ac traduxit eum (in) Machanajim.
@@ -81,7 +81,7 @@ Cæterùm fuit bellum longum inter domum Schaulis, & inter domum Davidis: David 
 6. Factum itaque est; dum fuit bellum inter domum Schaulis, & inter domum Davidis, Abnerus adhærebat domui Schaulis.
 7. Jam Schauli (fuerat) pellex, cujus nomen Rizpah, filia Ajæ. Dixit ergò ad Abnerum (Ischboschethus;) quare ingressus es ad pellicem Patris mei?
 8. At exarsit (ira) Abnero valde, ob verba Ischboschethi: ideò dixit; num caput canis ego, qui Jehudæ (est?) Hodiedum facio misericordiam cum domo Schaulis, Patris tui, erga fratres ejus, & erga amicum ejus; neque tradidi te in manum Davidis; nihilominus imputas mihi iniquitatem fœminæ hodiè.
-9. Sic faciet DEUS Abnero, & sic addet illi; quòd, quemadmodum juravit JEHOVAH Davidi; quòd (inquam) sic facturus sim illi:
+9. Sic faciet DEUS Abnero, & sic addet illi; quòd, quemadmodum juravit DOMINUS Davidi; quòd (inquam) sic facturus sim illi:
 10. Ad transferendum regnum à domo Schaulis, & ad confirmandum thronum Davidis super Jisraëlem, & super Jehudam, à Dan usque ad Beerscheba.
 11. Unde non potuit amplius respondere Abnero verbum, præ timore suo ab ipso.
 12. Misit itaque Abnerus Legatos ad Davidem, loco sui, dicendo; Cujus (est) terra? dicendo (porrò;) pange fœdus tuum mecum; tunc, ecce, (erit) manus mea tecum, ad convertendum
@@ -92,7 +92,7 @@ ad te universum Jisraëlem,
 15. Misit itaque Ischboschethus, & recepit eam à marito, à Paltiele, filio Lajisch.
 16. Ivit autem cum eâ maritus ejus, eundo & flendo post eam usque ad Bachurim: ubi, cum diceret ad eum Abnerus; abi, revertere, reversus est.
 17. Intereà verbum Abneri factum est cum Senioribus Jisraëlis, dicendo; Tàm heri quàm nudius tertius fuistis quærentes Davidem in Regem super vos.
-18. Jam ergò facite: quia JEHOVAH dixit ad Davidem, dicendo; per manum Davidis, servi mei, servabo populum meum Jisraëlem è manu Philisthæorum, & è manu omnium hostium eorum.
+18. Jam ergò facite: quia DOMINUS dixit ad Davidem, dicendo; per manum Davidis, servi mei, servabo populum meum Jisraëlem è manu Philisthæorum, & è manu omnium hostium eorum.
 19. Inprimis locutus est etiam Abnerus (talia) in auribus Binjaminis. Posteà abivit etiam Abnerus, ad loquendum in auribus Davidis in Chebrone, omne quod bonum in oculis Jisraëlis, & in oculis totius domus Binjaminis.
 20. Cùm ergò veniret Abnerus ad Davidem Chebronem, cumque eo viginti viri, fecit David Abnero & viris, qui cum ipso, convivium.
 21. Tùm dixit Abnerus ad Davidem; surgam, & abibo, ac congregabo ad Dominum meum Regem, universum Jisraëlem, ut pangant tecum fœdus, regnesque super omne, quod desiderat anima tua. Dimisit itaque David Abnerum, ut iret cum pace.
@@ -102,7 +102,7 @@ ad te universum Jisraëlem,
 25. Nosti (ne) Abnerum, filium Neri, quòd ad persuadendum tibi venerit, & ut cognoscat exitum tuum, & introitum tuum, utque cognoscat omne, quod tu (es) faciens?
 26. Deinde exivit Joabus à-cum Davide; misitque legatos post Abnerum, qui reduxerunt eum à puteo Hasira; David autem non sciebat.
 27. Cumq; rediisset Abnerus Chebronem, seduxit eum Joabus ad medium portæ, (quasi) ad loquendum cum ipso in arcano, sed [c] percussit eum ibi (ad) quintam (costam,) ut mortuus sit; propter sanguinem Asahelis fratris sui.
-28. Cùm autem audivit David posteà, dixit; Innocens ego, & regnum meum, à cum JEHOVAH in æternum, à sanguinibus Abneri, filii Neri.
+28. Cùm autem audivit David posteà, dixit; Innocens ego, & regnum meum, à cum DOMINO in æternum, à sanguinibus Abneri, filii Neri.
 29. Incidant super caput Joabi, & super omnem domum Patris ejus: neque excindatur è domo Joabi fluxum patiens, & leprosus, & sustentans se baculo, & cadens gladio, & carens pane.
 <!-- p. 424 | phys 448 | good -->
 30. Joabus, inquam, & Abischajus frater ejus occiderunt Abnerum, proptereà [d] quòd interfecisset Asahelem, fratrem eorum, in Gibeone in prælio.
@@ -114,7 +114,7 @@ ad te universum Jisraëlem,
 36. Omnis igitur populus cognoverunt, bonumque fuit in oculis eorum; juxta omne, quod fecit Rex, in oculis omnis populi, bonum.
 37. Cognoveruntque omnis populus, & totus Jisraël in die hoc, quòd non factum sit à Rege, ut occiderent Abnerum, filium Neri.
 38. Dixit prætereà Rex ad servos suos; nonne agnoscitis, quòd Princeps & magnus ceciderit die hoc in Jisraële?
-39. Ego verò hodiè (sum) tener & (recens) unctus Rex: viri autem hi, filii Zerujæ, graviores, quàm ego; retribuat JEHOVAH facienti malum, juxta malitiam ejus.
+39. Ego verò hodiè (sum) tener & (recens) unctus Rex: viri autem hi, filii Zerujæ, graviores, quàm ego; retribuat DOMINUS facienti malum, juxta malitiam ejus.
 
 ## CAP. IV.
 *Mortuo Abnero I. & Mephiboschetho, filio Jonathanis invalido, supererant Ischboschetho duo filij Rimmonis, Baanah & Rechab, regni fulcra. à v. 1. Qui verò II eum potius per dolum perfidè occiderunt, & caput ejus Davidi attulerunt. à v. 5. David verò III. pro expectato præmio justo supplicio eos graviter reprehensos affecit: caput autem Ischboschethi cum honore sepelivit. à v. 9.*
@@ -127,8 +127,8 @@ UBi verò audivit (Ischboschethus) filius Schaulis, quòd mortuus esset Abnerus 
 7. Intrarunt, inquam, in domum,
 <!-- p. 425 | phys 449 | good -->
 cùm ille cubaret super lecto suo in conclavi cubilis sui, & percusserunt eum, occideruntque eum; caput autem ejus resciderunt: dein sumserunt caput ejus, & abiverunt viâ planitiei tota nocte.
-8. Cùmque attulissent caput Ischboschethi ad Davidem Chebronem; dixerunt ad Regem; Ecce caput Ischboschethi, filii Schaulis, hostis tui, qui quæsivit animam tuam: dedit namque JEHOVAH Domino meo, Regi, ultiones die hoc, de Schaule, & de semine ejus.
-9. Sed respondit David Rechabo & Baanæ, fratri ejus, filiis Rimmonis Beerothitæ, ac dixit eis; per viventem JEHOVAM, qui liberavit animam meam ex omni angustia;
+8. Cùmque attulissent caput Ischboschethi ad Davidem Chebronem; dixerunt ad Regem; Ecce caput Ischboschethi, filii Schaulis, hostis tui, qui quæsivit animam tuam: dedit namque DOMINUS Domino meo, Regi, ultiones die hoc, de Schaule, & de semine ejus.
+9. Sed respondit David Rechabo & Baanæ, fratri ejus, filiis Rimmonis Beerothitæ, ac dixit eis; per viventem DOMINUM, qui liberavit animam meam ex omni angustia;
 10. Quòd, [a] (quantum ad) annuntiantem mihi, dicendo; Ecce, mortuus est Schaul, etiamsi is fuit quasi Evangelista in oculis suis, apprehendi tamen eum, & occidi eum in Ziklag; cui dandum esset præmium boni nuntii:
 11. Quantò magis viros nequam, (qui) occiderunt virum justum in domo suâ super lecto suo? Jam enim, nonne quæram sanguinem ejus de manu vestrâ (manibus vestris,) & tollam vos de terra?
 12. Præcepit itaque David pueris, qui occiderunt eos, amputaveruntque manus eorum & pedes eorum, ac suspenderunt juxta piscinam in Chebrone: caput autem Ischboschethi acceperunt, & sepeliverunt in sepulcro Abneri in Chebrone.
@@ -136,8 +136,8 @@ cùm ille cubaret super lecto suo in conclavi cubilis sui, & percusserunt eum, o
 ## CAP. V.
 *Tribus I. Jisraëliticæ Davidem in Regem etiam ungunt. à v. 1. Posteà II. David Hierosolymam abit, & munimentum Zijonis expugnat, ibique habitat. v. 6. Cujus III. amicitiam Chiramus ambit. v. 10. 11. Hierosolymæ IV. David uxores, pellices & liberos multiplicat. à v. 12. Bello V. à Philisthæis petitus, eos, Duce DEO, vincit. à v. 17. Bellum VI. renovantes debellat. à v. 22.*
 Posteà venerunt omnes tribus Jisraëlis ad Davidem Chebronem, dixeruntque dicendo; Ecce nos, os tuum & caro tua nos:
-2. Tàm heri, quàm nudius tertius, cùm esset Schaul Rex super nos, tu fuisti educens & reducens Jisraëlem: dixit insuper JEHOVAH tibi; tu [a] pasces populum Meum, Jisraëlem; tuque eris in principem super Jisraëlem.
-3. Ita [b] venerunt omnes Seniores Jisraëlis ad Regem Chebronem; & pepigit cum iis Rex David fœdus in Chebrone coràm JEHOVAH, unxeruntque Davidem in Regem super Jisraëlem.
+2. Tàm heri, quàm nudius tertius, cùm esset Schaul Rex super nos, tu fuisti educens & reducens Jisraëlem: dixit insuper DOMINUS tibi; tu [a] pasces populum Meum, Jisraëlem; tuque eris in principem super Jisraëlem.
+3. Ita [b] venerunt omnes Seniores Jisraëlis ad Regem Chebronem; & pepigit cum iis Rex David fœdus in Chebrone coràm DOMINO, unxeruntque Davidem in Regem super Jisraëlem.
 4. Filius triginta annorum (erat) David, cùm regnare cœpit: & [c] quadraginta annis regnavit.
 5. In Chebrone regnavit super Jehudam septem annis & sex mensibus; ac in Hierosolyma regnavit triginta & tres annos, super totum Jisraëlem & Jehudam.
 6. Ivit namque Rex & viri ejus Hierosolymam contra Jebusæum, habitatorem terræ: [d] qui dixit Davidi, dicendo; non venies huc; nam repellent te cœci & claudi; volebant dicere; non veniet David huc.
@@ -146,87 +146,87 @@ Posteà venerunt omnes tribus Jisraëlis ad Davidem Chebronem, dixeruntque dicen
 9. Tùm habitavit David in munimento, vocavitque illud urbem Davidis:
 <!-- p. 426 | phys 450 | good -->
 ac ædificavit David circumcirca, à Millo & introrsum usque.
-10. Ivit itaque David eundo & crescendo; quia JEHOVAH DEUS Zebaoth (erat) cum illo.
+10. Ivit itaque David eundo & crescendo; quia DOMINUS DEUS Zebaoth (erat) cum illo.
 11. Unde [e] Chiram, Rex Tyri, misit legatos ad Davidem, & ligna cedrorum, & fabros ligni, & fabros lapidis parietis: ut ædificarent domum Davidi.
-12. Agnovit autem David, quòd confirmasset ipsum JEHOVAH in Regem super Jisraëlem, & quòd evexisset regnum ipsius propter populum Suum Jisraëlem.
+12. Agnovit autem David, quòd confirmasset ipsum DOMINUS in Regem super Jisraëlem, & quòd evexisset regnum ipsius propter populum Suum Jisraëlem.
 13. Accepit verò David amplius pellices & uxores ex Hierosolyma, postquam venit ex Chebrone: generati etiam sunt amplius Davidi filii & filiæ.
 14. Sunt(que) hæc nomina eorum, qui nati illi sunt in [f] Hierosolyma; Schammua, & Schobab, & Nathan, & Schelomoh:
 15. Et Jibchar, & Elischua, & Nepheg, & Japhia:
 16. Et Elischama, & Eljada, & Eliphelet.
 17. Sed audiverunt Philisthæi, quòd unxissent Davidem in Regem super Jisraëlem: ideò ascenderunt omnes Philisthæi ad quærendum Davidem. Quod cum audivit David, descendit ad munimentum.
 18. [g] Philisthæi autem venerunt, & demiserunt se in valle Rephaim.
-19. Interrogavit ergò David JEHOVAM, dicendo; num ascendam contrà Philisthæos? num dabis eos in manum meam? dixit autem JEHOVAH ad Davidem; ascende; quia dando dabo Philisthæos in manum tuam.
-20. Quare venit [h] David in Baal-Perazim: ubi percussit eos David, dixitque; disrupit JEHOVAH hostes meos coràm me more disruptionis aquarum: ideò vocavit nomen loci hujus Baal-Perazim, (h. e. locus rupturarum.)
+19. Interrogavit ergò David DOMINUM, dicendo; num ascendam contrà Philisthæos? num dabis eos in manum meam? dixit autem DOMINUS ad Davidem; ascende; quia dando dabo Philisthæos in manum tuam.
+20. Quare venit [h] David in Baal-Perazim: ubi percussit eos David, dixitque; disrupit DOMINUS hostes meos coràm me more disruptionis aquarum: ideò vocavit nomen loci hujus Baal-Perazim, (h. e. locus rupturarum.)
 21. Ibi reliquerunt idola sua: quæ sustulerunt David & viri ejus.
 22. Sed addiderunt amplius Philisthæi ascendere, demiseruntque se (iterum) in valle Rephaim.
-23. Interrogavit itaque David JEHOVAM: qui dixit; non ascendes: circumito ad (loca) post eos; & venito illis è regione mororum.
-24. Fiatque, quando audiveris vocem incessus in capitibus mororum, (ut) tunc festines: quia tunc exivit JEHOVAH coram te ad percutiendum castra Philisthæorum.
-25. Fecit itaque David sic, quemadmodum præcepit ei JEHOVAH; percussitque Philisthæos à Geba usq; dum venias (in) Geser.
+23. Interrogavit itaque David DOMINUM: qui dixit; non ascendes: circumito ad (loca) post eos; & venito illis è regione mororum.
+24. Fiatque, quando audiveris vocem incessus in capitibus mororum, (ut) tunc festines: quia tunc exivit DOMINUS coram te ad percutiendum castra Philisthæorum.
+25. Fecit itaque David sic, quemadmodum præcepit ei DOMINUS; percussitque Philisthæos à Geba usq; dum venias (in) Geser.
 
 ## CAP. VI.
 *David I. Arcam DEI in civitatem Davidis deducturus universum populum ad negotium colligit. v. 1. 2. Ita II. eam è Gibea super novo curru cum concentu Musico vario ducit. à v. 3. Sed III. casu mortis Usæ absterritus eam in domo Obed-Edomi reponit. à v. 6. Tandem IV. eam in civitatem Davidis cum sacrificiis, triumpho & plausu transfert, ipse coram ea saltans, spectante Michale à v. 11 Quam V. ideò ipsum irridentem gravibus verbis castigat. à v. 20.*
 CEterùm [a] collegit rursum David omnem electum in Jisraële, triginta millia.
-2. Surrexitque & abivit David, & universus populus, qui cum eo, è Baale Jehudæ, ad ascendere faciendum inde Arcam DEI, cujus invocatur (ibi) nomen; nomen (nempe) JEHOVÆ Zebaoth, insidentis Cherubis super illâ.
+2. Surrexitque & abivit David, & universus populus, qui cum eo, è Baale Jehudæ, ad ascendere faciendum inde Arcam DEI, cujus invocatur (ibi) nomen; nomen (nempe) DOMINI Zebaoth, insidentis Cherubis super illâ.
 3. Vehi autem fecerunt Arcam DEI super curru novo, deportaruntque
 <!-- p. 427 | phys 451 | good -->
 eam [b] è domo Abinadabi, quæ in Gibea (erat:) & Usa atque Achjo, filii Abinadabi, ducentes (erant) currum novum.
 4. Hanc itaque duxerunt è domo Abinadabi, quæ in Gibea, cum Arca DEI: ita ut Achjo incedens (esset) ante Arcam.
-5. David verò & universa domus Jisraëlis ludentes (erant) coràm JEHOVAH super omnis generis lignis abietum (musicis;) & super citharis, & cum nabliis, & cum tympanis, & cum dulciariis, & cum cymbalis.
+5. David verò & universa domus Jisraëlis ludentes (erant) coràm DOMINO super omnis generis lignis abietum (musicis;) & super citharis, & cum nabliis, & cum tympanis, & cum dulciariis, & cum cymbalis.
 6. Sed cum [c] venerunt ad aream Nachonis, emisit Usa in Arcam DEI (manum,) & apprehendit eam, eò quòd declinassent boves.
-7. Ideò exarsit ira JEHOVÆ contra Usam, percussitque eum ibi Deus propter errorem; ut mortuus sit ibi apud Arcam DEI.
-8. Doluit autem Davidi super eo, quòd rupisset JEHOVAH rupturam in Usa: unde vocavit locum hunc Perez-Usa (h. e. rupturam Usæ,) usque in diem hunc.
-9. Insuper timuit David JEHOVAM in die illo, dixitque; quomodo veniet ad me Arca JEHOVÆ?
-10. [d] Non ergò voluit David seponere apud se Arcam JEHOVÆ, in Civitate Davidis: sed declinavit eam David (in) domum Obed-Edomi Gitthitæ.
-11. Cùm tamen mansisset Arca JEHOVÆ (in) domo Obed-Edomi Gitthitæ tribus mensibus, ac benedixisset JEHOVAH Obed-Edomo, & omni domui ejus;
-12. Nuntiatumque esset Regi Davidi, dicendo; benedixit JEHOVAH domui Obed-Edomi, & omni, quod ipsi, propter Arcam DEI: ivit David, & ascendere fecit Arcam DEI è domo Obed-Edomi (in) urbem Davidis cum gaudio.
-13. Factum autem est: quando progressi sunt portantes Arcam JEHOVÆ sex passus, sacrificavit bovem & saginatum (pecus.)
-14. David verò saltabat ex omnibus viribus coràm JEHOVAH; Davidque (erat) cinctus Ephodo linii.
-15. David ergò & omnis domus Jisraëlis ascendere facientes (erant) Arcam JEHOVÆ cum jubilo, & cum sono buccinæ.
-16. Ubi verò fuit Arca JEHOVÆ ingressa urbem Davidis: [e] prospexit Michal, filia Schaulis, per fenestram, viditque Regem Davidem tripudiantem & saltantem coràm JEHOVAH, ac contemsit eum in corde suo.
-17. Introduxerunt autem Arcam JEHOVÆ, & statuerunt eam in loco suo intra tentorium, quod expanderat ei David: & ascendere fecit David holocausta coram JEHOVAH, & pacifica.
-18. Postquam ergò absolvit [f] David ascendere facere holocaustum & pacifica; benedixit populo in nomine JEHOVÆ Zebaoth:
+7. Ideò exarsit ira DOMINI contra Usam, percussitque eum ibi Deus propter errorem; ut mortuus sit ibi apud Arcam DEI.
+8. Doluit autem Davidi super eo, quòd rupisset DOMINUS rupturam in Usa: unde vocavit locum hunc Perez-Usa (h. e. rupturam Usæ,) usque in diem hunc.
+9. Insuper timuit David DOMINUM in die illo, dixitque; quomodo veniet ad me Arca DOMINI?
+10. [d] Non ergò voluit David seponere apud se Arcam DOMINI, in Civitate Davidis: sed declinavit eam David (in) domum Obed-Edomi Gitthitæ.
+11. Cùm tamen mansisset Arca DOMINI (in) domo Obed-Edomi Gitthitæ tribus mensibus, ac benedixisset DOMINUS Obed-Edomo, & omni domui ejus;
+12. Nuntiatumque esset Regi Davidi, dicendo; benedixit DOMINUS domui Obed-Edomi, & omni, quod ipsi, propter Arcam DEI: ivit David, & ascendere fecit Arcam DEI è domo Obed-Edomi (in) urbem Davidis cum gaudio.
+13. Factum autem est: quando progressi sunt portantes Arcam DOMINI sex passus, sacrificavit bovem & saginatum (pecus.)
+14. David verò saltabat ex omnibus viribus coràm DOMINO; Davidque (erat) cinctus Ephodo linii.
+15. David ergò & omnis domus Jisraëlis ascendere facientes (erant) Arcam DOMINI cum jubilo, & cum sono buccinæ.
+16. Ubi verò fuit Arca DOMINI ingressa urbem Davidis: [e] prospexit Michal, filia Schaulis, per fenestram, viditque Regem Davidem tripudiantem & saltantem coràm DOMINO, ac contemsit eum in corde suo.
+17. Introduxerunt autem Arcam DOMINI, & statuerunt eam in loco suo intra tentorium, quod expanderat ei David: & ascendere fecit David holocausta coram DOMINO, & pacifica.
+18. Postquam ergò absolvit [f] David ascendere facere holocaustum & pacifica; benedixit populo in nomine DOMINI Zebaoth:
 19. Distribuitque universo populo, toti multitudini Jisraëlis, à viro usque ad fœminam, viro placentam panis unam, & frustum (carnis) unum, & lagenam (vini) unam. Sic abivit universus populus, vir in domum suam.
 20. Cùm verò reverteretur David ad benedicendum domui suæ: exivit Michal, filia Schaulis, obviam Davidi, ac dixit; quàm honorabilis factus est hodiè Rex Jisraëlis, qui revelavit se hodiè in oculis ancillarum servorum ipsius, juxta revelare se revelando unum vanorum (hominum!)
-21. Sed dixit David ad Michalem; coràm JEHOVAH, qui elegit me præ Patre tuo, & præ totâ domo ejus, ad præcipiendum mihi (esse) Principem super populum JEHOVÆ, super Jisraëlem;
+21. Sed dixit David ad Michalem; coràm DOMINO, qui elegit me præ Patre tuo, & præ totâ domo ejus, ad præcipiendum mihi (esse) Principem super populum DOMINI, super Jisraëlem;
 <!-- p. 428 | phys 452 | good -->
-lusi, inquam, coràm JEHOVAH :
+lusi, inquam, coràm DOMINO :
 22. Et tenuis fiam magis præ hoc, ut sim humilis in oculis meis : nihilominus cum ancillis, de quibus locuta es, cum his, (inquam,) honorabor.
 23. Ideò Michali, filiæ Schaulis, non fuit proles usque ad diem mortis ejus.
 
 ## CAP. VII.
-*David I. suum de ædificanda domo DEI propositum Nathani Prophetæ revelat : qui illud quidem approbat. à v. 1. Per quem verò II. DEUS illud inhibet; cum egregia tamen futurorum promissione. à v. 4. Pro qua III. David coràm Jehovah prolixas agit gratias, cum desiderio & precibus pro gratiosâ ejus impletione : à v. 18.*
-Factum posteà est : cùm habitaret [a] Rex in domo sua, & JEHOVAH quietem ei dedisset circumcirca, ab omnibus hostibus ejus :
+*David I. suum de ædificanda domo DEI propositum Nathani Prophetæ revelat : qui illud quidem approbat. à v. 1. Per quem verò II. DEUS illud inhibet; cum egregia tamen futurorum promissione. à v. 4. Pro qua III. David coràm DOMINO prolixas agit gratias, cum desiderio & precibus pro gratiosâ ejus impletione : à v. 18.*
+Factum posteà est : cùm habitaret [a] Rex in domo sua, & DOMINUS quietem ei dedisset circumcirca, ab omnibus hostibus ejus :
 2. Dixit Rex ad Nathanem Prophetam, vide, quæso; Ego habito in domo cedrorum : Arca contra DEI habitans in medio aulæi.
-3. Tùm dixit Nathan ad Regem, omne, quod in corde tuo, ito, fac; quia JEHOVAH tecum (est.)
-4. Sed factum est in nocte ista : factum est verbum JEHOVÆ ad Nathanem, dicendo;
-5. Ito, & dicito ad servum Meum, ad Davidem; sic dixit JEHOVAH; num tu ædificabis Mihi domum, ut habitem ?
+3. Tùm dixit Nathan ad Regem, omne, quod in corde tuo, ito, fac; quia DOMINUS tecum (est.)
+4. Sed factum est in nocte ista : factum est verbum DOMINI ad Nathanem, dicendo;
+5. Ito, & dicito ad servum Meum, ad Davidem; sic dixit DOMINUS; num tu ædificabis Mihi domum, ut habitem ?
 6. Atqui non habitavi [b] in domo, inde à die, quo ascendere feci filios JIsraëlis ex Ægypto, usque ad diem hunc; sed fui ambulans in Tentorio & in Habitaculo.
 7. Quandocunque ambulavi cum omnibus filiis JIsraëlis, num verbum locutus sum cum ulla tribuum JIsraëlis, cui præcepi pascere populum meum, JIsraëlem, dicendo; quare non ædificastis Mihi domum cedrorum ?
-8. Quamobrem sic dices servo Meo, Davidi; sic dixit JEHOVAH Zebaoth; [c] Ego accepi te de caulâ, à post gregem, ut esses Princeps super populum Meum, super JIsraëlem :
+8. Quamobrem sic dices servo Meo, Davidi; sic dixit DOMINUS Zebaoth; [c] Ego accepi te de caulâ, à post gregem, ut esses Princeps super populum Meum, super JIsraëlem :
 9. Et fui tecum in omni, quo abivisti, ac excidi omnes hostes tuos coràm te; fecique tibi nomen magnum, juxta nomen magnorum, qui in terra :
 10. Posui etiam locum populo Meo, JIsraëli, & plantavi eum, ut habitaret subter se, nec turbaretur amplius : adeò ut non addituri sint filii malitiæ affligere eum, sicut prius :
-11. Quin inde à die, quo præcepi Judicibus super populo meo, JIsraële, quietem dedi tibi (primò) ab omnibus hostibus tuis : Insuper tamen annuntiavit tibi JEHOVAH, quòd domum facturus sit tibi JEHOVAH.
+11. Quin inde à die, quo præcepi Judicibus super populo meo, JIsraële, quietem dedi tibi (primò) ab omnibus hostibus tuis : Insuper tamen annuntiavit tibi DOMINUS, quòd domum facturus sit tibi DOMINUS.
 12. Quum enim [d] complebuntur dies tui, & cubueris cum Patribus tuis : erigam semen tuum post te, quod exibit ex visceribus tuis, & firmum faciam regnum ejus.
 13. [e] Ille ædificabit domum nomini Meo, & (Ego) firmum reddam thronum regni ejus in æternum.
 14. [f] Ego ero illi in Patrem, & ille erit Mihi in filium : [g] qui quum pravum quid fecerit, castigabo eum baculo hominum, & plagis filiorum hominis :
 15. At [h] misericordia Mea non recedet ab eo, sicut recedere feci à cum Schaule, quem removi à-coràm te.
 16. Ita stabilis erit domus tua, & regnum tuum usque in seculum coràm te; thronus tuus erit firmus usque in æternum.
 17. Secundùm omnia verba hæc, & secundùm omnem visionem hanc; ita locutus est Nathan ad Davidem.
-18. Proptereà venit Rex David, & consedit coràm JEHOVAH, ac dixit;
+18. Proptereà venit Rex David, & consedit coràm DOMINO, ac dixit;
 <!-- p. 429 | phys 453 | good -->
-Quis ego, ADONAI JEHOVIH?
+Quis ego, Domine DEUS?
 aut quæ domus mea? quòd adduxisti me huc usque.
-19. Atqui parùm fuit adhuc hoc in oculis Tuis, ADONAI JEHOVIH: ideò locutus es etiam super domum servi Tui in longinquum; idque (ad) legem hominis, ADONAI JEHOVIH.
-20. Quid ergò addet David ad huc loqui ad Te? cum Tu noveris servum Tuum, ADONAI JEHOVIH.
+19. Atqui parùm fuit adhuc hoc in oculis Tuis, Domine DEUS: ideò locutus es etiam super domum servi Tui in longinquum; idque (ad) legem hominis, Domine DEUS.
+20. Quid ergò addet David ad huc loqui ad Te? cum Tu noveris servum Tuum, Domine DEUS.
 21. Propter verbum Tuum, & juxta cor Tuum fecisti omnem magnificentiam hanc, ut notam faceres servo Tuo.
-22. Proptereà magnus eris, JEHOVAH DEUS: quia non (est) sicut Tu, nec (est) DEUS præter Te, juxta omne, quod audivimus auribus nostris.
+22. Proptereà magnus eris, DOMINE DEUS: quia non (est) sicut Tu, nec (est) DEUS præter Te, juxta omne, quod audivimus auribus nostris.
 23. [i] Quis porrò sicut populus Tuus, sicut Jisraël, populus ullus in terra? ad quem redimendum Sibi iverunt Elohim (ivit DEUS) in populum, & ad ponendum Sibi nomen, & ad faciendum Vobis (ô Elohim) magnificentiam, & terribilia terræ Tuæ, coràm faciebus populi Tui, quem redemisti Tibi ex Ægypto, (coràm faciebus) gentium & Deorum ejus (cujusq;:)
-24. Et stabilivisti Tibi populum Tuum, Jisraëlem, Tibi in populum, usque in seculum; Tuque JEHOVAH factus es ipsis in DEUM.
-25. Jam ergò, JEHOVAH DEUS, verbum, quod locutus es super servum Tuum, & super domum ejus, confirma in seculum; & fac, sicut locutus es:
-26. Ut magnum fiat nomen Tuum in seculum, dicendo; JEHOVAH Zebaoth, DEUS (est) super Jisraëlem: domus autem servi Tui, Davidis, sit firma coràm Te.
-27. Quoniam Tu, JEHOVAH Zebaoth, DEUS Jisraëlis, revelasti auri servi Tui, dicendo; domum ædificabo tibi: ideò invenit servus Tuus cor suum ad orandum ad Te orationem hanc.
-28. Jam verò, ADONAI JEHOVIH, Tu Ipse (es) DEUS, & verba Tua erunt veritas; locutus autem es super servum Tuum, bonum hoc.
-29. Quare placeat Tibi, ut benedicas domui servi Tui, ut sit in æternum coràm Te: quia Tu ADONAI JEHOVIH, locutus es, & ex benedictione Tua benedicta erit domus servi Tui in æternum.
+24. Et stabilivisti Tibi populum Tuum, Jisraëlem, Tibi in populum, usque in seculum; Tuque DOMINUS factus es ipsis in DEUM.
+25. Jam ergò, DOMINE DEUS, verbum, quod locutus es super servum Tuum, & super domum ejus, confirma in seculum; & fac, sicut locutus es:
+26. Ut magnum fiat nomen Tuum in seculum, dicendo; DOMINUS Zebaoth, DEUS (est) super Jisraëlem: domus autem servi Tui, Davidis, sit firma coràm Te.
+27. Quoniam Tu, DOMINE Zebaoth, DEUS Jisraëlis, revelasti auri servi Tui, dicendo; domum ædificabo tibi: ideò invenit servus Tuus cor suum ad orandum ad Te orationem hanc.
+28. Jam verò, Domine DEUS, Tu Ipse (es) DEUS, & verba Tua erunt veritas; locutus autem es super servum Tuum, bonum hoc.
+29. Quare placeat Tibi, ut benedicas domui servi Tui, ut sit in æternum coràm Te: quia Tu Domine DEUS, locutus es, & ex benedictione Tua benedicta erit domus servi Tui in æternum.
 
 ## CAP. IIX.
 *Summa rerum deinceps à Davide feliciter gestarum. I. Quoad bella (1) cum Philisthæis. v. 1. (2) cum Moabo. v. 2. (3) cum Hadad-Esere v. 3. 4. (4) Syris Damasci. v. 5. 6. (5) cum Syris in valle Salis. v. 13. (5) cum Edomo. v. 14. II. Quoad amicitiam cum Rege Thoi v. 9. 10. III Quoad collectionem thesaurorum. à v. 7. IV. Quoad administrationem justitiæ in populo. v. 15. V. Quo ad ordinationem aulæ & officiorum ejus. à v. 16.*
@@ -237,16 +237,16 @@ Porrò [a] factum est posteà: percussit David Philisthæos, & humiliavit eos: s
 5. Venit quidem Syria Damasci
 <!-- p. 430 | phys 454 | good -->
 ad juvandum Hadad-Eserem, Regem Zobæ: sed percussit David de Syris, viginti & duo millia virorum.
-6. Posuit ergò David stationarios in Syria Damasci; factaque est Syria Davidi in servos, portantes munus: ita servavit JEHOVAH Davidem in omnibus, quò abivit.
+6. Posuit ergò David stationarios in Syria Damasci; factaque est Syria Davidi in servos, portantes munus: ita servavit DOMINUS Davidem in omnibus, quò abivit.
 7. Insuper sumsit David clypeos auri, qui fuerunt super servis Hadad-Eseris, abduxitque eos Hierosolymam.
 8. At de Bethach & de Berothai, urbibus Hadad-Eseris, sumsit Rex David æs multum valdè.
 
 9. Cùm verò audiret [b] Thöi, Rex Chamathæ, quòd percussisset David omnem exercitum Hadad-Eseris:
 10. Misit Thöi Joramum filium suum, ad Regem Davidem, ad salutandum eum pacificè, & ad benedicendum illi, quòd pugnasset contra Hadad-Eserem, & percussisset eum: nam vir bellorum Thöji fuit Hadad-Eser: fueruntque in manu ejus vasa argenti, & vasa auri, & vasa æris.
-11. Etiam hæc sanctificavit Rex David JEHOVÆ; cum argento & auro, quod sanctificaverat de omnibus gentibus, quas subegit:
+11. Etiam hæc sanctificavit Rex David DOMINO; cum argento & auro, quod sanctificaverat de omnibus gentibus, quas subegit:
 12. (Nempe) de Syris, & de Moabo, & de filiis Ammonis, & de Philisthæis, & de Amalek; & de præda Hadad-Eseris, filii Rechobi, Regis Zobæ.
 13. Fecit prætereà (sibi) David nomen, quum reverteretur à percutiendo [c] Syros in valle Salis, octodecim millia.
-14. Posuit quoque (David) stationarios in Edom; in omni (inquam) Edomo posuit stationarios, ita ut esset totus Edom servi Davidi: Ita servavit JEHOVAH Davidem, in omni, quò abivit.
+14. Posuit quoque (David) stationarios in Edom; in omni (inquam) Edomo posuit stationarios, ita ut esset totus Edom servi Davidi: Ita servavit DOMINUS Davidem, in omni, quò abivit.
 
 15. Regnavit autem David, super universum Jisraëlem, fuitque David faciens judicium & justitiam omni populo suo.
 16. (Erat)que [d] Joabus, filius Zerujæ, super exercitum; & Joschaphatus, filius Achiludis, Secretarius.
@@ -285,7 +285,7 @@ peditum; & Regem Maachah, mille viros; & viros Tob, duodecim millia virorum.
 9. Cùm ergò videret Joabus, quòd esset contra eum facies belli antrorsum & retrorsum: elegit ex omnibus electis in JIsraële, instruxitque aciem adversùs Syros.
 10. Reliquum verò populi dedit sub manum Abischaji, fratris sui, ut instrueret aciem contra filios Ammonis:
 11. Et dixit; si prævaluerint Syri præ me, eris mihi auxilio: sin filii Ammonis prævaluerint præ te, ibo ad auxiliandum tibi.
-12. Fortis esto, ut confirmemus nos pro populo nostro, & pro urbibus DEI nostri: JEHOVAH autem faciat bonum in oculis Ipsius.
+12. Fortis esto, ut confirmemus nos pro populo nostro, & pro urbibus DEI nostri: DOMINUS autem faciat bonum in oculis Ipsius.
 13. Tùm processit Joabus & populus, qui cum eo, in prælium contra Syros: qui fugerunt coràm eo.
 14. Cùm ergò viderent filii Ammonis, quòd fugeret Syrus, fugerunt etiam coràm Abischajo, veneruntq; in urbem. Joabus itaque reversus est à-contra filios Ammonis, venitq; Hierosolymam.
 15. Ubi autem vidit Syrus, quòd percussus esset coràm JIsraële: congregati sunt unà;
@@ -295,7 +295,7 @@ peditum; & Regem Maachah, mille viros; & viros Tob, duodecim millia virorum.
 19. Cùm ergò viderunt omnes Reges, servi Hadar-Eseris, quòd percussi essent coràm JIsraële, pacem fecerunt cum JIsraële, & servierunt eis: Syri autem timuerunt adjuvare amplius filios Ammonis.
 
 ## CAP. XI.
-*David I. Rabbam Ammonitarum per Joabum obsidet. v. 1. Ipse II. domi sedens cum Bathscheba, uxore Urija, adulterium committit. à v. 2. Quâ III. ex ipso gravida factâ, Urijam per dolum à castris domum vocat, ut facinus consuetudine mariti cum uxore velaret. à v. 5. Sed IV. spe suâ frustratus Urija magnanimitate, scriptis missisque per ipsum Urijam insidiosis literis ad Joabum, hujus ministerio & gladio Ammonitarum eum occidi fecit à v. 14. Mox V. nuntio de morte Urija accepto, Bathschebam in uxorem domumque accipit. à v. 26. Verùm VI. cum gravissima Jehova offensione. v. ult.*
+*David I. Rabbam Ammonitarum per Joabum obsidet. v. 1. Ipse II. domi sedens cum Bathscheba, uxore Urija, adulterium committit. à v. 2. Quâ III. ex ipso gravida factâ, Urijam per dolum à castris domum vocat, ut facinus consuetudine mariti cum uxore velaret. à v. 5. Sed IV. spe suâ frustratus Urija magnanimitate, scriptis missisque per ipsum Urijam insidiosis literis ad Joabum, hujus ministerio & gladio Ammonitarum eum occidi fecit à v. 14. Mox V. nuntio de morte Urija accepto, Bathschebam in uxorem domumque accipit. à v. 26. Verùm VI. cum gravissima DOMINI offensione. v. ult.*
 Factum itaque est [a] ad revolutionem anni, tempore, quo exeunt (in bellum) Reges: misit David Joabum & servos suos cum eo, & universum JIsraëlem: qui devastarunt filios Ammonis, & obsederunt Rabbam; David tamen (erat) sedens in Hierosolyma.
 2. Factum verò est circa tempus vesperæ, ut surgeret David de-super cubili suo, & deambularet super tecto domus Regis, videretque mulierem lavantem, desuper tecto; quòd mulier (esset) pulchra aspectu valdè.
 <!-- p. 433 | phys 457 | good -->
@@ -325,27 +325,27 @@ Factum itaque est [a] ad revolutionem anni, tempore, quo exeunt (in bellum) Rege
 24. Sed jaculati sunt jaculatores in servos tuos de-super muro, ut mortui sint (aliquot) de servis Regis; etiamque servus tuus Urijah Chitthæus mortuus est.
 25. Tùm dixit David ad nuntium; sic dices ad Joabum; ne malum esto in oculis tuis, quoad verbum hoc; nam sic atque sic comedit gladius : fortiter gerito bellum tuum contra urbem, ut evertas eam. Ita corrobora eum.
 26. Quum verò audiret uxor Urijæ, quòd mortuus esset Urijah, maritus suus : luxit super Domino suo.
-27. Cùmprimùm autem præteriit luctus, misit David, & adscivit eam in domum suam; factaque ei est in uxorem, ac peperit ei filium. Sed malum fuit verbum, quod fecit David, in oculis JEHOVÆ.
+27. Cùmprimùm autem præteriit luctus, misit David, & adscivit eam in domum suam; factaque ei est in uxorem, ac peperit ei filium. Sed malum fuit verbum, quod fecit David, in oculis DOMINI.
 
 ## CAP. XII.
-*Jehovah Davidis cum Urija & Bathscheba facto graviter offensus, per Nathanem Prophetam, criminis eum reum facit & convincit. à v. 1. Pœnitenti II. remittit peccatum: pueri tamen nati mortem & magna è domo ipsius mala prædicit. à v. 10. Mox III. puero ægrotante, David quidem DEUM pro eo quæsivit sine intermissione jejunans & in terrâ jacens: cujus tamen mortem heroicâ fert pietate. à v. 15. Postea IV. ex Bathscheba Schelomonem gignit, & Nathani prophetæ dat informandum. v. 24. 25. Interea V. Joabus Rabbam ad extrema adigit, gloriam tamen expugnatæ Davidi reservat. à v. 26. Qui VI. eam expugnat; coronam Regis sibi imponit, & populum urbis severissimè punit. à v. 29.*
-IDeò misit JEHOVAH Nathanem ad Davidem. Qui ubi venit ad eum, dixit ei; Duo viri fuerunt in urbe una (aliqua;) unus dives, alter autem pauper.
+*DOMINUS Davidis cum Urija & Bathscheba facto graviter offensus, per Nathanem Prophetam, criminis eum reum facit & convincit. à v. 1. Pœnitenti II. remittit peccatum: pueri tamen nati mortem & magna è domo ipsius mala prædicit. à v. 10. Mox III. puero ægrotante, David quidem DEUM pro eo quæsivit sine intermissione jejunans & in terrâ jacens: cujus tamen mortem heroicâ fert pietate. à v. 15. Postea IV. ex Bathscheba Schelomonem gignit, & Nathani prophetæ dat informandum. v. 24. 25. Interea V. Joabus Rabbam ad extrema adigit, gloriam tamen expugnatæ Davidi reservat. à v. 26. Qui VI. eam expugnat; coronam Regis sibi imponit, & populum urbis severissimè punit. à v. 29.*
+IDeò misit DOMINUS Nathanem ad Davidem. Qui ubi venit ad eum, dixit ei; Duo viri fuerunt in urbe una (aliqua;) unus dives, alter autem pauper.
 2. Diviti fuerunt greges & armenta multa valdè.
 3. Pauperi autem non (erat) quicquam, nisi ovicula una parva, quam acquisivit, & educavit, ut cresceret cum ipso, & cum filiis ipsius unà : de pane ipsius comedit, & è poculo ipsius bibit, & in sinu ipsius cubuit; fuitq; ipsi sicut filia.
 4. Sed cum venit viator viro diviti, pepercit sumere de gregibus suis, & de armentis suis, ad faciendum viatori (cibum,) qui venerat ipsi: ideò sumsit oviculam viri pauperis, fecitq; eam viro, qui venerat ad ipsum.
-5. Tùm exarsit ira Davidis contra virum valdè : unde dixit ad Nathanem; Per vivum JEHOVAM, quòd filius mortis vir (sit,) qui fecit hoc :
+5. Tùm exarsit ira Davidis contra virum valdè : unde dixit ad Nathanem; Per vivum DOMINUM, quòd filius mortis vir (sit,) qui fecit hoc :
 6. Et [a] oviculam restituet quadruplo: proptereà quòd fecit verbum hoc, & proptereà quòd non pepercit.
-7. Sed dixit Nathan ad Davidem; Tu (es) iste Vir. Sic dixit JEHOVAH, DEUS Jisraëlis; Ego unxi te in Regem super Jisraëlem; Egoque eripui te è manu Schaulis;
+7. Sed dixit Nathan ad Davidem; Tu (es) iste Vir. Sic dixit DOMINUS, DEUS Jisraëlis; Ego unxi te in Regem super Jisraëlem; Egoque eripui te è manu Schaulis;
 8. Et dedi tibi domum Domini tui, & uxores Domini tui in sinum tuum; dedi etiam tibi domum Jisraëlis & Jehudæ: ac si parùm (hoc,) addam tibi sicut hæc, & sicut ista.
-9. Quare (ergò) sprevisti verbum JEHOVÆ, faciendo malum in oculis Ejus? Urijam Chitthæum percussisti gladio, & uxorem ejus sumsisti tibi in uxorem: ipsum enim occidisti per gladium filiorum Ammonis.
+9. Quare (ergò) sprevisti verbum DOMINI, faciendo malum in oculis Ejus? Urijam Chitthæum percussisti gladio, & uxorem ejus sumsisti tibi in uxorem: ipsum enim occidisti per gladium filiorum Ammonis.
 10. Quamobrem non recedet gladius de domo tua usque in sæculum: eò quòd sprevisti Me, & sumsisti uxorem Urijæ Chitthæi, ut sit tibi in uxorem.
-11. Sic (porrò) dixit JEHOVAH; Ecce [b] Ego excitans super te malum
+11. Sic (porrò) dixit DOMINUS; Ecce [b] Ego excitans super te malum
 <!-- p. 435 | phys 459 | good -->
 è domo tua, accipiamque uxores tuas coràm oculis tuis, daboq; socio tuo; qui cubabit cum uxoribus tuis ante oculos solis hujus.
 12. Tu quidem enim fecisti in occulto: At Ego faciam verbum hoc coràm universo Jisraële, & coràm sole.
-13. Tunc dixit David ad Nathanem; Peccavi JEHOVÆ. Dixitergò Nathan ad Davidem; Etiam [c] JE-HOVAH præterire fecit peccatum tuum: non morieris:
-14. Nisi quòd, quia scandalizando scandalisasti inimicos JEHOVÆ verbo hoc, etiam filius, qui natus tibi, moriendo morietur.
-15. Ita ivit Nathan in domum suam. At JEHOVAH percussit puerum, quem pepererat uxor Urijæ Davidi, ut ægrotaret.
+13. Tunc dixit David ad Nathanem; Peccavi DOMINO. Dixitergò Nathan ad Davidem; Etiam [c] JE-HOVAH præterire fecit peccatum tuum: non morieris:
+14. Nisi quòd, quia scandalizando scandalisasti inimicos DOMINI verbo hoc, etiam filius, qui natus tibi, moriendo morietur.
+15. Ita ivit Nathan in domum suam. At DOMINUS percussit puerum, quem pepererat uxor Urijæ Davidi, ut ægrotaret.
 16. Quæsivit quidem David DEUM pro puero: jejunavit enim David jejunium, venitque, & pernoctavit, & jacuit in terra:
 17. Et licet surrexerint Seniores domus ipsius juxta eum, ut erigerent eum de terra, non tamen voluit, nec comedit cum iis panem.
 18. Sed nihilominus factum est in die septimo, ut moreretur puer. Tùm verò timuerunt servi Davidis indicare illi, quòd mortuus esset puer: dixerunt enim; Ecce, quum vivus esset puer, locuti sumus ad eum, nec obtemperavit voci nostræ: quomodo ergò dicemus ad eum; mortuus est puer; ut faciat (sibi) malum?
@@ -354,8 +354,8 @@ IDeò misit JEHOVAH Nathanem ad Davidem. Qui ubi venit ad eum, dixit ei; Duo vir
 21. Quare dixerunt servi ejus ad eum; quid verbum hoc, quod fecisti? propter puerum viventem jejunasti & flevisti: postquam autem mortuus est puer, surrexisti, & comedisti panem.
 22. Dixit verò; quum adhuc puer esset vivus, jejunavi & flevi: dixi enim; quis scit? miserebitur mei JE-HOVAH, ut vivat puer.
 23. Quando verò jam mortuus est: ut quid jejunabo? num potero reducere eum amplius? ego iens (ero) ad eum: ille verò non revertetur ad me.
-24. Posteà consolatus est David Bathschebam, uxorem suam, ingressusque est ad eam, ac cubuit cum eâ: quæ [d] peperit filium; cujus nomen vocavit Schelomoh; JEHOVAH autem dilexit eum.
-25. Misit itaque (eum) sub manum Nathanis Prophetæ; qui vocavit nomen ejus Jedidjah (h. e. dilectus Jehovæ,) propter JEHOVAM.
+24. Posteà consolatus est David Bathschebam, uxorem suam, ingressusque est ad eam, ac cubuit cum eâ: quæ [d] peperit filium; cujus nomen vocavit Schelomoh; DOMINUS autem dilexit eum.
+25. Misit itaque (eum) sub manum Nathanis Prophetæ; qui vocavit nomen ejus Jedidjah (h. e. dilectus DOMINI,) propter DOMINUM.
 26. Intereà pugnavit Joabus contra Rabbam filiorum Ammonis, cepitque urbem regni.
 27. Quare misit Joabus legatos ad Davidem, dixitque; pugnavi contra Rabbam; etiam(que) cepi urbem aquarum.
 28. Jam ergò congrega reliquum populi, & castra pone contra urbem, ut capias eam; ne fortè capiam ego urbem, & celebretur nomen meum super eâ.
@@ -422,14 +422,14 @@ Quum itaque cognovit Joabus, filius Zerujæ, quòd cor Regis (esset) erga Abscha
 8. Tùm dixit Rex ad mulierem; abi in domum tuam: ego namque præcipiam super te:
 9. Unde dixit mulier Thekoitis ad Regem; super me, Domine mi, Rex, (sit) iniquitas; & super domo Patris mei; Rex autem & thronus ejus (sit) innocens.
 10. Dixit porrò Rex; si quis locutus fuerit ad te, adducas eum ad me, ut non amplius addat tangere te.
-11. Cumque diceret; recordetur, quæso, Rex, JEHOVÆ DEI tui, ut non multiplicet vindex sanguinis perdere, neque perimant filium meum; dixit (Rex;) [a] per viventem JEHOVAM, si ceciderit de pilis filii tui in terram. [b]
+11. Cumque diceret; recordetur, quæso, Rex, DOMINI DEI tui, ut non multiplicet vindex sanguinis perdere, neque perimant filium meum; dixit (Rex;) [a] per viventem DOMINUM, si ceciderit de pilis filii tui in terram. [b]
 12. Tùm dixit mulier; loquatur, quæso, ancilla tua ad Dominum meum Regem verbum. (Ille) verò dixit; loquere.
 <!-- p. 439 | phys 463 | good -->
 13. Dixit ergò mulier; quare verò cogitasti tale quid super populum DEI? loquitur enim Rex verbum hoc, sicut reus; eò quòd non reducit Rex expulsum suum.
 14. Nam moriendo morimur, & sicut aquæ effusæ in terram (sumus,) quæ non colliguntur. (An) non etiam respicit [a] DEUS animam, & cogitat cogitationes, ut non repellat à se impulsum?
 15. Quapropter veni ad loquendum ad Regem, Dominum meum, verbum hoc, quasi terreant me populus: dixit enim ancilla tua; loquar utique ad Regem; fortè faciet Rex verbum ancillæ suæ.
 16. Quoniam audiet Rex, ad liberandum ancillam suam è manu viri, (conantis) perdere me & filium meum simul ex hæreditate DEI.
-17. Unde dixit ancilla tua; erit utique verbum Domini mei, Regis, in clementiam; quia sicut Angelus DEI, ita (est) Dominus meus, Rex, ut audiat bonum & malum. Sic JEHOVAH DEUS tuus erit tecum!
+17. Unde dixit ancilla tua; erit utique verbum Domini mei, Regis, in clementiam; quia sicut Angelus DEI, ita (est) Dominus meus, Rex, ut audiat bonum & malum. Sic DOMINUS DEUS tuus erit tecum!
 18. Respondit verò Rex, dixitq; ad mulierem; ne, quæso, cela me verbum, quod interrogans ego (sum) te: dixit autem mulier; loquatur, quæso, Dominus meus, Rex.
 19. Dixit ergò Rex; Num manus Joabi tecum in omni hoc? tunc respondit mulier, dixitque; per vitam animæ tuæ, Domine mi, Rex, si licet abire ad dextram vel ad sinistram ab omni, quod locutus est Dominus meus, Rex! nam servus tuus Joabus, ille (inquam) præcepit mihi; idemque posuit in os ancillæ tuæ omnia verba hæc.
 20. Ut ænigmaticè converterem facies verbi, fecit servus tuus Joabus verbum hoc. Sed Dominus meus (est) sapiens, juxta sapientiam Angeli DEI, ut noverit omne, quod in terra (est.)
@@ -457,8 +457,8 @@ CÆterùm factum est postea, ut fecerit sibi Abschalomus currum, & equos, & quin
 4. Porrò dixit Abschalomus; Quis posuerit me Judicem in terrâ, ut veniat ad me omnis vir, cui est lis & judicium, justificemque eum?
 5. Quin factum est, quum accessit vir ad incurvandum se illi, misit manum suam, & apprehendit eum, osculatusque est eum.
 6. Fecit autem Abschalomus juxta verbum hoc universo Jisraëli, qui venerunt in judicium ad Regem: ita furatus est Abschalomus cor virorum Jisraëlis.
-7. Deniq; factum est in fine quadraginta annorum, ut dixerit Abschalomus ad Regem; Abibo, quæso, & reddam votum meum, quod vovi JEHOVÆ, in Chebrone.
-8. Votum namque vovit servus tuus, quum morarer in Geschure in Syriâ, dicendo; Si revertetur (&) reduxerit me JEHOVAH Hierosolymam, serviam JEHOVÆ.
+7. Deniq; factum est in fine quadraginta annorum, ut dixerit Abschalomus ad Regem; Abibo, quæso, & reddam votum meum, quod vovi DOMINO, in Chebrone.
+8. Votum namque vovit servus tuus, quum morarer in Geschure in Syriâ, dicendo; Si revertetur (&) reduxerit me DOMINUS Hierosolymam, serviam DOMINO.
 9. Dixit autem illi Rex; Abi in pace. Surrexit ergò, & abivit Chebronem.
 10. Misit autem Abschalomus exploratores in omnes tribus Jisraëlis, ad dicendum; quum audiveritis vocem buccinæ, dicite; Rex factus est Abschalomus in Chebrone.
 11. Cum Abschalomo quidem iverunt ducenti viri de Hierosolyma, invitati: sed euntes (erant) in simplicitate sua, nec sciverunt ullum verbum.
@@ -473,11 +473,11 @@ dicendo; factum est cor viri Israëlis post Abschalomum.
 18. Tùm omnes servi ejus (fuerunt) prætereuntes sub manu ejus, & omnes Crethæi, ac omnes Plethæi; omnes etiam Gitthæi, sexcenti viri, qui venerunt post pedem ejus à Gath, prætereuntes coràm Rege.
 19. Sed dixit Rex ad Itthajum Gitthæum; Quare ibis etiam tu nobiscum? revertere, & mane cum Rege; quia peregrinus tu (es,) & etiam tu exulans (es) ad locum tuum.
 20. Heri (vix) venisti, & hodiè movere te fecerim nobiscum ad eundum? Insuper ego abeo, (ita ut) ad (locum nescio) quem abeam, revertere (itaque,) & reduc fratres tuos tecum (cum) misericordia & veritate (DEI.)
-21. Respondit autem Itthajus Regi, dixitque; Per vivum JEHOVAM: & per vitam Domini mei Regis, quocunque loco fuerit Dominus meus, Rex, sive ad mortem sive ad vitam (fiat tibi,) quod ibi futurus sit servus tuus.
+21. Respondit autem Itthajus Regi, dixitque; Per vivum DOMINUM: & per vitam Domini mei Regis, quocunque loco fuerit Dominus meus, Rex, sive ad mortem sive ad vitam (fiat tibi,) quod ibi futurus sit servus tuus.
 22. Dixit ergò David ad Itthajum, perge, & præteri Sic præteriit Itthajus Gitthæus & omnes viri ejus, & omnis infans, qui cum eo.
 23. Universa verò terra (erant) plorantes voce magna, omnisque populus prætereuntes. Rex quidem transivit per fluvium [b] Kidronem: universus autem populus transeuntes super faciebus viæ versùs desertum.
 24. En verò, cum etiam Zadok & omnes Levitæ cum eo (essent) portantes Arcam fœderis DEI, & collocassent Arcam DEI, ac offerret Abjathar, donec absolvisset omnis populus transire ex urbe:
-25. Dixit Rex Zadoko; Reduc Arcam DEI in urbem: si (enim) invenero gratiam in oculis JEHOVÆ, reducet me, & videre faciet me eam, & habitaculum Ipsius.
+25. Dixit Rex Zadoko; Reduc Arcam DEI in urbem: si (enim) invenero gratiam in oculis DOMINI, reducet me, & videre faciet me eam, & habitaculum Ipsius.
 26. Sin ita dixerit; non beneplacitum habeo in te; ecce me, faciat mihi, sicut bonum in oculis Ipsius.
 27. Prætereà dixit Rex ad Zadokum, Sacerdotem; num videns tu (es?) revertere in urbem cum pace; ac Achimaaz, filius tuus, & Jonathan, filius Abjatharis, duo filii vestri vobiscum.
 28. Videte: ego commoraturus in planitiebus deserti, usque dum venerit verbum à-vobiscum, ad nuntiandum mihi.
@@ -485,7 +485,7 @@ dicendo; factum est cor viri Israëlis post Abschalomum.
 30. David autem ascendens (fuit) in ascensu olearum, ascendens & flens, ac caput ei obtectum, idemque incedens discalceatus: omnis etiam populus, qui cum eo, obtexerunt vir caput suum, & ascenderunt ascendendo ac flendo:
 31. Cum Davidi annuntiavit (quis,) dicendo; Achithophel (est) inter conjuratos
 <!-- p. 442 | phys 466 | good -->
-cum Abschalomo: David autem dixit; Infatua, quæso, consilium Achithophelis, JEHOVAH.
+cum Abschalomo: David autem dixit; Infatua, quæso, consilium Achithophelis, DOMINE.
 32. Quum ergò venisset David usque ad caput (montis,) ubi incurvavit se DEO: en! obviam ei Cuschajus Arkita, ruptus tunicam suam, & terra super capite ejus.
 33. Cui dixit David; si transiveris mecum, eris super me in onus:
 34. Si verò in urbem reversus fueris, dixerisque Abschalomo; servus tuus ego, ô Rex, ero: servus Patris tui nam ego olim: & nunc, etiam ego servus tuus: irritum reddes mihi consilium Achithophelis.
@@ -502,19 +502,19 @@ CÆterùm David paululum processerat à capite (montis,) cum, ecce, Ziba, puer M
 5. Cum verò venit Rex David usque Bachurim: ecce, inde vir exiens (erat) de familia domus Schaulis, cujus nomen Schimei, filius Geræ; exiens (inquam) exeundo, & [b] maledicens.
 6. Lapidavit autem lapidibus Davidem; & omnes servos Regis Davidis; licet universus populus & omnes heroës (essent) à dextra ejus, & à sinistra ejus.
 7. Sic verò dicebat Schimei, quum malediceret; Exi, exi, vir sanguinum, & vir Belialis.
-8. Rejecit super te JEHOVAH omnes sanguines domus Schaulis, cujus loco regnasti, deditque JEHOVAH Regnum in manum Abschalomi, filii tui: tu autem, ecce, in malo tuo (peris:) quia vir sanguinum tu (es)
+8. Rejecit super te DOMINUS omnes sanguines domus Schaulis, cujus loco regnasti, deditque DOMINUS Regnum in manum Abschalomi, filii tui: tu autem, ecce, in malo tuo (peris:) quia vir sanguinum tu (es)
 9. Tùm dixit Abischajus, filius Zerujæ, ad Regem; Quare maledicet canis mortuus hic Domino meo, Regi? transibo, quæso, & revellam caput ejus.
 <!-- p. 443 | phys 467 | good -->
-10. Sed dixit Rex; Quid mihi & vobis, filii Zerujæ? sic maledicat, quia JEHOVAH dixit ei; maledic Davidi: quis ergò dixerit; Quare fecisti ita?
-11. Amplius dixit David ad Abischajum, & ad omnes servos suos; Ecce, filius meus, qui exivit ex visceribus meis, quærens animam meam: quantò magis ergò filius Jemini? omittite eum, ut maledicat, quia dixit ei JEHOVAH.
-12. Fortè videbit JEHOVAH miseriam meam, & reddet JEHOVAH mihi bonum pro maledictione ejus die hoc.
+10. Sed dixit Rex; Quid mihi & vobis, filii Zerujæ? sic maledicat, quia DOMINUS dixit ei; maledic Davidi: quis ergò dixerit; Quare fecisti ita?
+11. Amplius dixit David ad Abischajum, & ad omnes servos suos; Ecce, filius meus, qui exivit ex visceribus meis, quærens animam meam: quantò magis ergò filius Jemini? omittite eum, ut maledicat, quia dixit ei DOMINUS.
+12. Fortè videbit DOMINUS miseriam meam, & reddet DOMINUS mihi bonum pro maledictione ejus die hoc.
 13. Ita abivit David & viri ejus in viam: Schimei autem ibat in latere montis è regione ejus, eundo, & maledixit, ac lapidavit lapidibus versùs eum, & excitans pulverem.
 14. Venit verò Rex, & omnis populus, qui cum eo, fessi, & respiravit ibi.
 
 15. Intereà Abschalomus, & omnis populus, vir Jisraël, venerunt Hierosolymam, & Achithophel cum eo.
 16. Et factum est: ubi venit Chuschajus Arkita, amicus Davidis, ad Abschalomum, dixit Chuschajus (idem) ad Abschalomum; vivat Rex, vivat Rex:
 17. Dixit Abschalomus ad Chuschajum; hæccine (est) misericordia tua cum amico tuo? quare non ivisti cum amico tuo?
-18. Sed dixit Chuschajus ad Abschalomum; Non: sed quem elegit JEHOVAH, & populus hic, & omnis vir Jisraëlis; ei ero, & cum eo manebo.
+18. Sed dixit Chuschajus ad Abschalomum; Non: sed quem elegit DOMINUS, & populus hic, & omnis vir Jisraëlis; ei ero, & cum eo manebo.
 19. Rursumque; Cui ego serviverim? nonne coràm filio ejus? quemadmodum servivi coràm Patre tuo, sic ero coràm te.
 20. Deinde dixit Abschalomus ad Achithophelem; date vobis consilium: quid faciemus?
 21. Dixit itaque Achithophel ad Abschalomum; Intra ad pellices Patris tui, quas reliquit ad custodiendum domum; ut audiat universus Jisraël, quòd putidus factus sis apud Patrem tuum, confirmenturque manus omnium, qui tecum.
@@ -538,7 +538,7 @@ ad te. Cùm (verò) reversus fuerit omnis vir, quem tu quærens, universus popul
 11. Quare consulo; congregando congregabitur ad te universus Jisraël, à Dan usque ad Beer-Scheba, sicut arena, quæ (est) juxta mare, multitudine; tuæque facies euntes (erant) in medio.
 12. Tùm veniemus super eum, in uno locorum, ubi invenietur; & ruemus super eum, sicut cadit ros super terram: ut non relinquatur de ipso, & de omnibus viris, qui cum eo, etiam unus.
 13. Quòd si ad urbem colligetur, injicient universus Jisraël in urbem istam funes, & detrahemus eam usq; ad vallem, donec non inveniatur ibi etiam lapillus.
-14. Tùm dixit Abschalomus, & omnis vir Jisraëlis; Bonum consilium Chuschaji Arkitæ præ consilio Achithophelis. Nimirum JEHOVAH præceperat, ad irritum reddendum consilium Achitophelis bonum; ut adduceret JEHOVAH super Abschalomum malum.
+14. Tùm dixit Abschalomus, & omnis vir Jisraëlis; Bonum consilium Chuschaji Arkitæ præ consilio Achithophelis. Nimirum DOMINUS præceperat, ad irritum reddendum consilium Achitophelis bonum; ut adduceret DOMINUS super Abschalomum malum.
 15. Mox dixit Chuschajus ad Zadokum, & ad Abjatharem, Sacerdotes; sicut hoc, & sicut hoc consuluit Achithophel Abschalomo, & Senioribus Jisraëlis: sicut autem hoc, & sicut hoc consului ego.
 16. Jam ergò mittite ocyus, & nuntiate Davidi, dicendo; ne pernoctes noctu in planitiebus deserti; itemq;, transeundo transi, ne devoretur Regi (quis,) omnique populo, qui cum ipso.
 17. Jonathan autem & Achimaaz subsistentes (erant) ad fontem Rogel: ivit itaque ancilla, & indicavit illis; illi verò abiverunt, & nuntiarunt Regi Davidi; non enim poterant apparere, ad veniendum in urbem.
@@ -579,7 +579,7 @@ omnis populus audiverunt, quando præcepit Rex omnibus principibus super Abschal
 16. Tùm clanxit Joabus buccinâ; reversusque est populus à persequendo post Jisraëlem, eò quòd prohiberet Joabus populum.
 17. Sumserunt verò Abschalomum, & projecerunt eum in sylva in foveam magnam; erexeruntque super eo acervum lapidum magnum valdè: at universus Jisraël fugerunt vir in tentoria sua.
 18. Equidem Abschalomus sumserat & erexerat sibi in vita sua statuam, quæ (est) in valle Regis; quia dixerat; non (est) mihi filius, ut recordentur nomen meum; nomenque dedit statuæ de nomine suo, vocaturque illa, manus Abschalomi, usque ad diem hunc.
-19. Cæterùm Achimaaz, filius Zadoki, dixit; curram, quæso, ut evangelizem Regi, quòd ultionem sumserit JEHOVAH de manu hostium ejus.
+19. Cæterùm Achimaaz, filius Zadoki, dixit; curram, quæso, ut evangelizem Regi, quòd ultionem sumserit DOMINUS de manu hostium ejus.
 20. Verùm dixit illi Joabus; non vir Evangelii tu (eris) hoc die: evangelizabis ergò alio die: hoc, inquam, die non evangelizabis, proptereà quod filius Regis mortuus est.
 21. Contrà dixit Joabus ad Kuschium; ito, indicato Regi, quod vidisti: quare incurvavit se Kuschius Joabo, & cucurrit.
 22. Addidit tamen adhuc Achimaaz, filius Zadoki, dixitque ad Joabum; Quicquid sit, curram, quæso, etiam ego post Kuschium: cui dixit Joabus; Quare tu currens (eris,) fili mi? cum tamen tibi evangelium non inveniatur.
@@ -589,10 +589,10 @@ omnis populus audiverunt, quando præcepit Rex omnibus principibus super Abschal
 25. Clamavit itaque speculator, nuntiavitque Regi. Rex autem dixit; si solus, Evangelium (est) in ore ejus. Ivit verò eundo & appropinquando.
 26. Rursum vidit speculator virum alium currentem: ideò clamavit speculator versùs custodem portæ, dixitque; Ecce, vir currens solus. Dixit autem Rex; etiam hic evangelizans.
 27. Porrò dixit speculator; Ego videns (sum) cursum prioris, sicut cursum Achimaazi, filii Zadoki: cui dixit Rex; Vir bonus hic (est,) & ad Evangelium bonum venit.
-28. Clamavit ergò Achimaazus, & dixit ad Regem; Pax; incurvavitque se Regi super facies suas in terram; dixitque (porrò;) Benedictus JEHOVAH DEUS tuus, qui conclusit viros, qui sustulerunt manum suam contra Dominum meum, Regem.
+28. Clamavit ergò Achimaazus, & dixit ad Regem; Pax; incurvavitque se Regi super facies suas in terram; dixitque (porrò;) Benedictus DOMINUS DEUS tuus, qui conclusit viros, qui sustulerunt manum suam contra Dominum meum, Regem.
 29. Cui dixit Rex; pax(ne est) puero Abschalomo: sed dixit Achimaazus; Vidi (quidem) tumultum magnum, quum mitteret servum Regis Joabus, & (me) servum tuum; verùm non scivi quidquam.
 30. Quare dixit Rex; circumito, (&) stato istic: circumivit itaque, & constitit.
-31. Ecce verò (mox) Kuschius venit: dixit ergò Kuschius; Evangelizandus est Dominus meus, Rex: quia vindicavit te JEHOVAH hodiè à manu omnium insurgentium contra te.
+31. Ecce verò (mox) Kuschius venit: dixit ergò Kuschius; Evangelizandus est Dominus meus, Rex: quia vindicavit te DOMINUS hodiè à manu omnium insurgentium contra te.
 32. Cùm autem diceret Rex ad Kuschium; Num pax puero, Abschalomo? dixit Kuschius; fiant sicut puer inimici Domini mei, Regis, & omnes qui surrexerunt contra te in malum.
 
 ## CAP. XIX.
@@ -606,7 +606,7 @@ Tum perturbatus est Rex, & ascendit super conclave supernum portæ, flevitque: S
 Fili mi, Abschalome: Abschalome, fili mi, fili mi!
 6. Quare intravit Joabus ad Regem in domum, dixitque; Pudefecisti hodiè facies omnium servorum tuorum, qui eripientes (fuerunt) animam tuam hodiè, & animam filiorum tuorum, filiarumque tuarum, & animam uxorum tuarum, & animam pellicum tuarum.
 7. Dum amas osores tuos, & odisti amicos tuos: indicasti namque hodiè, quòd nihili (sint) tibi principes & servi; cognovi enim hodiè, quòd, si modo Abschalomus vivus, nos autem omnes hodiè mortui; quòd (inquam) tunc rectum (foret) in oculis tuis.
-8. Quare surge, exi, & loquere super cor servorum tuorum: nam per JEHOVAM juro, quando tu non exiens (fueris,) si pernoctaverit vir tecum hac nocte; & malum (erit) tibi hoc præ omni malo, quod venit super te à juventute tua usque nunc.
+8. Quare surge, exi, & loquere super cor servorum tuorum: nam per DOMINUM juro, quando tu non exiens (fueris,) si pernoctaverit vir tecum hac nocte; & malum (erit) tibi hoc præ omni malo, quod venit super te à juventute tua usque nunc.
 9. Tunc surrexit Rex, seditque in porta: omnique populo nuntiarunt, dicendo; Ecce, Rex sedens in porta. Quare venit omnis populus ante Regem. Quum autem Jisraël fugit, vir in tentoria sua;
 10. Fuit universus populus se-redarguens in omnibus tribubus Jisraëlis, dicendo; Rex eripuit nos è manu hostium nostrorum, inprimis idem liberavit nos è manu Philisthæorum: Jam verò fugere coactus est è terra propter Abschalomum:
 11. Abschalomus autem, quem unximus super nos, mortuus est in prælio: nunc ergò quare vos tacentes de reducendo Regem?
@@ -623,7 +623,7 @@ Fili mi, Abschalome: Abschalome, fili mi, fili mi!
 21. Quia agnoscit servus tuus, quòd ego peccaverim: Unde, ecce, veni hodiè primus præ tota domo Josephi,
 <!-- p. 449 | phys 473 | good -->
 sephi, ad descendendum obviam Domino meo, Regi.
-22. Respondit verò Abischajus, filius Zerujæ, dixitque; num propter hoc non occidetur Schimei, quòd maledixit Uncto JEHOVÆ?
+22. Respondit verò Abischajus, filius Zerujæ, dixitque; num propter hoc non occidetur Schimei, quòd maledixit Uncto DOMINI?
 23. Sed dixit David; Quid mihi & vobis, filii Zerujæ, quòd evaditis mihi hodiè in [d] adversarium? hodiè(ne) occidetur vir in Jisraële? nonne enim agnoverim, quòd hodiè ego Rex (fio) super Jisraëlem?
 24. Quare dixit Rex ad Schimei; non morieris! juravitque ei Rex.
 25. Etiam Mephiboschethus, nepos Schaulis, descendit obviam Regi. [Non fecerat autem pedes suos, neq; fecerat barbam suam, neque vestes suas laverat, inde à die, quo abiverat Rex, usque ad diem, quo venit cum pace.]
@@ -670,7 +670,7 @@ FOrtè itaque ibi fuit vir Belialis, cujus nomen Scheba, filius Bichri, vir Jemi
 16. Cùm clamavit mulier sapiens ex urbe; audite, audite, dicite, quæso, ad Joabum; accede huc usque, ut loquar ad te.
 17. Cumque accessisset ad eam, dixit mulier; Nùm tu (es) Joabus? Qui dixit; Ego. Tùm dixit illi; Audi verba ancillæ tuæ: qui dixit; audiens ego.
 18. Dixit ergò (illa) dicendo; Loquendo loquebantur quondam, dicendo; Interrogando interrogabunt in Abel, & sic perfecti fient.
-19. Ego (sum, cives mei sunt) perfecti (inter perfectos) veritatum Jisraëlis: (ergone) tu (es) quærens occidere urbem & matrem in Jisraële? quare degluties hæreditatem JEHOVÆ?
+19. Ego (sum, cives mei sunt) perfecti (inter perfectos) veritatum Jisraëlis: (ergone) tu (es) quærens occidere urbem & matrem in Jisraële? quare degluties hæreditatem DOMINI?
 20. Respondit autem Joabus, dixitque; Absit, absit mihi (omnis salus;) si deglutivero, & si perdidero.
 21. Non ita (habet) verbum : sed vir de monte Ephrajimi [ Scheba, filis Bichri, nomen ejus ] sustulit manum suam contra Regem, contra Davidem: date eum solum; tunc discedam à-contra urbem. Dixit verò mulier ad Joabum; ecce, caput ejus projicietur ad te per murum.
 22. Venit itaque mulier ad universum populum in sapientia sua; excideruntque caput Schebæ, filii Bichri, ac projecerunt ad Joabum: qui clanxit buccina; dispersique sunt à-contra urbem, vir in tentoria sua: Joabus autem reversus est Hierosolymam ad Regem.
@@ -683,15 +683,15 @@ FOrtè itaque ibi fuit vir Belialis, cujus nomen Scheba, filius Bichri, vir Jemi
 <!-- p. 452 | phys 476 | good -->
 ## CAP. XXI.
 *Fames I. fuit ob peccatum Schaulis contra Gibeonitas, expiata suspensione septem virorum de filiis Schaulis. à v. 1. Ubi II. notabile Rizpæ factum amoris erga filios. v. 10. Davidis itidem III. erga Jonathanu filium. v. 7. & in sepultura Schaulis filiorumque. à v. 11. Tandem IV. recensentur bella cum Philisthæis quatuor: in quibus cæsi quatuor filii Raphæ (1) Jischbi, Davidem occidere conatus, ab Abischajo. à v. 15. (2) Saphus à Sibbechajo. v. 18. (3) Goljathus ab Elchanane. v. 19. (4) Provocator à Jonathane. à v. 20.*
-FUit etiam fames in diebus Davidis tribus annis, anno post annum. Cumque quæreret David facies JEHOVÆ, dixit JEHOVAH; ob Schaulem, & ob domum sanguinum (facta est;) proptereà quòd occidit Gibeonitas.
+FUit etiam fames in diebus Davidis tribus annis, anno post annum. Cumque quæreret David facies DOMINI, dixit DOMINUS; ob Schaulem, & ob domum sanguinum (facta est;) proptereà quòd occidit Gibeonitas.
 2. Quare vocavit Rex Gibeonitas, dixitque ad eos; [Gibeonitæ autem non (erant) de filiis JIsraëlis isti; sed de reliquiis Emoræi; sed filii JIsraëlis [a] juraverant illis; quos verò quærebat Schaul percutere, cum zelum exerceret pro filiis JIsraëlis & Jehudæ.]
-3. Dixit, inquam, David ad Gibeonitas; quid faciam vobis? & per quid satisfaciam, ut benedicatis hæreditati JEHOVÆ?
+3. Dixit, inquam, David ad Gibeonitas; quid faciam vobis? & per quid satisfaciam, ut benedicatis hæreditati DOMINI?
 4. Dixerunt autem ei Gibeonitæ; Non (est) nobis (lis) de argento & auro cum Schaule & cum domo ejus; neque (est) nobis (lis) de viro, ad occidendum (eum) in JIsraële. Dixit itaque; Quid vos dicitis, (ut) faciam vobis?
 5. Tùm dixerunt ad Regem; Vir ille (est,) qui consumsit nos, & qui machinatus est contra nos; (ut) perderemur à consistendo in omni termino JIsraëlis:
-6. Dentur nobis septem viri de filiis ejus, quos suspendamus JEHOVÆ, in Gibea Schaulis, electi JEHOVÆ. Dixit ergò Rex; Ego dabo.
-7. Pepercit autem Rex Mephiboschetho, filio Jonathanis, filii Schaulis; ob [b] juramentum JEHOVÆ, quod inter eos; inter (inquam) Davidem & inter Jonathanem; filium Schaulis.
+6. Dentur nobis septem viri de filiis ejus, quos suspendamus DOMINO, in Gibea Schaulis, electi DOMINI. Dixit ergò Rex; Ego dabo.
+7. Pepercit autem Rex Mephiboschetho, filio Jonathanis, filii Schaulis; ob [b] juramentum DOMINI, quod inter eos; inter (inquam) Davidem & inter Jonathanem; filium Schaulis.
 8. Sumsit verò Rex duos filios Rizpah, filiæ Ajæ, quos pepererat Schauli, Armonium & Mephiboschethum; & quinque filios Michalis, filiæ Schaulis, quos pepererat Adrieli, filio Barsillaji Mecholathitæ:
-9. Deditque eos in manum Gibeonitarum; qui suspenderunt eos in monte coràm JEHOVAH. Ita ceciderunt septem (hi) simul. Occisi autem hi sunt in diebus messis, in(que iis) primis; ab initio (nimirum) messis hordeorum.
+9. Deditque eos in manum Gibeonitarum; qui suspenderunt eos in monte coràm DOMINO. Ita ceciderunt septem (hi) simul. Occisi autem hi sunt in diebus messis, in(que iis) primis; ab initio (nimirum) messis hordeorum.
 10. Sumsit itaque Rizpah, filia Ajæ, saccum, expanditque eum sibi super petram, ab initio messis, usq; dum effusæ sunt aquæ (pluviæ) super eos de cœlis; nec permisit avi cœlorum considere super eos interdiu, aut feræ agri noctu.
 11. Cùm verò nuntiatum est Davidi de eo, quod fecit Rizpah, filia Ajæ, pellex Schaulis:
 12. Abivit David, & sumsit ossa Schaulis, & ossa Jonathanis filii ejus, à-cum civibus Jabesch Gileadis, quæ [c] suffurati erant è platea Beth-Schanis, ubi suspenderant ea Philisthæi in die, quo percusserunt Philisthæi Schaulem in Gilboa:
@@ -711,39 +711,39 @@ cinctus novâ (cincturâ;) dixit, inquam, (iste) percutere Davidem.
 
 ## CAP. XXII.
 *Habet hoc Caput Canticum Davidis è manibus hostium, inprimis Schaulis, erepti: quod idem est cum Psalmo decimo octavo, qui in Psalmorum libro extat. Laudat autem DEUM, tanquam Defensorem & Liberatorem suum unicum, multisq; nominibus celebrat. Gratias insuper agit pro omnibus beneficiis & promissionibus.*
-Æterùm locutus est David JEHOVÆ verba Cantici hujus, in die, (quo) liberaverat JEHOVAH eum, è manu omnium hostium ejus, inprimis è manu Schaulis:
-2. Dixitque; [a] JEHOVAH (est) petra mea, & propugnaculum meum, & ereptor meus mihi.
+Æterùm locutus est David DOMINO verba Cantici hujus, in die, (quo) liberaverat DOMINUS eum, è manu omnium hostium ejus, inprimis è manu Schaulis:
+2. Dixitque; [a] DOMINUS (est) petra mea, & propugnaculum meum, & ereptor meus mihi.
 3. DEUS rupis meæ, cui confido; scutum meum, & cornu salutis meæ; excelsum meum, & refugium meum; servator meus, (qui) à violentia servat me.
-4. Laudatum invocabo JEHOVAM; tùm ab hostibus meis servabor.
+4. Laudatum invocabo DOMINUM; tùm ab hostibus meis servabor.
 5. Quia circumdederunt me fluctus mortis, fluvii Belialis terruerunt me.
 6. Dolores inferni circumdederunt me; prævenerunt me laquei mortis;
-7. (Sed) quum angustia mihi (esset:) invocavi JEHOVAM, & ad DEUM meum clamavi; audivitque è templo Suo vocem meam, & clamor meus (venit) in aures Ejus.
+7. (Sed) quum angustia mihi (esset:) invocavi DOMINUM, & ad DEUM meum clamavi; audivitque è templo Suo vocem meam, & clamor meus (venit) in aures Ejus.
 8. Tùm commota est, & contremuit terra; fundamenta cœlorum trepidarunt; & commoverunt se, quando exarsit (ira) Illi.
 9. Ascendit fumus in naso Ejus; & ignis ex ore Ejus, comedit; prunæ arserunt ex Ipso.
 10. Inclinavitque cœlos, quando descendit; & caligo (fuit) sub pedibus Ejus.
 11. Ac equitavit super Cherubo, volavitque; & vectus est super alis venti.
 12. Posuitq; tenebras circa se (pro) tentoriis; ligaturas aquarum, nubes cœlorum.
 13. A splendore coràm Ipso arserunt prunæ ignis.
-14. Tonuit de cœlo JEHOVAH, & Altissimus dedit vocem Suam:
+14. Tonuit de cœlo DOMINUS, & Altissimus dedit vocem Suam:
 15. Misitque tela, ut dispergeret eos; fulgur, ut confunderet (eos.)
-16. Tùm apparuerunt alvei maris, revelata sunt fundamenta orbis; ob increpationem JEHOVÆ, à flatu spiritus nasi Ejus.
+16. Tùm apparuerunt alvei maris, revelata sunt fundamenta orbis; ob increpationem DOMINI, à flatu spiritus nasi Ejus.
 17. Misit ex alto, (&) assumsit me: extraxit me ex aquis multis.
 <!-- p. 454 | phys 478 | good -->
 18. Eripuit me ab hoste meo prævalido; ab osoribus meis, cum fortiores essent me:
-19. (Cùm) prævenerunt me in die exitii mei: sed JEHOVAH fulcimentum mihi fuit.
+19. (Cùm) prævenerunt me in die exitii mei: sed DOMINUS fulcimentum mihi fuit.
 20. Et eduxit in latitudinem me; eripuit me, quia beneplacitum Ejus erat in me.
-21. Retribuit mihi JEHOVAH juxta justitiam meam; juxta puritatem manuum mearum reddidit mihi.
-22. Quoniam custodivi vias JEHOVÆ, ne impiè dimoverer à DEO meo.
+21. Retribuit mihi DOMINUS juxta justitiam meam; juxta puritatem manuum mearum reddidit mihi.
+22. Quoniam custodivi vias DOMINI, ne impiè dimoverer à DEO meo.
 23. Sed omnia judicia Ejus (fuerunt) coràm me; & (quod ad) statuta Ejus, non recessi ab ullo:
 24. Fui verò integer Illi, ac cavi mihi ab iniquitate mea.
-25. Ideò reddidit JEHOVAH mihi, juxta justitiam meam; juxta puritatem meam, (quæ est) coràm oculis Ipsius.
+25. Ideò reddidit DOMINUS mihi, juxta justitiam meam; juxta puritatem meam, (quæ est) coràm oculis Ipsius.
 26. (Nam) cum sancto sanctus es, cum forti perfecto perfectus es:
 27. Cum puro purus es: at cum perverso concertas.
 28. Populum etiam miserum servas; at oculi Tui (sunt) contra altos, (quos) dejicis.
-29. Tu namque (es) lucerna mea, JEHOVAH: & JEHOVAH illustrat tenebras meas.
+29. Tu namque (es) lucerna mea, DOMINE: & DOMINUS illustrat tenebras meas.
 30. Quia per Te excurram (in) turmam; cum DEO meo transiliam murum.
-31. (Quod ad) [b] DEUM; integra (est) via Ejus; Sermo JEHOVÆ probatus: scutum Ille omnibus confidentibus in Ipso.
-32. Quis enim DEUS præter JEHOVAM? aut quæ rupes præter DEUM nostrum?
+31. (Quod ad) [b] DEUM; integra (est) via Ejus; Sermo DOMINI probatus: scutum Ille omnibus confidentibus in Ipso.
+32. Quis enim DEUS præter DOMINUM? aut quæ rupes præter DEUM nostrum?
 33. DEUS (est) refugium meum, (refugium) roboris, & expediet perfectam viam meam.
 34. Æquales faciet pedes meos sicut cervorum (pedes;) & super excelsa mea statuet me.
 35. Docens (est) manus meas [c] prælium, & submittit arcum æreum brachiis meis.
@@ -753,7 +753,7 @@ cinctus novâ (cincturâ;) dixit, inquam, (iste) percutere Davidem.
 39. Consumam autem eos, & percutiam eos, ut non resurgant; ut cadant sub pedes meos.
 40. Accinges enim me robore in prælium; humiliabis insurgentes contra me sub me.
 41. Et hostes meos dabis mihi (in) tergum (h. e. in fugam;) osores meos, ut excindam eos.
-42. (Tum) circumspicient; sed non (erit) servans; ad JEHOVAM; sed non respondebit eis.
+42. (Tum) circumspicient; sed non (erit) servans; ad DOMINUM; sed non respondebit eis.
 43. Quare conteram eos, sicut pulverem terræ; sicut lutum vicorum comminuam eos, extendam eos.
 44. Me autem eripies à contentionibus populi mei: servabis me in caput gentium: populus, (quem) non noveram, servient mihi.
 45. Filii alienigenæ blandientur mihi; audiendo aure, obedient mihi.
@@ -762,13 +762,13 @@ cinctus novâ (cincturâ;) dixit, inquam, (iste) percutere Davidem.
 48. DEUS, qui dat ultiones mihi, & dejicit populos sub me:
 49. Et qui educit me ab hostibus meis, & (qui) ex insurgentibus contra me exaltas me; (qui) à viro violentiarum liberas me.
 <!-- p. 455 | phys 479 | good -->
-50. [d] Proptereà confitebor Tibi, ô JEHOVAH, inter gentes, & nomini Tuo canam :
+50. [d] Proptereà confitebor Tibi, ô DOMINE, inter gentes, & nomini Tuo canam :
 51. Qui magnificat salutes Regis Sui, facitque misericordiam uncto Suo, Davidi, & semini ejus, usque in seculum.
 
 ## CAP. XXIII.
 *Habet I. hoc Caput ultima Davidis verba, à v. 1. II. Recensentur nominatim Heroës Davidis. à v. 8. Laudanturq; quorundam egregia facta; nempè Joscheb-baschebethi. v. 8. Eleasaris. v. 9. 10. Schammæ. v. 11. 12. horum trium simul. à v. 13. Abischaji. v. 18. 19. Benajæ. à v. 20.*
 Porrò hæc (sunt) verba Davidis ultima. Dictum Davidis, filii Jischaji: dictum inquam viri, (qui) constitutus est altus, uncti DEI Jacobi, & suavis canticis Jisraëlis :
-2. Spiritus JEHOVÆ locutus est in me, & sermo Ejus (fuit) super lingua mea:
+2. Spiritus DOMINI locutus est in me, & sermo Ejus (fuit) super lingua mea:
 3. Dixit DEUS Jisraëlis, mihi locuta est (promisit) petra Jisraëlis, Dominantem in hominem, justum, (&) dominantem (in) timore DEI.
 4. Et (ille erit) sicut lux matutæ, (quando) oritur Sol; matutæ sine nubibus; (ubi mox) à splendore (solis) post pluviam gramen è terra (oritur :)
 5. Nam non(ne) firma (erit) domus mea cum DEO? siquidem fœdus æternitatis posuit mihi, disponendum in omnes & servandum. Nam omnis salus mea & omne desiderium, nam (inquam) non(ne) germinabit?
@@ -776,15 +776,15 @@ Porrò hæc (sunt) verba Davidis ultima. Dictum Davidis, filii Jischaji: dictum 
 7. Sed (si) vir attigerit eos, impletur (quasi) ferro, & ligno hastæ : quare igne comburendo comburentur in sede (sua.)
 8. Hæc (sunt) [a] nomina Heroüm, qui Davidi (erant :) Joscheb-baschebeth, Thachkemonita, caput tribunorum: idem (dictus) Adinohaëzni, propter octingentos confessos una vice.
 9. Post eum autem (fuit) Eleasar, filius Dodo, filii Achochi: inter tres (fuit) Heroës cum Davide, quum cum ignominia provocarunt Philisthæos, (qui) congregati erant ibi in prælium; ascenderantque vir Jisraëlis.
-10. Idem surrexit, & percussit Philisthæos, usque dum delassata est manus ejus, adhæsitque manus ejus gladio; fecitque JEHOVAH salutem magnam in die illo: nam populus secuti sunt post eum tantùm ad spoliandum.
+10. Idem surrexit, & percussit Philisthæos, usque dum delassata est manus ejus, adhæsitque manus ejus gladio; fecitque DOMINUS salutem magnam in die illo: nam populus secuti sunt post eum tantùm ad spoliandum.
 11. Post verò eum (fuit) Schammah, filius Age, Hararita. Cùm congregati essent Philisthæi in turmam, essetque ibi pars agri, plena lentibus; populus autem fugeret coràm Philisthæis:
-12. Constitit in medio agri, eripuitque eum, ac percussit Philisthæos: fecitque JEHOVAH salutem magnam (per eum.)
+12. Constitit in medio agri, eripuitque eum, ac percussit Philisthæos: fecitque DOMINUS salutem magnam (per eum.)
 13. Cæterùm descenderunt (hi) tres, præcipui præ triginta, veneruntque circa messem ad Davidem, ad speluncam Adullam: turma autem Philisthæorum castra habebat in valle Rephaim.
 14. Et David quidem tunc (erat) in munimento: at statio Philisthæorum tunc Beth-lechemi.
 15. Cùmque concupisceret David; diceretque; quis potabit me aqua de puteo Beth-lechemi, qui in porta?
-16. Perruperunt tres (hi) Heroës per castra Philisthæorum, hauseruntque aquas de puteo Beth-lechemi, qui in porta, ac portarunt, attuleruntque ad Davidem: sed non voluit bibere eas, sed effudit eas JEHOVÆ.
+16. Perruperunt tres (hi) Heroës per castra Philisthæorum, hauseruntque aquas de puteo Beth-lechemi, qui in porta, ac portarunt, attuleruntque ad Davidem: sed non voluit bibere eas, sed effudit eas DOMINO.
 <!-- p. 456 | phys 480 | good -->
-17. Dixit enim; Absit mihi ô JEHOVAH, ne faciam hoc: nonne sanguis (est) virorum, qui iverunt in animabus suis, (h. e. cum periculo animarum suarum?) ideò non voluit bibere eas. Hæc fecerunt tres Heroës illi.
+17. Dixit enim; Absit mihi ô DOMINE, ne faciam hoc: nonne sanguis (est) virorum, qui iverunt in animabus suis, (h. e. cum periculo animarum suarum?) ideò non voluit bibere eas. Hæc fecerunt tres Heroës illi.
 18. Post (erat) [b] Abischajus, frater Joabi, filii Zerujæ. Hic (fuit) caput trium illorum. Idemque sustulit hastam suam contra trecentos confossos; eique (erat) nomen inter tres illos.
 19. Præ tribus illis nonne (quidem) honoratus; adeò ut fuerit illis in principem? attamen usque ad tres illos non pervenit.
 20. Deinceps (fuit) [c] Benajahu, filius Jehojadæ, filius viri roboris, magnus factis de Kabzeel. Hic percussit duos leones (magnos) Moabiticos: idemque descendit, & percussit leonem in medio foveæ (ejus) in die nivis.
@@ -809,33 +809,33 @@ Porrò hæc (sunt) verba Davidis ultima. Dictum Davidis, filii Jischaji: dictum 
 39. Urijah Chitthitha: omnes, triginta & septem.
 
 ## CAP. XXIV.
-*Ira I. DEI in JIsraëlem accensâ, David recenseri facit totum regni populum, contra præceptum Legis; frustra eum dehortante Joabo. à v. 1. Mox tamen II. peccatum suum agnoscit, & coram Jehovah deprecatur. v. 10. Et misso ad ipsum Gade Propheta ex tribus malis propositis pestem eligit. à v. 11. Quâ III. vehementer jam grassata in populo, per Davidis, per Gadem eundem informati, sacrificium, in area Arasna emta oblatum, à DEO misericorditer pœnitente sistitur. à v. 15.*
-CÆterùm addidit [a] ira JEHOVÆ exardescere in JIsraëlem: ideò incitavit Davidem contra eos, dicendo; Abi, numera JIsraëlem & Jehudam.
+*Ira I. DEI in JIsraëlem accensâ, David recenseri facit totum regni populum, contra præceptum Legis; frustra eum dehortante Joabo. à v. 1. Mox tamen II. peccatum suum agnoscit, & coram DOMINO deprecatur. v. 10. Et misso ad ipsum Gade Propheta ex tribus malis propositis pestem eligit. à v. 11. Quâ III. vehementer jam grassata in populo, per Davidis, per Gadem eundem informati, sacrificium, in area Arasna emta oblatum, à DEO misericorditer pœnitente sistitur. à v. 15.*
+CÆterùm addidit [a] ira DOMINI exardescere in JIsraëlem: ideò incitavit Davidem contra eos, dicendo; Abi, numera JIsraëlem & Jehudam.
 2. Dixit itaque Rex ad Joabum, principem exercitus, qui cum ipso; Pervagare, age, omnes tribus JIsraëlis, à Dane usque ad Beer-scheba, &
 <!-- p. 457 | phys 481 | good -->
 numerate populum: ut noverim numerum populi.
-3. Dixit quidem Joabus ad Regem; addat verò JEHOVAH, DEUS tuus, ad populum totidem, totidemq; centenis vicibus, & oculi Domini mei, Regis, videntes (sunto:) at Dominus meus, Rex, cur desiderat verbum hoc?
+3. Dixit quidem Joabus ad Regem; addat verò DOMINUS, DEUS tuus, ad populum totidem, totidemq; centenis vicibus, & oculi Domini mei, Regis, videntes (sunto:) at Dominus meus, Rex, cur desiderat verbum hoc?
 4. Sed prævaluit verbum Regis contra Joabum, & contra Principes exercitus. Quare exivit Joabus, & Principes exercitus coràm Rege, ad numerandum populum, Jisraëlem.
 5. Transiverunt verò Jordanem, & castra posuerunt in Aroër, (ad) dextram urbis, quæ (est) in medio fluvii Gadis & Eljaseris.
 6. Inde venerunt in Gilead, & ad terram Inferiorum, Chodschi (dictam:) inde venerunt in Danem, Jaan, & circumcirca ad Zidonem.
 7. Inde venerunt (ad) munimentum Tyri, omnesque urbes Chivvitarum ac Canaanæorum; tandem exiverunt ad meridiem Jehudæ, Beerschebam.
 8. Ita pervagati sunt per omnem terram, veneruntque à fine novem mensium, & viginti dierum, Hierosolymam.
 9. Exhibuitque Joabus numerum recensitionis populi Regi; ubi fuit Jisraël, octingenta millia virorum exercitus, extrahentium gladium; virorum autem Jehudæ, quingenta millia virorum.
-10. Sed percussit cor Davidis ipsum, postquàm numeravit populum. Quare dixit David ad JEHOVAM; [b] peccavi valdè (in eo,) quod feci: veruntamen, JEHOVAH, transire fac, quæso, iniquitatem servi tui; quia stultè egi valdè.
-11. Surrexitque David sub auroram. At verbum JEHOVÆ factum est ad Gadem, Prophetam, Videntem Davidis, dicendo;
-12. Abi, & loquere ad Davidem; sic dixit JEHOVAH; tria Ego impono super te: elige tibi unum ex illis, ut faciam tibi.
+10. Sed percussit cor Davidis ipsum, postquàm numeravit populum. Quare dixit David ad DOMINUM; [b] peccavi valdè (in eo,) quod feci: veruntamen, DOMINE, transire fac, quæso, iniquitatem servi tui; quia stultè egi valdè.
+11. Surrexitque David sub auroram. At verbum DOMINI factum est ad Gadem, Prophetam, Videntem Davidis, dicendo;
+12. Abi, & loquere ad Davidem; sic dixit DOMINUS; tria Ego impono super te: elige tibi unum ex illis, ut faciam tibi.
 13. Venit itaque Gad ad Davidem, indicavitque ei; ac dixit ei; Num venire debent tibi septem anni famis in terra tua? an verò tribus mensibus fugere tu coràm hostibus tuis, ut hic (quilibet ex his) persequatur te? an verò esse tres dies pestis in terra tua? statim cognosce, & vide; quid referre debeam Ei, qui misit me, verbi.
-14. Tùm dixit David ad Gadem; angustum mihi (est) valdè: cadamus, quæso, in manum JEHOVÆ; quia multæ (sunt) [c] miserationes Ejus: in manus autem hominum non cadam.
-15. Quare misit JEHOVAH pestem in Jisraëlem, ab aurora usque ad tempus præstitutum; mortuique sunt de populo à Dane usque ad Beer-Scheba, septuaginta millia virorum.
-16. Cùm autem mitteret manum suam Angelus (contra) Hierosolymam, ad perdendum eam, pœnituit JEHOVAM mali: ideoque dixit Angelo perdenti in populo; satis (est:) nunc retrahe manum tuam. Fuit verò Angelus JEHOVÆ apud aream Arasnæ Jebusitæ.
-17. Cùm ergò videret David Angelum percutientem in populo, dixit ad JEHOVAM; dixit, inquam; Ecce, ego peccavi, & ego perversè egi: hæ autem oves quid fecerunt? sit, quæso, manus Tua contra me, & contra domum Patris mei.
-18. Quare venit Gad ad Davidem in die isto; dixitque illi; Ascende, erige JEHOVÆ altare in area Arasnæ Jebusitæ.
+14. Tùm dixit David ad Gadem; angustum mihi (est) valdè: cadamus, quæso, in manum DOMINI; quia multæ (sunt) [c] miserationes Ejus: in manus autem hominum non cadam.
+15. Quare misit DOMINUS pestem in Jisraëlem, ab aurora usque ad tempus præstitutum; mortuique sunt de populo à Dane usque ad Beer-Scheba, septuaginta millia virorum.
+16. Cùm autem mitteret manum suam Angelus (contra) Hierosolymam, ad perdendum eam, pœnituit DOMINUM mali: ideoque dixit Angelo perdenti in populo; satis (est:) nunc retrahe manum tuam. Fuit verò Angelus DOMINI apud aream Arasnæ Jebusitæ.
+17. Cùm ergò videret David Angelum percutientem in populo, dixit ad DOMINUM; dixit, inquam; Ecce, ego peccavi, & ego perversè egi: hæ autem oves quid fecerunt? sit, quæso, manus Tua contra me, & contra domum Patris mei.
+18. Quare venit Gad ad Davidem in die isto; dixitque illi; Ascende, erige DOMINO altare in area Arasnæ Jebusitæ.
 <!-- p. 458 | phys 482 | good -->
-19. Ascendit ergò David, juxta verbum Gadis, sicut præceperat JEHOVAH.
+19. Ascendit ergò David, juxta verbum Gadis, sicut præceperat DOMINUS.
 20. Cùm verò prospiceret Arasna, videretque Regem & servos ejus prætereuntes apud ipsum; exivit Arasna, & incurvavit se Regi (in) facies suas ad terram:
-21. Dixitque Arasna; Quare venit Dominus meus, Rex, ad servum suum? Dixit autem David; ad emendum à-tecum aream, ut ædificem altare JEHOVÆ, inhibeaturque plaga à-super populo.
+21. Dixitque Arasna; Quare venit Dominus meus, Rex, ad servum suum? Dixit autem David; ad emendum à-tecum aream, ut ædificem altare DOMINO, inhibeaturque plaga à-super populo.
 22. Tùm dixit Arasna ad Davidem; accipiat, & offerat Dominus meus, Rex, quod bonum in oculis ejus: vide bovem in holocaustum, & tribulas atq; vasa boum pro lignis?
-23. Omnia dedit Arasna Rex Regi. Porrò dixit Arasna ad Regem; JEHOVAH, DEUS tuus, propitius tibi sit.
-24. Sed dixit Rex ad Arasnam; Non: sed emendo emam à-tecum pro pretio, neque offeram JEHOVÆ, DEO meo, holocausta sine pretio: sic emit David aream, & boves, in argento siclis quinquaginta.
-25. Deinde ædificavit ibi David altare JEHOVÆ, obtulitq; holocausta & pacifica: exoratus autem est JEHOVAH terræ, & inhibita plaga à-super JIsraële.
+23. Omnia dedit Arasna Rex Regi. Porrò dixit Arasna ad Regem; DOMINUS, DEUS tuus, propitius tibi sit.
+24. Sed dixit Rex ad Arasnam; Non: sed emendo emam à-tecum pro pretio, neque offeram DOMINO, DEO meo, holocausta sine pretio: sic emit David aream, & boves, in argento siclis quinquaginta.
+25. Deinde ædificavit ibi David altare DOMINO, obtulitq; holocausta & pacifica: exoratus autem est DOMINUS terræ, & inhibita plaga à-super JIsraële.
 
