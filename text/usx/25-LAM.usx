@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="LAM">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Threni</para>
+  <para style="toc1">Threnorum</para>
+  <para style="toc2">Threni</para>
+  <para style="toc3">LAM</para>
+  <para style="mt1">THRENORUM</para>
+  <chapter style="c" number="1" sid="LAM 1" />
+  <para style="cd">Est in hoc capite I. querela super mutato Ierusalem statu, e regno in servitutem et captivitatem, e felici in afflictum et devastatum. a v. 1. II. Causa tantae mutationis, peccata eius: ob quae hostis invaluit, populus gemit. a v. 9. III. Provocatio ad omnes transeuntes in testimonium tantae miseriae. a v. 12. IV. Invocatio iusti <char style="nd">Domini</char> ad consolandum eam. a v. 18.</para>
+  <para style="s1">Querela de mutato statu Ierusalem</para>
+  <para style="p"><verse style="v" number="1" sid="LAM 1:1" />Quomodo habitavit solitaria, urbs magna populo! <char style="add">Quomodo</char> facta est sicut vidua, magna inter gentes! <char style="add">Quomodo</char> quae dominata in provincias, facta est in tributariam!<verse eid="LAM 1:1" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="2" sid="LAM 1:2" /><char style="add">Ideo</char> flendo flebit in nocte, et lachryma eius <char style="add">erit</char> super gena eius: nec illi consolator ex omnibus amasiis eius;</para>
+  <para style="q2" vid="LAM 1:2">omnes socii eius perfidi facti sunt in ea, facti sunt illi in inimicos.<verse eid="LAM 1:2" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="3" sid="LAM 1:3" />In captivitatem abiit Iuda prae afflictione, et prae magnitudine servitutis;</para>
+  <para style="q2" vid="LAM 1:3">illa habitavit inter gentes; non invenit requiem: omnes persecutores eius assecuti sunt eam inter angustias.<verse eid="LAM 1:3" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="4" sid="LAM 1:4" />Viae Sion <char style="add">sunt</char> lugentes, propterea quod non <char style="add">sunt</char> venientes <char style="add">ad</char> festum;</para>
+  <para style="q2" vid="LAM 1:4">omnes portae eius devastatae <char style="add">sunt;</char> sacerdotes eius gemunt; virgines eius tristes, et ipsi amaritudo est.<verse eid="LAM 1:4" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="5" sid="LAM 1:5" />Facti sunt hostes eius in caput; hostes eius securi sunt,</para>
+  <para style="q2" vid="LAM 1:5">quia <char style="nd">Dominus</char> tristitia affecit eam propter multitudinem praevaricationum eius; <char style="add">unde</char> infantes <char style="add">etiam</char> eius abiverunt <char style="add">in</char> captivitatem ante hostem.<verse eid="LAM 1:5" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="6" sid="LAM 1:6" />Exivitque e filia Sion omnis honor eius;</para>
+  <para style="q2" vid="LAM 1:6">facti <char style="add">enim</char> sunt principes eius sicut cervi, <char style="add">qui</char> non invenerunt pascuum, iveruntque sine viribus coram persecutore.<verse eid="LAM 1:6" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="7" sid="LAM 1:7" />Recordata est Ierusalem dierum afflictionis suae, et rebellionum suarum, omnium desiderabilium suorum, quae fuerunt a diebus antiquitatis;</para>
+  <para style="q2" vid="LAM 1:7">cum cecidit populus eius in manum hostis, nec adiutor illi: <char style="add">ubi</char> viderunt hostes eam, <char style="add">et</char> riserunt super cessationibus eius.<verse eid="LAM 1:7" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="8" sid="LAM 1:8" />Peccatum peccavit Ierusalem, ideo in menstruam facta est;</para>
+  <para style="q2" vid="LAM 1:8">omnes, qui honoraverant eam, vilipenderunt eam, quia viderunt nuditatem eius: ipsa etiam ingemuit, et retrocessit.<verse eid="LAM 1:8" /></para>
+  <para style="s1">Peccata Ierusalem causa tantae calamitatis</para>
+  <para style="q1"><verse style="v" number="9" sid="LAM 1:9" />Immundities eius in fimbriis eius <char style="add">erat;</char> non <char style="add">tamen</char> recordata est finis sui;</para>
+  <para style="q2" vid="LAM 1:9">ideo devenit <char style="add">in</char> mirabilia, nec <char style="add">est</char> consolator illi; <char style="add">unde dicit:</char> “Vide, <char style="nd">Domine</char>, afflictionem meam, extulit enim se hostis!”<verse eid="LAM 1:9" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="10" sid="LAM 1:10" />Manum suam extendit hostis super omnia desiderabilia eius;</para>
+  <para style="q2" vid="LAM 1:10">adeo ut viderit gentes, <char style="add">quod</char> venerint <char style="add">in</char> sanctuarium ipsius, de quibus <char style="add">o <char style="nd">Domine</char></char> praecepisti: non veniant in congregationem tibi.<verse eid="LAM 1:10" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="11" sid="LAM 1:11" />Omnis populus eius <char style="add">sunt</char> gementes, quaerentes panem; dederunt desiderabilia sua pro cibo, ad recreandum animam:</para>
+  <para style="q2" vid="LAM 1:11">“Vide, o <char style="nd">Domine</char>, et respice, quia facta sum vilipensa!<verse eid="LAM 1:11" /></para>
+  <para style="s1">Provocatio ad transeuntes in testimonium miseriae</para>
+  <para style="q1"><verse style="v" number="12" sid="LAM 1:12" />Non<char style="add">ne</char> ad vos <char style="add">iure dixero,</char> o omnes transeuntes <char style="add">in</char> via? Spectate et videte, num sit dolor, sicut dolor meus, qui illatus est mihi, dum tristitia affecit <char style="add">me</char> <char style="nd">Dominus</char>, in die excandescentiae irae suae.<verse eid="LAM 1:12" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="13" sid="LAM 1:13" /><char style="add">Nam</char> ex alto misit ignem in ossa mea, et dominatus est ei;</para>
+  <para style="q2" vid="LAM 1:13">expandit rete pedibus meis, repulit me retrorsum; dedit me vastatam, toto die infirmam.<verse eid="LAM 1:13" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="14" sid="LAM 1:14" />Compactum est iugum praevaricationum mearum manu eius; implexae sunt <char style="add">illae,</char> ascenderunt super collum meum;</para>
+  <para style="q2" vid="LAM 1:14">impulit vires meas: dedit me Dominus in manus, <char style="add">unde</char> non possum resurgere.<verse eid="LAM 1:14" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="15" sid="LAM 1:15" />Prostravit omnes robustos meos Dominus in medio mei; proclamavit contra me constitutum tempus ad frangendum iuvenes meos:</para>
+  <para style="q2" vid="LAM 1:15">torcular calcavit Dominus virgini filiae Iudae.<verse eid="LAM 1:15" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="16" sid="LAM 1:16" />Propter haec ego <char style="add">sum</char> plorans; oculus meus, oculus meus descendit aquis, quia procul est a me consolans, recreans animam meam;</para>
+  <para style="q2" vid="LAM 1:16">facti <char style="add">namque</char> sunt filii mei devastati, eo quod invaluerit hostis.”<verse eid="LAM 1:16" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="17" sid="LAM 1:17" />Expandit Sion manus suas, non <char style="add">tamen est</char> consolator illi;</para>
+  <para style="q2" vid="LAM 1:17">praecepit <char style="add">enim</char> <char style="nd">Dominus</char> contra Iacob circum eum hostibus eius: inter quos Ierusalem facta est in menstruam.<verse eid="LAM 1:17" /></para>
+  <para style="s1">Confessio iustitiae Dei et imploratio auxilii</para>
+  <para style="q1"><verse style="v" number="18" sid="LAM 1:18" />“Iustus <char style="add">tamen</char> <char style="nd">Dominus</char> est, quia ori eius rebellis fui. Audite, quaeso, omnes populi, et videte dolorem meum:</para>
+  <para style="q2" vid="LAM 1:18"><char style="add">nam</char> virgines meae, et iuvenes mei iverunt in captivitatem.<verse eid="LAM 1:18" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="19" sid="LAM 1:19" />Clamavi <char style="add">quidem</char> ad amasios meos, <char style="add">sed</char> illi deceperunt me;</para>
+  <para style="q2" vid="LAM 1:19"><char style="add">unde</char> sacerdotes mei et seniores mei in urbe expirarunt, quia quaesiverunt <char style="add">frustra</char> cibum sibi, quo recrearent animam suam.<verse eid="LAM 1:19" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="20" sid="LAM 1:20" />Vide, <char style="add">ergo,</char> <char style="nd">Domine</char>, quia angustia mihi; viscera mea conturbata sunt; conversum est cor meum in medio mei, eo quod rebellando rebellavi;</para>
+  <para style="q2" vid="LAM 1:20"><char style="add">unde</char> foris orbavit gladius, in domo <char style="add">autem</char> sicut mors <char style="add">fuit.</char><verse eid="LAM 1:20" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="21" sid="LAM 1:21" />Audiverunt <char style="add">quidem,</char> quod ingemiscens ego <char style="add">essem,</char> non <char style="add">tamen</char> consolator mihi <char style="add">fuit: quin</char> omnes hostes mei audiverunt malum meum, <char style="add">et</char> gavisi sunt;</para>
+  <para style="q2" vid="LAM 1:21">sed tu, <char style="add">o <char style="nd">Domine</char>,</char> facies: adduces diem, <char style="add">quem</char> vocabis, ut sint sicut ego.<verse eid="LAM 1:21" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="22" sid="LAM 1:22" />Veniet omne malum eorum ante te, faciesque illis, sicut fecisti mihi ob omnes praevaricationes meas, quia multi <char style="add">sunt</char> gemitus mei, et cor meum languidum.”<verse eid="LAM 1:22" /></para>
+  <chapter eid="LAM 1" />
+  <chapter style="c" number="2" sid="LAM 2" />
+  <para style="cd">Caput hoc habet I. querelam de severissimo Dei iudicio contra populum suum exercito. a v. 1. Quod vero II. iustissimum fuisse ostenditur, ob peccata, et inprimis fidem falsis prophetis habitam: unde Deus laetificaverit hostes et transeuntes inimicos iuste. a v. 13. Fit autem III. adhortatio ad paenitentiam et deprecationem coram Deo. a v. 18.</para>
+  <para style="s1">Querela de severo Dei iudicio</para>
+  <para style="p"><verse style="v" number="1" sid="LAM 2:1" />Quomodo obnubilat in ira sua Dominus filiam Sion! Proiecit e caelis <char style="add">in</char> terram decus Israel, nec recordatur scabelli pedum suorum in die irae suae.<verse eid="LAM 2:1" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="2" sid="LAM 2:2" />Absorbit Dominus, non pepercit omnibus habitaculis Iacob;</para>
+  <para style="q2" vid="LAM 2:2">destruxit in excandescentia sua munimenta filiae Iudae, proiecit in terram; profanavit regnum et principes eius.<verse eid="LAM 2:2" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="3" sid="LAM 2:3" />Abscidit in excandescentia irae omne cornu Israel; reverti fecit retrorsum dextram ipsius coram hoste,</para>
+  <para style="q2" vid="LAM 2:3">et accensus est contra Iacob sicut ignis flammae, <char style="add">quae</char> comedit circumcirca.<verse eid="LAM 2:3" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="4" sid="LAM 2:4" />Tetendit arcum suum sicut hostis, constitit dextra eius sicut inimicus, occiditque omnia desiderabilia oculorum; in tentorium filiae Sion effudit sicut ignem iram suam.<verse eid="LAM 2:4" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="5" sid="LAM 2:5" />Factus est Dominus sicut hostis; absorpsit Israel, absorpsit omnia palatia eius; perdidit munimenta eius multiplicavitque in filia Iudae maerorem et maestitiam.<verse eid="LAM 2:5" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="6" sid="LAM 2:6" />Et vi perrupit sicut horti sepem eius, perdidit conventum eius;</para>
+  <para style="q2" vid="LAM 2:6"><char style="add">nam</char> oblivioni dedit <char style="nd">Dominus</char> in Sion festum et sabbatum, et sprevit in indignatione irae suae regem et sacerdotem.<verse eid="LAM 2:6" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="7" sid="LAM 2:7" />Deseruit Dominus altare suum, abominatus est sanctuarium suum; conclusit in manum hostis muros palatiorum ipsius:</para>
+  <para style="q2" vid="LAM 2:7">vocem ediderunt in domo <char style="nd">Domini</char> sicut <char style="add">in</char> die festi.<verse eid="LAM 2:7" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="8" sid="LAM 2:8" />Cogitavit <char style="nd">Dominus</char> perdere murum filiae Sion; tetendit lineam, non retraxit manum suam ab absorbendo, unde lugere fecit promurale et murum: <char style="add">ut</char> simul langueant.<verse eid="LAM 2:8" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="9" sid="LAM 2:9" />Subsederunt in terram portae eius; perdidit et confregit vectes eius.</para>
+  <para style="q2" vid="LAM 2:9">Rex eius et principes eius <char style="add">sunt</char> inter gentes; non <char style="add">est</char> lex; etiam prophetae eius non invenerunt visionem a <char style="nd">Domino</char>.<verse eid="LAM 2:9" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="10" sid="LAM 2:10" />Sedent in terra, conticescunt seniores filiae Sion; ascendere fecerunt pulverem super caput suum, cinxerunt se saccis; descendere fecerunt in terram caput suum virgines Ierusalem.<verse eid="LAM 2:10" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="11" sid="LAM 2:11" />Consumti sunt per lachrymas oculi mei, conturbata sunt viscera mea; effusum est in terram iecur meum super confractione filiae populi mei,</para>
+  <para style="q2" vid="LAM 2:11">dum infans et lactens deficit in plateis urbis.<verse eid="LAM 2:11" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="12" sid="LAM 2:12" />Matribus suis dicunt: “Ubi frumentum et vinum?” cum deficiunt sicut confossus in plateis urbis,</para>
+  <para style="q2" vid="LAM 2:12">cum effunditur anima eorum super sinum matrum eorum.<verse eid="LAM 2:12" /></para>
+  <para style="s1">Iustitia iudicii divini et falsi prophetae</para>
+  <para style="q1"><verse style="v" number="13" sid="LAM 2:13" />Quid testificabor tibi, cui assimilabo te, o filia Ierusalem?</para>
+  <para style="q2" vid="LAM 2:13">Quid comparabo tibi, ut consoler te, o virgo filiae Sion? <char style="add">Est</char> namque magna sicut mare confractio tua; quis <char style="add">ergo</char> sanabit te?<verse eid="LAM 2:13" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="14" sid="LAM 2:14" />Prophetae tui viderunt tibi vanum et insulsum nec revelarunt iniquitatem tuam, ad avertendum captivitatem tuam;</para>
+  <para style="q2" vid="LAM 2:14">viderunt enim tibi prophetias vanitatis et depulsiones.<verse eid="LAM 2:14" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="15" sid="LAM 2:15" />Plauserunt super te manibus omnes transeuntes <char style="add">in</char> via; exsibilarunt et moverunt caput suum super filiam Ierusalem <char style="add">dicentes:</char> “Num haec <char style="add">est</char> urbs, quam vocarunt perfectam pulchritudine, gaudium totius terrae?”<verse eid="LAM 2:15" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="16" sid="LAM 2:16" />Aperuerunt contra te os suum omnes hostes tui; exsibilarunt et frenduerunt dente, dixerunt: “Absorpsimus;</para>
+  <para style="q2" vid="LAM 2:16">utique hic <char style="add">est</char> dies quem expectavimus: invenimus, vidimus.”<verse eid="LAM 2:16" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="17" sid="LAM 2:17" />Fecit <char style="add">vero</char> <char style="nd">Dominus</char> quod cogitavit, perfecit sermonem suum, quem praecepit a diebus antiquitatis: destruxit et non pepercit;</para>
+  <para style="q2" vid="LAM 2:17">dum laetificavit super te hostem, exaltavit cornu inimicorum tuorum.<verse eid="LAM 2:17" /></para>
+  <para style="s1">Adhortatio ad paenitentiam et fletum coram Deo</para>
+  <para style="q1"><verse style="v" number="18" sid="LAM 2:18" />Clamabit <char style="add">ergo</char> cor eorum ad Dominum: Mure filiae Sion, descendere fac sicut flumen lachrymam diu noctuque; ne des requiem tibi, ne sileat pupilla oculi tui!<verse eid="LAM 2:18" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="19" sid="LAM 2:19" />Surge, vociferare in nocte, ad principium vigiliarum; effunde sicut aquas cor tuum coram faciebus Domini; tolle ad ipsum manus tuas super animam infantium tuorum,</para>
+  <para style="q2" vid="LAM 2:19">qui defecerunt per famem in capite omnium platearum.<verse eid="LAM 2:19" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="20" sid="LAM 2:20" />“Vide, <char style="nd">Domine</char>, et respice: cui fecisti sic? Num comedent mulieres fructum suum, infantes educationum? Num occidetur in sanctuario Domini sacerdos et propheta?<verse eid="LAM 2:20" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="21" sid="LAM 2:21" />Iacuerunt in terra, <char style="add">in</char> plateis, puer et senex; virgines meae et iuvenes mei ceciderunt gladio:</para>
+  <para style="q2" vid="LAM 2:21">occidisti in die irae tuae, mactasti, non pepercisti.<verse eid="LAM 2:21" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="22" sid="LAM 2:22" />Convocas quasi <char style="add">in</char> diem festum formidines meas circumcirca; nec fuit in die irae <char style="nd">Domini</char> evasor aut residuus:</para>
+  <para style="q2" vid="LAM 2:22"><char style="add">sed</char> quos educavi et enutrivi, eos hostis meus consumsit.”<verse eid="LAM 2:22" /></para>
+  <chapter eid="LAM 2" />
+  <chapter style="c" number="3" sid="LAM 3" />
+  <para style="cd">Est in hoc capite I. querela de extrema et prope desperata miseria. a v. 1. II. Respiratio sub ea recordatione misericordiae Dei a v. 19. III. Excitatio ad patientiam, et expectationem Dei. a v. 26. IV. Fundamentum spei a natura Dei. a v. 31. V. Exhortatio ad paenitentiam et confessionem peccatorum. a v. 39. VI. Preces ad Deum pro liberatione. a v. 42. VII. Gratiarum actio. a v. 55.</para>
+  <para style="s1">Querela de extrema miseria</para>
+  <para style="q1"><verse style="v" number="1" sid="LAM 3:1" />Ego <char style="add">sum</char> vir, <char style="add">qui</char> vidit miseriam, per virgam furoris eius.<verse eid="LAM 3:1" /></para>
+  <para style="q1"><verse style="v" number="2" sid="LAM 3:2" />Me duxit, et deduxit <char style="add">in</char> tenebras, et non <char style="add">in</char> lucem.<verse eid="LAM 3:2" /></para>
+  <para style="q1"><verse style="v" number="3" sid="LAM 3:3" />Utique in me redit, convertit manum suam omni die.<verse eid="LAM 3:3" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="4" sid="LAM 3:4" />Inveteravit carnem meam et cutem meam, confregit ossa mea.<verse eid="LAM 3:4" /></para>
+  <para style="q1"><verse style="v" number="5" sid="LAM 3:5" />Aedificavit contra me, et circumdedit me cicuta et molestia.<verse eid="LAM 3:5" /></para>
+  <para style="q1"><verse style="v" number="6" sid="LAM 3:6" />In tenebricosis habitare me fecit, sicut mortuos seculi.<verse eid="LAM 3:6" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="7" sid="LAM 3:7" />Maceriem fecit circa me, ut non exeam; grave fecit aes meum.<verse eid="LAM 3:7" /></para>
+  <para style="q1"><verse style="v" number="8" sid="LAM 3:8" />Etiamsi clamo, et vociferor, obstruit preces meas.<verse eid="LAM 3:8" /></para>
+  <para style="q1"><verse style="v" number="9" sid="LAM 3:9" />Circumsepsit vias meas lapide exciso, semitas meas evertit.<verse eid="LAM 3:9" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="10" sid="LAM 3:10" />Ursus insidians ille mihi, leo in latibulis.<verse eid="LAM 3:10" /></para>
+  <para style="q1"><verse style="v" number="11" sid="LAM 3:11" />Vias meas pervertit, et concidit me; posuit me desolatum.<verse eid="LAM 3:11" /></para>
+  <para style="q1"><verse style="v" number="12" sid="LAM 3:12" />Tetendit arcum suum, et constituit me sicut scopum telo.<verse eid="LAM 3:12" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="13" sid="LAM 3:13" />Immisit in renes meos filios pharetrae suae.<verse eid="LAM 3:13" /></para>
+  <para style="q2"><verse style="v" number="14" sid="LAM 3:14" />Factus sum risus omni populo meo, cantus eorum toto die.<verse eid="LAM 3:14" /></para>
+  <para style="q1"><verse style="v" number="15" sid="LAM 3:15" />Satiavit me amaritudinibus, inebriavit me absinthio.<verse eid="LAM 3:15" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="16" sid="LAM 3:16" />Comminuit lapillo dentes meos, depressit me in cinerem.<verse eid="LAM 3:16" /></para>
+  <para style="q1"><verse style="v" number="17" sid="LAM 3:17" />Et remota est a pace anima mea; oblitus sum boni.<verse eid="LAM 3:17" /></para>
+  <para style="q1"><verse style="v" number="18" sid="LAM 3:18" />Ideo dixi: “Periit victoria mea, et spes mea a <char style="nd">Domino</char>.”<verse eid="LAM 3:18" /></para>
+  <para style="s1">Respiratio per recordationem misericordiae Dei</para>
+  <para style="q1"><verse style="v" number="19" sid="LAM 3:19" />Memento miseriae meae, et ploratus mei, absinthii et cicutae.<verse eid="LAM 3:19" /></para>
+  <para style="q1"><verse style="v" number="20" sid="LAM 3:20" />Recordando recordare, quod incurvetur super me anima mea.<verse eid="LAM 3:20" /></para>
+  <para style="q1"><verse style="v" number="21" sid="LAM 3:21" />Hoc revocabo ad cor meum;</para>
+  <para style="q2" vid="LAM 3:21">ideo sperabo.<verse eid="LAM 3:21" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="22" sid="LAM 3:22" />Misericordiae <char style="add">nempe</char> <char style="nd">Domini</char>, quod non finitae sint; quod non consumtae miserationes eius.<verse eid="LAM 3:22" /></para>
+  <para style="q1"><verse style="v" number="23" sid="LAM 3:23" />Novae <char style="add">fiunt</char> omni mane; multa <char style="add">est</char> veritas tua.<verse eid="LAM 3:23" /></para>
+  <para style="q1"><verse style="v" number="24" sid="LAM 3:24" />“Pars mea <char style="add">est</char> <char style="nd">Dominus</char>,” dixit anima mea; “propterea expectabo eum.”<verse eid="LAM 3:24" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="25" sid="LAM 3:25" />Bonus <char style="add">enim est</char> <char style="nd">Dominus</char> expectantibus ipsum, animae, <char style="add">quae</char> quaerit ipsum.<verse eid="LAM 3:25" /></para>
+  <para style="s1">Excitatio ad patientiam et spem</para>
+  <para style="q1"><verse style="v" number="26" sid="LAM 3:26" />Bonus <char style="add">ergo</char> et expectabit, et silens <char style="add">erit</char> ad salutem <char style="nd">Domini</char>.<verse eid="LAM 3:26" /></para>
+  <para style="q2"><verse style="v" number="27" sid="LAM 3:27" />Bonum <char style="add">est</char> viro, quando portat iugum a pueritia sua.<verse eid="LAM 3:27" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="28" sid="LAM 3:28" /><char style="add">Cum</char> sedebit solitarius, et tacebit, quando imposuerit <char style="add">illud</char> super ipsum.<verse eid="LAM 3:28" /></para>
+  <para style="q1"><verse style="v" number="29" sid="LAM 3:29" />Dabit in pulverem os suum, <char style="add">dicens;</char> forte est spes.<verse eid="LAM 3:29" /></para>
+  <para style="q1"><verse style="v" number="30" sid="LAM 3:30" />Dabit percutienti ipsum maxillam, satiabitur ignominia.<verse eid="LAM 3:30" /></para>
+  <para style="s1">Fundamentum spei a bonitate Dei</para>
+  <para style="q1"><verse style="v" number="31" sid="LAM 3:31" />Non enim deseret in aeternum Dominus.<verse eid="LAM 3:31" /></para>
+  <para style="q2"><verse style="v" number="32" sid="LAM 3:32" />Quin si tristitia affecit, miserebitur tamen iuxta magnitudinem misericordiarum suarum.<verse eid="LAM 3:32" /></para>
+  <para style="q1"><verse style="v" number="33" sid="LAM 3:33" />Non enim afflixit ex corde suo, aut tristitia affecit filios viri.<verse eid="LAM 3:33" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="34" sid="LAM 3:34" />Ad conterendum sub pedes suos omnes vinctos terrae,<verse eid="LAM 3:34" /></para>
+  <para style="q2"><verse style="v" number="35" sid="LAM 3:35" />Ad declinandum iudicium viri coram faciebus Altissimi,<verse eid="LAM 3:35" /></para>
+  <para style="q2"><verse style="v" number="36" sid="LAM 3:36" />Ad pervertendum hominem in lite ipsius; Dominus <char style="add">ut</char> non respexerit?<verse eid="LAM 3:36" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="37" sid="LAM 3:37" />Quis est, qui dixit, et factum est, Dominus non <char style="add">ne</char> praecepit?<verse eid="LAM 3:37" /></para>
+  <para style="q1"><verse style="v" number="38" sid="LAM 3:38" />Ex ore <char style="add">enim</char> Altissimi non <char style="add">ne</char> exit mala <char style="add">scilicet</char> et bonum?<verse eid="LAM 3:38" /></para>
+  <para style="s1">Exhortatio ad paenitentiam</para>
+  <para style="q2"><verse style="v" number="39" sid="LAM 3:39" />Quid conqueritur <char style="add">ergo</char> homo vivus, vir <char style="add">potius</char> super peccatis suis?<verse eid="LAM 3:39" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="40" sid="LAM 3:40" />“Excutiamus <char style="add">potius</char> vias nostras, et scrutemur, et revertamur ad <char style="nd">Dominum</char>.<verse eid="LAM 3:40" /></para>
+  <para style="q1"><verse style="v" number="41" sid="LAM 3:41" />Tollamus cor nostrum cum manibus <char style="add">nostris,</char> ad Deum in caelis, <char style="add">dicentes;</char><verse eid="LAM 3:41" /></para>
+  <para style="s1">Preces ad Deum pro liberatione</para>
+  <para style="q2"><verse style="v" number="42" sid="LAM 3:42" />‘Nos praevaricati sumus, et rebellavimus;</para>
+  <para style="q2" vid="LAM 3:42"><char style="add">ideo</char> tu non condonasti.<verse eid="LAM 3:42" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="43" sid="LAM 3:43" />Occultasti te in ira, et persecutus es nos;</para>
+  <para style="q2" vid="LAM 3:43">occidisti, non pepercisti.<verse eid="LAM 3:43" /></para>
+  <para style="q1"><verse style="v" number="44" sid="LAM 3:44" />Occultasti per nubem te, ut non penetraret precatio <char style="add">nostra.</char><verse eid="LAM 3:44" /></para>
+  <para style="q1"><verse style="v" number="45" sid="LAM 3:45" />Purgamentum et reiectamentum ponis nos in medio populorum.<verse eid="LAM 3:45" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="46" sid="LAM 3:46" />Aperuerunt contra nos os suum omnes hostes nostri.<verse eid="LAM 3:46" /></para>
+  <para style="q2"><verse style="v" number="47" sid="LAM 3:47" />Timor et fovea contigit nobis, devastatio et confractio.’”<verse eid="LAM 3:47" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="48" sid="LAM 3:48" />Rivis aquarum descendit oculus meus, super confractione filiae populi mei.<verse eid="LAM 3:48" /></para>
+  <para style="q1"><verse style="v" number="49" sid="LAM 3:49" />Oculus meus defluit, nec silet, eo quod non <char style="add">sint</char> intermissiones,<verse eid="LAM 3:49" /></para>
+  <para style="q1"><verse style="v" number="50" sid="LAM 3:50" />Usque dum respexerit, et viderit <char style="nd">Dominus</char> e caelis.<verse eid="LAM 3:50" /></para>
+  <para style="q1"><verse style="v" number="51" sid="LAM 3:51" />Oculus meus operatur animae meae, prae omnibus filiabus urbis meae.<verse eid="LAM 3:51" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="52" sid="LAM 3:52" />Venando venantur me, sicut avem, hostes mei gratis.<verse eid="LAM 3:52" /></para>
+  <para style="q1"><verse style="v" number="53" sid="LAM 3:53" />Excidunt in fovea vitam meam, et coniciunt lapides in me.<verse eid="LAM 3:53" /></para>
+  <para style="q1"><verse style="v" number="54" sid="LAM 3:54" />Inundarunt aquae supra caput meum; <char style="add">ut</char> dixerim: “Excisus sum.”<verse eid="LAM 3:54" /></para>
+  <para style="s1">Gratiarum actio pro ereptione</para>
+  <para style="q1"><verse style="v" number="55" sid="LAM 3:55" />Invocavi <char style="add">tamen</char> nomen tuum, o <char style="nd">Domine</char>, e fovea inferorum;<verse eid="LAM 3:55" /></para>
+  <para style="q1"><verse style="v" number="56" sid="LAM 3:56" />Vocem <char style="add">vero</char> meam audivisti:</para>
+  <para style="q2" vid="LAM 3:56">“Ne <char style="add">itaque</char> abscondas aurem tuam ad respirationem meam, ad clamorem meum.”<verse eid="LAM 3:56" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="57" sid="LAM 3:57" />Appropinquasti, quo die invocavi te; dixisti: “Ne timeto.”<verse eid="LAM 3:57" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="58" sid="LAM 3:58" />Litigasti, Domine, lites animae meae, liberasti vitam meam.<verse eid="LAM 3:58" /></para>
+  <para style="q1"><verse style="v" number="59" sid="LAM 3:59" />Vidisti, <char style="nd">Domine</char>, perversionem mei;</para>
+  <para style="q2" vid="LAM 3:59">iudica <char style="add">ergo</char> iudicium meum.<verse eid="LAM 3:59" /></para>
+  <para style="q1"><verse style="v" number="60" sid="LAM 3:60" />Vidisti omnem vindictam eorum, omnes cogitationes eorum contra me.<verse eid="LAM 3:60" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="61" sid="LAM 3:61" />Audivisti ignominiam eorum, <char style="nd">Domine</char>, omnes cogitationes eorum contra me,<verse eid="LAM 3:61" /></para>
+  <para style="q1"><verse style="v" number="62" sid="LAM 3:62" />Labia insurgentium contra me, et molitionem eorum contra me toto die.<verse eid="LAM 3:62" /></para>
+  <para style="q1"><verse style="v" number="63" sid="LAM 3:63" />Sessionem eorum et surrectionem eorum specta;</para>
+  <para style="q2" vid="LAM 3:63">ego cantus eorum <char style="add">sum.</char><verse eid="LAM 3:63" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="64" sid="LAM 3:64" />Reddes illis retributionem, <char style="nd">Domine</char>, iuxta opus manuum eorum.<verse eid="LAM 3:64" /></para>
+  <para style="q1"><verse style="v" number="65" sid="LAM 3:65" />Dabis illis abiectionem cordis, maledictio tua <char style="add">obtinget</char> illis.<verse eid="LAM 3:65" /></para>
+  <para style="q1"><verse style="v" number="66" sid="LAM 3:66" />Persequeris in ira, et perdes eos de sub caelis <char style="nd">Domini</char>.<verse eid="LAM 3:66" /></para>
+  <chapter eid="LAM 3" />
+  <chapter style="c" number="4" sid="LAM 4" />
+  <para style="cd">Describitur I. hoc capite crudelis fames Ierusalem; in qua enecti iuvenes etiam nasiraei, matres neglexerunt comederuntque liberos suos. a v. 1. Cuius II. redditur iusta causa, peccata scilicet gravissima. a v. 13. Sion tamen III. sit spes restitutionis: Idumaeis autem praedicitur interitus. v. 21. 22.</para>
+  <para style="s1">Descriptio crudelis famis in Ierusalem</para>
+  <para style="q1"><verse style="v" number="1" sid="LAM 4:1" />Quomodo obscuratum est aurum, mutatum est obryzum optimum! Effusi sunt lapides sanctitatis in capite omnium platearum.<verse eid="LAM 4:1" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="2" sid="LAM 4:2" />Filii Sion pretiosi, aestimati pares auro puro, quomodo reputati sunt in utres testae, opus manuum figuli!<verse eid="LAM 4:2" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="3" sid="LAM 4:3" />Etiam dracones praebent mammam, lactant fetus suos;</para>
+  <para style="q2" vid="LAM 4:3"><char style="add">at</char> filia populi mei <char style="add">facta est</char> crudelis, sicut ululae in deserto.<verse eid="LAM 4:3" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="4" sid="LAM 4:4" />Adhaesit <char style="add">enim</char> lingua lactentis palato eius ob sitim; infantes petierunt panem,</para>
+  <para style="q2" vid="LAM 4:4">porrigens non <char style="add">est</char> illis.<verse eid="LAM 4:4" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="5" sid="LAM 4:5" />Qui comederunt lautitias, devastati sunt in plateis;</para>
+  <para style="q2" vid="LAM 4:5">educati super purpura, amplexi sunt sterquilinia.<verse eid="LAM 4:5" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="6" sid="LAM 4:6" />Eo quod magna facta est iniquitas filiae populi mei, prae peccato Sodomae, quae eversa est quasi momento, neque irruerunt in eam manus.<verse eid="LAM 4:6" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="7" sid="LAM 4:7" />Albi erant nasiraei eius prae nive, candidi erant prae lacte;</para>
+  <para style="q2" vid="LAM 4:7">rubuerunt ossa prae margaritis, sapphirus polities eorum.<verse eid="LAM 4:7" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="8" sid="LAM 4:8" /><char style="add">Iam vero</char> obscurata est prae nigredine forma eorum, <char style="add">ut</char> non cognoscantur in plateis:</para>
+  <para style="q2" vid="LAM 4:8">adhaesit cutis eorum ossi eorum; exaruit, facta est sicut lignum.<verse eid="LAM 4:8" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="9" sid="LAM 4:9" />Meliores fuerunt confossi gladio, prae occisis fame,</para>
+  <para style="q2" vid="LAM 4:9">illi enim fluxerunt transfixi, prae proventibus agrorum meorum.<verse eid="LAM 4:9" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="10" sid="LAM 4:10" /><char style="add">Hic vero</char> manus mulierum misericordium coxerunt liberos suos: <char style="add">ut</char> fierent in cibum ipsis, in confractione filiae populi mei.<verse eid="LAM 4:10" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="11" sid="LAM 4:11" />Consummavit <char style="nd">Dominus</char> iram suam, effudit furorem nasi sui; dum accendit ignem in Sion, qui comedit fundamenta eius.<verse eid="LAM 4:11" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="12" sid="LAM 4:12" />Non crediderunt reges terrae, omnes habitatores orbis, quod venturus esset hostis et inimicus in portas Ierusalem.<verse eid="LAM 4:12" /></para>
+  <para style="s1">Peccata sacerdotum et prophetarum causa ruinae</para>
+  <para style="q1"><verse style="v" number="13" sid="LAM 4:13" /><char style="add">Sed factum id est</char> ob peccata prophetarum eius, iniquitates sacerdotum eius, effundentium in medio eius sanguinem iustorum.<verse eid="LAM 4:13" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="14" sid="LAM 4:14" /><char style="add">Ideo</char> errarunt caeci in plateis, polluti sunt sanguine, ea, quae non possunt, tangunt vestimentis suis.<verse eid="LAM 4:14" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="15" sid="LAM 4:15" />“Recedite! Immundus est!” clamant ad illos; “recedite, recedite, ne tangite!” Quia avolant, etiamque oberrant,</para>
+  <para style="q2" vid="LAM 4:15"><char style="add">qui</char> dixerunt inter gentes: “Non addent peregrinari.”<verse eid="LAM 4:15" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="16" sid="LAM 4:16" />Facies <char style="nd">Domini</char> divisit illos, <char style="add">qui etiam</char> non addet respicere illos:</para>
+  <para style="q2" vid="LAM 4:16"><char style="add">unde</char> facies sacerdotum non acceptarunt, senum non miserti sunt.<verse eid="LAM 4:16" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="17" sid="LAM 4:17" />Dum tamen sumus, consumuntur oculi nostri <char style="add">spectando</char> ad auxilium vanitatis nostrum?</para>
+  <para style="q2" vid="LAM 4:17">Speculatione nostra speculamur ad gentem, <char style="add">quae</char> non servabit.<verse eid="LAM 4:17" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="18" sid="LAM 4:18" />Venati sunt gressus nostros, ut non <char style="add">detur</char> ire in plateis nostris.</para>
+  <para style="q2" vid="LAM 4:18">“Appropinquavit finis noster, impleti sunt dies nostri; quia venit finis noster.”<verse eid="LAM 4:18" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="19" sid="LAM 4:19" />Veloces fuerunt persecutores nostri prae aquilis caelorum;</para>
+  <para style="q2" vid="LAM 4:19">super montibus insectati sunt nos, in deserto insidiati sunt nobis.<verse eid="LAM 4:19" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="20" sid="LAM 4:20" />Spiritus narium nostrarum, unctus <char style="nd">Domini</char>, captus est in foveis eorum, de quo dixeramus: “In umbra eius vivemus inter gentes.”<verse eid="LAM 4:20" /></para>
+  <para style="s1">Iudicium Idumaeae et consolatio Sion</para>
+  <para style="q1"><verse style="v" number="21" sid="LAM 4:21" />Gaude <char style="add">modo,</char> et laetare filia Edom, habitans in terra Us;</para>
+  <para style="q2" vid="LAM 4:21"><char style="add">nam</char> etiam ad te transibit calix: <char style="add">quo</char> inebriaberis, et revelaberis.<verse eid="LAM 4:21" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="22" sid="LAM 4:22" />Consummata est iniquitas tua, filia Sion, non addet migrare facere te;</para>
+  <para style="q2" vid="LAM 4:22"><char style="add">contra</char> visitabit iniquitatem tuam, o filia Edom, manifestabit peccata tua.<verse eid="LAM 4:22" /></para>
+  <chapter eid="LAM 4" />
+  <chapter style="c" number="5" sid="LAM 5" />
+  <para style="cd">Preces hoc caput habet humiles captivorum in Babylone. In quibus I. <char style="nd">Domino</char> miseriam et mala, quae passi sint, patianturque, proponunt. a v. 1. Humiliter irae durationem deprecantur. a v. 19. Et III. conversionem et restitutionem sui serio petunt. a v. 21.</para>
+  <para style="s1">Preces captivorum et expositio miseriae</para>
+  <para style="q1"><verse style="v" number="1" sid="LAM 5:1" />Memento, <char style="nd">Domine</char>, quid factum sit nobis;</para>
+  <para style="q2" vid="LAM 5:1">respice et vide ignominiam nostram.<verse eid="LAM 5:1" /></para>
+  <para style="q1"><verse style="v" number="2" sid="LAM 5:2" />Haereditas nostra aversa est ad alienos, domus nostrae ad alienigenas.<verse eid="LAM 5:2" /></para>
+  <para style="q1"><verse style="v" number="3" sid="LAM 5:3" />Pupilli facti sumus, <char style="add">quibus</char> non <char style="add">est</char> pater; matres nostrae <char style="add">sunt</char> sicut viduae.<verse eid="LAM 5:3" /></para>
+  <para style="q1"><verse style="v" number="4" sid="LAM 5:4" />Aquas nostras pro argento bibimus; ligna nostra pro pretio veniunt.<verse eid="LAM 5:4" /></para>
+  <para style="q1"><verse style="v" number="5" sid="LAM 5:5" />Super collo nostro persecutionem patimur; laboramus, nec requies datur nobis.<verse eid="LAM 5:5" /></para>
+  <para style="q1"><verse style="v" number="6" sid="LAM 5:6" />Aegypto dedimus manum, Assyriae, ut satiemur pane.<verse eid="LAM 5:6" /></para>
+  <para style="q1"><verse style="v" number="7" sid="LAM 5:7" />Patres nostri peccarant, <char style="add">et</char> non sunt <char style="add">amplius:</char> nos <char style="add">vero</char> iniquitates eorum portavimus.<verse eid="LAM 5:7" /></para>
+  <para style="q1"><verse style="v" number="8" sid="LAM 5:8" />Servi dominati sunt in nos; nec <char style="add">est</char> liberans e manu eorum.<verse eid="LAM 5:8" /></para>
+  <para style="q1"><verse style="v" number="9" sid="LAM 5:9" />Cum <char style="add">periculo</char> animarum nostrarum adducimus panem nostrum, propter gladium deserti.<verse eid="LAM 5:9" /></para>
+  <para style="q1"><verse style="v" number="10" sid="LAM 5:10" />Cutes nostrae sicut clibanus denigratae sunt, propter procellas famis.<verse eid="LAM 5:10" /></para>
+  <para style="q1"><verse style="v" number="11" sid="LAM 5:11" />Mulieres in Sion compresserunt, virgines in urbibus Iudae.<verse eid="LAM 5:11" /></para>
+  <para style="q1"><verse style="v" number="12" sid="LAM 5:12" />Principes manu eorum suspensi sunt; facies senum non honoratae sunt.<verse eid="LAM 5:12" /></para>
+  <para style="q1"><verse style="v" number="13" sid="LAM 5:13" />Iuvenes ad molendum abduxerunt; pueri autem in ligno corruunt.<verse eid="LAM 5:13" /></para>
+  <para style="q1"><verse style="v" number="14" sid="LAM 5:14" />Seniores a porta cessarunt, iuvenes a cantu suo.<verse eid="LAM 5:14" /></para>
+  <para style="q1"><verse style="v" number="15" sid="LAM 5:15" />Cessavit gaudium cordis nostri; conversa est in luctum chorea nostra.<verse eid="LAM 5:15" /></para>
+  <para style="q1"><verse style="v" number="16" sid="LAM 5:16" />Cecidit corona capitis nostri; vae ergo nobis, quod peccavimus!<verse eid="LAM 5:16" /></para>
+  <para style="q1"><verse style="v" number="17" sid="LAM 5:17" />Propter hoc factum est languidum cor nostrum,</para>
+  <para style="q2" vid="LAM 5:17">propter haec caligarunt oculi nostri,<verse eid="LAM 5:17" /></para>
+  <para style="q1"><verse style="v" number="18" sid="LAM 5:18" />propter <char style="add">inquam</char> montem Sion, qui vastatus est: <char style="add">ut</char> vulpes currant in eo.<verse eid="LAM 5:18" /></para>
+  <para style="s1">Deprecatio durationis irae</para>
+  <para style="q1"><verse style="v" number="19" sid="LAM 5:19" />Tu <char style="add">tamen,</char> o <char style="nd">Domine</char>, in aeternum manebis; thronus tuus in generationem et generationem.<verse eid="LAM 5:19" /></para>
+  <para style="q1"><verse style="v" number="20" sid="LAM 5:20" />Quare <char style="add">ergo</char> in perpetuum oblivisceris nostri, deseres nos in longitudinem dierum?<verse eid="LAM 5:20" /></para>
+  <para style="s1">Petitio conversionis et restitutionis</para>
+  <para style="q1"><verse style="v" number="21" sid="LAM 5:21" />Converte <char style="add">ergo</char> nos, o <char style="nd">Domine</char>, ad te, tum revertemur <char style="add">ad te:</char> renova dies nostros sicut antiquitus.<verse eid="LAM 5:21" /></para>
+  <para style="q1"><verse style="v" number="22" sid="LAM 5:22" />Num enim reprobando reprobasti nos, indignatus es nobis usque adeo?<verse eid="LAM 5:22" /></para>
+  <chapter eid="LAM 5" /></usx>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="JON">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Ionas</para>
+  <para style="toc1">Ionae</para>
+  <para style="toc2">Ionas</para>
+  <para style="toc3">ION</para>
+  <para style="mt1">IONAE</para>
+  <chapter style="c" number="1" sid="JON 1" />
+  <para style="cd">Caput hoc partes habet quinque. Quarum I. est mandatum <char style="nd">Domini</char> Ionae ad Nineven datum. v. 1. 2. II. Fuga Ionae ad Tharsis. v. 3. III. Procella in mari ingens. a v. 4. IV. Sors et confessio Ionae. a v. 7. V. Proiectio Ionae in mare. a v. 11.</para>
+  <para style="s1">Mandatum Domini Ionae ad Nineven</para>
+  <para style="p"><verse style="v" number="1" sid="JON 1:1" />Factum autem est verbum <char style="nd">Domini</char> ad Ionam, filium Amittai, dicendo: <verse eid="JON 1:1" /><verse style="v" number="2" sid="JON 1:2" />“Surge, abi ad Nineven, urbem magnam, et clama contra eam; quia ascendit malitia eorum coram me.”<verse eid="JON 1:2" /></para>
+  <para style="s1">Fuga Ionae in Tharsis</para>
+  <para style="p"><verse style="v" number="3" sid="JON 1:3" />Sed surrexit Ionas, ad fugiendum in Tharsis a coram <char style="nd">Domino</char>; descendit itaque <char style="add">in</char> Ioppe, invenitque navem abeuntem <char style="add">in</char> Tharsis, cuius dedit portorium, descenditque in ea, ut veniret cum illis in Tharsis a coram <char style="nd">Domino</char>.<verse eid="JON 1:3" /></para>
+  <para style="s1">Procella ingens in mari</para>
+  <para style="p"><verse style="v" number="4" sid="JON 1:4" /><char style="nd">Dominus</char> vero immisit ventum magnum super mare, factaque est procella magna in mari, ita ut navis cogitaverit frangi. <verse eid="JON 1:4" /><verse style="v" number="5" sid="JON 1:5" />Ideo timuerunt nautae, ac clamarunt vir <char style="add">quisque</char> ad Deum suum, proieceruntque <char style="add">mox</char> vasa, quae <char style="add">fuerant</char> in navi, in mare, ad allevandum a super se. Ionas autem descenderat ad latera navis, cubuitque, et obdormivit. <verse eid="JON 1:5" /><verse style="v" number="6" sid="JON 1:6" />Accessit itaque ad ipsum navarchus, dixitque illi: “Quid tibi stertens <char style="add">est?</char> Surge, clama ad Deum tuum; forte cogitabit <char style="add">id</char> Deus nobis, ut non pereamus.”<verse eid="JON 1:6" /></para>
+  <para style="s1">Sors et confessio Ionae</para>
+  <para style="p"><verse style="v" number="7" sid="JON 1:7" />Postea dixerunt vir ad socium suum: “Ite, iaciamus sortes, ut cognoscamus, propter quid, quod cui, <char style="add">fiat</char> malum hoc nobis.” Iecerunt itaque sortes, ceciditque fors super Ionam. <verse eid="JON 1:7" /><verse style="v" number="8" sid="JON 1:8" />Tum dixerunt ad illum: “Indica, quaeso, nobis, propter quid, quod cui, malum hoc nobis <char style="add">venit?</char> Quodnam negotium tuum, et unde <char style="add">tu</char> venisti? Quae terra tua? Et ex quo populo tu <char style="add">es?</char>.”<verse eid="JON 1:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JON 1:9" />Dixit ergo ad illos: “Hebraeus ego <char style="add">sum:</char> et <char style="nd">Dominum</char>, Deum caelorum, ego timens <char style="add">sum,</char> qui fecit mare et aridam <char style="add">terram</char>.”<verse eid="JON 1:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JON 1:10" />Unde timuerunt viri timorem magnum, dixeruntque ad eum: “Quare <char style="add">ergo</char> hoc fecisti?” Sciverunt enim viri, quod a coram <char style="nd">Domino</char> ille fugiens <char style="add">esset:</char> siquidem indicaverat illis.<verse eid="JON 1:10" /></para>
+  <para style="s1">Proiectio Ionae in mare</para>
+  <para style="p"><verse style="v" number="11" sid="JON 1:11" />Tum dixerunt ad illum: “Quid faciemus tibi, ut taceat mare a contra nos?” Nam <char style="add">adhuc</char> mare pergebat, procella agitatum.<verse eid="JON 1:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JON 1:12" />Dixit vero ad illos: “Tollite me, et proicite me in mare, ut taceat mare a contra vos: sciens enim ego <char style="add">sum,</char> quod propter quod mihi <char style="add">est,</char> procella haec magna <char style="add">sit</char> contra vos.”<verse eid="JON 1:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JON 1:13" />Remigarunt tamen viri, ut reducerent <char style="add">navem</char> ad aridam; sed non valuerunt, eo quod mare pergeret, et procellosum <char style="add">esset</char> contra eos. <verse eid="JON 1:13" /><verse style="v" number="14" sid="JON 1:14" />Quare clamarunt ad <char style="nd">Dominum</char>, dixeruntque: “Quaeso, <char style="nd">Domine</char>, ne, quaeso, pereamus propter animam viri huius, neque des super nos sanguinem innocentem: Tu enim <char style="add">es</char> <char style="nd">Dominus</char>; sicut voluisti, fecisti.” <verse eid="JON 1:14" /><verse style="v" number="15" sid="JON 1:15" />Tumque sustulerunt Ionam, proieceruntque eum in mare: destitit autem mare a furore suo.
+<verse eid="JON 1:15" /><verse style="v" number="16" sid="JON 1:16" />Quare timuerunt viri timore magno <char style="nd">Dominum</char>, sacrificaruntque sacrificium <char style="nd">Domino</char>, ac voverunt vota.<verse eid="JON 1:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="JON 1:17" />Verum <char style="nd">Dominus</char> praeparavit piscem magnum, ad absorbendum Ionam; fuitque Ionas in visceribus piscis, tres dies et tres noctes.<verse eid="JON 1:17" /></para>
+  <chapter eid="JON 1" />
+  <chapter style="c" number="2" sid="JON 2" />
+  <para style="cd">Partes huius capitis sunt tres. I. Deglutitio Ionae a pisce. v. 1. II. Preces Ionae in ventre piscis. a v. 2. III. Eiectio Ionae in aridam. v. ult.</para>
+  <para style="s1">Deglutitio Ionae a pisce</para>
+  <para style="p"><verse style="v" number="1" sid="JON 2:1" />Tum oravit Ionas ad <char style="nd">Dominum</char> Deum suum, e visceribus piscis,<verse eid="JON 2:1" /></para>
+  <para style="s1">Preces Ionae in ventre piscis</para>
+  <para style="q1"><verse style="v" number="2" sid="JON 2:2" />Dixitque: “Clamavi ex angustia, <char style="add">quae</char> mihi, ad <char style="nd">Dominum</char>, qui respondit mihi;</para>
+  <para style="q2" vid="JON 2:2">e ventre inferni vociferatus sum, <char style="add">ac</char> exaudivisti vocem meam.<verse eid="JON 2:2" /></para>
+  <para style="q1"><verse style="v" number="3" sid="JON 2:3" />Proieceras quidem me <char style="add">in</char> profunditatem, in cor usque marium, et flumen circumdederat me; omnes fluctus tui et undae tuae super me transiverant,<verse eid="JON 2:3" /></para>
+  <para style="q1"><verse style="v" number="4" sid="JON 2:4" />Adeo ut ego dixerim: ‘Expulsus sum a coram oculis tuis;’</para>
+  <para style="q2" vid="JON 2:4">sed tamen <char style="add">iam</char> addam respicere ad templum sanctitatis tuae.<verse eid="JON 2:4" /></para>
+  <para style="q1"><verse style="v" number="5" sid="JON 2:5" />Circumdederant me aquae usque ad animam, abyssus circumcinxerat me,</para>
+  <para style="q2" vid="JON 2:5">alga alligata <char style="add">erat</char> capiti meo.<verse eid="JON 2:5" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="6" sid="JON 2:6" />Ad excisiones montium descenderam; terrae vectes super me <char style="add">erant</char> in aeternum,</para>
+  <para style="q2" vid="JON 2:6">nihilominus adscendere fecisti e fovea vitam meam, o <char style="nd">Domine</char>, Deus mi.<verse eid="JON 2:6" /></para>
+  <para style="q1"><verse style="v" number="7" sid="JON 2:7" />Cum deficeret super me anima mea, <char style="nd">Domini</char> recordatus sum; venitque ad te oratio mea, ad templum usque sanctitatis tuae.<verse eid="JON 2:7" /></para>
+  <para style="q2"><verse style="v" number="8" sid="JON 2:8" />Observantes vanitates falsitatis, misericordiam suam derelinquent;<verse eid="JON 2:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JON 2:9" />Ego vero cum voce confessionis sacrificabo tibi; quod vovi, exsolvam: salutem <char style="add">esse</char> <char style="nd">Domini</char>.”<verse eid="JON 2:9" /></para>
+  <para style="s1">Eiectio Ionae in aridam</para>
+  <para style="q1"><verse style="v" number="10" sid="JON 2:10" />Dixit vero <char style="nd">Dominus</char> pisci, ut exspueret Ionam in aridam.<verse eid="JON 2:10" /></para>
+  <chapter eid="JON 2" />
+  <chapter style="c" number="3" sid="JON 3" />
+  <para style="cd">Quatuor huius capitis partes sunt. I. Iteratum super Nineve mandatum <char style="nd">Domini</char> ad Ionam. v. 1. 2. II. Ionae paritio et concio in Nineve. v. 3. 4. III. Ninevitarum cum rege suo paenitentia. a v. 5. IV. <char style="nd">Domini</char> acceptatio et condonatio. v. ult.</para>
+  <para style="s1">Iteratum mandatum Domini ad Ionam</para>
+  <para style="p"><verse style="v" number="1" sid="JON 3:1" />Tumque factum est verbum <char style="nd">Domini</char> ad Ionam secundum, dicendo: <verse eid="JON 3:1" /><verse style="v" number="2" sid="JON 3:2" />“Surge, abi in Nineven, urbem magnam, et concionare contra eam concionem, quam ego loquens <char style="add">ero</char> ad te.”<verse eid="JON 3:2" /></para>
+  <para style="s1">Paritio et concio Ionae in Nineve</para>
+  <para style="p"><verse style="v" number="3" sid="JON 3:3" />Surrexit ergo Ionas, abivitque in Nineven, iuxta verbum <char style="nd">Domini</char>. Nineve autem fuit urbs magna Deo, itineris trium dierum. <verse eid="JON 3:3" /><verse style="v" number="4" sid="JON 3:4" />Cum vero incepisset Ionas intrare intra urbem iter unius diei, concionatus est, dixitque: “Adhuc quadraginta dies <char style="add">sunt;</char> post Nineve evertetur.”<verse eid="JON 3:4" /></para>
+  <para style="s1">Paenitentia Ninevitarum cum rege suo</para>
+  <para style="p"><verse style="v" number="5" sid="JON 3:5" />Sed crediderunt viri Nineves in Deum, ideoque proclamarunt ieiunium, indueruntque saccos, a maximo eorum, usque ad minimum eorum.
+<verse eid="JON 3:5" /><verse style="v" number="6" sid="JON 3:6" />Cum enim pervenisset verbum ad regem Nineves, surrexit de throno suo, et deposuit chlamydem suam de super se, obduxitque saccum, ac sedit super cinere.
+<verse eid="JON 3:6" /><verse style="v" number="7" sid="JON 3:7" />Dein proclamavit, dixitque in Nineve: “Ex decreto regis et magnatum eius, dicendo: Homo, vel bestia, <char style="add">sive</char> armentum, sive grex <char style="add">fuerit,</char> ne gustent quicquam, ne pascant, et aquas ne bibant; <verse eid="JON 3:7" /><verse style="v" number="8" sid="JON 3:8" />Operiantur vero saccis homo et bestia, clamentque ad Deum cum valida devotione, ac revertantur vir a via sua mala, et a violentia, quae <char style="add">est</char> in manibus eorum. <verse eid="JON 3:8" /><verse style="v" number="9" sid="JON 3:9" />Quis sciens <char style="add">est?</char> Revertetur, et paenitentia ducetur Deus; ut revertatur ab ardore irae suae, nec pereamus.”<verse eid="JON 3:9" /></para>
+  <para style="s1">Acceptatio et condonatio Domini</para>
+  <para style="p"><verse style="v" number="10" sid="JON 3:10" />Respexit itaque Deus opera eorum, quod reversi essent a via sua mala; ideoque paenituit Deum super malo, quod dixerat facturum illis, ut non faceret.<verse eid="JON 3:10" /></para>
+  <chapter eid="JON 3" />
+  <chapter style="c" number="4" sid="JON 4" />
+  <para style="cd">Capitis huius sunt quatuor partes. I. Ionae indignatio super Nineve, et preces impatientiae, a v 1. II. <char style="nd">Domini</char> redargutio. v. 4. III. Ionae kikaion crescens et exarescens. a v. 5. IV. <char style="nd">Domini</char> ex kikaione contra Ionam argumentatio. a v. 9.</para>
+  <para style="s1">Indignatio Ionae et preces impatientiae</para>
+  <para style="p"><verse style="v" number="1" sid="JON 4:1" />Sed aegre fuit <char style="add">hoc</char> Ionae aegritudine magna, ita ut <char style="add">ira</char> exarserit illi. <verse eid="JON 4:1" /><verse style="v" number="2" sid="JON 4:2" />Quare oravit ad <char style="nd">Dominum</char>, dixitque: “Quaeso, <char style="nd">Domine</char>! Nonne hoc <char style="add">fuit</char> verbum meum, cum adhuc essem super terra mea? Quapropter praeveni fugere in Tharsis: novi enim, quod tu <char style="add">sis</char> Deus <char style="add">nimis</char> gratiosus et misericors, longanimis et magnus benignitate, quemque paenitet super malo. <verse eid="JON 4:2" /><verse style="v" number="3" sid="JON 4:3" />Iam ergo, o <char style="nd">Domine</char>, sume, quaeso, animam meam a me, quoniam bona mors mea prae vita mea.”<verse eid="JON 4:3" /></para>
+  <para style="s1">Redargutio Domini</para>
+  <para style="p"><verse style="v" number="4" sid="JON 4:4" />Sed dixit <char style="nd">Dominus</char>: “Num iuste <char style="add">ira</char> exarsit tibi?”<verse eid="JON 4:4" /></para>
+  <para style="s1">Kikaion Ionae crescens et exarescens</para>
+  <para style="p"><verse style="v" number="5" sid="JON 4:5" />Exiverat autem Ionas ex urbe, et consederat ab oriente urbis; feceratque sibi ibi tentorium, sub quo sederet in umbra, donec videret, quid futurum esset urbi.
+<verse eid="JON 4:5" /><verse style="v" number="6" sid="JON 4:6" /><char style="nd">Dominus</char> autem Deus praeparaverat kikaionem, qui ascenderat supra Ionam, ut esset umbra super capite eius ad avertendum illi malum illius. Ionas autem laetatus fuerat super kikaione laetitia magna. <verse eid="JON 4:6" /><verse style="v" number="7" sid="JON 4:7" />Praeparavit itaque Deus vermem, cum ascenderet aurora die postero, qui percussit kikaionem, ut exaresceret.
+<verse eid="JON 4:7" /><verse style="v" number="8" sid="JON 4:8" />Insuper factum est, cum oriretur sol, ut praepararet Deus ventum orientalem, exsiccantem, percuteretque sol caput Ionae, et aegre haberet; unde petiit animae suae mori, dixitque: “Bona est mors mea prae vita mea.”<verse eid="JON 4:8" /></para>
+  <para style="s1">Argumentatio Domini ex kikaione contra Ionam</para>
+  <para style="p"><verse style="v" number="9" sid="JON 4:9" />Tum vero dixit Deus ad Ionam: “Num iuste exarsit tibi super kikaione?” Qui dixit: “Iuste exarsit mihi usque ad mortem.”<verse eid="JON 4:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JON 4:10" />Dixit ergo <char style="nd">Dominus</char>: “Tu pepercisti super kikaione, in quo <char style="add">tamen</char> non laborasti, neque perfectum fecisti: quia filius noctis factus, et filius noctis periit. <verse eid="JON 4:10" /><verse style="v" number="11" sid="JON 4:11" />Ergo <char style="add">ne</char> ego non pepercerim Nineve, urbi magnae, in qua sunt plures, quam duodecim myriades hominum, qui non sciunt <char style="add">discrimen</char> inter dextram suam et sinistram suam; et bestia multa?”<verse eid="JON 4:11" /></para>
+  <chapter eid="JON 4" /></usx>

@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="JHN">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Ioannes</para>
+  <para style="toc1">Sanctum Evangelium secundum Ioannem</para>
+  <para style="toc2">Ioannes</para>
+  <para style="toc3">IHN</para>
+  <para style="mt1">SANCTUM EVANGELIUM Secundum IOANNEM</para>
+  <chapter style="c" number="1" sid="JHN 1" />
+  <para style="cd">Partes habet tres. Quarum I. habet adventum Verbi seu Filii Dei in mundum per incarnationem. a v. 1. II. Testimonium Ioannis Baptistae de Filio Dei incarnato quadruplex. a v. 15. III. Vocationem quorundam discipulorum a Filio Dei incarnato factam. a v. 37.</para>
+  <para style="s1">Adventus Verbi per incarnationem</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 1:1" />In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.
+<verse eid="JHN 1:1" /><verse style="v" number="2" sid="JHN 1:2" />Hoc erat in principio apud Deum.
+<verse eid="JHN 1:2" /><verse style="v" number="3" sid="JHN 1:3" />Omnia per ipsum facta sunt, et sine ipso factum est nihil, quod factum est.
+<verse eid="JHN 1:3" /><verse style="v" number="4" sid="JHN 1:4" />In ipso vita erat, et vita erat lux hominum;
+<verse eid="JHN 1:4" /><verse style="v" number="5" sid="JHN 1:5" />Lux autem in tenebris apparet, sed tenebrae illam non comprehenderunt.<verse eid="JHN 1:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="JHN 1:6" />Erat homo missus a Deo, nomen ei Ioannes;
+<verse eid="JHN 1:6" /><verse style="v" number="7" sid="JHN 1:7" />Hic venit in testimonium, ut testaretur de luce, ut omnes crederent per eum.
+<verse eid="JHN 1:7" /><verse style="v" number="8" sid="JHN 1:8" />Non erat ille lux, sed ut testaretur de luce.
+<verse eid="JHN 1:8" /><verse style="v" number="9" sid="JHN 1:9" />Erat <char style="add">enim</char> lux vera, quae illuminat omnem hominem venientem in mundum.<verse eid="JHN 1:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JHN 1:10" />In mundo erat, et mundus per ipsum factus est, sed mundus ipsum non cognovit.
+<verse eid="JHN 1:10" /><verse style="v" number="11" sid="JHN 1:11" />In propria venit, sed proprii ipsum non receperunt.
+<verse eid="JHN 1:11" /><verse style="v" number="12" sid="JHN 1:12" />Quotquot vero receperunt eum, dedit illis potestatem, ut filii Dei essent, <char style="add">nempe</char> credentibus in nomen ipsius, <verse eid="JHN 1:12" /><verse style="v" number="13" sid="JHN 1:13" />Qui non ex sanguinibus, neque e voluntate carnis, neque ex voluntate viri, sed ex Deo nati sunt.<verse eid="JHN 1:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="JHN 1:14" />Caeterum Verbum caro factum est, et habitavit in nobis; et vidimus gloriam ipsius, gloriam sicut unigeniti a Patre, plenus <char style="add">enim erat</char> gratia et veritate.<verse eid="JHN 1:14" /></para>
+  <para style="s1">Testimonium Ioannis Baptistae</para>
+  <para style="p"><verse style="v" number="15" sid="JHN 1:15" />Ioannes testatur de ipso, et clamavit dicens: “Hic erat, quem dixi: Qui post me <char style="add">licet</char> veniens, ante me fuit, quia prior me fuit.” <verse eid="JHN 1:15" /><verse style="v" number="16" sid="JHN 1:16" />Et ex plenitudine ipsius nos omnes accepimus, et gratiam <char style="add">inprimis</char> pro gratia; <verse eid="JHN 1:16" /><verse style="v" number="17" sid="JHN 1:17" />Quia lex per Moysen data est, gratia et veritas per Iesum Christum facta est.
+<verse eid="JHN 1:17" /><verse style="v" number="18" sid="JHN 1:18" />Deum nemo vidit unquam; unigenitus Filius, qui in sinu Patris est, ille exposuit <char style="add">nobis.</char><verse eid="JHN 1:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 1:19" />Hoc autem est testimonium Ioannis, quando miserunt Iudaei ex Ierusalem sacerdotes et Levitas, ut quaererent illum: “Tu qui es?”<verse eid="JHN 1:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="JHN 1:20" />Confessus nempe est, et non negavit; confessus, inquam, est: “Quia non sum ego Christus.”<verse eid="JHN 1:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="JHN 1:21" />Quaesiverunt ergo illum: “Quid ergo? Eliasne es tu?” Sed dixit: “Non sum.” “Prophetane es tu?” Respondit vero: “Non.”<verse eid="JHN 1:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="JHN 1:22" />Quare dixerunt illi: “Quis es? Ut responsum demus iis, qui miserunt nos. Quid dicis de teipso?”<verse eid="JHN 1:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 1:23" />Dixit: “Ego <char style="add">sum</char> vox clamantis in deserto: ‘Rectam facite viam Domini,’ sicut dixit Isaias propheta.”<verse eid="JHN 1:23" /></para>
+  <para style="p"><verse style="v" number="24" sid="JHN 1:24" />Qui vero missi erant, erant ex pharisaeis;
+<verse eid="JHN 1:24" /><verse style="v" number="25" sid="JHN 1:25" />Quaesiverunt itaque illum, et dicebant illi: “Quare ergo baptizas, si tu non es Christus, neque Elias, neque propheta?”<verse eid="JHN 1:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="JHN 1:26" />Respondit iis Ioannes, dicens: “Ego baptizo aqua; medius autem inter vos constitit, quem vos non nostis.
+<verse eid="JHN 1:26" /><verse style="v" number="27" sid="JHN 1:27" />Ille est, qui post me venturus est, qui ante me fuit, cuius ego non sum dignus, ut solvam ipsius corrigiam calcei.”
+<verse eid="JHN 1:27" /><verse style="v" number="28" sid="JHN 1:28" />Haec in Bethabara facta sunt, trans Iordanem, ubi erat Ioannes baptizans.<verse eid="JHN 1:28" /></para>
+  <para style="p"><verse style="v" number="29" sid="JHN 1:29" />Postridie videt Ioannes Iesum venientem ad ipsum, et dicit: “Ecce, Agnus Dei, qui tollit peccatum mundi.
+<verse eid="JHN 1:29" /><verse style="v" number="30" sid="JHN 1:30" />Hic est, de quo ego dixi: Post me venit vir, qui ante me fuit, quia prior me fuit.
+<verse eid="JHN 1:30" /><verse style="v" number="31" sid="JHN 1:31" />Ego quidem non noveram ipsum; sed ut manifestus fieret Israel, propterea veni ego aqua baptizans.”
+<verse eid="JHN 1:31" /><verse style="v" number="32" sid="JHN 1:32" />Praeterea testatus est Ioannes, dicens: “Quia <char style="add">ego</char> vidi Spiritum descendentem sicut columbam e caelo, mansitque super ipso; <verse eid="JHN 1:32" /><verse style="v" number="33" sid="JHN 1:33" />Imo ego <char style="add">nondum etiam ex ho.</char> novissem ipsum, sed qui misit me ad baptizandum aqua, ille mihi dixit: ‘Super quem videris Spiritum descendentem, et manentem super ipso, hic est ille, qui baptizat Spiritu Sancto.’ <verse eid="JHN 1:33" /><verse style="v" number="34" sid="JHN 1:34" />Ego itaque vidi <char style="add">hoc,</char> et testatus sum, quod hic sit Filius Dei.”<verse eid="JHN 1:34" /></para>
+  <para style="p"><verse style="v" number="35" sid="JHN 1:35" />Postridie iterum stetit Ioannes, et ex discipulis illius duo,
+<verse eid="JHN 1:35" /><verse style="v" number="36" sid="JHN 1:36" />Ubi conspiciens Iesum ambulantem dicit: “Ecce Agnus Dei.”<verse eid="JHN 1:36" /></para>
+  <para style="s1">Vocatio primorum discipulorum</para>
+  <para style="p"><verse style="v" number="37" sid="JHN 1:37" />Quod audiverunt illius duo discipuli loquentem, ideoque secuti sunt Iesum.
+<verse eid="JHN 1:37" /><verse style="v" number="38" sid="JHN 1:38" />Conversus autem Iesus, et videns eos sequentes, dicit illis: “Quid quaeritis?” Illi vero dixerunt ipsi: “Rabbi, (quod est, si interpreteris, Magister,) ubi manes?”
+<verse eid="JHN 1:38" /><verse style="v" number="39" sid="JHN 1:39" />Dicit illis: “Venite et videte.” Venerunt et viderunt, ubi maneret, et apud ipsum manserunt diem istam; hora autem erat quasi decima.
+<verse eid="JHN 1:39" /><verse style="v" number="40" sid="JHN 1:40" />Erat Andreas, frater Simonis Petri, unus ex duobus, qui audiverunt a Ioanne, et secuti erant ipsum.
+<verse eid="JHN 1:40" /><verse style="v" number="41" sid="JHN 1:41" />Invenit hic primus fratrem proprium, Simonem, et dicit ei: “Invenimus Messiam,” quod est, si interpreteris, Christus;<verse eid="JHN 1:41" /></para>
+  <para style="p"><verse style="v" number="42" sid="JHN 1:42" />Duxit itaque illum ad Iesum. Inspiciens autem illum Iesus dixit <char style="add">illi;</char> “tu es Simon Ionae filius; tu vocaberis Cephas,” quod interpretamur, Petrus. <verse eid="JHN 1:42" /><verse style="v" number="43" sid="JHN 1:43" />Postridie voluit Iesus exire in Galilaeam, et invenit Philippum, cui dicit: “Sequere me.”
+<verse eid="JHN 1:43" /><verse style="v" number="44" sid="JHN 1:44" />Erat autem Philippus de Bethsaida, ex urbe Andreae et Petri.<verse eid="JHN 1:44" /></para>
+  <para style="p"><verse style="v" number="45" sid="JHN 1:45" />Invenit Philippus Nathanael, dicitque illi: “Quem scripsit Moyses in lege et prophetae, invenimus, Iesum, filium Ioseph, qui de Nazareth.”<verse eid="JHN 1:45" /></para>
+  <para style="p"><verse style="v" number="46" sid="JHN 1:46" />Sed dixit ei Nathanael: “Ex Nazarethne potest aliquid boni esse?” Dicit illi Philippus: “Veni et vide.”<verse eid="JHN 1:46" /></para>
+  <para style="p"><verse style="v" number="47" sid="JHN 1:47" />Videbat Iesus Nathanael venientem ad se, et dicit de illo: “Ecce, vere Israelita, in quo dolus non est.”<verse eid="JHN 1:47" /></para>
+  <para style="p"><verse style="v" number="48" sid="JHN 1:48" />Dicit ipsi Nathanael: “Unde me nosti?” Respondit Iesus, et dixit illi: “Priusquam te Philippus vocaret, cum esses sub ficu, videbam te.”<verse eid="JHN 1:48" /></para>
+  <para style="p"><verse style="v" number="49" sid="JHN 1:49" /><char style="add">Quare</char> respondit Nathanael, et dicit ipsi: “Rabbi, tu es filius Dei, tu es Rex Israel!” <verse eid="JHN 1:49" /><verse style="v" number="50" sid="JHN 1:50" />Respondit <char style="add">vicissim</char> Iesus, et dixit illi: “Quia dixi tibi: Vidi te subter ficu, credis? <char style="add">Recte: attamen</char> maiora his videbis.” <verse eid="JHN 1:50" /><verse style="v" number="51" sid="JHN 1:51" />Et <char style="add">porro</char> dicit illi: “Amen, amen, dico vobis, exhinc videbitis caelum se aperiens, et angelos Dei ascendentes et descendentes super filium hominis.”<verse eid="JHN 1:51" /></para>
+  <chapter eid="JHN 1" />
+  <chapter style="c" number="2" sid="JHN 2" />
+  <para style="cd">Partes habet duas; duplicem nimirum demonstrationem, quod Christus sit Messias Filius Dei. I. Ex actis nuptialibus in Cana Galilaeae. a v. 1. II ex actis Hierosolymitanis, tempore primi post baptismum Christi paschae. a v. 12.</para>
+  <para style="s1">Nuptiae in Cana Galilaeae</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 2:1" />Caeterum die tertia nuptiae erant in Cana Galilaeae, et erat mater Iesu ibi;
+<verse eid="JHN 2:1" /><verse style="v" number="2" sid="JHN 2:2" />Vocatus vero etiam Iesus et discipuli ipsius ad nuptias.
+<verse eid="JHN 2:2" /><verse style="v" number="3" sid="JHN 2:3" />Cum autem deficeret vinum, dicit mater Iesu ad ipsum: “Vinum non habent.”<verse eid="JHN 2:3" /></para>
+  <para style="p"><verse style="v" number="4" sid="JHN 2:4" /><char style="add">Sed</char> dicit illi Iesus: “Quid mihi et tibi, mulier? Nondum venit hora mea.”<verse eid="JHN 2:4" /></para>
+  <para style="p"><verse style="v" number="5" sid="JHN 2:5" />Dicit <char style="add">ergo</char> mater eius ad diaconos: “Quod dixerit vobis, facite.”<verse eid="JHN 2:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="JHN 2:6" />Erant autem ibi hydriae lapideae sex positae iuxta mundationem Iudaeorum, capientes singulae metretas duas aut tres.
+<verse eid="JHN 2:6" /><verse style="v" number="7" sid="JHN 2:7" />Dixit <char style="add">igitur</char> illis Iesus: “Implete hydrias aqua.” Qui implerunt eas usque ad summum. <verse eid="JHN 2:7" /><verse style="v" number="8" sid="JHN 2:8" />Tunc dixit illis: “Haurite nunc, et afferte architriclino.” Attulerunt ergo.
+<verse eid="JHN 2:8" /><verse style="v" number="9" sid="JHN 2:9" />Cum vero gustavit architriclinus aquam vinum factam, qui non scivit, unde esset, licet diaconi nossent, qui hauserant aquam, vocat sponsum architriclinus <char style="add">idem,</char> <verse eid="JHN 2:9" /><verse style="v" number="10" sid="JHN 2:10" />Dicitque illi: “Omnis homo primo bonum vinum apponit, et quando sat habuerint, tunc vilius; <char style="add">at non bene</char> tu reservasti bonum vinum hucusque. <char style="add">Quid ergo iam faciendum?</char>.” <verse eid="JHN 2:10" /><verse style="v" number="11" sid="JHN 2:11" />Hoc fecit initium signorum Iesus in Cana Galilaeae, et manifestavit <char style="add">eo</char> gloriam <char style="add">deitatis</char> suam. Unde crediderunt <char style="add">magis</char> in ipsum discipuli ipsius.<verse eid="JHN 2:11" /></para>
+  <para style="s1">Acta Iesu Ierusalem et purgatio templi</para>
+  <para style="p"><verse style="v" number="12" sid="JHN 2:12" />Post hoc descendit in Capharnaum ipse, et mater ipsius, et fratres ipsius, et discipuli ipsius: ibi tamen non manserunt multos dies.<verse eid="JHN 2:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JHN 2:13" />Erat namque prope Pascha Iudaeorum, ideo ascendit Ierusalem Iesus.
+<verse eid="JHN 2:13" /><verse style="v" number="14" sid="JHN 2:14" />Ubi invenit in templo vendentes boves, et oves, et columbas, et numularios sedentes <char style="add">ad mensas suas;</char> <verse eid="JHN 2:14" /><verse style="v" number="15" sid="JHN 2:15" />Faciens itaque flagellum ex funibus, omnes eiecit e templo, simulque oves, et boves, et numulariorum effudit cambia, mensasque subvertit;
+<verse eid="JHN 2:15" /><verse style="v" number="16" sid="JHN 2:16" />Columbasque vendentibus dixit: “Tollite ista hinc! Nec facite domum Patris mei, domum mercaturae.”
+<verse eid="JHN 2:16" /><verse style="v" number="17" sid="JHN 2:17" />Unde recordati sunt discipuli ipsius, quod scriptum sit: “Zelus domus tuae consumsit me.”<verse eid="JHN 2:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="JHN 2:18" />Responderunt itaque Iudaei, dixeruntque illi: “Quodnam signum nobis monstras, quod haec facias <char style="add">ex potestate divina?</char>.”<verse eid="JHN 2:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 2:19" />Respondit Iesus, et dixit illis: “Solvite <char style="add">solvetis</char> templum hoc, in tribus tamen diebus exsuscitabo <char style="add">exsuscitaturus sum</char> illud.”<verse eid="JHN 2:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="JHN 2:20" />Dixerunt ergo Iudaei: “Quadraginta et sex annis aedificatum est templum hoc, tune ergo in tribus diebus exsuscitabis illud?”
+<verse eid="JHN 2:20" /><verse style="v" number="21" sid="JHN 2:21" />Sed ipse loquebatur de templo corporis sui.
+<verse eid="JHN 2:21" /><verse style="v" number="22" sid="JHN 2:22" />Quando itaque resuscitatus est ex mortuis, recordati sunt discipuli ipsius, quod hoc dixisset ipsis: ideoque crediderunt scripturae, et verbo, quod dixit Iesus.<verse eid="JHN 2:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 2:23" />Cum autem erat in Ierusalem in paschate in festo, multi crediderunt in nomen ipsius, videntes ipsius signa, quae faciebat.
+<verse eid="JHN 2:23" /><verse style="v" number="24" sid="JHN 2:24" />Ipse tamen Iesus non credidit seipsum illis, propterea quod cognoscebat omnes,
+<verse eid="JHN 2:24" /><verse style="v" number="25" sid="JHN 2:25" />Et quia non opus habebat, ut quis testaretur de homine; ipse enim cognoscebat, quid esset in homine.<verse eid="JHN 2:25" /></para>
+  <chapter eid="JHN 2" />
+  <chapter style="c" number="3" sid="JHN 3" />
+  <para style="cd">Partes habet duas. I. Continet colloquium Iesu et Nicodemi super ingressu in regnum caelorum. a v. 1. II. Quaestionem de purificatione Ioanni Baptistae propositam, eiusque solutionem. a v. 22.</para>
+  <para style="s1">Colloquium Iesu cum Nicodemo</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 3:1" />Erat vero homo ex pharisaeis, Nicodemus nomen illi, princeps Iudaeorum.
+<verse eid="JHN 3:1" /><verse style="v" number="2" sid="JHN 3:2" />Hic venit <char style="add">tum</char> ad Iesum noctu, dicebatque ipsi: “Rabbi, scimus, quod a Deo veneris doctor: nemo enim haec signa potest facere, quae tu facis, nisi sit Deus cum illo.”<verse eid="JHN 3:2" /></para>
+  <para style="p"><verse style="v" number="3" sid="JHN 3:3" />Respondit Iesus, et dixit illi: “Amen, amen, dico tibi, nisi quis generetur denuo, non potest videre regnum Dei.”<verse eid="JHN 3:3" /></para>
+  <para style="p"><verse style="v" number="4" sid="JHN 3:4" />Dicit ad ipsum Nicodemus: “Quomodo potest homo generari, cum senex est? Num potest in uterum matris suae secundum ingredi, et generari?”<verse eid="JHN 3:4" /></para>
+  <para style="p"><verse style="v" number="5" sid="JHN 3:5" />Respondit Iesus: “Amen, amen, dico tibi, nisi quis generatus fuerit ex aqua et Spiritu, non potest ingredi in regnum Dei.
+<verse eid="JHN 3:5" /><verse style="v" number="6" sid="JHN 3:6" />Quod natum est e carne, caro est; sed quod generatum est e Spiritu, spiritus est.
+<verse eid="JHN 3:6" /><verse style="v" number="7" sid="JHN 3:7" />Ne mireris, quod dixi tibi: Oportet vos generari denuo.
+<verse eid="JHN 3:7" /><verse style="v" number="8" sid="JHN 3:8" />Spiritus, ubi vult, spirat, et vocem eius audis, atqui non scis, unde veniat, aut quo abeat: sic est omnis, qui generatus est e spiritu.”<verse eid="JHN 3:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 3:9" />Respondit <char style="add">tamen</char> Nicodemus, et dixit ipsi: “Quomodo possunt <char style="add">etiam</char> haec fieri?”<verse eid="JHN 3:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JHN 3:10" />Respondit <char style="add">itaque</char> Iesus, et dixit illi: “Tune es magister in Israel, et haec non nosti? <verse eid="JHN 3:10" /><verse style="v" number="11" sid="JHN 3:11" />Amen, amen, dico tibi, quia quod scimus, loquimur, et quod vidimus, testamur; attamen testimonium nostrum non accipitis.
+<verse eid="JHN 3:11" /><verse style="v" number="12" sid="JHN 3:12" />Si terrena dixi vobis, nec creditis, quomodo si dixero vobis supracaelestia, credetis?
+<verse eid="JHN 3:12" /><verse style="v" number="13" sid="JHN 3:13" />Nemo etiam ascendit in caelum <char style="add">unquam,</char> nisi qui e caelo descendit, filius hominis, qui <char style="add">adhuc</char> in caelis est. <verse eid="JHN 3:13" /><verse style="v" number="14" sid="JHN 3:14" />Unde sicut Moyses exaltavit serpentem in deserto, <char style="add">ut omnis credens sanaretur:</char> ita oportet exaltari filium hominis; <verse eid="JHN 3:14" /><verse style="v" number="15" sid="JHN 3:15" />Ut omnis, qui credit in ipsum non pereat, sed vitam aeternam habeat.
+<verse eid="JHN 3:15" /><verse style="v" number="16" sid="JHN 3:16" />Adeo namque dilexit Deus mundum, ut Filium suum unigenitum dederit, ut omnis, qui credit in ipsum, non pereat, sed habeat vitam aeternam.
+<verse eid="JHN 3:16" /><verse style="v" number="17" sid="JHN 3:17" />Non enim misit Deus Filium suum, in mundum, ut iudicet mundum, sed ut salvetur mundus per ipsum.
+<verse eid="JHN 3:17" /><verse style="v" number="18" sid="JHN 3:18" />Qui credit in ipsum, non iudicatur; qui autem non credit, iam iudicatus est, quia non credidit in nomen unigeniti Filii Dei.
+<verse eid="JHN 3:18" /><verse style="v" number="19" sid="JHN 3:19" />Hoc autem est iudicium, quod lux venit in mundum, sed dilexerunt homines magis tenebras, quam lucem: erant enim opera eorum mala.
+<verse eid="JHN 3:19" /><verse style="v" number="20" sid="JHN 3:20" />Omnis <char style="add">nimirum</char> qui mala facit, odit lucem, et non venit ad lucem, ne coarguantur opera eius; <verse eid="JHN 3:20" /><verse style="v" number="21" sid="JHN 3:21" />Qui autem facit veritatem, venit ad lucem, ut manifestentur eius opera, quoniam in Deo facta sunt.”<verse eid="JHN 3:21" /></para>
+  <para style="s1">Quaestio de purificatione et testimonium Ioannis</para>
+  <para style="p"><verse style="v" number="22" sid="JHN 3:22" />Posthaec venit Iesus et discipuli ipsius in Iudaeam terram, et ibi conversatus est cum illis, ac baptizavit.
+<verse eid="JHN 3:22" /><verse style="v" number="23" sid="JHN 3:23" />Erat vero etiam Ioannes baptizans in Ainon prope Salem, quia aquae multae erant ibi: quo accesserunt, et baptizabantur;
+<verse eid="JHN 3:23" /><verse style="v" number="24" sid="JHN 3:24" />Nondum enim erat coniectus in custodiam Ioannes.
+<verse eid="JHN 3:24" /><verse style="v" number="25" sid="JHN 3:25" />Facta itaque est quaestio <char style="add">quibusdam</char> ex discipulis Ioannis cum Iudaeis de mundatione. <verse eid="JHN 3:25" /><verse style="v" number="26" sid="JHN 3:26" />Ideo venerunt ad Ioannem, dixeruntque illi: “Rabbi, qui erat tecum trans Iordanem, cui tu testimonium perhibebas, ecce, hic baptizat <char style="add">etiam</char> et omnes veniunt ad ipsum!”<verse eid="JHN 3:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="JHN 3:27" />Respondit Ioannes, et dixit: “Non potest <char style="add">iure</char> homo sumere quicquam, nisi sit datum illi e caelo. <verse eid="JHN 3:27" /><verse style="v" number="28" sid="JHN 3:28" />Ipsi vos mihi testes estis, quod dixerim: Non sum ego Christus, sed quod missus sim coram ipso.
+<verse eid="JHN 3:28" /><verse style="v" number="29" sid="JHN 3:29" />Qui habet sponsam, sponsus est; amicus autem sponsi, qui stat et audit ipsum, gaudio gaudet ob vocem sponsi: hoc ergo gaudium meum impletum est.
+<verse eid="JHN 3:29" /><verse style="v" number="30" sid="JHN 3:30" />Ipsum oportet crescere, me vero diminui.”<verse eid="JHN 3:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="JHN 3:31" />Qui desuper veniens <char style="add">est,</char> supra omnes est: qui est ex terra, ex terra est, ita ut ex terra loquatur; qui autem e caelo <char style="add">est</char> veniens, supra omnes est; <verse eid="JHN 3:31" /><verse style="v" number="32" sid="JHN 3:32" />Et quod vidit ac audivit, hoc testatur: testimonium tamen ipsius nemo accipit.
+<verse eid="JHN 3:32" /><verse style="v" number="33" sid="JHN 3:33" />Quisquis accipit <char style="add">vero</char> ipsius testimonium, obsignavit, quod Deus verax sit. <verse eid="JHN 3:33" /><verse style="v" number="34" sid="JHN 3:34" />Quem enim Pater misit <char style="add">tantum,</char> verba Dei loquitur: non enim ex mensura dedit Deus <char style="add">illi</char> Spiritum. <verse eid="JHN 3:34" /><verse style="v" number="35" sid="JHN 3:35" />Pater amat Filium, et omnia dedit in manum ipsius.
+<verse eid="JHN 3:35" /><verse style="v" number="36" sid="JHN 3:36" />Qui credit in filium, habet vitam aeternam; qui vero non credit Filio, non videbit vitam, sed ira Dei manet super illo.<verse eid="JHN 3:36" /></para>
+  <chapter eid="JHN 3" />
+  <chapter style="c" number="4" sid="JHN 4" />
+  <para style="cd">Partes habet duas. I. Est iter Christi in Galilaeam per Samariam. a v. 1. II. Adventus Christi in Galilaea. a v. 43. Illa habet inprimis acta cum muliere Samaritana, et civibus Sicharis: in hac filius regii sanatus est a Christo.</para>
+  <para style="s1">Iter Christi in Galilaeam per Samariam</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 4:1" />Cum ergo cognovit Dominus, quod audivissent pharisaei, quod Iesus plures discipulos faceret, et baptizaret, quam Ioannes
+<verse eid="JHN 4:1" /><verse style="v" number="2" sid="JHN 4:2" />(Quanquam Iesus ipse non baptizabat, sed discipuli ipsius),
+<verse eid="JHN 4:2" /><verse style="v" number="3" sid="JHN 4:3" />dereliquit Iudaeam, et abivit iterum in Galilaeam.
+<verse eid="JHN 4:3" /><verse style="v" number="4" sid="JHN 4:4" />Oportebat autem eum pertransire per Samariam <char style="add">terram.</char> <verse eid="JHN 4:4" /><verse style="v" number="5" sid="JHN 4:5" />Venit ergo in urbem Samariae, dictam Sichar, prope agrum, quem dedit Iacob Ioseph filio suo.
+<verse eid="JHN 4:5" /><verse style="v" number="6" sid="JHN 4:6" />Erat autem ibi fons Iacob. Iesus itaque fessus ex itinere, consedit sic apud fontem: hora erat quasi sexta.<verse eid="JHN 4:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="JHN 4:7" /><char style="add">Tum</char> venit mulier ex Samaria ad hauriendum aquas: cui dicit Iesus: “Da mihi bibere”; <verse eid="JHN 4:7" /><verse style="v" number="8" sid="JHN 4:8" />nam discipuli ipsius abiverant in urbem, ut cibos emerent.<verse eid="JHN 4:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 4:9" />Dicit ergo ei mulier Samaritana: “Quomodo tu, cum sis Iudaeus, a me, quod bibas, petis, muliere Samaritide?” Non enim utuntur Iudaei <char style="add">potu</char> cum Samaritanis.<verse eid="JHN 4:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JHN 4:10" />Respondit Iesus, et dixit illi: “Si scires donum Dei, et quis sit, qui dicit tibi, ‘da mihi bibere,’ tu peteres ab eo, ut daret tibi aquam viventem.”<verse eid="JHN 4:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="JHN 4:11" />Dicit ipsi mulier: “Domine, neque hauriendi instrumentum habes, et puteus est profundus: unde ergo habes aquam viventem?
+<verse eid="JHN 4:11" /><verse style="v" number="12" sid="JHN 4:12" />Num tu maior es patre nostro Iacob, qui dedit nobis puteum, et ipse ex eo bibit, et filii illius et pecora illius?”<verse eid="JHN 4:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JHN 4:13" />Respondit Iesus, et dixit illi: “Omnis qui bibit ex aqua hac, sitiet iterum;
+<verse eid="JHN 4:13" /><verse style="v" number="14" sid="JHN 4:14" />qui vero biberit ex aqua, quam ego dabo ei, non sitiet in aeternum: sed aqua, quam dabo ei, fiet in eo fons aquae, salientis in vitam aeternam.”<verse eid="JHN 4:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="JHN 4:15" />Dicit ad ipsum mulier: “Domine, da mihi hanc aquam, ut non sitiam, neque veniam huc ad hauriendum.”<verse eid="JHN 4:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="JHN 4:16" />Dicit illi Iesus: “Abi voca maritum tuum, et veni huc.”<verse eid="JHN 4:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="JHN 4:17" />Respondit mulier, et dixit: “Non habeo maritum.” Dicit ei Iesus: “Bene dixisti: ‘Quia virum non habeo’;
+<verse eid="JHN 4:17" /><verse style="v" number="18" sid="JHN 4:18" />quinque enim maritos habuisti, sed quem nunc habes, non est tuus maritus. Hoc verum <char style="add">est, quod</char> dixisti.”<verse eid="JHN 4:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 4:19" />Dicit ipsi mulier: “Domine, video, quod propheta sis tu.
+<verse eid="JHN 4:19" /><verse style="v" number="20" sid="JHN 4:20" />Patres nostri in hoc monte adorarunt: at vos dicitis, quod in Ierusalem sit locus, ubi oporteat adorare.”<verse eid="JHN 4:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="JHN 4:21" />Dicit illi Iesus: “Mulier, crede mihi, quod veniat hora, quando neque in monte hoc, neque in Ierusalem adorabitis patrem.
+<verse eid="JHN 4:21" /><verse style="v" number="22" sid="JHN 4:22" />Vos adoratis, quod non scitis: nos adoramus, quod scimus; quia salus ex Iudaeis est.
+<verse eid="JHN 4:22" /><verse style="v" number="23" sid="JHN 4:23" />Sed venit hora, et nunc est, quando veri adoratores adorabunt Patrem in spiritu et veritate. Nam etiam Pater tales postulat, qui adorent ipsum.
+<verse eid="JHN 4:23" /><verse style="v" number="24" sid="JHN 4:24" />Spiritus <char style="add">est</char> Deus: ideo eos, qui adorant ipsum, in spiritu et veritate oportet adorare.”<verse eid="JHN 4:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 4:25" />Dicit ipsi mulier: “Scio, quod Messias veniat, qui dicitur Christus: quando venerit ille, annuntiabit nobis omnia.”<verse eid="JHN 4:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="JHN 4:26" />Dicit illi Iesus: “Ego sum, qui loquor tibi.”<verse eid="JHN 4:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="JHN 4:27" />In hoc vero venerunt discipuli ipsius, et mirati sunt, quod cum muliere loqueretur. Nemo quidem tamen dixit: “Quid quaeris, aut, quid loqueris illi?”
+<verse eid="JHN 4:27" /><verse style="v" number="28" sid="JHN 4:28" />Reliquit igitur hydriam suam mulier, et abivit in urbem, dicitque hominibus:
+<verse eid="JHN 4:28" /><verse style="v" number="29" sid="JHN 4:29" />“Venite, videte hominem, qui dixit mihi omnia, quae feci. Numquid hic sit Christus?”
+<verse eid="JHN 4:29" /><verse style="v" number="30" sid="JHN 4:30" />Exiverunt ergo ex urbe, et venerunt ad ipsum.<verse eid="JHN 4:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="JHN 4:31" />Interea rogarunt ipsum discipuli, dicentes: “Rabbi, ede.”<verse eid="JHN 4:31" /></para>
+  <para style="p"><verse style="v" number="32" sid="JHN 4:32" />Ipse vero dixit ipsis: “Ego cibum habeo, quem edam, quem vos nescitis.”<verse eid="JHN 4:32" /></para>
+  <para style="p"><verse style="v" number="33" sid="JHN 4:33" />Dicebant ergo discipuli ad se invicem: “Num quis attulit ipsi, quod comederet?”<verse eid="JHN 4:33" /></para>
+  <para style="p"><verse style="v" number="34" sid="JHN 4:34" />Dicit illis Iesus: “Cibus meus est, ut faciam voluntatem eius, qui misit me, et perficiam ipsius opus.
+<verse eid="JHN 4:34" /><verse style="v" number="35" sid="JHN 4:35" />Nonne vos dicitis, quod adhuc quadrimestre sit, donec messis veniat? Ecce, dico vobis: Tollite oculos vestros, et spectate agros, quod albi sint ad messem iamiam!
+<verse eid="JHN 4:35" /><verse style="v" number="36" sid="JHN 4:36" />Et qui metit, mercedem accipiet, et colliget fructum in vitam aeternam, ut et qui seminat simul gaudeat, et qui metit.
+<verse eid="JHN 4:36" /><verse style="v" number="37" sid="JHN 4:37" />In hoc namque verbum est verum, quod alius sit, qui seminet, et alius, qui metat.
+<verse eid="JHN 4:37" /><verse style="v" number="38" sid="JHN 4:38" />Ego misi vos ad metendum, quod vos non laborastis: alii laborarunt; vos autem in laborem eorum ingressi estis <char style="add">ad metendum.</char>.”<verse eid="JHN 4:38" /></para>
+  <para style="p"><verse style="v" number="39" sid="JHN 4:39" />Caeterum ex urbe ista multi crediderunt in ipsum Samaritanorum, propter verbum mulieris, quae confirmavit: “Quia dixit mihi omnia, quae feci.”
+<verse eid="JHN 4:39" /><verse style="v" number="40" sid="JHN 4:40" />Quando ergo venerunt ad ipsum Samaritae, rogarunt ipsum, ut maneret apud illos: ideoque mansit ibi duos dies.
+<verse eid="JHN 4:40" /><verse style="v" number="41" sid="JHN 4:41" />Tum multo plures crediderunt propter verbum ipsius,
+<verse eid="JHN 4:41" /><verse style="v" number="42" sid="JHN 4:42" />mulierique dixerunt: “Quia non amplius propter loquelam tuam credimus: ipsi enim audivimus, et scimus, quod hic sit vere Salvator mundi, Christus.”<verse eid="JHN 4:42" /></para>
+  <para style="s1">Adventus Christi in Galilaeam et sanatio filii regii</para>
+  <para style="p"><verse style="v" number="43" sid="JHN 4:43" />Post vero duos dies exivit inde, et abivit in Galilaeam.
+<verse eid="JHN 4:43" /><verse style="v" number="44" sid="JHN 4:44" />Ipse namque Iesus testatus est, quod propheta in propria patria honorem non habeat.
+<verse eid="JHN 4:44" /><verse style="v" number="45" sid="JHN 4:45" />Quando ergo venit in Galilaeam, susceperunt ipsum Galilaei, qui omnia viderant, quae fecerat in Ierusalem in festo. Ipsi enim etiam venerant in festum.
+<verse eid="JHN 4:45" /><verse style="v" number="46" sid="JHN 4:46" />Venit itaque Iesus iterum in Cana Galilaeae, ubi fecerat aquam vinum. Caeterum erat quidam regius, cuius filius aegrotabat in Capharnaum:
+<verse eid="JHN 4:46" /><verse style="v" number="47" sid="JHN 4:47" />hic cum audisset, quod Iesus venisset e Iudaea in Galilaeam, abiit ad ipsum, et rogavit ipsum, ut descenderet, sanaretque filium suum: futurum enim erat, ut moreretur.
+<verse eid="JHN 4:47" /><verse style="v" number="48" sid="JHN 4:48" />Dixit ergo Iesus ad illum: “Si non signa et miracula videatis, non creditis.”<verse eid="JHN 4:48" /></para>
+  <para style="p"><verse style="v" number="49" sid="JHN 4:49" />Dicit ad ipsum regius: “Domine, descende, priusquam moriatur puer meus.”<verse eid="JHN 4:49" /></para>
+  <para style="p"><verse style="v" number="50" sid="JHN 4:50" />Dicit illi Iesus: “Abi: filius tuus vivit.” Credidit itaque homo verbo, quod dixit illi Iesus, et abibat.
+<verse eid="JHN 4:50" /><verse style="v" number="51" sid="JHN 4:51" />Iam vero adhuc <char style="add">eo</char> descendente, servi illius occurrerunt illi, et annuntiarunt, dicentes: “Filius tuus vivit.” <verse eid="JHN 4:51" /><verse style="v" number="52" sid="JHN 4:52" />Scrutatus itaque ab iis horam, in qua melius habuisset: qui dixerunt illi: “Quia heri hora septima reliquit eum febris.”
+<verse eid="JHN 4:52" /><verse style="v" number="53" sid="JHN 4:53" />Cognovit ergo pater, quod in ea hora, in qua dixerat ipsi Iesus: “Quia filius tuus vivit,” ideoque credidit ipse, et tota domus illius.
+<verse eid="JHN 4:53" /><verse style="v" number="54" sid="JHN 4:54" />Hoc iterum secundum signum fecit Iesus, postquam venit e Iudaea in Galilaeam.<verse eid="JHN 4:54" /></para>
+  <chapter eid="JHN 4" />
+  <chapter style="c" number="5" sid="JHN 5" />
+  <para style="cd">Partes habet duas. I. Est sanatio aegroti per triginta octo annos a Christo facta, a v. 1. Disputatio Christi cum Iudaeis super sabbatho, suaque persona et potestate, a v. 16.</para>
+  <para style="s1">Sanatio aegroti triginta octo annorum</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 5:1" />Post haec erat festum Iudaeorum: ideo ascendit Iesus in Ierusalem.
+<verse eid="JHN 5:1" /><verse style="v" number="2" sid="JHN 5:2" />Est autem in Ierusalem iuxta Probaticam <char style="add">ovilem</char> lacus, qui cognominatur hebraice Bethsatha (<char style="add">hoc est domus misericordiae</char>) quinque stoas habens. <verse eid="JHN 5:2" /><verse style="v" number="3" sid="JHN 5:3" />In his iacebat multitudo ingens aegrotorum, caecorum, claudorum, arefactorum, expectantium aquae motum.
+<verse eid="JHN 5:3" /><verse style="v" number="4" sid="JHN 5:4" />Angelus enim certo tempore descendebat in lacum, et commovit aquam: qui ergo prius ingrediebatur post motum aquae, sanus factus est, quocunque denique teneretur morbo.
+<verse eid="JHN 5:4" /><verse style="v" number="5" sid="JHN 5:5" />Erat autem quidam homo ibi triginta octo annos habens in morbo.
+<verse eid="JHN 5:5" /><verse style="v" number="6" sid="JHN 5:6" />Hunc videns Iesus iacentem, et sciens, quod multum iam tempus haberet, dicit illi: “Visne sanus fieri?”<verse eid="JHN 5:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="JHN 5:7" />Respondit ipsi aegrotus: “Domine, hominem non habeo, ut, quando commovetur aqua, mittat me in lacum: dum vero venio ego, alius ante me descendit.”<verse eid="JHN 5:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 5:8" />Dicit illi Iesus: “Surge, tolle lectum tuum, et ambula.”<verse eid="JHN 5:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 5:9" />Ita statim factus est sanus homo, sustulitque lectum suum, et ambulabat. Erat autem sabbathum in illa die.
+<verse eid="JHN 5:9" /><verse style="v" number="10" sid="JHN 5:10" />Dicebant ergo Iudaei sanato: “Sabbatum est: non licet tibi portare lectum.”<verse eid="JHN 5:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="JHN 5:11" />Respondit illis: “Qui fecit me sanum, ille mihi dixit: ‘Tolle lectum tuum, et ambula.’”<verse eid="JHN 5:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 5:12" />Interrogarunt ergo illum: “Quis est ille homo, qui dixit tibi: ‘Tolle lectum tuum, et ambula’?”<verse eid="JHN 5:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JHN 5:13" />Sanatus autem non sciebat, quisnam esset. Iesus enim evaserat, cum turba esset in loco.<verse eid="JHN 5:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="JHN 5:14" />Post haec invenit illum Iesus in templo, dixitque illi: “Vide, sanus factus es: ne amplius pecca, ne peius quid tibi fiat.”<verse eid="JHN 5:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="JHN 5:15" />Abiit homo, et annuntiavit Iudaeis, quod Iesus esset, qui fecisset illum sanum.<verse eid="JHN 5:15" /></para>
+  <para style="s1">Disputatio de sabbato et potestate Christi</para>
+  <para style="p"><verse style="v" number="16" sid="JHN 5:16" />At propter hoc persecuti sunt Iesum Iudaei, et quaesiverunt ipsum occidere, quod haec fecisset in sabbato.
+<verse eid="JHN 5:16" /><verse style="v" number="17" sid="JHN 5:17" />Iesus vero respondit illis: “Pater meus usque nunc operatur <char style="add">in sabbato:</char> ideo etiam ego operor <char style="add">in sabbato.</char>.”<verse eid="JHN 5:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="JHN 5:18" />Propterea itaque magis quaerebant ipsum Iudaei interficere, quod non tantum sabbatum solvisset: sed etiam Patrem proprium dixisset Deum, parem seipsum faciens Deo.
+<verse eid="JHN 5:18" /><verse style="v" number="19" sid="JHN 5:19" />Respondit ergo Iesus, et dixit illis: “Amen, amen, dico vobis: Non potest Filius facere a seipso quicquam, nisi quid viderit Patrem facientem: quae namque ille facit, haec etiam Filius similiter facit.
+<verse eid="JHN 5:19" /><verse style="v" number="20" sid="JHN 5:20" />Nam Pater amat Filium, et omnia monstrat ipsi, quae ille facit: et maiora his monstrabit ei opera, ut vos miremini.
+<verse eid="JHN 5:20" /><verse style="v" number="21" sid="JHN 5:21" />Quemadmodum enim Pater suscitat mortuos, et vivificat: ita etiam Filius quos vult vivificat.
+<verse eid="JHN 5:21" /><verse style="v" number="22" sid="JHN 5:22" />Neque enim Pater iudicat quenquam, sed iudicium omne dedit Filio,
+<verse eid="JHN 5:22" /><verse style="v" number="23" sid="JHN 5:23" />Ut omnes honorent Filium, quemadmodum honorant Patrem. Qui non honorat Filium, non honorat Patrem, qui misit ipsum.<verse eid="JHN 5:23" /></para>
+  <para style="p"><verse style="v" number="24" sid="JHN 5:24" />Amen, amen, dico vobis, quod qui verbum meum audit, et credit ei, qui misit me, habeat vitam aeternam, et in iudicium non veniat, sed transcenderit e morte ad vitam.
+<verse eid="JHN 5:24" /><verse style="v" number="25" sid="JHN 5:25" />Amen, amen, dico vobis, quod veniat hora, et nunc est, quando mortui audient vocem Filii Dei, et qui audient, vivent.
+<verse eid="JHN 5:25" /><verse style="v" number="26" sid="JHN 5:26" />Quemadmodum enim Pater habet vitam in seipso, ita dedit etiam Filio vitam habere in seipso;
+<verse eid="JHN 5:26" /><verse style="v" number="27" sid="JHN 5:27" />Et potestatem dedit ipsi etiam iudicium faciendi, quia filius hominis est.
+<verse eid="JHN 5:27" /><verse style="v" number="28" sid="JHN 5:28" />Ne miramini hoc: quoniam venit hora, in qua omnes, qui in monumentis <char style="add">sunt,</char> audient vocem ipsius, <verse eid="JHN 5:28" /><verse style="v" number="29" sid="JHN 5:29" />Et exibunt: qui bona fecerunt, in resurrectionem vitae, qui vero mala fecerunt, in resurrectionem iudicii.
+<verse eid="JHN 5:29" /><verse style="v" number="30" sid="JHN 5:30" />Non possum ego facere a meipso quicquam: quemadmodum audio, iudico, et iudicium meum iustum est: quia non quaero voluntatem meam, sed voluntatem eius, qui misit me, Patris.<verse eid="JHN 5:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="JHN 5:31" />Si ego testificor de meipso <char style="add">tantum,</char> testimonium meum non est verum. <verse eid="JHN 5:31" /><verse style="v" number="32" sid="JHN 5:32" />Alius est, qui testificatur de me, et scio, quod verum sit testimonium, quod testatur de me.
+<verse eid="JHN 5:32" /><verse style="v" number="33" sid="JHN 5:33" />Vos misistis ad Ioannem, et testis fuit veritati.
+<verse eid="JHN 5:33" /><verse style="v" number="34" sid="JHN 5:34" />Ego tamen non ab homine testimonium accipio: sed haec dico, ut vos salvemini.
+<verse eid="JHN 5:34" /><verse style="v" number="35" sid="JHN 5:35" />Ille erat lumen ardens et lucens: sed vos voluistis exultare ad tempus in lumine illius.
+<verse eid="JHN 5:35" /><verse style="v" number="36" sid="JHN 5:36" />Ego vero habeo testimonium maius, quam Ioannis: opera namque, quae dedit mihi Pater, ut perficiam ea, eadem opera, quae ego facio, testantur de me, quod Pater me miserit;
+<verse eid="JHN 5:36" /><verse style="v" number="37" sid="JHN 5:37" />Imo qui misit me Pater, ipse testatus est de me: neque vocem ipsius audivistis unquam, neque speciem ipsius vidistis,
+<verse eid="JHN 5:37" /><verse style="v" number="38" sid="JHN 5:38" />Et verbum ipsius non habetis manens in vobis, quia quem misit ille, huic vos non creditis.<verse eid="JHN 5:38" /></para>
+  <para style="p"><verse style="v" number="39" sid="JHN 5:39" />Scrutamini scripturas: quia vos <char style="add">et recte</char> existimatis, quod in iis vitam aeternam habeatis: atqui illae sunt, quae testantur de me. <verse eid="JHN 5:39" /><verse style="v" number="40" sid="JHN 5:40" />Non vultis tamen venire ad me, ut vitam habeatis.
+<verse eid="JHN 5:40" /><verse style="v" number="41" sid="JHN 5:41" />Gloriam ab hominibus non accipio.
+<verse eid="JHN 5:41" /><verse style="v" number="42" sid="JHN 5:42" />Sed cognovi vos, quod amorem Dei non habeatis in vobis ipsis.
+<verse eid="JHN 5:42" /><verse style="v" number="43" sid="JHN 5:43" />Ego veni in nomine Patris mei, non tamen accipitis me. Si alius venerit in nomine proprio, istum accipietis.
+<verse eid="JHN 5:43" /><verse style="v" number="44" sid="JHN 5:44" />Quomodo potestis vos credere, gloriam a vobis invicem sumentes, at gloriam, quae a solo Deo <char style="add">est,</char> non quaeritis?<verse eid="JHN 5:44" /></para>
+  <para style="p"><verse style="v" number="45" sid="JHN 5:45" />Ne existimate, quod ego accusaturus sim vos apud Patrem. Est, qui accusat vos Moyses, in quem vos speratis.
+<verse eid="JHN 5:45" /><verse style="v" number="46" sid="JHN 5:46" />Si enim crederetis Moysi, crederetis mihi: de me enim ille scripsit.
+<verse eid="JHN 5:46" /><verse style="v" number="47" sid="JHN 5:47" />Quod si illius literis non creditis, quomodo meis verbis credetis?”<verse eid="JHN 5:47" /></para>
+  <chapter eid="JHN 5" />
+  <chapter style="c" number="6" sid="JHN 6" />
+  <para style="cd">Partes habet tres. Quarum I. est abitus Christi trans mare Galilaeae: ubi inprimis cibatio miraculosa turbae 5000. hominum. a v. 1. II. Reditus eius in Galilaeam miraculosus per ambulationem super aquis maris. a v. 16. III. Acta Capernaitica, partim cum Iudaeis, partim cum discipulis Christi. a v. 25.</para>
+  <para style="s1">Cibatio miraculosa quinque milium hominum</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 6:1" />Post haec abiit Iesus trans mare Galilaeae, Tiberiadis.
+<verse eid="JHN 6:1" /><verse style="v" number="2" sid="JHN 6:2" />Sed secuta est ipsum turba multa, quia viderunt ipsius signa, quae faciebat in aegrotantibus.
+<verse eid="JHN 6:2" /><verse style="v" number="3" sid="JHN 6:3" />Ascendit vero in montem Iesus, ibique sedit cum discipulis suis.
+<verse eid="JHN 6:3" /><verse style="v" number="4" sid="JHN 6:4" />Erat autem prope Pascha, festum Iudaeorum.
+<verse eid="JHN 6:4" /><verse style="v" number="5" sid="JHN 6:5" />Tollens itaque Iesus oculos, et videns, quod multa turba veniret ad se, dicit ad Philippum: “Unde ememus panes, ut comedant hi?”
+<verse eid="JHN 6:5" /><verse style="v" number="6" sid="JHN 6:6" />(Hoc autem dixit tentans illum: Ipse enim sciebat, quid facturus esset.)<verse eid="JHN 6:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="JHN 6:7" />Respondit ipsi Philippus: “Ducentorum denariorum panes non sufficiunt illis, ut quilibet illorum parvum quid accipiat!”<verse eid="JHN 6:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 6:8" />Dicit <char style="add">tamen</char> ipsi unus ex discipulis illius, Andreas, frater Simonis Petri: <verse eid="JHN 6:8" /><verse style="v" number="9" sid="JHN 6:9" />“Est puerulus unus hic, qui habet quinque panes hordeaceos, et duos pisciculos: sed haec quid sunt in tam multos?”<verse eid="JHN 6:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JHN 6:10" />Dixit vero Iesus: “Facite, ut homines accumbant.” Erat autem gramen multum in loco. Accubuerunt itaque viri, quoad numerum, quasi quinquies mille.
+<verse eid="JHN 6:10" /><verse style="v" number="11" sid="JHN 6:11" />Accepit vero panes Iesus, et gratias agens dedit discipulis; discipuli autem accumbentibus: similiter etiam de pisciculis, quantum voluerunt.
+<verse eid="JHN 6:11" /><verse style="v" number="12" sid="JHN 6:12" />Cum vero saturati sunt, dicit discipulis suis: “Colligite superflua fragmenta, ne quid pereat.”
+<verse eid="JHN 6:12" /><verse style="v" number="13" sid="JHN 6:13" />Collegerunt itaque, et impleverunt duodecim cophinos fragmentorum quinque panum hordeaceorum, quae supererant iis, qui comederunt.
+<verse eid="JHN 6:13" /><verse style="v" number="14" sid="JHN 6:14" />Homines ergo videntes, quod fecit signum Iesus, dixerunt: “Quia hic est revera propheta, qui venturus est in mundum!”
+<verse eid="JHN 6:14" /><verse style="v" number="15" sid="JHN 6:15" />Iesus ergo, sciens, quod essent venturi et rapturi se, ut facerent se regem, discessit iterum in montem ipse solus.<verse eid="JHN 6:15" /></para>
+  <para style="s1">Ambulatio Iesu super mare</para>
+  <para style="p"><verse style="v" number="16" sid="JHN 6:16" />Cum vero vespera facta est, descenderunt discipuli ipsius ad mare.
+<verse eid="JHN 6:16" /><verse style="v" number="17" sid="JHN 6:17" />Et postquam ingressi sunt in navigium, venerunt trans mare in Capharnaum: et tenebrae iam factae erant; sed non venit ad illos Iesus.
+<verse eid="JHN 6:17" /><verse style="v" number="18" sid="JHN 6:18" />Mare vero, vento magno spirante, commotum est.
+<verse eid="JHN 6:18" /><verse style="v" number="19" sid="JHN 6:19" />Provecti ergo quasi stadia viginti quinque aut triginta, vident Iesum ambulantem super mari, et prope navigium factum; ideoque extimuerunt.
+<verse eid="JHN 6:19" /><verse style="v" number="20" sid="JHN 6:20" />Ipse vero dixit ipsis: “Ego sum, ne timete!”
+<verse eid="JHN 6:20" /><verse style="v" number="21" sid="JHN 6:21" />Voluerunt ergo accipere ipsum in navigium: sed statim navigium fuit apud terram, ad quam tendebant.<verse eid="JHN 6:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="JHN 6:22" />Postridie turba, quae stabat trans mare, videns, quod navigiolum aliud non esset ibi, nisi unum illud, in quod ingressi erant discipuli ipsius, et quod non una venisset ingressus cum discipulis suis Iesus in navigiolum, sed soli discipuli ipsius abiissent;
+<verse eid="JHN 6:22" /><verse style="v" number="23" sid="JHN 6:23" />alia interea veniunt navigiola e Tiberiade prope locum, ubi comederant panem, gratias agente Domino.
+<verse eid="JHN 6:23" /><verse style="v" number="24" sid="JHN 6:24" />Cum ergo <char style="add">inquam</char> vidit turba, quod Iesus non esset ibi, neque discipuli ipsius, ingressi sunt etiam ipsi in navigia, veneruntque in Capharnaum, quaerentes Iesum.<verse eid="JHN 6:24" /></para>
+  <para style="s1">Acta Capernaitica et sermo de pane vitae</para>
+  <para style="p"><verse style="v" number="25" sid="JHN 6:25" />Et postquam invenerunt ipsum trans mare, dixerunt ipsi: “Rabbi, quando huc venisti?”<verse eid="JHN 6:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="JHN 6:26" />Respondit illis Iesus, dixitque: “Amen, amen, dico vobis: Quaeritis me, non quod vidistis signa; sed quia comedistis de panibus, et saturati estis.
+<verse eid="JHN 6:26" /><verse style="v" number="27" sid="JHN 6:27" />Operamini cibum, non qui perit, sed cibum, qui manet in vitam aeternam, quem filius hominis vobis dabit: hunc enim Pater obsignavit Deus!”<verse eid="JHN 6:27" /></para>
+  <para style="p"><verse style="v" number="28" sid="JHN 6:28" />Dixerunt ergo ad ipsum: “Quid faciemus, ut operemur opera Dei?”<verse eid="JHN 6:28" /></para>
+  <para style="p"><verse style="v" number="29" sid="JHN 6:29" />Respondit Iesus et dixit illis: “Hoc est opus Dei, ut credatis in <char style="add">eum,</char> quem misit ille.”<verse eid="JHN 6:29" /></para>
+  <para style="p"><verse style="v" number="30" sid="JHN 6:30" />Dixerunt ergo ipsi: “Quodnam igitur facis tu signum, ut videamus, et credamus tibi? Quid operaris?
+<verse eid="JHN 6:30" /><verse style="v" number="31" sid="JHN 6:31" />Patres nostri manna comederunt in deserto, sicut scriptum est: ‘Panem e caelo dedit illis ad edendum.’”<verse eid="JHN 6:31" /></para>
+  <para style="p"><verse style="v" number="32" sid="JHN 6:32" />Dixit ergo illis Iesus: “Amen, amen, dico vobis: Non Moyses dedit vobis panem e caelo: sed Pater meus dat vobis panem e caelo verum.
+<verse eid="JHN 6:32" /><verse style="v" number="33" sid="JHN 6:33" />Panis namque Dei est, qui descendit e caelo, et vitam dat mundo.”<verse eid="JHN 6:33" /></para>
+  <para style="p"><verse style="v" number="34" sid="JHN 6:34" />Dixerunt itaque ad ipsum: “Domine, semper da nobis panem hunc!”<verse eid="JHN 6:34" /></para>
+  <para style="p"><verse style="v" number="35" sid="JHN 6:35" />Dixit autem illis Iesus: “Ego sum panis vitae: qui venit ad me, non esuriet; et qui credit in me, non sitiet unquam.
+<verse eid="JHN 6:35" /><verse style="v" number="36" sid="JHN 6:36" />Sed dixi vobis, quod et vidistis me, et non creditis <char style="add">tamen.</char> <verse eid="JHN 6:36" /><verse style="v" number="37" sid="JHN 6:37" />Omne, quod dat mihi Pater, ad me veniet: et venientem ad me, non eiciam foras.
+<verse eid="JHN 6:37" /><verse style="v" number="38" sid="JHN 6:38" />Quia descendi e caelo, non ut faciam voluntatem meam, sed voluntatem eius, qui misit me.
+<verse eid="JHN 6:38" /><verse style="v" number="39" sid="JHN 6:39" />Haec autem est voluntas eius, qui misit me, Patris, ut, <char style="add">quantum ad</char> omne, quod dedit mihi, non perdam ex illo, sed resuscitem illud in extremo die. <verse eid="JHN 6:39" /><verse style="v" number="40" sid="JHN 6:40" />Haec vero <char style="add">etiam</char> est voluntas eius, qui misit me, ut omnis, qui videt Filium, et credit in ipsum, habeat vitam aeternam, et resuscitem illum ego in extremo die.”<verse eid="JHN 6:40" /></para>
+  <para style="p"><verse style="v" number="41" sid="JHN 6:41" />Murmuraverunt ergo Iudaei de hoc, quod dixit: “Ego sum panis, qui descendit e caelo,”
+<verse eid="JHN 6:41" /><verse style="v" number="42" sid="JHN 6:42" />dixeruntque: “Nonne hic est Iesus, filius Ioseph, cuius nos novimus patrem et matrem? Quomodo ergo dicit hic: ‘Quia e caelo descendi’?”<verse eid="JHN 6:42" /></para>
+  <para style="p"><verse style="v" number="43" sid="JHN 6:43" />Respondit ergo Iesus, et dixit illis: “Ne murmurate vobiscum invicem.
+<verse eid="JHN 6:43" /><verse style="v" number="44" sid="JHN 6:44" />Nemo potest venire ad me, nisi Pater, qui misit me, traxerit illum: et ego resuscitabo illum extrema die.
+<verse eid="JHN 6:44" /><verse style="v" number="45" sid="JHN 6:45" />Est scriptum in prophetis: ‘Et erunt omnes docti Dei.’ Omnis itaque, qui audivit a Patre, et didicit, venit ad me.
+<verse eid="JHN 6:45" /><verse style="v" number="46" sid="JHN 6:46" />Non, quod Patrem viderit quis, nisi qui est apud Deum: hic vidit Patrem.
+<verse eid="JHN 6:46" /><verse style="v" number="47" sid="JHN 6:47" />Amen, amen, dico vobis: Qui credit in me, habet vitam aeternam.
+<verse eid="JHN 6:47" /><verse style="v" number="48" sid="JHN 6:48" />Ego sum panis vitae.
+<verse eid="JHN 6:48" /><verse style="v" number="49" sid="JHN 6:49" />Patres vestri comederunt manna in deserto et mortui sunt.
+<verse eid="JHN 6:49" /><verse style="v" number="50" sid="JHN 6:50" />Hic est panis, qui e caelo descendit, ut quis ex eo comedat, et non moriatur.
+<verse eid="JHN 6:50" /><verse style="v" number="51" sid="JHN 6:51" />Ego sum panis vivens, qui e caelo descendit: si quis comederit ex hoc pane, vivet in seculum. Panis vero etiam, quem ego dabo, caro mea est, quam ego dabo pro mundi vita.”<verse eid="JHN 6:51" /></para>
+  <para style="p"><verse style="v" number="52" sid="JHN 6:52" />Pugnarunt itaque inter se invicem Iudaei, dicentes: “Quomodo potest hic nobis dare carnem ad comedendum?”<verse eid="JHN 6:52" /></para>
+  <para style="p"><verse style="v" number="53" sid="JHN 6:53" />Dixit ergo illis Iesus: “Amen, amen, dico vobis: Nisi comederitis carnem filii hominis, et biberitis eius sanguinem; non habebitis vitam in vobis ipsis.
+<verse eid="JHN 6:53" /><verse style="v" number="54" sid="JHN 6:54" />Qui manducat meam carnem, et bibit meum sanguinem, habet vitam aeternam: et ego resuscitabo illum extrema die.
+<verse eid="JHN 6:54" /><verse style="v" number="55" sid="JHN 6:55" />Nam caro mea est vere cibus, et sanguis meus vere est potus.
+<verse eid="JHN 6:55" /><verse style="v" number="56" sid="JHN 6:56" />Qui manducat meam carnem, et bibit meum sanguinem, in me manet, et ego in ipso.
+<verse eid="JHN 6:56" /><verse style="v" number="57" sid="JHN 6:57" />Quemadmodum misit me vivens Pater, ego etiam vivo propter Patrem: et qui manducat me, etiam ille vivet propter me.
+<verse eid="JHN 6:57" /><verse style="v" number="58" sid="JHN 6:58" />Hic est panis, qui e caelo descendit: non sicut comederunt patres vestri manna, et mortui sunt: <char style="add">sed</char> qui manducat hunc panem, vivet in seculum.” <verse eid="JHN 6:58" /><verse style="v" number="59" sid="JHN 6:59" />Haec dixit in synagoga, docens in Capharnaum.<verse eid="JHN 6:59" /></para>
+  <para style="p"><verse style="v" number="60" sid="JHN 6:60" />Multi ergo qui audiverunt, ex discipulis ipsius dixerunt: “Durus est hic sermo; quis potest eum audire?”<verse eid="JHN 6:60" /></para>
+  <para style="p"><verse style="v" number="61" sid="JHN 6:61" />Cum vero nosset Iesus in seipso, quod murmurent de hoc discipuli sui, dixit illis: “Hocne vos scandalizat?
+<verse eid="JHN 6:61" /><verse style="v" number="62" sid="JHN 6:62" />Si ergo videritis filium hominis ascendentem, ubi erat prius?
+<verse eid="JHN 6:62" /><verse style="v" number="63" sid="JHN 6:63" />Spiritus est, qui vivificat: caro non prodest quicquam. Verba, quae ego loquor vobis, spiritus sunt, et vita sunt.
+<verse eid="JHN 6:63" /><verse style="v" number="64" sid="JHN 6:64" />Sed sunt quidam ex vobis, qui non credunt.” Scivit enim a principio Iesus, qui erant non credentes, et quis esset, qui traditurus esset ipsum.
+<verse eid="JHN 6:64" /><verse style="v" number="65" sid="JHN 6:65" />Et dixit: “Propter hoc dixi vobis, quod nemo possit venire ad me, nisi esset datum illi ex Patre meo.”<verse eid="JHN 6:65" /></para>
+  <para style="p"><verse style="v" number="66" sid="JHN 6:66" />Ex hoc multi abiverunt discipulorum ipsius in ea, quae retro, et non amplius cum ipso ambulabant.
+<verse eid="JHN 6:66" /><verse style="v" number="67" sid="JHN 6:67" />Dixit ergo Iesus ad duodecim: “Num etiam vos vultis abire?”<verse eid="JHN 6:67" /></para>
+  <para style="p"><verse style="v" number="68" sid="JHN 6:68" />Respondit ergo ipsi Simon Petrus: “Domine, ad quem abibimus? Verba vitae aeternae habes;
+<verse eid="JHN 6:68" /><verse style="v" number="69" sid="JHN 6:69" />et nos credidimus et cognovimus, quod tu sis Christus, Filius Dei viventis.”<verse eid="JHN 6:69" /></para>
+  <para style="p"><verse style="v" number="70" sid="JHN 6:70" />Respondit illis Iesus: “Nonne ego vos duodecim elegi, at e vobis unus est diabolus?”
+<verse eid="JHN 6:70" /><verse style="v" number="71" sid="JHN 6:71" />Dixit autem Iudam Simonis Iscarioth: hic enim proditurus ipsum erat, cum unus <char style="add">tamen</char> esset ex duodecim.<verse eid="JHN 6:71" /></para>
+  <chapter eid="JHN 6" />
+  <chapter style="c" number="7" sid="JHN 7" />
+  <para style="cd">Partes habet quatuor. Quarum I. Iesus Ierusalem ascendens. a v. 1. II. Iesus Ierusalem a Iudaeis quaesitus. a v 11. III. Iesus in templo Hierosolymitano docens. a v. 14. IV. Iesus a sacerdotibus et pharisaeis insidiis petitus. a v. 43.</para>
+  <para style="s1">Ascensus Iesu Ierusalem</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 7:1" />Versabatur post haec Iesus in Galilaea: non enim volebat in Iudaea versari, quia quaerebant ipsum Iudaei occidere.
+<verse eid="JHN 7:1" /><verse style="v" number="2" sid="JHN 7:2" />Erat autem prope festum Iudaeorum, Scenopegia.
+<verse eid="JHN 7:2" /><verse style="v" number="3" sid="JHN 7:3" />Dixerunt itaque ad ipsum fratres ipsius: “Transi hinc, et abi in Iudaeam, ut etiam discipuli tui videant opera tua, quae facis.
+<verse eid="JHN 7:3" /><verse style="v" number="4" sid="JHN 7:4" />Nemo enim in occulto quid facit, et quaerit is in ore omnium esse. Si haec facis, manifesta teipsum mundo.”
+<verse eid="JHN 7:4" /><verse style="v" number="5" sid="JHN 7:5" />Nam nec fratres ipsius credebant in ipsum.<verse eid="JHN 7:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="JHN 7:6" />Dicit ergo illis Iesus: “Tempus meum nondum adest: tempus autem vestrum semper est paratum.
+<verse eid="JHN 7:6" /><verse style="v" number="7" sid="JHN 7:7" />Non potest mundus odisse vos; me autem odit, quia ego testor de ipso, quod opera illius mala sint.
+<verse eid="JHN 7:7" /><verse style="v" number="8" sid="JHN 7:8" />Vos ascendite in festum hoc: Ego nondum ascendo in festum hoc, quia tempus meum nondum impletum est.”<verse eid="JHN 7:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 7:9" />Haec cum dixisset illis, mansit in Galilaea.
+<verse eid="JHN 7:9" /><verse style="v" number="10" sid="JHN 7:10" />Postquam vero ascenderant fratres ipsius: tunc et ipse ascendit ad festum; non manifeste, sed quasi in occulto.<verse eid="JHN 7:10" /></para>
+  <para style="s1">Iesus a Iudaeis in festo quaesitus</para>
+  <para style="p"><verse style="v" number="11" sid="JHN 7:11" />Iudaei itaque quaesiverunt ipsum in festo, et dixerunt: “Ubi est ille?”
+<verse eid="JHN 7:11" /><verse style="v" number="12" sid="JHN 7:12" />Et murmur ingens de ipso erat in turbis: quidam quidem dixerunt, quia bonus est: alii vero dixerunt: “Non, sed seducit turbam!”
+<verse eid="JHN 7:12" /><verse style="v" number="13" sid="JHN 7:13" />Nemo licet libero ore loquutus sit de ipso, propter timorem Iudaeorum.<verse eid="JHN 7:13" /></para>
+  <para style="s1">Doctrina Iesu in templo</para>
+  <para style="p"><verse style="v" number="14" sid="JHN 7:14" />Sed cum iam medium esset festum ascendit Iesus in templum, et docuit.
+<verse eid="JHN 7:14" /><verse style="v" number="15" sid="JHN 7:15" />Tum vero mirati sunt Iudaei, dicentes: “Quomodo <char style="add">sacras</char> hic literas novit, cum eas non didicerit?”<verse eid="JHN 7:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="JHN 7:16" />Respondit illis Iesus, et dixit: “Mea doctrina non est mea, sed eius, qui misit me.
+<verse eid="JHN 7:16" /><verse style="v" number="17" sid="JHN 7:17" />Si quis voluerit voluntatem illius facere, cognoscet de doctrina, utrum e Deo sit, an ego a meipso loquar.
+<verse eid="JHN 7:17" /><verse style="v" number="18" sid="JHN 7:18" />Qui a seipso loquitur, gloriam propriam quaerit. Qui autem quaerit gloriam eius, qui misit ipsum, hic verus est, et iniustitia in ipso non est.
+<verse eid="JHN 7:18" /><verse style="v" number="19" sid="JHN 7:19" />Nonne Moyses dedit vobis legem? At nemo ex vobis facit legem? Quid me quaeritis interficere?”<verse eid="JHN 7:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="JHN 7:20" />Respondit turba, et dixit: “Daemonium habes! Quis te quaerit interficere?”<verse eid="JHN 7:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="JHN 7:21" />Respondit Iesus, et dixit illis: “Unum opus feci, et omnes miramini.
+<verse eid="JHN 7:21" /><verse style="v" number="22" sid="JHN 7:22" />Propterea Moyses dedit vobis circumcisionem, (non quod ex Moyse sit, sed ex patribus) et in sabbato circumciditis hominem.
+<verse eid="JHN 7:22" /><verse style="v" number="23" sid="JHN 7:23" />Si circumcisionem accipit homo in sabbato, ita ut non solvatur lex Moysis: Mihine <char style="add">iuste</char> irascimini, quod totum hominem sanum feci in sabbato? <verse eid="JHN 7:23" /><verse style="v" number="24" sid="JHN 7:24" />Ne iudicate secundum aspectum, sed iustum iudicium iudicate.”<verse eid="JHN 7:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 7:25" />Dixerunt ergo quidam ex Hierosolymitanis: “Nonne hic est, quem quaerebant interficere?
+<verse eid="JHN 7:25" /><verse style="v" number="26" sid="JHN 7:26" />Sed ecce, libero ore loquitur, et nihil ipsi dicunt. Ergone vere agnoverunt principes, quod hic vere sit Christus?
+<verse eid="JHN 7:26" /><verse style="v" number="27" sid="JHN 7:27" />Sed hunc novimus, unde sit: Christus autem quando venit, nemo scit, unde sit.”<verse eid="JHN 7:27" /></para>
+  <para style="p"><verse style="v" number="28" sid="JHN 7:28" />Clamavit ergo in templo docens Iesus ac dicens: “Et me nostis, et scitis, unde sim: a me ipso tamen non veni; sed est verax, qui misit me, quem vos non nostis.
+<verse eid="JHN 7:28" /><verse style="v" number="29" sid="JHN 7:29" />Ego autem novi illum, quia ab illo sum, et ille misit me.”<verse eid="JHN 7:29" /></para>
+  <para style="p"><verse style="v" number="30" sid="JHN 7:30" />Quare quaesiverunt ipsum prehendere; nemo tamen iniecit in ipsum manum; quia nondum venerat hora ipsius.
+<verse eid="JHN 7:30" /><verse style="v" number="31" sid="JHN 7:31" />Multi vero de turba crediderunt in ipsum, dixeruntque: “Quia Christus quando venerit, numquid plura signa his fecerit, quae hic fecit?”
+<verse eid="JHN 7:31" /><verse style="v" number="32" sid="JHN 7:32" />Audiverunt pharisaei turbam murmurantem de ipso haec: ideoque miserunt pharisaei et principes sacerdotum ministros, ut prehenderent ipsum.<verse eid="JHN 7:32" /></para>
+  <para style="p"><verse style="v" number="33" sid="JHN 7:33" />Dixit itaque illis Iesus: “Adhuc breve tempus vobiscum sum: abeo enim ad eum, qui misit me.
+<verse eid="JHN 7:33" /><verse style="v" number="34" sid="JHN 7:34" /><char style="add">Tum</char> quaeretis me, sed non invenietis: et ubi ego sum, vos non potestis <char style="add">eo</char> venire.”<verse eid="JHN 7:34" /></para>
+  <para style="p"><verse style="v" number="35" sid="JHN 7:35" />Dixerunt ergo Iudaei, inter se: “Quo hic abiturus est, quod nos non inveniemus ipsum? Num in dispersionem Graecorum abiturus est? Et docturus Graecos?
+<verse eid="JHN 7:35" /><verse style="v" number="36" sid="JHN 7:36" />Quodnam est verbum hoc, quod dixit: ‘Quaeretis me, sed non invenietis?’ Et: ‘Ubi sum ego, <char style="add">eo</char> vos non potestis venire’?”<verse eid="JHN 7:36" /></para>
+  <para style="p"><verse style="v" number="37" sid="JHN 7:37" />In ultima autem die, quae <char style="add">erat</char> magna festi, stetit Iesus, et clamavit, dicens: “Si quis sitiverit, venito ad me, et bibito. <verse eid="JHN 7:37" /><verse style="v" number="38" sid="JHN 7:38" />Quisquis credit in me, sicut dixit scriptura, flumina e ventre illius fluent aquae viventis.”
+<verse eid="JHN 7:38" /><verse style="v" number="39" sid="JHN 7:39" />(Hoc autem dixit de spiritu, quem accepturi erant credentes in eum: nondum enim erat Spiritus Sanctus; quia Iesus nondum glorificatus erat.)<verse eid="JHN 7:39" /></para>
+  <para style="p"><verse style="v" number="40" sid="JHN 7:40" />Multi ergo e turba audientes verbum, dixerunt: “Hic est vere propheta!”
+<verse eid="JHN 7:40" /><verse style="v" number="41" sid="JHN 7:41" />Alii dixerunt: “Hic est Christus!” Alii vero dixerunt: “Num ergo ex Galilaea Christus venturus est?
+<verse eid="JHN 7:41" /><verse style="v" number="42" sid="JHN 7:42" />Nonne scriptura dixit, quod ex semine David, et ex Bethlehem, oppido, ubi David erat, Christus venturus est?”<verse eid="JHN 7:42" /></para>
+  <para style="s1">Insidiae sacerdotum et pharisaeorum contra Iesum</para>
+  <para style="p"><verse style="v" number="43" sid="JHN 7:43" />Dissensus itaque factus est in turba propter ipsum:
+<verse eid="JHN 7:43" /><verse style="v" number="44" sid="JHN 7:44" />Quidam quidem ex illis volebant prehendere ipsum: sed tamen nullus iniecit in ipsum manus.
+<verse eid="JHN 7:44" /><verse style="v" number="45" sid="JHN 7:45" />Venerunt itaque ministri, ad principes sacerdotum et pharisaeos: qui dixerunt iis: “Quare non adduxistis ipsum?”<verse eid="JHN 7:45" /></para>
+  <para style="p"><verse style="v" number="46" sid="JHN 7:46" />Responderunt ministri: “Nunquam ita locutus est homo, sicut hic homo.”<verse eid="JHN 7:46" /></para>
+  <para style="p"><verse style="v" number="47" sid="JHN 7:47" />Responderunt ergo pharisaei illis: “Ergone etiam vos seducti estis?
+<verse eid="JHN 7:47" /><verse style="v" number="48" sid="JHN 7:48" />Num quis ex principibus credidit in ipsum, aut ex pharisaeis?
+<verse eid="JHN 7:48" /><verse style="v" number="49" sid="JHN 7:49" />Sed turba haec, quae non novit legem, maledicti sunt!”<verse eid="JHN 7:49" /></para>
+  <para style="p"><verse style="v" number="50" sid="JHN 7:50" />Dicit Nicodemus ad ipsos, qui venerat noctu ad ipsum, <char style="add">et</char> qui erat unus ex illis: <verse eid="JHN 7:50" /><verse style="v" number="51" sid="JHN 7:51" />“Num lex nostra damnat hominem, nisi audiverit de eo prius, et cognoverit, quid fecerit?”<verse eid="JHN 7:51" /></para>
+  <para style="p"><verse style="v" number="52" sid="JHN 7:52" />Responderunt et dixerunt ei: “Num etiam tu e Galilaea es? Scrutare, et vide, quod propheta e Galilaea non surrexerit!”<verse eid="JHN 7:52" /></para>
+  <para style="p"><verse style="v" number="53" sid="JHN 7:53" />Tum abiit quisque in domum suam.<verse eid="JHN 7:53" /></para>
+  <chapter eid="JHN 7" />
+  <chapter style="c" number="8" sid="JHN 8" />
+  <para style="cd">Partes habet tres. I. Est tentatio Christi a pharisaeis facta, producta in medium muliere adultera a v. 1. II. Contentio pharisaeorum et Iudaeorum super concionibus Christi. a v. 12. III. Actio Christi cum Iudaeis hypocritice conversis, ipsumque tandem lapidare conantibus. a v. 31.</para>
+  <para style="s1">Tentatio Christi per mulierem adulteram</para>
+  <para style="nb" />
+  <para style="p"><verse style="v" number="1" sid="JHN 8:1" />Iesus autem abiit in montem olivarum.<verse eid="JHN 8:1" /></para>
+  <para style="p"><verse style="v" number="2" sid="JHN 8:2" />Mane autem iterum pervenit in templum, et omnis populus venit ad ipsum: ideo sedens docebat eos.
+<verse eid="JHN 8:2" /><verse style="v" number="3" sid="JHN 8:3" />Sed ducunt scribae et pharisaei ad ipsum mulierem, in adulterio deprehensam: Quam statuentes in medio,
+<verse eid="JHN 8:3" /><verse style="v" number="4" sid="JHN 8:4" />Dicunt ipsi: “Magister, haec mulier deprehensa est in ipso facto adulterium committens.
+<verse eid="JHN 8:4" /><verse style="v" number="5" sid="JHN 8:5" />Atqui in lege Moyses nobis praecepit, tales lapidare: Tu ergo quid dicis?”
+<verse eid="JHN 8:5" /><verse style="v" number="6" sid="JHN 8:6" />Hoc autem dixerunt, tentantes ipsum, ut haberent, de quo accusarent ipsum. Iesus autem deorsum se incurvans, digito scribebat in terram.
+<verse eid="JHN 8:6" /><verse style="v" number="7" sid="JHN 8:7" />Cum autem instarent interrogantes ipsum, erigens se dixit ad illos: “Qui sine peccato est vestrum, primus lapidem super eam iacito”;
+<verse eid="JHN 8:7" /><verse style="v" number="8" sid="JHN 8:8" />Iterumque deorsum incurvans se, scripsit in terram.<verse eid="JHN 8:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 8:9" />Illi vero audientes, et a conscientia redarguti, exiverunt unus post alterum, incipientes a senioribus usque ad extremos, ita ut relictus sit solus Iesus, et mulier in medio stans.
+<verse eid="JHN 8:9" /><verse style="v" number="10" sid="JHN 8:10" />Erigens vero se Iesus, et neminem videns praeter mulierem, dixit huic: “Mulier, ubi sunt illi accusatores tui? Nemone te condemnavit?”<verse eid="JHN 8:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="JHN 8:11" />Illa autem dixit: “Nemo, Domine.” Dixit ergo illi Iesus: “Neque ego te condemno: abi, et non amplius pecca.”<verse eid="JHN 8:11" /></para>
+  <para style="s1">Contentio pharisaeorum super concionibus Christi</para>
+  <para style="p"><verse style="v" number="12" sid="JHN 8:12" />Iterum ergo Iesus eis locutus est, dicens: “Ego sum lux mundi: qui me sequitur, non ambulabit in tenebris, sed habebit lucem vitae.”<verse eid="JHN 8:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JHN 8:13" />Dixerunt ergo ipsi pharisaei: “Tu de te ipso testaris: <char style="add">ideo</char> testimonium tuum non est verum.”<verse eid="JHN 8:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="JHN 8:14" />Respondit Iesus, et dixit: “Licet ego tester de meipso; verum <char style="add">tamen</char> est testimonium meum: quia scio, unde venerim, et quo abeam. Vos autem non scitis, unde veniam, et quo abeam. <verse eid="JHN 8:14" /><verse style="v" number="15" sid="JHN 8:15" />Vos secundum carnem iudicatis: Ego iudico neminem.
+<verse eid="JHN 8:15" /><verse style="v" number="16" sid="JHN 8:16" />Quod si etiam iudico ego, iudicium meum verum est: quia solus non sum, sed ego, et qui misit me, Pater.
+<verse eid="JHN 8:16" /><verse style="v" number="17" sid="JHN 8:17" />Etiam in lege vero vestra scriptum est, quod duorum hominum testimonium verum sit.
+<verse eid="JHN 8:17" /><verse style="v" number="18" sid="JHN 8:18" /><char style="add">Atqui</char> ego sum, qui testor de meipso; et testatur de me, qui misit me, Pater.”<verse eid="JHN 8:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 8:19" />Dicebant ergo ipsi: “Ubi est Pater tuus?” Respondit Iesus: “Neque me nostis, neque Patrem meum. Si me nossetis, etiam Patrem meum nossetis.”
+<verse eid="JHN 8:19" /><verse style="v" number="20" sid="JHN 8:20" />Haec verba locutus est Iesus in gazophylacio, docens in templo: nec quisquam prehendit ipsum, quia nondum venerat hora ipsius.
+<verse eid="JHN 8:20" /><verse style="v" number="21" sid="JHN 8:21" />Dixit itaque iterum illis Iesus: “Ego abeo, et quaeretis me: sed in peccato vestro moriemini. Quo ego abeo, vos non potestis venire.”<verse eid="JHN 8:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="JHN 8:22" />Dixerunt ergo Iudaei: “Numquid occidet seipsum, quod dicit; quo ego abeo, vos non potestis venire?”<verse eid="JHN 8:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 8:23" />Tum dixit illis: “Vos ex infernis estis: Ego ex supernis sum: vos ex mundo estis hoc; ego non sum ex mundo hoc.
+<verse eid="JHN 8:23" /><verse style="v" number="24" sid="JHN 8:24" />Ideo dixi vobis, quod morituri sitis in peccatis vestris. Nisi enim credideritis, quod ego sim; moriemini in peccatis vestris.”<verse eid="JHN 8:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 8:25" />Dixerunt ergo ipsi: “Tu quis es?” Dixit vero illis Iesus: “Principium quia vobis dico.
+<verse eid="JHN 8:25" /><verse style="v" number="26" sid="JHN 8:26" />Multa habeo de vobis loqui et iudicare: sed qui me misit, verax est, et ego, quae ab ipso audivi, ea loquor in mundo.”<verse eid="JHN 8:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="JHN 8:27" /><char style="add">Sed</char> non intellexerunt, quod Patrem ipsis loqueretur. <verse eid="JHN 8:27" /><verse style="v" number="28" sid="JHN 8:28" />Dixit itaque illis Iesus: “Quando exaltaveritis filium hominis, tunc cognoscetis, quod ego sim, et a meipso faciam nihil; sed sicut docuit me Pater meus, haec loquar.
+<verse eid="JHN 8:28" /><verse style="v" number="29" sid="JHN 8:29" />Et qui misit me, mecum est: non reliquit me solum Pater, quia ego, quae placent iili, facio semper.”<verse eid="JHN 8:29" /></para>
+  <para style="p"><verse style="v" number="30" sid="JHN 8:30" />Haec cum ipse loqueretur, multi crediderunt in ipsum.<verse eid="JHN 8:30" /></para>
+  <para style="s1">Disputatio cum Iudaeis et conatus lapidationis</para>
+  <para style="p"><verse style="v" number="31" sid="JHN 8:31" />Dixit ergo Iesus ad eos, qui crediderunt ipsi, Iudaeos: “Si vos manseritis in verbo meo, vere discipuli mei estis,
+<verse eid="JHN 8:31" /><verse style="v" number="32" sid="JHN 8:32" />Et cognoscetis veritatem, et veritas liberos faciet vos.”<verse eid="JHN 8:32" /></para>
+  <para style="p"><verse style="v" number="33" sid="JHN 8:33" />Responderunt ipsi: “Semen Abraham sumus, et nemini servi fuimus unquam: quomodo tu dicis; quia liberi fietis?”<verse eid="JHN 8:33" /></para>
+  <para style="p"><verse style="v" number="34" sid="JHN 8:34" />Respondit ipsis Iesus: “Amen, amen, dico vobis, quod omnis faciens peccatum, servus sit peccati.
+<verse eid="JHN 8:34" /><verse style="v" number="35" sid="JHN 8:35" />Servus autem non manet in domo in perpetuum: Filius manet in perpetuum.
+<verse eid="JHN 8:35" /><verse style="v" number="36" sid="JHN 8:36" />Si ergo Filius vos liberos fecerit, vere liberi eritis.
+<verse eid="JHN 8:36" /><verse style="v" number="37" sid="JHN 8:37" />Scio quod semen Abraham sitis: sed quaeritis me occidere, quia verbum meum non habet locum in vobis.
+<verse eid="JHN 8:37" /><verse style="v" number="38" sid="JHN 8:38" />Ego quod vidi apud Patrem meum, loquor. Sic vos etiam quae vidistis apud patrem vestrum, facitis.”<verse eid="JHN 8:38" /></para>
+  <para style="p"><verse style="v" number="39" sid="JHN 8:39" />Responderunt, et dixerunt ipsi: “Pater noster Abraham est.” Dicit illis Iesus: “Si filii Abraham essetis, opera Abraham faceretis.
+<verse eid="JHN 8:39" /><verse style="v" number="40" sid="JHN 8:40" />Iam vero quaeritis me occidere, hominem, qui veritatem vobis locutus sum, quam audivi a Deo, hoc Abraham non fecit.
+<verse eid="JHN 8:40" /><verse style="v" number="41" sid="JHN 8:41" />Vos facitis opera patris vestri.” Dicunt ergo ipsi <char style="add">Iudaei;</char> “nos ex fornicatione nati non sumus. Unum Patrem habemus, Deum.”<verse eid="JHN 8:41" /></para>
+  <para style="p"><verse style="v" number="42" sid="JHN 8:42" />Dixit ergo ipsis Iesus: “Si Deus Pater vester esset, amaretis me. Ego enim ex Deo exivi, et venio: neque enim a meipso veni, sed ille me misit.
+<verse eid="JHN 8:42" /><verse style="v" number="43" sid="JHN 8:43" />Quare loquelam meam non agnoscitis: quia non potestis audire verbum meum?
+<verse eid="JHN 8:43" /><verse style="v" number="44" sid="JHN 8:44" />Vos ex patre diabolo estis, et desideria patris vestri vultis facere. Ille homicida erat ab initio, et in veritate non stetit: quia non est veritas in ipso. Quando loquitur mendacium, ex propriis loquitur: quia mendacium loquens est, et pater eius.
+<verse eid="JHN 8:44" /><verse style="v" number="45" sid="JHN 8:45" />Ego vero quia veritatem dico, <char style="add">propterea vos</char> non creditis mihi. <verse eid="JHN 8:45" /><verse style="v" number="46" sid="JHN 8:46" />Quis ex vobis arguet me de peccato? Si vero veritatem dico; quare vos non creditis mihi?
+<verse eid="JHN 8:46" /><verse style="v" number="47" sid="JHN 8:47" />Qui est ex Deo, verba Dei audit: propterea vos non auditis, quia ex Deo non estis.”<verse eid="JHN 8:47" /></para>
+  <para style="p"><verse style="v" number="48" sid="JHN 8:48" />Responderunt ergo Iudaei, et dixerunt ipsi: “Nonne bene dicimus nos, quod Samaritanus sis tu, et daemonium habeas?”<verse eid="JHN 8:48" /></para>
+  <para style="p"><verse style="v" number="49" sid="JHN 8:49" />Respondit Iesus: “Ego daemonium non habeo; sed honoro Patrem meum: vos vero ignominia afficitis me.
+<verse eid="JHN 8:49" /><verse style="v" number="50" sid="JHN 8:50" />Ego vero gloriam meam non quaero: est, qui quaerit, et iudicat.
+<verse eid="JHN 8:50" /><verse style="v" number="51" sid="JHN 8:51" />Amen, amen, dico vobis; si quis verbum meum servaverit, mortem non videbit in aeternum.”<verse eid="JHN 8:51" /></para>
+  <para style="p"><verse style="v" number="52" sid="JHN 8:52" />Responderunt ergo Iudaei ipsi: “Nunc cognovimus, quod daemonium habeas. Abraham mortuus est, et prophetae; at tu dicis: ‘Si quis verbum meum servaverit, non gustabit mortem in aeternum.’
+<verse eid="JHN 8:52" /><verse style="v" number="53" sid="JHN 8:53" />Num tu maior es patre nostro Abraham, qui mortuus est? Et prophetae mortui sunt. Quem teipsum tu facis?”<verse eid="JHN 8:53" /></para>
+  <para style="p"><verse style="v" number="54" sid="JHN 8:54" />Respondit Iesus: “Si ego glorifico meipsum: gloria mea nihil est: est Pater meus, qui glorificat me, quem vos dicitis, quod Deus vester sit,
+<verse eid="JHN 8:54" /><verse style="v" number="55" sid="JHN 8:55" />Sed non cognovistis illum: Ego vero novi illum. Et si dicerem; quia non novi illum, essem similis vobis, mendax. Sed novi illum, et verbum illius servo.
+<verse eid="JHN 8:55" /><verse style="v" number="56" sid="JHN 8:56" />Abraham pater vester exultavit, ut videret diem meum: et vidit, ac gavisus est.”<verse eid="JHN 8:56" /></para>
+  <para style="p"><verse style="v" number="57" sid="JHN 8:57" />Dixerunt ergo Iudaei ad ipsum: “Quinquaginta annos nondum habes, et Abraham vidisti?”<verse eid="JHN 8:57" /></para>
+  <para style="p"><verse style="v" number="58" sid="JHN 8:58" />Dixit illis Iesus: “Amen, amen, dico vobis; priusquam Abraham fuit, ego sum.”<verse eid="JHN 8:58" /></para>
+  <para style="p"><verse style="v" number="59" sid="JHN 8:59" />Sustulerunt ergo lapides, ut iacerent super ipsum. Iesus vero abscondidit se, et exivit e templo, transiens per medium illorum, et praeteriit ita.<verse eid="JHN 8:59" /></para>
+  <chapter eid="JHN 8" />
+  <chapter style="c" number="9" sid="JHN 9" />
+  <para style="cd">Partes habet quinque,. I. Est caecus a nativitate a Christo sanatus. a v. 1. II. Caecus a vicinis interrogatus. a v. 8. III. Caecus a pharisaeis examinatus. a v. 13. IV. Caecus a Christo in fide confirmatus. a v. 35. V. Christus a pharisaeis suggillatus. a v. 40.</para>
+  <para style="s1">Caecus a nativitate a Christo sanatus</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 9:1" />At praeteriens vidit hominem caecum a nativitate.
+<verse eid="JHN 9:1" /><verse style="v" number="2" sid="JHN 9:2" />Tum interrogarunt ipsum discipuli ipsius, dicentes: “Rabbi, quis peccavit, hicne, an parentes illius, ut caecus natus fuerit?”<verse eid="JHN 9:2" /></para>
+  <para style="p"><verse style="v" number="3" sid="JHN 9:3" />Respondit Iesus: “Neque hic peccavit, neque parentes illius, sed ut manifesta fierent opera Dei in illo.
+<verse eid="JHN 9:3" /><verse style="v" number="4" sid="JHN 9:4" />Me oportet operari opera eius, qui misit me, quousque dies est: venit nox, quando nemo poterit operari.
+<verse eid="JHN 9:4" /><verse style="v" number="5" sid="JHN 9:5" />Quamdiu in mundo sum, lux mundi sum.”
+<verse eid="JHN 9:5" /><verse style="v" number="6" sid="JHN 9:6" />Haec dicens expuit humum, et fecit lutum ex sputo, inunxitque lutum super oculos caeci,
+<verse eid="JHN 9:6" /><verse style="v" number="7" sid="JHN 9:7" />et dixit illi: “Abi, lava te in lacu Siloe — quod est, si interpreteris, missus —.” Abiit ergo, et lavit se, et venit videns.<verse eid="JHN 9:7" /></para>
+  <para style="s1">Caecus a vicinis interrogatus</para>
+  <para style="p"><verse style="v" number="8" sid="JHN 9:8" />Vicini ergo et qui viderant illum prius, quod caecus fuisset, dicebant: “Nonne hic est, qui sedebat, et mendicabat?”
+<verse eid="JHN 9:8" /><verse style="v" number="9" sid="JHN 9:9" />Alii dicebant, quia hic est; alii vero: “Quia similis illi est.” Ipse dicebat, quia: “Ego sum.”<verse eid="JHN 9:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JHN 9:10" />Dixerant ergo illi: “Quomodo aperti sunt tibi oculi?”<verse eid="JHN 9:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="JHN 9:11" />Respondit ille, et dixit: “Homo, qui dicitur Iesus, lutum fecit, et inunxit meos oculos, dixitque mihi: ‘Abi ad lacum Siloe, et lava te.’ Abiens itaque, et me lavans, videre cepi.”<verse eid="JHN 9:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 9:12" />Dixerunt ergo illi: “Ubi est ille?” Dixit: “Non novi.”<verse eid="JHN 9:12" /></para>
+  <para style="s1">Caecus a pharisaeis examinatus</para>
+  <para style="p"><verse style="v" number="13" sid="JHN 9:13" />Ducunt illum ad pharisaeos, caecum quondam.
+<verse eid="JHN 9:13" /><verse style="v" number="14" sid="JHN 9:14" />Erat autem sabbatum, quando lutum fecit Iesus, et aperuit illius oculos.
+<verse eid="JHN 9:14" /><verse style="v" number="15" sid="JHN 9:15" />Iterum itaque interrogarunt illum etiam pharisaei, quomodo videre coeperit. Ille vero dixit illis: “Lutum imposuit super oculos meos, et lavi me, et <char style="add">nunc</char> video.”<verse eid="JHN 9:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="JHN 9:16" />Dixerunt ergo ex pharisaeis quidam: “Hic homo non est a Deo, quia sabbatum non servat”; alii dixerunt: “Quomodo potest homo peccator talia signa facere?” Ita schisma erat inter eos.<verse eid="JHN 9:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="JHN 9:17" />Dicunt caeco rursus: “Tu quid dicis de ipso, quod aperuit tuos oculos?” Ille vero dixit, quia: “Propheta est.”<verse eid="JHN 9:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="JHN 9:18" />Non crediderunt itaque Iudaei de illo, quod caecus fuisset, et visum accepisset, donec vocarunt parentes illius, qui visum acceperat.
+<verse eid="JHN 9:18" /><verse style="v" number="19" sid="JHN 9:19" />Quos interrogarunt, dicentes: “Hicne est filius vester, quem vos dicitis, quod caecus natus sit? Quomodo igitur iam videt?”<verse eid="JHN 9:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="JHN 9:20" />Responderunt iis parentes illius, dixeruntque: “Scimus, quod hic sit filius noster, et quod caecus natus sit.
+<verse eid="JHN 9:20" /><verse style="v" number="21" sid="JHN 9:21" />Quomodo vero nunc videat, non scimus, aut quis aperuerit illius oculos, nos non scimus. Ipse aetatem habet: ipsum interrogate; ipse pro se loquetur.”
+<verse eid="JHN 9:21" /><verse style="v" number="22" sid="JHN 9:22" />Haec dixerunt parentes illius, quia timuerunt Iudaeos; iam enim constituerant Iudaei, ut, si quis ipsum confiteretur Christum, a synagoga exclusus esset.
+<verse eid="JHN 9:22" /><verse style="v" number="23" sid="JHN 9:23" />Propter hoc parentes illius dixerunt, quia: “Aetatem habet, ipsum interrogate.”<verse eid="JHN 9:23" /></para>
+  <para style="p"><verse style="v" number="24" sid="JHN 9:24" />Vocarunt itaque secundum hominem, qui caecus fuerat, et dixerunt illi: “Da gloriam Deo: nos scimus, quod homo hic peccator sit.”<verse eid="JHN 9:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 9:25" />Respondit ergo ille, et dixit: “Num peccator sit, non scio; unum scio, quod, caecus cum essem, nunc videam.”<verse eid="JHN 9:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="JHN 9:26" />Dixerunt vero illi iterum: “Quid fecit tibi? Quomodo aperuit tuos oculos?”<verse eid="JHN 9:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="JHN 9:27" />Respondit illis: “Dixi vobis iam, sed non auditis; quid iterum vultis audire? Num etiam vos vultis ipsius discipuli fieri?”<verse eid="JHN 9:27" /></para>
+  <para style="p"><verse style="v" number="28" sid="JHN 9:28" />Convitiati ergo illi sunt, dixeruntque: “Tu es discipulus ipsius, nos vero Moysis sumus discipuli.
+<verse eid="JHN 9:28" /><verse style="v" number="29" sid="JHN 9:29" />Nos scimus, quod Moysi locutus sit Deus; hunc vero non scimus, unde sit.”<verse eid="JHN 9:29" /></para>
+  <para style="p"><verse style="v" number="30" sid="JHN 9:30" />Respondit homo, et dixit illis: “In hoc nimirum mirum est, quod vos non scitis, unde sit, cum aperuerit meos oculos!
+<verse eid="JHN 9:30" /><verse style="v" number="31" sid="JHN 9:31" />Atqui scimus, quod peccatores Deus non audiat; sed si quis Deum colit, et voluntatem illius facit, hunc audit.
+<verse eid="JHN 9:31" /><verse style="v" number="32" sid="JHN 9:32" />A seculo non auditum est, quod aperuerit quis oculos caeci nati.
+<verse eid="JHN 9:32" /><verse style="v" number="33" sid="JHN 9:33" />Si hic non esset a Deo, non posset facere quicquam.”<verse eid="JHN 9:33" /></para>
+  <para style="p"><verse style="v" number="34" sid="JHN 9:34" />Responderunt et dixerunt illi: “In peccatis tu natus es totus, et tu doces nos?” Eieceruntque illum foras.<verse eid="JHN 9:34" /></para>
+  <para style="s1">Caecus a Christo in fide confirmatus</para>
+  <para style="p"><verse style="v" number="35" sid="JHN 9:35" />Audivit Iesus, quod eiecerunt illum foras; ideo inveniens illum, dixit illi: “Tune credis in Filium Dei?”<verse eid="JHN 9:35" /></para>
+  <para style="p"><verse style="v" number="36" sid="JHN 9:36" />Respondit ille, et dixit: “Quis est, Domine, ut credam in ipsum?”<verse eid="JHN 9:36" /></para>
+  <para style="p"><verse style="v" number="37" sid="JHN 9:37" />Dixit vero illi Iesus: “Et vidisti ipsum, et qui loquitur tecum, ipse est.”<verse eid="JHN 9:37" /></para>
+  <para style="p"><verse style="v" number="38" sid="JHN 9:38" />Ille autem dixit: “Credo, Domine.” Et adoravit ipsum.<verse eid="JHN 9:38" /></para>
+  <para style="p"><verse style="v" number="39" sid="JHN 9:39" />Insuper dixit Iesus: “In iudicium ego in mundum hunc veni, ut non videntes videant; videntes vero, caeci fiant.”<verse eid="JHN 9:39" /></para>
+  <para style="s1">Christus a pharisaeis suggillatus</para>
+  <para style="p"><verse style="v" number="40" sid="JHN 9:40" />Audiverunt vero ex pharisaeis haec, qui erant cum ipso, ideoque dixerunt illi: “Num etiam nos caeci sumus?”<verse eid="JHN 9:40" /></para>
+  <para style="p"><verse style="v" number="41" sid="JHN 9:41" />Dixit illis Iesus: “Si caeci essetis, non haberetis peccatum. Iam vero dicitis, quia: ‘Videmus’; ideo peccatum vestrum manet.”<verse eid="JHN 9:41" /></para>
+  <chapter eid="JHN 9" />
+  <chapter style="c" number="10" sid="JHN 10" />
+  <para style="cd">Partes habet quatuor. I. Est defensio Christi contra suggillationem pharisaeorum. a v. 1. II. Officii Christi ulterior expositio, tanquam boni pastoris a v. 7. III. Acta Christi cum Iudaeis in Encaeniis Hierosolymitanis. a v. 22. IV. Abitus Christi trans Iordanem. a v. 40.</para>
+  <para style="s1">Defensio Christi contra suggillationem pharisaeorum</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 10:1" />“Amen, amen, dico vobis: Qui non est ingrediens per ianuam in caulam ovium, sed ascendit aliunde, is est fur, et latro;
+<verse eid="JHN 10:1" /><verse style="v" number="2" sid="JHN 10:2" />qui vero ingrediens est per ianuam, pastor est ovium.
+<verse eid="JHN 10:2" /><verse style="v" number="3" sid="JHN 10:3" />Huic ostiarius aperit, et oves vocem illius audiunt; et proprias oves vocat nomine tenus, et educit illas.
+<verse eid="JHN 10:3" /><verse style="v" number="4" sid="JHN 10:4" />Et quando proprias oves eduxerit, coram illis incedit, et oves ipsum sequuntur, quia sciunt vocem ipsius.
+<verse eid="JHN 10:4" /><verse style="v" number="5" sid="JHN 10:5" />Alienum autem non sequuntur, sed fugient ab eo, quia non sciunt alienorum vocem.”
+<verse eid="JHN 10:5" /><verse style="v" number="6" sid="JHN 10:6" />Hanc parabolam dixit illis Iesus; illi vero non intellexerunt, qualia essent, quae loquebatur illis.<verse eid="JHN 10:6" /></para>
+  <para style="s1">Christus ostium et pastor bonus</para>
+  <para style="p"><verse style="v" number="7" sid="JHN 10:7" />Dixit itaque iterum illis Iesus: “Amen, amen, dico vobis, quod ego sim ostium ovium.
+<verse eid="JHN 10:7" /><verse style="v" number="8" sid="JHN 10:8" />Omnes, qui ante me fuerunt, fures fuerunt et latrones, sed non audiverunt illos oves.
+<verse eid="JHN 10:8" /><verse style="v" number="9" sid="JHN 10:9" />Ego sum ostium: per me si quis introiverit, salvabitur; et ingredietur et egredietur, et pascuum inveniet.
+<verse eid="JHN 10:9" /><verse style="v" number="10" sid="JHN 10:10" />Fur non venit, nisi ut furetur et mactet et perdat; ego veni, ut vitam habeant, et abundantia habeant.<verse eid="JHN 10:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="JHN 10:11" />Ego sum pastor bonus: pastor bonus animam suam ponit pro ovibus.
+<verse eid="JHN 10:11" /><verse style="v" number="12" sid="JHN 10:12" />Mercenarius vero, et qui non est pastor, cuius oves non sunt propriae, videt lupum venientem, et deserit oves, fugitque — at lupus rapit eas, et dispergit oves —
+<verse eid="JHN 10:12" /><verse style="v" number="13" sid="JHN 10:13" />Mercenarius vero fugit, quia mercenarius est, et non cura illi est de ovibus.
+<verse eid="JHN 10:13" /><verse style="v" number="14" sid="JHN 10:14" />Ego sum pastor bonus, et cognosco mea, et cognoscor a meis,
+<verse eid="JHN 10:14" /><verse style="v" number="15" sid="JHN 10:15" />quemadmodum cognoscit me Pater, etiam ego cognosco Patrem, et animam meam pono pro ovibus.
+<verse eid="JHN 10:15" /><verse style="v" number="16" sid="JHN 10:16" />Et alias oves habeo, quae non sunt ex ovili hoc. Etiam illas oportet me adducere, vocemque meam audient, et fiet unus grex, unus pastor.
+<verse eid="JHN 10:16" /><verse style="v" number="17" sid="JHN 10:17" />Propter hoc Pater me amat, quod ego pono animam meam, ut rursus accipiam eam.
+<verse eid="JHN 10:17" /><verse style="v" number="18" sid="JHN 10:18" />Nemo tollit eam a me, sed ego pono eam a meipso: Potestatem <char style="add">ego</char> habeo ponendi eam, et potestatem habeo rursus accipiendi eam. Hoc praeceptum accepi a Patre meo.”<verse eid="JHN 10:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 10:19" />Schisma itaque rursus factum est inter Iudaeos propter verba haec.
+<verse eid="JHN 10:19" /><verse style="v" number="20" sid="JHN 10:20" />Dixerunt quidem ex illis multi: “Daemonium habet, et insanit! Quid auditis illum?”
+<verse eid="JHN 10:20" /><verse style="v" number="21" sid="JHN 10:21" />Alii <char style="add">tamen</char> dixerunt: “Haec verba non sunt daemoniaci! Num daemonium potest caecorum oculos aperire?”<verse eid="JHN 10:21" /></para>
+  <para style="s1">Acta Christi cum Iudaeis in Encaeniis</para>
+  <para style="p"><verse style="v" number="22" sid="JHN 10:22" />Fuerunt vero Encaenia in Ierusalem, hyemsque erat;
+<verse eid="JHN 10:22" /><verse style="v" number="23" sid="JHN 10:23" />tumque ambulabat Iesus in templo, in stoa Salomonis.
+<verse eid="JHN 10:23" /><verse style="v" number="24" sid="JHN 10:24" />Circumdederunt ergo ipsum Iudaei, et dixerunt illi: “Quousque animam nostram suspendis? Si tu es Christus, dic nobis libero ore!”<verse eid="JHN 10:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 10:25" />Respondit illis Iesus: “Dixi vobis, sed non creditis; opera, quae ego facio in nomine Patris mei, illa testantur de me.
+<verse eid="JHN 10:25" /><verse style="v" number="26" sid="JHN 10:26" />Sed vos non creditis, non enim estis ex ovibus meis, quemamodum dixi vobis.
+<verse eid="JHN 10:26" /><verse style="v" number="27" sid="JHN 10:27" />Oves meae vocem meam audiunt, et ego cognosco eas, et sequuntur me;
+<verse eid="JHN 10:27" /><verse style="v" number="28" sid="JHN 10:28" />Et ego vitam aeternam do illis: Et non peribunt in seculum; nec rapiet quis eas e manu mea.
+<verse eid="JHN 10:28" /><verse style="v" number="29" sid="JHN 10:29" />Pater meus, qui dedit mihi, maior omnibus est, et nemo potest rapere e manu Patris mei.
+<verse eid="JHN 10:29" /><verse style="v" number="30" sid="JHN 10:30" />Ego et Pater unum sumus.”<verse eid="JHN 10:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="JHN 10:31" />Sustulerunt ergo iterum lapides Iudaei, ut lapidarent ipsum.
+<verse eid="JHN 10:31" /><verse style="v" number="32" sid="JHN 10:32" />Respondit illis Iesus: “Multa bona opera exhibui vobis e Patre meo: propter quale eorum opus lapidatis me?”<verse eid="JHN 10:32" /></para>
+  <para style="p"><verse style="v" number="33" sid="JHN 10:33" />Responderunt ipsi Iudaei, dicentes: “Propter bonum opus non lapidamus te, sed propter blasphemiam; nimirum, quod tu, cum homo sis, teipsum facis Deum.”<verse eid="JHN 10:33" /></para>
+  <para style="p"><verse style="v" number="34" sid="JHN 10:34" />Respondit illis Iesus: “Nonne scriptum est in lege vestra: ‘Ego dixi, dii estis?’
+<verse eid="JHN 10:34" /><verse style="v" number="35" sid="JHN 10:35" />Si eos dixit deos, ad quos verbum Dei factum est, et non potest solvi scriptura,
+<verse eid="JHN 10:35" /><verse style="v" number="36" sid="JHN 10:36" />quem Pater sanctificavit, et misit in mundum, vosne dicitis, quia: ‘Blasphemas?’ quod dixi, Filius Dei sum?
+<verse eid="JHN 10:36" /><verse style="v" number="37" sid="JHN 10:37" />Si non facio opera Patris mei, ne credite mihi;
+<verse eid="JHN 10:37" /><verse style="v" number="38" sid="JHN 10:38" />si vero facio, si utique mihi non credatis, operibus <char style="add">tamen</char> credite, ut cognoscatis, et credatis, quod Pater in me, et ego in Patre <char style="add">sim.</char>.”<verse eid="JHN 10:38" /></para>
+  <para style="p"><verse style="v" number="39" sid="JHN 10:39" />Quaesiverunt ergo iterum ipsum prehendere, sed exiit e manu illorum.<verse eid="JHN 10:39" /></para>
+  <para style="s1">Abitus Christi trans Iordanem</para>
+  <para style="p"><verse style="v" number="40" sid="JHN 10:40" />Abiitque iterum trans Iordanem, in locum, ubi erat Ioannes prius baptizans, mansitque ibi.
+<verse eid="JHN 10:40" /><verse style="v" number="41" sid="JHN 10:41" />Ac multi venerunt ad ipsum, dixeruntque, quia: “Ioannes quidem signum fecit nullum; omnia vero, quae dixit Ioannes de hoc, vera sunt.”
+<verse eid="JHN 10:41" /><verse style="v" number="42" sid="JHN 10:42" />Ideo crediderunt multi ibi in ipsum.<verse eid="JHN 10:42" /></para>
+  <chapter eid="JHN 10" />
+  <chapter style="c" number="11" sid="JHN 11" />
+  <para style="cd">Partes habet tres. I. Est historia de morbo, morte et resuscitatione Lazari. a v. 1. II. Consilium pharisaeorum contra Iesum. a v. 47. III. Commoratio Iesu in Ephrem, a v. 54.</para>
+  <para style="s1">Morbus, mors et resuscitatio Lazari</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 11:1" />Erat vero quidam aegrotus, Lazarus de Bethania, ex oppido Mariae et Marthae sororis huius.
+<verse eid="JHN 11:1" /><verse style="v" number="2" sid="JHN 11:2" />(Erat autem Maria, quae unxit Dominum unguento, et abstersit pedes ipsius capillis suis. Cuius frater Lazarus aegrotabat.)
+<verse eid="JHN 11:2" /><verse style="v" number="3" sid="JHN 11:3" />Miserunt itaque sorores ad ipsum, dicentes: “Domine, ecce, quem amas, aegrotat.”<verse eid="JHN 11:3" /></para>
+  <para style="p"><verse style="v" number="4" sid="JHN 11:4" />Audiens autem Iesus, dixit: “Haec infirmitas non est ad mortem, sed pro gloria Dei, ut glorificetur Filius Dei per eam.”
+<verse eid="JHN 11:4" /><verse style="v" number="5" sid="JHN 11:5" />Amavit autem Iesus Martham, et sororem illius et Lazarum.
+<verse eid="JHN 11:5" /><verse style="v" number="6" sid="JHN 11:6" />Postquam ergo <char style="add">Iesus</char> audivit, quod aegrotaret <char style="add">Lazarus,</char> tunc quidem mansit, in quo erat loco, duos dies. <verse eid="JHN 11:6" /><verse style="v" number="7" sid="JHN 11:7" />Deinde post hoc dicit discipulis: “Abeamus in Iudaeam rursus.”<verse eid="JHN 11:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 11:8" />Dicunt ipsi discipuli: “Rabbi, nuper quaesiverunt te lapidare Iudaei, iterum tamen abis eo?”<verse eid="JHN 11:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 11:9" />Respondit Iesus: “Nonne duodecim sunt horae diei? Si quis ambulat in die, non offendit, quia lucem mundi huius videt;
+<verse eid="JHN 11:9" /><verse style="v" number="10" sid="JHN 11:10" />si quis autem ambulat in nocte, offendit, quia lux non est in ipso.”
+<verse eid="JHN 11:10" /><verse style="v" number="11" sid="JHN 11:11" />Haec dixit, et post hoc dicit illis: “Lazarus amicus noster dormivit, sed abeo, ut ex somno excitem illum.”<verse eid="JHN 11:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 11:12" />Dixerunt ergo discipuli ipsius: “Domine, si dormit, servabitur.”<verse eid="JHN 11:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JHN 11:13" />Dixerat vero Iesus de morte illius; at isti putarunt, quod de dormitione somni loqueretur.
+<verse eid="JHN 11:13" /><verse style="v" number="14" sid="JHN 11:14" />Tunc itaque dixit illis Iesus libero ore: “Lazarus mortuus est,
+<verse eid="JHN 11:14" /><verse style="v" number="15" sid="JHN 11:15" />et gaudeo propter vos, (ut credatis,) quod non fuerim ibi; sed <char style="add">agite</char> eamus ad ipsum.”<verse eid="JHN 11:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="JHN 11:16" />Dixit itaque Thomas, qui dicitur Didymus, condiscipulis: “Eamus etiam nos, ut moriamur cum ipso!”<verse eid="JHN 11:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="JHN 11:17" />Veniens ergo Iesus, invenit illum quatuor dies iam habentem in monumento.
+<verse eid="JHN 11:17" /><verse style="v" number="18" sid="JHN 11:18" />(Erat autem Bethania propinqua Ierusalem quasi a stadiis quindecim.)
+<verse eid="JHN 11:18" /><verse style="v" number="19" sid="JHN 11:19" />Unde multi ex Iudaeis venerant ad eas, quae circa Martham et Mariam, ut consolarentur illas super fratre illarum.
+<verse eid="JHN 11:19" /><verse style="v" number="20" sid="JHN 11:20" />Martha igitur quando audivit, quod Iesus veniret, obviam ivit ipsi; Maria autem in domo considebat.
+<verse eid="JHN 11:20" /><verse style="v" number="21" sid="JHN 11:21" />Dixit itaque Martha ad Iesum: “Domine, si fuisses hic, frater meus non esset mortuus!
+<verse eid="JHN 11:21" /><verse style="v" number="22" sid="JHN 11:22" />Attamen etiam nunc scio, quod quaecunque petieris Deum, daturus sit tibi Deus.”<verse eid="JHN 11:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 11:23" />Dicit ipsi Iesus: “Resurget frater tuus.”<verse eid="JHN 11:23" /></para>
+  <para style="p"><verse style="v" number="24" sid="JHN 11:24" />Dicit ipsi Martha: “Scio, quod resurrecturus sit in resurrectione in extremo die.”<verse eid="JHN 11:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 11:25" />Dixit illi Iesus: “Ego sum resurrectio et vita; qui credit in me, etsi moriatur, vivet,
+<verse eid="JHN 11:25" /><verse style="v" number="26" sid="JHN 11:26" />omnis vero qui vivit, et credit in me, non morietur in aeternum. Credisne hoc?”<verse eid="JHN 11:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="JHN 11:27" />Dicit ipsi: “Nae, Domine; ego credidi, quod tu sis Christus, Filius Dei, qui in mundum venturus erat.”<verse eid="JHN 11:27" /></para>
+  <para style="p"><verse style="v" number="28" sid="JHN 11:28" />Cumque haec dixisset, abivit, et vocavit Mariam, sororem suam clam, dicens: “Magister adest, et vocat te.”<verse eid="JHN 11:28" /></para>
+  <para style="p"><verse style="v" number="29" sid="JHN 11:29" />Ista, quando audivit, surgit cito, et venit ad ipsum;
+<verse eid="JHN 11:29" /><verse style="v" number="30" sid="JHN 11:30" />nondum vero venerat Iesus in oppidum, sed erat in loco, ubi obviam venit ipsi Martha.
+<verse eid="JHN 11:30" /><verse style="v" number="31" sid="JHN 11:31" />Iudaei itaque qui erant cum ea in domo, et consolabantur eam, videntes Mariam, quod cito surrexisset, et exivisset, secuti sunt eam, dicentes quia abit ad monumentum, ut fleat ibi.<verse eid="JHN 11:31" /></para>
+  <para style="p"><verse style="v" number="32" sid="JHN 11:32" />Maria ergo quando venit <char style="add">eo,</char> ubi erat Iesus, videns ipsum, cecidit ad pedes ipsius, dicens ipsi: “Domine, si fuisses hic, non mortuus fuisset meus frater!”<verse eid="JHN 11:32" /></para>
+  <para style="p"><verse style="v" number="33" sid="JHN 11:33" />Iesus itaque, cum videret eam flentem, et eos, qui cum ea venerant, Iudaeos flentes, infremuit spiritu, et turbavit seipsum,
+<verse eid="JHN 11:33" /><verse style="v" number="34" sid="JHN 11:34" />et dixit: “Ubi posuistis illum?” Dicunt ipsi: “Domine, veni et vide.”<verse eid="JHN 11:34" /></para>
+  <para style="p"><verse style="v" number="35" sid="JHN 11:35" />Illachrymatus est Iesus.<verse eid="JHN 11:35" /></para>
+  <para style="p"><verse style="v" number="36" sid="JHN 11:36" />Unde dixerunt Iudaei: “Ecce quomodo dilexerit eum!”
+<verse eid="JHN 11:36" /><verse style="v" number="37" sid="JHN 11:37" />Quidam vero ex istis dixerunt: “Nonne poterat hic, qui aperuerat oculos caeci, facere, ut etiam hic non moreretur?”<verse eid="JHN 11:37" /></para>
+  <para style="p"><verse style="v" number="38" sid="JHN 11:38" />Iesus itaque rursum infremens in seipso venit ad monumentum. Erat autem spelunca, et lapis impositus super eo.
+<verse eid="JHN 11:38" /><verse style="v" number="39" sid="JHN 11:39" />Dicit Iesus: “Tollite lapidem!” Dicit ipsi soror demortui, Martha: “Domine, iam olet, quadriduanus enim est!”<verse eid="JHN 11:39" /></para>
+  <para style="p"><verse style="v" number="40" sid="JHN 11:40" />Dicit illi Iesus: “Nonne dixeram tibi, quod si crederes, visura esses gloriam Dei?”<verse eid="JHN 11:40" /></para>
+  <para style="p"><verse style="v" number="41" sid="JHN 11:41" />Quare sustulerunt lapidem, ubi erat demortuus iacens. Iesus autem sustulit oculos sursum, et dixit: “Pater, gratias ago tibi, quod exaudivisti me.
+<verse eid="JHN 11:41" /><verse style="v" number="42" sid="JHN 11:42" />Ego quidem sciveram, quod semper me exaudias, sed propter turbam circumstantem dixi, ut credant, quod tu me miseris.”
+<verse eid="JHN 11:42" /><verse style="v" number="43" sid="JHN 11:43" />Et haec postquam dixit, voce magna clamavit: “Lazare, veni foras!”<verse eid="JHN 11:43" /></para>
+  <para style="p"><verse style="v" number="44" sid="JHN 11:44" />Tum exivit demortuus vinctus quoad pedes et quoad manus fasciis; facies autem eius circumligata erat sudario. Dicit illis Iesus: “Solvite eum, et sinite abire.”<verse eid="JHN 11:44" /></para>
+  <para style="p"><verse style="v" number="45" sid="JHN 11:45" />Multi itaque ex Iudaeis, qui venerant ad Mariam, et spectaverant, quae fecerat Iesus, crediderunt in ipsum;
+<verse eid="JHN 11:45" /><verse style="v" number="46" sid="JHN 11:46" />quidam vero ex illis abiverunt ad pharisaeos, et dixerunt istis, quae fecisset Iesus.<verse eid="JHN 11:46" /></para>
+  <para style="s1">Consilium principum et pharisaeorum contra Iesum</para>
+  <para style="p"><verse style="v" number="47" sid="JHN 11:47" />Congregarunt itaque principes sacerdotum et pharisaei synedrium, dixeruntque: “Quid facimus? Quia hic homo multa signa facit.
+<verse eid="JHN 11:47" /><verse style="v" number="48" sid="JHN 11:48" />Si dimiserimus eum sic, omnes credent in ipsum; unde venient Romani, et auferent nobis et locum et gentem!”<verse eid="JHN 11:48" /></para>
+  <para style="p"><verse style="v" number="49" sid="JHN 11:49" />Unus vero quis ex illis, Caiphas, cum sacerdos magnus esset anni illius, dixit illis: “Vos non scitis quicquam,
+<verse eid="JHN 11:49" /><verse style="v" number="50" sid="JHN 11:50" />neque consideratis, quod prosit nobis, ut unus homo moriatur pro populo, et non tota gens intereat!”
+<verse eid="JHN 11:50" /><verse style="v" number="51" sid="JHN 11:51" />Hoc autem a seipso non dixit; sed cum sacerdos magnus anni illius esset, prophetavit, quod Iesus moriturus esset pro gente <char style="add">hac,</char> <verse eid="JHN 11:51" /><verse style="v" number="52" sid="JHN 11:52" />imo non pro gente <char style="add">hac</char> tantum, sed ut etiam filios Dei, qui dispersi, congregaret in unum. <verse eid="JHN 11:52" /><verse style="v" number="53" sid="JHN 11:53" />Ab ista itaque die consuluerunt, ut occiderent ipsum.<verse eid="JHN 11:53" /></para>
+  <para style="s1">Commoratio Iesu in Ephrem</para>
+  <para style="p"><verse style="v" number="54" sid="JHN 11:54" />Iesus itaque non amplius publice ambulabat inter Iudaeos, sed abiit inde in regionem prope desertum in Ephraim dictam urbem, ibique conversatus est cum discipulis suis.<verse eid="JHN 11:54" /></para>
+  <para style="p"><verse style="v" number="55" sid="JHN 11:55" />Caeterum erat prope Pascha Iudaeorum; unde ascenderant multi in Ierusalem ex regione ante Pascha, ut purgarent seipsos.
+<verse eid="JHN 11:55" /><verse style="v" number="56" sid="JHN 11:56" />Quaerebant itaque Iesum, et dicebant secum invicem in templo stantes: “Quid videtur vobis? Quod non venit ad festum?”
+<verse eid="JHN 11:56" /><verse style="v" number="57" sid="JHN 11:57" />Dederunt vero etiam principes sacerdotum et pharisaei mandatum, ut, si quis sciret, ubi esset, indicaret, ut prehenderent ipsum.<verse eid="JHN 11:57" /></para>
+  <chapter eid="JHN 11" />
+  <chapter style="c" number="12" sid="JHN 12" />
+  <para style="cd">Partes habet quatuor. I. Acta Bethaniensia: ubi Maria Christum unxit. a v. 1. II. Introitus Christi Messianus in Ierusalem. a v. 12. III. Acta Hierosolymitana, Christi, partim cum Graecis videre ipsum volentibus, partim turba Iudaeorum. a v. 20. IV. Accusatio incredulitatis Iudaeorum gravis. a v. 37.</para>
+  <para style="s1">Unctio Christi a Maria in Bethania</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 12:1" />Iesus itaque ante sex dies Paschae <char style="add">sex diebus ante Pascha</char> venit in Bethaniam, ubi erat Lazarus demortuus, quem suscitavit <char style="add">Iesus</char> ex mortuis. <verse eid="JHN 12:1" /><verse style="v" number="2" sid="JHN 12:2" />Fecerunt ergo ipsi cenam ibi. Et Martha ministrabat, Lazarus autem unus erat accumbentium cum ipso.
+<verse eid="JHN 12:2" /><verse style="v" number="3" sid="JHN 12:3" />Maria ergo, cum sumsisset libram unguenti nardi pisticae ingentis pretii, unxit pedes Iesu et extersit capillis suis pedes ipsius; domus vero <char style="add">tota</char> repleta est ex odore unguenti.<verse eid="JHN 12:3" /></para>
+  <para style="p"><verse style="v" number="4" sid="JHN 12:4" />Dicit itaque unus discipulorum ipsius, Iudas Simonis Iscariotes, qui ipsum proditurus erat:
+<verse eid="JHN 12:4" /><verse style="v" number="5" sid="JHN 12:5" />“Quamobrem hoc unguentum non venditum est trecentis denariis, datumque pauperibus?”
+<verse eid="JHN 12:5" /><verse style="v" number="6" sid="JHN 12:6" />Dixit autem hoc, non quod pro pauperibus cura ei esset, sed quia fur erat, crumenamque habebat, et quae imponebantur portabat.<verse eid="JHN 12:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="JHN 12:7" />Dixit itaque Iesus: “Mitte illam, in diem sepelitionis meae servavit illud.
+<verse eid="JHN 12:7" /><verse style="v" number="8" sid="JHN 12:8" />Pauperes enim semper habetis vobiscum, me vero non semper habetis.”<verse eid="JHN 12:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 12:9" />Cognovit itaque turba multa ex Iudaeis quod ibi esset, ideoque venerunt non tantum propter Iesum, sed ut etiam Lazarum viderent, quem suscitavit ex mortuis.
+<verse eid="JHN 12:9" /><verse style="v" number="10" sid="JHN 12:10" />Consultarunt vero principes sacerdotum, ut Lazarum etiam interficerent,
+<verse eid="JHN 12:10" /><verse style="v" number="11" sid="JHN 12:11" />quia multi propter illum abibant Iudaeorum, et credebant in Iesum.<verse eid="JHN 12:11" /></para>
+  <para style="s1">Introitus Christi messianus in Ierusalem</para>
+  <para style="p"><verse style="v" number="12" sid="JHN 12:12" />Postero die multa turba, quae venerat ad festum, cum audivisset quod veniret Iesus in Ierusalem,
+<verse eid="JHN 12:12" /><verse style="v" number="13" sid="JHN 12:13" />sumserunt termites palmarum, exiveruntque obviam ipsi, et clamarunt: “Osana! Benedictus, qui venit in nomine Domini, Rex Israel!”<verse eid="JHN 12:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="JHN 12:14" />Inveniens autem Iesus asellum, sedit super eum, sicut scriptum est:
+<verse eid="JHN 12:14" /><verse style="v" number="15" sid="JHN 12:15" />“Ne time, filia Sion, ecce Rex tuus venit sedens super pullo asini.”
+<verse eid="JHN 12:15" /><verse style="v" number="16" sid="JHN 12:16" />Haec vero non cognoverant discipuli ipsius prius, sed quando glorificatus est Iesus, tunc recordati sunt, quod haec essent de ipso scripta, et haec fecissent ipsi.
+<verse eid="JHN 12:16" /><verse style="v" number="17" sid="JHN 12:17" />Testabatur igitur turba, quae cum ipso fuit, cum Lazarum vocavit e monumento, et suscitavit illum ex mortuis.
+<verse eid="JHN 12:17" /><verse style="v" number="18" sid="JHN 12:18" />Propter hoc obviam ivit ipsi turba, quod audiverat, hoc ipsum fecisse signum.
+<verse eid="JHN 12:18" /><verse style="v" number="19" sid="JHN 12:19" />Pharisaei itaque dixerunt ad se invicem: “Videtis, quod non proficiatis quicquam? Ecce, mundus post ipsum abiit!”<verse eid="JHN 12:19" /></para>
+  <para style="s1">Graeci Iesum videre volentes et sermo de morte eius</para>
+  <para style="p"><verse style="v" number="20" sid="JHN 12:20" />Erant autem quidam Graeci ex iis, qui ascendebant, ut adorarent in festo;
+<verse eid="JHN 12:20" /><verse style="v" number="21" sid="JHN 12:21" />hi ergo accesserunt Philippo, qui de Bethsaida Galilaeae erat, rogaruntque eum, dicentes: “Domine, volumus Iesum videre.”
+<verse eid="JHN 12:21" /><verse style="v" number="22" sid="JHN 12:22" />Venit Philippus, et dicit Andreae; et rursus Andreas et Philippus dicunt Iesu.<verse eid="JHN 12:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 12:23" />Iesus vero respondit illis, dicens: “Venit hora, ut glorificetur filius hominis.
+<verse eid="JHN 12:23" /><verse style="v" number="24" sid="JHN 12:24" />Amen, amen, dico vobis: Nisi granum tritici, cadens in terram moriatur, ipsum solum manet; si vero moriatur, multum fructum fert.
+<verse eid="JHN 12:24" /><verse style="v" number="25" sid="JHN 12:25" />Qui amat animam suam, perdet eam; sed qui odit animam suam in hoc mundo, in vitam aeternam servabit eam.
+<verse eid="JHN 12:25" /><verse style="v" number="26" sid="JHN 12:26" />Si quis ministraverit mihi, sequitor me, tum ubi ego ero, ibi etiam minister meus erit; imo si quis mihi ministraverit, honorabit eum Pater.<verse eid="JHN 12:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="JHN 12:27" />Nunc anima mea turbata est. Et quid dixerim? Pater, eripe me ex hora hac? Sed propter hoc veni in horam hanc.
+<verse eid="JHN 12:27" /><verse style="v" number="28" sid="JHN 12:28" />Pater, glorifica tuum nomen!” Exiit igitur vox e caelo: “Et glorificavi, et rursus glorificabo.”<verse eid="JHN 12:28" /></para>
+  <para style="p"><verse style="v" number="29" sid="JHN 12:29" />Turba ergo, quae stabat et audiebat, dixit tonitruum factum esse; alii dicebant: “Angelus ipsi locutus est.”<verse eid="JHN 12:29" /></para>
+  <para style="p"><verse style="v" number="30" sid="JHN 12:30" />Respondit Iesus, et dixit: “Non propter me haec vox facta est, sed propter vos.
+<verse eid="JHN 12:30" /><verse style="v" number="31" sid="JHN 12:31" />Nunc iudicium est mundi huius; nunc princeps mundi huius eicietur foras;
+<verse eid="JHN 12:31" /><verse style="v" number="32" sid="JHN 12:32" />Ego vero, si exaltatus fuero e terra, omnes traham ad meipsum.”
+<verse eid="JHN 12:32" /><verse style="v" number="33" sid="JHN 12:33" />(Hoc autem dixit, significans, quali morte moriturus esset.)<verse eid="JHN 12:33" /></para>
+  <para style="p"><verse style="v" number="34" sid="JHN 12:34" />Respondit ipsi turba: “Nos audivimus ex lege, quod Christus manet in aeternum; quomodo ergo tu dicis: ‘Oportet exaltari filium hominis’? Quis est hic filius hominis?”<verse eid="JHN 12:34" /></para>
+  <para style="p"><verse style="v" number="35" sid="JHN 12:35" />Respondit igitur illis Iesus: “Adhuc breve tempus lux vobiscum est. Ambulate, quousque lucem habetis, ne tenebrae vos apprehendant; nam qui ambulat in tenebris, non scit, quorsum abeat.
+<verse eid="JHN 12:35" /><verse style="v" number="36" sid="JHN 12:36" />Quousque <char style="add">ergo</char> lucem habetis, credite in lucem, ut filii lucis sitis.” Haec <char style="add">cum</char> locutus est Iesus, tum abiens abscondit se ab illis.<verse eid="JHN 12:36" /></para>
+  <para style="s1">Accusatio incredulitatis Iudaeorum</para>
+  <para style="p"><verse style="v" number="37" sid="JHN 12:37" />Licet autem tanta ipse signa fecerit coram illis, non crediderunt <char style="add">tamen</char> in ipsum, <verse eid="JHN 12:37" /><verse style="v" number="38" sid="JHN 12:38" />ut verbum Isaiae prophetae impleretur, quod locutus est: “Domine, quis credidit auditui nostro, et brachium Domini cui revelatum est?”<verse eid="JHN 12:38" /></para>
+  <para style="p"><verse style="v" number="39" sid="JHN 12:39" />Propter hoc non poterant credere, quia <char style="add">inprimis</char> iterum dixit Isaias:<verse eid="JHN 12:39" /></para>
+  <para style="q1"><verse style="v" number="40" sid="JHN 12:40" />“Excaecavit illorum oculos, et obturavit illorum cor, ut non videant oculis <char style="add">suis,</char> et intelligant corde, et convertant se, et sanem illos.”<verse eid="JHN 12:40" /></para>
+  <para style="p"><verse style="v" number="41" sid="JHN 12:41" />Haec dixit Isaias, quando vidit gloriam ipsius, et locutus est de ipso.
+<verse eid="JHN 12:41" /><verse style="v" number="42" sid="JHN 12:42" />Quanquam quidem etiam ex principibus multi crediderunt in ipsum, sed propter pharisaeos non confessi sunt, ut non e synagoga excluderentur;
+<verse eid="JHN 12:42" /><verse style="v" number="43" sid="JHN 12:43" />diligebant enim gloriam hominum magis, quam gloriam Dei.<verse eid="JHN 12:43" /></para>
+  <para style="p"><verse style="v" number="44" sid="JHN 12:44" />Iesus vero clamavit, et dixit: “Qui credit in me, non credit in me <char style="add">solum,</char> sed <char style="add">etiam</char> in eum, qui misit me; <verse eid="JHN 12:44" /><verse style="v" number="45" sid="JHN 12:45" />et qui videt me, videt eum, qui misit me.
+<verse eid="JHN 12:45" /><verse style="v" number="46" sid="JHN 12:46" />Ego lux in mundum veni, ut omnis, qui credit in me, in tenebris non maneat.
+<verse eid="JHN 12:46" /><verse style="v" number="47" sid="JHN 12:47" />Et si quis mea audiverit verba, non tamen crediderit, ego non iudico ipsum; non enim veni, ut iudicem mundum, sed ut salvem mundum.
+<verse eid="JHN 12:47" /><verse style="v" number="48" sid="JHN 12:48" />Qui spernit me, et non accipit verba mea, habet, qui iudicet ipsum: Verbum, quod locutus sum, illud <char style="add">inquam</char> iudicabit illum in extremo die, <verse eid="JHN 12:48" /><verse style="v" number="49" sid="JHN 12:49" />quia ego non ex meipso locutus sum, sed qui misit me, Pater, ille mihi praeceptum dedit, quid dicere, et quid loqui debeam.
+<verse eid="JHN 12:49" /><verse style="v" number="50" sid="JHN 12:50" />Et scio, quod praeceptum ipsius vita aeterna sit: quae igitur loquor ego, sicut dixit mihi Pater, ita loquor.”<verse eid="JHN 12:50" /></para>
+  <chapter eid="JHN 12" />
+  <chapter style="c" number="13" sid="JHN 13" />
+  <para style="cd">Partes habet quatuor. I. Est lotio pedum apostolorum a Christo facta. a v. 1. II. Querela Christi de proditore suo. a v. 18 III. Acta Christi cum proditore suo Iuda a v. 27. IV. Initium primi sermonis valedictorii Christi cum discipulis ad mensam. a v. 31.</para>
+  <para style="s1">Lotio pedum apostolorum a Christo facta</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 13:1" />Ante festum autem Paschae, sciens Iesus, quod venisset ipsius hora, ut transiret ex mundo hoc ad Patrem, cum dilexisset proprios, qui in mundo erant, ad finem dilexit illos.
+<verse eid="JHN 13:1" /><verse style="v" number="2" sid="JHN 13:2" />Et facta cena, (cum diabolus iam iniecisset in cor Iudae Simonis Iscariotis, ut ipsum proderet,)
+<verse eid="JHN 13:2" /><verse style="v" number="3" sid="JHN 13:3" />sciens Iesus, quod omnia dedisset ipsi Pater in manus, et quod a Deo exivisset, et ad Deum abiret,
+<verse eid="JHN 13:3" /><verse style="v" number="4" sid="JHN 13:4" />surgit e cena, et deponit vestimenta <char style="add">sua,</char> accipiensque linteum, succinxit seipsum. <verse eid="JHN 13:4" /><verse style="v" number="5" sid="JHN 13:5" />Postea mittit aquam in pelvim, incipitque lavare pedes discipulorum, et abstergere linteo, quo erat succinctus.
+<verse eid="JHN 13:5" /><verse style="v" number="6" sid="JHN 13:6" />Venit itaque ad Simonem Petrum, qui dicit ipsi: “Domine, tune meos lavas pedes?”<verse eid="JHN 13:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="JHN 13:7" />Respondit Iesus, et dixit illi: “Quod ego facio, tu non scis adhuc; cognosces vero post haec.”<verse eid="JHN 13:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 13:8" />Dicit ipsi Petrus: “Non lavabis pedes meos in aeternum!” Respondit illi Iesus: “Si non lavero te, non habes partem mecum.”<verse eid="JHN 13:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 13:9" />Dicit ipsi Simon Petrus: “Domine, non pedes meos tantum, sed et manus et caput!”<verse eid="JHN 13:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JHN 13:10" />Dicit illi Iesus: “Qui lotus est, non opus habet, nisi ut quoad pedes lavetur, sed mundus est totus; iam vos mundi estis, non tamen omnes.”
+<verse eid="JHN 13:10" /><verse style="v" number="11" sid="JHN 13:11" />Noverat enim eum, qui prodidit ipsum; propter hoc dixit: “Non omnes mundi estis.”
+<verse eid="JHN 13:11" /><verse style="v" number="12" sid="JHN 13:12" />Postquam ergo lavit pedes illorum, et sumsit vestimenta sua, accumbens iterum dixit illis: “Nostisne, quid fecerim vobis?
+<verse eid="JHN 13:12" /><verse style="v" number="13" sid="JHN 13:13" />Vos vocatis me, “Magister,” et “Dominus”: et recte dicitis; sum namque.
+<verse eid="JHN 13:13" /><verse style="v" number="14" sid="JHN 13:14" />Si ergo ego lavi pedes vestros, Dominus et Magister, vos etiam debetis invicem lavare pedes.
+<verse eid="JHN 13:14" /><verse style="v" number="15" sid="JHN 13:15" />Exemplum enim dedi vobis, ut, sicut ego feci vobis, etiam vos faciatis.
+<verse eid="JHN 13:15" /><verse style="v" number="16" sid="JHN 13:16" />Amen, amen, dico vobis: Non est servus maior domino suo, neque missus maior eo, qui misit illum.
+<verse eid="JHN 13:16" /><verse style="v" number="17" sid="JHN 13:17" />Si haec scitis, beati estis, si feceritis illa.<verse eid="JHN 13:17" /></para>
+  <para style="s1">Querela Christi de proditore suo</para>
+  <para style="p"><verse style="v" number="18" sid="JHN 13:18" />Non de omnibus vobis loquor, ego scio, quos elegerim; sed, ut scriptura impleatur: “Qui comedit mecum panem, sustulit super me calcaneum suum.”
+<verse eid="JHN 13:18" /><verse style="v" number="19" sid="JHN 13:19" />Iam nunc dico vobis, priusquam fiat, ut, quando fiet, credatis, quod ego sim.
+<verse eid="JHN 13:19" /><verse style="v" number="20" sid="JHN 13:20" />Amen, amen, dico vobis: Qui suscipit, si quem misero, me suscipit; qui vero me suscipit, suscipit eum, qui misit me.”<verse eid="JHN 13:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="JHN 13:21" />Haec dicens Iesus, turbatus est spiritu, testatusque est, et dixit: “Amen, amen, dico vobis, quod unus ex vobis proditurus sit me.”<verse eid="JHN 13:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="JHN 13:22" />Viderunt itaque, unus in alterum, discipuli, dubitantes, de quo loqueretur.
+<verse eid="JHN 13:22" /><verse style="v" number="23" sid="JHN 13:23" />Erat vero accumbens unus discipulorum ipsius in sinu Iesu, quem diligebat Iesus.
+<verse eid="JHN 13:23" /><verse style="v" number="24" sid="JHN 13:24" />Annuit itaque huic Simon Petrus, ut expiscaretur, quisnam esset, de quo diceret.<verse eid="JHN 13:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 13:25" />Allapsus ergo iste ad pectus Iesu, dicit ipsi: “Domine, quis est?”<verse eid="JHN 13:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="JHN 13:26" />Respondet Iesus: “Is est, cui ego intingens offulam dedero.” Intingens autem offulam dedit Iudae Simonis Iscariotis.<verse eid="JHN 13:26" /></para>
+  <para style="s1">Acta Christi cum Iuda proditore</para>
+  <para style="p"><verse style="v" number="27" sid="JHN 13:27" />Et post offulam tunc ingressus est in illum Satanas. Dicit ergo illi Iesus: “Quod facis, fac ocyus.”<verse eid="JHN 13:27" /></para>
+  <para style="p"><verse style="v" number="28" sid="JHN 13:28" />Sed haec nemo scivit accumbentium, de quo dixisset illi;
+<verse eid="JHN 13:28" /><verse style="v" number="29" sid="JHN 13:29" />quidam namque putabant, quoniam crumenam habebat Iudas, quod diceret illi Iesus: “Eme, quorum opus habemus in festum,” aut pauperibus ut aliquid daret.
+<verse eid="JHN 13:29" /><verse style="v" number="30" sid="JHN 13:30" />Ubi accepit ergo offulam ille, statim exivit; erat autem nox.<verse eid="JHN 13:30" /></para>
+  <para style="s1">Initium sermonis valedictorii Christi</para>
+  <para style="p"><verse style="v" number="31" sid="JHN 13:31" />Postquam itaque exivit, dicit Iesus: “Nunc glorificatus est filius hominis, et Deus glorificatus est in ipso;
+<verse eid="JHN 13:31" /><verse style="v" number="32" sid="JHN 13:32" />si Deus glorificatus est in ipso, etiam Deus glorificabit ipsum in seipso, et statim glorificabit ipsum.
+<verse eid="JHN 13:32" /><verse style="v" number="33" sid="JHN 13:33" />Filioli, adhuc breve <char style="add">tempus</char> vobiscum sum. Quaeretis me, et quemadmodum dixi Iudaeis: (Quia quo ego abeo, vos non potestis venire,) etiam vobis dico iam. <verse eid="JHN 13:33" /><verse style="v" number="34" sid="JHN 13:34" />Mandatum novum do vobis, ut diligatis vos invicem; quemadmodum dilexi vos, ut etiam vos diligatis vos invicem.
+<verse eid="JHN 13:34" /><verse style="v" number="35" sid="JHN 13:35" />In hoc cognoscent omnes, quod mei discipuli sitis, si dilectionem habeatis invicem.”<verse eid="JHN 13:35" /></para>
+  <para style="p"><verse style="v" number="36" sid="JHN 13:36" />Dicit ipsi Simon Petrus: “Domine, quo abis?” Respondit illi Iesus: “Quo abeo, non potes me nunc sequi; denique vero sequeris me.”<verse eid="JHN 13:36" /></para>
+  <para style="p"><verse style="v" number="37" sid="JHN 13:37" />Dicit ipsi Petrus: “Domine, quare non possum te sequi nunc? Animam meam pro te ponam.”<verse eid="JHN 13:37" /></para>
+  <para style="p"><verse style="v" number="38" sid="JHN 13:38" />Respondit illi Iesus: “Animamne tuam pro me pones? Amen, amen, dico tibi: Non canet gallus, usque dum abnegaveris me ter.<verse eid="JHN 13:38" /></para>
+  <chapter eid="JHN 13" />
+  <chapter style="c" number="14" sid="JHN 14" />
+  <para style="cd">Partes habet quinque,: quibus continuatur sermo valedictorius primus ad mensam. Quarum I. est altera sermonis Christi pars. a v. 1. II. Apostolorum Thomae et Philippi exceptiones. a v. 5. III. Tertia sermonis Christi pars. a v. 15. IV. Apostoli Iudae exceptio. a v. 22. V. Quarta et ultima sermonis Christi pars. a v. 25.</para>
+  <para style="s1">Consolatio discipulorum et mansiones in domo Patris</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 14:1" />Ne turbator cor vestrum: credite in Deum, et credite in me.
+<verse eid="JHN 14:1" /><verse style="v" number="2" sid="JHN 14:2" />In domo Patris mei mansiones multae sunt; si vero non, dixerim vobis, abeo ad parandum locum vobis?
+<verse eid="JHN 14:2" /><verse style="v" number="3" sid="JHN 14:3" />Et si abivero, et paravero vobis locum, iterum venio, et assumam vos ad meipsum, ut, ubi sum ego, etiam vos sitis.
+<verse eid="JHN 14:3" /><verse style="v" number="4" sid="JHN 14:4" />Quo autem abeo, scitis, etiamque viam scitis.”<verse eid="JHN 14:4" /></para>
+  <para style="s1">Exceptiones Thomae et Philippi: Christus via ad Patrem</para>
+  <para style="p"><verse style="v" number="5" sid="JHN 14:5" />Dicit ipsi Thomas: “Domine, non scimus, quo abeas; quomodo ergo possumus viam scire?”<verse eid="JHN 14:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="JHN 14:6" />Dicit illi Iesus: “Ego sum via, et veritas, et vita; nemo venit ad Patrem, nisi per me.
+<verse eid="JHN 14:6" /><verse style="v" number="7" sid="JHN 14:7" />Si cognovistis me, etiam Patrem meum cognovistis; et ab hinc cognovistis illum, et vidistis illum.”<verse eid="JHN 14:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 14:8" />Dicit ipsi Philippus: “Domine, monstra nobis Patrem, ita sufficit nobis.”<verse eid="JHN 14:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="JHN 14:9" />Dicit illi Iesus: “Tantum tempus vobiscum sum, et <char style="add">tamen</char> non nosti me, Philippe? Qui vidit me, vidit Patrem. Quomodo ergo tu dicis: ‘Monstra nobis Patrem’? <verse eid="JHN 14:9" /><verse style="v" number="10" sid="JHN 14:10" />Nonne credis, quod ego in Patre, et Pater in me sit? Verba, quae ego loquor vobis, a meipso non loquor. Pater autem, qui in me manet, ille <char style="add">inquam</char> facit opera. <verse eid="JHN 14:10" /><verse style="v" number="11" sid="JHN 14:11" />Credite mihi, quod ego in Patre, tre, et Pater in me <char style="add">sit;</char> si vero non, propter opera ipsa credite mihi. <verse eid="JHN 14:11" /><verse style="v" number="12" sid="JHN 14:12" />Amen, amen, dico vobis: Qui credit in me, opera, quae ego facio, ipse etiam faciet; et maiora his faciet, quia ego ad Patrem meum abeo.
+<verse eid="JHN 14:12" /><verse style="v" number="13" sid="JHN 14:13" />Et quodcunque petieritis in nomine meo, hoc faciam, ut glorificetur Pater in Filio;
+<verse eid="JHN 14:13" /><verse style="v" number="14" sid="JHN 14:14" />si quid petieritis in nomine meo, ego faciam.<verse eid="JHN 14:14" /></para>
+  <para style="s1">Promissio Paracliti et observantia mandatorum</para>
+  <para style="p"><verse style="v" number="15" sid="JHN 14:15" />Si diligitis me, mandata mea servate;
+<verse eid="JHN 14:15" /><verse style="v" number="16" sid="JHN 14:16" />et ego rogabo Patrem, ut alium Paraclitum det vobis, ut maneat vobiscum in aeternum,
+<verse eid="JHN 14:16" /><verse style="v" number="17" sid="JHN 14:17" />Spiritum veritatis, quem mundus non potest accipere, quoniam non videt illum, neque cognoscit illum. Vos autem cognoscitis illum, quia apud vos manet, et in vobis erit.
+<verse eid="JHN 14:17" /><verse style="v" number="18" sid="JHN 14:18" />Non relinquam vos orphanos; venio ad vos.
+<verse eid="JHN 14:18" /><verse style="v" number="19" sid="JHN 14:19" />Adhuc parum, dum mundus me non amplius videbit; vos autem videbitis me, quia ego vivo, et vos vivetis.
+<verse eid="JHN 14:19" /><verse style="v" number="20" sid="JHN 14:20" />In illa die cognoscetis vos, quod ego in Patre meo, et vos in me, et ego in vobis.
+<verse eid="JHN 14:20" /><verse style="v" number="21" sid="JHN 14:21" />Qui habet praecepta mea, et facit illa, ille est, qui diligit me; qui vero diligit me, diligetur a Patre meo; et ego diligam illum, et manifestabo illi meipsum.”<verse eid="JHN 14:21" /></para>
+  <para style="s1">Exceptio Iudae de manifestatione Christi</para>
+  <para style="p"><verse style="v" number="22" sid="JHN 14:22" />Dicit ipsi Iudas, non Iscariotes: “Domine, quid factum est, quod nobis manifestaturus es teipsum, et non mundo?”<verse eid="JHN 14:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 14:23" />Respondit Iesus, et dixit ipsi: “Siquis dilexerit me, verbum meum servabit, et Pater meus diliget illum, et ad illum veniemus, et mansionem apud illum faciemus;
+<verse eid="JHN 14:23" /><verse style="v" number="24" sid="JHN 14:24" />qui non diligit me, verba mea non servabit. Et verbum, quod auditis, non est meum, sed eius, qui misit me, Patris.<verse eid="JHN 14:24" /></para>
+  <para style="s1">Donatio pacis et promissio Spiritus Sancti</para>
+  <para style="p"><verse style="v" number="25" sid="JHN 14:25" />Haec locutus sum vobis apud vos manens.
+<verse eid="JHN 14:25" /><verse style="v" number="26" sid="JHN 14:26" />Paraclitus autem Spiritus Sanctus, quem mittet Pater in nomine meo, ille vos docebit omnia, et commonefaciet vos de omnibus, quae dixi vobis.
+<verse eid="JHN 14:26" /><verse style="v" number="27" sid="JHN 14:27" />Pacem <char style="add">meam</char> relinquo vobis, pacem meam do vobis; non sicut mundus dat, ego do vobis. Ne turbator cor vestrum, neque formidet. <verse eid="JHN 14:27" /><verse style="v" number="28" sid="JHN 14:28" />Audivistis, quod ego dixerim vobis: Abeo, et venio ad vos. Si diligeretis me, gauderetis, quod dixi: ‘Abeo ad Patrem,’ quia Pater meus maior me est.
+<verse eid="JHN 14:28" /><verse style="v" number="29" sid="JHN 14:29" />Et nunc dixi vobis, antequam fiat, ut, quando fiet, credatis.
+<verse eid="JHN 14:29" /><verse style="v" number="30" sid="JHN 14:30" />Non amplius multa locuturus sum vobiscum, venit enim mundi huius princeps, sed in me non habet quicquam;
+<verse eid="JHN 14:30" /><verse style="v" number="31" sid="JHN 14:31" />verumenimvero ut cognoscat mundus, quod diligam Patrem, et sicut mihi Pater praecepit, sic faciam. Surgite, eamus hinc.”<verse eid="JHN 14:31" /></para>
+  <chapter eid="JHN 14" />
+  <chapter style="c" number="15" sid="JHN 15" />
+  <para style="cd">Partes habet quatuor. I. Est secundi sermonis Christi valedictorii ad discipulos post mensam exordium. a v. 1. II. Eiusdem propositio. v. 4. III. Confirmationis rationes. a v. 4. IV. Confutationis initium. a v. 18.</para>
+  <para style="s1">Parabola de vite vera et palmitibus</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 15:1" />“Ego sum vitis vera, et Pater meus vinitor est.
+<verse eid="JHN 15:1" /><verse style="v" number="2" sid="JHN 15:2" />Omnem palmitem in me <char style="add">quod attinet</char> non ferentem fructum tollit illum; omnem autem fructum ferentem <char style="add">quod attinet:</char> putabit illum, ut plus fructus ferat. <verse eid="JHN 15:2" /><verse style="v" number="3" sid="JHN 15:3" />Iam vos mundi estis propter verbum, quod locutus sum vobis.<verse eid="JHN 15:3" /></para>
+  <para style="s1">Hortatio ad manendum in Christo</para>
+  <para style="p"><verse style="v" number="4" sid="JHN 15:4" />Manete <char style="add">modo</char> in me, <char style="add">sic</char> etiam ego in vobis <char style="add">maneo:</char> quemadmodum palmes non potest fructum ferre a seipso, ni manserit in vite, ita neque vos, nisi in me manseritis.<verse eid="JHN 15:4" /></para>
+  <para style="s1">Fructus manendi in Christo et mandatum dilectionis</para>
+  <para style="p"><verse style="v" number="5" sid="JHN 15:5" />Ego sum vitis, vos palmites. Qui manet in me, et ego in illo, hic fert fructum multum, quia sine me non potestis facere quicquam.
+<verse eid="JHN 15:5" /><verse style="v" number="6" sid="JHN 15:6" />Nisi <char style="add">vero</char> quis manserit in me, eiectus est foras sicut palmes et arefactus est; et colligunt illum, et in ignem coniciunt, comburiturque. <verse eid="JHN 15:6" /><verse style="v" number="7" sid="JHN 15:7" />Si manseritis in me, et verba mea in vobis manserint, quicquid volueritis, petetis, etiam fiet vobis.<verse eid="JHN 15:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 15:8" />In hoc glorificatus est Pater meus, ut fructum multum feratis, et reddamini discipuli mei.
+<verse eid="JHN 15:8" /><verse style="v" number="9" sid="JHN 15:9" />Quemadmodum dilexit me Pater, ita ego dilexi vos; <char style="add">ideo</char> manete in dilectione mea. <verse eid="JHN 15:9" /><verse style="v" number="10" sid="JHN 15:10" />Si mandata mea servaveritis, manebitis in dilectione mea, sicut ego mandata Patris mei servavi, et maneo in illius dilectione.
+<verse eid="JHN 15:10" /><verse style="v" number="11" sid="JHN 15:11" />Haec locutus sum vobis, ut gaudium meum in vobis maneat, et gaudium vestrum impleatur.<verse eid="JHN 15:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 15:12" />Hoc est mandatum meum, ut diligatis vos invicem, sicut dilexi vos;
+<verse eid="JHN 15:12" /><verse style="v" number="13" sid="JHN 15:13" />maiorem hac dilectionem nemo habet, ut quis animam suam ponat pro amicis suis.
+<verse eid="JHN 15:13" /><verse style="v" number="14" sid="JHN 15:14" />Vos amici mei estis, si feceritis, quaecunque ego mando vobis.
+<verse eid="JHN 15:14" /><verse style="v" number="15" sid="JHN 15:15" />Non amplius vos dico servos, quia servus non scit quid eius faciat dominus; vos potius dico amicos, quia omnia, quae audivi a Patre meo, nota feci vobis.
+<verse eid="JHN 15:15" /><verse style="v" number="16" sid="JHN 15:16" />Non vos me elegistis, sed ego elegi vos, et posui vos, ut vos abeatis, et fructum feratis, et fructus vester maneat, ut quodcunque petieritis Patrem in nomine meo, det vobis.<verse eid="JHN 15:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="JHN 15:17" />Haec praecipio vobis, ut diligatis vos invicem.<verse eid="JHN 15:17" /></para>
+  <para style="s1">Odium mundi contra Christum et discipulos</para>
+  <para style="p"><verse style="v" number="18" sid="JHN 15:18" />Si mundus vos odit, scite, quod me prius, quam vos, oderit.
+<verse eid="JHN 15:18" /><verse style="v" number="19" sid="JHN 15:19" />Si ex mundo essetis, mundus proprium diligeret; quia vero ex mundo non estis, sed ego elegi vos ex mundo, propter hoc odit vos mundus.
+<verse eid="JHN 15:19" /><verse style="v" number="20" sid="JHN 15:20" />Mementote verbi, quod ego dixi vobis: Non est servus maior domino suo. Si me persecuti sunt, etiam vos persequentur; si verbum meum servarunt, etiam vestrum servabunt.
+<verse eid="JHN 15:20" /><verse style="v" number="21" sid="JHN 15:21" />Verum haec omnia facient vobis propter nomen meum, quia non noverunt eum, qui misit me.
+<verse eid="JHN 15:21" /><verse style="v" number="22" sid="JHN 15:22" />Si non venissem, et locutus essem illis, peccatum non haberent; iam vero praetextum non habent pro peccato suo.
+<verse eid="JHN 15:22" /><verse style="v" number="23" sid="JHN 15:23" />Qui me odit, etiam Patrem meum odit.
+<verse eid="JHN 15:23" /><verse style="v" number="24" sid="JHN 15:24" />Si opera non fecissem inter illos, quae nullus alius fecit, peccatum non haberent; iam vero etiam viderunt, et odio habuerunt <char style="add">tamen</char> et me et Patrem meum. <verse eid="JHN 15:24" /><verse style="v" number="25" sid="JHN 15:25" />Sed ut impleretur verbum scriptum in lege illorum: ‘Odio habuerunt me sine causa.’<verse eid="JHN 15:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="JHN 15:26" />Quando vero venerit Paraclitus, quem ego missurus sum vobis a Patre, Spiritus veritatis, qui ex Patre exit, ille testabitur de me;
+<verse eid="JHN 15:26" /><verse style="v" number="27" sid="JHN 15:27" />etiam vos vero testabimini, quia ab initio mecum estis.<verse eid="JHN 15:27" /></para>
+  <chapter eid="JHN 15" />
+  <chapter style="c" number="16" sid="JHN 16" />
+  <para style="cd">Partes habet quatuor. I. Habet remotionem offendiculi prioris, hoc est odii mundi verba supra cap. coepta. a v. 1. II. Offendiculi alterius ex abitu Christi remotionem. a v. 5. III. Effectum sermonis Christi. a v. 29. IV. Sermonis conclusionem. v. 33.</para>
+  <para style="s1">Praedictio persecutionum et odii mundi</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 16:1" />Haec locutus sum vobis, ut non scandalizemini.
+<verse eid="JHN 16:1" /><verse style="v" number="2" sid="JHN 16:2" />Alienos <char style="add">enim</char> a synagogis facient vos; imo venit hora, ut omnis, qui occiderit vos, putet, cultum sacrum offerre Deo. <verse eid="JHN 16:2" /><verse style="v" number="3" sid="JHN 16:3" />Et haec <char style="add">quidem</char> facient vobis, quia non noverunt Patrem, neque me. <verse eid="JHN 16:3" /><verse style="v" number="4" sid="JHN 16:4" />Verum haec locutus sum vobis, ut, quando venerit hora, memineritis eorum, quod ego dixerim vobis. Haec vero vobis ab initio non dixi, quia vobiscum eram.<verse eid="JHN 16:4" /></para>
+  <para style="s1">Consolatio de abitu Christi et missio Paracliti</para>
+  <para style="p"><verse style="v" number="5" sid="JHN 16:5" />Nunc vero abeo ad <char style="add">Patrem</char> eum, qui misit me; at nemo ex vobis quaerit me: ‘Quo abis?’ <verse eid="JHN 16:5" /><verse style="v" number="6" sid="JHN 16:6" />Sed quia haec locutus sum vobis, tristitia implevit vestrum cor.
+<verse eid="JHN 16:6" /><verse style="v" number="7" sid="JHN 16:7" />Verum ego <char style="add">ultro</char> veritatem vobis dico: Prodest vobis, ut ego abeam. Si enim non abirem, paracletus non veniret ad vos; si vero abivero mittam illum ad vos. <verse eid="JHN 16:7" /><verse style="v" number="8" sid="JHN 16:8" />Cumque venerit ille, arguet mundum de peccato et de iustitia, et de iudicio:
+<verse eid="JHN 16:8" /><verse style="v" number="9" sid="JHN 16:9" />de peccato quidem, quod non credunt in me;
+<verse eid="JHN 16:9" /><verse style="v" number="10" sid="JHN 16:10" />de iustitia vero, quod ad Patrem meum abeo, et non amplius videbitis me;
+<verse eid="JHN 16:10" /><verse style="v" number="11" sid="JHN 16:11" />de iudicio vero, quod princeps huius mundi iudicatus sit.<verse eid="JHN 16:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 16:12" />Adhuc multa habeo dicere vobis, sed non potestis ferre nunc.
+<verse eid="JHN 16:12" /><verse style="v" number="13" sid="JHN 16:13" />Quando autem venerit ille, Spiritus veritatis, ducet vos in omnem veritatem. Non enim loquetur a seipso, sed quaecunque audiverit, loquetur, etiamque futura annuntiabit vobis.
+<verse eid="JHN 16:13" /><verse style="v" number="14" sid="JHN 16:14" />Ille me glorificabit, quia ex meo accipiet, et annuntiabit vobis.
+<verse eid="JHN 16:14" /><verse style="v" number="15" sid="JHN 16:15" />Omnia quaecunque Pater habet, mea sunt; propter hoc dixi, quod de meo accepturus sit, et annuntiaturus vobis.<verse eid="JHN 16:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="JHN 16:16" />Pusillum <char style="add">est,</char> cum non videbitis me; et rursus pusillum, cum videbitis me: quia ego abeo ad Patrem.”<verse eid="JHN 16:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="JHN 16:17" />Dixerunt ergo ex discipulis ipsius ad se invicem: “Quid est, quod dicit nobis: ‘Pusillum <char style="add">est,</char> cum non videbitis me, et rursus pusillum, cum videbitis me?’ Et quia ego abeo ad Patrem?” <verse eid="JHN 16:17" /><verse style="v" number="18" sid="JHN 16:18" />Dixerunt ergo: “Hoc quid est, quod dicit: ‘Pusillum’? Non scimus, quid loquatur.”<verse eid="JHN 16:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 16:19" />Cognovit autem Iesus, quod vellent ipsum interrogare, ideoque dixit illis: “De hoc quaeritis vobiscum invicem, quod dixi: ‘Pusillum est, cum non videbitis me, et iterum pusillum, cum videbitis me’?
+<verse eid="JHN 16:19" /><verse style="v" number="20" sid="JHN 16:20" />Amen, amen, dico vobis, quia plorabitis et lamentabimini vos, mundus vero laetabitur; vos vero tristes eritis <char style="add">quidem:</char> sed tristitia vestra in gaudium evadet. <verse eid="JHN 16:20" /><verse style="v" number="21" sid="JHN 16:21" />Mulier quando pepererit, tristitiam habet, quia venit hora illius; quando vero natus fuerit puer, non amplius meminit afflictionis propter gaudium, quod natus est homo in mundum.
+<verse eid="JHN 16:21" /><verse style="v" number="22" sid="JHN 16:22" />Sic vos igitur tristitiam nunc habetis; iterum vero videbo vos, tum laetabitur cor vestrum, et gaudium vestrum nemo aufert a vobis.<verse eid="JHN 16:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 16:23" />Et in ista die me non interrogabitis quicquam. Amen, amen, dico vobis: Quod quaecunque petieritis Patrem in nomine meo, dabit vobis.
+<verse eid="JHN 16:23" /><verse style="v" number="24" sid="JHN 16:24" />Usque nunc non petiistis quicquam in nomine meo. Petite, nam accipietis, ut gaudium vestrum sit impletum.<verse eid="JHN 16:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 16:25" />Haec in proverbiis locutus sum vobis: sed venit hora, quando non amplius in parabolis locuturus sum vobis, sed libere de Patre annuntiaturus vobis.
+<verse eid="JHN 16:25" /><verse style="v" number="26" sid="JHN 16:26" />In ista die in nomine meo petetis, et non dico vobis, quod ego petiturus sim Patrem pro vobis <char style="add">multum.</char> <verse eid="JHN 16:26" /><verse style="v" number="27" sid="JHN 16:27" />Ipse namque Pater amat vos, quod vos me amastis, et credidistis, quod ego a Deo exiverim.
+<verse eid="JHN 16:27" /><verse style="v" number="28" sid="JHN 16:28" />Exivi a Patre, et veni in mundum; iterum relinquo mundum, et vado ad Patrem.”<verse eid="JHN 16:28" /></para>
+  <para style="s1">Confessio fidei discipulorum</para>
+  <para style="p"><verse style="v" number="29" sid="JHN 16:29" />Dicunt ipsi discipuli ipsius: “Ecce, nunc libere loqueris, et proverbium nullum dicis.
+<verse eid="JHN 16:29" /><verse style="v" number="30" sid="JHN 16:30" />Nunc scimus, quod scias omnia, et non opus habeas, ut quis te interroget; in hoc credimus, quod a Deo exiveris.”<verse eid="JHN 16:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="JHN 16:31" />Respondit illis Iesus: “Nunc creditis?
+<verse eid="JHN 16:31" /><verse style="v" number="32" sid="JHN 16:32" />Ecce, venit hora, et nunc advenit, ut dispergamini quilibet in propria, et me solum relinquatis; sed non sum solus, quia Pater mecum est.<verse eid="JHN 16:32" /></para>
+  <para style="s1">Pax in Christo et victoria de mundo</para>
+  <para style="p"><verse style="v" number="33" sid="JHN 16:33" />Haec locutus sum vobis, ut in me pacem habeatis; in mundo afflictionem habetis, sed confidite; ego vici mundum.”<verse eid="JHN 16:33" /></para>
+  <chapter eid="JHN 16" />
+  <chapter style="c" number="17" sid="JHN 17" />
+  <para style="cd">Partes huius capitis, in quo Christus ultimum suum cum discipulis colloquium post ultimam cenam finit precibus, sunt tres. In I. Christus opus redemtionis mox a se aggrediendum commendat, et gloriosam eius consummationem petit. a v. 1. In II. Orat pro discipulis suis undecim. a v. 6. In III. tandem orat pro omnibus per verbum eorum credituris. a v. 20.</para>
+  <para style="s1">Preces Christi pro glorificatione sua</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 17:1" />Haec locutus est Iesus; tumque sustulit oculos suos in caelum, ac dixit: “Pater, venit hora: glorifica Filium tuum, ut etiam Filius tuus glorificet te,
+<verse eid="JHN 17:1" /><verse style="v" number="2" sid="JHN 17:2" />sicut dedisti ipsi potestatem omnis carnis, ut <char style="add">quantum ad</char> omne, quod dedisti ipsi, det illis vitam aeternam. <verse eid="JHN 17:2" /><verse style="v" number="3" sid="JHN 17:3" />Haec vero est aeterna vita, ut cognoscant te solum verum Deum, et quem misisti, Iesum Christum.
+<verse eid="JHN 17:3" /><verse style="v" number="4" sid="JHN 17:4" />Ego te glorificavi super terra: opus perfeci, quod dedisti mihi, ut facerem;
+<verse eid="JHN 17:4" /><verse style="v" number="5" sid="JHN 17:5" />nunc ergo glorifica me tu, Pater, apud teipsum, gloria, quam habui, antequam mundus esset, apud te.<verse eid="JHN 17:5" /></para>
+  <para style="s1">Preces Christi pro discipulis suis</para>
+  <para style="p"><verse style="v" number="6" sid="JHN 17:6" />Manifestavi tuum nomen hominibus, quos dedisti mihi ex mundo, (tui erant, et mihi illos dedisti) et verbum tuum servarunt.
+<verse eid="JHN 17:6" /><verse style="v" number="7" sid="JHN 17:7" />Nunc cognoverunt, quod omnia, quaecunque dedisti mihi, a te sint;
+<verse eid="JHN 17:7" /><verse style="v" number="8" sid="JHN 17:8" />quia verba quae dedisti mihi, dedi eis. Et illi acceperunt, et cognoverunt vere, quod a te exiverim, ac crediderunt, quod tu me miseris.
+<verse eid="JHN 17:8" /><verse style="v" number="9" sid="JHN 17:9" />Ego pro illis oro <char style="add">iam:</char> non pro mundo oro, sed pro <char style="add">iis,</char> quos dedisti mihi, quia tui sunt; <verse eid="JHN 17:9" /><verse style="v" number="10" sid="JHN 17:10" />omnia namque mea, tua sunt, et tua mea; sed glorificatus sum in illis.
+<verse eid="JHN 17:10" /><verse style="v" number="11" sid="JHN 17:11" />Non vero amplius sum <char style="add">cum illis</char> in mundo <char style="add">ego:</char> illi autem in mundo sunt, ego namque ad te venio. <char style="add">Ideo</char> Pater sancte, serva illos in nomine tuo, quos dedisti mihi, ut sint unum, sicut nos. <verse eid="JHN 17:11" /><verse style="v" number="12" sid="JHN 17:12" />Quamdiu fui cum illis in mundo, ego servabam illos in nomine tuo; quos dedisti mihi, custodivi, et nemo ex illis periit, nisi filius perditionis, ut scriptura impleretur.
+<verse eid="JHN 17:12" /><verse style="v" number="13" sid="JHN 17:13" />Nunc autem ad te venio, et haec loquor in mundo, ut habeant gaudium meum impletum in ipsis.
+<verse eid="JHN 17:13" /><verse style="v" number="14" sid="JHN 17:14" />Ego dedi illis verbum tuum; ideo mundus odio habuit eos, quia non sunt ex mundo, sicut ego non sum ex mundo.
+<verse eid="JHN 17:14" /><verse style="v" number="15" sid="JHN 17:15" />Non oro, ut auferas illos ex mundo, sed ut serves illos ex malo.
+<verse eid="JHN 17:15" /><verse style="v" number="16" sid="JHN 17:16" />Ex mundo non sunt, sicut ego ex mundo non sum.
+<verse eid="JHN 17:16" /><verse style="v" number="17" sid="JHN 17:17" />Sanctifica illos in veritate tua: verbum tuum veritas est.
+<verse eid="JHN 17:17" /><verse style="v" number="18" sid="JHN 17:18" />Sicut me misisti in mundum, ego etiam misi illos in mundum;
+<verse eid="JHN 17:18" /><verse style="v" number="19" sid="JHN 17:19" />et pro illis ego sanctifico meipsum, ut etiam illi sint sanctificati in veritate.<verse eid="JHN 17:19" /></para>
+  <para style="s1">Preces pro omnibus in Christum credituris</para>
+  <para style="p"><verse style="v" number="20" sid="JHN 17:20" />Non pro his tamen oro tantum, sed etiam pro iis, qui credituri per verbum illorum in me,
+<verse eid="JHN 17:20" /><verse style="v" number="21" sid="JHN 17:21" />ut omnes unum sint; sicut tu, Pater, in me <char style="add">es</char> et ego in te, ut etiam illi in nobis unum sint; ut mundus credat, quod tu me miseris. <verse eid="JHN 17:21" /><verse style="v" number="22" sid="JHN 17:22" />Ego quidem gloriam, quam dedisti mihi, dedi illis, ut sint unum sicut nos unum sumus;
+<verse eid="JHN 17:22" /><verse style="v" number="23" sid="JHN 17:23" />Ego in illis, et tu in me, ut sint perfecti in unum, et ut cognoscat mundus, quod tu me miseris, et dilexeris illos, sicut me dilexisti.
+<verse eid="JHN 17:23" /><verse style="v" number="24" sid="JHN 17:24" />Pater, <char style="add">tandem</char> quos dedisti mihi, volo, ut, ubi sum ego, etiam illi sint mecum, ut videant gloriam meam, quam dedisti mihi, quia dilexisti me ante fundationem mundi. <verse eid="JHN 17:24" /><verse style="v" number="25" sid="JHN 17:25" />Pater iuste, utique mundus te non cognovit; ego vero te novi, etiamque hi cognoverunt, quod tu me miseris;
+<verse eid="JHN 17:25" /><verse style="v" number="26" sid="JHN 17:26" />nam notum feci illis nomen tuum, et notum faciam, ut dilectio, qua dilexisti me, in illis sit, et ego in illis.”<verse eid="JHN 17:26" /></para>
+  <chapter eid="JHN 17" />
+  <chapter style="c" number="18" sid="JHN 18" />
+  <para style="cd">Hoc et seq. Cap. XIX. Passio Christi describitur. Habet autem hoc caput partes tres. I. Continet acta in horto Gethsemani. a v 1. II. Acta in atrio pontificis Caiphae. a v. 24. III. Acta in praetorio Pilati. a v. 28.</para>
+  <para style="s1">Acta in horto Gethsemani</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 18:1" />Haec cum dixisset Iesus, exivit cum discipulis suis ultra torrentem cedrorum, ubi erat hortus, in quem intravit ipse et discipuli ipsius.
+<verse eid="JHN 18:1" /><verse style="v" number="2" sid="JHN 18:2" />Sciebat autem etiam Iudas, qui prodebat ipsum, locum, quia saepe congregatus est Iesus ibi cum discipulis suis.
+<verse eid="JHN 18:2" /><verse style="v" number="3" sid="JHN 18:3" />Iudas ergo cum accepisset cohortem, et ex principum sacerdotum, et pharisaeorum ministris, venit eo cum laternis, et lampadibus, et armis.
+<verse eid="JHN 18:3" /><verse style="v" number="4" sid="JHN 18:4" />Iesus itaque cum sciret omnia ventura super ipsum, egressus dixit illis: “Quem quaeritis?”<verse eid="JHN 18:4" /></para>
+  <para style="p"><verse style="v" number="5" sid="JHN 18:5" />Responderunt ipsi: “Iesum Nazarenum.” Dicit eis Iesus: “Ego sum.” Steterat autem etiam Iudas, qui prodebat ipsum, cum illis.
+<verse eid="JHN 18:5" /><verse style="v" number="6" sid="JHN 18:6" />Cum ergo dixit illis: “Ego sum,” abierunt retrorsum, et ceciderunt humi.<verse eid="JHN 18:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="JHN 18:7" />Iterum itaque illos interrogavit: “Quem quaeritis?” Illi vero dixerunt: “Iesum Nazarenum.”<verse eid="JHN 18:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 18:8" />Respondit Iesus: “Dixi vobis, quod ego sim; si ergo me quaeritis, sinite hos abire,”
+<verse eid="JHN 18:8" /><verse style="v" number="9" sid="JHN 18:9" />ut impleretur verbum, quod dixit: “Quia quos dedisti mihi, non perdidi ex illis ullum.”<verse eid="JHN 18:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="JHN 18:10" />Simon itaque Petrus, habens gladium, extraxit illum, et percussit principis sacerdotum servum, et amputavit ei aurem dextram. Erat autem nomen servo Malchus.
+<verse eid="JHN 18:10" /><verse style="v" number="11" sid="JHN 18:11" />Dixit igitur Iesus Petro: “Mitte gladium tuum in vaginam; poculumne, quod dedit mihi Pater, non biberim illud?”<verse eid="JHN 18:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 18:12" />Cohors ergo et chiliarchus, et ministri Iudaeorum comprehenderunt Iesum, et ligarunt ipsum,
+<verse eid="JHN 18:12" /><verse style="v" number="13" sid="JHN 18:13" />et abduxerunt ipsum ad Annam primum. Erat enim socer Caiphae, qui erat sacerdos magnus anni istius.
+<verse eid="JHN 18:13" /><verse style="v" number="14" sid="JHN 18:14" />Erat autem Caiphas, qui consuluerat Iudaeis: quia prodest, unum hominem perire pro populo.<verse eid="JHN 18:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="JHN 18:15" />Sequebatur autem Iesum Simon Petrus, et alter discipulus. Discipulus vero ille erat notus sacerdoti magno, ideoque ingressus est cum Iesu in aulam sacerdotis magni.
+<verse eid="JHN 18:15" /><verse style="v" number="16" sid="JHN 18:16" />Petrus vero constitit apud ostium foris. Exivit itaque discipulus alter, qui notus erat sacerdoti magno, dixitque ostiariae, ac introduxit Petrum.
+<verse eid="JHN 18:16" /><verse style="v" number="17" sid="JHN 18:17" />Dicit itaque puella ostiaria Petro: “Nonne etiam tu ex discipulis es hominis huius?” Dicit ille: “Non sum.”<verse eid="JHN 18:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="JHN 18:18" />Steterant vero servi et ministri, qui focum fecerant (quia frigus erat) et calefiebant, et erat Petrus cum illis stans, et calefiebat.<verse eid="JHN 18:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 18:19" />Sacerdos ergo magnus interrogavit Iesum de discipulis ipsius, et de doctrina ipsius.<verse eid="JHN 18:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="JHN 18:20" />Respondit illi Iesus: “Ego libere locutus sum mundo; ego semper docui in synagoga, et in templo, ubi omnes Iudaei conveniunt, et in occulto locutus sum nihil.
+<verse eid="JHN 18:20" /><verse style="v" number="21" sid="JHN 18:21" />Quid me interrogas? Interroga eos, qui audiverunt, quid locutus sim illis: ecce, hi sciunt, quae dixerim ego.”<verse eid="JHN 18:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="JHN 18:22" />Haec vero ipso dicente, unus ministrorum adstans dedit colaphum Iesu, dicens: “Itane respondes sacerdoti magno?”<verse eid="JHN 18:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 18:23" />Respondit illi Iesus: “Si male locutus sum, testimonia da de malo; si vero bene, quid me percutis?”<verse eid="JHN 18:23" /></para>
+  <para style="s1">Acta in atrio pontificis Caiphae</para>
+  <para style="p"><verse style="v" number="24" sid="JHN 18:24" />(Misit ipsum Annas, vinctum ad Caipham, sacerdotem magnum.)<verse eid="JHN 18:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 18:25" />Erat vero Simon Petrus stans et calefiens. Dixerunt ergo illi: “Nonne etiam tu ex discipulis ipsius es?” Negavit ille, et dixit: “Non sum.”<verse eid="JHN 18:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="JHN 18:26" />Dicit unus ex servis sacerdotis magni, qui cognatus erat <char style="add">eius,</char> cuius amputaverat Petrus aurem: “Nonne ego te vidi in horto cum ipso?”<verse eid="JHN 18:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="JHN 18:27" />Iterum ergo negavit Petrus. Et statim gallus cecinit.<verse eid="JHN 18:27" /></para>
+  <para style="s1">Acta in praetorio Pilati</para>
+  <para style="p"><verse style="v" number="28" sid="JHN 18:28" />Ducunt igitur Iesum a Caipha ad praetorium. Erat autem mane. Illi vero non ingressi sunt in praetorium, ne immundi fierent, sed comedere possent Pascha.
+<verse eid="JHN 18:28" /><verse style="v" number="29" sid="JHN 18:29" />Exivit itaque Pilatus ad illos, dixitque: “Quamnam accusationem adfertis contra hominem hunc?”<verse eid="JHN 18:29" /></para>
+  <para style="p"><verse style="v" number="30" sid="JHN 18:30" />Responderunt et dixerunt illi: “Nisi esset hic maleficus, non tibi tradidissemus eum.”<verse eid="JHN 18:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="JHN 18:31" />Dicit igitur illis Pilatus: “Sumite ipsum vos, et iuxta legem vestram iudicate ipsum.” Dixerunt itaque ei Iudaei: “Nobis non licet occidere quenquam,”
+<verse eid="JHN 18:31" /><verse style="v" number="32" sid="JHN 18:32" />ut impleretur verbum Iesu, quod dixerat, significans, quali morte moriturus esset.<verse eid="JHN 18:32" /></para>
+  <para style="p"><verse style="v" number="33" sid="JHN 18:33" />Ingressus itaque est iterum in praetorium Pilatus, et vocavit Iesum, dixitque ipsi: “Tune es Rex Iudaeorum?”<verse eid="JHN 18:33" /></para>
+  <para style="p"><verse style="v" number="34" sid="JHN 18:34" />Respondit illi Iesus: “Num a teipso tu hoc dicis, an alii tibi dixerunt de me?”<verse eid="JHN 18:34" /></para>
+  <para style="p"><verse style="v" number="35" sid="JHN 18:35" />Respondit Pilatus: “Num ego Iudaeus sum? Gens tua, et principes sacerdotum tradiderunt te mihi: quid fecisti?”<verse eid="JHN 18:35" /></para>
+  <para style="p"><verse style="v" number="36" sid="JHN 18:36" />Respondit Iesus: “Regnum meum non est ex hoc mundo. Si ex mundo hoc esset regnum meum, ministri mei decertassent, ut non traderer Iudaeis; iam vero regnum meum non est hinc.”<verse eid="JHN 18:36" /></para>
+  <para style="p"><verse style="v" number="37" sid="JHN 18:37" />Dixit ergo ipsi Pilatus: “Nonne ergo Rex es tu?” Respondit Iesus: “Tu dicis: quia Rex sum ego. Ego <char style="add">enim</char> in hoc natus sum, et in hoc veni in mundum, ut testimonium dem veritati. Omnis, qui est ex veritate, audit meam vocem.”<verse eid="JHN 18:37" /></para>
+  <para style="p"><verse style="v" number="38" sid="JHN 18:38" />Dicit ipsi Pilatus: “Quid est veritas?” Cumque hoc dixisset, rursus egressus est ad Iudaeos, et dicit illis: “Ego nullam causam invenio in ipso.
+<verse eid="JHN 18:38" /><verse style="v" number="39" sid="JHN 18:39" />Est vero consuetudo vobis, ut unum vobis dimittam in Paschate. Vultis ne ergo, dimittam vobis Regem Iudaeorum?”<verse eid="JHN 18:39" /></para>
+  <para style="p"><verse style="v" number="40" sid="JHN 18:40" />Clamarunt ergo rursum omnes, dicentes: “Non hunc, sed Barabbam.” Erat autem Barabbas latro.<verse eid="JHN 18:40" /></para>
+  <chapter eid="JHN 18" />
+  <chapter style="c" number="19" sid="JHN 19" />
+  <para style="cd">Habet etiam partes tres, continuando passionem Christi. I. Est illusio et flagellatio Iesu. a v. 1. II. Condemnatio eius a Pilato, et crucifixio. a v. 9. III. Positio eius in sepulchrum a Ioseph Arimathiensi et Nicodemo. a v. 38.</para>
+  <para style="s1">Illusio et flagellatio Iesu</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 19:1" />Tunc itaque accepit Pilatus Iesum, et flagellavit.
+<verse eid="JHN 19:1" /><verse style="v" number="2" sid="JHN 19:2" />Ubi milites, plectentes coronam ex spinis, imposuerunt ipsius capiti, et vestimentum purpureum circumdederunt ipsi,
+<verse eid="JHN 19:2" /><verse style="v" number="3" sid="JHN 19:3" />Et dixerunt: “Salve, Rex Iudaeorum!” dederuntque ipsi colaphos.<verse eid="JHN 19:3" /></para>
+  <para style="p"><verse style="v" number="4" sid="JHN 19:4" />Exivit ergo rursus foras Pilatus, et dicit illis: “Ecce, duco vobis ipsum foras, ut sciatis, quod in ipso nullam causam inveniam.”<verse eid="JHN 19:4" /></para>
+  <para style="p"><verse style="v" number="5" sid="JHN 19:5" />Exivit ergo Iesus foras, portans spinosam coronam, et purpureum vestimentum, dicitque illis <char style="add">Pilatus</char>: “Ecce, homo!”<verse eid="JHN 19:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="JHN 19:6" />Cum ergo viderunt ipsum principes sacerdotum, et ministri, clamarunt dicentes: “Crucifige, crucifige!” Dicit illis Pilatus: “Accipite ipsum vos, et crucifigite; ego enim non invenio in ipso causam.”<verse eid="JHN 19:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="JHN 19:7" />Responderunt illi Iudaei: “Nos habemus legem, et iuxta legem nostram debet mori, quia seipsum Filium Dei fecit.”<verse eid="JHN 19:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="JHN 19:8" />Quando ergo audivit Pilatus hoc verbum, magis timuit,<verse eid="JHN 19:8" /></para>
+  <para style="s1">Condemnatio Iesu a Pilato et crucifixio</para>
+  <para style="p"><verse style="v" number="9" sid="JHN 19:9" />Ideoque ingressus in praetorium rursus est, et dicit Iesu: “Unde es tu?” Sed Iesus responsum non dedit illi.
+<verse eid="JHN 19:9" /><verse style="v" number="10" sid="JHN 19:10" />Dicit ergo ipsi Pilatus: “Num mihi non loqueris? Annon scis, quod potestatem habeam crucifigendi te, et potestatem habeam dimittendi te?”<verse eid="JHN 19:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="JHN 19:11" />Respondit Iesus: “Non haberes potestatem ullam contra me, nisi esset tibi datum desuper; propter hoc qui tradidit me tibi, maius peccatum habet.”<verse eid="JHN 19:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 19:12" />Ex hoc <char style="add">tempore</char> quaerebat Pilatus dimittere ipsum. Iudaei autem clamarunt, dicentes: “Si hunc dimiseris, non es amicus Caesaris! Quisquis regem seipsum facit, contradicit Caesari.”<verse eid="JHN 19:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JHN 19:13" />Pilatus itaque cum audivit hoc verbum, duxit foras Iesum, et consedit super tribunali in locum dictum Lithostrotos, Hebraice autem Gabbatha.
+<verse eid="JHN 19:13" /><verse style="v" number="14" sid="JHN 19:14" />Erat autem Parasceve Paschae, hora vero quasi sexta; cum dicit Iudaeis: “Ecce, Rex vester!”<verse eid="JHN 19:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="JHN 19:15" />Isti vero clamarunt: “Tolle, tolle, crucifige ipsum!” Dicit illis Pilatus: “Regemne vestrum crucifixerim?” Responderunt principes sacerdotum: “Non habemus regem, nisi Caesarem.”<verse eid="JHN 19:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="JHN 19:16" />Tunc ergo tradidit ipsum illis, ut crucifigeretur. Acceperunt vero Iesum, et abduxerunt.
+<verse eid="JHN 19:16" /><verse style="v" number="17" sid="JHN 19:17" />Itaque portans crucem suam exivit in dictum Cranii locum, qui dicitur hebraice Golgotha,
+<verse eid="JHN 19:17" /><verse style="v" number="18" sid="JHN 19:18" />Ubi ipsum crucifixerunt, et cum ipso alios duos hinc et illinc, medium autem Iesum.
+<verse eid="JHN 19:18" /><verse style="v" number="19" sid="JHN 19:19" />Scripsit vero etiam inscriptionem Pilatus, et posuit super crucem. Erat autem scriptum: “Iesus Nazarenus Rex Iudaeorum.”
+<verse eid="JHN 19:19" /><verse style="v" number="20" sid="JHN 19:20" />Hanc itaque inscriptionem multi legerunt Iudaeorum, quia propinquus erat urbis locus, ubi crucifixus erat Iesus; et scriptum erat Hebraice, Graece et Latine.
+<verse eid="JHN 19:20" /><verse style="v" number="21" sid="JHN 19:21" />Dixerunt itaque Pilato principes sacerdotum Iudaeorum: “Ne scribe, Rex Iudaeorum; sed quod ille dixerit: ‘Rex sum Iudaeorum.’ ”<verse eid="JHN 19:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="JHN 19:22" />Respondit Pilatus: “Quod scripsi, scripsi!”<verse eid="JHN 19:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="JHN 19:23" />Milites itaque, postquam crucifixerunt Iesum, acceperunt vestimenta ipsius (et fecerunt quatuor partes, unicuique militi partem), et tunicam. Erat autem tunica inconsuta, desuper texta per totum.
+<verse eid="JHN 19:23" /><verse style="v" number="24" sid="JHN 19:24" />Dixerunt itaque ad se invicem: “Ne dividamus eam, sed fortiamur de illa, cuius sit,” ut scriptura impleretur, dicens: “Diviserunt vestimenta mea sibi ipsis, et super tunicam meam iecerunt sortem.” Milites igitur quidem haec fecerunt.<verse eid="JHN 19:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="JHN 19:25" />Stabant vero apud crucem Iesu mater ipsius, et soror matris ipsius, Maria Cleopae, et Maria Magdalene.
+<verse eid="JHN 19:25" /><verse style="v" number="26" sid="JHN 19:26" />Iesus itaque videns matrem, et discipulum adstantem, quem diligebat, dicit matri suae: “Mulier, ecce, filius tuus.”
+<verse eid="JHN 19:26" /><verse style="v" number="27" sid="JHN 19:27" />Deinde dicit discipulo: “Ecce, mater tua.” Quare ab ista hora accepit eam discipulus in propria.<verse eid="JHN 19:27" /></para>
+  <para style="p"><verse style="v" number="28" sid="JHN 19:28" />Post hoc sciens Iesus, quod omnia iam consummata essent, ut impleretur scriptura, <char style="add">etiam</char> dicit: “Sitio.” <verse eid="JHN 19:28" /><verse style="v" number="29" sid="JHN 19:29" />Vas igitur positum erat aceto plenum. Qui vero implerunt spongiam aceto, et hyssopo circumposuerunt, ac applicuerunt ipsius ori.
+<verse eid="JHN 19:29" /><verse style="v" number="30" sid="JHN 19:30" />Cum ergo accepisset acetum Iesus, dixit: “Consummatum est!” Et inclinans caput tradidit spiritum.<verse eid="JHN 19:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="JHN 19:31" />Iudaei ergo, ne manerent corpora super cruce in sabbato, quoniam Parasceve erat — erat namque magna dies ista sabbati —, rogarunt Pilatum, ut confringerentur illorum crura, et deponerentur.
+<verse eid="JHN 19:31" /><verse style="v" number="32" sid="JHN 19:32" />Venerunt itaque milites, et primi quidem confregerunt crura, et alterius, qui crucifixus erat cum ipso;
+<verse eid="JHN 19:32" /><verse style="v" number="33" sid="JHN 19:33" />Ad Iesum autem venientes, cum viderent ipsum iam mortuum, non confregerunt ipsius crura,
+<verse eid="JHN 19:33" /><verse style="v" number="34" sid="JHN 19:34" />Sed unus militum lancea ipsius latus fodit, et statim exivit sanguis et aqua.
+<verse eid="JHN 19:34" /><verse style="v" number="35" sid="JHN 19:35" />Et qui vidit, testatus est, et verum est illius testimonium, ipseque novit, quod vera dicat, ut vos credatis.
+<verse eid="JHN 19:35" /><verse style="v" number="36" sid="JHN 19:36" />Facta enim haec sunt, ut scriptura impleretur: “Os non confringetis illius,”
+<verse eid="JHN 19:36" /><verse style="v" number="37" sid="JHN 19:37" />Et rursus alia scriptura dicit: “Videbunt, in quem spiculum miserunt.”<verse eid="JHN 19:37" /></para>
+  <para style="s1">Sepultura Iesu a Ioseph Arimathaeensi et Nicodemo</para>
+  <para style="p"><verse style="v" number="38" sid="JHN 19:38" />Post vero haec rogavit Pilatum Ioseph Arimathaeensis (qui erat discipulus Iesu, occultus vero, ob metum Iudaeorum), ut tolleret corpus Iesu; et permisit Pilatus. Venit itaque, et sustulit corpus Iesu.
+<verse eid="JHN 19:38" /><verse style="v" number="39" sid="JHN 19:39" />Venit vero etiam Nicodemus, qui venerat ad Iesum noctu prius, portans mixturam myrrhae et aloes, quasi libras centum.
+<verse eid="JHN 19:39" /><verse style="v" number="40" sid="JHN 19:40" />Acceperunt itaque corpus Iesu, et ligarunt illud linteis cum aromatibus, sicut mos est Iudaeis sepelire.
+<verse eid="JHN 19:40" /><verse style="v" number="41" sid="JHN 19:41" />Erat vero in loco, ubi crucifixus fuit, hortus, et in horto monumentum novum, in quo nunquam ullus positus fuit.
+<verse eid="JHN 19:41" /><verse style="v" number="42" sid="JHN 19:42" />Ibi ergo propter parasceven Iudaeorum, quia propinquum erat monumentum, posuerunt Iesum.<verse eid="JHN 19:42" /></para>
+  <chapter eid="JHN 19" />
+  <chapter style="c" number="20" sid="JHN 20" />
+  <para style="cd">Habet partes duas. In I. est resurrectionis Christi descriptio a v. 1. In II. Resurrectionis Christi probatio per tres apparitiones: quarum (1.) facta Mariae Magdalenae. a v. 11. (2.) decem apostolis sine Thoma. a v. 19. (3.) iisdem cum Thoma. a v. 26.</para>
+  <para style="s1">Resurrectio Christi et sepulchrum vacuum</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 20:1" />Primo vero sabbatorum Maria Magdalene venit mane, cum tenebrae adhuc essent ad monumentum, et videt lapidem ablatum ex monumento.
+<verse eid="JHN 20:1" /><verse style="v" number="2" sid="JHN 20:2" />Currit itaque, et venit ad Simonem Petrum, et ad alterum discipulum, quem diligebat Iesus, et dicit illis: “Abstulerunt Dominum e monumento, et nescimus, ubi posuerint ipsum!”<verse eid="JHN 20:2" /></para>
+  <para style="p"><verse style="v" number="3" sid="JHN 20:3" />Exivit itaque Petrus, et alter discipulus, et venerunt ad monumentum.
+<verse eid="JHN 20:3" /><verse style="v" number="4" sid="JHN 20:4" />Currebant autem hi duo una, sed alter discipulus praecurrit velocius quam Petrus, venitque prior ad monumentum;
+<verse eid="JHN 20:4" /><verse style="v" number="5" sid="JHN 20:5" />Cumque introspexit, videt iacentia lintea; non tamen ingressus est.
+<verse eid="JHN 20:5" /><verse style="v" number="6" sid="JHN 20:6" />Venit itaque Simon Petrus sequens illum, et ingressus est monumentum, videtque lintea posita,
+<verse eid="JHN 20:6" /><verse style="v" number="7" sid="JHN 20:7" />Sudarium vero, quod erat super capite ipsius, non cum linteis positum, sed seorsim involutum in unum locum.
+<verse eid="JHN 20:7" /><verse style="v" number="8" sid="JHN 20:8" />Tunc ergo ingressus est etiam alter discipulus, qui venerat prior ad monumentum, et vidit, ac credidit.
+<verse eid="JHN 20:8" /><verse style="v" number="9" sid="JHN 20:9" />Nondum enim sciebant scripturam, quod oporteret ipsum ex mortuis resurgere.
+<verse eid="JHN 20:9" /><verse style="v" number="10" sid="JHN 20:10" />Abierunt itaque iterum ad seipsos discipuli.<verse eid="JHN 20:10" /></para>
+  <para style="s1">Apparitio Christi Mariae Magdalenae</para>
+  <para style="p"><verse style="v" number="11" sid="JHN 20:11" />Maria vero <char style="add">Magdalene</char> stabat apud monumentum flens foris. Cum ergo flevit, introspexit in monumentum, <verse eid="JHN 20:11" /><verse style="v" number="12" sid="JHN 20:12" />Et videt duos angelos in albis sedentes, unum a capite, et unum a pedibus, ubi iacuerat corpus Iesu.
+<verse eid="JHN 20:12" /><verse style="v" number="13" sid="JHN 20:13" />Qui dicunt illi: “Mulier, quid fles?” Dicit illis: “Quia abstulerunt Dominum meum, et non scio, quo posuerint ipsum.”
+<verse eid="JHN 20:13" /><verse style="v" number="14" sid="JHN 20:14" />Cumque haec dixisset, convertit se retro, videtque Iesum stantem, sed non sciebat, quod Iesus esset.<verse eid="JHN 20:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="JHN 20:15" />Dicit illi Iesus: “Mulier, quid fles? Quem quaeris?” Illa putans, quod hortulanus esset, dicit illi: “Domine, si tu absportasti ipsum, dic mihi, quo ipsum posueris, ut ego ipsum tollam.”<verse eid="JHN 20:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="JHN 20:16" />Dicit illi Iesus: “Maria!” Convertens se illa dicit ipsi: “Rabbuni!” — quod dicitur Magister —.<verse eid="JHN 20:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="JHN 20:17" />Dicit illi Iesus: “Ne me tange; (nondum enim ascendi ad Patrem meum;) abi vero ad fratres meos, et dic illis: Adscendo ad Patrem meum, et Patrem vestrum, et Deum meum et Deum vestrum.”<verse eid="JHN 20:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="JHN 20:18" />Venit Maria Magdalene enarrans discipulis, quod vidisset Dominum, et haec dixisset ipsi.<verse eid="JHN 20:18" /></para>
+  <para style="s1">Apparitio Christi apostolis sine Thoma</para>
+  <para style="p"><verse style="v" number="19" sid="JHN 20:19" />Cum itaque esset vespera die ista prima sabbatorum, et ianuae clausae, ubi erant discipuli congregati propter timorem Iudaeorum, venit Iesus, et stetit in medium, dixitque illis: “Pax vobis!”<verse eid="JHN 20:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="JHN 20:20" />Cumque hoc dixisset, ostendit illis manus et latus suum. Laetati itaque sunt discipuli, videntes Dominum.
+<verse eid="JHN 20:20" /><verse style="v" number="21" sid="JHN 20:21" />Dixit itaque illis Iesus iterum: “Pax vobis! Sicut misit me Pater, ita ego mitto vos.”
+<verse eid="JHN 20:21" /><verse style="v" number="22" sid="JHN 20:22" />Atque hoc dicens, inspiravit, et dicit illis: “Accipite Spiritum Sanctum.
+<verse eid="JHN 20:22" /><verse style="v" number="23" sid="JHN 20:23" />Si quorum dimiseritis peccata, dimittuntur illis; si quorum retinueritis, retenta erunt.”<verse eid="JHN 20:23" /></para>
+  <para style="p"><verse style="v" number="24" sid="JHN 20:24" />Thomas vero, unus ex duodecimviris, qui dicebatur Didymus, non erat cum illis, quando venerat Iesus.
+<verse eid="JHN 20:24" /><verse style="v" number="25" sid="JHN 20:25" />Dicebant itaque illi reliqui discipuli: “Vidimus Dominum!” Hic vero dixit illis: “Nisi videro in manibus ipsius vestigium clavorum, et misero digitum meum in vestigium clavorum, et misero manum meam in latus ipsius, non credam.”<verse eid="JHN 20:25" /></para>
+  <para style="s1">Apparitio Christi apostolis cum Thoma</para>
+  <para style="p"><verse style="v" number="26" sid="JHN 20:26" />Post dies octo itaque iterum erant intus discipuli ipsius, et Thomas cum illis. Venit Iesus, ianuis clausis, stetitque in medium, et dixit: “Pax vobis!”
+<verse eid="JHN 20:26" /><verse style="v" number="27" sid="JHN 20:27" />Deinde dixit Thomae: “Mitte digitum tuum huc, et vide manus meas, et mitte manum tuam ac immitte in latus meum; et non esto incredulus, sed credulus!”<verse eid="JHN 20:27" /></para>
+  <para style="p"><verse style="v" number="28" sid="JHN 20:28" />Tum respondit Thomas, et dixit ipsi: “Domine mi, et Deus mi!”<verse eid="JHN 20:28" /></para>
+  <para style="p"><verse style="v" number="29" sid="JHN 20:29" />Dicit illi Iesus: “Quia vidisti me, Thoma, credidisti. Beati, qui non vident, et <char style="add">tamen</char> credunt!”<verse eid="JHN 20:29" /></para>
+  <para style="p"><verse style="v" number="30" sid="JHN 20:30" />Multa quidem etiam alia signa fecit Iesus coram discipulis suis, quae non sunt scripta in libro hoc.
+<verse eid="JHN 20:30" /><verse style="v" number="31" sid="JHN 20:31" />Haec autem scripta sunt, ut credatis, quod Iesus sit Christus, Filius Dei; et ut credentes vitam habeatis in nomine ipsius.<verse eid="JHN 20:31" /></para>
+  <chapter eid="JHN 20" />
+  <chapter style="c" number="21" sid="JHN 21" />
+  <para style="cd">Partes habet duas. Quarum I. complectitur quartam Christi apparitionem, apostolis quibusdam piscantibus ad mare Tiberiadis factam. a v. 1. Conclusionem totius libri evangelii. a v. 24.</para>
+  <para style="s1">Apparitio Christi discipulis ad mare Tiberiadis</para>
+  <para style="p"><verse style="v" number="1" sid="JHN 21:1" />Post haec manifestavit seipsum Iesus iterum discipulis ad mare Tiberiadis; manifestavit autem sic.
+<verse eid="JHN 21:1" /><verse style="v" number="2" sid="JHN 21:2" />Erant simul Simon Petrus, et Thomas, qui dicebatur Didymus, et Nathanael de Cana Galilaeae, et filii Zebedaei, et alii ex discipulis ipsius.
+<verse eid="JHN 21:2" /><verse style="v" number="3" sid="JHN 21:3" />Dicit illis Simon Petrus: “Abibo ad piscandum.” Dicunt illi: “Veniemus etiam nos tecum.” Exiverunt et ascenderunt in navigium statim; sed in ista nocte ceperunt nihil.
+<verse eid="JHN 21:3" /><verse style="v" number="4" sid="JHN 21:4" />Cum autem iam diluculum factum esset, stetit Iesus ad litus; non tamen sciebant discipuli, quod Iesus esset.
+<verse eid="JHN 21:4" /><verse style="v" number="5" sid="JHN 21:5" />Dicit itaque illis Iesus: “Filioli, num quid ad edendum habetis?” Responderunt ipsi: “Non.”<verse eid="JHN 21:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="JHN 21:6" />Ipse vero dixit illis: “Mittite in dextras partes navigii rete; tum invenietis.” Miserunt itaque, et non amplius illud trahere valuerunt prae multitudine piscium.
+<verse eid="JHN 21:6" /><verse style="v" number="7" sid="JHN 21:7" />Dicit itaque discipulus ille, quem dilexit Iesus, Petro: “Dominus est!” Simon ergo Petrus, cum audiret, quod Dominus esset, amiculum succinxit (erat enim nudus) et iecit seipsum in mare.
+<verse eid="JHN 21:7" /><verse style="v" number="8" sid="JHN 21:8" />Caeteri vero discipuli navigiolo venerunt (non erant enim procul a terra, sed quasi cubitorum ducentorum), trahentes rete piscium.
+<verse eid="JHN 21:8" /><verse style="v" number="9" sid="JHN 21:9" />Postquam ergo descenderunt in terram, vident focum positum, et pisciculum superiacentem, et panem.
+<verse eid="JHN 21:9" /><verse style="v" number="10" sid="JHN 21:10" />Dicit illis Iesus: “Adferte de pisciculis, quos cepistis nunc.”<verse eid="JHN 21:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="JHN 21:11" />Ascendit Simon Petrus, et traxit rete super terram, plenum piscibus magnis centum quinquaginta tribus; et licet tot essent, non discissum est rete.<verse eid="JHN 21:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="JHN 21:12" />Dicit illis Iesus: “Venite, prandete.” Nemo vero ausus est discipulorum interrogare ipsum: “Tu quis es?” sciebant enim, quod Dominus esset.<verse eid="JHN 21:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="JHN 21:13" />Venit itaque Iesus, et accipit panem, et dat illis, et pisciculum similiter.
+<verse eid="JHN 21:13" /><verse style="v" number="14" sid="JHN 21:14" />Hoc iam tertium <char style="add">est, quo</char> manifestavit se Iesus discipulis suis, postquam resurrexit ex mortuis. <verse eid="JHN 21:14" /><verse style="v" number="15" sid="JHN 21:15" />Postquam igitur pransi sunt, dicit Simoni Petro Iesus: “Simon Ionae, amasne me plus, quam hos?” Dicit ipsi: “Nae, Domine, tu scis, quod amem te.” Dicit illi: “Pasce agnos meos.”
+<verse eid="JHN 21:15" /><verse style="v" number="16" sid="JHN 21:16" />Dicit illi iterum, secundum: “Simon Ionae, amasne me?” Dicit ipsi: “Nae, Domine, tu scis, quod amem te.” Dicit illi: “Pasce oves meas.”
+<verse eid="JHN 21:16" /><verse style="v" number="17" sid="JHN 21:17" />Dicit illi tertium: “Simon Ionae, amasne me?” Contristatus est Petrus, quod dixit illi tertium: “Amasne me?” ideo dixit ipsi: “Domine, tu omnia nosti; tu nosti, quod amem te.” Dicit illi Iesus: “Pasce oves meas.
+<verse eid="JHN 21:17" /><verse style="v" number="18" sid="JHN 21:18" />Amen, amen, dico tibi, cum fuisti iunior, cingebas teipsum, et ambulabas, quo volebas; quando vero senex fueris, extendes manus tuas, et alius te cinget, ducetque, quo non vis.”<verse eid="JHN 21:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="JHN 21:19" />Hoc vero dixit, significans, quali morte glorificaturus esset Deum. Et cum hoc dixisset, dicit illi: “Sequere me.”<verse eid="JHN 21:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="JHN 21:20" />Conversus vero Petrus videt discipulum, quem diligebat Iesus, sequentem; qui etiam accumbebat in cena super pectore ipsius et dixerat: “Domine, quis est, qui proditurus est te?”
+<verse eid="JHN 21:20" /><verse style="v" number="21" sid="JHN 21:21" />Hunc videns Petrus dicit Iesu: “Domine, hic vero quid?”<verse eid="JHN 21:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="JHN 21:22" />Dicit ipsi Iesus: “Si illum volo manere, donec venio, quid ad te? Tu sequere me.”
+<verse eid="JHN 21:22" /><verse style="v" number="23" sid="JHN 21:23" />Exivit ergo verbum hoc inter fratres, quod discipulus ille non moriturus esset. Verum non dixit Iesus illi, quod moriturus non esset, sed: “Si illum volo manere, donec veniam, quid ad te?”<verse eid="JHN 21:23" /></para>
+  <para style="s1">Conclusio totius libri evangelii</para>
+  <para style="p"><verse style="v" number="24" sid="JHN 21:24" />Hic est discipulus, qui <char style="add">est</char> testans de his, et scribens haec; et scimus, quod verum sit testimonium ipsius. <verse eid="JHN 21:24" /><verse style="v" number="25" sid="JHN 21:25" />Sunt vero etiam alia multa, quae fecit Iesus, quae si scriberentur singula, nec ipsum arbitror mundum capturum eos, qui scriberentur, libros. Amen.<verse eid="JHN 21:25" /></para>
+  <chapter eid="JHN 21" /></usx>

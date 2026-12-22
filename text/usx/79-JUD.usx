@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="JUD">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Epistola Iudae</para>
+  <para style="toc1">Epistola Iudae Catholica</para>
+  <para style="toc2">Epistola Iudae</para>
+  <para style="toc3">IUD</para>
+  <para style="mt1">EPISTOLA IUDAE CATHOLICA</para>
+  <chapter style="c" number="1" sid="JUD 1" />
+  <para style="cd">Partes haec Iudae epistola habet septem. I. Est inscriptio a v 1. II. Necessitas scribendi ob ingressos falsos doctores. a v.3. Quibus III. praedicitur gravis interitus cum angelis lapsis, Sodoma et Gomorra, quibus isti ob blasphemias peiores, via Cain, Balaam, hominibus seculi Henoch. a v.5. IV. Eorum mores passim describit. v.5. v.8. a v.10. a v.16. V. Est revocatio in memoriam praemonitionis apostolorum. v.17.18. VI. Adhortatio ipsius apostoli Iudae, quomodo gerere se oporteat. a v.20. VII. Conclusio cum δοξολογίᾳ voto apostolico. a v.24.</para>
+  <para style="s1">Inscriptio et salutatio</para>
+  <para style="p"><verse style="v" number="1" sid="JUD 1:1" />Iudas Iesu Christi servus, frater vero Iacob, iis, qui in Deo Patre sanctificati, et Iesu Christo servati, vocatis:
+<verse eid="JUD 1:1" /><verse style="v" number="2" sid="JUD 1:2" />Misericordia vobis, et pax, et dilectio multiplicetur.<verse eid="JUD 1:2" /></para>
+  <para style="s1">Adhortatio ad decertandum pro fide</para>
+  <para style="p"><verse style="v" number="3" sid="JUD 1:3" />Dilecti, cum omnem operam facerem, ut scriberem vobis de communi salute, opus habui scribere vobis ita, ut adhortarer <char style="add">vos,</char> quo decertaretis pro semel tradita sanctis fide. <verse eid="JUD 1:3" /><verse style="v" number="4" sid="JUD 1:4" />Subingressi enim sunt quidam homines, qui olim praescripti fuerunt in hoc iudicium, impii, qui Dei nostri gratiam transmutant in lasciviam, et solum Dominatorem Deum, et Dominum nostrum Iesum Christum abnegant.<verse eid="JUD 1:4" /></para>
+  <para style="s1">Exempla divini iudicii in impios</para>
+  <para style="p"><verse style="v" number="5" sid="JUD 1:5" />Commonefacere autem vos volo, ut sciatis vos semel hoc, quod Dominus populum cum e terra Aegypti servasset, secundum eos, qui non crediderunt, perdiderit.
+<verse eid="JUD 1:5" /><verse style="v" number="6" sid="JUD 1:6" />Angelos item eos, qui non retinuerunt suam originem, sed reliquerunt proprium domicilium, in iudicium magni diei, vinculis perpetuis sub tenebris reservavit.
+<verse eid="JUD 1:6" /><verse style="v" number="7" sid="JUD 1:7" />Sicut <char style="add">etiam</char> Sodoma et Gomorra, et quae circum eas, urbes, postquam eodem cum illis modo scortationem explerunt, et abiverunt post carnem aliam, in conspectu iacent, <char style="add">utpote</char> exemplum, ignis aeterni poenam praebentes.<verse eid="JUD 1:7" /></para>
+  <para style="s1">Descriptio morum et blasphemiarum impiorum</para>
+  <para style="p"><verse style="v" number="8" sid="JUD 1:8" />Similiter quidem igitur etiam hi somniantes, carnem quidem polluunt, dominationem vero reprobant, maiestates autem blasphemant.
+<verse eid="JUD 1:8" /><verse style="v" number="9" sid="JUD 1:9" />Atqui Michael archangelus, quando cum diabolo disputans, coarguit de Moysis corpore, non ausus est sententiam efferre blasphemiae, sed dixit: “Increpet te Dominus!”
+<verse eid="JUD 1:9" /><verse style="v" number="10" sid="JUD 1:10" />Hi vero, quae ne quidem norunt, blasphemant, quae vero naturaliter, tanquam irrationalia animalia, norunt, in iis corrumpuntur.
+<verse eid="JUD 1:10" /><verse style="v" number="11" sid="JUD 1:11" />Vae illis! Quia in via Cain abiverunt, et in errorem mercedis Balaam effusi sunt, et contradictione Core perditi sunt.
+<verse eid="JUD 1:11" /><verse style="v" number="12" sid="JUD 1:12" />Hi sunt in agapis vestris maculae, convivantes, sine timore seipsos pascentes: nubes siccae, a ventis circumactae, arbores fructus perdentes, infrugiferae, bis mortuae, eradicatae,
+<verse eid="JUD 1:12" /><verse style="v" number="13" sid="JUD 1:13" />Fluctus saevi maris, expumantes suos ipsorum pudores, stellae errantes; quibus caligo tenebrarum in aeternum reservatur.
+<verse eid="JUD 1:13" /><verse style="v" number="14" sid="JUD 1:14" />Prophetavit vero his etiam septimus ab Adam Henoch, dicens: “Ecce, venit Dominus cum myriadibus sanctis suis,
+<verse eid="JUD 1:14" /><verse style="v" number="15" sid="JUD 1:15" />Ad faciendum iudicium contra omnes, et ad redarguendum omnes impios illorum, de omnibus operibus impietatis illorum, quibus impie egerunt, et de omnibus duris, quae locuti sunt contra ipsum peccatores impii.”
+<verse eid="JUD 1:15" /><verse style="v" number="16" sid="JUD 1:16" />Hi sunt obmurmuratores, queruli, secundum concupiscentias suas ambulantes, et os illorum loquitur insolentia, qui admirantur facies, utilitatis gratia.<verse eid="JUD 1:16" /></para>
+  <para style="s1">Praemonitio apostolica de illusoribus</para>
+  <para style="p"><verse style="v" number="17" sid="JUD 1:17" />Vos vero, dilecti, mementote verborum, quae pridem dicta sunt ab apostolis Domini nostri Iesu Christi;
+<verse eid="JUD 1:17" /><verse style="v" number="18" sid="JUD 1:18" />Dixerunt enim vobis, quod in extremo tempore futuri sint illusores, qui iuxta suas ipsorum concupiscentias ambulaturi impietatum.
+<verse eid="JUD 1:18" /><verse style="v" number="19" sid="JUD 1:19" />Hi sunt, qui se separant, animales, spiritum non habentes.<verse eid="JUD 1:19" /></para>
+  <para style="s1">Adhortatio ad perseverandum in dilectione Dei</para>
+  <para style="p"><verse style="v" number="20" sid="JUD 1:20" />Vos vero, dilecti, sanctissimae vestrae fidei superstruentes vos ipsos, in Spiritu Sancto precantes,
+<verse eid="JUD 1:20" /><verse style="v" number="21" sid="JUD 1:21" />Vos ipsos in dilectione Dei servate, expectantes misericordiam Domini nostri Iesu Christi in vitam aeternam.
+<verse eid="JUD 1:21" /><verse style="v" number="22" sid="JUD 1:22" />Et quorundam quidem misereat vos discrimen facientes;
+<verse eid="JUD 1:22" /><verse style="v" number="23" sid="JUD 1:23" />Alios vero cum timore salvos facite, ex igne <char style="add">eos</char> eripientes, odio habentes etiam commaculatam carnis tunicam.<verse eid="JUD 1:23" /></para>
+  <para style="s1">Doxologia et votum apostolicum</para>
+  <para style="p"><verse style="v" number="24" sid="JUD 1:24" />Ei vero qui potest conservare vos a lapsu immunes, et statuere ante gloriam suam irreprehensibiles cum gaudio,
+<verse eid="JUD 1:24" /><verse style="v" number="25" sid="JUD 1:25" />Soli sapienti Deo Servatori nostro <char style="add">sit</char> gloria, et magnificentia, robur, et potestas, et nunc et in omnia secula. Amen.<verse eid="JUD 1:25" /></para>
+  <chapter eid="JUD 1" /></usx>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="TIT">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Ad Titum</para>
+  <para style="toc1">Epistola Pauli ad Titum</para>
+  <para style="toc2">Ad Titum</para>
+  <para style="toc3">TIT</para>
+  <para style="mt1">EPISTOLA PAULI AD TITUM</para>
+  <chapter style="c" number="1" sid="TIT 1" />
+  <para style="cd">Partes habet quatuor. I. Est inscriptio epistolae. a v. 1. In II. Apostolus Titum monet, ut et quales constituat in urbibus Cretae episcopos. a v. 5. In III. Cretensium malos mores taxat. a v. 10. Quos propterea IV. vult severe argui ad meliores.</para>
+  <para style="s1">Inscriptio epistolae</para>
+  <para style="p"><verse style="v" number="1" sid="TIT 1:1" />Paulus servus Dei, apostolus vero Iesu Christi, iuxta fidem electorum Dei, et cognitionem veritatis, quae est iuxta pietatem
+<verse eid="TIT 1:1" /><verse style="v" number="2" sid="TIT 1:2" />in spe vitae aeternae, quam promisit, qui mentiri non potest, Deus, ante tempora aeterna;
+<verse eid="TIT 1:2" /><verse style="v" number="3" sid="TIT 1:3" />manifestavit autem temporibus propriis verbum suum per praeconium, quod concreditum est mihi, iuxta mandatum Salvatoris nostri Dei;
+<verse eid="TIT 1:3" /><verse style="v" number="4" sid="TIT 1:4" />Tito germano filio iuxta communem fidem: <char style="add">sit</char> gratia, misericordia, pax a Deo Patre, et Domino Iesu Christo Servatore nostro.<verse eid="TIT 1:4" /></para>
+  <para style="s1">Quales presbyteri et episcopi constituendi sint</para>
+  <para style="p"><verse style="v" number="5" sid="TIT 1:5" />Propterea reliqui te in Creta, ut reliqua coordinares, et constitueres per urbes presbyteros, sicut ego tibi disposui:
+<verse eid="TIT 1:5" /><verse style="v" number="6" sid="TIT 1:6" />si quis sit irreprehensibilis, unius mulieris maritus, liberos habens fideles non in crimine luxus aut inobedientes.
+<verse eid="TIT 1:6" /><verse style="v" number="7" sid="TIT 1:7" />Oportet enim episcopum esse irreprehensibilem, tanquam Dei oeconomum, non pertinacem, non iracundum, non vinosum, non percussorem, non turpis lucri cupidum;
+<verse eid="TIT 1:7" /><verse style="v" number="8" sid="TIT 1:8" />sed hospitalem, bonum amantem, sobrium, iustum, sanctum, temperantem,
+<verse eid="TIT 1:8" /><verse style="v" number="9" sid="TIT 1:9" />tenacem eius, qui <char style="add">est</char> secundum doctrinam, fidelis sermonis, ut potens sit, etiam adhortari in doctrina sana, et contradicentes arguere.<verse eid="TIT 1:9" /></para>
+  <para style="s1">Falsi doctores et pravitas Cretensium</para>
+  <para style="p"><verse style="v" number="10" sid="TIT 1:10" />Sunt enim multi, et insubordinati, vaniloqui, et mentium deceptores, maxime qui ex circumcisione <char style="add">sunt.</char> <verse eid="TIT 1:10" /><verse style="v" number="11" sid="TIT 1:11" />Quibus oportet os obturare; qui totas domos pervertunt, docentes, quae non decet, turpis lucri causa.
+<verse eid="TIT 1:11" /><verse style="v" number="12" sid="TIT 1:12" />Dixit aliquis ex illis, proprius illorum propheta: “Cretenses perpetuo <char style="add">sunt</char> mendaces, malae bestiae, ventres pigri.”<verse eid="TIT 1:12" /></para>
+  <para style="s1">Seductores severe arguendi ad sanitatem fidei</para>
+  <para style="p"><verse style="v" number="13" sid="TIT 1:13" />Testimonium hoc est verum. Propter quam causam argue eos praecise, ut sani sint in fide,
+<verse eid="TIT 1:13" /><verse style="v" number="14" sid="TIT 1:14" />non attendentes Iudaicis fabulis, et mandatis hominum perversorum quoad veritatem.
+<verse eid="TIT 1:14" /><verse style="v" number="15" sid="TIT 1:15" />Omnia quidem <char style="add">sunt</char> munda mundis; pollutis vero et incredulis nihil mundum, sed pollutae sunt illorum et mens et conscientia.<verse eid="TIT 1:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="TIT 1:16" />Deum se confitentur nosse, operibus vero abnegant, ut sint abominabiles et infideles, et ad omne opus bonum reprobi.<verse eid="TIT 1:16" /></para>
+  <chapter eid="TIT 1" />
+  <chapter style="c" number="2" sid="TIT 2" />
+  <para style="cd">Partes habet duas. In I. Apostolus instruit, qualem se gerere debeat erga viros senes, mulieres seniores et iuniores, atque servos: omnibus autem se typum in bono sistere.</para>
+  <para style="s1">Officia diversarum aetatum et servorum</para>
+  <para style="p"><verse style="v" number="1" sid="TIT 2:1" />Tu vero loquere, quae decent doctrinam sanam.
+<verse eid="TIT 2:1" /><verse style="v" number="2" sid="TIT 2:2" />Senes <char style="add">debere</char> esse sobrios, graves, temperantes, sanos fide, charitate, patientia. <verse eid="TIT 2:2" /><verse style="v" number="3" sid="TIT 2:3" />Anus similiter in habitu, qui sanctas deceat, non calumniatrices, non vino multo deditas, bene docentes;
+<verse eid="TIT 2:3" /><verse style="v" number="4" sid="TIT 2:4" />ut honestate informent iuniores, maritorum amantes esse, et filiorum,
+<verse eid="TIT 2:4" /><verse style="v" number="5" sid="TIT 2:5" />sobrias, castas, domus custodes, bonas, subiectas propriis maritis, ne sermo Dei blasphemetur.<verse eid="TIT 2:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="TIT 2:6" />Iuniores similiter dehortare, ut sint sobrii.
+<verse eid="TIT 2:6" /><verse style="v" number="7" sid="TIT 2:7" />Circa omnia teipsum exhibens exemplum bonorum operum, in doctrina sine perversitate, <char style="add">item</char> gravitatem, incorruptionem, <verse eid="TIT 2:7" /><verse style="v" number="8" sid="TIT 2:8" />verbum sanum, indemnem, ut is, qui contrariatur, pudestat, quod nihil habeat, ad loquendum de vobis malum.<verse eid="TIT 2:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="TIT 2:9" />Servos <char style="add">adhortare,</char> ut sint propriis dominis subiecti, in omnibus bene placentes sint, non contradicentes, <verse eid="TIT 2:9" /><verse style="v" number="10" sid="TIT 2:10" />nihil intervertentes, sed fidelitatem omnem demonstrantes bonam, ut doctrinam Salvatoris nostri, Dei, exornent in omnibus.<verse eid="TIT 2:10" /></para>
+  <para style="s1">Gratia Dei salutaris ad sancte vivendum erudiens</para>
+  <para style="p"><verse style="v" number="11" sid="TIT 2:11" />Apparuit enim gratia Dei salutaris omnibus hominibus,
+<verse eid="TIT 2:11" /><verse style="v" number="12" sid="TIT 2:12" />erudiens nos, ut abnegemus impietatem et mundanas concupiscentias, ac sobrie, et iuste, et pie vivamus in praesenti seculo;
+<verse eid="TIT 2:12" /><verse style="v" number="13" sid="TIT 2:13" />expectantes beatam spem, et apparitionem gloriae magni Dei et Salvatoris nostri Iesu Christi:
+<verse eid="TIT 2:13" /><verse style="v" number="14" sid="TIT 2:14" />qui dedit seipsum pro nobis, ut liberaret nos ab omni iniquitate, et purificaret sibi ipsi populum peculiarem, aemulum bonorum operum.<verse eid="TIT 2:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="TIT 2:15" />Haec loquere et adhortare, et redargue cum omni subiectione. Nemo te contemnito!<verse eid="TIT 2:15" /></para>
+  <chapter eid="TIT 2" />
+  <chapter style="c" number="3" sid="TIT 3" />
+  <para style="cd">Partes habet quatuor. Mandat enim in I. Apostolus obedientiam erga magistratus. v. 1. In II. lenitatem et mansuetudinem erga omnes homines, ad exemplum Dei Salvatoris nostri. a v. 2. In III. vitare inutiles quaestiones et haereticos monitos. a v. 9. In IV. claudit epistolam commendationibus et salutationibus. a v. 12.</para>
+  <para style="s1">Subiectio erga magistratus</para>
+  <para style="p"><verse style="v" number="1" sid="TIT 3:1" />Commonefac eos, ut principatibus et potestatibus subditi sint, obtemperent, ad omne opus bonum parati sint;<verse eid="TIT 3:1" /></para>
+  <para style="s1">Mansuetudo erga omnes propter misericordiam Dei</para>
+  <para style="p"><verse style="v" number="2" sid="TIT 3:2" />neminem blasphement, non pugnaces sint, aequi, omnem demonstrantes mansuetudinem erga omnes homines.
+<verse eid="TIT 3:2" /><verse style="v" number="3" sid="TIT 3:3" />Eramus enim quondam etiam nos stulti, infideles, errantes, servientes concupiscentiis et voluptatibus variis, in malitia et invidia transigentes <char style="add">vitam,</char> odiosi, odio alii alios habentes. <verse eid="TIT 3:3" /><verse style="v" number="4" sid="TIT 3:4" />Quando vero benignitas et amor hominum apparuit Salvatoris nostri Dei,
+<verse eid="TIT 3:4" /><verse style="v" number="5" sid="TIT 3:5" />non ex operibus, quae <char style="add">facta</char> in iustitia, quae fecimus nos, sed iuxta suam misericordiam salvavit nos per lavacrum regenerationis et renovationis Spiritus Sancti, <verse eid="TIT 3:5" /><verse style="v" number="6" sid="TIT 3:6" />quem effudit super nos opulenter per Iesum Christum, servatorem nostrum,
+<verse eid="TIT 3:6" /><verse style="v" number="7" sid="TIT 3:7" />ut iustificati ipsius gratia haeredes simus secundum spem vitae aeternae.
+<verse eid="TIT 3:7" /><verse style="v" number="8" sid="TIT 3:8" />Fidelis <char style="add">hic est</char> sermo, et circa haec volo te confirmari, ut curent bonis operibus praeire ii, qui crediderunt Deo: haec sunt bona et utilia hominibus.<verse eid="TIT 3:8" /></para>
+  <para style="s1">Inutiles quaestiones et haeretici vitandi</para>
+  <para style="p"><verse style="v" number="9" sid="TIT 3:9" />Stultas autem quaestiones, et genealogias, et contentiones, et pugnas legales cohibe: sunt enim inutiles et vanae.
+<verse eid="TIT 3:9" /><verse style="v" number="10" sid="TIT 3:10" />Haereticum hominem post unam et alteram admonitionem vita;
+<verse eid="TIT 3:10" /><verse style="v" number="11" sid="TIT 3:11" />sciens, quod perversus factus sit talis, et peccet ita, ut sit per seipsum condemnatus.<verse eid="TIT 3:11" /></para>
+  <para style="s1">Mandata et salutationes finales</para>
+  <para style="p"><verse style="v" number="12" sid="TIT 3:12" />Quando misero Artemam ad te aut Tychicum, operam da, ut venias ad me in Nicopolim: ibi enim constitui hybernare.
+<verse eid="TIT 3:12" /><verse style="v" number="13" sid="TIT 3:13" />Zenam legisperitum et Apollo studiose deduc, ut nihil illis desit.
+<verse eid="TIT 3:13" /><verse style="v" number="14" sid="TIT 3:14" />Discant vero etiam nostrates, bonis operibus praeire, in necessarios usus; ut non sint infrugiferi.<verse eid="TIT 3:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="TIT 3:15" />Salutant te, qui mecum <char style="add">sunt</char> omnes. Saluta eos, qui diligunt nos in fide. Gratia <char style="add">sit</char> cum omnibus vobis. Amen.</para>
+  <para style="m" vid="TIT 3:15">Ad Titum, qui primus Cretensium ecclesiae episcopus ordinatus fuit, scripta est, e Nicopoli Macedoniae. <verse eid="TIT 3:15" /></para>
+  <chapter eid="TIT 3" /></usx>

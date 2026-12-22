@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="COL">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Ad Colossenses</para>
+  <para style="toc1">Epistola Pauli ad Colossenses</para>
+  <para style="toc2">Ad Colossenses</para>
+  <para style="toc3">COL</para>
+  <para style="mt1">AD COLOSSENSES EPISTOLA PAULI</para>
+  <chapter style="c" number="1" sid="COL 1" />
+  <para style="cd">Partes habet duas. I. Est inscriptio epistolae cum votiva apprecatione. a v. 1. II. Est captatio benevolentiae, comprehendens (1.) apostolicam gratiarum actionem pro fide Colossensium. a v. 3. (2.) apostolicas preces pro iisdem. a v. 9. (3.) apostolicum munus praedicandi Christi. a v. 23.</para>
+  <para style="s1">Inscriptio epistolae et salutatio</para>
+  <para style="p"><verse style="v" number="1" sid="COL 1:1" />Paulus, apostolus Iesu Christi per voluntatem Dei, et Timotheus frater,
+<verse eid="COL 1:1" /><verse style="v" number="2" sid="COL 1:2" />Iis, qui in Colossis, sanctis et fidelibus fratribus in Christo: gratia vobis et pax a Deo Patre nostro, et Domino Iesu Christo.<verse eid="COL 1:2" /></para>
+  <para style="s1">Gratiarum actio pro fide Colossensium</para>
+  <para style="p"><verse style="v" number="3" sid="COL 1:3" />Gratias agimus Deo et Patri Domini nostri Iesu Christi, semper pro vobis precantes,
+<verse eid="COL 1:3" /><verse style="v" number="4" sid="COL 1:4" />ex quo audivimus fidem vestram in Christo Iesu, et dilectionem, quae <char style="add">est</char> erga omnes sanctos, <verse eid="COL 1:4" /><verse style="v" number="5" sid="COL 1:5" />propter spem repositam vobis in caelis, quam prius audivistis in verbo veritatis evangelii;
+<verse eid="COL 1:5" /><verse style="v" number="6" sid="COL 1:6" />quod praesens est apud vos, sicut et in toto mundo, et est fructificans, sicut etiam in vobis, a qua die audivistis et cognovistis gratiam Dei in veritate;
+<verse eid="COL 1:6" /><verse style="v" number="7" sid="COL 1:7" />sicut etiam didicistis ab Epaphra dilecto conservo nostro, qui est fidelis pro vobis diaconus Christi,
+<verse eid="COL 1:7" /><verse style="v" number="8" sid="COL 1:8" />qui etiam manifestavit nobis vestram dilectionem in Spiritu.<verse eid="COL 1:8" /></para>
+  <para style="s1">Preces apostoli pro Colossensibus</para>
+  <para style="p"><verse style="v" number="9" sid="COL 1:9" />Propterea etiam nos, a qua die audivimus, non cessamus pro vobis orare et petere, ut impleamini cognitione voluntatis ipsius in omni sapientia et intelligentia spirituali,
+<verse eid="COL 1:9" /><verse style="v" number="10" sid="COL 1:10" />ut a vos ambuletis digne Domino ad omnem complacentiam, in omni opere bono fructificantes et crescentes in cognitionem Dei,
+<verse eid="COL 1:10" /><verse style="v" number="11" sid="COL 1:11" />omni robore corroborati, iuxta robur gloriae ipsius, in omnem patientiam et longanimitatem, cum gaudio
+<verse eid="COL 1:11" /><verse style="v" number="12" sid="COL 1:12" />gratias agentes Patri, qui idoneos fecit nos in partem sortis sanctorum in luce;
+<verse eid="COL 1:12" /><verse style="v" number="13" sid="COL 1:13" />qui eripuit nos e potestate tenebrarum, et transtulit in regnum Filii dilectionis suae,
+<verse eid="COL 1:13" /><verse style="v" number="14" sid="COL 1:14" />in quo habemus redemtionem per sanguinem ipsius, remissionem peccatorum;<verse eid="COL 1:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="COL 1:15" />qui est imago Dei invisibilis, primogenitus omnis creaturae,
+<verse eid="COL 1:15" /><verse style="v" number="16" sid="COL 1:16" />quia in ipso creata sunt omnia, quae in caelis, et quae super terra, visibilia et invisibilia, sive throni, sive dominationes, sive principatus sive potestates. Omnia per ipsum et in ipsum creata sunt,
+<verse eid="COL 1:16" /><verse style="v" number="17" sid="COL 1:17" />et ipse est ante omnia, et omnia in ipso subsistunt.
+<verse eid="COL 1:17" /><verse style="v" number="18" sid="COL 1:18" />Idemque est caput corporis ecclesiae; qui est principium, primogenitus ex mortuis, ut fieret in omnibus ipse primatum habens,
+<verse eid="COL 1:18" /><verse style="v" number="19" sid="COL 1:19" />quia in ipso complacuit omnem plenitudinem habitare
+<verse eid="COL 1:19" /><verse style="v" number="20" sid="COL 1:20" />et per ipsum reconciliare omnia in ipsum; qui pacem fecit per sanguinem crucis suae, per seipsum, sive ea, quae super terra, sive ea, quae in caelis.<verse eid="COL 1:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="COL 1:21" />Et vos, qui quondam abalienati eratis, et hostes mente in operibus malis,
+<verse eid="COL 1:21" /><verse style="v" number="22" sid="COL 1:22" />nunc tamen reconciliavit in corpore carnis suae per mortem, ut sisteret vos sanctos et maculae expertes, et inculpabiles coram se;<verse eid="COL 1:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="COL 1:23" />si modo manseritis in fide fundati et firmi, et non transmoti a spe evangelii, quod audivistis, quod praedicatum est in omni creatura, quae sub caelo, cuius factus sum ego Paulus minister.<verse eid="COL 1:23" /></para>
+  <para style="s1">Munus apostolicum praedicandi Christi</para>
+  <para style="p"><verse style="v" number="24" sid="COL 1:24" />Nunc gaudeo in passionibus meis pro vobis, et suppleo residua afflictionum Christi in carne mea pro corpore ipsius, quod est ecclesia;
+<verse eid="COL 1:24" /><verse style="v" number="25" sid="COL 1:25" />cuius factus sum ego minister iuxta dispensationem Dei, quae data est mihi in vos, ut impleam verbum Dei;
+<verse eid="COL 1:25" /><verse style="v" number="26" sid="COL 1:26" />mysterium <char style="add">scilicet</char> absconditum a seculis, et a generationibus, quod vero nunc revelatum est sanctis ipsius; <verse eid="COL 1:26" /><verse style="v" number="27" sid="COL 1:27" />quibus voluit Deus notum facere, quae <char style="add">sint</char> divitiae gloriae mysterii huius inter gentes, qui est Christus inter vos, spes gloriae; <verse eid="COL 1:27" /><verse style="v" number="28" sid="COL 1:28" />quem nos annunciamus, admonentes omnem hominem, et docentes omnem hominem in omni sapientia, ut sistamus omnem hominem perfectum in Christo Iesu;
+<verse eid="COL 1:28" /><verse style="v" number="29" sid="COL 1:29" />in quod etiam laboro, certans iuxta efficaciam ipsius operantem in me in potentia.<verse eid="COL 1:29" /></para>
+  <chapter eid="COL 1" />
+  <chapter style="c" number="2" sid="COL 2" />
+  <para style="cd">Partes habet duas. In I. continuatur et absolvitur captatio benevolentiae; et quidem a suo pro Colossensibus, et aliis fidelibus certamine et solicitudine. a v. 1. At II. est adhortatio ad cavendum seductores; tum in genere quosvis, tum in specie pseudoprophetas. a v. 6.</para>
+  <para style="s1">Sollicitudo et certamen Pauli pro fidelibus</para>
+  <para style="p"><verse style="v" number="1" sid="COL 2:1" />Volo enim vos scire, quantum certamen habeam pro vobis, et iis, qui in Laodicia, et quotquot non viderunt faciem meam in carne,
+<verse eid="COL 2:1" /><verse style="v" number="2" sid="COL 2:2" />ut consolationem habeant corda eorum, cohaerentium <char style="add">arcte</char> in dilectione, et in omnes divitias certitudinis intelligentiae, in cognitionem mysterii Dei et Patris, et Christi, <verse eid="COL 2:2" /><verse style="v" number="3" sid="COL 2:3" />in quo sunt omnes thesauri sapientiae et scientiae absconditi.
+<verse eid="COL 2:3" /><verse style="v" number="4" sid="COL 2:4" />Hoc vero dico, ut ne quis vos decipiat per suaviloquentiam.
+<verse eid="COL 2:4" /><verse style="v" number="5" sid="COL 2:5" />Licet enim carne absim, tamen spiritu vobiscum sum, gaudens et videns vestrum ordinem et fundamentum fidei in Christum vestrae.<verse eid="COL 2:5" /></para>
+  <para style="s1">Adhortatio ad cavendos seductores</para>
+  <para style="p"><verse style="v" number="6" sid="COL 2:6" />Quemadmodum itaque accepistis Christum Iesum Dominum, <char style="add">ita</char> in eo ambulate, <verse eid="COL 2:6" /><verse style="v" number="7" sid="COL 2:7" />radicati et superaedificati in ipso, et firmati in fide, sicut edocti estis, abundantes in ea cum gratiarum actione.<verse eid="COL 2:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="COL 2:8" />Videte, ne quis vos sit depraedans per philosophiam, et vanam fraudem, iuxta traditionem hominum, iuxta elementa mundi, et non secundum Christum;
+<verse eid="COL 2:8" /><verse style="v" number="9" sid="COL 2:9" />quia in ipso habitat omnis plenitudo divinitatis corporaliter,
+<verse eid="COL 2:9" /><verse style="v" number="10" sid="COL 2:10" />unde estis in ipso impleti, qui est caput omnis principatus et potestatis;
+<verse eid="COL 2:10" /><verse style="v" number="11" sid="COL 2:11" />in quo etiam circumcisi estis circumcisione non manu facta, per exutionem corporis peccatorum carnis, circumcisione <char style="add">nimirum</char> Christi; <verse eid="COL 2:11" /><verse style="v" number="12" sid="COL 2:12" />consepulti cum ipso in baptismate, in quo etiam una suscitati estis per fidem efficaciae Dei, qui suscitavit ipsum ex mortuis;
+<verse eid="COL 2:12" /><verse style="v" number="13" sid="COL 2:13" />et vos, cum essetis mortui in lapsibus et praeputio carnis vestrae, una vivificavit cum ipso, condonans vobis omnes lapsus;
+<verse eid="COL 2:13" /><verse style="v" number="14" sid="COL 2:14" />dum delevit, quod contra vos <char style="add">erat,</char> chirographum dogmatibus, quod erat contrarium vobis, et illud sustulit e medio, affigens illud cruci; <verse eid="COL 2:14" /><verse style="v" number="15" sid="COL 2:15" />exuens <char style="add">simul</char> principatus et potestates, ostentavit palam, triumphans de illis per seipsum.<verse eid="COL 2:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="COL 2:16" />Ne igitur vos quis iudicato in cibo, aut potu, aut in parte festi, aut novilunii, aut sabbatorum,
+<verse eid="COL 2:16" /><verse style="v" number="17" sid="COL 2:17" />quae sunt umbra futurorum, corpus autem Christi.
+<verse eid="COL 2:17" /><verse style="v" number="18" sid="COL 2:18" />Nemo vos depraemiet placens sibi in humilitate et cultu angelorum, in ea, quae non vidit, irruens, frustra inflatus mente carnis suae,
+<verse eid="COL 2:18" /><verse style="v" number="19" sid="COL 2:19" />et non tenens caput, ex quo totum corpus per iuncturas et vincula subministratum et compactum crescit in augmentum Dei.<verse eid="COL 2:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="COL 2:20" />Si itaque mortui estis cum Christo ab elementis mundi, quid, quasi viventes in mundo, dogmata facitis:
+<verse eid="COL 2:20" /><verse style="v" number="21" sid="COL 2:21" />“Ne tangas, neque gustes, neque contrectes,”
+<verse eid="COL 2:21" /><verse style="v" number="22" sid="COL 2:22" />quae sunt omnia in corruptionem abusu iuxta mandata et doctrinas hominum?
+<verse eid="COL 2:22" /><verse style="v" number="23" sid="COL 2:23" />Quae sunt praetextum quidem habentia sapientiae in voluntario cultu et humilitate, cum non parcunt corpori, ita ut honorem dent aliquem ad sufficientiam carnis.<verse eid="COL 2:23" /></para>
+  <chapter eid="COL 2" />
+  <chapter style="c" number="3" sid="COL 3" />
+  <para style="cd">Partes habet tres. I. Est adhortatio ad quaerendum superna, non terrena, a v. 1. II. Est informatio generalis vitae christianae, veterem hominem deponendo, et novum induendo secundum imprimis partes virtutum nominatas, cum rationibus, a v. 5. III. Specialis vitae informatio. (1.) quoad officium uxorum. (2.) maritorum. (3.) liberorum. (4.) parentum. (5.) servorum. a v. 18. (6.) dominorum. Cap. IV. v. 1.</para>
+  <para style="s1">Adhortatio ad quaerenda superna</para>
+  <para style="p"><verse style="v" number="1" sid="COL 3:1" />Si igitur consurrexistis cum Christo, quae sursum sunt, quaerite, ubi Christus est in dextra Dei sedens;
+<verse eid="COL 3:1" /><verse style="v" number="2" sid="COL 3:2" />quae sursum sunt sapite, non quae super terra.
+<verse eid="COL 3:2" /><verse style="v" number="3" sid="COL 3:3" />Mortui enim estis, et vita vestra abscondita est cum Christo in Deo!
+<verse eid="COL 3:3" /><verse style="v" number="4" sid="COL 3:4" />Quando Christus manifestabitur, vita nostra, tunc etiam vos cum ipso manifestabimini in gloria.<verse eid="COL 3:4" /></para>
+  <para style="s1">Depositio veteris hominis et indutio novi</para>
+  <para style="p"><verse style="v" number="5" sid="COL 3:5" />Mortificate itaque membra vestra, quae super terra <char style="add">sunt,</char> scortationem <char style="add">nimirum,</char> immunditiem, passionem, concupiscentiam malam, et avaritiam, quae est idololatria, <verse eid="COL 3:5" /><verse style="v" number="6" sid="COL 3:6" />propter quae venit ira Dei super filios incredulitatis;
+<verse eid="COL 3:6" /><verse style="v" number="7" sid="COL 3:7" />in quibus etiam vos ambulastis quondam, quando vivebatis in iis.
+<verse eid="COL 3:7" /><verse style="v" number="8" sid="COL 3:8" />Nunc autem deponite etiam vos omnia: iram, excandescentiam, malitiam, blasphemiam, turpiloquium ex ore vestro;
+<verse eid="COL 3:8" /><verse style="v" number="9" sid="COL 3:9" />ne mentimini contra vos invicem, exuentes veterem hominem cum actionibus eius,
+<verse eid="COL 3:9" /><verse style="v" number="10" sid="COL 3:10" />et induentes novum, qui renovatur in cognitionem secundum imaginem eius, qui creat illum;
+<verse eid="COL 3:10" /><verse style="v" number="11" sid="COL 3:11" />ubi non est Graecus et Iudaeus, circumcisio et praeputium, barbarus, Scytha, servus, liber, sed omnia et in omnibus Christus.<verse eid="COL 3:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="COL 3:12" />Induite ergo, ut electi Dei sancti et dilecti, viscera miserationum, benignitatem, humilitatem, mansuetudinem, longanimitatem;
+<verse eid="COL 3:12" /><verse style="v" number="13" sid="COL 3:13" />ita ut vos invicem toleretis, et condonetis vobis ipsis, si quis contra alterum habeat querelam. Sicut Christus condonavit vobis, sic etiam vos;<verse eid="COL 3:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="COL 3:14" />super autem omnia haec <char style="add">induite</char> dilectionem, quae est vinculum perfectionis. <verse eid="COL 3:14" /><verse style="v" number="15" sid="COL 3:15" />Et pax Dei imperato in cordibus vestris, in quam etiam vocati estis in uno corpore; et grati estote.
+<verse eid="COL 3:15" /><verse style="v" number="16" sid="COL 3:16" />Verbum Christi habitet in vobis opulenter, in omni sapientia, docentes et admonentes vos ipsos psalmis, et hymnis, et canticis spiritualibus, cum gratia canentes in cordibus vestris Domino;<verse eid="COL 3:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="COL 3:17" />et omne, quodcunque facitis verbo vel opere, omnia in nomine Domini Iesu, gratias agentes Deo et Patri per ipsum.<verse eid="COL 3:17" /></para>
+  <para style="s1">Praecepta de officiis domesticis</para>
+  <para style="p"><verse style="v" number="18" sid="COL 3:18" />Uxores, subicite vos propriis maritis, sicut convenit, in Domino.<verse eid="COL 3:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="COL 3:19" />Mariti, diligite uxores, et ne acerbi estote contra eas.<verse eid="COL 3:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="COL 3:20" />Liberi, obedite parentibus, iuxta omnia; hoc enim acceptum est Domino.<verse eid="COL 3:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="COL 3:21" />Patres, ne ad iram provocate liberos vestros, ut non despondeant animum.<verse eid="COL 3:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="COL 3:22" />Servi, obedite iuxta omnia, iis, qui <char style="add">sunt</char> secundum carnem, dominis, non ad oculum servitiis, quasi hominibus placentes, sed in simplicitate cordis, timentes Deum. <verse eid="COL 3:22" /><verse style="v" number="23" sid="COL 3:23" />Et omne, quodcunque feceritis, ex anima operamini, tanquam Domino, et non hominibus,
+<verse eid="COL 3:23" /><verse style="v" number="24" sid="COL 3:24" />scientes, quod a Domino accepturi sitis retributionem hereditatis. Domino enim Christo servitis;
+<verse eid="COL 3:24" /><verse style="v" number="25" sid="COL 3:25" />qui vero iniuriam fecerit, portabit, quo iniuriam fecerit, et non est acceptio personarum.<verse eid="COL 3:25" /></para>
+  <chapter eid="COL 3" />
+  <chapter style="c" number="4" sid="COL 4" />
+  <para style="cd">Partes habet duas. I. Supplet informationem vitae christianae specialem: quoad (1.) officium erga apostolum doctorem. a v. 2. (2.) erga extraneos. v. 5. 6. II. Continet epilogum epistolae. In quo (1.) fit remissio ad Tychicum et Onesimum. v 7. 8. 9. (2.) salutantur Colossenses ab Aristarcho, Marco, iusto, Epaphra, Luca et cetera (3.) dantur mandata Colossensibus et Archippo. (4.) clauditur epistola voto. a v. 10.</para>
+  <para style="s1">Officium dominorum erga servos</para>
+  <para style="p"><verse style="v" number="1" sid="COL 4:1" />Domini, iustitiam et aequitatem servis praestate, scientes quod etiam vos habeatis Dominum in caelis.<verse eid="COL 4:1" /></para>
+  <para style="s1">Adhortatio ad orationem pro apostolo</para>
+  <para style="p"><verse style="v" number="2" sid="COL 4:2" />Precibus inhaerete, vigilantes in iis cum gratiarum actione,
+<verse eid="COL 4:2" /><verse style="v" number="3" sid="COL 4:3" />orantes simul etiam pro nobis, ut Deus aperiat nobis ianuam verbi, ad loquendum mysterium Christi, propter quod etiam vinctus sum,
+<verse eid="COL 4:3" /><verse style="v" number="4" sid="COL 4:4" />ut manifestem illud, ut oportet me loqui.<verse eid="COL 4:4" /></para>
+  <para style="s1">Conversatio sapiens erga extraneos</para>
+  <para style="p"><verse style="v" number="5" sid="COL 4:5" />Cum sapientia ambulate erga eos, qui foris, tempus redimentes.
+<verse eid="COL 4:5" /><verse style="v" number="6" sid="COL 4:6" />Sermo vester semper <char style="add">fiat</char> cum gratia, sale conditus, ut sciatis quomodo oporteat vos unicuique respondere.<verse eid="COL 4:6" /></para>
+  <para style="s1">Missio Tychici et Onesimi</para>
+  <para style="p"><verse style="v" number="7" sid="COL 4:7" />Quae ad me, omnia nota faciet vobis Tychicus, dilectus frater et fidelis minister ac conservus in Domino,
+<verse eid="COL 4:7" /><verse style="v" number="8" sid="COL 4:8" />quem misi ad vos in hoc ipsum, ut cognoscat ea, quae ad vos <char style="add">attinent,</char> et consoletur corda vestra, <verse eid="COL 4:8" /><verse style="v" number="9" sid="COL 4:9" />cum Onesimo, fideli et dilecto fratre, qui est ex vobis; omnia vobis nota facient, quae hic <char style="add">aguntur.</char><verse eid="COL 4:9" /></para>
+  <para style="s1">Salutationes et mandata apostoli</para>
+  <para style="p"><verse style="v" number="10" sid="COL 4:10" />Salutat vos Aristarchus, concaptivus meus, et Marcus nepos Barnabae (de quo accepistis mandata: si venerit ad vos, suscipite illum),
+<verse eid="COL 4:10" /><verse style="v" number="11" sid="COL 4:11" />et Iesus, dictus Iustus, qui sunt ex circumcisione; hi soli cooperarii pro regno Dei, qui facti sunt mihi solatio.<verse eid="COL 4:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="COL 4:12" />Salutat vos Epaphras, qui ex vobis, servus Christi, semper certans pro vobis in precibus, ut stetis perfecti et impleti omni voluntate Dei.
+<verse eid="COL 4:12" /><verse style="v" number="13" sid="COL 4:13" />Testimonium enim do ipsi, quod habeat zelum multum pro vobis, et iis, qui in Laodicia, et iis, qui in Hierapoli.
+<verse eid="COL 4:13" /><verse style="v" number="14" sid="COL 4:14" />Salutat vos Lucas, medicus dilectus, et Demas.
+<verse eid="COL 4:14" /><verse style="v" number="15" sid="COL 4:15" />Salutate eos, qui in Laodicia, fratres, et Nympham, et, quae in domo illius, ecclesiam.
+<verse eid="COL 4:15" /><verse style="v" number="16" sid="COL 4:16" />Et quando lecta fuerit apud vos haec epistola, facite, ut etiam in Laodicensium ecclesia legatur, et eam, quae ex Laodicia, ut etiam vos legatis.
+<verse eid="COL 4:16" /><verse style="v" number="17" sid="COL 4:17" />Et dicite Archippo: “Cura ministerium, quod accepisti in Domino, ut illud impleas.”<verse eid="COL 4:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="COL 4:18" />Salutatio mea manu Pauli. Mementote meorum vinculorum. Gratia <char style="add">sit</char> vobiscum, amen. Ad Colossenses scripta est Roma per Tychicum et Onesimum.<verse eid="COL 4:18" /></para>
+  <chapter eid="COL 4" /></usx>

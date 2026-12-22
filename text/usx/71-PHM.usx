@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="PHM">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Ad Philemonem</para>
+  <para style="toc1">Epistola Pauli ad Philemonem</para>
+  <para style="toc2">Ad Philemonem</para>
+  <para style="toc3">PHM</para>
+  <para style="mt1">EPISTOLA PAULI AD PHILEMONEM</para>
+  <chapter style="c" number="1" sid="PHM 1" />
+  <para style="cd">Partes haec epistola habet sex. I. Est inscriptio ac salutatio. a v. 1. II. Gratiarum actio pro profectibus inprimis in charitatis officio erga fratres. a v. 4. In III. commendat Philemoni Onesimum. a v. 8. In IV. rationem reddit, cur hunc miserit ipsi. a v. 13. In V. pro eodem spondet. a v. 18. Claudit in VI. spe adventus sui, et salutationibus. votoque. a v. 22.</para>
+  <para style="s1">Inscriptio et salutatio</para>
+  <para style="p"><verse style="v" number="1" sid="PHM 1:1" />Paulus vinctus Iesu Christi, et Timotheus frater, Philemoni dilecto et cooperario nostro
+<verse eid="PHM 1:1" /><verse style="v" number="2" sid="PHM 1:2" />et Apphiae dilectae, et Archippo commilitoni nostro, et ei, quae in domo tua, ecclesiae:
+<verse eid="PHM 1:2" /><verse style="v" number="3" sid="PHM 1:3" />gratia vobis et pax a Deo Patre nostro et Domino Iesu Christo.<verse eid="PHM 1:3" /></para>
+  <para style="s1">Gratiarum actio pro fide et caritate Philemonis</para>
+  <para style="p"><verse style="v" number="4" sid="PHM 1:4" />Gratias ago Deo meo, semper mentionem tui faciens in precibus meis,
+<verse eid="PHM 1:4" /><verse style="v" number="5" sid="PHM 1:5" />audiens tuum amorem et fidem, quam habes in Dominum Iesum et erga omnes sanctos,
+<verse eid="PHM 1:5" /><verse style="v" number="6" sid="PHM 1:6" />ut communio fidei tuae efficax fiat in cognitione omnis boni, quod in vobis est, erga Christum Iesum.
+<verse eid="PHM 1:6" /><verse style="v" number="7" sid="PHM 1:7" />Gratiam namque habemus multam et consolationem super amore tuo, quia viscera sanctorum refocillata sunt per te, frater.<verse eid="PHM 1:7" /></para>
+  <para style="s1">Commendatio Onesimi ad Philemonem</para>
+  <para style="p"><verse style="v" number="8" sid="PHM 1:8" />Quare licet multam in Christo confidentiam habeam praecipiendi tibi, quod <char style="add">te</char> decet, <verse eid="PHM 1:8" /><verse style="v" number="9" sid="PHM 1:9" />propter <char style="add">tamen</char> amorem potius adhortor, <char style="add">et oro,</char> qui talis sum, sicut Paulus, senex, nunc vero etiam vinctus Iesu Christi. <verse eid="PHM 1:9" /><verse style="v" number="10" sid="PHM 1:10" />Hortor <char style="add">itaque</char> te de meo filio, quem generavi in vinculis meis, Onesimum <char style="add">inquam,</char> <verse eid="PHM 1:10" /><verse style="v" number="11" sid="PHM 1:11" />quondam tibi inutilem, nunc autem mihi et tibi perutilem,
+<verse eid="PHM 1:11" /><verse style="v" number="12" sid="PHM 1:12" />quem remisi. Tu vero eum, hoc est, mea viscera, suscipe.<verse eid="PHM 1:12" /></para>
+  <para style="s1">Ratio cur Onesimus remissus sit</para>
+  <para style="p"><verse style="v" number="13" sid="PHM 1:13" />Quem ego voluissem apud me ipsum retinere, ut pro te ministraret mihi in vinculis evangelii;
+<verse eid="PHM 1:13" /><verse style="v" number="14" sid="PHM 1:14" />sed sine tua sententia nihil volui facere, ne velut per coactionem bonum tuum fieret, sed ex libertate.
+<verse eid="PHM 1:14" /><verse style="v" number="15" sid="PHM 1:15" />Forte enim propter hoc separavit se ad horam, ut aeternum eum haberes,
+<verse eid="PHM 1:15" /><verse style="v" number="16" sid="PHM 1:16" />non amplius ut servum, sed plus quam servum, fratrem dilectum, maxime mihi, quanto magis vero tibi in carne et in Domino.<verse eid="PHM 1:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="PHM 1:17" />Si ergo me habes pro consorte, suscipe eum sicut me.<verse eid="PHM 1:17" /></para>
+  <para style="s1">Sponsio Pauli pro Onesimo</para>
+  <para style="p"><verse style="v" number="18" sid="PHM 1:18" />Si vero quid iniuriae tibi fecit aut debet, hoc mihi imputa.
+<verse eid="PHM 1:18" /><verse style="v" number="19" sid="PHM 1:19" />Ego Paulus scripsi manu mea, ego satisfaciam, ut non dicam tibi quod teipsum mihi insuper debeas.
+<verse eid="PHM 1:19" /><verse style="v" number="20" sid="PHM 1:20" />Omnino, frater, ego te fruar in Domino; refocilla viscera mea in Domino.<verse eid="PHM 1:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="PHM 1:21" />Fretus obedientia tua scripsi tibi, sciens quod ultra id quod dico facturus sis.<verse eid="PHM 1:21" /></para>
+  <para style="s1">Spes adventus, salutationes et votum</para>
+  <para style="p"><verse style="v" number="22" sid="PHM 1:22" />Simul vero etiam praepara mihi hospitium, spero namque fore ut per preces vestras ex gratia reddar vobis.<verse eid="PHM 1:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="PHM 1:23" />Salutant te Epaphras, concaptivus meus in Christo Iesu,
+<verse eid="PHM 1:23" /><verse style="v" number="24" sid="PHM 1:24" />Marcus, Aristarchus, Demas, Lucas, cooperarii mei.<verse eid="PHM 1:24" /></para>
+  <para style="p"><verse style="v" number="25" sid="PHM 1:25" />Gratia Domini nostri Iesu Christi <char style="add">sit</char> cum spiritu vestro. Amen.</para>
+  <para style="m" vid="PHM 1:25">Ad Philemonem scripta est Roma per Onesimum servum. <verse eid="PHM 1:25" /></para>
+  <chapter eid="PHM 1" /></usx>

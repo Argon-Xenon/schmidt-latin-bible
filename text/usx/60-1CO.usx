@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="1CO">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">I ad Corinthios</para>
+  <para style="toc1">Epistola I. ad Corinthios</para>
+  <para style="toc2">I ad Corinthios</para>
+  <para style="toc3">1CO</para>
+  <para style="mt1">EPISTOLA I. AD CORINTHIOS</para>
+  <chapter style="c" number="1" sid="1CO 1" />
+  <para style="cd">Hoc diligenter in hac epistola notandum, quod apostolus in ea certa quaedam puncta seu quaestiones tractet: prout vel a Corinthiis proposita sunt, vel apostolo visum est, e g. de schismate iudiciorum, de doctoribus ecclesiae, de incestuoso, de litibus forensibus, ac caelibatu et cetera quae res partitionem et resolutionem nonnihil difficiliorem reddit. Huius cap. I. partes esse possunt quinque. I. Habet inscriptionem et salutationem. a v. 1. II. Gratiarum actionem apud Deum pro illuminatione in fide Christi larga. a v. 4. In III. Apostolus schisma Corinthiorum super doctoribus ecclesiae, quodnam sit, proponit. a v. 10. In IV. illud arguit absurditatis, quasi Christus divisus, aut doctores, non ministri, sed autores fidei sint. a v. 13. In V. exponit, quid veri doctores ecclesiae sint; scilicet evangelizantes, non sapientiam huius mundi, sed stultitiam Dei mundo visam, de cruce Christi. a v. 17.</para>
+  <para style="s1">Inscriptio et salutatio</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 1:1" />Paulus, vocatus apostolus Iesu Christi per voluntatem Dei, et Sosthenes frater,
+<verse eid="1CO 1:1" /><verse style="v" number="2" sid="1CO 1:2" />Ecclesiae Dei, quae est in Corinthi, sanctificatis in Christo Iesu, vocatis sanctis, cum omnibus invocantibus nomen Domini nostri Iesu Christi, in omni loco tum illorum, tum nostro:
+<verse eid="1CO 1:2" /><verse style="v" number="3" sid="1CO 1:3" />Gratia vobis et pax a Deo Patre nostro, et Domino Iesu Christo.<verse eid="1CO 1:3" /></para>
+  <para style="s1">Gratiarum actio pro illuminatione in Christo</para>
+  <para style="p"><verse style="v" number="4" sid="1CO 1:4" />Gratias ago Deo meo semper pro vobis, super gratia Dei data vobis in Christo Iesu,
+<verse eid="1CO 1:4" /><verse style="v" number="5" sid="1CO 1:5" />Quod in omni divites facti estis in ipso, in omni verbo, et omni cognitione,
+<verse eid="1CO 1:5" /><verse style="v" number="6" sid="1CO 1:6" />Sicut testimonium Christi confirmatum est in vobis,
+<verse eid="1CO 1:6" /><verse style="v" number="7" sid="1CO 1:7" />Ita ut vos non indigeatis ullo dono, expectantes revelationem Domini nostri Iesu Christi;
+<verse eid="1CO 1:7" /><verse style="v" number="8" sid="1CO 1:8" />Qui confirmabit vos etiam usque ad finem, irreprehensibiles in die Domini nostri Iesu Christi.
+<verse eid="1CO 1:8" /><verse style="v" number="9" sid="1CO 1:9" />Fidelis <char style="add">est</char> Deus, per quem vocati estis in communionem Filii ipsius Iesu Christi Domini nostri.<verse eid="1CO 1:9" /></para>
+  <para style="s1">Schisma Corinthiorum de doctoribus ecclesiae</para>
+  <para style="p"><verse style="v" number="10" sid="1CO 1:10" />Hortor vero vos, fratres, per nomen Domini nostri Iesu Christi, ut idem dicatis omnes, et non sint inter vos schismata, sitis vero coagmentati in eodem animo, et in eadem sententia.
+<verse eid="1CO 1:10" /><verse style="v" number="11" sid="1CO 1:11" />Manifestatum enim mihi est de vobis, fratres mei, ab iis, qui Chloes, quod contentiones inter vos sint.
+<verse eid="1CO 1:11" /><verse style="v" number="12" sid="1CO 1:12" />Dico vero hoc, quod quilibet vestrum dicit: “Ego quidem sum Pauli,” “Ego vero Apollo,” “Ego vero Cephae,” “Ego vero Christi.”<verse eid="1CO 1:12" /></para>
+  <para style="s1">Absurditas schismatis quasi Christus divisus sit</para>
+  <para style="p"><verse style="v" number="13" sid="1CO 1:13" />Divisus ne est Christus? Num Paulus crucifixus est pro vobis? Aut <char style="add">num</char> in nomen Pauli baptizati estis? <verse eid="1CO 1:13" /><verse style="v" number="14" sid="1CO 1:14" />Gratias ago Deo, quod neminem vestrum baptizavi, nisi Crispum et Gaium,
+<verse eid="1CO 1:14" /><verse style="v" number="15" sid="1CO 1:15" />Ne quis dicat, quod in nomen meum baptizaverim.
+<verse eid="1CO 1:15" /><verse style="v" number="16" sid="1CO 1:16" />Baptizavi tamen etiam Stephanae domum; caeterum non novi, si quem alium baptizaverim.<verse eid="1CO 1:16" /></para>
+  <para style="s1">Praedicatio crucis contra sapientiam mundi</para>
+  <para style="p"><verse style="v" number="17" sid="1CO 1:17" />Non enim misit me Christus ad baptizandum, sed ad evangelizandum; non in sapientia sermonis, ut non evacuetur crux Christi.
+<verse eid="1CO 1:17" /><verse style="v" number="18" sid="1CO 1:18" />Sermo enim, qui crucis, iis quidem, qui pereunt, stultitia est; iis vero, qui servantur, nobis, virtus Dei est.
+<verse eid="1CO 1:18" /><verse style="v" number="19" sid="1CO 1:19" />Scriptum enim est: “Perdam sapientiam sapientum, et intelligentiam intelligentium reiciam.”<verse eid="1CO 1:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="1CO 1:20" />Ubi sapiens? Ubi scriba? Ubi disputator seculi huius? Nonne stultam fecit Deus sapientiam mundi huius?
+<verse eid="1CO 1:20" /><verse style="v" number="21" sid="1CO 1:21" />Quia enim in sapientia Dei non cognovit mundus per sapientiam Deum, complacuit Deo per stultitiam praeconii salvare credentes.
+<verse eid="1CO 1:21" /><verse style="v" number="22" sid="1CO 1:22" />Quoniam et Iudaei signum petunt, et Graeci sapientiam quaerunt,
+<verse eid="1CO 1:22" /><verse style="v" number="23" sid="1CO 1:23" />Nos vero praedicamus Christum crucifixum, Iudaeis quidem scandalum, Graecis vero stultitiam;
+<verse eid="1CO 1:23" /><verse style="v" number="24" sid="1CO 1:24" />Ipsis autem vocatis, tam Iudaeis quam Graecis, Christum Dei virtutem et Dei sapientiam;
+<verse eid="1CO 1:24" /><verse style="v" number="25" sid="1CO 1:25" />Quia stultum Dei sapientius hominibus est, et infirmum Dei validius hominibus est.<verse eid="1CO 1:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="1CO 1:26" />Videte enim vocationem vestram, fratres; quod non multi sapientes iuxta carnem, non multi potentes, non multi nobiles;
+<verse eid="1CO 1:26" /><verse style="v" number="27" sid="1CO 1:27" />Sed stulta huius mundi elegit Deus, ut sapientes pudefaciat; et infirma mundi elegit Deus, ut pudefaciat valida;
+<verse eid="1CO 1:27" /><verse style="v" number="28" sid="1CO 1:28" />Et ignobilia mundi, et comtemta elegit Deus, et ea quae non sunt, ut ea, quae sunt, abroget,
+<verse eid="1CO 1:28" /><verse style="v" number="29" sid="1CO 1:29" />Ut non glorietur ulla caro coram ipso.
+<verse eid="1CO 1:29" /><verse style="v" number="30" sid="1CO 1:30" />Ex ipso vero vos estis in Christo Iesu, qui factus est nobis sapientia a Deo, et iustitia, et sanctificatio, et redemtio,
+<verse eid="1CO 1:30" /><verse style="v" number="31" sid="1CO 1:31" />Ut, sicut scriptum est: “Qui gloriatur, in Domino glorietur.”<verse eid="1CO 1:31" /></para>
+  <chapter eid="1CO 1" />
+  <chapter style="c" number="2" sid="1CO 2" />
+  <para style="cd">Pergit in materia de schismate super doctoribus, et cum cap. I. tandem exposuerit, quod veri doctores sint, qui non sapientiam et sermones huius mundi, sed stultitiam Dei mundo visam de cruce Christi evangelizant, rem nunc exemplo suae praxeos illustrat. Partes caput duas habet. In I. Apostolus suam praxin recenset, quod non praedicaverit, nisi Iesum Christum crucifixum, non verbis eruditis, sed demonstratione Spiritus. a v. 1. In II. ostendit, hanc quidem videri, non sapientiam, sed stultitiam; revera tamen esse divinam sapientiam, mundo stulto incomprehensibilem. a v. 6.</para>
+  <para style="s1">Praedicatio Christi crucifixi in demonstratione Spiritus</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 2:1" />Caeterum ego, quando veni ad vos, fratres, veni non iuxta excellentiam sermonis aut sapientiae, annuntians vobis testimonium Dei.
+<verse eid="1CO 2:1" /><verse style="v" number="2" sid="1CO 2:2" />Non enim iudicavi scire quicquam inter vos, nisi Iesum Christum, et hunc crucifixum.
+<verse eid="1CO 2:2" /><verse style="v" number="3" sid="1CO 2:3" />Insuper ego in infirmitate, et in timore, et in tremore multo eram apud vos,
+<verse eid="1CO 2:3" /><verse style="v" number="4" sid="1CO 2:4" />Sermo etiam meus, et praeconium meum non <char style="add">fuit</char> in persuasoriis humanae sapientiae verbis, sed in demonstratione Spiritus et virtutis, <verse eid="1CO 2:4" /><verse style="v" number="5" sid="1CO 2:5" />Ut fides vestra non esset <char style="add">fundata</char> in sapientia hominum, sed in virtute Dei.<verse eid="1CO 2:5" /></para>
+  <para style="s1">Divina sapientia per Spiritum revelata</para>
+  <para style="p"><verse style="v" number="6" sid="1CO 2:6" />Sapientiam tamen loquimur inter perfectos, sapientiam vero non seculi huius, neque principum seculi huius, qui abrogantur;
+<verse eid="1CO 2:6" /><verse style="v" number="7" sid="1CO 2:7" />Sed loquimur sapientiam Dei in mysterio, absconditam, quam praedestinavit Deus ante secula in gloriam nostram,
+<verse eid="1CO 2:7" /><verse style="v" number="8" sid="1CO 2:8" />Quam nemo principum seculi huius cognovit; si enim cognovissent, non Dominum gloriae crucifixissent.
+<verse eid="1CO 2:8" /><verse style="v" number="9" sid="1CO 2:9" />Sed, sicut scriptum est: “Quae oculus non vidit, et auris non audivit, et super cor hominis non ascenderunt, quae praeparavit Deus iis, qui diligunt ipsum.”<verse eid="1CO 2:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="1CO 2:10" />Nobis vero Deus revelavit per Spiritum suum; Spiritus enim omnia scrutatur, etiam profunda Dei.
+<verse eid="1CO 2:10" /><verse style="v" number="11" sid="1CO 2:11" />Quis enim novit hominum ea, quae hominis sunt, nisi spiritus hominis, qui in ipso <char style="add">est?</char> Sic etiam ea, quae Dei <char style="add">sunt,</char> nemo novit, nisi Spiritus Dei. <verse eid="1CO 2:11" /><verse style="v" number="12" sid="1CO 2:12" />Nos vero non spiritum mundi accepimus, sed Spiritum, qui ex Deo <char style="add">est,</char> ut sciamus ea, quae a Deo donata sunt nobis; <verse eid="1CO 2:12" /><verse style="v" number="13" sid="1CO 2:13" />Quae etiam loquimur, non doctis humanae sapientiae verbis, sed doctis Spiritus Sancti, spiritualibus spiritualia componentes.
+<verse eid="1CO 2:13" /><verse style="v" number="14" sid="1CO 2:14" />Animalis autem homo non suscipit ea, quae <char style="add">sunt</char> Spiritus Dei: stultitia enim illi sunt, et non potest scire, quia spiritualiter diiudicantur; <verse eid="1CO 2:14" /><verse style="v" number="15" sid="1CO 2:15" />Spiritualis vero diiudicat quidem omnia; ipse vero a nemine diiudicatur.
+<verse eid="1CO 2:15" /><verse style="v" number="16" sid="1CO 2:16" />Quis namque novit mentem Domini, qui confirmaturus sit ipsum? Nos vero mentem Christi habemus.<verse eid="1CO 2:16" /></para>
+  <chapter eid="1CO 2" />
+  <chapter style="c" number="3" sid="1CO 3" />
+  <para style="cd">Pergit in eadem materia, et ostendit apostolus, ipsum officium ministrorum ecclesiae esse in se quidem unum, in quo omnes pares; sed tamen discrimen esse, ratione functionum circa obiecta, donorum, laborum, praemiorum. Partes huius capitis sunt quatuor. In I. est discrimen obiectorum, partim adhuc carnalium, partim spiritualium: cum quibus ideo diversimode procedendum. a v. 1. In II. ostenditur officii paritas sub Deo a v. 5. In III. laborum et donorum discrimen: dum unus fundamentum ponit, alter superaedificat. v. 10. In IV. est discrimen praemiorum; tum fundamentum ponentium, tum superaedificantium, tum fundamentum evertentium. a v. 11. apud Deum, iuxta sapientiam non huius mundi, sed Dei. a v. 18.</para>
+  <para style="s1">Corinthii carnales et infantes in Christo</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 3:1" />Praeterea ego, fratres, non poteram loqui vobiscum, ut spiritualibus, sed ut carnalibus, ut infantibus in Christo.
+<verse eid="1CO 3:1" /><verse style="v" number="2" sid="1CO 3:2" />Lac vobis dedi bibere, et non cibum; nondum enim poteratis. Imo neque adhuc potestis,
+<verse eid="1CO 3:2" /><verse style="v" number="3" sid="1CO 3:3" />Adhuc enim carnales estis. Ubi enim inter vos zelus, et contentio, et dissensus, nonne <char style="add">hactenus</char> carnales estis, et secundum hominem ambulatis? <verse eid="1CO 3:3" /><verse style="v" number="4" sid="1CO 3:4" />Quando enim dicit quis: “Ego quidem Pauli,” alter vero: “Ego sum Apollo,” nonne carnales estis?<verse eid="1CO 3:4" /></para>
+  <para style="s1">Officii paritas ministrorum sub Deo</para>
+  <para style="p"><verse style="v" number="5" sid="1CO 3:5" />Quis ergo est Paulus? Quis vero Apollo? Nisi ministri, per quos credidistis, et sicut unicuique Dominus dedit.
+<verse eid="1CO 3:5" /><verse style="v" number="6" sid="1CO 3:6" />Ego plantavi, Apollo irrigavit, sed Deus crescere fecit;
+<verse eid="1CO 3:6" /><verse style="v" number="7" sid="1CO 3:7" />Quare neque qui plantat, est aliquid, neque qui irrigat, sed qui crescere facit, Deus.
+<verse eid="1CO 3:7" /><verse style="v" number="8" sid="1CO 3:8" />Qui vero plantat, et qui rigat, unum sunt; unusquisque vero propriam mercedem accipiet iuxta proprium laborem.
+<verse eid="1CO 3:8" /><verse style="v" number="9" sid="1CO 3:9" />Dei enim sumus cooperarii: Dei agricultura, Dei aedificatio estis.<verse eid="1CO 3:9" /></para>
+  <para style="s1">Discrimen laborum et donorum in aedificando</para>
+  <para style="p"><verse style="v" number="10" sid="1CO 3:10" />Iuxta gratiam Dei datam mihi, ut sapiens architectus, fundamentum posui; alius vero superaedificat. Unusquisque autem videat, quomodo superaedificet;<verse eid="1CO 3:10" /></para>
+  <para style="s1">Discrimen praemiorum et sapientia Dei</para>
+  <para style="p"><verse style="v" number="11" sid="1CO 3:11" />Fundamentum enim aliud nemo potest ponere, praeter positum, quod est Iesus Christus.
+<verse eid="1CO 3:11" /><verse style="v" number="12" sid="1CO 3:12" />Si vero quis superaedificat super fundamentum hoc aurum, argentum, lapides pretiosos, lignum, fenum, stipulam,
+<verse eid="1CO 3:12" /><verse style="v" number="13" sid="1CO 3:13" />Uniuscuiusque opus manifestum fiet. Dies enim manifestabit, quia per ignem revelabitur. Et uniuscuiusque opus, cuiusmodi sit, ignis probabit.
+<verse eid="1CO 3:13" /><verse style="v" number="14" sid="1CO 3:14" />Si cuius opus manserit, quod superaedificavit, mercedem accipiet;
+<verse eid="1CO 3:14" /><verse style="v" number="15" sid="1CO 3:15" />Si cuius opus comburetur, damnum habebit: Ipse tamen salvabitur, ita vero tanquam per ignem.<verse eid="1CO 3:15" /></para>
+  <para style="p"><verse style="v" number="16" sid="1CO 3:16" />Nonne scitis, quod templum Dei sitis, et Spiritus Dei habitet in vobis?
+<verse eid="1CO 3:16" /><verse style="v" number="17" sid="1CO 3:17" />Si quis templum Dei perdiderit, perdet eum Deus; templum enim Dei sanctum est, qui vos estis.<verse eid="1CO 3:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="1CO 3:18" />Nemo seipsum decipito; si quis videtur sibi sapiens esse inter vos in seculo hoc, stultus fiat, ut sit sapiens.
+<verse eid="1CO 3:18" /><verse style="v" number="19" sid="1CO 3:19" />Nam sapientia huius mundi, stultitia apud Deum est. Scriptum enim est: “Qui deprehendit sapientes in astutia ipsorum”;
+<verse eid="1CO 3:19" /><verse style="v" number="20" sid="1CO 3:20" />Et iterum: “Dominus cognoscit cogitationes sapientum, quod sint vanae.”
+<verse eid="1CO 3:20" /><verse style="v" number="21" sid="1CO 3:21" />Nemo itaque glorietur in hominibus. Omnia enim vestra sunt,
+<verse eid="1CO 3:21" /><verse style="v" number="22" sid="1CO 3:22" />Sive Paulus, sive Apollo, sive Cephas, sive mundus, sive vita, sive mors, sive praesentia, sive futura: omnia vestra sunt,
+<verse eid="1CO 3:22" /><verse style="v" number="23" sid="1CO 3:23" />Vos autem Christi; Christus autem Dei.<verse eid="1CO 3:23" /></para>
+  <chapter eid="1CO 3" />
+  <chapter style="c" number="4" sid="1CO 4" />
+  <para style="cd">Continuat adhuc materiam de doctoribus ecclesiae: Partes habet autem quatuor. In I. docetur sanum de doctoribus iudicium. v. 1. 2. In II. Apostolus ad se applicat. a v. 3. In III. iniquum et temerarium de doctoribus suis iudicium Corinthiorum redarguit falso fere. a v. 6. In IV. contra homines inflatos agit, quasi apostolus non venturus. a v. 18.</para>
+  <para style="s1">Sanum iudicium de ministris Christi</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 4:1" />Sic nos reputet homo, tanquam ministros Christi, et oeconomos mysteriorum Dei.
+<verse eid="1CO 4:1" /><verse style="v" number="2" sid="1CO 4:2" />At, quod reliquum, requiritur in oeconomis, ut fidelis quis inveniatur.<verse eid="1CO 4:2" /></para>
+  <para style="s1">Paulus a solo Domino iudicandus</para>
+  <para style="p"><verse style="v" number="3" sid="1CO 4:3" />Mihi vero pro minimo est, ut a vobis iudicer, aut ab humana die; imo neque meipsum iudico;
+<verse eid="1CO 4:3" /><verse style="v" number="4" sid="1CO 4:4" />nihil enim mihi ipsi conscius sum, sed non in hoc iustificatus sum: qui vero me iudicat, Deus est!
+<verse eid="1CO 4:4" /><verse style="v" number="5" sid="1CO 4:5" />Quare ne ante tempus quid iudicate, donec veniat Dominus, qui etiam illuminabit occulta tenebrarum, et manifestabit consilia cordium; et tunc laus obtinget unicuique a Deo.<verse eid="1CO 4:5" /></para>
+  <para style="s1">Temerarium Corinthiorum iudicium redargutum</para>
+  <para style="p"><verse style="v" number="6" sid="1CO 4:6" />Haec vero, fratres, transfiguravi in meipsum et Apollo propter vos, ut in nobis discatis, non supra id, quod scriptum est, sapere, ut ne unus super uno inflemini contra alterum.
+<verse eid="1CO 4:6" /><verse style="v" number="7" sid="1CO 4:7" />Quis enim te discernit? Quid vero habes, quod non accepisti? Si vero etiam accepisti, quid gloriaris, quasi is, qui non accepit?<verse eid="1CO 4:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="1CO 4:8" />Iam saturati estis, iam ditati estis, sine nobis regnastis; utinam vero regnassetis, ut etiam nos vobiscum conregnassemus.
+<verse eid="1CO 4:8" /><verse style="v" number="9" sid="1CO 4:9" />Videtur enim mihi, quod Deus nos apostolos extremos demonstraverit, tanquam morti addictos, quia theatrum facti sumus mundo, et angelis et hominibus.
+<verse eid="1CO 4:9" /><verse style="v" number="10" sid="1CO 4:10" />Nos stulti <char style="add">sumus</char> propter Christum, vos vero prudentes in Christo; nos infirmi, vos autem validi; vos honorati, nos autem inhonorati. <verse eid="1CO 4:10" /><verse style="v" number="11" sid="1CO 4:11" />Usque ad praesentem horam et esurimus, et sitimus, et nudi agimus, et colaphis excipimur, et sine sede sumus,
+<verse eid="1CO 4:11" /><verse style="v" number="12" sid="1CO 4:12" />et laboramus, operantes propriis manibus; conviciis affecti, benedicimus; persecutionem patientes, sustinemus;
+<verse eid="1CO 4:12" /><verse style="v" number="13" sid="1CO 4:13" />blasphemiis excepti, precamur; quasi purgamenta mundi facti sumus, omnium quisquiliae usque nunc.<verse eid="1CO 4:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="1CO 4:14" />Non pudore afficiens vos scribo haec, sed ut liberos meos dilectos adhortor;
+<verse eid="1CO 4:14" /><verse style="v" number="15" sid="1CO 4:15" />etsi enim decies mille paedagogos habeatis in Christo, non tamen multos patres, nam in Christo Iesu per evangelium ego vos generavi.
+<verse eid="1CO 4:15" /><verse style="v" number="16" sid="1CO 4:16" />Hortor itaque vos: imitatores mei estote!
+<verse eid="1CO 4:16" /><verse style="v" number="17" sid="1CO 4:17" />Propter hoc misi vobis Timotheum, qui est filius meus dilectus et fidelis in Domino, qui vos commonefaciet de viis meis in Christo, sicut ubique in omni ecclesia doceo.<verse eid="1CO 4:17" /></para>
+  <para style="s1">Monitio contra inflatos de adventu Pauli</para>
+  <para style="p"><verse style="v" number="18" sid="1CO 4:18" />Quasi non venturus sim vero ego ad vos, inflati quidam facti sunt;
+<verse eid="1CO 4:18" /><verse style="v" number="19" sid="1CO 4:19" />sed veniam cito ad vos, si Dominus voluerit, et cognoscam non sermonem inflatorum, sed virtutem:
+<verse eid="1CO 4:19" /><verse style="v" number="20" sid="1CO 4:20" />non enim in sermone <char style="add">est</char> regnum Dei, sed in virtute. <verse eid="1CO 4:20" /><verse style="v" number="21" sid="1CO 4:21" />Quid vultis? cum virgane venire debeo ad vos, an cum amore, et spiritu mansuetudinis?<verse eid="1CO 4:21" /></para>
+  <chapter eid="1CO 4" />
+  <chapter style="c" number="5" sid="1CO 5" />
+  <para style="cd">Finita materia schismatis super doctoribus ecclesiae, apostolus ad secundum punctum pergit; quod est de homine incestuoso. Partes caput quatuor habet. In I. habetur factum incestuosi. v. 1. In II. facti poena, excommunicatio: a Corinthiis quidem male neglecta. v. 2. ab apostolo autem facta. a v. 3. In III. Excommunicationis ratio et fundamentum. a v. 6. In IV. limitatio et discrimen additur. a v. 9.</para>
+  <para style="s1">Factum incestuosi inter Corinthios</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 5:1" />Omnino auditur inter vos scortatio, et talis quidem scortatio, qualis neque inter gentes nominatur, ut uxorem aliquis patris habeat.<verse eid="1CO 5:1" /></para>
+  <para style="s1">Excommunicatio incestuosi ab apostolo decreta</para>
+  <para style="p"><verse style="v" number="2" sid="1CO 5:2" />Vos interea inflati estis, et non potius luxistis, ut tolleretur e medio vestri, qui factum hoc patravit?<verse eid="1CO 5:2" /></para>
+  <para style="p"><verse style="v" number="3" sid="1CO 5:3" />Ego quidem enim, tanquam absens corpore, praesens autem spiritu, iam iudicavi quasi praesens, eum, qui sic hoc patravit,
+<verse eid="1CO 5:3" /><verse style="v" number="4" sid="1CO 5:4" />in nomine Domini nostri Iesu Christi, cum congregati fueritis vos, et spiritus meus, cum potestate Domini nostri Iesu Christi,
+<verse eid="1CO 5:4" /><verse style="v" number="5" sid="1CO 5:5" />tradere talem Satanae in perditionem carnis, ut spiritus salvetur in die Domini Iesu.<verse eid="1CO 5:5" /></para>
+  <para style="s1">Ratio excommunicationis et expurgatio veteris fermenti</para>
+  <para style="p"><verse style="v" number="6" sid="1CO 5:6" />Non bona est gloriatio vestra. Annon scitis, quod parvum fermentum totam massam fermentet?
+<verse eid="1CO 5:6" /><verse style="v" number="7" sid="1CO 5:7" />Expurgate igitur vetus fermentum, ut sitis nova massa, sicut estis infermentati. Nam etiam Pascha nostrum pro nobis oblatum est Christus!
+<verse eid="1CO 5:7" /><verse style="v" number="8" sid="1CO 5:8" />Quare feriemur, non in fermento antiquo, neque in fermento malitiae et improbitatis, sed in azymis sinceritatis et veritatis.<verse eid="1CO 5:8" /></para>
+  <para style="s1">Limitatio de non commiscendo cum scortatoribus</para>
+  <para style="p"><verse style="v" number="9" sid="1CO 5:9" />Scripsi vobis in epistola: Ne commisceamini scortatoribus.
+<verse eid="1CO 5:9" /><verse style="v" number="10" sid="1CO 5:10" />Quod omnino non de scortatoribus mundi huius, aut avaris, aut raptoribus, aut idololatris <char style="add">scripsi:</char> quoniam deberetis e mundo exire! <verse eid="1CO 5:10" /><verse style="v" number="11" sid="1CO 5:11" />Iam vero scripsi vobis, ne commisceamini, si quis, qui frater nominatur, <char style="add">fuerit</char> aut scortator, aut avarus, aut idololatra, aut calumniator, aut ebriosus, aut rapax; cum tali neque simul comedite. <verse eid="1CO 5:11" /><verse style="v" number="12" sid="1CO 5:12" />Quid enim ad me, eos qui foris <char style="add">sunt,</char> iudicare? Nonne eos, qui intus <char style="add">sunt,</char> iudicatis? <verse eid="1CO 5:12" /><verse style="v" number="13" sid="1CO 5:13" />Eos vero, qui foris <char style="add">sunt,</char> Deus iudicat. Quare tollite malum ex vobis ipsis!<verse eid="1CO 5:13" /></para>
+  <chapter eid="1CO 5" />
+  <chapter style="c" number="6" sid="1CO 6" />
+  <para style="cd">Novum punctum, de litibus forensibus Christianorum coram iudicibus incredulis cum scandalo. Ubi I. Casus seu factum. v. 1. II. Redargutio per argumenta. a v. 2. III. Exceptionis a rebus mediis sumtae solutio, per instantiam a corpore humano eiusque usu et abusu. a v. 12.</para>
+  <para style="s1">Lites Christianorum coram infidelibus</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 6:1" />Audetne aliquis vestrum, negotium habens contra alterum, iudicari ab iniustis, et non a sanctis?<verse eid="1CO 6:1" /></para>
+  <para style="s1">Redargutio litium inter fratres</para>
+  <para style="p"><verse style="v" number="2" sid="1CO 6:2" />Nonne scitis, quod sancti mundum iudicaturi sint? Quod si a vobis iudicatur mundus, indigni estis iudiciorum minimorum?
+<verse eid="1CO 6:2" /><verse style="v" number="3" sid="1CO 6:3" />Nonne scitis, quod angelos iudicaturi simus, ergone nec, quae ad victum?
+<verse eid="1CO 6:3" /><verse style="v" number="4" sid="1CO 6:4" />Iudicia quidem igitur, quae victum spectant, si habeatis, qui in ecclesia vilipenduntur, eos <char style="add">ad iudicium</char> sedere facitis? <verse eid="1CO 6:4" /><verse style="v" number="5" sid="1CO 6:5" />Ad pudorem vestrum dico! Adeone non est inter vos sapiens, ne unus quidem, qui possit diiudicare inter fratrem suum?
+<verse eid="1CO 6:5" /><verse style="v" number="6" sid="1CO 6:6" />Sed frater contra fratrem suum iudicatur, hocque ab infidelibus?
+<verse eid="1CO 6:6" /><verse style="v" number="7" sid="1CO 6:7" />Iam quidem igitur omnino defectus inter vos est, quod iudicia habetis vobiscum ipsis! Quare non potius iniuriam patimini? Quare non potius damnum patimini?
+<verse eid="1CO 6:7" /><verse style="v" number="8" sid="1CO 6:8" />Sed vos iniuriam facitis, et damnum infertis, et haec fratribus!<verse eid="1CO 6:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="1CO 6:9" />Aut, annon scitis, quod iniusti regnum Dei pro haereditate non possidebunt? Ne errate: neque scortatores, neque idololatrae, neque moechi, neque molles, neque concumbentes cum maribus,
+<verse eid="1CO 6:9" /><verse style="v" number="10" sid="1CO 6:10" />neque fures, neque avari, neque ebriosi, neque calumniatores, neque raptores regnum Dei in haereditatem possidebunt.
+<verse eid="1CO 6:10" /><verse style="v" number="11" sid="1CO 6:11" />Et haec quidam eratis. Sed abluti estis, sed sanctificati estis, et iustificati estis, in nomine Domini Iesu, et per Spiritum Dei nostri!<verse eid="1CO 6:11" /></para>
+  <para style="s1">Usus corporis et fuga scortationis</para>
+  <para style="p"><verse style="v" number="12" sid="1CO 6:12" />“Omnia mihi licent! .” Sed non omnia prosunt. “Omnia mihi licent! .” Sed ego non sub potestatem redigar a quoquam.
+<verse eid="1CO 6:12" /><verse style="v" number="13" sid="1CO 6:13" />“Cibi ventri, et venter cibis! .” Sed Deus et hunc et illos abrogabit. Corpus vero non scortationi <char style="add">debetur</char> sed Domino, et Dominus corpori <char style="add">Dominus est.</char> <verse eid="1CO 6:13" /><verse style="v" number="14" sid="1CO 6:14" />Deus vero et Dominum resuscitavit, et vos resuscitabit per potentiam suam.
+<verse eid="1CO 6:14" /><verse style="v" number="15" sid="1CO 6:15" />Annon scitis, quod corpora vestra membra Christi sint? Ergone auferre licet mihi membra Christi, et facere scorti membra? Absit!
+<verse eid="1CO 6:15" /><verse style="v" number="16" sid="1CO 6:16" />Aut annon scitis, quod qui adhaeret scorto, unum corpus <char style="add">cum eo</char> sit? “Erunt enim, inquit, duo in carnem unam .” <verse eid="1CO 6:16" /><verse style="v" number="17" sid="1CO 6:17" />Qui vero adhaeret Deo, unus spiritus est.
+<verse eid="1CO 6:17" /><verse style="v" number="18" sid="1CO 6:18" />Fugite scortationem! Omne peccatum, quod fecerit homo, extra corpus est; qui vero scortatur, in proprium corpus peccat.
+<verse eid="1CO 6:18" /><verse style="v" number="19" sid="1CO 6:19" />Aut annon scitis, quod corpus vestrum templum Spiritus, qui in vobis, Sancti sit, quem habetis a Deo, et non sitis vestrum ipsorum?
+<verse eid="1CO 6:19" /><verse style="v" number="20" sid="1CO 6:20" />Emti enim estis pretio! Glorificate itaque Deum corpore vestro, et spiritu vestro, quae sunt Dei.<verse eid="1CO 6:20" /></para>
+  <chapter eid="1CO 6" />
+  <chapter style="c" number="7" sid="1CO 7" />
+  <para style="cd">Continet punctum quartum de caelibatu et nuptiis, iuxta v. 1. Partes autem habet quinque. In I. est generalis sententia et regula apostoli. a v. 1. II. Specialis de non nuptis et viduis. a v.8. III. De nuptis: inprimis ut non separentur. a v.10. IV. De virginibus. a v. 25. V. De viris iterum. a v. 39.</para>
+  <para style="s1">Regula apostoli de coniugio et caelibatu</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 7:1" />Caeterum de quibus scripsistis mihi: bonum <char style="add">est</char> homini <char style="add">quidem</char> mulierem non tangere; <verse eid="1CO 7:1" /><verse style="v" number="2" sid="1CO 7:2" />propter tamen scortationes <char style="add">vitandas,</char> quilibet suam ipsius uxorem habeto, et quaelibet proprium virum habeto. <verse eid="1CO 7:2" /><verse style="v" number="3" sid="1CO 7:3" />Uxori maritus debitam benevolentiam reddito; similiter vero etiam uxor marito.
+<verse eid="1CO 7:3" /><verse style="v" number="4" sid="1CO 7:4" />Uxor proprii corporis potestatem non habet, sed maritus; similiter vero etiam maritus proprii corporis potestatem non habet, sed uxor.
+<verse eid="1CO 7:4" /><verse style="v" number="5" sid="1CO 7:5" />Ne defraudate vos invicem, nisi aliquando ex consensu ad tempus, ut vacetis ieiunio et precibus; et rursus in unum convenite, ne tentet vos Satanas propter intemperantiam vestram.<verse eid="1CO 7:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="1CO 7:6" />Hoc vero dico ex concessione, non ex praecepto.
+<verse eid="1CO 7:6" /><verse style="v" number="7" sid="1CO 7:7" />Velim enim <char style="add">quidem</char> omnes homines esse, sicut me ipsum; sed quilibet proprium donum habet ex Deo: unus quidem sic, alter vero sic.<verse eid="1CO 7:7" /></para>
+  <para style="s1">Praecepta de non nuptis et viduis</para>
+  <para style="p"><verse style="v" number="8" sid="1CO 7:8" />Caelibibus autem et viduis dico: Bonum illis est, si maneant sicut ego;
+<verse eid="1CO 7:8" /><verse style="v" number="9" sid="1CO 7:9" />quod si non continent, matrimonium ineunto. Melius namque est matrimonium inire, quam uri.<verse eid="1CO 7:9" /></para>
+  <para style="s1">Praecepta de coniugatis non dirimendis</para>
+  <para style="p"><verse style="v" number="10" sid="1CO 7:10" />Iis vero, qui in matrimonio sunt, praecipio, non ego, sed Dominus, uxorem a marito non separari;
+<verse eid="1CO 7:10" /><verse style="v" number="11" sid="1CO 7:11" />si vero etiam separet se, maneto caelebs, aut marito reconcilietur; maritum itidem uxorem non dimittere.<verse eid="1CO 7:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="1CO 7:12" />Reliquis vero ego dico, non Dominus: Si quis frater uxorem habet infidelem, et haec consenserit habitare cum ipso, ne dimittito eam;
+<verse eid="1CO 7:12" /><verse style="v" number="13" sid="1CO 7:13" />etiam uxor, quae habet maritum infidelem, et ipse consenserit habitare cum ea, ne dimittito illum.
+<verse eid="1CO 7:13" /><verse style="v" number="14" sid="1CO 7:14" />Sanctificatus enim est maritus infidelis per uxorem, et sanctificata est uxor infidelis per maritum. Alioqui liberi vestri immundi essent; iam autem sancti sunt.
+<verse eid="1CO 7:14" /><verse style="v" number="15" sid="1CO 7:15" />Quod si infidelis separet se, separet se. Non servituti addictus est frater aut soror in talibus; in pacem vero vocavit nos Deus.
+<verse eid="1CO 7:15" /><verse style="v" number="16" sid="1CO 7:16" />Quid enim scis, mulier, num maritum salvatura sis? Aut quid scis, marite, num uxorem salvam facturus sis?<verse eid="1CO 7:16" /></para>
+  <para style="p"><verse style="v" number="17" sid="1CO 7:17" />Nisi sicut unicuique distribuit Deus, sicut unumquemque vocavit Dominus, sic ambulato; atque sic in ecclesiis omnibus ordino.<verse eid="1CO 7:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="1CO 7:18" />Circumcisus <char style="add">si</char> quis vocatus est? Ne attrahat <char style="add">praeputium.</char> In praeputio <char style="add">si</char> quis vocatus est? Ne circumciditor. <verse eid="1CO 7:18" /><verse style="v" number="19" sid="1CO 7:19" />Circumcisio <char style="add">enim</char> nihil est, et praeputium nihil est, sed observatio mandatorum Dei. <verse eid="1CO 7:19" /><verse style="v" number="20" sid="1CO 7:20" />Quilibet in vocatione, <char style="add">in</char> qua vocatus est, in ea maneto. <verse eid="1CO 7:20" /><verse style="v" number="21" sid="1CO 7:21" />Servus <char style="add">si</char> vocatus es? Ne tibi curae esto; quod si tamen potes liber fieri, potius utere. <verse eid="1CO 7:21" /><verse style="v" number="22" sid="1CO 7:22" />Qui enim in Domino vocatus est servus, libertinus est Domini; similiter etiam qui liber vocatus est, servus Christi est.
+<verse eid="1CO 7:22" /><verse style="v" number="23" sid="1CO 7:23" />Pretio emti estis; ne reddimini servi hominum.
+<verse eid="1CO 7:23" /><verse style="v" number="24" sid="1CO 7:24" />Quilibet, in quo vocatus est, fratres, in eo maneto apud Deum.<verse eid="1CO 7:24" /></para>
+  <para style="s1">Consilium de virginibus</para>
+  <para style="p"><verse style="v" number="25" sid="1CO 7:25" />De virginibus porro praeceptum Domini non habeo; consilium autem do, tanquam misericordiam consecutus a Domino, ut fidelis sim.
+<verse eid="1CO 7:25" /><verse style="v" number="26" sid="1CO 7:26" />Arbitror itaque hoc bonum esse propter praesentem necessitatem, quod bonum <char style="add">sit</char> homini, ut ita sit. <verse eid="1CO 7:26" /><verse style="v" number="27" sid="1CO 7:27" />Alligatus <char style="add">si</char> es uxori? Ne quaere solvi. Solutus <char style="add">si</char> es a muliere? Ne quaere uxorem. <verse eid="1CO 7:27" /><verse style="v" number="28" sid="1CO 7:28" />Quod si tamen matrimonium iniveris, non peccaveris; et si nupserit virgo, non peccaverit. Afflictionem quidem carni habebunt tales. Ego vero vobis pepercerim.
+<verse eid="1CO 7:28" /><verse style="v" number="29" sid="1CO 7:29" />Hoc vero dico, fratres, tempus contractum est; reliquum est, ut etiam habentes uxores, <char style="add">sint</char> quasi non habentes, <verse eid="1CO 7:29" /><verse style="v" number="30" sid="1CO 7:30" />et flentes, quasi non flentes, gaudentes quoque quasi non gaudentes, et ementes quasi non possidentes,
+<verse eid="1CO 7:30" /><verse style="v" number="31" sid="1CO 7:31" />utentes item mundo hoc, quasi non abutentes; transit namque habitus mundi huius.<verse eid="1CO 7:31" /></para>
+  <para style="p"><verse style="v" number="32" sid="1CO 7:32" />Volo vero <char style="add">etiam</char> vos sine curis esse. Caelebs curat ea, quae <char style="add">sunt</char> Domini <char style="add">tantum,</char> quomodo placeat Domino; <verse eid="1CO 7:32" /><verse style="v" number="33" sid="1CO 7:33" />qui vero matrimonium iniit, curat <char style="add">quoque</char> quae mundi <char style="add">sunt,</char> quomodo placeat uxori, <char style="add">ita simile</char> discrimen est uxoris et virginis. <verse eid="1CO 7:33" /><verse style="v" number="34" sid="1CO 7:34" /><char style="add">Scilicet</char> innupta curat ea, quae Domini <char style="add">sunt,</char> ut sit sancta et corpore et spiritu; quae vero nupsit, curat <char style="add">etiam</char> quae <char style="add">sunt</char> mundi, quomodo placeat marito. <verse eid="1CO 7:34" /><verse style="v" number="35" sid="1CO 7:35" />Hoc vero ad vestrum ipsorum commodum dico, non ut laqueum vobis iniciam. Sed ad id, quod decentius est, et ut magis vacetis Domino sine distractione.<verse eid="1CO 7:35" /></para>
+  <para style="p"><verse style="v" number="36" sid="1CO 7:36" />Si quis vero putaverit, indecens esse virgini suae, si sit supra maturitatem, et sic debet fieri, quod voluerit, facito; non peccat: nubant.
+<verse eid="1CO 7:36" /><verse style="v" number="37" sid="1CO 7:37" />Qui vero stat firmus in corde, nec habet necessitatem, potestatem vero habet circa propriam voluntatem, et hoc iudicavit in corde suo, quod retinere velit suam virginem, bene facit.
+<verse eid="1CO 7:37" /><verse style="v" number="38" sid="1CO 7:38" />Quare qui nuptui dat, bene facit; qui vero non dat nuptui, melius facit.<verse eid="1CO 7:38" /></para>
+  <para style="s1">Viduae et secundae nuptiae</para>
+  <para style="p"><verse style="v" number="39" sid="1CO 7:39" />Uxor ligata est lege, quanto tempore vivit maritus eius; si vero obdormiverit maritus eius, libera erit, cui voluerit nubere, modo in Domino.
+<verse eid="1CO 7:39" /><verse style="v" number="40" sid="1CO 7:40" />Beatior tamen est, si sic manserit, iuxta meum consilium. Arbitror autem, quod ego etiam Spiritum Domini habeam.<verse eid="1CO 7:40" /></para>
+  <chapter eid="1CO 7" />
+  <chapter style="c" number="8" sid="1CO 8" />
+  <para style="cd">Incipit quintum punctum, de idolothytis, iuxta v. 1. Partes habet quinque. In I. praesupponitur ex fide de uno Deo, unoque Domino Iesu, idolum in mundo nihil esse. a v. 1. In II. distinguitur notitia hominum firmorum et infirmorum. a v. 17. III. De natura idolothytorum; quod sint in se res adiaphora, sicut quivis cibus. a v. 8. IV. Sententia apostoli; licere comedere, sed sine scandalo alterius. a v. 9. V. Sententiae ratio gravis. a v. 10.</para>
+  <para style="s1">Idolothyta et cognitio unius Dei</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 8:1" />Quod autem ad idolothyta: scimus, quod omnes cognitionem habeamus. <char style="add">Sed</char> scientia <char style="add">sola</char> inflat, dilectio autem <char style="add">accedens</char> aedificat. <verse eid="1CO 8:1" /><verse style="v" number="2" sid="1CO 8:2" />Si vero quis videtur sibi scire aliquid, nondum quicquam scit, sicut decet cognoscere;
+<verse eid="1CO 8:2" /><verse style="v" number="3" sid="1CO 8:3" />sed si quis amat Deum, hic cognitus est ab ipso.<verse eid="1CO 8:3" /></para>
+  <para style="p"><verse style="v" number="4" sid="1CO 8:4" />Quantum ergo ad comestionem idolothytorum: scimus, quod nihil <char style="add">sit</char> idolum in mundo, et quod nullus <char style="add">sit</char> Deus alius, nisi unus. <verse eid="1CO 8:4" /><verse style="v" number="5" sid="1CO 8:5" />Etsi enim sunt, qui dicuntur dii, sive in caelo, sive super terra: (sicut sunt <char style="add">tales</char> dii multi, et domini multi:) <verse eid="1CO 8:5" /><verse style="v" number="6" sid="1CO 8:6" />nobis tamen unus <char style="add">tantum verus</char> Deus <char style="add">est,</char> Pater, ex quo omnia, et nos in ipsum; et unus <char style="add">verus</char> Dominus Iesus Christus, per quem omnia, et nos per ipsum.<verse eid="1CO 8:6" /></para>
+  <para style="s1">Conscientia et notitia infirmorum</para>
+  <para style="p"><verse style="v" number="7" sid="1CO 8:7" />Verum non <char style="add">est</char> in omnibus cognitio. Sed quidam conscientia idoli usque nunc, quasi idolothytum comedunt, et conscientia eorum, quae infirma est, polluitur.<verse eid="1CO 8:7" /></para>
+  <para style="s1">Cibus in se res adiaphora</para>
+  <para style="p"><verse style="v" number="8" sid="1CO 8:8" />Iam vero cibus nos non commendat Deo; neque enim, si comedamus, meliores sumus, neque si non comedamus, deteriores sumus.<verse eid="1CO 8:8" /></para>
+  <para style="s1">Cavendum de offendiculo infirmorum</para>
+  <para style="p"><verse style="v" number="9" sid="1CO 8:9" />Videte vero, ne forte potestas vestra haec offendiculum fiat iis, qui infirmi sunt.<verse eid="1CO 8:9" /></para>
+  <para style="s1">Gravitas scandali erga fratrem infirmum</para>
+  <para style="p"><verse style="v" number="10" sid="1CO 8:10" />Si quis enim videat te, qui habes cognitionem, in idoleo <char style="add">aede idoli</char> accumbentem, nonne conscientia ipsius, cum infirma sit, aedificabitur, ut idolothytum comedat? <verse eid="1CO 8:10" /><verse style="v" number="11" sid="1CO 8:11" />Atque <char style="add">sic</char> peribit infirmus frater per cognitionem tuam, pro quo Christus mortuus est! <verse eid="1CO 8:11" /><verse style="v" number="12" sid="1CO 8:12" />Ita vero si peccatis contra fratres, et vulneratis eorum conscientiam infirmam, in Christum peccatis.<verse eid="1CO 8:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="1CO 8:13" />Quapropter si cibus scandalizat fratrem meum, non comedam carnes in aeternum, ne fratrem meum scandalizem.<verse eid="1CO 8:13" /></para>
+  <chapter eid="1CO 8" />
+  <chapter style="c" number="9" sid="1CO 9" />
+  <para style="cd">Pergit in eadem materia de idolothytis ita, ut doceat, quod, licet quaedam res sint liberae et licitae, sicut idolothyta, in quibusdam casibus bonum vel necessarium etiam sit, iis abstinere. Partes capitis sunt quatuor. In I. dat apostolus in se et Barnaba exempla de uxoribus et salariis. a v. 1. In II. applicat, istis se tamen abstinuisse. a v. 12. cum omnino licuisset. v. 18. In III. probat, bene et recte fecisse: ne sua potestate abuteretur, nec evangelio offendiculum poneret, sed magis promoveret. a v. 18. In IV. ponit se in exemplum, ut agatur, quemadmodum ipse egerit, dum omnibus omnia factus, et exemplum boni athletae secutus est. a v. 19.</para>
+  <para style="s1">Iura et potestas apostoli</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 9:1" />Nonne sum apostolus? Nonne sum liber? Nonne Iesum Christum Dominum nostrum vidi? Nonne opus meum vos estis in Domino?
+<verse eid="1CO 9:1" /><verse style="v" number="2" sid="1CO 9:2" />Si aliis non sum apostolus, vobis tamen sum; sigillum namque mei apostolatus vos estis in Domino.<verse eid="1CO 9:2" /></para>
+  <para style="p"><verse style="v" number="3" sid="1CO 9:3" />Mea defensio erga eos, qui me iudicant, haec est:
+<verse eid="1CO 9:3" /><verse style="v" number="4" sid="1CO 9:4" />Nonne habemus potestatem comedendi et bibendi?
+<verse eid="1CO 9:4" /><verse style="v" number="5" sid="1CO 9:5" />Nonne habemus potestatem sororem uxorem circumducendi, sicut etiam reliqui apostoli, et fratres Domini, etiamque Cephas?
+<verse eid="1CO 9:5" /><verse style="v" number="6" sid="1CO 9:6" />Aut solusne ego et Barnabas non habemus potestatem non operandi <char style="add">manibus?</char> <verse eid="1CO 9:6" /><verse style="v" number="7" sid="1CO 9:7" />Quis militat propriis sumtibus unquam? Quis plantat vineam, et ex fructu eius non comedit? Aut quis pascit gregem, et de lacte gregis non comedit?<verse eid="1CO 9:7" /></para>
+  <para style="p"><verse style="v" number="8" sid="1CO 9:8" />Num secundum hominem <char style="add">tantum</char> haec loquor? Aut annon etiam lex haec dicit? <verse eid="1CO 9:8" /><verse style="v" number="9" sid="1CO 9:9" />In Moysis enim lege scriptum est: “Non obturabis os bovi trituranti.” Num boves <char style="add">tantum</char> curae sunt Deo? <verse eid="1CO 9:9" /><verse style="v" number="10" sid="1CO 9:10" />Aut, <char style="add">nonne</char> propter nos omnino dicit? Propter nos enim scriptum est, quod sub spe debeat, qui arat, arare; et qui triturat spei suae particeps fieri, sub spe. <verse eid="1CO 9:10" /><verse style="v" number="11" sid="1CO 9:11" />Si nos vobis spiritualia sevimus, magnumne <char style="add">est,</char> si nos vestra carnalia metamus?<verse eid="1CO 9:11" /></para>
+  <para style="s1">Abstinentia apostoli a iure suo</para>
+  <para style="p"><verse style="v" number="12" sid="1CO 9:12" />Si alii potestatis vestrae participes fiunt, nonne magis nos? Attamen non usi sumus potestate hac, omnia potius toleramus, ut non impedimentum aliquod demus evangelio Christi.
+<verse eid="1CO 9:12" /><verse style="v" number="13" sid="1CO 9:13" />Annon scitis, quod, qui sacris operantur <char style="add">iuxta V. T.</char> ex sacro etiam comedant? <char style="add">Et</char> qui altari adsistunt, cum altari etiam portionem accipiant? <verse eid="1CO 9:13" /><verse style="v" number="14" sid="1CO 9:14" />Sic etiam Dominus ordinavit iis, qui evangelium praedicant, ut ex evangelio vivant.<verse eid="1CO 9:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="1CO 9:15" />Ego vero nullo usus sum horum. Non tamen scripsi haec, ut ita fiat erga me; bonum namque <char style="add">est</char> mihi potius mori, quam ut gloriationem meam aliquis vanam faciat. <verse eid="1CO 9:15" /><verse style="v" number="16" sid="1CO 9:16" />Si enim evangelizem, non est mihi gloriatio: necessitas enim mihi incumbit: vae vero mihi est, si non evangelizem!
+<verse eid="1CO 9:16" /><verse style="v" number="17" sid="1CO 9:17" />Si namque lubens hoc facio, mercedem habeo: sin invitus, oeconomia mihi concredita est.<verse eid="1CO 9:17" /></para>
+  <para style="s1">Evangelium sine sumptu praedicatum</para>
+  <para style="p"><verse style="v" number="18" sid="1CO 9:18" />Quae ergo mihi merces est? Ut, dum evangelizo, sine sumtu constituam evangelium Christi, ad hoc, ne abutar potestate mea in evangelio.<verse eid="1CO 9:18" /></para>
+  <para style="s1">Paulus omnibus omnia factus pro evangelio</para>
+  <para style="p"><verse style="v" number="19" sid="1CO 9:19" />Quamvis enim liber sum ab omnibus, omnibus meipsum servum feci, ut plures lucrifaciam.
+<verse eid="1CO 9:19" /><verse style="v" number="20" sid="1CO 9:20" />Unde factus sum Iudaeis, quasi Iudaeus, ut Iudaeos lucrifacerem: iis, qui sub lege <char style="add">sunt,</char> quasi sub lege <char style="add">essem,</char> ut eos, qui sub lege <char style="add">sunt,</char> lucrifacerem; <verse eid="1CO 9:20" /><verse style="v" number="21" sid="1CO 9:21" />iis, qui exleges, exlex: (cum non sim exlex Deo, sed in lege constitutus Christo,) ut lucrifacerem eos, qui extra legem;
+<verse eid="1CO 9:21" /><verse style="v" number="22" sid="1CO 9:22" />factus sum infirmis quasi infirmus, ut infirmos lucrifacerem. Omnibus factus sum omnia, ut omnino aliquos salvos facerem.
+<verse eid="1CO 9:22" /><verse style="v" number="23" sid="1CO 9:23" />Hoc autem facio propter evangelium, ut una particeps eius fiam.
+<verse eid="1CO 9:23" /><verse style="v" number="24" sid="1CO 9:24" />Nonne scitis, quod qui in stadio currunt, omnes quidem currant, unus vero accipiat brabeum? Ita currite, ut apprehendatis.
+<verse eid="1CO 9:24" /><verse style="v" number="25" sid="1CO 9:25" />Omnis autem, qui certat, in omnibus sibi temperat; isti quidem ergo, ut corruptibilem coronam accipiant, nos vero incorruptibilem.
+<verse eid="1CO 9:25" /><verse style="v" number="26" sid="1CO 9:26" />Ego itaque sic curro, quasi non dubio; sic pugno, quasi qui non aërem verberat:
+<verse eid="1CO 9:26" /><verse style="v" number="27" sid="1CO 9:27" />sed subigo corpus meum, et servum facio, ne forte aliis praedicans ipse reprobus fiam.<verse eid="1CO 9:27" /></para>
+  <chapter eid="1CO 9" />
+  <chapter style="c" number="10" sid="1CO 10" />
+  <para style="cd">Pergitur in materia de idolothytis. Partes quatuor sunt capitis. In I. Apostolus docet, cavendum esse peccatum in idolothytis, ob damnum peccatorum; qualia in Israelitis habeamus varia. a v. 1. In II. inculcat summum periculum, ne in communionem idololatriae et ipsius diaboli veniant temere. a v. 12. In III. applicat utilissimam regulam de adiaphoris. a v. 23. In IV. Corinthios instruit, quomodo hac in re prudenter se gerere debeant. a v. 25.</para>
+  <para style="s1">Exempla Israelitarum et cautio a peccatis</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 10:1" />Non volo vero vos ignorare, fratres, quod patres nostri omnes sub nube fuerint, et omnes per mare transiverint,
+<verse eid="1CO 10:1" /><verse style="v" number="2" sid="1CO 10:2" />et omnes in Moysen baptizati fuerint in nube et in mari,
+<verse eid="1CO 10:2" /><verse style="v" number="3" sid="1CO 10:3" />et omnes eandem escam spiritualem comederint,
+<verse eid="1CO 10:3" /><verse style="v" number="4" sid="1CO 10:4" />et omnes eundem potum spiritualem biberint. Bibebant enim ex spirituali comitante petra: petra autem erat Christus.
+<verse eid="1CO 10:4" /><verse style="v" number="5" sid="1CO 10:5" />At non in pluribus illorum complacuit Deo: prostrati enim sunt in deserto.<verse eid="1CO 10:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="1CO 10:6" />Haec vero typi nostri fuerunt, ut non simus appetitores malorum, sicut etiam isti concupiverunt.
+<verse eid="1CO 10:6" /><verse style="v" number="7" sid="1CO 10:7" />Neque reddimini idololatrae, sicut quidam illorum; quemadmodum scriptum: “Sedit populus ad comedendum et bibendum, et surrexerunt ad ludendum.”
+<verse eid="1CO 10:7" /><verse style="v" number="8" sid="1CO 10:8" />Neque scortemur, sicut quidam istorum scortati sunt, et ceciderunt in una die viginti tria millia.
+<verse eid="1CO 10:8" /><verse style="v" number="9" sid="1CO 10:9" />Neque tentemus Christum, sicut etiam quidam istorum tentarunt, et a serpentibus perierunt.
+<verse eid="1CO 10:9" /><verse style="v" number="10" sid="1CO 10:10" />Neque murmuremus, sicut etiam quidam istorum murmurarunt, et perierunt a perditore.
+<verse eid="1CO 10:10" /><verse style="v" number="11" sid="1CO 10:11" />Haec vero <char style="add">inquam</char> omnia typi evenerunt istis; scripta vero sunt ad nostram admonitionem, in quos fines seculorum occurrerunt.<verse eid="1CO 10:11" /></para>
+  <para style="s1">Periculum communionis cum daemonibus</para>
+  <para style="p"><verse style="v" number="12" sid="1CO 10:12" />Quare qui sibi videtur stare, videto, ne cadat.<verse eid="1CO 10:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="1CO 10:13" />Tentatio vos non excepit, nisi humana: fidelis vero est Deus, qui non sinet vos tentari supra <char style="add">id,</char> quod potestis, sed faciet cum tentatione etiam exitum, ut vos possitis sufferre.<verse eid="1CO 10:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="1CO 10:14" />Quapropter, dilecti mei, fugite ab idololatria.
+<verse eid="1CO 10:14" /><verse style="v" number="15" sid="1CO 10:15" />Tanquam prudentibus dico: iudicate vos, quod dico.
+<verse eid="1CO 10:15" /><verse style="v" number="16" sid="1CO 10:16" />Poculum benedictionis, cui benedicimus, nonne est communicatio sanguinis Christi? Quem panem frangimus, nonne communicatio corporis Christi est?
+<verse eid="1CO 10:16" /><verse style="v" number="17" sid="1CO 10:17" />Quia unus panis, unum corpus multi sumus: omnes enim ex uno pane participamus.
+<verse eid="1CO 10:17" /><verse style="v" number="18" sid="1CO 10:18" />Videte Israel secundum carnem: nonne qui comedunt sacrificia, participes altaris sunt?<verse eid="1CO 10:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="1CO 10:19" />Quid ergo dico? Quod idolum aliquid sit? Aut quod idolothytum aliquid sit?
+<verse eid="1CO 10:19" /><verse style="v" number="20" sid="1CO 10:20" /><char style="add">Non:</char> sed quod quae sacrificant gentes, daemoniis sacrificent, non autem Deo; non volo vero, vos participes daemoniorum fieri. <verse eid="1CO 10:20" /><verse style="v" number="21" sid="1CO 10:21" />Non potestis poculum Domini bibere, et poculum daemoniorum; non potestis mensae Domini participes fieri, et mensae daemoniorum.
+<verse eid="1CO 10:21" /><verse style="v" number="22" sid="1CO 10:22" />Aut provocabimus ne ad iram Dominum? Num fortiores ipso sumus?<verse eid="1CO 10:22" /></para>
+  <para style="s1">Regula christiana de adiaphoris</para>
+  <para style="p"><verse style="v" number="23" sid="1CO 10:23" />“Omnia mihi licent.” Sed non omnia conducunt. “Omnia mihi licent,” sed non omnia aedificant.
+<verse eid="1CO 10:23" /><verse style="v" number="24" sid="1CO 10:24" />Nemo, quod sui ipsius, quaerito, sed quod alterius quilibet.<verse eid="1CO 10:24" /></para>
+  <para style="s1">Prudentia in usu ciborum et libertatis</para>
+  <para style="p"><verse style="v" number="25" sid="1CO 10:25" />Omne, quod in macello venditur, comedite, nihil inquirentes propter conscientiam.
+<verse eid="1CO 10:25" /><verse style="v" number="26" sid="1CO 10:26" />Domini enim <char style="add">est</char> terra, et plenitudo eius. <verse eid="1CO 10:26" /><verse style="v" number="27" sid="1CO 10:27" />Si vero quis vocat vos infidelium, et vultis ire, omne, quod apponitur vobis, comedite, nihil inquirentes propter conscientiam.
+<verse eid="1CO 10:27" /><verse style="v" number="28" sid="1CO 10:28" />Quod si aliquis vobis dixerit: “Hoc idolothytum est,” ne comedite, propter illum, qui indicavit, et conscientiam. Domini enim <char style="add">est</char> terra, et plenitudo eius. <verse eid="1CO 10:28" /><verse style="v" number="29" sid="1CO 10:29" />Conscientiam autem dico, non tuam ipsius, sed alterius. Quare enim libertas mea iudicatur ab alia conscientia?
+<verse eid="1CO 10:29" /><verse style="v" number="30" sid="1CO 10:30" />Quod si ego gratiae particeps fio, quare blasphemor, super quo ego gratias ago?<verse eid="1CO 10:30" /></para>
+  <para style="p"><verse style="v" number="31" sid="1CO 10:31" />Sive ergo comeditis, sive bibitis, sive quid <char style="add">aliud</char> facitis, omnia in gloriam Dei facite. <verse eid="1CO 10:31" /><verse style="v" number="32" sid="1CO 10:32" />Sine offendiculo estote, tam Iudaeis quam Graecis, inprimis ecclesiae Dei:
+<verse eid="1CO 10:32" /><verse style="v" number="33" sid="1CO 10:33" />quemadmodum etiam ego <char style="add">quoad</char> omnia omnibus placeo, non quaerens meum ipsius commodum, sed quod multorum, ut salventur.<verse eid="1CO 10:33" /></para>
+  <chapter eid="1CO 10" />
+  <chapter style="c" number="11" sid="1CO 11" />
+  <para style="cd">Partes habet duas. In I. tractatur quintum punctum, de eo, quomodo discrimen viri et mulieris in ecclesia observandum, ut viri aperto capite sine promissis crinibus, mulieres cum longis, quos natura dedit, et velato capite compareant et orent. a v. 1. In II. (quod sextum punctum est) quomodo sacra Domini cena bono ordine digne et salutariter administranda, et accipienda: ut se homo probet, et iudicium sibi non comedat et bibat. a v. 17. Idque omne vi institutionis dominicae. a v. 23.</para>
+  <para style="s1">Discrimen viri et mulieris in sacro conventu</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 11:1" />Imitatores mei estote, sicut ego etiam Christi.<verse eid="1CO 11:1" /></para>
+  <para style="p"><verse style="v" number="2" sid="1CO 11:2" />Laudo autem <char style="add">enim</char> vos, fratres, quod omnia mea meministis, et sicut tradidi vobis, traditiones tenetis. <verse eid="1CO 11:2" /><verse style="v" number="3" sid="1CO 11:3" />Volo autem vos scire, quod omnis viri caput Christus sit, caput vero mulieris vir, caput autem Christi Deus.
+<verse eid="1CO 11:3" /><verse style="v" number="4" sid="1CO 11:4" />Omnis vir orans aut prophetans quando super capite habet, pudefacit caput suum.
+<verse eid="1CO 11:4" /><verse style="v" number="5" sid="1CO 11:5" />Omnis vero mulier orans aut prophetans aperto capite, pudefacit caput sui ipsius: unum enim est et idem cum rasa.
+<verse eid="1CO 11:5" /><verse style="v" number="6" sid="1CO 11:6" />Si namque non tegitur mulier, radatur etiam! Si vero turpe <char style="add">est</char> mulieri si tondeatur aut radatur, tegitor. <verse eid="1CO 11:6" /><verse style="v" number="7" sid="1CO 11:7" />Vir quidem enim non debet tegi <char style="add">quoad</char> caput, cum imago et gloria Dei sit: mulier autem gloria viri est. <verse eid="1CO 11:7" /><verse style="v" number="8" sid="1CO 11:8" />Non enim vir ex muliere est, sed mulier ex viro;
+<verse eid="1CO 11:8" /><verse style="v" number="9" sid="1CO 11:9" />nam etiam non creatus est vir propter mulierem, sed mulier propter virum.
+<verse eid="1CO 11:9" /><verse style="v" number="10" sid="1CO 11:10" />Propter hoc debet mulier potestatem habere super capite, propter angelos.<verse eid="1CO 11:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="1CO 11:11" />Caeterum neque vir sine muliere <char style="add">est,</char> neque mulier sine viro in Domino; <verse eid="1CO 11:11" /><verse style="v" number="12" sid="1CO 11:12" />sicut namque mulier ex viro, sic etiam vir <char style="add">est</char> per mulierem. Omnia autem ex Deo <char style="add">sunt.</char> <verse eid="1CO 11:12" /><verse style="v" number="13" sid="1CO 11:13" />Apud ipsos vos iudicate: <char style="add">num</char> decorum sit, mulierem non obtectam Deum precari? <verse eid="1CO 11:13" /><verse style="v" number="14" sid="1CO 11:14" />Aut nonne ipsa natura docet vos, quod vir quidem si comam alat, pudori illi sit?
+<verse eid="1CO 11:14" /><verse style="v" number="15" sid="1CO 11:15" />Mulier contra si comam alat, gloria ipsi est: quia coma illi pro velamine data est.
+<verse eid="1CO 11:15" /><verse style="v" number="16" sid="1CO 11:16" />Si quis vero appareat contentiosus esse, nos eiusmodi consuetudinem non habemus, neque ecclesiae Dei.<verse eid="1CO 11:16" /></para>
+  <para style="s1">Abusus circa cenam Domini reprehensus</para>
+  <para style="p"><verse style="v" number="17" sid="1CO 11:17" />Hoc autem praecipiens non laudo, quod non in melius, sed in deterius convenitis.
+<verse eid="1CO 11:17" /><verse style="v" number="18" sid="1CO 11:18" />Primo quidem enim, quando convenitis in ecclesia, audio schismata inter vos esse, et ex parte aliqua credo.
+<verse eid="1CO 11:18" /><verse style="v" number="19" sid="1CO 11:19" />Oportet enim etiam haereses inter vos esse, ut qui probati, manifesti fiant inter vos.
+<verse eid="1CO 11:19" /><verse style="v" number="20" sid="1CO 11:20" />Convenientibus itaque vobis in unum, non est dominicam cenam comedere;
+<verse eid="1CO 11:20" /><verse style="v" number="21" sid="1CO 11:21" />unusquisque enim propriam cenam prius accipit in comedendo, et unus quidem esurit, alter vero ebrius est.
+<verse eid="1CO 11:21" /><verse style="v" number="22" sid="1CO 11:22" />Num ergo domos non habetis ad comedendum et bibendum? Aut <char style="add">num</char> ecclesiam Dei contemnitis, et pudefacitis eos, qui non habent? Quid vobis dixerim? Laudaverim vos in hoc? Non laudo!<verse eid="1CO 11:22" /></para>
+  <para style="s1">Institutio et dignus usus sacrae cenae</para>
+  <para style="p"><verse style="v" number="23" sid="1CO 11:23" />Ego enim accepi a Domino, quod etiam tradidi vobis, quod Dominus Iesus, in ea nocte, qua traditus est, sumserit panem,
+<verse eid="1CO 11:23" /><verse style="v" number="24" sid="1CO 11:24" />quem, postquam gratias egit, fregit, et dixit: “Accipite, comedite; hoc est corpus meum, quod pro vobis frangitur: hoc facite in meam commemorationem”;
+<verse eid="1CO 11:24" /><verse style="v" number="25" sid="1CO 11:25" />similiter etiam poculum postquam cenaverunt, dicens: “Hoc poculum novum testamentum est in meo sanguine: hoc facite, quoties biberitis in meam commemorationem.”
+<verse eid="1CO 11:25" /><verse style="v" number="26" sid="1CO 11:26" />Quoties enim comederitis hunc panem, et biberitis hoc poculum, mortem Domini annunciate, donec veniat.<verse eid="1CO 11:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="1CO 11:27" />Quare quisquis comederit panem hunc, aut biberit poculum Domini indigne, reus erit corporis et sanguinis Domini.
+<verse eid="1CO 11:27" /><verse style="v" number="28" sid="1CO 11:28" />Probato vero homo seipsum, et sic ex pane <char style="add">hoc</char> edito, et ex poculo bibito; <verse eid="1CO 11:28" /><verse style="v" number="29" sid="1CO 11:29" />qui enim comedit et bibit indigne, iudicium sibi ipsi comedit et bibit, eo quod non discernit corpus Domini.
+<verse eid="1CO 11:29" /><verse style="v" number="30" sid="1CO 11:30" />Propter hoc inter vos multi infirmi et invalidi <char style="add">sunt,</char> et dormiunt multi. <verse eid="1CO 11:30" /><verse style="v" number="31" sid="1CO 11:31" />Si enim nos ipsos diiudicaremus, non iudicaremur;
+<verse eid="1CO 11:31" /><verse style="v" number="32" sid="1CO 11:32" />iudicati vero a Domino castigamur, ut non cum mundo condemnemur.
+<verse eid="1CO 11:32" /><verse style="v" number="33" sid="1CO 11:33" />Quare, fratres mei, quando convenitis ad comedendum, invicem vos expectate.
+<verse eid="1CO 11:33" /><verse style="v" number="34" sid="1CO 11:34" />Si quis vero esurit, in domo comedat, ut non in iudicium conveniatis. Reliqua vero quando venero, ordinabo.<verse eid="1CO 11:34" /></para>
+  <chapter eid="1CO 11" />
+  <chapter style="c" number="12" sid="1CO 12" />
+  <para style="cd">Septimum punctum sequitur, de donis spiritualibus, iuxta v. 1. Partes caput quatuor habet. Nam I. traditur distinctio donorum spiritualium in universalia, omnibus fidelibus communia, et singularia seu personalia. a v. 1. II. Singularia varia sunt; unus tamen Deus et Spiritus. a v. 4. III. Quod illustratur simili corporis et membrorum. a v. 12. Probatur IV. ipsa in ecclesia experientia. a v. 28.</para>
+  <para style="s1">Dona spiritualia in genere</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 12:1" />De spiritualibus vero, fratres, non volo vos ignorare.
+<verse eid="1CO 12:1" /><verse style="v" number="2" sid="1CO 12:2" />Scitis, quod gentes fueritis, ad idola muta, quomodo ducebamini, abducti.
+<verse eid="1CO 12:2" /><verse style="v" number="3" sid="1CO 12:3" />Propterea notum facio vobis, quod nemo in Spiritu Dei loquens, dicat: “Anathema Iesum!”; et nemo possit dicere: “Dominum Iesum,” nisi in Spiritu Sancto.<verse eid="1CO 12:3" /></para>
+  <para style="s1">Varietas donorum sub uno Spiritu</para>
+  <para style="p"><verse style="v" number="4" sid="1CO 12:4" />Divisiones tamen donorum sunt, idem tamen Spiritus;
+<verse eid="1CO 12:4" /><verse style="v" number="5" sid="1CO 12:5" />et divisiones ministeriorum sunt, idem tamen Dominus;
+<verse eid="1CO 12:5" /><verse style="v" number="6" sid="1CO 12:6" />et divisiones operationum sunt, unus tamen est Deus, qui operatur omnia in omnibus.
+<verse eid="1CO 12:6" /><verse style="v" number="7" sid="1CO 12:7" />Unicuique vero datur revelatio Spiritus ad commodum.
+<verse eid="1CO 12:7" /><verse style="v" number="8" sid="1CO 12:8" />Huic quidem enim per Spiritum datur sermo sapientiae, alii vero sermo cognitionis secundum eundem Spiritum,
+<verse eid="1CO 12:8" /><verse style="v" number="9" sid="1CO 12:9" />alii fides in eodem Spiritu, alii vero dona sanationum, in eodem Spiritu,
+<verse eid="1CO 12:9" /><verse style="v" number="10" sid="1CO 12:10" />alii vero operationes virtutum, alii vero prophetia, alii vero discretiones spirituum, alii vero genera linguarum, alii vero interpretatio linguarum;
+<verse eid="1CO 12:10" /><verse style="v" number="11" sid="1CO 12:11" />omnia vero haec operatur unus et idem Spiritus, distribuens seorsim unicuique, sicut vult.<verse eid="1CO 12:11" /></para>
+  <para style="s1">Similitudo unius corporis et multorum membrorum</para>
+  <para style="p"><verse style="v" number="12" sid="1CO 12:12" />Quemadmodum enim corpus unum est, et membra habet multa, omnia vero membra corporis unius, licet multa sint, unum corpus sunt. Ita etiam Christus;
+<verse eid="1CO 12:12" /><verse style="v" number="13" sid="1CO 12:13" />Nam etiam in uno spiritu nos omnes in unum corpus baptizati sumus, sive Iudaei, sive Graeci, sive servi, sive liberi: Et omnes in unum Spiritum potati sumus.<verse eid="1CO 12:13" /></para>
+  <para style="p"><verse style="v" number="14" sid="1CO 12:14" />Nam corpus quoque non est unum membrum, sed multa.
+<verse eid="1CO 12:14" /><verse style="v" number="15" sid="1CO 12:15" />Si dixerit pes: “Quia non sum manus, non sum ex corpore,” num propter hoc non est ex corpore?
+<verse eid="1CO 12:15" /><verse style="v" number="16" sid="1CO 12:16" />Aut si dixerit auris: “Quia non sum oculus, non sum ex corpore,” num propter hoc non est ex corpore?
+<verse eid="1CO 12:16" /><verse style="v" number="17" sid="1CO 12:17" />Si totum corpus oculus, ubi auditus? Si totum auditus, ubi olfactus?
+<verse eid="1CO 12:17" /><verse style="v" number="18" sid="1CO 12:18" />Iam vero Deus posuit membra, unumquodque eorum in corpore, quemadmodum voluit.
+<verse eid="1CO 12:18" /><verse style="v" number="19" sid="1CO 12:19" />Si vero essent omnia unum membrum, ubi corpus?
+<verse eid="1CO 12:19" /><verse style="v" number="20" sid="1CO 12:20" />Iam vero multa quidem <char style="add">sunt</char> membra, unum vero corpus. <verse eid="1CO 12:20" /><verse style="v" number="21" sid="1CO 12:21" />Non potest vero oculus dicere manui: “Opus te non habeo!”; aut rursus caput pedibus: “Opus vobis non habeo!”
+<verse eid="1CO 12:21" /><verse style="v" number="22" sid="1CO 12:22" />Sed multo magis, quae videntur membra corporis infirmiora esse, necessaria sunt;
+<verse eid="1CO 12:22" /><verse style="v" number="23" sid="1CO 12:23" />et quae putamus inhonestiora esse corporis, iis honorem abundantiorem circumponimus; et quae indecora nostrum, decorem abundantiorem habent.
+<verse eid="1CO 12:23" /><verse style="v" number="24" sid="1CO 12:24" />Quae vero decora nostrum <char style="add">sunt,</char> non opus habent. Sed Deus ita temperavit corpus, ut destituto abundantiorem dederit honorem, <verse eid="1CO 12:24" /><verse style="v" number="25" sid="1CO 12:25" />ne sit schisma in corpore, sed idem pro se invicem curent membra.
+<verse eid="1CO 12:25" /><verse style="v" number="26" sid="1CO 12:26" />Et sive patiatur unum membrum, compatiantur omnia membra; sive glorificetur unum membrum, congaudeant omnia membra.<verse eid="1CO 12:26" /></para>
+  <para style="p"><verse style="v" number="27" sid="1CO 12:27" />Vos vero estis corpus Christi, et membra ex parte.<verse eid="1CO 12:27" /></para>
+  <para style="s1">Varia munera et charismata in ecclesia</para>
+  <para style="p"><verse style="v" number="28" sid="1CO 12:28" />Et hos quidem posuit Deus in ecclesia primo apostolos, secundo prophetas, tertio doctores, deinde virtutes, postea dona sanationum, opitulationes, gubernationes, genera linguarum.
+<verse eid="1CO 12:28" /><verse style="v" number="29" sid="1CO 12:29" />Num omnes apostoli <char style="add">sunt?</char> Num omnes prophetae? Num omnes doctores? Num omnes virtutes? <verse eid="1CO 12:29" /><verse style="v" number="30" sid="1CO 12:30" />Num omnes dona habent sanationum? Num omnes linguis loquuntur? Num omnes interpretantur?
+<verse eid="1CO 12:30" /><verse style="v" number="31" sid="1CO 12:31" />Aemulamini vero dona meliora. Et adhuc per abundantiam viam vobis monstro.<verse eid="1CO 12:31" /></para>
+  <chapter eid="1CO 12" />
+  <chapter style="c" number="13" sid="1CO 13" />
+  <para style="cd">Pergitur in materia de donis spiritualibus ita, ut doceatur, charitatem esse omnium praestantissimum. Partes capitis tres sunt. I. Demonstratur enim charitatis praestantia I. a necessitate. a v. 1. II. a multitudine operationum. a v. 4. III. a perpetuitate. a v. 8.</para>
+  <para style="s1">Praestantia et necessitas caritatis</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 13:1" />Si linguis hominum loquar, et angelorum, charitatem vero non habeam, factus sum aes sonans, aut cymbalum tinniens.
+<verse eid="1CO 13:1" /><verse style="v" number="2" sid="1CO 13:2" />Et si habeam prophetiam, cognoscamque mysteria omnia et omnem cognitionem, et si omnem fidem habeam, ut montes transponerem, charitatem autem non habeam, nihil sum.
+<verse eid="1CO 13:2" /><verse style="v" number="3" sid="1CO 13:3" />Et si in cibum dedero omnia bona mea, et si tradam corpus meum, ut comburar, charitatem vero non habeam, nihil commodi habeo.<verse eid="1CO 13:3" /></para>
+  <para style="s1">Operationes et indoles caritatis</para>
+  <para style="p"><verse style="v" number="4" sid="1CO 13:4" />Charitas longanimis est, benigna est; charitas non aemulatur; charitas non prave se gerit, non inflatur,
+<verse eid="1CO 13:4" /><verse style="v" number="5" sid="1CO 13:5" />non agit inhoneste, non quaerit, quae sui ipsius, non exacerbatur, non meditatur malum,
+<verse eid="1CO 13:5" /><verse style="v" number="6" sid="1CO 13:6" />non gaudet super iniustitia, congaudet autem veritati;
+<verse eid="1CO 13:6" /><verse style="v" number="7" sid="1CO 13:7" />omnia suffert, omnia credit, omnia sperat, omnia sustinet.<verse eid="1CO 13:7" /></para>
+  <para style="s1">Perpetuitas caritatis</para>
+  <para style="p"><verse style="v" number="8" sid="1CO 13:8" />Charitas non excidit. Sive vero prophetiae, abrogabuntur; sive linguae, desinent; sive cognitio, abrogabitur.
+<verse eid="1CO 13:8" /><verse style="v" number="9" sid="1CO 13:9" />Ex parte enim cognoscimus, et ex parte prophetamus;
+<verse eid="1CO 13:9" /><verse style="v" number="10" sid="1CO 13:10" />quando vero venerit perfectum, tunc quod ex parte <char style="add">est,</char> abrogabitur. <verse eid="1CO 13:10" /><verse style="v" number="11" sid="1CO 13:11" />Cum fui infans, sicut infans loquebar, sicut infans sapiebam, sicut infans cogitabam; cum vero factus sum vir, abrogavi, quae infantis sunt.
+<verse eid="1CO 13:11" /><verse style="v" number="12" sid="1CO 13:12" />Videmus enim nunc per speculum in aenigmate, tunc vero a facie ad faciem; nunc cognosco ex parte, tunc vero cogniturus sum, sicut etiam cognitus sum.
+<verse eid="1CO 13:12" /><verse style="v" number="13" sid="1CO 13:13" />Iam vero manet fides, spes, charitas, haec tria: maxima autem horum <char style="add">est</char> charitas.<verse eid="1CO 13:13" /></para>
+  <chapter eid="1CO 13" />
+  <chapter style="c" number="14" sid="1CO 14" />
+  <para style="cd">Pergit in materia donorum spiritualium, quomodo se gerere oporteat. Partes sunt quinque. Nam I. ponitur regula, sectanda meliora; adeoque ante omnia charitatem. v. 1. Ex qua regula II. magis sectanda prophetia quam linguae; ob maiorem, quae probatur, praestantiam et utilitatem. a v. 1. adeoque etiam precibus a Deo petenda. a v. 13. Inprimis III. ob durationem: quia prophetia perpetua in ecclesia; lingua tantum sub initium nascentis a v. 20. IV. Instructio fit, qua in publicis conventibus praxis esse debeat. tum (1.) quoad viros, ut omnia ordine fiant inter linguis loquentes et prophetas. a v. 23. (2.) quoad mulieres, quae in ecclesia taceant. a v. 34. Additur V. admonitio finalis. a v. 37.</para>
+  <para style="s1">Charitas sectanda et praestantia prophetiae prae linguis</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 14:1" /><char style="add">Quare</char> persequimini charitatem: ambite autem spiritualia, maxime tamen ut prophetetis. <verse eid="1CO 14:1" /><verse style="v" number="2" sid="1CO 14:2" />Qui enim loquitur lingua, non hominibus loquitur, sed Deo: nemo enim audit, sed spiritu loquitur mysteria.
+<verse eid="1CO 14:2" /><verse style="v" number="3" sid="1CO 14:3" />Qui vero prophetat, hominibus loquitur aedificationem, et admonitionem, et consolationem.
+<verse eid="1CO 14:3" /><verse style="v" number="4" sid="1CO 14:4" />Qui loquitur lingua, seipsum aedificat; qui vero prophetat, ecclesiam aedificat.
+<verse eid="1CO 14:4" /><verse style="v" number="5" sid="1CO 14:5" />Volo vero omnes vos loqui linguis, magis tamen ut prophetetis. Maior enim <char style="add">est</char> prophetans, quam loquens linguis, nisi interpretetur, ut ecclesia aedificationem accipiat.<verse eid="1CO 14:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="1CO 14:6" />Iam porro, fratres, si veniam ad vos linguis loquens, quid vobis prosim, nisi vobis loquar vel per revelationem, vel per scientiam, vel per prophetiam, vel per doctrinam?
+<verse eid="1CO 14:6" /><verse style="v" number="7" sid="1CO 14:7" />Utique <char style="add">quod ad</char> inanimata sonum edentia, sive fistula <char style="add">fuerit</char> sive cithara, nisi discrimen sonis reddant, quomodo cognoscetur, quid fistula canatur, vel quid cithara? <verse eid="1CO 14:7" /><verse style="v" number="8" sid="1CO 14:8" />Etsiamsi namque obscuram etiam vocem tuba dederit, quis parabit se ad bellum?
+<verse eid="1CO 14:8" /><verse style="v" number="9" sid="1CO 14:9" />Sic etiam vos per linguam nisi significantem sermonem edideritis, quomodo cognoscetur, quod dicitur? Eritis enim in aërem loquentes.
+<verse eid="1CO 14:9" /><verse style="v" number="10" sid="1CO 14:10" />Tot, exempli gratia, sunt genera vocum in mundo, et neutrum illorum <char style="add">est</char> sine voce. <verse eid="1CO 14:10" /><verse style="v" number="11" sid="1CO 14:11" />Si ergo non scivero virtutem vocis, ero loquenti barbarus, et loquens mihi barbarus.
+<verse eid="1CO 14:11" /><verse style="v" number="12" sid="1CO 14:12" />Sic etiam vos: quoniam aemulatores estis spirituum, ad aedificationem ecclesiae quaerite, ut abundetis.<verse eid="1CO 14:12" /></para>
+  <para style="s1">Donum interpretandi precibus petendum</para>
+  <para style="p"><verse style="v" number="13" sid="1CO 14:13" />Quapropter qui loquitur lingua, orato, ut interpretetur.
+<verse eid="1CO 14:13" /><verse style="v" number="14" sid="1CO 14:14" />Si namque oravero lingua, spiritus meus orat, mens vero mea infrugifera est.<verse eid="1CO 14:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="1CO 14:15" />Quid ergo est? Orabo spiritu, orabo vero etiam mente; psallam spiritu, psallam vero etiam mente: <char style="add">ut intelligar?</char> <verse eid="1CO 14:15" /><verse style="v" number="16" sid="1CO 14:16" />Quia si benedixeris spiritu, qui implet locum idiotae, quomodo dicet amen ad tuam gratiarum actionem, quoniam, quid dicas, non scit?
+<verse eid="1CO 14:16" /><verse style="v" number="17" sid="1CO 14:17" />Tu quidem bene gratias agis, sed alter non aedificatur.
+<verse eid="1CO 14:17" /><verse style="v" number="18" sid="1CO 14:18" />Gratias ago Deo meo, quod magis, quam omnes vos, linguis loquor;
+<verse eid="1CO 14:18" /><verse style="v" number="19" sid="1CO 14:19" />sed in ecclesia malo quinque verba per mentem meam loqui, ut etiam alios informem, quam myriadem verborum per linguam.<verse eid="1CO 14:19" /></para>
+  <para style="s1">Prophetia perpetua et finis linguarum</para>
+  <para style="p"><verse style="v" number="20" sid="1CO 14:20" />Fratres, ne reddimini pueri mentibus, sed malitia estote infantes; mentibus vero perfecti reddimini.
+<verse eid="1CO 14:20" /><verse style="v" number="21" sid="1CO 14:21" />In lege scriptum est: “Quia alienis linguis et labiis aliis loquar populo huic, sed nec sic audient me,” dicit <char style="nd">Dominus</char>. <verse eid="1CO 14:21" /><verse style="v" number="22" sid="1CO 14:22" />Quare linguae in signum sunt, non credentibus, sed incredulis; prophetia vero non incredulis, sed credentibus.<verse eid="1CO 14:22" /></para>
+  <para style="s1">Ordo in conventibus publicis servandus</para>
+  <para style="p"><verse style="v" number="23" sid="1CO 14:23" />Si itaque conveniret ecclesia tota in unum, et omnes linguis loquerentur, intrarent autem idiotae aut increduli, nonne dicturi essent, quod insaniretis?
+<verse eid="1CO 14:23" /><verse style="v" number="24" sid="1CO 14:24" />Si vero omnes prophetarent, ingrederetur autem aliquis incredulus aut idiota, redargueretur ab omnibus, <char style="add">et</char> diiudicaretur ab omnibus, <verse eid="1CO 14:24" /><verse style="v" number="25" sid="1CO 14:25" />atque sic occulta cordis ipsius manifesta fierent; et ita cadens super faciem adoraturus esset Deum, enuntians: “Quod Deus revera in vobis sit.”<verse eid="1CO 14:25" /></para>
+  <para style="p"><verse style="v" number="26" sid="1CO 14:26" />Quid ergo est, fratres, <char style="add">faciendum?</char> Quando conveneritis, quilibet vestrum <char style="add">si</char> psalmum habet, doctrinam habet, linguam habet, revelationem habet, interpretationem habet: omnia ad aedificationem fiant. <verse eid="1CO 14:26" /><verse style="v" number="27" sid="1CO 14:27" />Sive lingua quis loquatur, ad duos aut summum tres, idque distincte; unus autem interpretetur.
+<verse eid="1CO 14:27" /><verse style="v" number="28" sid="1CO 14:28" />Si vero non sit interpres, taceto in ecclesia, sibi ipsi vero loquatur et Deo.
+<verse eid="1CO 14:28" /><verse style="v" number="29" sid="1CO 14:29" />Prophetae vero duo vel tres loquantor, at reliqui iudicent.
+<verse eid="1CO 14:29" /><verse style="v" number="30" sid="1CO 14:30" />Si tamen alii revelatio fiat assidenti, prior taceto.
+<verse eid="1CO 14:30" /><verse style="v" number="31" sid="1CO 14:31" />Potestis namque singulatim omnis prophetare, ut omnes discant, et omnes admoneantur;
+<verse eid="1CO 14:31" /><verse style="v" number="32" sid="1CO 14:32" />et spiritus prophetarum prophetis se subiciunt;
+<verse eid="1CO 14:32" /><verse style="v" number="33" sid="1CO 14:33" />non enim est confusionis Deus, sed pacis: ut in omnibus ecclesiis sanctorum.<verse eid="1CO 14:33" /></para>
+  <para style="s1">Mulieres in ecclesia taceant</para>
+  <para style="p"><verse style="v" number="34" sid="1CO 14:34" />Mulieres vestrae in ecclesiis tacento, non enim concessum illis est loqui, sed subici; sicut etiam lex dicit.
+<verse eid="1CO 14:34" /><verse style="v" number="35" sid="1CO 14:35" />Si vero quid discere voluerint, in domo proprios maritos interroganto: turpe enim est mulieribus in ecclesia loqui.
+<verse eid="1CO 14:35" /><verse style="v" number="36" sid="1CO 14:36" />Aut <char style="add">num</char> a vobis verbum Dei exivit? Aut ad vos solos pervenit?<verse eid="1CO 14:36" /></para>
+  <para style="s1">Admonitio finalis apostoli</para>
+  <para style="p"><verse style="v" number="37" sid="1CO 14:37" />Si quis arbitratur sibi prophetam esse aut spiritualem, dignoscito, quae scribo vobis, quia Domini sunt mandata.
+<verse eid="1CO 14:37" /><verse style="v" number="38" sid="1CO 14:38" />Si quis vero ignorat, ignorato.<verse eid="1CO 14:38" /></para>
+  <para style="p"><verse style="v" number="39" sid="1CO 14:39" />Quare, fratres, aemulamini prophetare, et loqui linguis ne prohibete.
+<verse eid="1CO 14:39" /><verse style="v" number="40" sid="1CO 14:40" />Omnia decore et secundum ordinem fiant.<verse eid="1CO 14:40" /></para>
+  <chapter eid="1CO 14" />
+  <chapter style="c" number="15" sid="1CO 15" />
+  <para style="cd">Punctum de resurrectione mortuorum tractat. Ubi partes capitis occurrunt sex praecipuae. I. Est summaria repetitio evangelii de morte et resurrectione Christi. a v. 1. II. Deductio negantium resurrectionem mortuorum ad absurdum, ex resurrectione Christi. a v. 12. III. Expositio verae sententiae, quod, quo autore et ordine futura resurrectio. a v. 20. IV. Ulterior resurrectionis probatio. a v. 29. cum admonitione. a v. 33. V. Obiectionis de futuro corpore solutio solida. a v. 35. VI. Mysterium de processu resurrectionis, et immutatione viventium. a v. 51.</para>
+  <para style="s1">Repetitio evangelii de morte et resurrectione Christi</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 15:1" />Caeterum notum facio vobis, fratres, evangelium, quod evangelizavi vobis, quod et accepistis, in quo etiam statis,
+<verse eid="1CO 15:1" /><verse style="v" number="2" sid="1CO 15:2" />per quod etiam salvamini, quo modo evangelizaverim vobis, si retinetis, nisi frustra credidistis.<verse eid="1CO 15:2" /></para>
+  <para style="p"><verse style="v" number="3" sid="1CO 15:3" />Tradidi enim vobis in primis, quod etiam accepi, quod Christus mortuus sit pro peccatis nostris iuxta scripturas,
+<verse eid="1CO 15:3" /><verse style="v" number="4" sid="1CO 15:4" />et quod sepultus sit, et quod resuscitatus sit tertia die iuxta scripturas,
+<verse eid="1CO 15:4" /><verse style="v" number="5" sid="1CO 15:5" />et quod visus sit Cephae, postea duodecim;
+<verse eid="1CO 15:5" /><verse style="v" number="6" sid="1CO 15:6" />deinde visus est ultra quingentis fratribus semel, ex quibus plures supersunt usque nunc, quidam vero obdormiverunt;
+<verse eid="1CO 15:6" /><verse style="v" number="7" sid="1CO 15:7" />deinde visus est Iacob, deinde apostolis omnibus;
+<verse eid="1CO 15:7" /><verse style="v" number="8" sid="1CO 15:8" />ultimo vero omnium, quasi abortivo, visus est etiam mihi.
+<verse eid="1CO 15:8" /><verse style="v" number="9" sid="1CO 15:9" />Ego enim sum minimus apostolorum, qui non sum dignus vocari apostolus, propterea quod persecutus fui ecclesiam Dei;
+<verse eid="1CO 15:9" /><verse style="v" number="10" sid="1CO 15:10" />gratia tamen Dei sum, qui sum, et gratia ipsius, quae erga me <char style="add">fuit,</char> non inanis fuit, sed abundantius illis omnibus laboravi: non ego vero, sed gratia Dei, quae mecum. <verse eid="1CO 15:10" /><verse style="v" number="11" sid="1CO 15:11" />Sive igitur ego, sive illi, sic praedicamus, et sic credidistis.<verse eid="1CO 15:11" /></para>
+  <para style="s1">Resurrectio mortuorum confirmata per resurrectionem Christi</para>
+  <para style="p"><verse style="v" number="12" sid="1CO 15:12" />Si vero Christus praedicatur, quod ex mortuis resuscitatus sit, quomodo dicunt quidam inter vos, quod resurrectio mortuorum non sit?
+<verse eid="1CO 15:12" /><verse style="v" number="13" sid="1CO 15:13" />Quod si resurrectio mortuorum non est, neque Christus resuscitatus est!
+<verse eid="1CO 15:13" /><verse style="v" number="14" sid="1CO 15:14" />Si vero Christus resuscitatus non est, vana ergo praedicatio nostra est, vana vero etiam fides vestra;
+<verse eid="1CO 15:14" /><verse style="v" number="15" sid="1CO 15:15" />invenimur vero etiam falsi testes Dei, quia testamur de Deo, quod resuscitaverit Christum, quem non resuscitavit, si quidem utique mortui non resuscitantur.
+<verse eid="1CO 15:15" /><verse style="v" number="16" sid="1CO 15:16" />Si enim mortui non resurgunt, neque Christus resuscitatus est;
+<verse eid="1CO 15:16" /><verse style="v" number="17" sid="1CO 15:17" />si vero Christus non resuscitatus est, vana est fides vestra: adhuc estis in peccatis vestris.
+<verse eid="1CO 15:17" /><verse style="v" number="18" sid="1CO 15:18" />Utique etiam, qui obdormiverunt in Christo, perierunt.
+<verse eid="1CO 15:18" /><verse style="v" number="19" sid="1CO 15:19" />Si in vita hac sumus, qui sperarunt in Christo tantum, miseriores omnibus hominibus sumus.<verse eid="1CO 15:19" /></para>
+  <para style="s1">Christus primitiae et ordo resurrectionis</para>
+  <para style="p"><verse style="v" number="20" sid="1CO 15:20" />Iam vero Christus resuscitatus ex mortuis est, primitiae dormientium factus.
+<verse eid="1CO 15:20" /><verse style="v" number="21" sid="1CO 15:21" />Quoniam enim per hominem mors, etiam per hominem resurrectio mortuorum <char style="add">est.</char> <verse eid="1CO 15:21" /><verse style="v" number="22" sid="1CO 15:22" />Sicut enim in Adam omnes moriuntur, sic etiam per Christum omnes vivificabuntur.
+<verse eid="1CO 15:22" /><verse style="v" number="23" sid="1CO 15:23" />Quilibet vero in proprio ordine: primitiae Christus; deinde qui Christi <char style="add">erunt</char> in adventu ipsius; <verse eid="1CO 15:23" /><verse style="v" number="24" sid="1CO 15:24" />dein finis, quando tradet regnum Deo et Patri, postquam abrogaverit omnem principatum, et omnem potestatem, et virtutem.
+<verse eid="1CO 15:24" /><verse style="v" number="25" sid="1CO 15:25" />Oportet enim ipsum regnare, donec posuerit omnes hostes sub pedes suos.
+<verse eid="1CO 15:25" /><verse style="v" number="26" sid="1CO 15:26" />Ultimus hostis abrogatur mors;
+<verse eid="1CO 15:26" /><verse style="v" number="27" sid="1CO 15:27" />omnia enim subiecit sub pedes ipsius. Cum autem dixerit, quod “omnia subiecta sint,” manifestum est, quod excipiendus sit, qui subiecit ipsi omnia.
+<verse eid="1CO 15:27" /><verse style="v" number="28" sid="1CO 15:28" />Quando vero subiecta fuerint ipsi omnia, tunc etiam ipse Filius subiciet se ei, qui subiecerit ipsi omnia, ut sit Deus omnia in omnibus.<verse eid="1CO 15:28" /></para>
+  <para style="s1">Ulteriores probationes resurrectionis</para>
+  <para style="p"><verse style="v" number="29" sid="1CO 15:29" />Quoniam quid facient, qui baptizantur super mortuis? Si omnino mortui non resuscitantur, cur etiam baptizantur super mortuis?
+<verse eid="1CO 15:29" /><verse style="v" number="30" sid="1CO 15:30" />Cur etiam nos periclitamur omni hora?
+<verse eid="1CO 15:30" /><verse style="v" number="31" sid="1CO 15:31" />Quotidie morior, per nostram gloriationem, quam habeo in Christo Iesu Domino nostro!
+<verse eid="1CO 15:31" /><verse style="v" number="32" sid="1CO 15:32" />Si secundum hominem cum bestiis pugnavi in Epheso, quae mihi utilitas <char style="add">est?</char> Si mortui non resuscitantur: “Edamus et bibamus, cras enim morimur.”<verse eid="1CO 15:32" /></para>
+  <para style="s1">Adhortatio ad sobrietatem et iustitiam</para>
+  <para style="p"><verse style="v" number="33" sid="1CO 15:33" />Ne erretis: “Corrumpunt mores bonos colloquia prava.”
+<verse eid="1CO 15:33" /><verse style="v" number="34" sid="1CO 15:34" />Sobrii estote iuste, et ne peccate! Ignorantiam enim Dei quidam habent; ad pudorem vobis dico.<verse eid="1CO 15:34" /></para>
+  <para style="s1">Solutio de qualitate corporis resurgentis</para>
+  <para style="p"><verse style="v" number="35" sid="1CO 15:35" />Sed dicet quis: “Quomodo resuscitabuntur mortui? Quali vero corpore venient?”
+<verse eid="1CO 15:35" /><verse style="v" number="36" sid="1CO 15:36" />Stulte! Tu quod seminas, non vivificatur, nisi moriatur;
+<verse eid="1CO 15:36" /><verse style="v" number="37" sid="1CO 15:37" />et quod seminas, non seminas corpus, quod fit, sed nudum granum, exempli gratia, tritici, aut alicuius reliquorum.
+<verse eid="1CO 15:37" /><verse style="v" number="38" sid="1CO 15:38" />Deus autem illi dat corpus, sicut voluit, et unicuique seminum proprium corpus.
+<verse eid="1CO 15:38" /><verse style="v" number="39" sid="1CO 15:39" />Non omnis caro eadem caro est, sed alia quidem <char style="add">est</char> caro hominum, alia vero caro bestiarum, alia vero piscium, alia vero volatilium. <verse eid="1CO 15:39" /><verse style="v" number="40" sid="1CO 15:40" />Et corpora <char style="add">sunt</char> supracoelestia, et corpora terrestria: sed alia quidem supracoelestium gloria, alia vero terrestrium <char style="add">est.</char> <verse eid="1CO 15:40" /><verse style="v" number="41" sid="1CO 15:41" />Alia gloria solis, et alia gloria lunae, et alia gloria stellarum; stella namque a stella differt in gloria.<verse eid="1CO 15:41" /></para>
+  <para style="p"><verse style="v" number="42" sid="1CO 15:42" />Sic etiam resurrectio mortuorum <char style="add">se habet:</char> seminatur in corruptibilitate, resuscitatur in incorruptibilitate; <verse eid="1CO 15:42" /><verse style="v" number="43" sid="1CO 15:43" />seminatur in ignominia, resuscitatur in gloria; seminatur in infirmitate, resuscitatur in potentia;
+<verse eid="1CO 15:43" /><verse style="v" number="44" sid="1CO 15:44" />seminatur corpus animale, resuscitabitur corpus spirituale. Est corpus animale, et est corpus spirituale.<verse eid="1CO 15:44" /></para>
+  <para style="p"><verse style="v" number="45" sid="1CO 15:45" />Sic etiam scriptum est: “Factus est primus homo Adam in animam viventem”; ultimus Adam in spiritum vivificantem.
+<verse eid="1CO 15:45" /><verse style="v" number="46" sid="1CO 15:46" />Sed non primum <char style="add">est</char> spirituale, sed animale; deinde spirituale. <verse eid="1CO 15:46" /><verse style="v" number="47" sid="1CO 15:47" />Primus homo e terra, terrenus <char style="add">est;</char> secundus homo Dominus e coelo. <verse eid="1CO 15:47" /><verse style="v" number="48" sid="1CO 15:48" />Qualis terrenus, tales etiam terreni, et qualis supracoelestis, tales etiam supracoelestes;
+<verse eid="1CO 15:48" /><verse style="v" number="49" sid="1CO 15:49" />et sicut portavimus imaginem terreni, portabimus etiam imaginem supracoelestis.
+<verse eid="1CO 15:49" /><verse style="v" number="50" sid="1CO 15:50" />Hoc vero dico, fratres, quod caro et sanguis regnum Dei non possidere hereditario possint, neque corruptio incorruptibilitatem possessura sit.<verse eid="1CO 15:50" /></para>
+  <para style="s1">Mysterium resurrectionis et immutatio viventium</para>
+  <para style="p"><verse style="v" number="51" sid="1CO 15:51" />Ecce, mysterium vobis dico: Omnes quidem non obdormiemus, omnes tamen immutabimur,
+<verse eid="1CO 15:51" /><verse style="v" number="52" sid="1CO 15:52" />in momento, in ictu oculi, in extrema tuba. Tuba canet enim, et mortui resuscitabuntur incorruptibiles, ac nos immutabimur.
+<verse eid="1CO 15:52" /><verse style="v" number="53" sid="1CO 15:53" />Oportet enim corruptibile hoc induere incorruptibilitatem, et mortale hoc induere immortalitatem.
+<verse eid="1CO 15:53" /><verse style="v" number="54" sid="1CO 15:54" />Quando autem corruptibile hoc induerit incorruptibilitatem, et mortale hoc induerit immortalitatem, tunc fiet verbum, quod scriptum est: “Absorpta est mors in victoriam.<verse eid="1CO 15:54" /></para>
+  <para style="q1"><verse style="v" number="55" sid="1CO 15:55" />Ubi tuus, mors, stimulus? Ubi tua, inferne, victoria?”<verse eid="1CO 15:55" /></para>
+  <para style="p"><verse style="v" number="56" sid="1CO 15:56" />Stimulus autem mortis peccatum <char style="add">est;</char> potentia vero peccati lex. <verse eid="1CO 15:56" /><verse style="v" number="57" sid="1CO 15:57" />Deo vero gratia, qui dat nobis victoriam per Dominum nostrum Iesum Christum.
+<verse eid="1CO 15:57" /><verse style="v" number="58" sid="1CO 15:58" />Quare, fratres mei dilecti, firmi estote, immobiles, abundantes in opere Domini semper, scientes, quod labor vester non sit inanis in Domino.<verse eid="1CO 15:58" /></para>
+  <chapter eid="1CO 15" />
+  <chapter style="c" number="16" sid="1CO 16" />
+  <para style="cd">Partes huius capitis sunt septem. I. Est de instituenda collectione pro pauperibus. a v. 1. II. De itinere apostoli ad deportanda collecta. a v. 3. III. De Timotheo et Apollo. a v. 10. IV. Adhortatio ad constantiam. v. 13. 14. V. Commendatio Stephanae et domus eius; Fortunati et Achaici. a v. 15. VI. Salutationes apostoli et aliorum. a v. 19. VII. Conclusio epistolae. a v. 22.</para>
+  <para style="s1">Institutio collectionis pro sanctis</para>
+  <para style="p"><verse style="v" number="1" sid="1CO 16:1" />De collectione vero in sanctos, sicut disposui in ecclesiis Galatiae, ita etiam vos facite.
+<verse eid="1CO 16:1" /><verse style="v" number="2" sid="1CO 16:2" />Singulis primis sabbatorum quilibet vestrum apud seipsum ponat in thesaurum, quicquid commodum fuerit, ne quando venero, tunc collectiones fiant.<verse eid="1CO 16:2" /></para>
+  <para style="s1">Iter Pauli ad deportanda collecta</para>
+  <para style="p"><verse style="v" number="3" sid="1CO 16:3" />Quando vero advenero, quos probaveritis per epistolas, eos mittam, ut deportent gratiam vestram in Ierusalem;
+<verse eid="1CO 16:3" /><verse style="v" number="4" sid="1CO 16:4" />quod si dignum fuerit, ut ipse abeam, mecum abibunt.<verse eid="1CO 16:4" /></para>
+  <para style="p"><verse style="v" number="5" sid="1CO 16:5" />Veniam vero ad vos, quando Macedoniam pertransivero (Macedoniam enim pertransibo);
+<verse eid="1CO 16:5" /><verse style="v" number="6" sid="1CO 16:6" />apud vos vero forte manebo, vel etiam hyemabo, ut vos me deducatis, quo abiturus sum.
+<verse eid="1CO 16:6" /><verse style="v" number="7" sid="1CO 16:7" />Non enim volo vos iam in transitu <char style="add">tantum</char> videre, sed spero per tempus aliquod me permansurum apud vos, si Dominus permiserit. <verse eid="1CO 16:7" /><verse style="v" number="8" sid="1CO 16:8" />Permanebo autem in Epheso usque ad Pentecosten;
+<verse eid="1CO 16:8" /><verse style="v" number="9" sid="1CO 16:9" />ianua enim mihi aperta est magna et efficax, at adversarii multi.<verse eid="1CO 16:9" /></para>
+  <para style="s1">Monitio de Timotheo et Apollo</para>
+  <para style="p"><verse style="v" number="10" sid="1CO 16:10" />Si venerit vero Timotheus, videte, ut sine timore sit apud vos: opus enim Domini operatur, sicut etiam ego;
+<verse eid="1CO 16:10" /><verse style="v" number="11" sid="1CO 16:11" />ne quis igitur eum parvi habeat. Deducite autem eum cum pace, ut veniat ad me; expectabo enim eum cum fratribus.<verse eid="1CO 16:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="1CO 16:12" />Quod vero ad Apollo fratrem: multis rogavi illum, ut veniret ad vos cum fratribus, sed omnino non erat voluntas, ut nunc veniret; veniet tamen, quando opportunum ipsi fuerit.<verse eid="1CO 16:12" /></para>
+  <para style="s1">Hortatio ad constantiam et charitatem</para>
+  <para style="p"><verse style="v" number="13" sid="1CO 16:13" />Vigilate, state in fide, viriliter agite, estote fortes;
+<verse eid="1CO 16:13" /><verse style="v" number="14" sid="1CO 16:14" />omnia vestra in dilectione fiant.<verse eid="1CO 16:14" /></para>
+  <para style="s1">Commendatio domus Stephanae et sociorum</para>
+  <para style="p"><verse style="v" number="15" sid="1CO 16:15" />Hortor vero vos, fratres: agnoscite domum Stephanae, quia est primitiae Achaiae, et in ministerium sanctis destinarunt seipsos,
+<verse eid="1CO 16:15" /><verse style="v" number="16" sid="1CO 16:16" />ut etiam vos subiciatis vos talibus, et omni cooperanti et laboranti.
+<verse eid="1CO 16:16" /><verse style="v" number="17" sid="1CO 16:17" />Gaudeo autem adventu Stephanae et Fortunati et Achaici, quia vestrum defectum hii suppleverunt;
+<verse eid="1CO 16:17" /><verse style="v" number="18" sid="1CO 16:18" />refocillarunt enim spiritum meum et vestrum. Agnoscite ergo eos, qui tales.<verse eid="1CO 16:18" /></para>
+  <para style="s1">Salutationes fratrum et ecclesiarum</para>
+  <para style="p"><verse style="v" number="19" sid="1CO 16:19" />Salutant vos ecclesiae Asiae. Salutant vos in Domino multum Aquila et Priscilla cum ea, quae in domo illorum, ecclesia.
+<verse eid="1CO 16:19" /><verse style="v" number="20" sid="1CO 16:20" />Salutant vos fratres omnes. Salutate vos invicem osculo sancto.<verse eid="1CO 16:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="1CO 16:21" />Salutatio mea manu Pauli.<verse eid="1CO 16:21" /></para>
+  <para style="s1">Conclusio epistolae et benedictio</para>
+  <para style="p"><verse style="v" number="22" sid="1CO 16:22" />Si quis non amat Dominum Iesum Christum, sit anathema! Marana atha.
+<verse eid="1CO 16:22" /><verse style="v" number="23" sid="1CO 16:23" />Gratia Domini Iesu Christi <char style="add">sit</char> vobiscum. <verse eid="1CO 16:23" /><verse style="v" number="24" sid="1CO 16:24" />Amor meus cum omnibus vobis in Christo Iesu. Amen.</para>
+  <para style="m" vid="1CO 16:24">Ad Corinthios prior missa est e Philippis, per Stephanum, et Fortunatum, et Achaicum, et Timotheum. <verse eid="1CO 16:24" /></para>
+  <chapter eid="1CO 16" /></usx>

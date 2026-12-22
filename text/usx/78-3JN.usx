@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="3JN">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">III Ioannis</para>
+  <para style="toc1">Epistola Ioannis Tertia</para>
+  <para style="toc2">III Ioannis</para>
+  <para style="toc3">3IN</para>
+  <para style="mt1">EPISTOLA IOANNIS TERTIA</para>
+  <chapter style="c" number="1" sid="3JN 1" />
+  <para style="cd">Partes habet sex. I. Est inscriptio ad Gaium. a v. 1. II. Gaudium apostoli, quod Gaius in veritate ambulet, iuxta testimonium fratrum. a v. 3. III. Laus amoris Gai benefacientis fratribus. a v. 5. IV. Querela apostoli de Diotrephis insolentia. a v. 9. V. Commendatio Demetrii. v. 12. VI. Conclusio. a v. 13.</para>
+  <para style="s1">Inscriptio ad Gaium</para>
+  <para style="p"><verse style="v" number="1" sid="3JN 1:1" />Senior Gaio dilecto, quem ego diligo in veritate.<verse eid="3JN 1:1" /></para>
+  <para style="p"><verse style="v" number="2" sid="3JN 1:2" />Dilecte, circa omnia opto te prospere agere et bene valere, sicut prospere agit anima tua.<verse eid="3JN 1:2" /></para>
+  <para style="s1">Gaudium de Gaio in veritate ambulante</para>
+  <para style="p"><verse style="v" number="3" sid="3JN 1:3" />Gavisus enim sum valde, cum venirent fratres, et testarentur de veritate tua, sicut tu in veritate ambulas.
+<verse eid="3JN 1:3" /><verse style="v" number="4" sid="3JN 1:4" />Maius his non habeo gaudium, ut audiam liberos meos in veritate ambulare.<verse eid="3JN 1:4" /></para>
+  <para style="s1">Laus amoris Gai erga fratres</para>
+  <para style="p"><verse style="v" number="5" sid="3JN 1:5" />Dilecte, fidele facis, quod operaris erga fratres et erga hospites,
+<verse eid="3JN 1:5" /><verse style="v" number="6" sid="3JN 1:6" />qui testantur de tua dilectione coram ecclesia; quos quando prosequeris digne Deo, bene facies.
+<verse eid="3JN 1:6" /><verse style="v" number="7" sid="3JN 1:7" />Pro nomine enim <char style="add">Christi</char> exiverunt, et nihil acceperunt a gentibus. <verse eid="3JN 1:7" /><verse style="v" number="8" sid="3JN 1:8" />Nos ergo debemus suscipere tales, ut cooperarii simus veritati.<verse eid="3JN 1:8" /></para>
+  <para style="s1">Querela de insolentia Diotrephis</para>
+  <para style="p"><verse style="v" number="9" sid="3JN 1:9" />Scripsi ecclesiae; sed qui primas apud illos ambit Diotrephes, non admittit nos.
+<verse eid="3JN 1:9" /><verse style="v" number="10" sid="3JN 1:10" />Ideo cum venero, commemorabo eius opera, quae facit, verbis malis garriens de nobis; et non sufficit illi in his, neque <char style="add">enim</char> ipse suscipit fratres, sed et iis, qui volunt, prohibet, et ex ecclesia eicit.<verse eid="3JN 1:10" /></para>
+  <para style="p"><verse style="v" number="11" sid="3JN 1:11" />Dilecte, ne imitare malum, sed bonum. Qui bonum facit, ex Deo est; qui vero malum facit, non vidit Deum.<verse eid="3JN 1:11" /></para>
+  <para style="s1">Commendatio Demetrii</para>
+  <para style="p"><verse style="v" number="12" sid="3JN 1:12" />Demetrio testimonium datur ab omnibus, et ab ipsa veritate; sed et nos testamur, et scitis quod testimonium nostrum verum sit.<verse eid="3JN 1:12" /></para>
+  <para style="s1">Conclusio</para>
+  <para style="p"><verse style="v" number="13" sid="3JN 1:13" />Multa haberem scribere, sed non volo per atramentum et calamum tibi scribere.
+<verse eid="3JN 1:13" /><verse style="v" number="14" sid="3JN 1:14" />Spero vero mox visurum me te, ubi ore ad os loquemur. Pax <char style="add">sit</char> tibi. Salutant te amici. Saluta amicos nominatim.<verse eid="3JN 1:14" /></para>
+  <chapter eid="3JN 1" /></usx>

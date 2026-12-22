@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="2JN">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">II Ioannis</para>
+  <para style="toc1">Epistola Ioannis Secunda</para>
+  <para style="toc2">II Ioannis</para>
+  <para style="toc3">2IN</para>
+  <para style="mt1">EPISTOLA IOANNIS SECUNDA</para>
+  <chapter style="c" number="1" sid="2JN 1" />
+  <para style="cd">Haec epistola partes habet quatuor. I. Est inscriptio ad electam matrem, et liberos. a v. 1. 2. II. Gaudium apostoli ex eo, quod liberi eius in veritate ambulant. a v. 4. III. Adhortatio ad cavendos seductores, et ne quidem salutandos aut in domum recipiendos. a v. 7. IV. Conclusio, cum nuntio salutis sororis. a v. 12.</para>
+  <para style="s1">Inscriptio ad electam dominam et liberos</para>
+  <para style="p"><verse style="v" number="1" sid="2JN 1:1" />Senior electae dominae, et filiis eius, quos diligo in veritate, et non ego solus, sed etiam omnes, qui agnoverunt veritatem,
+<verse eid="2JN 1:1" /><verse style="v" number="2" sid="2JN 1:2" />propter veritatem, quae manet in nobis, et nobiscum erit in aeternum.
+<verse eid="2JN 1:2" /><verse style="v" number="3" sid="2JN 1:3" />Sit vobiscum gratia, misericordia, pax a Deo Patre, et a Domino Iesu Christo, Filio Patris, in veritate et dilectione.<verse eid="2JN 1:3" /></para>
+  <para style="s1">Gaudium de liberis in veritate ambulantibus</para>
+  <para style="p"><verse style="v" number="4" sid="2JN 1:4" />Gavisus sum valde, quod inveni ex liberis tuis, qui ambulant in veritate, sicut mandatum accepimus a Patre.
+<verse eid="2JN 1:4" /><verse style="v" number="5" sid="2JN 1:5" />Et nunc rogo te, domina, non tanquam mandatum scribo tibi novum, sed quod habuimus ab initio, ut diligamus nos invicem.
+<verse eid="2JN 1:5" /><verse style="v" number="6" sid="2JN 1:6" />Haec autem est dilectio, ut ambulemus secundum mandata illius. Hoc est mandatum, sicut audivistis ab initio, ut in eo ambulemus.<verse eid="2JN 1:6" /></para>
+  <para style="s1">Adhortatio ad cavendos seductores</para>
+  <para style="p"><verse style="v" number="7" sid="2JN 1:7" />Nam multi seductores ingressi sunt in mundum, qui non confitentur Iesum Christum venisse in carne. Hic est seductor et antichristus.
+<verse eid="2JN 1:7" /><verse style="v" number="8" sid="2JN 1:8" />Prospicite vobis ipsis, ut non perdamus, quae operati sumus, sed mercedem plenam accipiamus.
+<verse eid="2JN 1:8" /><verse style="v" number="9" sid="2JN 1:9" />Omnis qui transgreditur, et non manet in doctrina Christi, Deum non habet; qui manet <char style="add">vero</char> in doctrina Christi, hic et Patrem et Filium habet. <verse eid="2JN 1:9" /><verse style="v" number="10" sid="2JN 1:10" />Si quis venit ad vos, et hanc doctrinam non affert, ne suscipite illum in domum, et gaudere <char style="add">salutem</char> illi ne dicite. <verse eid="2JN 1:10" /><verse style="v" number="11" sid="2JN 1:11" />Qui enim dicit illi gaudere, particeps fit operum illius malorum.<verse eid="2JN 1:11" /></para>
+  <para style="s1">Conclusio epistolae et salutatio</para>
+  <para style="p"><verse style="v" number="12" sid="2JN 1:12" />Cum multa habeam, quae vobis scriberem, non volui per chartam et atramentum <char style="add">scribere;</char> sed spero venturum me ad vos, et ore ad os locuturum, ut gaudium nostrum sit impletum. <verse eid="2JN 1:12" /><verse style="v" number="13" sid="2JN 1:13" />Salutant te liberi sororis tuae electae. Amen.<verse eid="2JN 1:13" /></para>
+  <chapter eid="2JN 1" /></usx>

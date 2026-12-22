@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<usx version="3.0"><book style="id" code="JOL">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
+  <para style="ide">UTF-8</para>
+  <para style="h">Ioel</para>
+  <para style="toc1">Ioel</para>
+  <para style="toc2">Ioel</para>
+  <para style="toc3">IOL</para>
+  <para style="mt1">IOEL</para>
+  <chapter style="c" number="1" sid="JOL 1" />
+  <para style="cd">Primi huius capitis partes sunt quatuor. I. Inscriptio libri. v. 1. II. Narratio de plaga terrae per insecta. a v. 2. III. Invitatio ad luctum et paenitentiam. a v. 8. IV. Deprecationis forma. a v. 15.</para>
+  <para style="s1">Inscriptio</para>
+  <para style="p"><verse style="v" number="1" sid="JOL 1:1" />Verbum <char style="nd">Domini</char>, quod factum est ad Ioel, filium Phatuel.<verse eid="JOL 1:1" /></para>
+  <para style="s1">Plaga insectorum terram vastans</para>
+  <para style="q1"><verse style="v" number="2" sid="JOL 1:2" />Audite hoc, o seniores, et auribus percipite, omnes habitatores terrae:</para>
+  <para style="q2" vid="JOL 1:2">num factum est hoc in diebus vestris? aut num in diebus patrum vestrorum?<verse eid="JOL 1:2" /></para>
+  <para style="q1"><verse style="v" number="3" sid="JOL 1:3" />De eo filiis vestris narrate, et filii vestri filiis suis, et filii horum generationi alteri <char style="add">insequenti.</char><verse eid="JOL 1:3" /></para>
+  <para style="q1"><verse style="v" number="4" sid="JOL 1:4" /><char style="add">Nimirum</char> residuum erucae comedit locusta, et residuum locustae comedit melolontha, residuumque melolonthae comedit bruchus.<verse eid="JOL 1:4" /></para>
+  <para style="q1"><verse style="v" number="5" sid="JOL 1:5" />Expergiscimini, ebrii, et flete; et eiulate, omnes potantes vinum, propter mustum, quod excisum est ex ore vestro.<verse eid="JOL 1:5" /></para>
+  <para style="q1"><verse style="v" number="6" sid="JOL 1:6" />Nam gens ascendit super terram meam, robusta, et <char style="add">cui</char> non <char style="add">est</char> numerus;</para>
+  <para style="q2" vid="JOL 1:6">dentes eius <char style="add">sunt</char> dentes leonis, et molares leonis immanis illi.<verse eid="JOL 1:6" /></para>
+  <para style="q1"><verse style="v" number="7" sid="JOL 1:7" />Redegit vitem meam in vastitatem, et ficum meam in spumam; denudando denudavit eam, et proiecit; <char style="add">unde</char> dealbati sunt palmites eius.<verse eid="JOL 1:7" /></para>
+  <para style="s1">Invitatio ad luctum et paenitentiam</para>
+  <para style="q1"><verse style="v" number="8" sid="JOL 1:8" />Eiula, sicut virgo cincta sacco super sponso adolescentiae suae.<verse eid="JOL 1:8" /></para>
+  <para style="q1"><verse style="v" number="9" sid="JOL 1:9" />Excisa <char style="add">enim</char> est minchah et libamen de domo <char style="nd">Domini</char>;</para>
+  <para style="q2" vid="JOL 1:9"><char style="add">unde</char> luxerunt sacerdotes, ministri <char style="nd">Domini</char>.<verse eid="JOL 1:9" /></para>
+  <para style="q1"><verse style="v" number="10" sid="JOL 1:10" />Devastatus est ager, luxit terra,</para>
+  <para style="q2" vid="JOL 1:10">quia devastatum est frumentum, exaruit mustum, languet oleum.<verse eid="JOL 1:10" /></para>
+  <para style="q1"><verse style="v" number="11" sid="JOL 1:11" /><char style="add">Hinc</char> pudefacti sunt agricolae, eiularunt vinitores, super tritico et super hordeo,</para>
+  <para style="q2" vid="JOL 1:11">eo quod perierit messis agri.<verse eid="JOL 1:11" /></para>
+  <para style="q1"><verse style="v" number="12" sid="JOL 1:12" />Vitis <char style="add">inquam</char> exaruit, et ficus languet, malus punica, etiamque palma, et malus, <char style="add">imo</char> omnes arbores agri exiccatae sunt; exaruit enim gaudium de filiis hominis.<verse eid="JOL 1:12" /></para>
+  <para style="q1"><verse style="v" number="13" sid="JOL 1:13" /><char style="add">Quare</char> circumcingimini <char style="add">saccis,</char> et plangite, o sacerdotes; eiulate, o ministri altaris;</para>
+  <para style="q2" vid="JOL 1:13">venite, pernoctate in saccis, o ministri Dei mei, quia prohibita est a domo Dei vestri minchah et libamen.<verse eid="JOL 1:13" /></para>
+  <para style="q1"><verse style="v" number="14" sid="JOL 1:14" />Sanctificate ieiunium, proclamate cessationem,</para>
+  <para style="q2" vid="JOL 1:14">congregate senes, <char style="add">et</char> omnes habitatores terrae <char style="add">in</char> domum <char style="nd">Domini</char> Dei vestri, ac clamate ad <char style="nd">Dominum</char>, <char style="add">dicentes:</char><verse eid="JOL 1:14" /></para>
+  <para style="s1">Forma deprecationis ad Dominum</para>
+  <para style="q1"><verse style="v" number="15" sid="JOL 1:15" />“Heu diei! Quia propinquus <char style="add">est</char> dies <char style="nd">Domini</char>, et sicut devastatio a Fulminatore veniet.<verse eid="JOL 1:15" /></para>
+  <para style="q1"><verse style="v" number="16" sid="JOL 1:16" />Nonne coram oculis nostris cibus excisus est, e domo Dei nostri laetitia et gaudium?<verse eid="JOL 1:16" /></para>
+  <para style="q1"><verse style="v" number="17" sid="JOL 1:17" />Putrefacta sunt grana sub glebis suis, devastata sunt horrea, destructa sunt granaria,</para>
+  <para style="q2" vid="JOL 1:17">quia exaruit frumentum.<verse eid="JOL 1:17" /></para>
+  <para style="q1"><verse style="v" number="18" sid="JOL 1:18" />Quam suspirat bestia, perplexa sunt armenta bovis, eo quod non <char style="add">sit</char> pascuum illis!</para>
+  <para style="q2" vid="JOL 1:18">Etiam greges pecudum desolati sunt.<verse eid="JOL 1:18" /></para>
+  <para style="q1"><verse style="v" number="19" sid="JOL 1:19" /><char style="add">Ideo</char> ad te, o <char style="nd">Domine</char>, clamo, quia ignis comedit habitacula deserti, et flamma inflammavit omnes arbores agri.<verse eid="JOL 1:19" /></para>
+  <para style="q1"><verse style="v" number="20" sid="JOL 1:20" />Etiam bestiae agri glocitavit <char style="add">quaeque</char> ad te,</para>
+  <para style="q2" vid="JOL 1:20">quia exsiccati sunt rivi aquarum, et ignis comedit habitacula deserti.”<verse eid="JOL 1:20" /></para>
+  <chapter eid="JOL 1" />
+  <chapter style="c" number="2" sid="JOL 2" />
+  <para style="cd">Partes huius capitis sunt tres. I. Est praedictio et descriptio plagae locustarum et insectorum. a v. 1. II. Adhortatio ad paenitentiam et preces. a v. 12. III. Promissio tum exauditionis. a v. 18. tum compensationis. a v. 21. Partes huius capitis duae sunt, iuxta duplicem promissionem. Quarum I. Effusio Spiritus Sancti super apostolos in n. Test. a v. 1. II. Ereptio credentium in Sion novi testamenti v. ult.</para>
+  <para style="s1">Praedictio et descriptio plagae locustarum</para>
+  <para style="q1"><verse style="v" number="1" sid="JOL 2:1" />Clangite buccina in Sion, et vociferamini in monte sanctitatis meae;</para>
+  <para style="q2" vid="JOL 2:1">cohorrescant omnes habitatores terrae, quia venit dies <char style="nd">Domini</char>, propinquus enim <char style="add">est;</char><verse eid="JOL 2:1" /></para>
+  <para style="q1"><verse style="v" number="2" sid="JOL 2:2" />Dies <char style="add">inquam</char> tenebrarum et caliginis, dies nubis et obscuritatis, sicut aurora expansa super montes:</para>
+  <para style="q2" vid="JOL 2:2">populus magnus et validus; qualis ille non factus est a seculo, et post eum non addetur in annos usque generationis et generationis.<verse eid="JOL 2:2" /></para>
+  <para style="q1"><verse style="v" number="3" sid="JOL 2:3" />Ante eum comedit ignis, et post eum inflammat flamma;</para>
+  <para style="q2" vid="JOL 2:3">sicut hortus Eden terra ante eum, sed post eum desertum vastitatis, neque ereptio facta est illi.<verse eid="JOL 2:3" /></para>
+  <para style="q1"><verse style="v" number="4" sid="JOL 2:4" />Sicut aspectus equorum aspectus illius <char style="add">est,</char> et sicut equites, ita currunt.<verse eid="JOL 2:4" /></para>
+  <para style="q1"><verse style="v" number="5" sid="JOL 2:5" />Sicut sonitus curruum super verticibus montium saltant,</para>
+  <para style="q2" vid="JOL 2:5">sicut sonitus flammae ignis comedentis stipulam, sicut populus magnus ordinatus <char style="add">ad</char> bellum.<verse eid="JOL 2:5" /></para>
+  <para style="q1"><verse style="v" number="6" sid="JOL 2:6" />Coram illo trepidant populi;</para>
+  <para style="q2" vid="JOL 2:6">omnes facies contraxerunt atrorem.<verse eid="JOL 2:6" /></para>
+  <para style="q1"><verse style="v" number="7" sid="JOL 2:7" />Sicut heroes current, sicut viri belli, <char style="add">qui</char> conscendunt murum;</para>
+  <para style="q2" vid="JOL 2:7">ac quilibet in viis suis pergent, nec gyrabunt semitas suas.<verse eid="JOL 2:7" /></para>
+  <para style="q1"><verse style="v" number="8" sid="JOL 2:8" />Neque quisquam fratrem suum propellent, <char style="add">sed</char> quilibet in tramite suo pergent;</para>
+  <para style="q2" vid="JOL 2:8">imo per missile ruent, non <char style="add">tamen</char> sauciabuntur.<verse eid="JOL 2:8" /></para>
+  <para style="q1"><verse style="v" number="9" sid="JOL 2:9" />In urbe discurrent, in muro current, in domos ascendent, per fenestras ingredientur sicut fur.<verse eid="JOL 2:9" /></para>
+  <para style="q1"><verse style="v" number="10" sid="JOL 2:10" />Coram ipso commota est terra, contremuerunt caeli;</para>
+  <para style="q2" vid="JOL 2:10">Sol et luna atrati sunt, et stellae contraxerunt splendorem suum.<verse eid="JOL 2:10" /></para>
+  <para style="q1"><verse style="v" number="11" sid="JOL 2:11" /><char style="nd">Dominus</char> autem edidit vocem suam coram exercitu suo, magna namque valde <char style="add">sunt</char> castra ipsius;</para>
+  <para style="q2" vid="JOL 2:11"><char style="add">et</char> quia innumerus qui facit verbum ipsius: quoniam magnus <char style="add">est</char> dies <char style="nd">Domini</char>, et terribilis valde, quis ergo sustinebit eum?<verse eid="JOL 2:11" /></para>
+  <para style="s1">Adhortatio ad paenitentiam et preces</para>
+  <para style="q1"><verse style="v" number="12" sid="JOL 2:12" />“Sed tamen etiam nunc, dictum <char style="nd">Domini</char>, convertimini ad me in toto corde vestro, et in ieiunio, et in fletu ac in planctu;<verse eid="JOL 2:12" /></para>
+  <para style="q1"><verse style="v" number="13" sid="JOL 2:13" />ita ut scindatis cor vestrum, et non vestes vestras.” Sic, <char style="add">inquam,</char> convertimini ad <char style="nd">Dominum</char> Deum vestrum,</para>
+  <para style="q2" vid="JOL 2:13">quia gratiosus et misericors est, longanimis, et magnus miseratione, et quem paenitere solet mali.<verse eid="JOL 2:13" /></para>
+  <para style="q1"><verse style="v" number="14" sid="JOL 2:14" />Quis scit? Revertetur, et paenitebit eum, et relinquet post se benedictionem, mincham et libamen <char style="nd">Domino</char> Deo vestro.<verse eid="JOL 2:14" /></para>
+  <para style="q1"><verse style="v" number="15" sid="JOL 2:15" /><char style="add">Quare</char> clangite buccina in Sion,</para>
+  <para style="q2" vid="JOL 2:15">sanctificate ieiunium, proclamate cessationem.<verse eid="JOL 2:15" /></para>
+  <para style="q1"><verse style="v" number="16" sid="JOL 2:16" />Congregate populum, sanctificate congregationem, colligite senes, congregate infantes, et sugentes ubera;</para>
+  <para style="q2" vid="JOL 2:16">exeat sponsus e thalamo suo, et sponsa e conclavi suo.<verse eid="JOL 2:16" /></para>
+  <para style="q1"><verse style="v" number="17" sid="JOL 2:17" />Inter atrium et altare fleant sacerdotes, ministri <char style="nd">Domini</char>, dicantque: “Parce, o <char style="nd">Domine</char>, populo tuo, nec des haereditatem tuam in opprobrium, ut dicterium de iis faciant gentes.”</para>
+  <para style="q2" vid="JOL 2:17">Quare <char style="add">enim</char> dixerint in populis: “Ubi <char style="add">est</char> Deus eorum?”<verse eid="JOL 2:17" /></para>
+  <para style="s1">Promissio exauditionis divinae</para>
+  <para style="q1"><verse style="v" number="18" sid="JOL 2:18" />Tum <char style="add">utique</char> aemulabitur <char style="nd">Dominus</char> pro terra sua, et parcet populo suo.<verse eid="JOL 2:18" /></para>
+  <para style="q1"><verse style="v" number="19" sid="JOL 2:19" />Respondebit, inquam, <char style="nd">Dominus</char>, dicetque populo suo: “Ecce, ego mittens <char style="add">sum</char> vobis frumentum, et mustum, et oleum, ut satiemini eo;</para>
+  <para style="q2" vid="JOL 2:19">neque dabo vos amplius opprobrium inter gentes.<verse eid="JOL 2:19" /></para>
+  <para style="q1"><verse style="v" number="20" sid="JOL 2:20" />Septentrionalem autem istum procul removebo a vobis, et propellam eum ad terram siccitatis et vastitatis: facies <char style="add">nimirum</char> eius ad mare orientale, et finem eius ad mare postremum; ut ascendat foetor eius, ascendatque putredo eius, eo quod nimius fuerit faciendo.<verse eid="JOL 2:20" /></para>
+  <para style="s1">Promissio compensationis et ubertatis</para>
+  <para style="q1"><verse style="v" number="21" sid="JOL 2:21" />Ne <char style="add">igitur</char> time tibi, o terra;</para>
+  <para style="q2" vid="JOL 2:21">gaude <char style="add">potius</char> et laetare, quod magnificaverit <char style="nd">Dominus</char> faciendo.<verse eid="JOL 2:21" /></para>
+  <para style="q1"><verse style="v" number="22" sid="JOL 2:22" />Ne <char style="add">etiam</char> timete, bestiae agrorum meorum, quia herbosa facta sunt habitacula deserti,</para>
+  <para style="q2" vid="JOL 2:22">quia arbor feret fructum suum, <char style="add">et</char> ficus atque vitis dabunt vim suam.<verse eid="JOL 2:22" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="23" sid="JOL 2:23" />Filii vero Sion gaudete, et laetamini in <char style="nd">Domino</char> Deo vestro,</para>
+  <para style="q2" vid="JOL 2:23">quia dedit vobis pluviam tempestivam in iustitiam, imo descendere faciet vobis pluviam tempestivam et serotinam in primo <char style="add">mense:</char><verse eid="JOL 2:23" /></para>
+  <para style="q1"><verse style="v" number="24" sid="JOL 2:24" />Ut plenae sint areae frumento puro, et exundent torcularia mustum et oleum;<verse eid="JOL 2:24" /></para>
+  <para style="q1"><verse style="v" number="25" sid="JOL 2:25" />atque <char style="add">sic</char> compensabo vobis annos, quos consumsit locusta, melolontha, et bruchus, et eruca, exercitus meus magnus, quem misi inter vos.<verse eid="JOL 2:25" /></para>
+  <para style="q1"><verse style="v" number="26" sid="JOL 2:26" />Tum comedetis comedendo, ita ut saturemini; et laudabitis nomen <char style="nd">Domini</char> Dei vestri, qui egit vobiscum mirabilia faciendo;</para>
+  <para style="q2" vid="JOL 2:26">nec pudefient populus meus in aeternum.<verse eid="JOL 2:26" /></para>
+  <para style="q1"><verse style="v" number="27" sid="JOL 2:27" />Tum cognoscetis, quod in medio Israel ego, et ego <char style="nd">Dominus</char> Deus vester <char style="add">sim,</char> nec <char style="add">quisquam</char> amplius;</para>
+  <para style="q2" vid="JOL 2:27">ideo <char style="add">inquam</char> non pudefient populus meus in aeternum.”<verse eid="JOL 2:27" /></para>
+  <para style="s1">Effusio Spiritus Sancti</para>
+  <para style="q1"><verse style="v" number="28" sid="JOL 2:28" />“Fiet etiam postea: Effundam Spiritum meum super omnem carnem, ita ut <char style="add">etiam</char> prophetent filii vestri, et filiae vestrae;</para>
+  <para style="q2" vid="JOL 2:28">Senes vestri somnia somnient, iuvenes vestri visiones videant;<verse eid="JOL 2:28" /></para>
+  <para style="q1"><verse style="v" number="29" sid="JOL 2:29" />etiamque super servos, et superancillas, in diebus illis effundam Spiritum meum.<verse eid="JOL 2:29" /></para>
+  <para style="q2"><verse style="v" number="30" sid="JOL 2:30" />Quin dabo prodigia in caelis et in terra, sanguinem, et ignem, et columnas fumi.<verse eid="JOL 2:30" /></para>
+  <para style="b" />
+  <para style="q1"><verse style="v" number="31" sid="JOL 2:31" />Sol vertetur in tenebras, et luna in sanguinem, antequam veniat dies <char style="nd">Domini</char> magnus et terribilis.<verse eid="JOL 2:31" /></para>
+  <para style="s1">Ereptio credentium in Sion</para>
+  <para style="q1"><verse style="v" number="32" sid="JOL 2:32" />Fiet autem: omnis qui invocaverit nomen <char style="nd">Domini</char>, eripietur;</para>
+  <para style="q2" vid="JOL 2:32">quia in monte Sion, et in Ierusalem erit evasio, sicut dixit <char style="nd">Dominus</char>, et inter residuos, quos <char style="nd">Dominus</char> <char style="add">erit</char> vocans.”<verse eid="JOL 2:32" /></para>
+  <chapter eid="JOL 2" />
+  <chapter style="c" number="3" sid="JOL 3" />
+  <para style="cd">Partes huius capitis duae sunt. I. Liberatio Israel et Iuda e captivitate, et ab hostibus. a v. 1. II. Conversio gentium per iudicium in valle Iosaphat. v. 2. Ubi (1.) citatio ad iudicium. a v. 9. (2.) iudicii processus. a v. 12. (3.) eventus. a v. 17.</para>
+  <para style="s1">Liberatio populi Dei e captivitate</para>
+  <para style="p"><verse style="v" number="1" sid="JOL 3:1" />Ecce enim in diebus istis, et in tempore isto <char style="add">fiet,</char> quibus reducam captivitatem Iudae et Ierusalem,<verse eid="JOL 3:1" /></para>
+  <para style="s1">Iudicium gentium in valle Iosaphat</para>
+  <para style="p"><verse style="v" number="2" sid="JOL 3:2" />congregabo omnes gentes, et descendere faciam eas ad vallem Iosaphat, ut disceptem cum illis ibi super populo meo, et super haereditate mea, Israel, quem disperserunt inter gentes, et terram meam diviserunt.
+<verse eid="JOL 3:2" /><verse style="v" number="3" sid="JOL 3:3" />Super autem populum meum iecerunt sortem, quin dederunt puerum pro scorto, et puellam vendiderunt vino, quod biberunt.
+<verse eid="JOL 3:3" /><verse style="v" number="4" sid="JOL 3:4" />Quin etiam, quid vobis mecum, o Tyre et Sidon, et omnes termini Philisthim? Num retributionem vos rependentes <char style="add">estis</char> mihi? Et num retribuentes vos <char style="add">estis</char> mihi? <char style="add">Atqui</char> cito valde reducam retributionem vestram in caput vestrum. <verse eid="JOL 3:4" /><verse style="v" number="5" sid="JOL 3:5" />Propterea quod argentum meum et aurum meum sumsistis, et desiderabilia mea bonorum intulistis in templa vestra.
+<verse eid="JOL 3:5" /><verse style="v" number="6" sid="JOL 3:6" />Filios autem Iudae et filios Ierusalem vendidistis filiis Graecorum, ut longe removeretis eos a termino eorum.
+<verse eid="JOL 3:6" /><verse style="v" number="7" sid="JOL 3:7" />Ecce <char style="add">vero,</char> ego excitabo eos e loco, quo vendidistis eos, et rependam retributionem vestram in caput vestrum. <verse eid="JOL 3:7" /><verse style="v" number="8" sid="JOL 3:8" />Vendam enim filios vestros et filias vestras in manum filiorum Iudae, qui vendent eos Sabaeis, populo longinquo; quia <char style="nd">Dominus</char> locutus est.<verse eid="JOL 3:8" /></para>
+  <para style="s1">Citatio gentium ad bellum et iudicium</para>
+  <para style="p"><verse style="v" number="9" sid="JOL 3:9" />Proclamate hoc inter gentes: sanctificate bellum, excitate fortes; accedant, ascendant omnes viri belli.
+<verse eid="JOL 3:9" /><verse style="v" number="10" sid="JOL 3:10" />Contundite ligones vestros in gladios et falces vestras in hastas; infirmus dicat: “Fortis ego.”
+<verse eid="JOL 3:10" /><verse style="v" number="11" sid="JOL 3:11" />Congregamini, et venite, omnes gentes circumcirca, ut conveniant! Eo deduc, <char style="nd">Domine</char>, fortes tuos!<verse eid="JOL 3:11" /></para>
+  <para style="s1">Processus iudicii divini</para>
+  <para style="p"><verse style="v" number="12" sid="JOL 3:12" />Excitabuntur <char style="add">itaque,</char> et ascendent <char style="add">omnes</char> gentes ad vallem Iosaphat; ibi enim sedebo ad iudicandum omnes gentes circumcirca, <char style="add">dicens:</char> <verse eid="JOL 3:12" /><verse style="v" number="13" sid="JOL 3:13" />“Emittite falcem, quia maturuit messis; venite, descendite, quia plenum est torcular, exundarunt lacus, eo quod magna <char style="add">sit</char> malitia eorum.” <verse eid="JOL 3:13" /><verse style="v" number="14" sid="JOL 3:14" />Cumuli, cumuli <char style="add">sunt</char> in valle decisa, quia propinquus <char style="add">est</char> dies <char style="nd">Domini</char> in valle decisa. <verse eid="JOL 3:14" /><verse style="v" number="15" sid="JOL 3:15" />Sol et luna atrati sunt, et stellae contraxerunt splendorem suum.
+<verse eid="JOL 3:15" /><verse style="v" number="16" sid="JOL 3:16" /><char style="nd">Dominus</char> autem e Sion rugiet, et ex Ierusalem dabit vocem suam, ut contremiscant caeli et terra; sed <char style="nd">Dominus</char> <char style="add">erit</char> refugium populo suo, et munitio filiis Israel.<verse eid="JOL 3:16" /></para>
+  <para style="s1">Eventus iudicii et gloria Sion</para>
+  <para style="p"><verse style="v" number="17" sid="JOL 3:17" />Tum cognoscetis quod ego <char style="add">sim</char> <char style="nd">Dominus</char>, Deus vester, habitans in Sion, <char style="add">in</char> monte sanctitatis meae; sitque Ierusalem sanctitas, nec alienigenae transituri per eam amplius. <verse eid="JOL 3:17" /><verse style="v" number="18" sid="JOL 3:18" />Fiet itaque in die isto: stillabunt montes mustum, et colles fluent lacte, omnesque rivi Iudae fluent aquis; fons autem e domo <char style="nd">Domini</char> exibit, et irrigabit flumen Settim. <verse eid="JOL 3:18" /><verse style="v" number="19" sid="JOL 3:19" />Aegyptus <char style="add">autem</char> in vastitatem erit, et Edom in desertum vastitatis erit, propter violentiam filiorum Iudae, quorum fuderunt sanguinem innocentem in terra sua. <verse eid="JOL 3:19" /><verse style="v" number="20" sid="JOL 3:20" />At Iuda in aeternum sedebit, et Ierusalem in generationem et generationem.
+<verse eid="JOL 3:20" /><verse style="v" number="21" sid="JOL 3:21" />Tum mundabo <char style="add">quidem, sed</char> sanguinem eorum non mundabo; <char style="nd">Dominus</char> enim habitans <char style="add">erit</char> in Sion.<verse eid="JOL 3:21" /></para>
+  <chapter eid="JOL 3" /></usx>
