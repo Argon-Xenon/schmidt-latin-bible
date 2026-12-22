@@ -363,7 +363,7 @@ Posteà factum est verbum DOMINI ad me, dicendo;
 17. Similiter tu, fili hominis, pone facies tuas contra filias populi tui, prophetantes è corde suo: et propheta contra eas.
 18. Dic ergò; sic dixit Dominus DEUS; væ consuentibus pulvillos subtèr omnes axillas manuum Mearum (populi Mei;) et facientibus pepla super caput omnis staturæ, ad venandum animas: animas (namque) venamini, (quæ) populo Meo; ut animas, (quæ) vobis, vivificetis.
 19. Profanastis autem Me apud populum Meum, pro pugillis hordeorum, et pro frustis panis, ad occidendum animas, quæ non mori debent, et ad vivificandum animas, quæ non vivere debent: dum mentimini populo Meo, audientibus (scil.) mendacium.
-20. Proptereà sic dixit Dominus DEUS; ecce, Ego (ero) contra pulvillos vestros, quibus vos venamini ibi animas, (ut fiant) in volatiles; et abrumpam eos de-super brachiis vestr's; dimittamque animas, quas vos (estis) venantes, (scil.) animas, (ut fiant) in volatiles:
+20. Proptereà sic dixit Dominus DEUS; ecce, Ego (ero) contra pulvillos vestros, quibus vos venamini ibi animas, (ut fiant) in volatiles; et abrumpam eos de-super brachiis vestris; dimittamque animas, quas vos (estis) venantes, (scil.) animas, (ut fiant) in volatiles:
 21. Diripiamque pepla vestra; ut eripiam populum Meum è manu vestra, ne sint amplius in manu vestra in venationem: ut sciatis, quòd Ego (sim) DOMINUS.
 22. Proptereà quòd affligitis cor iusti mendacio, quem Ego (tamen) dolore non affeci; et confirmatis manus impii, ut non revertatur à via sua mala, vivificando eum.
 23. Quare vanitatem non videbitis, et divinationem non divinabitis amplius: sed eripiam populum Meum è manu vestra: ut cognoscatis, quòd Ego (sim) DOMINUS.
