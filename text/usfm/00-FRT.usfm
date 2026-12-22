@@ -1,0 +1,30 @@
+\id FRT Sebastian Schmidt Latin Bible (1708)
+\ide UTF-8
+\h Editor’s Note
+\toc1 Editor’s Note
+\toc2 Editor’s Note
+\toc3 FRT
+\mt1 Editor’s Note
+\is1 Background and Copy-Text
+\ip Sebastian Schmidt (1617–1696), Lutheran professor of theology at the University of Strasbourg, translated the entire Bible directly from the Hebrew, Aramaic, and Greek originals into Latin. First published posthumously in 1696/97, his translation was reissued in a corrected second edition (\it Editio secunda priori emendatior\it*): \it Biblia Sacra, sive Testamentum Vetus et Novum, ex linguis originalibus in linguam Latinam translatum\it* (Argentorati: sumptibus Ioh. Friderici Spoor, 1708).
+\ip This 1708 Strasbourg edition—comprising all eighty books (the Old Testament, the \it Libri Apocryphi Veteris Testamenti\it*, and the New Testament)—serves as the copy-text for the present Oratio Press reader’s edition. The project builds upon the 2022–2023 Lutheran Latin Bible effort initiated by Rev. Joshua Hayes and Rev. Andrew Richard, which produced one published volume, the Gospel of John (\it Sanctum Evangelium Secundum Joannem: Translated by Sebastian Schmidt\it*, ed. Andrew Richard, Independently published, 2024; ISBN 979-8334612198). Oratio Press restarted the work from the 1708 copy-text and carried all eighty books to completion with the goal of producing a clean, uncluttered reading Bible in Latin.
+\is1 Digitization and OCR
+\ip The text was digitized from high-resolution page scans of the 1708 Strasbourg edition (chiefly from SLUB Dresden, the Internet Archive, and the Austrian National Library, with the 1696/97 first edition consulted where needed). Page images were transcribed using AI-assisted optical character recognition (Google Gemini vision models) into a diplomatic base text preserving the 1708 wording prior to editorial normalization.
+\ip Before formatting for publication, the diplomatic transcription underwent systematic automated and scan-verified quality checks across all eighty books:
+\ili1 \bd 1708 Corrigenda:\bd* The errata printed at the back of the 1708 volume were verified against the scans and applied to the text.
+\ili1 \bd OCR and print repairs:\bd* Defective pages, broken line-end hyphens, run-together words, missing duplicated letters, and verse-numbering discrepancies were audited and repaired against the page images.
+\ili1 \bd Jeremiah 31:17:\bd* Omitted by a printer’s oversight in the 1708 edition, Jeremiah 31:17 was restored from Schmidt’s 1696 first edition.
+\is1 Editorial Changes
+\ip To make Schmidt’s literal Latin translation readable for modern readers without altering his wording or translation choices, the following consistent editorial changes were applied to the reader’s edition:
+\ili1 \bd Divine names:\bd* Schmidt’s \it Jehovah\it* (and \it Jehovih\it*/\it Jehovi\it*) is rendered as declined \it Dominus\it* in small capitals (matching traditional English “LORD”), and \it Adonai Jehovih\it* as declined \it Dominus\it* with \it Deus\it* in small capitals (“Lord GOD”). All-caps \it DEUS\it* and \it DOMINUS\it* where the underlying text does not represent the Tetragrammaton are normalized to regular title case (\it Deus\it*, \it Dominus\it*).
+\ili1 \bd Supplied words and parentheticals:\bd* Words that Schmidt placed in parentheses to mark supplied words or brief clarifications are set in italics without parentheses (as in the NKJV). Canonical narrative parentheticals printed in square brackets in 1708 are set in regular parentheses.
+\ili1 \bd Apparatus and footnotes:\bd* Marginal cross-reference letters ([a]–[z]) and Schmidt’s printed chapter summaries are omitted in the reader’s edition. Inline Hebrew, Greek, and Syriac glosses from the 1708 print are moved into footnotes.
+\ili1 \bd Orthography and typography:\bd* Early-modern printing conventions are normalized to classical Latin orthography (Lewis & Short):
+\ili2 \it J\it*/\it j\it* is converted to \it I\it*/\it i\it* (dropping doubled \it J\it* before \it I\it*/\it i\it*, as in \it Israëlis\it* and \it eicit\it*).
+\ili2 Ampersands (&) are expanded to \it et\it*/\it Et\it*, \it -q;\it* enclitic abbreviations to \it -que\it*, and tilde nasal suspensions to \it m\it*/\it n\it*.
+\ili2 \it æ\it*/\it œ\it* ligatures are expanded to separate \it ae\it*/\it oe\it*, with early-modern \it œ\it* spellings normalized to classical \it ae\it*/\it e\it* (such as \it caelum\it*, \it femina\it*, and \it paenitentia\it*, while retaining genuine classical \it oe\it* in words like \it foedus\it*, \it coepit\it*, and \it poena\it*).
+\ili2 Early-modern \it quum\it* (and \it quumque\it*) is normalized to classical \it cum\it* (\it cumque\it*).
+\ili2 Sporadic early-modern Latin accents and macrons are removed, while diaereses (\it ë\it*, \it ï\it*) are retained.
+\ili2 Eighteenth-century chapter-opening drop-cap capitalizations (\it ABsoluti\it*, \it IN\it*, \it ET\it*) and stray mixed-case printings (\it DEus\it*, \it IEsus\it*) are normalized to standard title case.
+\ili1 \bd Punctuation and quotation marks:\bd* Punctuation has been modernized along the lines of the \it Nova Vulgata\it* (assisted by Gemini and checked so that no words were altered). Direct speech is set with balanced curly quotation marks (“ ” and nested ‘ ’), with periods and commas placed inside closing quotation marks in American English style.
+\ili1 \bd Paragraphs, poetry, and Psalms:\bd* Paragraph breaks and poetic formatting follow the layout of the public-domain \it World English Bible\it*. In the Psalms, Schmidt’s Hebrew superscriptions are set as unnumbered italic titles beneath the Psalm heading, and verse numbering begins with the first verse of the psalm text as in standard English Bibles.
