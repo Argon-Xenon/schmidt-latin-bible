@@ -1,10 +1,11 @@
-\id FRT Sebastian Schmidt Latin Bible (1708)
+\id FRT Biblia Sacra Argentoratensia (Sebastian Schmidt, 1708)
 \ide UTF-8
 \h Editor’s Note
 \toc1 Editor’s Note
 \toc2 Editor’s Note
 \toc3 FRT
-\mt1 Editor’s Note
+\mt1 Biblia Sacra Argentoratensia (BSA)
+\mt2 Editor’s Note
 \is1 Background and Copy-Text
 \ip Sebastian Schmidt (1617–1696), Lutheran professor of theology at the University of Strasbourg, translated the entire Bible directly from the Hebrew, Aramaic, and Greek originals into Latin. First published posthumously in 1696/97, his translation was reissued in a corrected second edition (\it Editio secunda priori emendatior\it*): \it Biblia Sacra, sive Testamentum Vetus et Novum, ex linguis originalibus in linguam Latinam translatum\it* (Argentorati: sumptibus Ioh. Friderici Spoor, 1708).
 \ip This 1708 Strasbourg edition—comprising all eighty books (the Old Testament, the \it Libri Apocryphi Veteris Testamenti\it*, and the New Testament)—serves as the copy-text for the present Oratio Press reader’s edition. The project builds upon the 2022–2023 Lutheran Latin Bible effort initiated by Rev. Joshua Hayes and Rev. Andrew Richard, which produced one published volume, the Gospel of John (\it Sanctum Evangelium Secundum Joannem: Translated by Sebastian Schmidt\it*, ed. Andrew Richard, Independently published, 2024; ISBN 979-8334612198). Oratio Press restarted the work from the 1708 copy-text and carried all eighty books to completion with the goal of producing a clean, uncluttered reading Bible in Latin.
@@ -32,3 +33,6 @@
 \ib
 \ip Conner Walts
 \ip December 21, 2026
+\ib
+\is1 License and Attribution
+\ip Latin translation: Sebastian Schmidt (Strasbourg, 1708), Public Domain. Editorial normalization, versification alignment, and formatting © 2026 Oratio Press LLC, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
