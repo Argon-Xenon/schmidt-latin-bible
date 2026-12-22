@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <usx version="3.0"><book style="id" code="JAS">Biblia Sacra Evangelica (Sebastian Schmidt, 1708)</book>
   <para style="ide">UTF-8</para>
-  <para style="h">Epistola Iacob</para>
-  <para style="toc1">Iacob Epistola Catholica</para>
-  <para style="toc2">Epistola Iacob</para>
+  <para style="h">Epistola Iacobi</para>
+  <para style="toc1">Iacobi Epistola Catholica</para>
+  <para style="toc2">Epistola Iacobi</para>
   <para style="toc3">IAS</para>
   <para style="mt1">IACOBI EPISTOLA CATHOLICA</para>
   <chapter style="c" number="1" sid="JAS 1" />
