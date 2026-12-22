@@ -67,9 +67,11 @@ vos per spiritum vestrum, nec agite perfidè.
 Ipso, propter timentes DOMINI, et recordantes Nominis Eius:
 17. Ut sint Mihi, dixit DOMINUS Zebaoth, in diem, quem Ego faciens, peculium: parcam enim illis, quemadmodum parcit vir filio suo, qui colit ipsum.
 18. Tum revertemini et videbitis; (quid sit) inter iustum et impium, inter servientem DEO, et (eum) qui non servit illi.
-19. Ecce, enim, dies (est) veniens, ardens sicut clibanus; quo erunt omnes insolenter peccantes, et omnis operator malitiæ stipula, accendetque eos dies veniens, dixit DOMINUS Zebaoth; qui non relinquet illis radicem aut ramum.
-20. Contra exorietur vobis, ô timentes Nominis Mei, Sol iustitiæ, et sanitas in alis Eius: ut exeatis, et crescatis, sicut vituli faginarii.
-21. Tunc conculcabitis impios; erunt enim cinis sub volis pedum vestrorum; in die (nimirum,) quem Ego (ero) faciens, dixit DOMINUS Zebaoth.
-22. Mementote (ergò) legis Mosis, servi Mei, quam præcepi illi in Choreb pro toto Israële; statutorum et iudiciorum.
-23. En! (tamen) Ego (ero) mittens vobis Eliam Prophetam, antequam veniat dies DOMINI magnus et terribilis:
-24. Ut convertat cor Patrum ad filios, et cor filiorum ad Patres eorum; ne veniam, et percutiam terram (totam) anathemate.
+
+## CAP. IV.
+Ecce, enim, dies (est) veniens, ardens sicut clibanus; quo erunt omnes insolenter peccantes, et omnis operator malitiæ stipula, accendetque eos dies veniens, dixit DOMINUS Zebaoth; qui non relinquet illis radicem aut ramum.
+2. Contra exorietur vobis, ô timentes Nominis Mei, Sol iustitiæ, et sanitas in alis Eius: ut exeatis, et crescatis, sicut vituli faginarii.
+3. Tunc conculcabitis impios; erunt enim cinis sub volis pedum vestrorum; in die (nimirum,) quem Ego (ero) faciens, dixit DOMINUS Zebaoth.
+4. Mementote (ergò) legis Mosis, servi Mei, quam præcepi illi in Choreb pro toto Israële; statutorum et iudiciorum.
+5. En! (tamen) Ego (ero) mittens vobis Eliam Prophetam, antequam veniat dies DOMINI magnus et terribilis:
+6. Ut convertat cor Patrum ad filios, et cor filiorum ad Patres eorum; ne veniam, et percutiam terram (totam) anathemate.

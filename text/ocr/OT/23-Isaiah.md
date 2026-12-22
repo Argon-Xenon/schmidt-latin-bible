@@ -218,33 +218,33 @@ larum eius plenitudo latitudinis terræ tuæ, ô Immanuel.
 20. (Quare) legem, et testimonium (quæret;) quod si non dixerint iuxta verbum hoc; profectò non (erit) ulli aurora.
 21. Nam (qui) transibit eam (legem,) perplexus et famelicus (erit:) fietque; cùm esuriverit, indignabitur, et maledicet Regi suo, et diis suis, suspicietque (in ira) sursùm.
 22. Ad terram etiam spectabit; sed, ecce, angustia, et caligo, obscuratus (enim erit) angustia, et caligine impulsus.
-23. Non enim (erit quid) obscuratum ei, cui angustatum fuit iuxta tempus prius; (sed) alleviabit in terra Sebulunis, et in terra Naphthali: at posteriori (tempore) aggravabit versus mare, (terræ) trans Iordanem, Galileæ gentium.
 
 ## CAP. IX.
 *Huius iterùm Capitis duæ partes sunt. In priori continuatur Prophetia. v. 5. super Cap. IIX. inchoata: ita ut exponatur ratio eius, quod ibi dictum, leviorem fore pœnam quarundam israëlis tribuum, quam Iuda. Idque (1) obscurius. à v. 1. (2) clarius. à v. 5. In posteriori verò incipit prophetica comminatio, et repetita malorum futurorum prædictio. à v 7.*
-Populus hic (enim) ambulantes in tenebris, viderunt lucem magnam: (et quod ad) habitantes in terra umbræ mortis, lux effulsit super eos.
-2. (Quum) multiplicasti gentem, illi magnum reddidisti gaudium: lætabuntur (enim) coram te iuxta gaudium in messe; (et) quemadmodum exultant, quando dividunt spolium.
-3. Nam iugum oneris eius, et baculum humeri eius, virgam exigentis eum, confregisti iuxta diem Midianis.
-4. Nam omnis turba conturbabitur terræ motu, et vestis polluta (erit)
+Non enim (erit quid) obscuratum ei, cui angustatum fuit iuxta tempus prius; (sed) alleviabit in terra Sebulunis, et in terra Naphthali: at posteriori (tempore) aggravabit versus mare, (terræ) trans Iordanem, Galileæ gentium.
+2. Populus hic (enim) ambulantes in tenebris, viderunt lucem magnam: (et quod ad) habitantes in terra umbræ mortis, lux effulsit super eos.
+3. (Quum) multiplicasti gentem, illi magnum reddidisti gaudium: lætabuntur (enim) coram te iuxta gaudium in messe; (et) quemadmodum exultant, quando dividunt spolium.
+4. Nam iugum oneris eius, et baculum humeri eius, virgam exigentis eum, confregisti iuxta diem Midianis.
+5. Nam omnis turba conturbabitur terræ motu, et vestis polluta (erit)
 <!-- p. 10 | phys 904 | good -->
 sanguinibus; eritque in combustionem, (in) cibum ignis.
-5. Puer enim natus est nobis, filius datus est nobis; super cuius humero principatus (est:) vocavit autem nomen Eius, Mirabilis, Consiliarius, DEUS, Heros, Pater æternitatis, Princeps pacis.
-6. Multiplicanti (huic) principatum, et (multiplicanti) pacem non erit finis; super throno Davidis, et super regno eius; ad stabiliendum illud in iudicio et iustitia, à nunc et usque in æternitatem. Zelus DOMINI Zebaoth faciet hoc.
+6. Puer enim natus est nobis, filius datus est nobis; super cuius humero principatus (est:) vocavit autem nomen Eius, Mirabilis, Consiliarius, DEUS, Heros, Pater æternitatis, Princeps pacis.
+7. Multiplicanti (huic) principatum, et (multiplicanti) pacem non erit finis; super throno Davidis, et super regno eius; ad stabiliendum illud in iudicio et iustitia, à nunc et usque in æternitatem. Zelus DOMINI Zebaoth faciet hoc.
 
-7. Verbum (autem) misit (intereà) ADONAI in Iacobum, et cecidit (fors) in israële.
-8. Ut cognoscant populus totus, (inprimis) Ephraim et habitator Samariæ: propter elationem et superbiam cordis, dicendo.
-9. Lateres ceciderunt, ac lapide cæso ædificabimus: sycomori abscissæ sunt, sed cedris permutabimus.
-10. Ideò exaltabit DOMINUS hostes Rezini super eum, et inimicos eius commiscebit.
-11. (Item) Syrus (erit) ab ortu, et Philisthæi ab occasu; et comedent israëlem omni ore. Per omne (tamen) hoc non revertetur ira Eius, sed adhuc manus Eius extensa (est.)
-12. Nam populus hic non conversus est ad percussorem suum; et DOMINUM Zebaoth non quæsiverunt.
-13. Ideò excindet DOMINUS ex israële caput et caudam, ramum et iuncum uno die.
-14. Senex et honoratus facies caput est: propheta autem doctor mendacii cauda est.
-15. Fuerunt prætereà beatum prædicantes populum hunc, seducentes; sed beatificati eius absorpti (sunt.)
-16. Proptereà super iuvenibus eius non gaudebit ADONAI, et pupillorum eius ac viduarum eius non miserebitur, quia unusquisque (est) hypocrita et malitiosus, et omne os loquens stultitiam. (Quare) per omne hoc non revertetur ira Eius; sed adhuc manus Eius extensa (est.)
-17. Eò quòd ardeat sicut ignis malitia; senticetum et vepretum comedat; et incendat implexa silvæ, ut elevent se elatione fumi.
-18. (Ideò) in excandescentia DOMINI Zebaoth obscurata est terra, factusque est populus sicut cibus ignis: vir fratri suo non parcent.
-19. Si etiam deciderit (panem raptum) ad dextram esuriet tamen: et si comedet ad sinistram, non saturabuntur: (unde etiam) vir carnem brachii sui comedent.
-20. Menascheh (nimirum) Ephraimum, et Ephraimus Menaschen; unà (enim) illi (sunt) contra Iehudam. (Sed tamen) per omne hoc non revertetur ira Eius, sed adhuc manus Eius extensa (est.)
+8. Verbum (autem) misit (intereà) ADONAI in Iacobum, et cecidit (fors) in israële.
+9. Ut cognoscant populus totus, (inprimis) Ephraim et habitator Samariæ: propter elationem et superbiam cordis, dicendo.
+10. Lateres ceciderunt, ac lapide cæso ædificabimus: sycomori abscissæ sunt, sed cedris permutabimus.
+11. Ideò exaltabit DOMINUS hostes Rezini super eum, et inimicos eius commiscebit.
+12. (Item) Syrus (erit) ab ortu, et Philisthæi ab occasu; et comedent israëlem omni ore. Per omne (tamen) hoc non revertetur ira Eius, sed adhuc manus Eius extensa (est.)
+13. Nam populus hic non conversus est ad percussorem suum; et DOMINUM Zebaoth non quæsiverunt.
+14. Ideò excindet DOMINUS ex israële caput et caudam, ramum et iuncum uno die.
+15. Senex et honoratus facies caput est: propheta autem doctor mendacii cauda est.
+16. Fuerunt prætereà beatum prædicantes populum hunc, seducentes; sed beatificati eius absorpti (sunt.)
+17. Proptereà super iuvenibus eius non gaudebit ADONAI, et pupillorum eius ac viduarum eius non miserebitur, quia unusquisque (est) hypocrita et malitiosus, et omne os loquens stultitiam. (Quare) per omne hoc non revertetur ira Eius; sed adhuc manus Eius extensa (est.)
+18. Eò quòd ardeat sicut ignis malitia; senticetum et vepretum comedat; et incendat implexa silvæ, ut elevent se elatione fumi.
+19. (Ideò) in excandescentia DOMINI Zebaoth obscurata est terra, factusque est populus sicut cibus ignis: vir fratri suo non parcent.
+20. Si etiam deciderit (panem raptum) ad dextram esuriet tamen: et si comedet ad sinistram, non saturabuntur: (unde etiam) vir carnem brachii sui comedent.
+21. Menascheh (nimirum) Ephraimum, et Ephraimus Menaschen; unà (enim) illi (sunt) contra Iehudam. (Sed tamen) per omne hoc non revertetur ira Eius, sed adhuc manus Eius extensa (est.)
 
 ## CAP. X.
 *Capitis huius partes tres sunt. Prima continuat comminationem israëli factam. à v. 1. Secunda continet vindictam divinam de Assyriis ob israëlem crudeliter oppressum. à v 5. Tertia habet consolationem israëlis et Iacobi. à v. 20.*
@@ -375,17 +375,14 @@ cessavit exactor? cessavit auri cupido?
 27. Nam DOMINUS Zebaoth
 <!-- p. 16 | phys 910 | good -->
 decrevit; quis ergò irritum reddet? Et manus Eius extensa (est;) et quis reprimet eam?
+28. IN anno, quo mortuus est Rex Achasus, facta est prophetia hæc:
+29. Ne læteris Philisthæa tota, quòd fracta sit virga percutiens te: nam è radice serpentis exibit basiliscus; cuius fructus (erit) prester volans.
+30. Tum pascent primogeniti pauperum, et egeni confidenter cubabunt: occidam enim fame radicem tuam, et residuos tuos occidet.
+31. Eiula (ergò) porta, clama urbs: liquefacta est Philisthæa; tu (inquam) tota; quia à Septentrione fumus venit, nec (est) solitarius in conventibus eius.
+32. Quid tum respondebit (respondebunt) legati gentis? (Hoc;) Quod DOMINUS fundavit Ziionem, et in eâ sperabunt miseri populi Eius.
 
 ## CAP. XV.
 *Habet hoc Caput Prophetiam contra Philistæam.*
-IN anno, quo mortuus est Rex Achasus, facta est prophetia hæc:
-2. Ne læteris Philisthæa tota, quòd fracta sit virga percutiens te: nam è radice serpentis exibit basiliscus; cuius fructus (erit) prester volans.
-3. Tum pascent primogeniti pauperum, et egeni confidenter cubabunt: occidam enim fame radicem tuam, et residuos tuos occidet.
-4. Eiula (ergò) porta, clama urbs: liquefacta est Philisthæa; tu (inquam) tota; quia à Septentrione fumus venit, nec (est) solitarius in conventibus eius.
-5. Quid tum respondebit (respondebunt) legati gentis? (Hoc;) Quod DOMINUS fundavit Ziionem, et in eâ sperabunt miseri populi Eius.
-
-## CAP. XVI.
-*Prophetiam caput hoc habet contra Moabitas. Partes eius duæ sunt. In I. est futurorum malorum gravitas et super eâ planctus. à v. 1. In II. futurorum malorum immutabilitas. à v. 10.*
 ONus Moabi. Utique noctu vastata est Ar, Moabus excisus est: Utique noctu vastata est Kir Moabi, (et) excisa est.
 2. Ascendit Baith, et Dibon (in) excelsa ad fletum: super Nebo, et super Medba Moabus eiulabit: in omnibus capitibus eius (est) calvities, omnis barba rasa.
 3. In plateis eius accinxerunt saccum: super tectis eius, et in plateis eius totus eiulabit, descendens in fletum.
@@ -395,22 +392,25 @@ ONus Moabi. Utique noctu vastata est Ar, Moabus excisus est: Utique noctu vastat
 7. Proptereà abundans (quod) fecit: et depositum eorum, super torrentem salicum asportabunt ea.
 8. Nam circumdedit clamor terminum Moabi; usque ad Eglaim (est) eiulatus eius, et (usque ad) Beer Elim eiulatus eius.
 9. Quia aquæ Dimonis plenæ sunt sanguinis: Dimoni enim ponam additamenta (malorum; scilicet) evasioni Moabi leonem, et reliquiis terræ.
-10. Mittite agnum dominatoris terræ de petra versus desertum, ad montem filiæ Ziionis.
-11. Erit enim: sicut avis vagabunda, nidus emissus erunt filiæ Moabi, (ad) transitus, (qui) Arnoni.
-12. Proferte consilium, facite iudicium; pone sicut noctem umbram tuam in medio meridiei: absconde expulsos; vagum ne revela.
-13. Commorentur in te expulsi mei: ô Moabe, esto latibulum illis coram vastatore. Nam cessavit oppressor, consumta est vastatio, consumti sunt conculcans de terra.
-14. Firmatus autem est per misericordiam thronus, et sedit super eo
+
+## CAP. XVI.
+*Prophetiam caput hoc habet contra Moabitas. Partes eius duæ sunt. In I. est futurorum malorum gravitas et super eâ planctus. à v. 1. In II. futurorum malorum immutabilitas. à v. 10.*
+Mittite agnum dominatoris terræ de petra versus desertum, ad montem filiæ Ziionis.
+2. Erit enim: sicut avis vagabunda, nidus emissus erunt filiæ Moabi, (ad) transitus, (qui) Arnoni.
+3. Proferte consilium, facite iudicium; pone sicut noctem umbram tuam in medio meridiei: absconde expulsos; vagum ne revela.
+4. Commorentur in te expulsi mei: ô Moabe, esto latibulum illis coram vastatore. Nam cessavit oppressor, consumta est vastatio, consumti sunt conculcans de terra.
+5. Firmatus autem est per misericordiam thronus, et sedit super eo
 <!-- p. 17 | phys 911 | good -->
 in veritate in tabernaculo Davidis, iudicans et quærens iudicium, et festinans iustitiam.
-15. (Sed) audivimus elationem Moabi, (qui) elatus valdè (est:) superbia eius, et elatio eius, et ira eius, mendacia eius non (sunt) firma (h.e. non consistent.)
-16. Ideò eiulabit Moabus; Moabus totus eiulabit: fundamenta Kir-Chareseth lugebunt utique attrita.
-17. Nam agri Cheschbonis defecerunt; vitem Sibmæ (quod attinet;) domini gentium contuderunt palmites eius, usque ad Iaëser pertigerunt, errarunt (in) desertum; propagines eius evulsæ sunt, transiverunt mare.
-18. Proptereà deflebo fletu Iaëserem, (et) vitem Sibmæ; rigabo te lachryma mea, Cheschbon et Elealeh: quia super vindemia tua et super messe tua Hedad cecidit:
-19. Et ablatum est gaudium et exultatio de Carmel, et in vineis non cantatur, non iubilatur: vinum in torcularibus non calcat calcans; (quia) Hedad cessare feci.
-20. Ideò viscera mea propter Moabum sicut cithara commoventur; et intestinum meum propter Kir-Cheresch.
-21. Fiet autem; quum visus fuerit, quòd defatigatus sit Moabus super excelso: veniet ad sanctuarium Ipsius ad orandum; sed non poterit.
-22. Hoc (est) verbum, quod locutus est DOMINUS super Moabum tunc.
-23. Nunc autem locutus est DOMINUS, dicendo: intra tres annos, quales anni mercenarii, evilescet gloria Moabi in omni multitudine magna: residuum autem (eius erit) parùm paululum, non validum.
+6. (Sed) audivimus elationem Moabi, (qui) elatus valdè (est:) superbia eius, et elatio eius, et ira eius, mendacia eius non (sunt) firma (h.e. non consistent.)
+7. Ideò eiulabit Moabus; Moabus totus eiulabit: fundamenta Kir-Chareseth lugebunt utique attrita.
+8. Nam agri Cheschbonis defecerunt; vitem Sibmæ (quod attinet;) domini gentium contuderunt palmites eius, usque ad Iaëser pertigerunt, errarunt (in) desertum; propagines eius evulsæ sunt, transiverunt mare.
+9. Proptereà deflebo fletu Iaëserem, (et) vitem Sibmæ; rigabo te lachryma mea, Cheschbon et Elealeh: quia super vindemia tua et super messe tua Hedad cecidit:
+10. Et ablatum est gaudium et exultatio de Carmel, et in vineis non cantatur, non iubilatur: vinum in torcularibus non calcat calcans; (quia) Hedad cessare feci.
+11. Ideò viscera mea propter Moabum sicut cithara commoventur; et intestinum meum propter Kir-Cheresch.
+12. Fiet autem; quum visus fuerit, quòd defatigatus sit Moabus super excelso: veniet ad sanctuarium Ipsius ad orandum; sed non poterit.
+13. Hoc (est) verbum, quod locutus est DOMINUS super Moabum tunc.
+14. Nunc autem locutus est DOMINUS, dicendo: intra tres annos, quales anni mercenarii, evilescet gloria Moabi in omni multitudine magna: residuum autem (eius erit) parùm paululum, non validum.
 
 ## CAP. XVII.
 *Capitis huius sunt tres Partes, I. Habet prophetiam contra Damasci regnum. à v. 1. II. Contra regnum israëlis. a v. 3. III. Contra Assyrium. a v. 12.*
@@ -1528,31 +1528,32 @@ SEd) quis hic (est,) qui venit ex Edom, conspersus vestes, ex Bozra: hic (inquam
 8. Dum dixit; certè populus Meus illi, filii, (qui) non mentientur; idéoque factus est illis in Salvatorem.
 9. In omni (quidem) angustia eorum, ipsi (fuit) angustia, et Angelus facierum Eius liberavit eos: ob amorem (autem) suum, et indulgentiam suam hic redemit eos, et assumsit eos, et portavit eos omnibus diebus æternitatis.
 10 Illi tamen rebellaverunt et exacerbarunt Spiritum Sanctitatis Eius, unde conversus est illis in hostem, (ita ut) Ipse pugnaverit contra illos.
-11. Sed recordatus est dierum antiquitatis, Mosis, (et) populi Ipsius: (dixitque) Ubi (est,) qui ascendere fecit eos è mari cum pastore gregis sui? Ubi (est,) qui posuit in medio eius Spiritum Sanctitatis Suæ?
-12. Qui duxit ad dextram Mosis brachio decoris Sui: qui discidit aquas coram illis, ad faciendum sibi Nomen æternitatis.
-13. Qui duxit eos per abyssos: sicut equus in deserto non offenderunt.
-14. Sicut bestia in valle descendit; Spiritus DOMINI duxit eum: sic (enim) duxisti populum Tuum, ad faciendum Tibi Nomen decoris.
-15. Prospice (ergò) è cœlis, et vide; ex habitaculo Sanctitatis Tuæ, et decoris Tui. Ubi enim (est) zelus Tuus, et virtutes Tuæ? (nam) commotio viscerum Tuorum et miserationes Tuæ erga me se continuerunt.
-16. Tu namque (es) Pater noster, Abraham enim non cognovit nos, et israël non agnoscit nos: Tu (verò)
+10. Sed recordatus est dierum antiquitatis, Mosis, (et) populi Ipsius: (dixitque) Ubi (est,) qui ascendere fecit eos è mari cum pastore gregis sui? Ubi (est,) qui posuit in medio eius Spiritum Sanctitatis Suæ?
+11. Qui duxit ad dextram Mosis brachio decoris Sui: qui discidit aquas coram illis, ad faciendum sibi Nomen æternitatis.
+12. Qui duxit eos per abyssos: sicut equus in deserto non offenderunt.
+13. Sicut bestia in valle descendit; Spiritus DOMINI duxit eum: sic (enim) duxisti populum Tuum, ad faciendum Tibi Nomen decoris.
+14. Prospice (ergò) è cœlis, et vide; ex habitaculo Sanctitatis Tuæ, et decoris Tui. Ubi enim (est) zelus Tuus, et virtutes Tuæ? (nam) commotio viscerum Tuorum et miserationes Tuæ erga me se continuerunt.
+15. Tu namque (es) Pater noster, Abraham enim non cognovit nos, et israël non agnoscit nos: Tu (verò)
 <!-- p. 65 | phys 959 | good -->
 DOMINUS (es) Pater noster, Redemtor noster, à seculo (est) Nomen Tuum.
-17. Quare errare facies nos, DOMINE, à viis Tuis; indurabis cor nostrum, ut non sit (illi) timor Tui? Revertere propter servos Tuos, (qui sumus) tribus hæreditatis Tuæ.
-18. Parùm abest, quin possederint populum sanctitatis Tuæ: hostes nostri conculcarunt Sanctuarium Tuum.
-19. Facti sumus (sicut ii, quibus) ab æterno non dominatus es, nec vocatum est Nomen Tuum super eos. Utinam (ergò) rumperes cœlos, (et) descenderes; (ut) coram Te montes diffluerent.
+16. Quare errare facies nos, DOMINE, à viis Tuis; indurabis cor nostrum, ut non sit (illi) timor Tui? Revertere propter servos Tuos, (qui sumus) tribus hæreditatis Tuæ.
+17. Parùm abest, quin possederint populum sanctitatis Tuæ: hostes nostri conculcarunt Sanctuarium Tuum.
+18. Facti sumus (sicut ii, quibus) ab æterno non dominatus es, nec vocatum est Nomen Tuum super eos.
 
 ## CAP. LXIV.
 *Continuat hoc Caput Ecclesiæ sive piorum orationem ad DEUM: ita ut duo prioribus addat membra. I. De adventu Messiæ suo tempore ostendendo petitam in fide confirmationem. à v. 1. II. Liberationis à Babel iteratam petitionem. à v. 7.*
-Sicut cùm accendit ignis stipulas, aquas ebullire facit ignis, (sic,) ut notum facias Nomen Tuum hostibus Tuis, coram Te gentes commovebuntur.
-2. Quando (inquimus) facies formidabilia, (quæ) non expectavimus; descendes, (ut) coram Te montes diffluant.
-3. Et (quæ) ab æterno non audiverunt, non perceperunt auribus; (quæ) oculus non vidit, (ô) DEUS, præter Te; faciet (facies) speranti in Ipsum (Te.)
-4. Occurristi gaudenti et facienti iustitiam; (qui) in viis Tuis recordantur Tui: (iam) ecce, Tu succensuisti; et peccaveramus: (quin) in illis (peccatis) mundus (totus erat;) sed tamen salvati sumus.
-5. Certè fuimus sicut immundus omnes nos, et sicut vestis menstruorum (fuerunt) omnes iustitiæ nostræ; et decidimus sicut folium omnes; et iniquitates nostræ sicut ventus abstulerunt nos.
-6. Quia (ergò) non (erat) invocans nomen Tuum; excitans se ad apprehendendum Te: (ideò) quando abscondisti facies Tuas à nobis, tum contabescere fecisti nos propter iniquitates nostras.
-7. Iam verò; ô DOMINE, Pater noster Tu (es;) nos lutum, Tu autem figulus noster; et opus manuum Tuarum omnes nos.
-8. Ne (ergò) succenseas, ô DOMINE, usque adeò; et ne in æternum recorderis iniquitatis: en! respice, quæso, (quòd) populus Tuus (simus) omnes nos.
-9. (Atqui) urbes Sanctitatis Tuæ factæ sunt desertum: (ipsa) Ziion facta est desertum, (et) Hierosolyma vastitas.
-10. Domus Sanctitatis nostræ, et decus nostrum; ubi laudaverunt Te patres nostri, facta est in incendium ignis, et omnia desiderabilia nostra facta sunt in vastitatem.
-11. Num super his continebis Te, ô DOMINE? tacebis, et affliges nos usque adeò?
+Utinam (ergò) rumperes cœlos, (et) descenderes; (ut) coram Te montes diffluerent.
+2. Sicut cùm accendit ignis stipulas, aquas ebullire facit ignis, (sic,) ut notum facias Nomen Tuum hostibus Tuis, coram Te gentes commovebuntur.
+3. Quando (inquimus) facies formidabilia, (quæ) non expectavimus; descendes, (ut) coram Te montes diffluant.
+4. Et (quæ) ab æterno non audiverunt, non perceperunt auribus; (quæ) oculus non vidit, (ô) DEUS, præter Te; faciet (facies) speranti in Ipsum (Te.)
+5. Occurristi gaudenti et facienti iustitiam; (qui) in viis Tuis recordantur Tui: (iam) ecce, Tu succensuisti; et peccaveramus: (quin) in illis (peccatis) mundus (totus erat;) sed tamen salvati sumus.
+6. Certè fuimus sicut immundus omnes nos, et sicut vestis menstruorum (fuerunt) omnes iustitiæ nostræ; et decidimus sicut folium omnes; et iniquitates nostræ sicut ventus abstulerunt nos.
+7. Quia (ergò) non (erat) invocans nomen Tuum; excitans se ad apprehendendum Te: (ideò) quando abscondisti facies Tuas à nobis, tum contabescere fecisti nos propter iniquitates nostras.
+8. Iam verò; ô DOMINE, Pater noster Tu (es;) nos lutum, Tu autem figulus noster; et opus manuum Tuarum omnes nos.
+9. Ne (ergò) succenseas, ô DOMINE, usque adeò; et ne in æternum recorderis iniquitatis: en! respice, quæso, (quòd) populus Tuus (simus) omnes nos.
+10. (Atqui) urbes Sanctitatis Tuæ factæ sunt desertum: (ipsa) Ziion facta est desertum, (et) Hierosolyma vastitas.
+11. Domus Sanctitatis nostræ, et decus nostrum; ubi laudaverunt Te patres nostri, facta est in incendium ignis, et omnia desiderabilia nostra facta sunt in vastitatem.
+12. Num super his continebis Te, ô DOMINE? tacebis, et affliges nos usque adeò?
 
 ## CAP. LXV.
 *Caput hoc agit de impiorum et impœnitentium infelicitate et pœnis ita, ut I. proponantur varia eorum pœna ipsæ. à v. 1. II. Pœnarum istarum causæ multæ: et quidem sparsim.*

@@ -782,41 +782,41 @@ Tùm verò apparuit gloria DOMINI coràm universa concione.
 33. Ita descenderunt illi, et omnes qui illis, vivi in infernum; obtexitque eos terra, ac perierunt è medio congregationis.
 34. Omnis autem israël, qui circum illos (erat,) fugerunt ad clamorem eorum: dixerunt enim, ne fortè absorbeat nos terra (etiam.)
 35. Insuper ignis exiverat à-cum DOMINO, comeditque quinquaginta et ducentos viros, offerentes suffimentum.
+36. Posteà locutus est DOMINUS ad Mosen, dicendo;
+37. Dic ad Eleasarem, filium Aharonis Sacerdotis, ut tollat acerras istas ab-inter combustionem; ignem autem sparge horsum, quia sancta sunt.
+38. Acerras (quidem tolle) peccatorum istorum contra animas eorum: ut faciant illas expansiones laminarum, tegumentum altari; quia attulerunt eas ante DOMINUM, ideò sanctificatæ sunt; ut sint in signum filiis israëlis.
+39. Accepit itaque Eleasar Sacerdos
+<!-- p. 212 | phys 236 | good -->
+acerras æris, quas attulerunt combusti; expanderuntque eas (in) tegumentum altari.
+40. (In) Memoriale filiis Israëlis; ut non accedat vir alienus, qui non de semine Aharonis, ad suffiendum suffimentum coràm DOMINO; ne fiat sicut Korachus, et sicut concio eius: quemadmodum locutus est DOMINUS per manum Mosis illi.
+41. Nihilominus murmurarunt omnis concio filiorum Israëlis postridiè contra Mosen, et contra Aharonem, dicendo; Vos occidistis populum DOMINI.
+42. Sed factum: cùm congregaretur concio contra Mosen, et contra Aharonem, respicerentque ad Tentorium Conventus; ecce, obtexit illud nubes, apparuitque gloria DOMINI.
+43. Ideò venit Moses et Aharon ante Tentorium Conventus.
+44. Locutus autem est DOMINUS ad Mosen, dicendo;
+45. Semovemini è medio concionis huius, ut consumam eos sicut momento; sed ceciderunt super facies suas:
+46. Dixitque Moses ad Aharonem; sume acerram, et da super eam ignem, desuper altari, ac pone suffimentum, deferque ocyùs ad concionem, ut expies eos: nam exivit ira à-coràm DOMINO, (et) incepit plaga.
+47. Quare sumsit Aharon, quemadmodum locutus est Moses; cucurritque in medium congregationis; cùm, ecce, cœperat plaga in populo: ideò dedit suffimentum, ut expiaret populum.
+48. Stetit autem inter mortuos et inter vivos. Tùm coërcita est plaga.
+49. Fuerunt verò mortui per plagam quatuordecim millia et septingenti, præter mortuos ob negotium Korachi.
+50. Rediit itaque Aharon ad Mosen (ad) ostium Tentorii Conventus: plaga enim erat coërcita.
 
 ## CAP. XVII.
 *Acerra I. Korachi et sectæ eius rebellis expanduntur, et altari circumponuntur in memoriale. à v. 1. II. Populum denuò rebellantem accenso iam in eo igne DOMINI excidisset, nisi Aharon suffimento suo intervenisset. à v. 6. III. Moses iussu DEI duodecim tribuum baculos in Tentorium Conventûs deponit: ex quibus reflorescit baculus Aharonis. à v. 16. Qui IV. ibidem ante Testimonium in memoriale reponitur. à v. 25.*
-Posteà locutus est DOMINUS ad Mosen, dicendo;
-2. Dic ad Eleasarem, filium Aharonis Sacerdotis, ut tollat acerras istas ab-inter combustionem; ignem autem sparge horsum, quia sancta sunt.
-3. Acerras (quidem tolle) peccatorum istorum contra animas eorum: ut faciant illas expansiones laminarum, tegumentum altari; quia attulerunt eas ante DOMINUM, ideò sanctificatæ sunt; ut sint in signum filiis israëlis.
-4. Accepit itaque Eleasar Sacerdos
-<!-- p. 212 | phys 236 | good -->
-acerras æris, quas attulerunt combusti; expanderuntque eas (in) tegumentum altari.
-5. (In) Memoriale filiis Israëlis; ut non accedat vir alienus, qui non de semine Aharonis, ad suffiendum suffimentum coràm DOMINO; ne fiat sicut Korachus, et sicut concio eius: quemadmodum locutus est DOMINUS per manum Mosis illi.
-6. Nihilominus murmurarunt omnis concio filiorum Israëlis postridiè contra Mosen, et contra Aharonem, dicendo; Vos occidistis populum DOMINI.
-7. Sed factum: cùm congregaretur concio contra Mosen, et contra Aharonem, respicerentque ad Tentorium Conventus; ecce, obtexit illud nubes, apparuitque gloria DOMINI.
-8. Ideò venit Moses et Aharon ante Tentorium Conventus.
-9. Locutus autem est DOMINUS ad Mosen, dicendo;
-10. Semovemini è medio concionis huius, ut consumam eos sicut momento; sed ceciderunt super facies suas:
-11. Dixitque Moses ad Aharonem; sume acerram, et da super eam ignem, desuper altari, ac pone suffimentum, deferque ocyùs ad concionem, ut expies eos: nam exivit ira à-coràm DOMINO, (et) incepit plaga.
-12. Quare sumsit Aharon, quemadmodum locutus est Moses; cucurritque in medium congregationis; cùm, ecce, cœperat plaga in populo: ideò dedit suffimentum, ut expiaret populum.
-13. Stetit autem inter mortuos et inter vivos. Tùm coërcita est plaga.
-14. Fuerunt verò mortui per plagam quatuordecim millia et septingenti, præter mortuos ob negotium Korachi.
-15. Rediit itaque Aharon ad Mosen (ad) ostium Tentorii Conventus: plaga enim erat coërcita.
-16. Deinde locutus est DOMINUS ad Mosen, dicendo;
-17. Loquere ad filios Israëlis, et accipe ab illis singulos baculos in domum patris, à-cum omnibus Principibus eorum, duodecim (scil.) baculos: viri (autem cuiusque) nomen scribes super baculum ipsius.
-18. Nomen verò Aharonis scribes super baculum Levi: unus enim (tantùm) baculus pro capite domus patrum eorum (erit.)
-19. Pòst relinques eos in Tentorio Conventus, coràm Testimonio, ubi convenio vos.
-20. Fiet verò: Viri, quem elegero, illius (inquam) baculus florebit: ut cessare faciam à-contra Me murmurationes filiorum Israëlis, quibus murmurant contra vos.
-21. Locutus ergò est Moses ad filios Israëlis: dederuntque ipsi omnes Principes eorum, baculum pro Principe unoquoque, iuxta domum Patrum eorum; duodecim (scil.) baculos; et baculus quidem Aharonis (additus) in medio baculorum eorum.
-22. Reliquit itaque Moses baculos coràm DOMINO, in Tentorio Conventus.
-23. Factum verò est postridiè: cùm intravit Moses in Tentorium Conventus, ecce, effloruerat baculus Aharonis pro tribu Levi: produxerat enim florem, ut floreret flos, et ferret amygdala.
-24. Eduxit ergò Moses omnes baculos à-coràm DOMINO ad omnes filios Israëlis; qui viderunt, sumseruntque vir baculum suum.
-25. Dixit autem DOMINUS ad Mosen; Repone baculum Aharonis
+Deinde locutus est DOMINUS ad Mosen, dicendo;
+2. Loquere ad filios Israëlis, et accipe ab illis singulos baculos in domum patris, à-cum omnibus Principibus eorum, duodecim (scil.) baculos: viri (autem cuiusque) nomen scribes super baculum ipsius.
+3. Nomen verò Aharonis scribes super baculum Levi: unus enim (tantùm) baculus pro capite domus patrum eorum (erit.)
+4. Pòst relinques eos in Tentorio Conventus, coràm Testimonio, ubi convenio vos.
+5. Fiet verò: Viri, quem elegero, illius (inquam) baculus florebit: ut cessare faciam à-contra Me murmurationes filiorum Israëlis, quibus murmurant contra vos.
+6. Locutus ergò est Moses ad filios Israëlis: dederuntque ipsi omnes Principes eorum, baculum pro Principe unoquoque, iuxta domum Patrum eorum; duodecim (scil.) baculos; et baculus quidem Aharonis (additus) in medio baculorum eorum.
+7. Reliquit itaque Moses baculos coràm DOMINO, in Tentorio Conventus.
+8. Factum verò est postridiè: cùm intravit Moses in Tentorium Conventus, ecce, effloruerat baculus Aharonis pro tribu Levi: produxerat enim florem, ut floreret flos, et ferret amygdala.
+9. Eduxit ergò Moses omnes baculos à-coràm DOMINO ad omnes filios Israëlis; qui viderunt, sumseruntque vir baculum suum.
+10. Dixit autem DOMINUS ad Mosen; Repone baculum Aharonis
 <!-- p. 213 | phys 237 | good -->
 ante Testimonium, in custodiam, in signum filiis rebellionis, ut desinant murmurationes eorum à-contra Me, nec moriantur.
-26. Fecit ergò Moses; quemadmodum præcepit DOMINUS illi, sic fecit.
-27. Sed dixerunt filii israëlis ad Mosen, dicendo; En, emortui sumus, periimus; periimus omnes.
-28. Omnis (enim) appropinquans, appropinquans ad Habitaculum DOMINI, moritur: num ergò consumemur emoriendo?
+11. Fecit ergò Moses; quemadmodum præcepit DOMINUS illi, sic fecit.
+12. Sed dixerunt filii israëlis ad Mosen, dicendo; En, emortui sumus, periimus; periimus omnes.
+13. Omnis (enim) appropinquans, appropinquans ad Habitaculum DOMINI, moritur: num ergò consumemur emoriendo?
 
 ## CAP. XIIX.
 *Distribuuntur et distinguuntur officia Sacerdotum, et Levitarum. à v. 1. II. Præscribuntur sancta, quæ Aharoni et filiis pro salariis et hæreditate assignantur. à v. 8. Sicut et III. Levitis. à v. 21.*
@@ -1100,80 +1100,79 @@ DEO suo, expiavitque filios israëlis.
 16. Porrò locutus est DOMINUS ad Mosen, dicendo;
 17. Infesta Midianitas, et percutite eos:
 18. Quia infesti illi (fuerunt) vobis per insidias suas, quibus insidiati sunt vobis per negotium Peoris, et per factum Kosbi, filiæ Principis Midianis, sororis eorum, percussæ in die plagæ, ob negotium Peoris.
-19. Cæterùm factum est post plagam:
 
 ## CAP. XXVI.
 *Tribus israëliticæ per Mosen et Eleasarem iussu DEI propè Iordanem Ierichuntis recensentur. Et I. duodecim tribus, quibus terra Canaan distribuenda. à v. 1. II. Tribus Levitica seorsim. à v. 57.*
-Dixit DOMINUS ad Mosen, et ad Eleasarem, filium Aharonis Sacerdotis, dicendo;
+Cæterùm factum est post plagam: Dixit DOMINUS ad Mosen, et ad Eleasarem, filium Aharonis Sacerdotis, dicendo;
 2. Tollite summam totius concionis filiorum israëlis, à filio viginti annorum et suprà, iuxta domum Patrum eorum; omnis exeuntis (in) militiam in israële.
 3: Locutus itaque est Moses et Eleasar Sacerdos cum illis in planitiebus Moabi, propè Iordanem Ierichuntis, dicendo;
-4. A filio viginti annorum, et suprà (recensentor:) quemadmodum (olim) præcepit DOMINUS Mosi et filiis israël, exeuntibus è terra Ægypti.
-5. (Nimirum) Rëuben primogenitus (erat) israëlis: filiis Rëubenis; Chanocho (fuit) familia Chanochitæ: Palluo, familia Palluitæ;
-6. Chezroni, familia Chezronitæ; Karmio, familia Karmitæ.
-7. Hæ (sunt) familiæ Rëubenitæ: quorum recensiti fuerunt tria et quadraginta millia, et septingenti, et triginta.
-8. (Ex) filiis quidem Pallu (erat) etiam Eliab.
-9. Filii autem Eliabi, Nemuel, et Dathan, et Abiramus: (sed) hic Dathan (est,) et Abiramus nominati concionis, qui rixati sunt contra Mosen, et contra Aharonem, in congregatione Korachi, quum rixarentur contrà DOMINUM:
-10. Aperuit autem terra os suum, et absorpsit eos, ac Korachum; quum moreretur concio; (hoc est,) quum comederet ignis quinquaginta et ducentos viros, fierentque miraculum.
-11. Filii tamen Korachi non sunt mortui.
-12. Filii Schimeonis (sunt) iuxta familias eorum: Nemueli, familia Nemuelitæ; Iamini, familia Iaminitæ; Iachini, familia Iachinitæ:
-13. Seracho, familia Serachitæ: Schaüli, familia Schaülitæ.
-14. Hæ (sunt) familiæ Schimeonitæ; duo et viginti millia, et ducenti.
-15. Filii Gadis iuxta familias eorum: Zephoni, familia Zephonitæ: Chaggio, familia Chaggitæ: Schunio, familia Schunitæ:
-16. Osnio, familia Osnitæ: Erio, familia Eritæ:
-17. Arodo, familia Aroditæ: Arelio, familia Arelitæ:
-18. Hæ (sunt) familiæ filiorum Gadis; quantum ad recensitos eorum; quadraginta millia, et quingenti.
-19. Filii Iehudæ (fuerunt) Er
+3. A filio viginti annorum, et suprà (recensentor:) quemadmodum (olim) præcepit DOMINUS Mosi et filiis israël, exeuntibus è terra Ægypti.
+4. (Nimirum) Rëuben primogenitus (erat) israëlis: filiis Rëubenis; Chanocho (fuit) familia Chanochitæ: Palluo, familia Palluitæ;
+5. Chezroni, familia Chezronitæ; Karmio, familia Karmitæ.
+6. Hæ (sunt) familiæ Rëubenitæ: quorum recensiti fuerunt tria et quadraginta millia, et septingenti, et triginta.
+7. (Ex) filiis quidem Pallu (erat) etiam Eliab.
+8. Filii autem Eliabi, Nemuel, et Dathan, et Abiramus: (sed) hic Dathan (est,) et Abiramus nominati concionis, qui rixati sunt contra Mosen, et contra Aharonem, in congregatione Korachi, quum rixarentur contrà DOMINUM:
+9. Aperuit autem terra os suum, et absorpsit eos, ac Korachum; quum moreretur concio; (hoc est,) quum comederet ignis quinquaginta et ducentos viros, fierentque miraculum.
+10. Filii tamen Korachi non sunt mortui.
+11. Filii Schimeonis (sunt) iuxta familias eorum: Nemueli, familia Nemuelitæ; Iamini, familia Iaminitæ; Iachini, familia Iachinitæ:
+12. Seracho, familia Serachitæ: Schaüli, familia Schaülitæ.
+13. Hæ (sunt) familiæ Schimeonitæ; duo et viginti millia, et ducenti.
+14. Filii Gadis iuxta familias eorum: Zephoni, familia Zephonitæ: Chaggio, familia Chaggitæ: Schunio, familia Schunitæ:
+15. Osnio, familia Osnitæ: Erio, familia Eritæ:
+16. Arodo, familia Aroditæ: Arelio, familia Arelitæ:
+17. Hæ (sunt) familiæ filiorum Gadis; quantum ad recensitos eorum; quadraginta millia, et quingenti.
+18. Filii Iehudæ (fuerunt) Er
 <!-- p. 226 | phys 250 | good -->
 et Onan: sed mortuus est Er, et Onan in terra Canaanis.
-20. Fuerunt deinde filii Iehudæ secundùm familias eorum: Schelæ, familia Schelonitæ: Perezo, familia Parzitæ: Seracho, familia Sarchitæ.
-21. Porrò fuerunt filii Perezi: (quorum) Chezroni, familia Chezronitæ: Chamuli, familia Chamulitæ.
-22. Hæ (sunt) familiæ Iehudæ: quantum ad recensitos eorum, sex et septuaginta millia, et quingenti.
-23. Filii issacharis iuxta familias eorum: Thola, (cui) familia Tholaitæ: Puæ, familia Punitæ:
-24. Iaschubo, familia Iaschubitæ: Schimroni, familia Schimronitæ.
-25. Hæ (sunt) familiæ issacharis; quantum ad recensitos eorum, quatuor et sexaginta millia, et trecenti.
-26. Filii Sebulunis iuxta familias eorum: Seredo, familia Sarditæ: Eloni, familia Elonitæ: Iachleeli, familia Iachleelitæ.
-27. Hæ (sunt) familiæ Sebulunitæ, quantum ad recensitos eorum, sexaginta millia, et quingenti.
-28. Filii Iosephi iuxta familias eorum (sunt) Menascheh et Ephraim.
-29. Filii Menascheh: Machiri, familia Machiritæ. Machir autem genuit Gileadem. Gileadi (porrò) familia Gileaditæ.
-30. Hi (sunt) filii Gileadis; Ieser, (unde) familia Iesritæ: (porrò) Cheleko, familia Chelkitæ:
-31. (Fuit) item Asriel, (unde) familia Asrielitæ: et Schechem, (unde) familia Schichmitæ:
-32. Et Schemida, (unde) familia Schemidaitæ; et Chepher, (unde) familia Chephritæ.
-33. Zelophchadi autem, filio Chepheri, non fuerunt filii, sed filiæ: Nomen verò filiarum Zelophchadis (est) Machlah, et Noah, Choglah, Milkah, et Thirzah.
-34. Hæ (sunt) familiæ Menascheh: recensiti autem eorum, duo et quinquaginta millia, et septingenti.
-35. Hi (sunt) filii Ephraimi secundùm familias eorum: Schuthelacho, familia Schuthalchitæ: Bechero, familia Bachritæ: Thachani, familia Thachanitæ.
-36. Hi porrò (sunt) filii Schuthelachi: Erani, familia Eranitæ.
-37. Hæ (sunt) familiæ filiorum Ephraimi; quantum ad recensitos eorum; duo et triginta millia, et quingenti. Hi (sunt) filii Iosephi iuxta familias eorum.
-38. Filii Biniaminis secundùm familias eorum (sunt:) Belæ, familia Balitæ: Aschbeli, familia Aschbelitæ: Achiramo: familia Achiramitæ.
-39. Schephuphamo, familia Schuphamitæ: Chuphamo, familia Chuphamitæ.
-40. Porrò filii Belæ fuerunt, Ardus et Naaman; (unde Ardo,) familia Arditæ, (et) Naamani, familia Naamitæ.
-41. Hi (sunt) filii Biniaminis iuxta familias eorum; recensiti autem eorum, quinque et quadraginta millia, et sexcenti.
-42. Hi (sunt) filii Danis, iuxta familias eorum: Schuchamo, familia Schuchamitæ. Hæ (sunt) familiæ Danis, iuxta familias eorum.
-43. Omnes familiæ Schuchamitæ, quantum ad recensitos eorum, (fuerunt) quatuor et sexaginta millia, et quadringenti.
-44. Filii Ascheris iuxta familias eorum: imnæ, familia imnitæ: ischvio, familia ischvitæ: Beriæ, familia Beriitæ.
-45. Filiis Beriæ; Chebero, familia Chebritæ: Malkieli, familia Malkielitæ.
-46. Nomen autem filiæ Ascheris, Serach.
+19. Fuerunt deinde filii Iehudæ secundùm familias eorum: Schelæ, familia Schelonitæ: Perezo, familia Parzitæ: Seracho, familia Sarchitæ.
+20. Porrò fuerunt filii Perezi: (quorum) Chezroni, familia Chezronitæ: Chamuli, familia Chamulitæ.
+21. Hæ (sunt) familiæ Iehudæ: quantum ad recensitos eorum, sex et septuaginta millia, et quingenti.
+22. Filii issacharis iuxta familias eorum: Thola, (cui) familia Tholaitæ: Puæ, familia Punitæ:
+23. Iaschubo, familia Iaschubitæ: Schimroni, familia Schimronitæ.
+24. Hæ (sunt) familiæ issacharis; quantum ad recensitos eorum, quatuor et sexaginta millia, et trecenti.
+25. Filii Sebulunis iuxta familias eorum: Seredo, familia Sarditæ: Eloni, familia Elonitæ: Iachleeli, familia Iachleelitæ.
+26. Hæ (sunt) familiæ Sebulunitæ, quantum ad recensitos eorum, sexaginta millia, et quingenti.
+27. Filii Iosephi iuxta familias eorum (sunt) Menascheh et Ephraim.
+28. Filii Menascheh: Machiri, familia Machiritæ. Machir autem genuit Gileadem. Gileadi (porrò) familia Gileaditæ.
+29. Hi (sunt) filii Gileadis; Ieser, (unde) familia Iesritæ: (porrò) Cheleko, familia Chelkitæ:
+30. (Fuit) item Asriel, (unde) familia Asrielitæ: et Schechem, (unde) familia Schichmitæ:
+31. Et Schemida, (unde) familia Schemidaitæ; et Chepher, (unde) familia Chephritæ.
+32. Zelophchadi autem, filio Chepheri, non fuerunt filii, sed filiæ: Nomen verò filiarum Zelophchadis (est) Machlah, et Noah, Choglah, Milkah, et Thirzah.
+33. Hæ (sunt) familiæ Menascheh: recensiti autem eorum, duo et quinquaginta millia, et septingenti.
+34. Hi (sunt) filii Ephraimi secundùm familias eorum: Schuthelacho, familia Schuthalchitæ: Bechero, familia Bachritæ: Thachani, familia Thachanitæ.
+35. Hi porrò (sunt) filii Schuthelachi: Erani, familia Eranitæ.
+36. Hæ (sunt) familiæ filiorum Ephraimi; quantum ad recensitos eorum; duo et triginta millia, et quingenti. Hi (sunt) filii Iosephi iuxta familias eorum.
+37. Filii Biniaminis secundùm familias eorum (sunt:) Belæ, familia Balitæ: Aschbeli, familia Aschbelitæ: Achiramo: familia Achiramitæ.
+38. Schephuphamo, familia Schuphamitæ: Chuphamo, familia Chuphamitæ.
+39. Porrò filii Belæ fuerunt, Ardus et Naaman; (unde Ardo,) familia Arditæ, (et) Naamani, familia Naamitæ.
+40. Hi (sunt) filii Biniaminis iuxta familias eorum; recensiti autem eorum, quinque et quadraginta millia, et sexcenti.
+41. Hi (sunt) filii Danis, iuxta familias eorum: Schuchamo, familia Schuchamitæ. Hæ (sunt) familiæ Danis, iuxta familias eorum.
+42. Omnes familiæ Schuchamitæ, quantum ad recensitos eorum, (fuerunt) quatuor et sexaginta millia, et quadringenti.
+43. Filii Ascheris iuxta familias eorum: imnæ, familia imnitæ: ischvio, familia ischvitæ: Beriæ, familia Beriitæ.
+44. Filiis Beriæ; Chebero, familia Chebritæ: Malkieli, familia Malkielitæ.
+45. Nomen autem filiæ Ascheris, Serach.
 <!-- p. 227 | phys 251 | good -->
-47. Hæ (sunt) familiæ filiorum Ascheris, quantum ad recensitos eorum tria et quinquaginta millia, et quadringenti.
-48. Filii Naphthali iuxta familias eorum: Iachzeeli, familia Iachzeelitæ: Gunio, familia Gunitæ:
-49. Iezero, familia izritæ: Schillemo, familia Schillemitæ.
-50. Hæ (sunt) familiæ Naphthali, iuxta familias eorum; at recensiti eorum, quinque et quadraginta millia, et quadringenti.
-51. Hi (sunt) recensiti filiorum israëlis, sexcenta millia, et mille, septingenti ac triginta.
+46. Hæ (sunt) familiæ filiorum Ascheris, quantum ad recensitos eorum tria et quinquaginta millia, et quadringenti.
+47. Filii Naphthali iuxta familias eorum: Iachzeeli, familia Iachzeelitæ: Gunio, familia Gunitæ:
+48. Iezero, familia izritæ: Schillemo, familia Schillemitæ.
+49. Hæ (sunt) familiæ Naphthali, iuxta familias eorum; at recensiti eorum, quinque et quadraginta millia, et quadringenti.
+50. Hi (sunt) recensiti filiorum israëlis, sexcenta millia, et mille, septingenti ac triginta.
 
-52. Tùm locutus est DOMINUS ad Mosen, dicendo;
-53. His distribuetur terra in hæreditatem, iuxta numerum nominum.
-54. Multo multiplicabitur hæreditas eius, et pauco diminuetur hæreditas eius: viro (cuique) iuxta recensitos eius dabitur hæreditas eius.
-55. Sed per sortem distribuetur terra: iuxta nomina tribuum Patrum eorum accipient hæreditatem.
-56. Iuxta sortem (inquam) distribuetur hæreditas eius, inter multum et paucum.
+51. Tùm locutus est DOMINUS ad Mosen, dicendo;
+52. His distribuetur terra in hæreditatem, iuxta numerum nominum.
+53. Multo multiplicabitur hæreditas eius, et pauco diminuetur hæreditas eius: viro (cuique) iuxta recensitos eius dabitur hæreditas eius.
+54. Sed per sortem distribuetur terra: iuxta nomina tribuum Patrum eorum accipient hæreditatem.
+55. Iuxta sortem (inquam) distribuetur hæreditas eius, inter multum et paucum.
 
-57. Porrò hi (sunt) recensiti Levitæ iuxta familias eorum: Gerschoni, familia Gerschonitæ: Kehatho, familia Kehathitæ: Merario, familia Meraritæ.
-58. Hæ familiæ Levitæ (reliquæ,) familia Libnitæ, familia Chebronitæ, familia Machlitæ, familia Muschitæ, familia Korchitæ; Kehathus porrò genuit Amramum.
-59. Nomen autem uxoris Amrami (fuit) Iochebed, filia Levi, quam peperit (mater) (τῷ) Levi in Ægypto. Peperit verò Amramo, Aharonem, et Mosen, et Miriamam sororem eorum.
-60. Natus porrò est Aharoni Nadabus, et Abihu, Eleasar et Ithamar.
-61. Sed mortuus est Nadabus et Abihu; quum attulerunt ignem alienum ante DOMINUM.
-62. Fuerunt denique recensiti eorum, tria et viginti millia: omnis (scil.) masculus à filio mensis et suprà: non enim recensiti sunt in medio filiorum israëlis; quia non data est illis hæreditas in medio filiorum israëlis.
-63. Hi (sunt) recensiti Mosis et Eleasaris Sacerdotis; qui recensuerunt filios israëlis in planitiebus Moabi, propè Iordanem Ierichuntis.
-64. In his verò non fuit vir (ullus) de recensitis Mosis et Aharonis Sacerdotis; qui recensuerunt filios israëlis in deserto Sinai.
-65. Dixerat enim DOMINUS illis; moriendo morientur in deserto: non itaque relictus est de illis vir (ullus,) nisi Kalebus filius Iephunneh, et Iehoschua filius Nunis.
+56. Porrò hi (sunt) recensiti Levitæ iuxta familias eorum: Gerschoni, familia Gerschonitæ: Kehatho, familia Kehathitæ: Merario, familia Meraritæ.
+57. Hæ familiæ Levitæ (reliquæ,) familia Libnitæ, familia Chebronitæ, familia Machlitæ, familia Muschitæ, familia Korchitæ; Kehathus porrò genuit Amramum.
+58. Nomen autem uxoris Amrami (fuit) Iochebed, filia Levi, quam peperit (mater) (τῷ) Levi in Ægypto. Peperit verò Amramo, Aharonem, et Mosen, et Miriamam sororem eorum.
+59. Natus porrò est Aharoni Nadabus, et Abihu, Eleasar et Ithamar.
+60. Sed mortuus est Nadabus et Abihu; quum attulerunt ignem alienum ante DOMINUM.
+61. Fuerunt denique recensiti eorum, tria et viginti millia: omnis (scil.) masculus à filio mensis et suprà: non enim recensiti sunt in medio filiorum israëlis; quia non data est illis hæreditas in medio filiorum israëlis.
+62. Hi (sunt) recensiti Mosis et Eleasaris Sacerdotis; qui recensuerunt filios israëlis in planitiebus Moabi, propè Iordanem Ierichuntis.
+63. In his verò non fuit vir (ullus) de recensitis Mosis et Aharonis Sacerdotis; qui recensuerunt filios israëlis in deserto Sinai.
+64. Dixerat enim DOMINUS illis; moriendo morientur in deserto: non itaque relictus est de illis vir (ullus,) nisi Kalebus filius Iephunneh, et Iehoschua filius Nunis.
 
 ## CAP. XXVII.
 *Filia I. Zelophchadis hæreditatem paternam in terra Canaan petunt. à v. 1. II. Causa ad DOMINUM delata pro ipsis et generationibus definitur. à v. 5. Moses III. iubetur in montem Abarim ascendere ad moriendum ibi. à v. 12. Qui IV. in sui locum iussu DOMINI Iehoschuam populo ducem præficit. à v. 15.*
@@ -1287,26 +1286,26 @@ Porrò in mense septimo, in primo (die) mensis, convocatio sanctitatis erit vobi
 39. Hæc facietis DOMINO in festis statis vestris, præter votiva vestra, et spontanea; quantum ad holocausta vestra, et quantum ad minchas vestras,
 <!-- p. 232 | phys 256 | good -->
 vestras, et quantum ad libamina vestra, et quantum ad pacifica vestra.
+40. Dixit itaque Moses ad filios Israëlisa, iuxta omne, quod præcepit DOMINUS Mosi.
 
 ## CAP. XXX.
 *De obligatione votorum hoc capite agitur. I. Viri, qui suæ potestatis est. à v. 1. II. Mulieris, quæ in domo patris sui. à v. 4. III. Mulieris, quæ in domo mariti sui. à v. 7. IV. Mulieris viduæ vel repudiatæ. à v. 10.*
-Dixit itaque Moses ad filios Israëlisa, iuxta omne, quod præcepit DOMINUS Mosi.
-2. Prætereà locutus est Moses ad capita tribuum, (quæ) filiis Israëlis, dicendo; Hoc (est) verbum, quod præcepit DOMINUS.
-3. Vir (quis) quando voverit votum DOMINO, aut iuraverit iuramentum ad ligandum vinculum super animam suam, non profanabit verbum suum: (sed) iuxta omne, quod exivit ex ore eius, faciet.
-4. At mulier, quando voverit votum DOMINO, et ligaverit vinculum, in domo patris sui, in adolescentia sua.
-5. Audiverit tamen pater eius votum eius, et vinculum eius, quod ligavit super animam suam, tacueritque illi pater eius: tùm stabunt omnia vota eius; itemque omne vinculum, quod ligavit super animam suam, stabit.
-6. Quòd si renuerit pater eius illi in die, quo audierit omnia vota eius, et vincula eius, quæ ligavit super animam suam, non stabit: DOMINUS verò propitius erit illi; quia renuit pater eius illi.
-7. Quòd si nubendo nupta fuerit viro, dum vota eius super ipsa, aut effatum labiorum eius, quod ligavit super animam suam;
-8. Audiveritque maritus eius in die, quo audiverit, tacueritque illi; stabunt etiam vota eius; et vincula eius, quæ ligavit super animam suam, stabunt.
-9. Sin in die, quo audiverit maritus eius, renuerit (ea) illi, et solverit votum eius, quod super ea, et effatum labiorum eius, quod ligavit super animam suam: DOMINUS propitius erit illi.
-10. Votum autem viduæ aut repudiatæ (quod attinet:) omne quod ligaverit super animam suam, stabit super eâ.
-11. Si verò (in) domo mariti sui voverit, aut ligaverit vinculum super animam suam, per iuramentum;
-12. Audiveritque maritus eius, et tacuerit illi, nec renuerit ei (illud:) stabunt omnia vota eius; et omne vinculum, quod ligavit super animam suam, stabit.
-13. Sed si solvendo solverit illa maritus eius, in die, quo audiverit omne effatum labiorum eius, quantum ad vota eius, et quantum ad vinculum animæ eius, non stabit (ullum: quia) maritus eius solvit ea. Unde DOMINUS propitius erit illi.
-14. Omne votum, et omne iuramentum vinculi, ad affligendum animam, maritus eius stabilire, et maritus eius solvere poterit.
-15. Si tamen tacendo tacebit illi maritus eius de die in diem, stabiliet omnia vota eius, aut omnia vincula eius, quæ super illa: stabiliet (inquam) illa, quia tacuit illi in die, quo audivit.
-16. Si verò solvendo solverit ea, postquam audivit, (et tacuit,) portabit iniquitatem illius.
-17. Hæc (sunt) statuta; quæ præcepit DOMINUS Mosi, inter maritum et uxorem eius; inter patrem et filiam eius, in adolescentia eius, (in) domo patris eius.
+Prætereà locutus est Moses ad capita tribuum, (quæ) filiis Israëlis, dicendo; Hoc (est) verbum, quod præcepit DOMINUS.
+2. Vir (quis) quando voverit votum DOMINO, aut iuraverit iuramentum ad ligandum vinculum super animam suam, non profanabit verbum suum: (sed) iuxta omne, quod exivit ex ore eius, faciet.
+3. At mulier, quando voverit votum DOMINO, et ligaverit vinculum, in domo patris sui, in adolescentia sua.
+4. Audiverit tamen pater eius votum eius, et vinculum eius, quod ligavit super animam suam, tacueritque illi pater eius: tùm stabunt omnia vota eius; itemque omne vinculum, quod ligavit super animam suam, stabit.
+5. Quòd si renuerit pater eius illi in die, quo audierit omnia vota eius, et vincula eius, quæ ligavit super animam suam, non stabit: DOMINUS verò propitius erit illi; quia renuit pater eius illi.
+6. Quòd si nubendo nupta fuerit viro, dum vota eius super ipsa, aut effatum labiorum eius, quod ligavit super animam suam;
+7. Audiveritque maritus eius in die, quo audiverit, tacueritque illi; stabunt etiam vota eius; et vincula eius, quæ ligavit super animam suam, stabunt.
+8. Sin in die, quo audiverit maritus eius, renuerit (ea) illi, et solverit votum eius, quod super ea, et effatum labiorum eius, quod ligavit super animam suam: DOMINUS propitius erit illi.
+9. Votum autem viduæ aut repudiatæ (quod attinet:) omne quod ligaverit super animam suam, stabit super eâ.
+10. Si verò (in) domo mariti sui voverit, aut ligaverit vinculum super animam suam, per iuramentum;
+11. Audiveritque maritus eius, et tacuerit illi, nec renuerit ei (illud:) stabunt omnia vota eius; et omne vinculum, quod ligavit super animam suam, stabit.
+12. Sed si solvendo solverit illa maritus eius, in die, quo audiverit omne effatum labiorum eius, quantum ad vota eius, et quantum ad vinculum animæ eius, non stabit (ullum: quia) maritus eius solvit ea. Unde DOMINUS propitius erit illi.
+13. Omne votum, et omne iuramentum vinculi, ad affligendum animam, maritus eius stabilire, et maritus eius solvere poterit.
+14. Si tamen tacendo tacebit illi maritus eius de die in diem, stabiliet omnia vota eius, aut omnia vincula eius, quæ super illa: stabiliet (inquam) illa, quia tacuit illi in die, quo audivit.
+15. Si verò solvendo solverit ea, postquam audivit, (et tacuit,) portabit iniquitatem illius.
+16. Hæc (sunt) statuta; quæ præcepit DOMINUS Mosi, inter maritum et uxorem eius; inter patrem et filiam eius, in adolescentia eius, (in) domo patris eius.
 <!-- p. 233 | phys 257 | good -->
 ## CAP. XXXI.
 *Moses I. iussu DEI emittit exercitum ad sumendum vindictam de Midianitis. à v. 1. Exercitus II. parcit etiam prædæ mulierum, quæ à viris cognita, et infantium masculorum: quos propterea occidere iubentur. à v. 13. Et III. se atque prædam reliquam purificare. à v. 18. Posteà IV. præda purificata dividitur. à v. 25. Tandem V. Principes exercitus spontaneum munus adferunt DOMINO. à v. 48.*

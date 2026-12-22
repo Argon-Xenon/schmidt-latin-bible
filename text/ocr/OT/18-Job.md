@@ -1124,111 +1124,111 @@ ET respondit DOMINUS Iiobo è nube procellosa, et dixit;
 36. Quis posuit in renibus sapientiam? aut quis dedit intellectui intelligentiam?
 37. Quis enumerabit cœlos tenues in sapientia? Et utres cœli quis cubare faciet?
 38. Quum durescat pulvis in solidum: et glebæ conglutinentur.
+39. Num venaris leoni prædam? Et animam leunculorum exples?
+40. Quando incurvant se in habitaculis (suis:) sedent in lustro (suo) ad insidias.
+41. Quis parat corvo cibum suum, quando pulli eius ad DEUM clamant? (quando) errant sine cibo?
 
 ## CAP. XXXIX.
 *In hoc Cap. XXXIX. in sermone DEI continuatur I. productio operum DEI inimitabilium. à v. 1. in natura inprimis leonis. v. 1. 2. Corvorum. v. 3. Rupicapræ. à v. 4. Onagri. à v. 8. Monocerotis. à v. 12. Avis Renanim. à v. 16. Equi. à v. 22. Accipitris. v. 29. Aquilæ. à v. 30. II. Concluditur per inculcationem stultitiæ contendendi cum DEO. v. 34. 35. III. Subicitur Iiobi ad sermonem DEI responsio. à v. 36.*
-Num venaris leoni prædam? Et animam leunculorum exples?
-2. Quando incurvant se in habitaculis (suis:) sedent in lustro (suo) ad insidias.
-3. Quis parat corvo cibum suum, quando pulli eius ad DEUM clamant? (quando) errant sine cibo?
-4. Num nosti tempus, quo concipiunt rupicapræ? (num) concipere cervarum custodis?
-5. Numerasti(ne) menses, (quos) complent? Et nosti tempus partus earum?
-6. Incurvant sese, fœtus suos diffindendo se edunt: dolores suos emittunt.
-7. Valent eorum pulli, crescunt in frumento, exeunt et non redeunt sibi.
-8. Quis dimisit onagrum liberum? Et vincula asini sylvestris quis solvit?
-9. Cuius domum posui desertum, et habitacula eius (terram) salsuginosam.
-10. Ridet tumultum urbis: clamores exactoris non audit.
-11. Pervestigatio montium (est) pascuum eius: et omnem herbam virentem sectatur.
-12. Num volet Monoceros servire tibi? num pernoctabit apud præsepe tuum?
-13. Num ligabis Monocerotem in sulco fune suo? num occabit valles post te?
-14. Num confides ei, quòd magnum robur eius (sit,) ita ut relinquas ei laborem tuum?
-15. Num credes ei, quòd reverti facturus sit semen tuum, et aream tuam collecturus?
-16. (Num) ala (avis) Renanim gaudebit (h. e. prodest?) num penna (eius) benigna (erit,) et pluma?
-17. Nam deponit super terra ova
+Num nosti tempus, quo concipiunt rupicapræ? (num) concipere cervarum custodis?
+2. Numerasti(ne) menses, (quos) complent? Et nosti tempus partus earum?
+3. Incurvant sese, fœtus suos diffindendo se edunt: dolores suos emittunt.
+4. Valent eorum pulli, crescunt in frumento, exeunt et non redeunt sibi.
+5. Quis dimisit onagrum liberum? Et vincula asini sylvestris quis solvit?
+6. Cuius domum posui desertum, et habitacula eius (terram) salsuginosam.
+7. Ridet tumultum urbis: clamores exactoris non audit.
+8. Pervestigatio montium (est) pascuum eius: et omnem herbam virentem sectatur.
+9. Num volet Monoceros servire tibi? num pernoctabit apud præsepe tuum?
+10. Num ligabis Monocerotem in sulco fune suo? num occabit valles post te?
+11. Num confides ei, quòd magnum robur eius (sit,) ita ut relinquas ei laborem tuum?
+12. Num credes ei, quòd reverti facturus sit semen tuum, et aream tuam collecturus?
+13. (Num) ala (avis) Renanim gaudebit (h. e. prodest?) num penna (eius) benigna (erit,) et pluma?
+14. Nam deponit super terra ova
 <!-- p. 724 | phys 748 | good -->
 sua, et super pulvere calefacit illa.
-18. Et obliviscitur, quòd pes calcando expressurus sit quodvis, et fera agri conculcando trituratura illud.
-19. Dure tractat pullos suos (existimans) pro non suis, (et) in vanum laborem suum sine timore.
-20. Quia oblivisci fecit eam DEUS sapientiam: nec partitus est illi de intelligentia.
-21. Quo tempore in altum se attollit, ridet equum et equitem eius.
-22. Num das equo robur? num vestis collum eius fremitu?
-23. Num facis, ut exultet sicut locusta? gloria naris eius (est) terror.
-24. (Si eum sessores) fodiunt (h. e. calcaribus incitant ad cursum) in valle, tùm gaudet robore; exit adversùs arma.
-25. Ridet timorem, et non consternatur: et non revertitur à facie gladii.
-26. Super illo sonat pharetra, fulgor hastæ et lanceæ.
-27. In concussione et commotione exhaurit terram (ungulâ:) nec credit (curat,) quum sonus buccinæ (est.)
-28. Quum buccina (sonat,) dicit; hui: et è longinquo odoratur prælium, fremitum principum, et clamorem.
-29. Num per intelligentiam tuam volat accipiter? expandit alas suas versùs Austrum?
-30. Num iuxta os tuum (est, quòd) attollit se aquila? Et quòd in alto ponit nidum suum?
-31. In petra habitat, et pernoctat: super dente petræ, et rupe.
-32. Inde pervestigat cibum: in longinquum oculi eius prospiciunt.
-33. Et pulli eius absorbent sanguinem: et in quo (loco) cadavera (sunt,) ibi illa (est.)
-
-34. Et respondit DOMINUS Iiobo, et dixit;
-35. Num contentioni cum Fulminatore (Omnipotente) (est) defensio? (num) arguens DEUM respondebit super hoc?
-36. Et respondit Iiobus DOMINO, et dixit;
-37. Ecce, levis fui: quid respondebo Tibi? manum meam ponam super os meum.
-38. Semel locutus sum, sed non respondebo (amplius:) et secunda vice, sed non addam.
+15. Et obliviscitur, quòd pes calcando expressurus sit quodvis, et fera agri conculcando trituratura illud.
+16. Dure tractat pullos suos (existimans) pro non suis, (et) in vanum laborem suum sine timore.
+17. Quia oblivisci fecit eam DEUS sapientiam: nec partitus est illi de intelligentia.
+18. Quo tempore in altum se attollit, ridet equum et equitem eius.
+19. Num das equo robur? num vestis collum eius fremitu?
+20. Num facis, ut exultet sicut locusta? gloria naris eius (est) terror.
+21. (Si eum sessores) fodiunt (h. e. calcaribus incitant ad cursum) in valle, tùm gaudet robore; exit adversùs arma.
+22. Ridet timorem, et non consternatur: et non revertitur à facie gladii.
+23. Super illo sonat pharetra, fulgor hastæ et lanceæ.
+24. In concussione et commotione exhaurit terram (ungulâ:) nec credit (curat,) quum sonus buccinæ (est.)
+25. Quum buccina (sonat,) dicit; hui: et è longinquo odoratur prælium, fremitum principum, et clamorem.
+26. Num per intelligentiam tuam volat accipiter? expandit alas suas versùs Austrum?
+27. Num iuxta os tuum (est, quòd) attollit se aquila? Et quòd in alto ponit nidum suum?
+28. In petra habitat, et pernoctat: super dente petræ, et rupe.
+29. Inde pervestigat cibum: in longinquum oculi eius prospiciunt.
+30. Et pulli eius absorbent sanguinem: et in quo (loco) cadavera (sunt,) ibi illa (est.)
 
 ## CAP. XL.
 *Hoc Cap. XL. cum XLI. habet alterum DEI ad Iiobum sermonem. v. 1. Quem hoc Caput ita incipit, ut contineat I. Eius Exordium, Iiobum ad audiendum et respondendum excitans. v. 2. II. Propositionem: malum esse Iiobi de ordine DEI ad salutem iudicium. v. 3. III. Confutationem Iiobi: iterùm per comparationem DEI et Iiobi. Ubi producitur (1) tonitru. v. 4. (2) humiliatio superborum. à v. 6. (3) Creatio Behemoth. à v. 10. (4) Leviathanis. à v. 20.*
-ET respondit DOMINUS Iiobo è procella, et dixit;
-2. Accinge, quæso, ut vir, lumbos tuos: interrogabo te, et notifica Mihi.
-3. Num etiam irritum facies iudicium Meum; condemnabis Me, ut iustus sis?
-4. Ergone brachium, sicut DEI, tibi (est?) Et voce, sicut Ille, tonabis?
-5. Orna te, quæso, celsitudine et altitudine: et gloriam et honorem indue te.
-6. Disperge excandescentias iræ tuæ; et vide omnem superbum, ut humilies eum.
-7. Vide omnem superbum, ut incurves eum: et impelle impios sub ipsis.
-8. Absconde eos in pulvere unà: facies eorum obliga in abscondito.
+
+Et respondit DOMINUS Iiobo, et dixit;
+2. Num contentioni cum Fulminatore (Omnipotente) (est) defensio? (num) arguens DEUM respondebit super hoc?
+3. Et respondit Iiobus DOMINO, et dixit;
+4. Ecce, levis fui: quid respondebo Tibi? manum meam ponam super os meum.
+5. Semel locutus sum, sed non respondebo (amplius:) et secunda vice, sed non addam.
+6. ET respondit DOMINUS Iiobo è procella, et dixit;
+7. Accinge, quæso, ut vir, lumbos tuos: interrogabo te, et notifica Mihi.
+8. Num etiam irritum facies iudicium Meum; condemnabis Me, ut iustus sis?
+9. Ergone brachium, sicut DEI, tibi (est?) Et voce, sicut Ille, tonabis?
+10. Orna te, quæso, celsitudine et altitudine: et gloriam et honorem indue te.
+11. Disperge excandescentias iræ tuæ; et vide omnem superbum, ut humilies eum.
+12. Vide omnem superbum, ut incurves eum: et impelle impios sub ipsis.
+13. Absconde eos in pulvere unà: facies eorum obliga in abscondito.
 <!-- p. 725 | phys 749 | good -->
-9. Tùm etiam Ego confitebor tibi, quòd servet te dextera tua.
-10. Ecce, quæso, Behemoth (h. e. elephantum,) quem feci tecum: gramen sicut bos comedit.
-11. Ecce, quæso, robur eius; (quod est) in lumbis eius; et vim eius, (quæ est) in nervis ventris eius.
-12. (Si) concupiscit, cauda eius (erit) sicut cedrus: nervi testiculorum eius in ramos evadunt.
-13. Ossa eius (sunt) robora æris: ossa eius sicut vectis ferri.
-14. Ille (est) principium viarum DEI: Factor eius facit (eum) appropinquare (ad Se, quasi) gladio Suo.
-15. Nam pabulum montes proferunt illi: et omnis bestia agri ludunt ibi.
-16. Sub umbrosis cubat; in abscondito calami et fimi.
-17. Obtegunt eum umbrosa, umbraculum eius: circumdant eum salices torrentis.
-18. Ecce, urgebit (eum) flumen, nec festinabit; confidet, quum tendet Iarden ad os eius.
-19. Oculis Suis trahit eum: (et quasi) laqueis perforat nasum (eius:)
-20. (Num) trahes Leviathanem hamo? Et in funem demerges linguam eius?
-21. Num pones iuncum in nasum eius? Et spina perforabis maxillam eius?
-22. Num multiplicabit ad te preces? num loquetur ad te mollia?
-23. Num feriet fœdus tecum: (num) accipies eum in servum perpetuum?
-24. Num ludes cum eo, sicut (cum) ave? Et ligabis eum puellis tuis?
-25. (Num) fodient super eo (h. e. capiendi illius gratia) socii? (num) divident eum inter negotiatores?
-26. Num implebis spinis cutem eius? Et spiculo piscium caput eius?
-27. Pone super eum manum tuam: ne adde (amplius) meminisse prælii.
-28. Ecce (num) spes eius fallet? num etiam ad visiones suas proiciet se?
+14. Tùm etiam Ego confitebor tibi, quòd servet te dextera tua.
+15. Ecce, quæso, Behemoth (h. e. elephantum,) quem feci tecum: gramen sicut bos comedit.
+16. Ecce, quæso, robur eius; (quod est) in lumbis eius; et vim eius, (quæ est) in nervis ventris eius.
+17. (Si) concupiscit, cauda eius (erit) sicut cedrus: nervi testiculorum eius in ramos evadunt.
+18. Ossa eius (sunt) robora æris: ossa eius sicut vectis ferri.
+19. Ille (est) principium viarum DEI: Factor eius facit (eum) appropinquare (ad Se, quasi) gladio Suo.
+20. Nam pabulum montes proferunt illi: et omnis bestia agri ludunt ibi.
+21. Sub umbrosis cubat; in abscondito calami et fimi.
+22. Obtegunt eum umbrosa, umbraculum eius: circumdant eum salices torrentis.
+23. Ecce, urgebit (eum) flumen, nec festinabit; confidet, quum tendet Iarden ad os eius.
+24. Oculis Suis trahit eum: (et quasi) laqueis perforat nasum (eius:)
 
 ## CAP. XLI.
 *Hoc Cap. XLI. continuatur descriptio facturæ et naturæ Leviathanis. Cap. XL. cœpta. Et ita quidem per totum hoc Caput continuatur, ut tandem summa huc concedat, non esse similem ei beluam super terrâ et in mari. v. 24. Ut sit Rex omnium. v. 26.*
-Non(ne) crudelis (est,) quum (quis) excitat illum? Et quis est, (qui) coràm Me consistet?
-2. Quis prævenit Me, ut rependam (ei? nam quicquid est) sub toto cœlo, Meum est.
-3. Non tacebo membra eius; et sermonem virium (eius;) et gratiam conformationis eius.
-4. Quis retexit facies vestis eius? in duplicaturam freni eius quis venit?
-5. Ostia faciei eius quis aperuit? circuitus dentium eius (sunt) terror (h. e. terribiles.)
-6. Magnificentia (sunt) robora scutorum (eius:) clausum (est) signaculum (eorum) arctum.
-7. Unum alteri adhæret; ita ut ventus non veniat inter ea.
-8. Vir fratri suo agglutinati sunt: tenent se invicem, nec à se invicem separantur.
-9. Sternutationes (quævis sternutatio) (vel quivis radius oculorum) eius splendere facit lucem: et oculi eius (sunt) sicut palpebræ auroræ.
-10. Ex ore eius faces eunt; scintillæ ignis exiliunt.
-11. E naribus eius exit fumus; sicut (ex) olla exufflata et aheno.
-12. Anima eius prunas accendit; ita ut flamma ex ore eius egrediatur.
-13. In collo eius commoratur robur: et ante eum gaudet solicitudo.
+(Num) trahes Leviathanem hamo? Et in funem demerges linguam eius?
+2. Num pones iuncum in nasum eius? Et spina perforabis maxillam eius?
+3. Num multiplicabit ad te preces? num loquetur ad te mollia?
+4. Num feriet fœdus tecum: (num) accipies eum in servum perpetuum?
+5. Num ludes cum eo, sicut (cum) ave? Et ligabis eum puellis tuis?
+6. (Num) fodient super eo (h. e. capiendi illius gratia) socii? (num) divident eum inter negotiatores?
+7. Num implebis spinis cutem eius? Et spiculo piscium caput eius?
+8. Pone super eum manum tuam: ne adde (amplius) meminisse prælii.
+9. Ecce (num) spes eius fallet? num etiam ad visiones suas proiciet se?
+10. Non(ne) crudelis (est,) quum (quis) excitat illum? Et quis est, (qui) coràm Me consistet?
+11. Quis prævenit Me, ut rependam (ei? nam quicquid est) sub toto cœlo, Meum est.
+12. Non tacebo membra eius; et sermonem virium (eius;) et gratiam conformationis eius.
+13. Quis retexit facies vestis eius? in duplicaturam freni eius quis venit?
+14. Ostia faciei eius quis aperuit? circuitus dentium eius (sunt) terror (h. e. terribiles.)
+15. Magnificentia (sunt) robora scutorum (eius:) clausum (est) signaculum (eorum) arctum.
+16. Unum alteri adhæret; ita ut ventus non veniat inter ea.
+17. Vir fratri suo agglutinati sunt: tenent se invicem, nec à se invicem separantur.
+18. Sternutationes (quævis sternutatio) (vel quivis radius oculorum) eius splendere facit lucem: et oculi eius (sunt) sicut palpebræ auroræ.
+19. Ex ore eius faces eunt; scintillæ ignis exiliunt.
+20. E naribus eius exit fumus; sicut (ex) olla exufflata et aheno.
+21. Anima eius prunas accendit; ita ut flamma ex ore eius egrediatur.
+22. In collo eius commoratur robur: et ante eum gaudet solicitudo.
 <!-- p. 716 | phys 750 | good -->
-14. Decidua carnis eius cohærent: firma est (caro eius) in eo, nec dimovetur.
-15. Cor eius firmum est sicut lapis: et firmum est sicut fragmen (molaris) inferioris.
-16. Ab elatione eius timent potentes; à confractionibus, (quæ) expiantur.
-17. Si quis attigerit eum gladio, non stabit (gladius:) (sic) hasta reiectio (est,) et lorica.
-18. Reputat pro palea ferrum: in lignum putridum, chalybem.
-19. Non fugat eum filius arcus: in stipulam vertuntur illi lapides fundæ.
+23. Decidua carnis eius cohærent: firma est (caro eius) in eo, nec dimovetur.
+24. Cor eius firmum est sicut lapis: et firmum est sicut fragmen (molaris) inferioris.
+25. Ab elatione eius timent potentes; à confractionibus, (quæ) expiantur.
+26. Si quis attigerit eum gladio, non stabit (gladius:) (sic) hasta reiectio (est,) et lorica.
+27. Reputat pro palea ferrum: in lignum putridum, chalybem.
+28. Non fugat eum filius arcus: in stipulam vertuntur illi lapides fundæ.
  20. Tanquam stipula (ab illo) reputantur (arma) Thothach: et ridet ad commotionem lanceæ.
-21. Sub eo (sunt) acumina testæ: substernit acutum (saxum) super lutum (profundum maris.)
-22. Fervefacit sicut ollam profundum: mare ponit sicut mixturam apothecarii.
-23. Post se lucere facit semitam, reputat abyssum pro canitie.
-24. Non (est) super terra, (ad) comparandum illi: factus (est) ita, ut (sit) sine timore.
-25. Omne altum videt: ille rex (est) super omnes filios elationis.
+29. Sub eo (sunt) acumina testæ: substernit acutum (saxum) super lutum (profundum maris.)
+30. Fervefacit sicut ollam profundum: mare ponit sicut mixturam apothecarii.
+31. Post se lucere facit semitam, reputat abyssum pro canitie.
+32. Non (est) super terra, (ad) comparandum illi: factus (est) ita, ut (sit) sine timore.
+33. Omne altum videt: ille rex (est) super omnes filios elationis.
 
 ## CAP. XLII.
 *In hoc Cap. XLII. Et ult. continentur Tria. I. Iiobi ad sermonem posteriorem DEI responsio. v. 1. In quâ (1) agnoscit omnipotentiam divinam. v. 2. (2) confitetur suos errores. v. 3. 4. (3) celebrat patientiam et apparitionem DEI. v. 5. (4) aversatur errores. v 6. II. Acta DEI cum sociis Iiobi tribus, reconciliandis per Iiobum. à v. 7. III. Insecuta Iiobi felicitas. à v. 10. (1) quoad restitutionem auctoritatis. à v. 10. (2) bonorum. v. 10. 12. (3) liberorum. à v. 13. (4) quoad longævitatem. v. 16. (5) posteritatem. ibid. (6) mortem beatam. v. ult.*

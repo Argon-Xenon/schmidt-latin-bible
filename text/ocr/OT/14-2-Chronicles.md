@@ -22,29 +22,29 @@ CÆterùm confirmavit se Schelomoh, filius Davidis, super regno suo: DOMINUS eni
 15. Reddidit etiam Rex argentum, et aurum in Hierosolyma, sicut lapides; et cedros reddidit sicut sycomoros, quæ in planitie, quoad multitudinem.
 16. Eductio quoque equorum (erat,) quæ Schelomoni (fuit,) ex Ægypto, et filatum mercatorum Regis; filatum (enim) emerunt pretio.
 17. Ascendere autem fecerunt, et eduxerunt ex Ægypto currum pro sexcentis argenti, et equum pro quinquaginta ac centum. Et sic omnibus Regibus Chitthæorum, et Regibus Syriæ per manum eorum eduxerunt.
-18. Inprimis iussit Schelomoh ædificare domum Nomini DOMINI, et domum regno suo.
 
 ## CAP. II.
 *Schelomoh I. numerat ex israële ad futuram Templi ædificationem baiulos et excisores, cum eorum præfectis. à v. 1. II. Mittit ad Churamum Tyri Regem petens sapientem in omnibus artificem, ligna et eorum excisores pro mercede. à v. 2. Chwramus III. promittit Churam-Abi et reliqua, pro oblata mercede. à v. 10. IV. Schelomoh etiam peregrinos ad opus numerat. v. 16. 17.*
-IDeò numeravit Schelomoh septuaginta millia virorum baiulorum; et octoginta millia virorum excisorum in monte: ac præfectos super eos, tria millia et sexcentos.
-2. Misitque Schelomoh ad Churamum, Regem Tyri, dicendo; quemadmodum fecisti cum Davide, Patre meo, ut miseris illi cedros ad ædificandum ipsi domum, ad habitandum in eâ: (ita fac mecum.)
-3. Ecce (enim) ego (sum) ædificaturus domum Nomini DOMINI, DEI mei, ad sanctificandum Illi (et) ad adolendum coràm Illo suffimentum aromatum, et dispositionem iugis, et holocausta, manè et vesperi, pro Sabbathis, et pro Noviluniis, et pro festis
+Inprimis iussit Schelomoh ædificare domum Nomini DOMINI, et domum regno suo.
+2. IDeò numeravit Schelomoh septuaginta millia virorum baiulorum; et octoginta millia virorum excisorum in monte: ac præfectos super eos, tria millia et sexcentos.
+3. Misitque Schelomoh ad Churamum, Regem Tyri, dicendo; quemadmodum fecisti cum Davide, Patre meo, ut miseris illi cedros ad ædificandum ipsi domum, ad habitandum in eâ: (ita fac mecum.)
+4. Ecce (enim) ego (sum) ædificaturus domum Nomini DOMINI, DEI mei, ad sanctificandum Illi (et) ad adolendum coràm Illo suffimentum aromatum, et dispositionem iugis, et holocausta, manè et vesperi, pro Sabbathis, et pro Noviluniis, et pro festis
 <!-- p. 592 | phys 616 | good -->
 DOMINI, Dei nostri; (ut sit) in æternum hoc super Israële.
-4. Domus autem, quam ego (sum) ædificaturus, magna (erit;) quia magnus (est) DEUS noster præ omnibus Diis.
-5. Unde quis habuerit vires ad ædificandum Illi domum (dignam;) quia cœli, et cœli cœlorum non capiunt Illum? quis ergò ego (sim,) qui ædificem Illi domum, nisi ad adolendum coràm Ipso?
-6. Iam ergò mitte mihi virum sapientem, ad operandum in auro, et in argento, et in ære, et in ferro, et in purpura, et coccineo, et hyacinthino; et peritum ad sculpendum sculpturas; cum sapientibus, qui mecum (sunt) in Iehudah, et in Hierosolyma, quos comparavit David, Pater meus.
-7. Mitte etiam mihi ligna cedrorum, abietum, et thyinorum, ex Libano; quia ego novi, quòd servi tui periti (sint) excidendi ligna Libani. Ecce tamen, servi mei (erunt) cum servis tuis.
-8. Oportet enim comparare mihi ligna, iuxta multitudinem: eò quòd domus, quam ego (sum) ædificaturus, magna (esse debeat,) et ad admirationem usque.
-9. Cæterùm, ecce, excisoribus, excidentibus ligna, dabo tritica excussa pro servis tuis, coros vicies mille, et hordea coros vicies mille; et vinum, bathos vicies mille; et oleum, vicies mille bathos.
-10. Cui dixit Churamus, Rex Tyri, in scripto, quod misit ad Schelomonem: Propter amorem DOMINI erga populum Suum, dedit te super eos Regem.
-11. Dixit porrò Churamus; Benedictus (esto) DOMINUS, DEUS Israëlis, qui fecit cœlos et terram, qui dedit Davidi Regi filium sapientem, scientem intellectum et intelligentiam, qui ædificet domum DOMINI, et domum regno suo.
-12. Iam ergò misi virum sapientem, scientem intelligentiam, Churam-Abi.
-13. Filium mulieris ex filiabus Danis; cuius Pater (fuit) vir Tyrius; peritum laborandi in auro, et in argento, in ære, in ferro, in lapidibus, et in lignis; in purpura, in hyacinthino, et in byssino, et in coccineo; item ad sculpendum omnis generis sculpturam, et ad excogitandum omnis generis excogitationem; quicquid datum fuerit illi cum sapientibus tuis, et sapientibus domini mei, Davidis, Patris tui.
-14. Contrà ergò, tritica, et hordea, oleum et vinum, quæ dixit dominus meus, mittet servis suis.
-15. Sic nos excindemus ligna ex Libano iuxta omnem necessitatem tuam, et deducemus ea tibi, rates super mari, (in) Iapho: unde tu ascendere facies ea Hierosolymam.
-16. Numeravit quoque Schelomoh omnes viros peregrinos, qui in terra Israëlis, post numerationem, qua numeraverat eos David, Pater ipsius: qui inventi sunt centum et quinquaginta millia, et tria millia, et sexcenti:
-17. Fecit autem ex illis septuaginta millia baiulorum, et octoginta millia excidentium in monte; et tria millia ac sexcentos præfectos, ad faciendum laborare populum.
+5. Domus autem, quam ego (sum) ædificaturus, magna (erit;) quia magnus (est) DEUS noster præ omnibus Diis.
+6. Unde quis habuerit vires ad ædificandum Illi domum (dignam;) quia cœli, et cœli cœlorum non capiunt Illum? quis ergò ego (sim,) qui ædificem Illi domum, nisi ad adolendum coràm Ipso?
+7. Iam ergò mitte mihi virum sapientem, ad operandum in auro, et in argento, et in ære, et in ferro, et in purpura, et coccineo, et hyacinthino; et peritum ad sculpendum sculpturas; cum sapientibus, qui mecum (sunt) in Iehudah, et in Hierosolyma, quos comparavit David, Pater meus.
+8. Mitte etiam mihi ligna cedrorum, abietum, et thyinorum, ex Libano; quia ego novi, quòd servi tui periti (sint) excidendi ligna Libani. Ecce tamen, servi mei (erunt) cum servis tuis.
+9. Oportet enim comparare mihi ligna, iuxta multitudinem: eò quòd domus, quam ego (sum) ædificaturus, magna (esse debeat,) et ad admirationem usque.
+10. Cæterùm, ecce, excisoribus, excidentibus ligna, dabo tritica excussa pro servis tuis, coros vicies mille, et hordea coros vicies mille; et vinum, bathos vicies mille; et oleum, vicies mille bathos.
+11. Cui dixit Churamus, Rex Tyri, in scripto, quod misit ad Schelomonem: Propter amorem DOMINI erga populum Suum, dedit te super eos Regem.
+12. Dixit porrò Churamus; Benedictus (esto) DOMINUS, DEUS Israëlis, qui fecit cœlos et terram, qui dedit Davidi Regi filium sapientem, scientem intellectum et intelligentiam, qui ædificet domum DOMINI, et domum regno suo.
+13. Iam ergò misi virum sapientem, scientem intelligentiam, Churam-Abi.
+14. Filium mulieris ex filiabus Danis; cuius Pater (fuit) vir Tyrius; peritum laborandi in auro, et in argento, in ære, in ferro, in lapidibus, et in lignis; in purpura, in hyacinthino, et in byssino, et in coccineo; item ad sculpendum omnis generis sculpturam, et ad excogitandum omnis generis excogitationem; quicquid datum fuerit illi cum sapientibus tuis, et sapientibus domini mei, Davidis, Patris tui.
+15. Contrà ergò, tritica, et hordea, oleum et vinum, quæ dixit dominus meus, mittet servis suis.
+16. Sic nos excindemus ligna ex Libano iuxta omnem necessitatem tuam, et deducemus ea tibi, rates super mari, (in) Iapho: unde tu ascendere facies ea Hierosolymam.
+17. Numeravit quoque Schelomoh omnes viros peregrinos, qui in terra Israëlis, post numerationem, qua numeraverat eos David, Pater ipsius: qui inventi sunt centum et quinquaginta millia, et tria millia, et sexcenti:
+18. Fecit autem ex illis septuaginta millia baiulorum, et octoginta millia excidentium in monte; et tria millia ac sexcentos præfectos, ad faciendum laborare populum.
 
 ## CAP. III.
 *Schelomoh incipit ædificare Templum. v. 1. 2. Et quidem I. Fundamentum iuxta mensuras. v. 3. II. Vestibulum. v. 4. III. Domum, à v. 5. IV. Sanctum Sanctorum, et quæ in eo, ad illud pertinebant. à v. 8. V. Columnas ante domum cum ornamentis: quas etiam erigit. à v. 15.*
@@ -351,27 +351,27 @@ dum contra vos: (quare) ô filii israëlis, ne pugnate cum DOMINO, DEO Patrum ve
 20. Neque recuperavit vires Ierobeamus amplius in diebus Abiiæ; donec percussit eum DOMINUS, ut moreretur.
 21. Cùm ergò confortatus esset Abiiah, duxit sibi uxores quatuordecim; genuitque viginti et duos filios, ac sedecim filias.
 22. Reliquum verò rerum Abiiæ, et viæ eius, et verba eius, scripta (sunt) in commentario Prophetæ Iddonis.
-23. Denique cubuit Abiiah cum Patribus suis, sepeliveruntque eum in urbe Davidis; regnavit verò Asa filius eius, loco eius: cuius in diebus quievit terra decem annos.
 
 ## CAP. XIV.
 *Rex Iehuda Asa I. fecit bonum in oculis DOMINI; cuius cultum, facta in terra reformatione, restituit: ideò dedit DOMINUS illi pacem. à v. 1. In qua II. ædificavit urbes munitionis, et egregium sibi comparavit exercitum. à v. 5. Posteà III. contra eum ascendit Serachus Æthiops cum longè maiori exercitu: quem, invocato DOMINO, ad unum usque totum cecîdit, varias urbes percussit deprædatusque est, et cum ingenti prædâ Hierosolymam reversus est. à v. 8.*
-FECit enim Asa bonum et rectum in oculis DOMINI, DEI sui.
-2. Et removit altaria alienigenæ, ac excelsa, fregitque statuas, et excîdit lucos.
-3. Dixit enim Iehudæ, ut quærerent DOMINUM DEUM Patrum suorum, facerentque legem et præceptum.
-4. Removit quoque ex omnibus urbibus Iehudæ excelsa et subdiales statuas. Unde quietum fuit regnum coràm illo.
-5. Ædificavit itaque urbes munitionis in Iehudah: quia quieta erat terra, nec (ullum) cum illo bellum in annis istis; eò quòd DOMINUS quietem daret illi.
-6. Quare dixit Iehudæ; ædificemus urbes has, et circumducamus murum, et turres, ianuas et vectes, dum adhuc terra coràm nobis; quia quæsivimus DOMINUM, DEUM nostrum; quæsivimus, (inquam,) ideoque quietem dedit nobis à circuitu: sic ædificarunt, et prosperati sunt.
-7. Fuit etiam Asæ exercitus portans clypeum, et hastam; ex Iehudah
+Denique cubuit Abiiah cum Patribus suis, sepeliveruntque eum in urbe Davidis; regnavit verò Asa filius eius, loco eius: cuius in diebus quievit terra decem annos.
+2. FECit enim Asa bonum et rectum in oculis DOMINI, DEI sui.
+3. Et removit altaria alienigenæ, ac excelsa, fregitque statuas, et excîdit lucos.
+4. Dixit enim Iehudæ, ut quærerent DOMINUM DEUM Patrum suorum, facerentque legem et præceptum.
+5. Removit quoque ex omnibus urbibus Iehudæ excelsa et subdiales statuas. Unde quietum fuit regnum coràm illo.
+6. Ædificavit itaque urbes munitionis in Iehudah: quia quieta erat terra, nec (ullum) cum illo bellum in annis istis; eò quòd DOMINUS quietem daret illi.
+7. Quare dixit Iehudæ; ædificemus urbes has, et circumducamus murum, et turres, ianuas et vectes, dum adhuc terra coràm nobis; quia quæsivimus DOMINUM, DEUM nostrum; quæsivimus, (inquam,) ideoque quietem dedit nobis à circuitu: sic ædificarunt, et prosperati sunt.
+8. Fuit etiam Asæ exercitus portans clypeum, et hastam; ex Iehudah
 <!-- p. 608 | phys 632 | good -->
 (nimirum) trecenta millia, et ex Biniamin, portantes scutum, et tendentes arcum, ducenta et octoginta millia; omnes hi (erant) potentes robore.
 
-8. Sed exivit contra eos Serachus Æthiops cum exercitu millenorum millium, et curribus trecentis: venitque usque ad Marescham.
-9. Quare exivit Asa ante ipsum; ordinaruntque prælium in valle Zephathah, (quæ) Mareschæ (est.)
-10. Invocavit autem Asa DOMINUM, DEUM suum, dixitque; ô DOMINE, non (est) tecum in adiuvando (discrimen) inter magnum et inter (eum, cui) non (sunt) vires: (quare) adiuva nos, ô DOMINE DEUS noster; super Te enim nitimur, et in Nomine Tuo venimus contra multitudinem hanc: DOMINE, DEUS noster Tu (es: ideò) ne prævaleat Tecum homo.
-11. Tùm percussit DOMINUS Æthiopes coràm Asa, et coràm Iehudah, ut fugerint Æthiopes:
-12. Quos persecutus est Asa, et populus, qui cum eo, usque ad Gerar: cecideruntque Æthiopes, ut non (fuerit) illis supervivens: confracti namque sunt coràm DOMINO, et coràm castris Eius. Abstulerunt etiam spolium plurimum.
-13. Insuper percusserunt omnes urbes circa Gerarem; quia fuit pavor DOMINI super iis: deprædatique sunt omnes urbes: nam præda ingens fuit in illis.
-14. Sed et tentoria pecoris percusserunt, ceperuntque greges iuxta multitudinem, et camelos: dein reversi sunt Hierosolymam.
+9. Sed exivit contra eos Serachus Æthiops cum exercitu millenorum millium, et curribus trecentis: venitque usque ad Marescham.
+10. Quare exivit Asa ante ipsum; ordinaruntque prælium in valle Zephathah, (quæ) Mareschæ (est.)
+11. Invocavit autem Asa DOMINUM, DEUM suum, dixitque; ô DOMINE, non (est) tecum in adiuvando (discrimen) inter magnum et inter (eum, cui) non (sunt) vires: (quare) adiuva nos, ô DOMINE DEUS noster; super Te enim nitimur, et in Nomine Tuo venimus contra multitudinem hanc: DOMINE, DEUS noster Tu (es: ideò) ne prævaleat Tecum homo.
+12. Tùm percussit DOMINUS Æthiopes coràm Asa, et coràm Iehudah, ut fugerint Æthiopes:
+13. Quos persecutus est Asa, et populus, qui cum eo, usque ad Gerar: cecideruntque Æthiopes, ut non (fuerit) illis supervivens: confracti namque sunt coràm DOMINO, et coràm castris Eius. Abstulerunt etiam spolium plurimum.
+14. Insuper percusserunt omnes urbes circa Gerarem; quia fuit pavor DOMINI super iis: deprædatique sunt omnes urbes: nam præda ingens fuit in illis.
+15. Sed et tentoria pecoris percusserunt, ceperuntque greges iuxta multitudinem, et camelos: dein reversi sunt Hierosolymam.
 
 ## CAP. XV.
 *Asam, Regem Iehuda, cum victoria à bello Æthiopico redeuntem DOMINUS per Prophetam in bono confirmat, ulterius auxilium promittens. à v. 1. Ita II. confirmatus reformationem cultus DOMINI magis urget, et congregato toto populo cum sacrificiis ex præda Eucharisticis et lætitia magna in fœdus DOMINI intrat, iuratque. à v. 8. Et quidem III. adeò fideliter, ut etiam lucum et idololatricum cultum matris exciderit, ipsamque dignitate moverit. v. 16. licet excelsa non remota fuerint. v. 17. Unde IV. illi, post introducta etiam in domum DEI sanctificata longa pax. v. 18. 19.*

@@ -691,15 +691,15 @@ Iehudæ, et de tribu filiorum Schimeonis, urbes has, quas vocavit nomine:
 
 34. Porrò familiis filiorum Merari, Levitis reliquis, (dederunt) de tribu Sebulunis; Iokneam, ac suburbia eius, Kartham, ac suburbia eius;
 35. Dimnam, ac suburbia eius; Nahalalem, ac suburbia eius: Urbes quatuor.
-36. Item de tribu Gadis; Urbem refugii homicidæ, Ramoth in Gilead, ac suburbia eius; et Machanaim ac suburbia eius;
+38. Item de tribu Gadis; Urbem refugii homicidæ, Ramoth in Gilead, ac suburbia eius; et Machanaim ac suburbia eius;
 <!-- p. 325 | phys 349 | good -->
-37. Cheschbonem, ac suburbia eius; Iaëserem, ac suburbia eius: omnes urbes quatuor.
-38. (Quod ad) omnes urbes filiorum Merari, iuxta familias eorum, residuorum de familiis Levitarum: fuit fors eorum urbes duodecim.
-39. Universæ (autem) urbes Levitarum, in medio possessionis filiorum Israëlis, (fuerunt) urbes quadraginta et octo, ac suburbia earum.
-40. Fuerunt (verò) urbes hæ, singulæ cum suburbiis suis circum eas: sic (fuerunt) omnibus urbibus his.
-41. Sic dedit DOMINUS Israëli omnem terram, quam iuraverat daturum Patribus eorum: possederunt itaque eam hæreditariò, et habitarunt in ea.
-42. Insuper quietem dedit DOMINUS illis à circuitu, iuxta omne, quod iuraverat Patribus eorum, nec consistebat vir (ullus) coràm illis, de omnibus hostibus eorum: (sed) omnes hostes eorum dedit DOMINUS in manum eorum.
-43. Non (ergò) cecidit verbum (ullum) de omni verbo bono, quod locutus erat DOMINUS ad domum Israëlis; (sed) evenit omne.
+39. Cheschbonem, ac suburbia eius; Iaëserem, ac suburbia eius: omnes urbes quatuor.
+40. (Quod ad) omnes urbes filiorum Merari, iuxta familias eorum, residuorum de familiis Levitarum: fuit fors eorum urbes duodecim.
+41. Universæ (autem) urbes Levitarum, in medio possessionis filiorum Israëlis, (fuerunt) urbes quadraginta et octo, ac suburbia earum.
+42. Fuerunt (verò) urbes hæ, singulæ cum suburbiis suis circum eas: sic (fuerunt) omnibus urbibus his.
+43. Sic dedit DOMINUS Israëli omnem terram, quam iuraverat daturum Patribus eorum: possederunt itaque eam hæreditariò, et habitarunt in ea.
+44. Insuper quietem dedit DOMINUS illis à circuitu, iuxta omne, quod iuraverat Patribus eorum, nec consistebat vir (ullus) coràm illis, de omnibus hostibus eorum: (sed) omnes hostes eorum dedit DOMINUS in manum eorum.
+45. Non (ergò) cecidit verbum (ullum) de omni verbo bono, quod locutus erat DOMINUS ad domum Israëlis; (sed) evenit omne.
 
 ## CAP. XXII.
 *Iehoschua I. Rubenitas, Gaditas, et dimidiam tribus Menascheh domum dimittit, cum laude, admonitione et mandato. à v. 1. Illi II. revertentes ad Iordanem altare extruunt; ideò suspicionem defectionis à DEO incurrunt. à v. 9. Sed III. proptereà à reliquis tribubus valdè commotis per Pinchasum et legatos compellati optimè se excusant. à v. 11. Quæ IV. excusatio cum gaudio ab omnibus admissa est. à v. 30.*

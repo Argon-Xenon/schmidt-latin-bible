@@ -200,24 +200,24 @@ QUum puer (esset) israël, tum dilexi eum: et ex Ægypto vocavi filium Meum.
 9. Non faciam excandescentiam iræ Meæ: non revertar ad perdendum Ephraimum: quia DEUS Ego, et non vir; in medio tui Sanctus, nec coarctor in civitate.
 10. Post DOMINUM ibunt; sicut leo rugiet: quia ille rugiet, et cum honore accedent filii à mari.
 11. Cum honore advenient, sicut avis, ex Ægypto, et sicut columba è terra Assyriæ: et habitare faciam eos super domibus suis, inquit DOMINUS.
+12. Circumdederunt Me mendacio Ephraim, et dolo domus Israëlis: et Iehudah adhuc dominans (erat) cum DEO, et cum Sanctis fidelis.
 ## CAP. XII.
 *Caput hoc duas Partes habet. I. Continet concionem contra Regnum Iuda. à v. 1. II. Revocationem Iudæ ad pœnitentiam. à v. 3.*
 <!-- p. 248 | phys 1144 | good -->
-Circumdederunt Me mendacio Ephraim, et dolo domus Israëlis: et Iehudah adhuc dominans (erat) cum DEO, et cum Sanctis fidelis.
-2. Ephraim pascens ventum, et persequitur eurum: omni die mendacium et vastationem multiplicat: et fœdus cum Assyrio pangunt, oleumque in Ægyptum defertur.
-3. Et lis (est) DOMINI cum Iehudah, et (dicit) ad visitandum (h.e. se visitare velle) super Iacobum; secundùm vias ipsius, secundùm opera ipsius retribuet ipsi.
-4. In utero supplantavit fratrem suum, et in robore suo potenter pugnavit cum DEO.
-5. Potenter inquam pugnavit cum Angelo, et prævaluit; flevit et precatus est Eum: (in) Bethele invenit Eum, et ibi locutus est nobiscum.
-6. Et DOMINUS, (est) DEUS Zebaoth: DOMINUS, memoriale eius.
-7. Tu ergò in DEO tuo reverteris (revertere;) pietatem et iudicium serva, et expecta DEUM tuum iugiter.
-8. Mercatoris in manu lances fraudis; opprimere amat.
-9. Et dixit Ephraim; profectò ditatus sum, inveni opes mihi: omnes labores mei non invenient mihi iniquitatem, quæ peccatum.
-10. Sed Ego DOMINUS DEUS tuus à terra Ægypti: adhuc habitare faciam te in tentoriis, iuxta dies temporis stati.
-11. Et loquar ad Prophetas, et Ego visionem multiplicabo, et per manum prophetarum assimilabo.
-12. Num Gilead (est) Aven? Profectò vanitas factæ sunt: in Gilgal boves sacrificant, etiam altaria illorum (sunt) sicut acervi super sulcis agrorum Meorum.
-13. Et fugit Iacob (in) agrum Syriæ, et servivit Israël pro muliere, et pro muliere custodivit.
-14. Ideò per Prophetam ascendere fecit DOMINUS Israëlem ex Ægypto: et per Prophetam custoditus est.
-15. Provocavit ad iram Ephraim (cum) amaritudinibus: ideò sanguines eius super eo relinquet, et ignominiam ipsius retribuet ipsi dominus ipsius.
+Ephraim pascens ventum, et persequitur eurum: omni die mendacium et vastationem multiplicat: et fœdus cum Assyrio pangunt, oleumque in Ægyptum defertur.
+2. Et lis (est) DOMINI cum Iehudah, et (dicit) ad visitandum (h.e. se visitare velle) super Iacobum; secundùm vias ipsius, secundùm opera ipsius retribuet ipsi.
+3. In utero supplantavit fratrem suum, et in robore suo potenter pugnavit cum DEO.
+4. Potenter inquam pugnavit cum Angelo, et prævaluit; flevit et precatus est Eum: (in) Bethele invenit Eum, et ibi locutus est nobiscum.
+5. Et DOMINUS, (est) DEUS Zebaoth: DOMINUS, memoriale eius.
+6. Tu ergò in DEO tuo reverteris (revertere;) pietatem et iudicium serva, et expecta DEUM tuum iugiter.
+7. Mercatoris in manu lances fraudis; opprimere amat.
+8. Et dixit Ephraim; profectò ditatus sum, inveni opes mihi: omnes labores mei non invenient mihi iniquitatem, quæ peccatum.
+9. Sed Ego DOMINUS DEUS tuus à terra Ægypti: adhuc habitare faciam te in tentoriis, iuxta dies temporis stati.
+10. Et loquar ad Prophetas, et Ego visionem multiplicabo, et per manum prophetarum assimilabo.
+11. Num Gilead (est) Aven? Profectò vanitas factæ sunt: in Gilgal boves sacrificant, etiam altaria illorum (sunt) sicut acervi super sulcis agrorum Meorum.
+12. Et fugit Iacob (in) agrum Syriæ, et servivit Israël pro muliere, et pro muliere custodivit.
+13. Ideò per Prophetam ascendere fecit DOMINUS Israëlem ex Ægypto: et per Prophetam custoditus est.
+14. Provocavit ad iram Ephraim (cum) amaritudinibus: ideò sanguines eius super eo relinquet, et ignominiam ipsius retribuet ipsi dominus ipsius.
 
 ## CAP. XIII.
 *Habet Caput hoc concionem contra Ephraimum. Partes eius sunt duæ. I. Est Redargutio peccatorum. à v. 1. II. Comminatio pœnarum. v. 3. 7. sqq.*
@@ -238,17 +238,17 @@ Me, in auxilium tuum (te perdidisti, h.e. peccasti, petendo Regem.)
 13. Dolores parturientis venient illi : ille filius non sapiens; quia tempus non stat in utero filiorum.
 14. E manu (h.e. potestate) inferni redimam eos, à morte liberabo eos: ero pestes tuæ, ô mors, ero exitium tuum, ô inferne: pœnitentia abscondita est ab oculis Meis.
 15. Quia ille inter fratres ferox est, veniet Eurus, ventus DOMINI à deserto ascendens, et exarescet scaturigo eius, et exsiccabitur fons eius; ipse deprædabitur thesaurum omnis vasis desiderii.
+16. DEsolabitur Samaria, quia rebellavit contra DEUM suum: gladio cadent; infantes eorum allidentur; et gravidæ eorum discindentur.
 
 ## CAP. XIV.
 *Est hoc Capite Adhortatio ad pœnitentiam, Israëli facta. Partes eius tres sunt I. Ipsa ad pœnitentiam adhortatio. à v. 2. II. Promissiones gratiæ. à v. 5. III. Conclusio Prophetæ, et finis libri. v. 10.*
-DEsolabitur Samaria, quia rebellavit contra DEUM suum: gladio cadent; infantes eorum allidentur; et gravidæ eorum discindentur.
-2. Revertere, Israël, usque ad DOMINUM DEUM tuum: quia offendisti per iniquitatem tuam.
-3. Sumite vobiscum verba, et revertimini ad DOMINUM, (et) dicite ad Eum; omnem aufer iniquitatem, et accipe bonum: et retribuemus iuvencos labiorum nostrorum.
-4. Assur non servabit nos; super equo non equitabimus, et non dicemus amplius, DEUS noster, operi manuum nostrarum : quia in Te misericordiam consequitur pupillus.
-5. Sanabo aversionem eorum, amabo eos voluntariò : quia aversa est ira Mea ab eo.
-6. Ero sicut ros Israëli: efflorebit sicut lilium, et infiget radices suas, sicut Libanon (arbores Libani.)
-7. Ibunt rami eius, et erit sicut olivæ honor eius, et odor illi, sicut Libani.
-8. Revertentur habitantes in umbra eius, vivificabunt frumentum; et efflorebunt sicut vitis; memoria eius (uniuscuiusque) sicut vinum Libani.
-9. Ephraim quid mihi amplius cum idolis? Ego respondebo, et cantabo Eum: Ego sicut abies virens, ex me fructus tuus invenietur.
-10. Quis sapiens? tum intelliget hæc: (quis) prudens? tum cognoscet ea; quia rectæ (sunt) viæ DOMINI, et iusti ambulant in iis; at prævaricatores offendent in iis.
+Revertere, Israël, usque ad DOMINUM DEUM tuum: quia offendisti per iniquitatem tuam.
+2. Sumite vobiscum verba, et revertimini ad DOMINUM, (et) dicite ad Eum; omnem aufer iniquitatem, et accipe bonum: et retribuemus iuvencos labiorum nostrorum.
+3. Assur non servabit nos; super equo non equitabimus, et non dicemus amplius, DEUS noster, operi manuum nostrarum : quia in Te misericordiam consequitur pupillus.
+4. Sanabo aversionem eorum, amabo eos voluntariò : quia aversa est ira Mea ab eo.
+5. Ero sicut ros Israëli: efflorebit sicut lilium, et infiget radices suas, sicut Libanon (arbores Libani.)
+6. Ibunt rami eius, et erit sicut olivæ honor eius, et odor illi, sicut Libani.
+7. Revertentur habitantes in umbra eius, vivificabunt frumentum; et efflorebunt sicut vitis; memoria eius (uniuscuiusque) sicut vinum Libani.
+8. Ephraim quid mihi amplius cum idolis? Ego respondebo, et cantabo Eum: Ego sicut abies virens, ex me fructus tuus invenietur.
+9. Quis sapiens? tum intelliget hæc: (quis) prudens? tum cognoscet ea; quia rectæ (sunt) viæ DOMINI, et iusti ambulant in iis; at prævaricatores offendent in iis.
 

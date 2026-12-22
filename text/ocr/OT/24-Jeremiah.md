@@ -267,47 +267,47 @@ num avertuntur, ut non revertántur?
 10. Quare dabo uxores eorum aliis, agros eorum hæreditantibus: quoniam à minimo usque ad maximum omnes student usuræ; à Propheta usque ad Sacerdotem quivis facit mendacium.
 11. Insuper sanant confractionem filiæ populi Mei per nullius ponderis verbum, dicendo; Pax, pax: cùm non (sit) pax.
 12 Pudefacti (quidem) sunt, quòd abominationem fecerint: (sed) etiam pudendo non pudet eos, et pudore affici non noverunt: ideò cadent inter cadentes, in tempore visitationis ipsorum impingent; dixit DOMINUS.
-13. Consumendo consumam eos, dictum DOMINI: non (sunt) uvæ in vite, neque ficus in ficu, et folium (est) defluens, dabo autem illis, (qui) transeant super eos.
-14. Propter quid nos (sumus) sedentes? congregamini, ut intremus in urbes munimenti, et excindamur ibi: quia DOMINUS DEUS noster excidit nos, et potavit nos aquis fellis; eò quòd peccavimus DOMINO.
-15. Expectare (est) pacem, sed non (est) bonum; tempus sanationis, sed, ecce, terror (est.)
-16. E Dane auditus est ronchus equorum eius; à voce hinnituum robustorum eius contremuit tota terra: venerunt autem et consumserunt terram, et plenitudinem eius, urbem et habitantes in ea.
-17. Quin, ecce, Ego (sum) mittens in vos serpentes (ac) basiliscos, contra quos non (valet) incantatio: mordebunt autem vos; dictum DOMINI.
-18. Refocillatio mea (est) super mœrore: (quando) super me cor meum (est) languidum.
-19. Ecce, vox clamoris filiæ populi mei è terra longinquitatum; num DOMINUS non (est) in Ziione? num Rex eius non (est) in ea? quare ad iram provocaverunt Me per sculptilia sua, per vanitates alienigenarum?
-20. Præteriit messis, consumtus est autumnus: at nos non servati sumus.
-21. Super confractione filiæ populi mei confractus sum; atratus sum; stupor corripuit me.
-22. Num balsamum non (est) in Gileade? num medicus non (est) ibi? Quare enim non ascendit sanitas filiæ populi mei?.
-23. Quis dabit caput meum (esse) aquas? Et oculum meum scaturiginem lachrymæ? ut deplorem diu noctuque confossos filiæ populi mei.
+12. Consumendo consumam eos, dictum DOMINI: non (sunt) uvæ in vite, neque ficus in ficu, et folium (est) defluens, dabo autem illis, (qui) transeant super eos.
+13. Propter quid nos (sumus) sedentes? congregamini, ut intremus in urbes munimenti, et excindamur ibi: quia DOMINUS DEUS noster excidit nos, et potavit nos aquis fellis; eò quòd peccavimus DOMINO.
+14. Expectare (est) pacem, sed non (est) bonum; tempus sanationis, sed, ecce, terror (est.)
+15. E Dane auditus est ronchus equorum eius; à voce hinnituum robustorum eius contremuit tota terra: venerunt autem et consumserunt terram, et plenitudinem eius, urbem et habitantes in ea.
+16. Quin, ecce, Ego (sum) mittens in vos serpentes (ac) basiliscos, contra quos non (valet) incantatio: mordebunt autem vos; dictum DOMINI.
+17. Refocillatio mea (est) super mœrore: (quando) super me cor meum (est) languidum.
+18. Ecce, vox clamoris filiæ populi mei è terra longinquitatum; num DOMINUS non (est) in Ziione? num Rex eius non (est) in ea? quare ad iram provocaverunt Me per sculptilia sua, per vanitates alienigenarum?
+19. Præteriit messis, consumtus est autumnus: at nos non servati sumus.
+20. Super confractione filiæ populi mei confractus sum; atratus sum; stupor corripuit me.
+21. Num balsamum non (est) in Gileade? num medicus non (est) ibi? Quare enim non ascendit sanitas filiæ populi mei?.
 <!-- p. 81 | phys 975 | good -->
 ## CAP. IX.
 *Caput hoc Partes habet quatuor. In I. Propheta sibi ipsi ad querelam de calamitatibus Iudæorum superiorem respondet. à v. 1. In II. calamitates populi proponuntur et prædicuntur à v. 6. sparsim. In III. excitantur tum intelligentes. v. 11. sqq. tum lamentantes. v. 9. 16. sqq. In IV. est seria concio, constans dehortatione et adhortatione. à v. 22.*
-Quis dabit me (esse) in deserto; diversorio viatorum? relinquerem enim populum meum, et abirem ab illis: quoniam omnes (sunt) mœchantes, conventus perfidorum.
-2. Qui tendunt linguam suam; arcus eorum (est) mendacium; neque in veritatem prævaluerunt in terra; quin à malo ad malum exeunt, nec Me noverunt; dictum DOMINI.
-3. Vir à socio suo cavete vobis; et super ullo fratre ne confidite: omnis namque frater supplantando supplantat; et omnis socius calumniatur.
-4. Vir enim socio suo illudunt, et veritatem non loquuntur; docuerunt linguam suam loqui mendacium, perversè agendo defatigati sunt.
-5. Habitare tuum (est) in medio doli; ob dolum renuerunt cognoscere Me: dictum DOMINI.
-6. Quare sic dixit DOMINUS Zebaoth; Ecce, Ego (sum) conflans eos, et probaturus eos; quomodo namque (aliter) fecerim propter filiam populi Mei?
-7. Telum tersum (est) lingua eorum, dolum loquitur (quisque) ore suo pacem cum socio suo loquitur; sed in medio sui ponit insidias illi.
-8. Num propter hæc non visitaverim eos? dictum DOMINI: num de gente, quæ sicut hæc, vindictam non sumserit anima Mea?
-9. Propter montes tollam fletum et lamentum: et propter habitacula deserti lamentationem: quia vastata sunt, ut non sit vir transiens; neque audiant vocem pecoris: ab ave cœlorum usque ad bestiam, avolarunt, abiverunt.
-10. Quin dabo Ierosolymam in acervos, habitaculum draconum; urbesque Iehudæ redigam in vastitatem, ut non sit habitator.
-11. Quis (est) vir sapiens, qui intelligat hoc? Et id, quod locutum est os DOMINI ad ipsum, annuntiet? propter quid periit terra, devastata est sicut desertum, (quod) sine transeunte?
-12. Sed dixit DOMINUS; proptereà quòd deserunt legem Meam, quam dedi coram iis, neque obediverunt voci Meæ, neque ambularunt in ea:
-13. Sed iverunt post obfirmationem cordis sui; et post Bealim, quos docuerunt eos patres eorum.
-14. Ideò sic dixit DOMINUS Zebaoth, DEUS israëlis, Ecce, Ego (ero) cibans eos, populum hunc, absinthio; et potabo eos aquis fellis;
-15. Dispergamque eos inter gentes, quas non noverunt, ipsi aut patres eorum: et mittam post eos gladium, donec consumsero eos.
-16. Sic dixit DOMINUS Zebaoth; attendite, et vocate lamentatrices, ut veniant: et ad sapientes mittite, ut veniant:
-17. Ac festinent, tollantque super nobis lamentum, ut defluant oculi nostri lachryma, ac palpebræ nostræ fluant aquis.
-18. Quia vox lamenti audita est ex Ziione; quomodo devastati sumus! pudore affecti sumus valdè! eo quòd deseruimus terram; quòd deiecerunt habitacula nostra.
-19. Audite enim mulieres verbum DOMINI, et percipiat auris vestra verbum oris Eius, ut doceatis filias
+Quis dabit caput meum (esse) aquas? Et oculum meum scaturiginem lachrymæ? ut deplorem diu noctuque confossos filiæ populi mei.
+2. Quis dabit me (esse) in deserto; diversorio viatorum? relinquerem enim populum meum, et abirem ab illis: quoniam omnes (sunt) mœchantes, conventus perfidorum.
+3. Qui tendunt linguam suam; arcus eorum (est) mendacium; neque in veritatem prævaluerunt in terra; quin à malo ad malum exeunt, nec Me noverunt; dictum DOMINI.
+4. Vir à socio suo cavete vobis; et super ullo fratre ne confidite: omnis namque frater supplantando supplantat; et omnis socius calumniatur.
+5. Vir enim socio suo illudunt, et veritatem non loquuntur; docuerunt linguam suam loqui mendacium, perversè agendo defatigati sunt.
+6. Habitare tuum (est) in medio doli; ob dolum renuerunt cognoscere Me: dictum DOMINI.
+7. Quare sic dixit DOMINUS Zebaoth; Ecce, Ego (sum) conflans eos, et probaturus eos; quomodo namque (aliter) fecerim propter filiam populi Mei?
+8. Telum tersum (est) lingua eorum, dolum loquitur (quisque) ore suo pacem cum socio suo loquitur; sed in medio sui ponit insidias illi.
+9. Num propter hæc non visitaverim eos? dictum DOMINI: num de gente, quæ sicut hæc, vindictam non sumserit anima Mea?
+10. Propter montes tollam fletum et lamentum: et propter habitacula deserti lamentationem: quia vastata sunt, ut non sit vir transiens; neque audiant vocem pecoris: ab ave cœlorum usque ad bestiam, avolarunt, abiverunt.
+11. Quin dabo Ierosolymam in acervos, habitaculum draconum; urbesque Iehudæ redigam in vastitatem, ut non sit habitator.
+12. Quis (est) vir sapiens, qui intelligat hoc? Et id, quod locutum est os DOMINI ad ipsum, annuntiet? propter quid periit terra, devastata est sicut desertum, (quod) sine transeunte?
+13. Sed dixit DOMINUS; proptereà quòd deserunt legem Meam, quam dedi coram iis, neque obediverunt voci Meæ, neque ambularunt in ea:
+14. Sed iverunt post obfirmationem cordis sui; et post Bealim, quos docuerunt eos patres eorum.
+15. Ideò sic dixit DOMINUS Zebaoth, DEUS israëlis, Ecce, Ego (ero) cibans eos, populum hunc, absinthio; et potabo eos aquis fellis;
+16. Dispergamque eos inter gentes, quas non noverunt, ipsi aut patres eorum: et mittam post eos gladium, donec consumsero eos.
+17. Sic dixit DOMINUS Zebaoth; attendite, et vocate lamentatrices, ut veniant: et ad sapientes mittite, ut veniant:
+18. Ac festinent, tollantque super nobis lamentum, ut defluant oculi nostri lachryma, ac palpebræ nostræ fluant aquis.
+19. Quia vox lamenti audita est ex Ziione; quomodo devastati sumus! pudore affecti sumus valdè! eo quòd deseruimus terram; quòd deiecerunt habitacula nostra.
+20. Audite enim mulieres verbum DOMINI, et percipiat auris vestra verbum oris Eius, ut doceatis filias
 <!-- p. 82 | phys 976 | good -->
 vestras luctum, et mulier sociam suam lamentationem.
-20. Quia ascendit mors per fenestras nostras, venit in palatia nostra; ad excindendum infantem è platea, iuvenes è vicis.
-21. Loquere; sic dixit DOMINUS; Imò cadet cadaver hominis, sicut stercus super faciebus agri, et sicut manipulus post messorem, ut non (sit) colligens.
-22. Sic dixit DOMINUS; ne glorietur sapiens de sapientia sua, neque glorietur fortis de fortitudine sua, neque glorietur dives de divitiis suis:
-23. Sed de hoc glorietur, qui gloriatur, intelligere et nosse Me, quòd Ego (sim) DOMINUS, faciens misericordiam, iudicium, et iustitiam in terra: nam his delector, dictum DOMINI.
-24. Ecce, dies (sunt) venientes, dictum DOMINI; quibus visitabo omnem circumcisum in præputio;
-25. Ægyptum, et Iehudam, et Edomum, et filios Ammonis, et Moabum, et omnes abscissos anguli, habitantes in deserto: nam omnes gentes (sunt) præputiatæ (carne;) omnis verò domus Israëlis præputiati corde.
+21. Quia ascendit mors per fenestras nostras, venit in palatia nostra; ad excindendum infantem è platea, iuvenes è vicis.
+22. Loquere; sic dixit DOMINUS; Imò cadet cadaver hominis, sicut stercus super faciebus agri, et sicut manipulus post messorem, ut non (sit) colligens.
+23. Sic dixit DOMINUS; ne glorietur sapiens de sapientia sua, neque glorietur fortis de fortitudine sua, neque glorietur dives de divitiis suis:
+24. Sed de hoc glorietur, qui gloriatur, intelligere et nosse Me, quòd Ego (sim) DOMINUS, faciens misericordiam, iudicium, et iustitiam in terra: nam his delector, dictum DOMINI.
+25. Ecce, dies (sunt) venientes, dictum DOMINI; quibus visitabo omnem circumcisum in præputio;
+26. Ægyptum, et Iehudam, et Edomum, et filios Ammonis, et Moabum, et omnes abscissos anguli, habitantes in deserto: nam omnes gentes (sunt) præputiatæ (carne;) omnis verò domus Israëlis præputiati corde.
 
 ## CAP. X.
 *Capitis huius Partes duæ sunt. I. Est prædictionis futurorum malorum et captivitatis Babylonicæ continuatio. v. 17. 18. 22. II. Iudæorum in miseria captivitatis Babylonicæ constitutorum informatio. à v. 1.*

@@ -109,23 +109,23 @@ QUò (ergò) abivit amicus tuus, ô pulchra inter mulieres? Quò convertit se am
 10. Quæ hæc, quæ prospicit sicut aurora; pulchra sicut luna; pura sicut Sol; terribilis sicut vexillis circumdatæ?
 11. Ad hortum nucis descendi ad videndum virores vallis: ad videndum, num effloruisset vitis, flores haberent maligranata.
 12. Non cognovi; anima mea posuit me (super) currus populi mei spontanei: (dicentis;)
+13. Redi, redi, Schulamitis; redi, redi, ut videamus te. Quid videbitis in Schulamitide? Sicut Chorum castrorum.
 
 ## CAP. VII.
 
-Redi, redi, Schulamitis; redi, redi, ut videamus te. Quid videbitis in Schulamitide? Sicut Chorum castrorum.
-2. Quàm pulchri sunt gressus tui in calceis, ô filia spontanei: Ambitus femorum tuorum (sunt) sicut monilia, opus manuum artificis:
-3. Umbilicus tuus (est) crater rotunditatis; ne desit mixtio: venter tuus acervus tritici, sepitus liliis.
-4. Duo ubera tua (sunt) sicut duo hinnuli, gemelli capreæ.
-5. Collum tuum (est) sicut turris eboris: oculi tui, piscinæ in Cheschbone, iuxta portam Bath-rabbim; nasus tuus, sicut turris Libani, spectans versus Damascum.
-6. Caput tuum super te (est) sicut Carmel, et vitta capitis tui, sicut purpura, Rex ligatus in ambulacris.
-7. Quàm pulchra es? Et quam iucunda es? amor in deliciis.
-8. Hæc statura tua, (quæ) similis est palmæ; et ubera tua botris.
-9. Dixi; ascendam in palmam, apprehendam palmites eius: sint verò, quæso, ubera tua sicut botri vitis, et odor nasi tui sicut poma.
-10. Palatus autem tuus sicut vinum boni (viri,) ambulantis amico meo cum rectitudinibus: loqui facientis labia dormientium.
-11. Ego (sum propria) amico meo; et super me desiderium Eius.
-12. Ito, amice mi, exibimus in agrum, pernoctabimus in villis.
-13. Manè surgemus ad vineas; videbimus, num effloruerit vitis, protulerit uvam; flores habeant maligranatæ: ibi dabo amores meos tibi.
-14. Dudaim dederunt odorem, et iuxta ostia nostra (sunt) omnia aromata, nova et vetera; (at) amorem meum reposui tibi.
+Quàm pulchri sunt gressus tui in calceis, ô filia spontanei: Ambitus femorum tuorum (sunt) sicut monilia, opus manuum artificis:
+2. Umbilicus tuus (est) crater rotunditatis; ne desit mixtio: venter tuus acervus tritici, sepitus liliis.
+3. Duo ubera tua (sunt) sicut duo hinnuli, gemelli capreæ.
+4. Collum tuum (est) sicut turris eboris: oculi tui, piscinæ in Cheschbone, iuxta portam Bath-rabbim; nasus tuus, sicut turris Libani, spectans versus Damascum.
+5. Caput tuum super te (est) sicut Carmel, et vitta capitis tui, sicut purpura, Rex ligatus in ambulacris.
+6. Quàm pulchra es? Et quam iucunda es? amor in deliciis.
+7. Hæc statura tua, (quæ) similis est palmæ; et ubera tua botris.
+8. Dixi; ascendam in palmam, apprehendam palmites eius: sint verò, quæso, ubera tua sicut botri vitis, et odor nasi tui sicut poma.
+9. Palatus autem tuus sicut vinum boni (viri,) ambulantis amico meo cum rectitudinibus: loqui facientis labia dormientium.
+10. Ego (sum propria) amico meo; et super me desiderium Eius.
+11. Ito, amice mi, exibimus in agrum, pernoctabimus in villis.
+12. Manè surgemus ad vineas; videbimus, num effloruerit vitis, protulerit uvam; flores habeant maligranatæ: ibi dabo amores meos tibi.
+13. Dudaim dederunt odorem, et iuxta ostia nostra (sunt) omnia aromata, nova et vetera; (at) amorem meum reposui tibi.
 
 ## CAP. IIX.
 

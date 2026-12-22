@@ -19,25 +19,25 @@ Prophetia (contra) Nineven: Liber visionis Nachumi Elkoschæi.
 12. Sic dixit DOMINUS; si perfecti (eritis;) similiter etiam multi (eritis;) et (licet) adeò tonsi sint, transibit (iam:) et (licet) afflixerim te, non affligam te amplius.
 13. Sed nunc frangam iugum illius de-super te: et vincula tua revellam.
 14. Super te autem mandabit DOMINUS; non disseminabitur de nomine tuo amplius (quisquam: sed) è domo DEI tui exscindam sculptile, et fusile ponam sepulcrum tuum, quòd levis factus fueris.
+15. EN! super montibus pedes evangelizantis, proclamantis pacem, (dicentisque) Feriare, ô Iehudah, festa tua, redde vota tua; quia non addet amplius transire per te (vir) Belial, (sed) omnis excindetur.
 
 ## CAP. II.
 *Capitis huius Partes duæ sunt. I. Est continuatio consolationis Israëlis et Iehuda de Novo Testamento. à v. 1. II. Prophetia contra Nineven, de expugnatione, direptione et interitu eius. à v. 4.*
-EN! super montibus pedes evangelizantis, proclamantis pacem, (dicentisque) Feriare, ô Iehudah, festa tua, redde vota tua; quia non addet amplius transire per te (vir) Belial, (sed) omnis excindetur.
-2. Ascendet (enim) dispergens coram faciebus tuis; custodiendo munitionem, speculando viam, confirmando lumbos, corroborando virtutem valdè.
-3. Quia restituet DOMINUS excellentiam Iacobi, sicut (etiam) excellentiam Israëlis: eò quòd evacuarunt eos evacuantes, et palmites eorum perdiderunt.
-4. (Ideò) clypeus fortium eius (Belialis) rubicundus factus (est;) viri fortitudinis purpurati, in igne facularum currus (constitutus) in die, quo paravit se: abietes autem contremuerunt.
-5. In plateis insaniverunt currus (hostium,) discurrerunt in vicis: aspectus eorum sicut facum, sicut fulmina colliduntur.
-6. (Cùm) recordatur (quisque) magnificorum eius, offendent in incessu suo; (cùm) festinant in murum eius, iam promtus est obtegens.
-7. Portæ fluminum apertæ sunt; et palatium dissolvitur.
-8. Constitutum enim est, (ut) reveletur, ascendere cogatur: unde ancillæ eius deducentes (erunt eam) iuxta vocem columbarum, tympanizantes super corda sua.
-9. Nineve quidem sicut stagnum aquarum (fuit,) à diebus, (quibus fuit) illa: sed illi (erunt) fugientes: (dicatur licet,) state, state, non tamen (erit) respiciens.
-10. Diripite (ergò) argentum, diripite
+Ascendet (enim) dispergens coram faciebus tuis; custodiendo munitionem, speculando viam, confirmando lumbos, corroborando virtutem valdè.
+2. Quia restituet DOMINUS excellentiam Iacobi, sicut (etiam) excellentiam Israëlis: eò quòd evacuarunt eos evacuantes, et palmites eorum perdiderunt.
+3. (Ideò) clypeus fortium eius (Belialis) rubicundus factus (est;) viri fortitudinis purpurati, in igne facularum currus (constitutus) in die, quo paravit se: abietes autem contremuerunt.
+4. In plateis insaniverunt currus (hostium,) discurrerunt in vicis: aspectus eorum sicut facum, sicut fulmina colliduntur.
+5. (Cùm) recordatur (quisque) magnificorum eius, offendent in incessu suo; (cùm) festinant in murum eius, iam promtus est obtegens.
+6. Portæ fluminum apertæ sunt; et palatium dissolvitur.
+7. Constitutum enim est, (ut) reveletur, ascendere cogatur: unde ancillæ eius deducentes (erunt eam) iuxta vocem columbarum, tympanizantes super corda sua.
+8. Nineve quidem sicut stagnum aquarum (fuit,) à diebus, (quibus fuit) illa: sed illi (erunt) fugientes: (dicatur licet,) state, state, non tamen (erit) respiciens.
+9. Diripite (ergò) argentum, diripite
 <!-- p. 273 | phys 1169 | good -->
 aurum: nec (sit) finis apparatus; (finis) gloriæ ex omni vase (omnibus vasis) desiderii.
-11. Vacua, et evacuata, et exinanita (erit:) unde cor liquefiet, et titubatio (erit) genuum, dolorque in omnibus lumbis; facies quoque omnium colligent atrorem.
-12. Ubi est habitaculum leonum, et pascuum leonum iuvenum? ubi incessit leo, vetus leo, catulus leonis, nec terrens (eos?)
-13. O (qui es) leo rapiens satis pro catulis suis, et strangulans veteribus leænis suis, implensque præda cavernas suas, et habitacula sua rapto.
-14. Ecce, Ego contra te, dictum DOMINI Zebaoth, et accendam fumo currum eius; leones autem iuvenes tuos comedet gladius: atque (sic) excindam è terra prædam tuam, nec audietur amplius vox nuntiorum tuorum.
+10. Vacua, et evacuata, et exinanita (erit:) unde cor liquefiet, et titubatio (erit) genuum, dolorque in omnibus lumbis; facies quoque omnium colligent atrorem.
+11. Ubi est habitaculum leonum, et pascuum leonum iuvenum? ubi incessit leo, vetus leo, catulus leonis, nec terrens (eos?)
+12. O (qui es) leo rapiens satis pro catulis suis, et strangulans veteribus leænis suis, implensque præda cavernas suas, et habitacula sua rapto.
+13. Ecce, Ego contra te, dictum DOMINI Zebaoth, et accendam fumo currum eius; leones autem iuvenes tuos comedet gladius: atque (sic) excindam è terra prædam tuam, nec audietur amplius vox nuntiorum tuorum.
 ## CAP. III.
 *Continuatur hoc Capite prophetia contra Nineven seu Assyriam, et graphicè describitur. I. Quoad peccata, sanguinolentiam et idololatriam: contra quæ se hostis præparat, et DOMINUS insurgit. à v. 1. II. Quoad frustraneam resistentiam. à v. 12. III. Quoad interitum potentium, consiliariorum, et ipsius Regis. à v. 16.*
 VÆ urbi sanguinum: tota (enim) mendacio (et) rapina plena (est;) nec recedet præda (inde.)

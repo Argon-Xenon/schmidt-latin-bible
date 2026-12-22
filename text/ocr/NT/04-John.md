@@ -43,23 +43,22 @@ IN principio erat Verbum, et Verbum erat apud DEUM, et DEUS erat Verbum.
 35. Postridiè iterum stetit Ioannes, et ex discipulis illius duo.
 36. Ubi conspiciens IESUM ambulantem dicit; Ecce Agnus DEI.
 37. Quod audiverunt illius duo discipuli loquentem; ideoque secuti sunt IESUM.
-38. Conversus autem IESUS, et videns eos sequentes, dicit illis;
-39. Quid quæritis? illi verò dixerunt Ipsi; Rabbi, [quod est, si interpreteris, Magister,] ubi manes?
-40. Dicit illis; Venite et videte. Venerunt et viderunt, ubi maneret: et apud Ipsum manserunt diem istam. Hora autem erat quasi decima.
-41. Erat Andreas, frater Simonis Petri, unus ex duobus, qui audiverunt à Ioanne, et secuti erant Ipsum.
-42. Invenit hic primus fratrem proprium, Simonem, et dicit ei; Invenimus Messiam, quod est, si interpreteris, CHRISTUS.
-43. Duxit itaque illum ad IESUM. Inspiciens autem illum IESUS dixit (illi;) Tu es Simon Ionæ filius: tu vocaberis Kephas, quod interpretamur, Petrus.
-44. Postridiè voluit IESUS exire in Galilæam; et invenit Philippum, cui dicit, sequere Me.
-45. Erat autem Philippus de Bethsaida, ex urbe Andreæ et Petri.
-46. Invenit Philippus Nathanaëlem, dicitque illi; Quem scripsit Moses in Lege et Prophetæ, invenimus, IE-SUM, Filium Iosephi, qui de Nazareth.
-47. Sed dixit ei Nathanaël; Ex Nazarethne
+38. Conversus autem IESUS, et videns eos sequentes, dicit illis; Quid quæritis? illi verò dixerunt Ipsi; Rabbi, [quod est, si interpreteris, Magister,] ubi manes?
+39. Dicit illis; Venite et videte. Venerunt et viderunt, ubi maneret: et apud Ipsum manserunt diem istam. Hora autem erat quasi decima.
+40. Erat Andreas, frater Simonis Petri, unus ex duobus, qui audiverunt à Ioanne, et secuti erant Ipsum.
+41. Invenit hic primus fratrem proprium, Simonem, et dicit ei; Invenimus Messiam, quod est, si interpreteris, CHRISTUS.
+42. Duxit itaque illum ad IESUM. Inspiciens autem illum IESUS dixit (illi;) Tu es Simon Ionæ filius: tu vocaberis Kephas, quod interpretamur, Petrus.
+43. Postridiè voluit IESUS exire in Galilæam; et invenit Philippum, cui dicit, sequere Me.
+44. Erat autem Philippus de Bethsaida, ex urbe Andreæ et Petri.
+45. Invenit Philippus Nathanaëlem, dicitque illi; Quem scripsit Moses in Lege et Prophetæ, invenimus, IE-SUM, Filium Iosephi, qui de Nazareth.
+46. Sed dixit ei Nathanaël; Ex Nazarethne
 <!-- p. 128 | phys 1532 | good -->
 potest aliquid boni esse? Dicit illi Philippus, veni et vide.
-48. Videbat IESUS Nathanaëlem venientem ad Se, et dicit de illo; Ecce, verè Israëlica, in quo dolus non est.
-49. Dicit Ipsi Nathanaël; Unde me nosti? Respondit IESUS, et dixit illi; Priusquàm te Philippus vocaret, cùm esses sub ficu, videbam te.
-50. (Quare) respondit Nathanaël, et dicit Ipsi; Rabbi, Tu es filius DEI: Tu es Rex Israëlis.
-51. Respondit (vicissim) IESUS, et dixit illi; Quia dixi tibi; Vidi te subter ficu, credis: (Rectè: attamen) maiora his videbis.
-52. Et (porrò) dicit illi; Amen, Amen, dico vobis, Exhinc videbitis Cœlum se aperiens, et Angelos DEI ascendentes et descendentes super Filium Hominis.
+47. Videbat IESUS Nathanaëlem venientem ad Se, et dicit de illo; Ecce, verè Israëlica, in quo dolus non est.
+48. Dicit Ipsi Nathanaël; Unde me nosti? Respondit IESUS, et dixit illi; Priusquàm te Philippus vocaret, cùm esses sub ficu, videbam te.
+49. (Quare) respondit Nathanaël, et dicit Ipsi; Rabbi, Tu es filius DEI: Tu es Rex Israëlis.
+50. Respondit (vicissim) IESUS, et dixit illi; Quia dixi tibi; Vidi te subter ficu, credis: (Rectè: attamen) maiora his videbis.
+51. Et (porrò) dicit illi; Amen, Amen, dico vobis, Exhinc videbitis Cœlum se aperiens, et Angelos DEI ascendentes et descendentes super Filium Hominis.
 
 ## CAP. II.
 *Partes habet duas; duplicem nimirum demonstrationem, quòd Christus sit Messias Filius DEI. I. Ex actis nuptialibus in Cana Galilææ. à v. 1. II Ex actis Hierosolymitanis, tempore primi post baptismum Christi paschatis. à v. 12.*

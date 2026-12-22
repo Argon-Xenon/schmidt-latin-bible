@@ -1115,45 +1115,45 @@ possessionis suæ, quod acquisivit in Paddan-Aram: ut veniret ad izchakum, patre
 52. Testis (erit) acervus hic, et testis statua hæc (erit:) quod ad me; non præteribo ad te acervum hunc: quod autem ad te; non præteribis ad me acervum hunc, et statuam hanc, in malum.
 53. DEUS Abrahami, et DEUS Nachoris iudicet inter nos: DEUS patris eorum. Tùm ergò iuravit Iacobus per timorem patris sui, izchaki:
 54. Mactavitque Iacobus mactationem in monte, et vocavit fratres suos, ut comederent panem: qui comederunt panem, et pernoctarunt in monte.
+55. Manè autem surrexit Laban sub matutam, et osculatus est (Laban) filios suos et filias suas, benedixitque illis. Atque sic abivit reversusque est Laban ad locum suum.
 
 ## CAP. XXXII.
 *Iacobus I. adventum suum fratri Esavo nuntiat, et obviam euntem valdè timet. à v. 1. II. Unde occursum suum solicitè disponit et flumen Iabbok transit. à v. 7. Sed III. à Viro colluctante consolationem et novum israëlis nomen accipit. à v. 25.*
-Manè autem surrexit Laban sub matutam, et osculatus est (Laban) filios suos et filias suas, benedixitque illis. Atque sic abivit reversusque est Laban ad locum suum.
-2. Iacobus autem abivit viâ suâ. Cumque occurrerent ipsi Angeli DEI:
-3. Dixit Iacobus, cumprimùm vidit
+Iacobus autem abivit viâ suâ. Cumque occurrerent ipsi Angeli DEI:
+2. Dixit Iacobus, cumprimùm vidit
 <!-- p. 47 | phys 71 | good -->
 eos; Castra DEI hæc: ideò vocavit nomen loci illius, Machanaim (h. e. Castra bina.)
-4. Posteà misit Iacobus nuntios ante se ad Esavum, fratrem suum, in terram Sëir, agrum Edomi.
-5. Præcepit autem illis dicendo; sic dicetis Domino meo, Esavo; Sic dixit servus tuus, Iacobus; Cum Labane peregrinatus sum, et commoratus hucusque.
-6. Contigit verò mihi bos, et asinus, grex, et servus, et ancilla: misique ad indicandum Domino meo, ut inveniam gratiam in oculis tuis.
-7. Reversi itaque sunt nuntii ad Iacobum, dicendo; Venimus ad fratrem tuum, ad Esavum; etiamque procedit obviam tibi, et quadringenti viri cum ipso.
-8. Quare extimuit Iacobus valdè, et angustia fuit illi: unde divisit populum, qui cum ipso, et gregem, et armentum, et camelos in bina castra.
-9. Dixit namque; si venerit Esavus ad castra mea, et percusserit ea: alterà tamen erunt castra in evasionem.
-10. Prætereà dixit Iacobus; DEUS patris mei, Abrahami, et DEUS patris mei, izchaki; DOMINE, qui dixisti ad me, revertere in terram tuam, et ad cognationem tuam; et benefaciam tibi:
-11. Minor sum præ omnibus miserationibus (Tuis,) et præ omni veritate, quam fecisti cum servo Tuo: quia cum baculo meo transivi Iordanem hunc; nunc autem evasi in bina castra:
-12. Eripe me, quæso, è manu fratris mei, è manu Esavi: quia timeo ego illum; ne veniat, et percutiat me, matrem cum filiis.
-13. Tu namque dixisti; benefaciendo benefaciam tecum: et ponam semen tuum, sicut arenam maris, quæ non numeratur præ multitudine.
-14. Pernoctavit autem ibi in nocte ista. Posteà accepit de veniente in manu sua munus Esavo, fratri suo:
-15. Capras ducentas, et hircos viginti; oves ducentas, et arietes viginti:
-16. Camelas lactantes, et pullos earum, triginta: iuvencas quadraginta, et iuvencos decem; asinas viginti, et pullos decem.
-17. Dedit autem in manum servorum suorum, singulos greges seorsim: dixitque ad servos suos; transite ante me, et spatium ponite inter gregem et inter gregem.
-18. Insuper præcepit primo, dicendo; Quando occurret tibi Esavus, frater meus, et interrogabit te, dicendo; Cuius tu (es,) et quò abis? Et cuius (sunt) ista ante te?
-19. Tùm dices; servi tui, Iacobi; munus est missum Domino meo, Esavo: et ecce ipse etiam post nos (est.)
-20. Sic præcepit etiam secundo, etiam tertio, etiam omnibus, qui ibant post greges, dicendo; secundùm verbum hoc loquemini ad Esavum, quum offenderitis vos eum.
-21. Dicetis nimirum etiam; Ecce servus tuus, Iacobus, post nos: dixit namque; placabo facies eius munere eunte ante me; posteà autem videbo facies eius, fortè acceptabit facies meas.
-22. Transivit itaque munus ante facies eius: ipse autem pernoctavit nocte ista in castris.
-23. Surrexit tamen in nocte ipse, et accepit duas uxores suas, et duas ancillas suas, et undecim filios suos, transivitque vadum Iabbok.
-24. Quumque accepisset eos, et traduxisset eos (trans) fluvium: traduxit etiam, quæ ipsi (erant.)
-25. Relictusque est Iacobus solus. Tùm verò luctatus est cum eo vir, usque dum ascendit aurora.
+3. Posteà misit Iacobus nuntios ante se ad Esavum, fratrem suum, in terram Sëir, agrum Edomi.
+4. Præcepit autem illis dicendo; sic dicetis Domino meo, Esavo; Sic dixit servus tuus, Iacobus; Cum Labane peregrinatus sum, et commoratus hucusque.
+5. Contigit verò mihi bos, et asinus, grex, et servus, et ancilla: misique ad indicandum Domino meo, ut inveniam gratiam in oculis tuis.
+6. Reversi itaque sunt nuntii ad Iacobum, dicendo; Venimus ad fratrem tuum, ad Esavum; etiamque procedit obviam tibi, et quadringenti viri cum ipso.
+7. Quare extimuit Iacobus valdè, et angustia fuit illi: unde divisit populum, qui cum ipso, et gregem, et armentum, et camelos in bina castra.
+8. Dixit namque; si venerit Esavus ad castra mea, et percusserit ea: alterà tamen erunt castra in evasionem.
+9. Prætereà dixit Iacobus; DEUS patris mei, Abrahami, et DEUS patris mei, izchaki; DOMINE, qui dixisti ad me, revertere in terram tuam, et ad cognationem tuam; et benefaciam tibi:
+10. Minor sum præ omnibus miserationibus (Tuis,) et præ omni veritate, quam fecisti cum servo Tuo: quia cum baculo meo transivi Iordanem hunc; nunc autem evasi in bina castra:
+11. Eripe me, quæso, è manu fratris mei, è manu Esavi: quia timeo ego illum; ne veniat, et percutiat me, matrem cum filiis.
+12. Tu namque dixisti; benefaciendo benefaciam tecum: et ponam semen tuum, sicut arenam maris, quæ non numeratur præ multitudine.
+13. Pernoctavit autem ibi in nocte ista. Posteà accepit de veniente in manu sua munus Esavo, fratri suo:
+14. Capras ducentas, et hircos viginti; oves ducentas, et arietes viginti:
+15. Camelas lactantes, et pullos earum, triginta: iuvencas quadraginta, et iuvencos decem; asinas viginti, et pullos decem.
+16. Dedit autem in manum servorum suorum, singulos greges seorsim: dixitque ad servos suos; transite ante me, et spatium ponite inter gregem et inter gregem.
+17. Insuper præcepit primo, dicendo; Quando occurret tibi Esavus, frater meus, et interrogabit te, dicendo; Cuius tu (es,) et quò abis? Et cuius (sunt) ista ante te?
+18. Tùm dices; servi tui, Iacobi; munus est missum Domino meo, Esavo: et ecce ipse etiam post nos (est.)
+19. Sic præcepit etiam secundo, etiam tertio, etiam omnibus, qui ibant post greges, dicendo; secundùm verbum hoc loquemini ad Esavum, quum offenderitis vos eum.
+20. Dicetis nimirum etiam; Ecce servus tuus, Iacobus, post nos: dixit namque; placabo facies eius munere eunte ante me; posteà autem videbo facies eius, fortè acceptabit facies meas.
+21. Transivit itaque munus ante facies eius: ipse autem pernoctavit nocte ista in castris.
+22. Surrexit tamen in nocte ipse, et accepit duas uxores suas, et duas ancillas suas, et undecim filios suos, transivitque vadum Iabbok.
+23. Quumque accepisset eos, et traduxisset eos (trans) fluvium: traduxit etiam, quæ ipsi (erant.)
+24. Relictusque est Iacobus solus. Tùm verò luctatus est cum eo vir, usque dum ascendit aurora.
 <!-- p. 48 | phys 72 | good -->
-26. Qui, ubi vidit, quòd non prævaleret ei, tetigit acetabulum femoris eius, ut luxaretur acetabulum femoris Iacobi inter luctandum cum ipso.
-27. Tumque dixit; dimitte Me, quia ascendit aurora: Sed dixit; Non dimittam Te, nisi benedixeris mihi.
-28. Dixit itaque ad eum; quodnam (est) nomen tuum? qui dixit; Iacob.
-29. Tùm dixit; non Iacob dicetur ampliùs nomen tuum, sed israël (h e. Luctator DEI:) nam luctatus es cum DEO, et cum hominibus, et prævaluisti.
-30. Cùm verò quæreret Iacobus, et diceret; Indica, quæso, (mihi) nomen Tuum: dixit; quid quæris de nomine meo? benedixit verò illi ibi.
-31. Vocavit ergò Iacobus nomen loci istius, Peniel: (h. e. facies DEI: dixit enim;) quia vidi DEUM, faciem ad faciem; et salva tamen est anima mea.
-32. Exortus autem est sol, quum transivit Penuel: claudicabatque ex femore suo.
-33. Ideò non comedunt filii israël nervum luxati, qui super acetabulo femoris (est,) usque ad diem hunc: quia (nimirum) tetigit acetabulum femoris Iacobi, nervum luxati.
+25. Qui, ubi vidit, quòd non prævaleret ei, tetigit acetabulum femoris eius, ut luxaretur acetabulum femoris Iacobi inter luctandum cum ipso.
+26. Tumque dixit; dimitte Me, quia ascendit aurora: Sed dixit; Non dimittam Te, nisi benedixeris mihi.
+27. Dixit itaque ad eum; quodnam (est) nomen tuum? qui dixit; Iacob.
+28. Tùm dixit; non Iacob dicetur ampliùs nomen tuum, sed israël (h e. Luctator DEI:) nam luctatus es cum DEO, et cum hominibus, et prævaluisti.
+29. Cùm verò quæreret Iacobus, et diceret; Indica, quæso, (mihi) nomen Tuum: dixit; quid quæris de nomine meo? benedixit verò illi ibi.
+30. Vocavit ergò Iacobus nomen loci istius, Peniel: (h. e. facies DEI: dixit enim;) quia vidi DEUM, faciem ad faciem; et salva tamen est anima mea.
+31. Exortus autem est sol, quum transivit Penuel: claudicabatque ex femore suo.
+32. Ideò non comedunt filii israël nervum luxati, qui super acetabulo femoris (est,) usque ad diem hunc: quia (nimirum) tetigit acetabulum femoris Iacobi, nervum luxati.
 
 ## CAP. XXXIII.
 *I. Iacobus fratri Esavo occurrit, cum uxoribus et liberis. à v. 1. II. à quo fraternè excipitur. à v. 4. qui etiam III. munus destinatum à Iacobo acceptat. à v. 8. Et IV. comitatum deprecantem in Seïr præcedit. à v. 12. Iacobus autem V. in Succoth, et posteà Schalem pervenit; ubi emto agro DOMINO altare erigit. à v 17.*

@@ -208,21 +208,24 @@ nec ascendistis in montem: (locutus, inquam, est) dicendo;
 14. Sed dies septimus (erit) Sabbathum (i. e. requies) DOMINO, DEO tuo: (ideò) non facies ullum opus; tu, et filius tuus, et filia tua, et servus tuus, et ancilla tua, et bos tuus, et asinus tuus; et omnis bestia tua; et peregrinus tuus, qui intra portas tuas; ut quiescat servus tuus, et ancilla tua, sicut tu.
 15. Memento enim, quòd servus fueris in terra Ægypti, eduxeritque te DOMINUS DEUS tuus inde per manum fortem, et per brachium extensum: ideò præcepit tibi DOMINUS DEUS tuus facere diem Sabbathi.
 16. Honora patrem tuum, et matrem tuam, quemadmodum præcepit tibi DOMINUS DEUS tuus, ut prolongent se dies tui, et ut benè tibi sit super terra, quam DOMINUS DEUS tuus (est) daturus tibi.
-17. Non occides: et non mœchaberis: et non furaberis: et non respondebis contra socium tuum testis vanitatis.
-18. Et non concupisces uxorem socii tui; et non appetes domum socii tui, agrum eius, et servum eius, et ancillam eius, bovem eius, et asinum eius, et omne, quod (est) socio tuo.
-19. Verba hæc locutus est DOMINUS ad omnem congregationem vestram in monte, è medio ignis, nubis et caliginis, voce magnâ, nec addidit (plus:) scripsit autem ea super duas tabulas lapidum, deditque eas mihi.
-20. Sed factum est: quum audivistis vocem è medio tenebrarum, monsque (fuit) ardens igne: accessistis ad me, omnia capita tribuum vestrarum, et seniores vestri;
-21. Dixistisque; En! videre fecit nos DOMINUS, DEUS noster, gloriam Suam, et magnitudinem Suam; ac vocem Ipsius audivimus è medio ignis; hoc die vidimus, quòd loquatur DEUS ad hominem, ut (tamen) vivus maneat.
-22. Veruntamen quare moriemur; quia (tandem) comedet nos ignis magnus hic: si (enim) addentes (fuerimus) nos audire vocem DOMINI, DEI nostri, ampliùs, utique moriemur.
-23. Quis namque (de) omni carne (est,) qui audiat vocem DEI vivi, loquentem è medio ignis, sicut nos, et maneat vivus?
-24. Accede tu, et audi omne, quod dicet DOMINUS, DEUS noster; tuque loquere ad nos omne, quod locutus fuerit DOMINUS, DEUS noster, ad te: audiemus namque, et faciemus.
+17. Non occides:
+18. et non mœchaberis:
+19. et non furaberis:
+20. et non respondebis contra socium tuum testis vanitatis.
+21. Et non concupisces uxorem socii tui; et non appetes domum socii tui, agrum eius, et servum eius, et ancillam eius, bovem eius, et asinum eius, et omne, quod (est) socio tuo.
+22. Verba hæc locutus est DOMINUS ad omnem congregationem vestram in monte, è medio ignis, nubis et caliginis, voce magnâ, nec addidit (plus:) scripsit autem ea super duas tabulas lapidum, deditque eas mihi.
+23. Sed factum est: quum audivistis vocem è medio tenebrarum, monsque (fuit) ardens igne: accessistis ad me, omnia capita tribuum vestrarum, et seniores vestri;
+24. Dixistisque; En! videre fecit nos DOMINUS, DEUS noster, gloriam Suam, et magnitudinem Suam; ac vocem Ipsius audivimus è medio ignis; hoc die vidimus, quòd loquatur DEUS ad hominem, ut (tamen) vivus maneat.
+25. Veruntamen quare moriemur; quia (tandem) comedet nos ignis magnus hic: si (enim) addentes (fuerimus) nos audire vocem DOMINI, DEI nostri, ampliùs, utique moriemur.
+26. Quis namque (de) omni carne (est,) qui audiat vocem DEI vivi, loquentem è medio ignis, sicut nos, et maneat vivus?
+27. Accede tu, et audi omne, quod dicet DOMINUS, DEUS noster; tuque loquere ad nos omne, quod locutus fuerit DOMINUS, DEUS noster, ad te: audiemus namque, et faciemus.
 <!-- p. 253 | phys 277 | good -->
-25. Audivit verò DOMINUS vocem verborum vestrorum, quum loqueremini ad me: ideò dixit DOMINUS ad me; audivi vocem verborum populi huius, quæ locuti sunt ad te: benè fecerunt (in) omni, quod locuti sunt.
-26. Quis dabit, ut sit cor eorum hoc ipsis ad timendum Me, et ad custodiendum omnia præcepta Mea omnibus diebus, ut benè sit ipsis et filiis eorum in sempiternum.
-27. Abi, dic illis; redite vobis (ergò) in tentoria vestra.
-28. Tu autem hic sta Mecum, ut loquar ad te omne præceptum, et statuta, et iudicia, quæ docebis eos; ut faciant in terra, quam Ego (sum) daturus illis ad possidendum eam.
-29. Quare custodietis facere, quemadmodum præcepit DOMINUS, DEUS vester, vobis non recedetis (ad) dextram aut sinistram.
-30. In omni via, quam præcepit DOMINUS, DEUS vester, vobis, ibitis, ut vivatis, et benè sit vobis, ac prolongetis dies in terra, quam possidebitis.
+28. Audivit verò DOMINUS vocem verborum vestrorum, quum loqueremini ad me: ideò dixit DOMINUS ad me; audivi vocem verborum populi huius, quæ locuti sunt ad te: benè fecerunt (in) omni, quod locuti sunt.
+29. Quis dabit, ut sit cor eorum hoc ipsis ad timendum Me, et ad custodiendum omnia præcepta Mea omnibus diebus, ut benè sit ipsis et filiis eorum in sempiternum.
+30. Abi, dic illis; redite vobis (ergò) in tentoria vestra.
+31. Tu autem hic sta Mecum, ut loquar ad te omne præceptum, et statuta, et iudicia, quæ docebis eos; ut faciant in terra, quam Ego (sum) daturus illis ad possidendum eam.
+32. Quare custodietis facere, quemadmodum præcepit DOMINUS, DEUS vester, vobis non recedetis (ad) dextram aut sinistram.
+33. In omni via, quam præcepit DOMINUS, DEUS vester, vobis, ibitis, ut vivatis, et benè sit vobis, ac prolongetis dies in terra, quam possidebitis.
 
 ## CAP. VI.
 *Moses I. reliqua DEI præcepta, statuta et iudicia populo Israëlitico expositurus, denuò eum ad constantem eorum observationem adhortatur. Inprimis II. ut DOMINUM solum timeat, colatque, nec eum tentet. à v. 10. III. Præcipit, ut filios quoque suos præcepta DOMINI doceat, eademque iis inculcet. à v. 20.*
@@ -444,31 +447,31 @@ HÆc (autem sunt) statuta et iudicia, quæ custodietis facere in terra, quam ded
 29. Quum exciderit DOMINUS, DEUS tuus, gentes, quò tu venturus, ad expellendum eas coram te; possederisque eas, et habitaveris in terra earum:
 30. Cave tibi, ne fortè illaqueeris post eas, postquam perditæ fuerint coram te; et ne fortè quæras Deos earum, dicendo; quomodo servierunt gentes hæ Diis suis, sic etiam faciam ego.
 31. Non (enim) facies sic DOMINO, DEO tuo: quia omnem abominationem DOMINI, quam odit, fecerunt Diis suis: quin etiam filios suos et filias suas combusserunt igne Diis suis.
+32. Omne (tantùm) verbum, quod Ego (sum) præcipiens vobis; hoc (inquam) custodietis faciendo: non addes super illud (quicquam,) nec diminues de eo.
 
 ## CAP. XIII.
 *Cultus DOMINI divinus, in populo solus conservandus, ita stabilitur, ut pœnæ gravissimæ constituantur omnibus seductoribus. I. Falsis Prophetis. à v. 1. II. Proximis etiam cognatis. à v. 7. III. Integris urbibus. à v. 13.*
-Omne (tantùm) verbum, quod Ego (sum) præcipiens vobis; hoc (inquam) custodietis faciendo: non addes super illud (quicquam,) nec diminues de eo.
-2. Quando (etiam) surget in medio tui propheta, aut somnians somnium, qui dederit tibi signum aut prodigium:
-3. Venietque signum aut prodigium, quod locutus est ad te, dicendo; eamus (ergò) ad Deos alios, quos non novisti, et serviamus illis:
-4. Non obedies verbis Prophetæ huius, aut somnianti somnium illi. Nam tentans (est) DOMINUS, DEUS vester, vos, ad cognoscendum, num sitis amantes DOMINUM, DEUM vestrum, ex omni corde vestro, et ex omni anima vestra.
-5. (Quare) post DOMINUM, DEUM vestrum ibitis, Ipsumque timebitis; ut præcepta Ipsius custodiatis, vocemque Ipsius audiatis, ac Ipsi serviatis, et Ipsi adhæreatis.
+Quando (etiam) surget in medio tui propheta, aut somnians somnium, qui dederit tibi signum aut prodigium:
+2. Venietque signum aut prodigium, quod locutus est ad te, dicendo; eamus (ergò) ad Deos alios, quos non novisti, et serviamus illis:
+3. Non obedies verbis Prophetæ huius, aut somnianti somnium illi. Nam tentans (est) DOMINUS, DEUS vester, vos, ad cognoscendum, num sitis amantes DOMINUM, DEUM vestrum, ex omni corde vestro, et ex omni anima vestra.
+4. (Quare) post DOMINUM, DEUM vestrum ibitis, Ipsumque timebitis; ut præcepta Ipsius custodiatis, vocemque Ipsius audiatis, ac Ipsi serviatis, et Ipsi adhæreatis.
 <!-- p. 264 | phys 288 | good -->
-6. Propheta autem ille, aut somnians somnium ille, occidetur: proptereà quòd locutus est defectionem contra DOMINUM, DEUM vestrum, qui (fuit) educens vos è terra Ægypti, et redimens te è domo servorum; ad depellendum te à via, quam præcepit tibi DOMINUS, DEUS tuus, ad ambulandum in eâ: ut removeas malum è medio tui.
+5. Propheta autem ille, aut somnians somnium ille, occidetur: proptereà quòd locutus est defectionem contra DOMINUM, DEUM vestrum, qui (fuit) educens vos è terra Ægypti, et redimens te è domo servorum; ad depellendum te à via, quam præcepit tibi DOMINUS, DEUS tuus, ad ambulandum in eâ: ut removeas malum è medio tui.
 
-7. (Imò) quando incitaverit te frater tuus, filius matris tuæ, aut filius tuus, aut filia tua, aut uxor sinus tui, aut socius tuus, qui (fuerit) sicut anima tua, occultè, dicendo; Eamus, et serviamus Diis aliis, quos non nosti, tu et Patres tui:
-8. De Diis populorum, qui (fuerint) circa vos circum; (sive) propinquorum ad te, sive longinquorum à te, ab extremitate terræ, usque ad extremitatem terræ:
-9. Non acquiesces illi, neque obedies illi: quin non parcet oculus tuus illi, neque misereberis illius, neque celabis eum:
-10. Sed occidendo occides illum, manus tua erit contra illum primò ad occidendum illum; manusque totius populi posteà.
-11. Lapidabitis nimirum illum lapidibus, ut moriatur: eò quòd quæsiverit impellere te ab-apud DOMINUM, DEUM tuum; qui (fuit) educens te è terra Ægypti, è domo servorum;
-12. Ut universus Israël audiant, et timeant; nec addant facere iuxta verbum malum hoc in medio tui.
+6. (Imò) quando incitaverit te frater tuus, filius matris tuæ, aut filius tuus, aut filia tua, aut uxor sinus tui, aut socius tuus, qui (fuerit) sicut anima tua, occultè, dicendo; Eamus, et serviamus Diis aliis, quos non nosti, tu et Patres tui:
+7. De Diis populorum, qui (fuerint) circa vos circum; (sive) propinquorum ad te, sive longinquorum à te, ab extremitate terræ, usque ad extremitatem terræ:
+8. Non acquiesces illi, neque obedies illi: quin non parcet oculus tuus illi, neque misereberis illius, neque celabis eum:
+9. Sed occidendo occides illum, manus tua erit contra illum primò ad occidendum illum; manusque totius populi posteà.
+10. Lapidabitis nimirum illum lapidibus, ut moriatur: eò quòd quæsiverit impellere te ab-apud DOMINUM, DEUM tuum; qui (fuit) educens te è terra Ægypti, è domo servorum;
+11. Ut universus Israël audiant, et timeant; nec addant facere iuxta verbum malum hoc in medio tui.
 
-13. Quando (etiam) audiveris de una urbium tuarum, quam DOMINUS, DEUS tuus, daturus tibi ad habitandum ibi, dicendo;
-14. Exiverunt viri, filii Belial, è medio tui, et impulerunt habitatores urbis suæ, dicendo; Eamus, et serviamus Diis aliis, quos non novistis:
-15. Inquiresque et investigabis, ac interrogabis probè; tum si veritas, (et) certa res; facta est abominatio hæc in medio tui;
-16. Percutiendo percuties habitatores urbis illius ore gladii; devovendo (devovebis) illam, et omnem, qui in illa, etiamque bestiam eius, ore gladii;
-17. Omnem autem prædam eius comportabis in medium plateæ eius; comburesque igne urbem, et omnem prædam illius in totum, DOMINO, DEO tuo; ut sit acervus æternitatis, nec ædificetur ampliùs;
-18. Adeò ut non hæreat in manu tua quicquam de devotione: quò avertatur DOMINUS ab excandescentia iræ Suæ, et det tibi miserationes, misereaturque tui, et multiplicet te, quemadmodum iuravit Patribus tuis:
-19. Eò quòd obedias voci DOMINI, DEI tui, custodiendo omnia præcepta Eius, quæ ego (sum) præcipiens tibi hodiè; ad faciendum rectum in oculis DOMINI, DEI tui.
+12. Quando (etiam) audiveris de una urbium tuarum, quam DOMINUS, DEUS tuus, daturus tibi ad habitandum ibi, dicendo;
+13. Exiverunt viri, filii Belial, è medio tui, et impulerunt habitatores urbis suæ, dicendo; Eamus, et serviamus Diis aliis, quos non novistis:
+14. Inquiresque et investigabis, ac interrogabis probè; tum si veritas, (et) certa res; facta est abominatio hæc in medio tui;
+15. Percutiendo percuties habitatores urbis illius ore gladii; devovendo (devovebis) illam, et omnem, qui in illa, etiamque bestiam eius, ore gladii;
+16. Omnem autem prædam eius comportabis in medium plateæ eius; comburesque igne urbem, et omnem prædam illius in totum, DOMINO, DEO tuo; ut sit acervus æternitatis, nec ædificetur ampliùs;
+17. Adeò ut non hæreat in manu tua quicquam de devotione: quò avertatur DOMINUS ab excandescentia iræ Suæ, et det tibi miserationes, misereaturque tui, et multiplicet te, quemadmodum iuravit Patribus tuis:
+18. Eò quòd obedias voci DOMINI, DEI tui, custodiendo omnia præcepta Eius, quæ ego (sum) præcipiens tibi hodiè; ad faciendum rectum in oculis DOMINI, DEI tui.
 
 ## CAP. XIV.
 *Inculcatur I. discrimen Ciborum: tum (1.) de bestiis. à v. 1. (2.) de piscibus. à v. 9. 10. (3.) de avibus. à v. 11. II. Locus dandarum comedendarum deponendarumque decimarum: de proventibus terræ. à v. 22.*
@@ -739,38 +742,38 @@ Non videbis bovem fratris tui, aut pecudem eius, impulsos, et occultabis te ab i
 
 28. Quum invenerit vir puellam virginem, quæ non desponsata est, apprehenderitque eam, ac cubuerit cum eâ, deprehensi autem fuerint:
 29. Dabit vir, concumbens cum eâ, patri puellæ, quinquaginta (siclos) argenti; eritque illi in uxorem, pro (eo,) quòd compressit eam, nec poterit repudiare eam omnibus diebus suis.
+30. Non accipiet vir uxorem Patris sui: non enim revelabit alam Patris sui.
 
 ## CAP. XXIII.
 *Sequuntur Leges. I. De non ducenda noverca. v. 1. II. De non admittendis vel admittendis in congregationem (1.) contuso. v. 2. (2.) spurio v. 3. (3.) Ammonita et Moabita. à v. 4. (4.) Edomita. v. 8. 9. III. Munditie castrorum in bello. à v. 10. IV. Non concludendo servo in manum domini, v. 16. 17. V. Non ferendo prostibulo et meritorio. v. 18. VI. Non inferendâ in domum DEI mercede meretricis et pretio canis. v. 19. VII. De Usuris. à v. 20. 21. IIX. De votis. à v. 22. IX. De itinere per agrum vel vineam. v. 25. 26.*
 <!-- p. 276 | phys 300 | good -->
-Non accipiet vir uxorem Patris sui: non enim revelabit alam Patris sui.
-2. Non veniet contusus contritione; aut excisus teste, in congregationem DOMINI.
-3. Non veniet spurius, in congregationem DOMINI; etiam generatio decima non veniet illi in congregationem DOMINI.
-4. Non veniet Ammonita aut Moabita in congregationem DOMINI: etiam generatio decima non veniet illis in congregationem DOMINI usque in æternum.
-5. Propter hoc, quòd non prævenerunt vos pane et aqua, in via, quum exiretis ex Ægypto; et quòd conduxerunt contra te Bileamum, filium Beoris, ex Pethor Mesopotamiæ, ad maledicendum tibi:
-6. Sed non voluit DOMINUS, Deus tuus, audire Bileamum; quin convertit DOMINUS, Deus tuus, tibi maledictionem in benedictionem; eò quòd dilexerit te DOMINUS, Deus tuus.
-7. Non (itaque) quæres pacem eorum, et bonum eorum omnibus diebus tuis in æternum.
-8. Non (autem) abominaberis Edomitam; quia frater tuus ille (est.) Non abominaberis Ægyptium, quia peregrinus fuisti in terra eius.
-9. (Ideò) filii, qui generabuntur illis generatione tertia, venient illis in congregationem DOMINI.
-10. Quum exiveris (in) castra contra hostes tuos: cavebis tibi ab omni re mala.
-11. Si fuerit inter te vir, qui non fuerit mundus casu noctis; exibit foràs extra castra, nec veniet in medium castrorum.
-12. Fiet autem; quum respexerit vespera, lavabit se aquis; cumque occiderit Sol, intrabit in medium castrorum.
-13. Spatium autem esto tibi extra castra, quò foràs exeas.
-14. Clavus etiam erit tibi præter vasa tua, fietque; quum sederis foris, fodies per eum; atque sic sedebis, et conteges excrementum tuum.
-15. Nam DOMINUS, DEUS tuus, ambulans (erit) in medio castrorum tuorum, ad servandum te, et ad tradendum hostes tuos coram te; ut adeò castra tua sancta sint: quò non videat in te nuditatem rei, revertaturque à-post te.
-16. Non concludes servum domino ipsius; quando eripuerit se ad te à-cum domino suo:
-17. (Sed) tecum sedeat in medio tui, in loco, quem eliget, in aliqua portarum tuarum, qui placuerit ipsi: nec opprimes eum.
-18. Non erit prostibulum de filiabus Israëlis; neque erit meritorius de filiis Israëlis.
-19. Non inferes mercedem scorti, et pretium canis (in) domum DOMINI, DEI tui, quoad votivum quodcunque: quia abominatio DOMINI, DEI tui, etiam ambo.
-20. Non impones fratri tuo usuram argenti, usuram cibi; usuram ullius rei, quæ imponitur.
-21. Alienigenæ (quidem) impones usuram: sed fratri tuo non impones usuram; ut benedicat tibi DOMINUS, Deus tuus, in omni missione manus tuæ super terra, quò tu (es) veniens, ad possidendum eam.
-22. Cùm voveris votum DOMINO,
+Non veniet contusus contritione; aut excisus teste, in congregationem DOMINI.
+2. Non veniet spurius, in congregationem DOMINI; etiam generatio decima non veniet illi in congregationem DOMINI.
+3. Non veniet Ammonita aut Moabita in congregationem DOMINI: etiam generatio decima non veniet illis in congregationem DOMINI usque in æternum.
+4. Propter hoc, quòd non prævenerunt vos pane et aqua, in via, quum exiretis ex Ægypto; et quòd conduxerunt contra te Bileamum, filium Beoris, ex Pethor Mesopotamiæ, ad maledicendum tibi:
+5. Sed non voluit DOMINUS, Deus tuus, audire Bileamum; quin convertit DOMINUS, Deus tuus, tibi maledictionem in benedictionem; eò quòd dilexerit te DOMINUS, Deus tuus.
+6. Non (itaque) quæres pacem eorum, et bonum eorum omnibus diebus tuis in æternum.
+7. Non (autem) abominaberis Edomitam; quia frater tuus ille (est.) Non abominaberis Ægyptium, quia peregrinus fuisti in terra eius.
+8. (Ideò) filii, qui generabuntur illis generatione tertia, venient illis in congregationem DOMINI.
+9. Quum exiveris (in) castra contra hostes tuos: cavebis tibi ab omni re mala.
+10. Si fuerit inter te vir, qui non fuerit mundus casu noctis; exibit foràs extra castra, nec veniet in medium castrorum.
+11. Fiet autem; quum respexerit vespera, lavabit se aquis; cumque occiderit Sol, intrabit in medium castrorum.
+12. Spatium autem esto tibi extra castra, quò foràs exeas.
+13. Clavus etiam erit tibi præter vasa tua, fietque; quum sederis foris, fodies per eum; atque sic sedebis, et conteges excrementum tuum.
+14. Nam DOMINUS, DEUS tuus, ambulans (erit) in medio castrorum tuorum, ad servandum te, et ad tradendum hostes tuos coram te; ut adeò castra tua sancta sint: quò non videat in te nuditatem rei, revertaturque à-post te.
+15. Non concludes servum domino ipsius; quando eripuerit se ad te à-cum domino suo:
+16. (Sed) tecum sedeat in medio tui, in loco, quem eliget, in aliqua portarum tuarum, qui placuerit ipsi: nec opprimes eum.
+17. Non erit prostibulum de filiabus Israëlis; neque erit meritorius de filiis Israëlis.
+18. Non inferes mercedem scorti, et pretium canis (in) domum DOMINI, DEI tui, quoad votivum quodcunque: quia abominatio DOMINI, DEI tui, etiam ambo.
+19. Non impones fratri tuo usuram argenti, usuram cibi; usuram ullius rei, quæ imponitur.
+20. Alienigenæ (quidem) impones usuram: sed fratri tuo non impones usuram; ut benedicat tibi DOMINUS, Deus tuus, in omni missione manus tuæ super terra, quò tu (es) veniens, ad possidendum eam.
+21. Cùm voveris votum DOMINO,
 <!-- p. 277 | phys 301 | good -->
 DEO tuo, non differes exsolvere illud: nam quærendo quæret hoc DOMINUS, DEUS tuus, à-tecum; eritque in te peccatum.
-23. Quando verò abstinebis à vovendo: non erit in te peccatum.
-24. Effatum labiorum tuorum custodies, et facies: sicut vovisti DOMINO, DEO tuo, voluntarium; quod locutus es ore tuo.
-25. Cùm veneris in vineam socii tui, comedes uvas iuxta (appetitum) animæ tuæ, (ad) satietatem tuam: sed in vas tuum non dabis.
-26. (Sic) cùm veneris in segetem socii tui, abripies spicas manu tua: sed falcem non mittes in segetem socii tui.
+22. Quando verò abstinebis à vovendo: non erit in te peccatum.
+23. Effatum labiorum tuorum custodies, et facies: sicut vovisti DOMINO, DEO tuo, voluntarium; quod locutus es ore tuo.
+24. Cùm veneris in vineam socii tui, comedes uvas iuxta (appetitum) animæ tuæ, (ad) satietatem tuam: sed in vas tuum non dabis.
+25. (Sic) cùm veneris in segetem socii tui, abripies spicas manu tua: sed falcem non mittes in segetem socii tui.
 
 ## CAP. XXIV.
 *Leges iterum variæ. I. De non reducenda uxore repudiata. à v. 1. II. De privilegiis novimariti. v. 5. III. Pignore molæ, v. 6. IV. Plagiario, v. 7. V Cavenda lepra. v. 8, 9. VI. Capiendo vel restituendo pignore mutui. à v. 10. VII. De non opprimendis mercenario, peregrino, orphano, vidua, servo, à v. 14. IIX. De Spicilegio, excussione olivarum et racematione. à v. 19.*
@@ -953,39 +956,39 @@ ulcere Ægypti, et hæmorrhoidibus, et scabie, et prurigine, ut non possis sanar
 67. Manè dices; quis dabit vesperam? Et in vespera dices; Quis dabit manè? præ timore cordis tui, quem timebis; et præ aspectu oculorum tuorum, quem videbis.
 <!-- p. 285 | phys 309 | good -->
 68. Reducetque te DOMINUS (in) Ægyptum, in navibus, per viam, de qua dixi tibi; Non addes ampliùs videre eam: ubi vendemini hostibus vestris in servos, et in ancillas: nec tamen emtor (erit.)
-69. Hæc (sunt) verba fœderis, quod præcepit DOMINUS Mosi, ad excîdendum cum filiis Israëlis, in terra Moabi; præter fœdus, quod excidit cum illis in Chorebo.
 
 ## CAP. XXIX.
 *Exprobrat Moses populo Israëlitico I. duritiem cordis ad hoc usque tempus durantem: licet viderint miracula et facta DOMINI, in Ægypto, in deserto, in Regibus Sichone et Ogo. à v. 1. II. Hortatur ad observantiam fœderis DOMINI renovati in posterum. à v. 8. III. Comminatur inobedientibus denuò gravissimas, et posteris stupendas pœnas. à v. 17.*
-Porrò clamavit Moses ad universum Israëllem, dixitque ad eos; Vos vidistis omnia, quæ fecit DOMINUS in oculis vestris, in terra Ægypti; Pharaoni et omnibus servis eius, et omni terræ eius:
-2. Tentationes (scilicet) magnas, quas viderunt oculi tui; signa et prodigia magna illa:
-3. Non tamen dedit DOMINUS vobis cor, ad agnoscendum, et oculos ad videndum, ac aures ad audiendum, usque ad diem hunc.
-4. Licet duxerim (etiam) vos quadraginta annos in deserto, (ita ut) non inveteraverint vestes vestræ desuper vobis, et calceus tuus non inveteraverit desuper pede tuo:
-5. Panem non comederitis, et vinum aut siceram non biberitis; ut agnosceretis, quòd Ego (sim) DOMINUS, DEUS vester.
-6. Ita pervenistis ad locum hunc. Et exivit quidem Sichon, Rex Cheschbonis, et Ogus, Rex Baschanis, adversus nos in bellum: sed percussimus eos:
-7. Et cepimus terram eorum, dedimusque eam in hæreditatem Rubenitæ, et Gaditæ, et dimidio tribûs Menaschitæ.
-8. Quare custodite (saltem deinceps) verba fœderis huius, et facite ea, ut prudenter agatis omnia, quæ facturi estis.
-9. Vos (estis) stantes hodiè, omnes, coràm DOMINO, DEO vestro; capita vestra, tribus vestræ, Seniores vestri et moderatores vestri, omnis vir Israëlise
-10. (Item) infans vester, mulieres vestræ, et peregrinus tuus, qui in medio castrorum tuorum, à fissore lignorum tuorum, usque ad haurientem aquas tuas:
-11. Ad transeundum in fœdus DOMINI, DEI tui, et in iuramentum Eius; quod DOMINUS DEUS tuus, excidens (est) tecum hodiè:
-12. Ut constituat te hodiè sibi in populum, ipseque sit tibi in DEUM; quemadmodum locutus est tibi, et quemadmodum iuravit Patribus tuis; Abrahamo, izchako et Iacobo.
-13. Et quidem non vobiscum solis ego (sum) excidens fœdus hoc, et iuramentum hoc:
-14. Sed cum (omni,) qui hîc est nobiscum stans hodiè coràm DOMINO, DEO nostro; et cum (eo,) qui non hîc nobiscum hodiè.
-15. Vos enim novistis, quomodo habitaverimus in terra Ægypti, et quomodo transiverimus per medium gentium, (per) quas transivistis.
-16. Vidistis etiam abominationes earum, et idola earum; lignum (scil.) Et lapidem, argentum et aurum; quæ apud illas.
+Hæc (sunt) verba fœderis, quod præcepit DOMINUS Mosi, ad excîdendum cum filiis Israëlis, in terra Moabi; præter fœdus, quod excidit cum illis in Chorebo.
+2. Porrò clamavit Moses ad universum Israëllem, dixitque ad eos; Vos vidistis omnia, quæ fecit DOMINUS in oculis vestris, in terra Ægypti; Pharaoni et omnibus servis eius, et omni terræ eius:
+3. Tentationes (scilicet) magnas, quas viderunt oculi tui; signa et prodigia magna illa:
+4. Non tamen dedit DOMINUS vobis cor, ad agnoscendum, et oculos ad videndum, ac aures ad audiendum, usque ad diem hunc.
+5. Licet duxerim (etiam) vos quadraginta annos in deserto, (ita ut) non inveteraverint vestes vestræ desuper vobis, et calceus tuus non inveteraverit desuper pede tuo:
+6. Panem non comederitis, et vinum aut siceram non biberitis; ut agnosceretis, quòd Ego (sim) DOMINUS, DEUS vester.
+7. Ita pervenistis ad locum hunc. Et exivit quidem Sichon, Rex Cheschbonis, et Ogus, Rex Baschanis, adversus nos in bellum: sed percussimus eos:
+8. Et cepimus terram eorum, dedimusque eam in hæreditatem Rubenitæ, et Gaditæ, et dimidio tribûs Menaschitæ.
+9. Quare custodite (saltem deinceps) verba fœderis huius, et facite ea, ut prudenter agatis omnia, quæ facturi estis.
+10. Vos (estis) stantes hodiè, omnes, coràm DOMINO, DEO vestro; capita vestra, tribus vestræ, Seniores vestri et moderatores vestri, omnis vir Israëlise
+11. (Item) infans vester, mulieres vestræ, et peregrinus tuus, qui in medio castrorum tuorum, à fissore lignorum tuorum, usque ad haurientem aquas tuas:
+12. Ad transeundum in fœdus DOMINI, DEI tui, et in iuramentum Eius; quod DOMINUS DEUS tuus, excidens (est) tecum hodiè:
+13. Ut constituat te hodiè sibi in populum, ipseque sit tibi in DEUM; quemadmodum locutus est tibi, et quemadmodum iuravit Patribus tuis; Abrahamo, izchako et Iacobo.
+14. Et quidem non vobiscum solis ego (sum) excidens fœdus hoc, et iuramentum hoc:
+15. Sed cum (omni,) qui hîc est nobiscum stans hodiè coràm DOMINO, DEO nostro; et cum (eo,) qui non hîc nobiscum hodiè.
+16. Vos enim novistis, quomodo habitaverimus in terra Ægypti, et quomodo transiverimus per medium gentium, (per) quas transivistis.
+17. Vidistis etiam abominationes earum, et idola earum; lignum (scil.) Et lapidem, argentum et aurum; quæ apud illas.
 <!-- p. 286 | phys 310 | good -->
-17. Ne (igitur) sit inter vos vir aut fœmina, aut familia, aut tribus; cuius cor respiciat hodiè à-cum IEHO-VAH, DEO nostro, abeundo ad serviendum Diis gentium istarum; ne sit inter vos radix proferens fel et absinthium.
-18. Fiet enim: quum iste audiverit verba adiurationis huius, et (nihilominus) benedixerit sibi in corde suo, dicendo; Pax erit mihi, licet in obfirmatione cordis mei ambulavero; ut consumat ebriam cum sitiente:
-19. Non (enim) placebit DOMINO, condonare illi; sed tum fumabit ira DOMINI, et zelus Eius, contra virum istum, et requiescet omnis maledictio super illo, scripta in libro hoc: ut deleat DOMINUS nomen eius de-sub cœlis.
-20. Quin separabit illum DOMINUS in malum, ex omnibus tribubus israëlis; iuxta omnes maledictiones fœderis, scripti in libro Legis huius.
-21. Ut dicat generatio posterior, filii (scil.) vestri, qui surgent post vos: et alienigena, qui veniet è terra longinqua; quum videbunt plagas terræ huius, et morbos eius, quibus ægrotare faciet DOMINUS in ea:
-22. Sulphur (dum erit,) et Sal, (et) combustio tota terra eius; (adeò ut) non conseratur, nec germinet, nec ascendat in eâ ulla herba; iuxta eversionem Sodomæ et Gomorrhæ, Adamæ et Zeboim, quas evertit IE-HOVAH in ira Sua et excandescentia Sua:
-23. Dicant, inquam, omnes gentes; Quare fecit DOMINUS sic terræ huic? quæ excandescentia iræ magnæ huius?
-24. Respondeantque; proptereà quòd deseruerunt fœdus DOMINI, DEI Patrum eorum; quod excidit cum iis, quum eduxit eos è terra Ægypti.
-25. Dum abiverunt, et serviverunt Diis aliis, et incurvarunt se illis; Diis, quos non noverunt, nec partem dedit illis.
-26. Hinc accensa est ira DOMINI, contra terram hanc, ad adducendum super eam omnem maledictionem, scriptam in libro hoc:
-27. Adeò ut abiecerit eos IEHO-VAH de-super terra eorum, in ira, et in excandescentia, et in fervore magno; ac proiecerit eos in terram aliam iuxta diem hunc.
-28. Abscondita (etiam) DOMINO, DEO nostro (nota sunt;) at revelata (sunt dicta) nobis, et filiis nostris in æternum usque, ad faciendum omnia verba legis huius.
+18. Ne (igitur) sit inter vos vir aut fœmina, aut familia, aut tribus; cuius cor respiciat hodiè à-cum IEHO-VAH, DEO nostro, abeundo ad serviendum Diis gentium istarum; ne sit inter vos radix proferens fel et absinthium.
+19. Fiet enim: quum iste audiverit verba adiurationis huius, et (nihilominus) benedixerit sibi in corde suo, dicendo; Pax erit mihi, licet in obfirmatione cordis mei ambulavero; ut consumat ebriam cum sitiente:
+20. Non (enim) placebit DOMINO, condonare illi; sed tum fumabit ira DOMINI, et zelus Eius, contra virum istum, et requiescet omnis maledictio super illo, scripta in libro hoc: ut deleat DOMINUS nomen eius de-sub cœlis.
+21. Quin separabit illum DOMINUS in malum, ex omnibus tribubus israëlis; iuxta omnes maledictiones fœderis, scripti in libro Legis huius.
+22. Ut dicat generatio posterior, filii (scil.) vestri, qui surgent post vos: et alienigena, qui veniet è terra longinqua; quum videbunt plagas terræ huius, et morbos eius, quibus ægrotare faciet DOMINUS in ea:
+23. Sulphur (dum erit,) et Sal, (et) combustio tota terra eius; (adeò ut) non conseratur, nec germinet, nec ascendat in eâ ulla herba; iuxta eversionem Sodomæ et Gomorrhæ, Adamæ et Zeboim, quas evertit IE-HOVAH in ira Sua et excandescentia Sua:
+24. Dicant, inquam, omnes gentes; Quare fecit DOMINUS sic terræ huic? quæ excandescentia iræ magnæ huius?
+25. Respondeantque; proptereà quòd deseruerunt fœdus DOMINI, DEI Patrum eorum; quod excidit cum iis, quum eduxit eos è terra Ægypti.
+26. Dum abiverunt, et serviverunt Diis aliis, et incurvarunt se illis; Diis, quos non noverunt, nec partem dedit illis.
+27. Hinc accensa est ira DOMINI, contra terram hanc, ad adducendum super eam omnem maledictionem, scriptam in libro hoc:
+28. Adeò ut abiecerit eos IEHO-VAH de-super terra eorum, in ira, et in excandescentia, et in fervore magno; ac proiecerit eos in terram aliam iuxta diem hunc.
+29. Abscondita (etiam) DOMINO, DEO nostro (nota sunt;) at revelata (sunt dicta) nobis, et filiis nostris in æternum usque, ad faciendum omnia verba legis huius.
 
 ## CAP. XXX.
 *Moses I. israëlitis, si aliquando in captivitatem et exilium è terra sua abducantur, pœnitentiam autem tandem agant, certam spem veniæ et restitutionis à DEO facit. à v. 1. II. Exceptioni eorum de difficultate præceptorum DEI occurrit. à v. 10. III. Vitam et mortem cum seriâ obtestatione proponit. à v. 15.*

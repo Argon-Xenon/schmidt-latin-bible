@@ -209,8 +209,7 @@ CÆterum Tobit, pater eius supputabat omnem diem, et cùm impleti essent dies it
 9. Sed Tobias dicit, emitte me ad patrem meum.
 10. Surgens verò Raguel, dedit ipsi Sarrham uxorem eius, et dimidium bonorum, corpora et iumenta et argentum.
 11. Et benedicens ipsis dimisit, dicens, secundet vos, liberi, Deus cœli, antequam ego moriar.
-12. Inprimis dixit filiæ suæ, honora socerum et socrum tuam, ipsi nunc parentes tui sunt. Utinam audiam de te famam bonam! Itaque osculatus est eam, et Edna dixit ad Tobiam, frater dilecte, restituat te Dominus cœli, et det mihi videre tuos liberos ex Sarrha filia mea, ut exultem coram Domino.
-13. Et ecce commendo tibi filiam meam in depositum; ut ne tristitia afficias eam.
+12. Inprimis dixit filiæ suæ, honora socerum et socrum tuam, ipsi nunc parentes tui sunt. Utinam audiam de te famam bonam! Itaque osculatus est eam, et Edna dixit ad Tobiam, frater dilecte, restituat te Dominus cœli, et det mihi videre tuos liberos ex Sarrha filia mea, ut exultem coram Domino. Et ecce commendo tibi filiam meam in depositum; ut ne tristitia afficias eam.
 
 ## CAP. XI.
 Post hæc abivit etiam Tobias benedicens DEO, quod secundasset viam ipsius, et valedixit Ragueli et Ednæ uxori eius. Et abivit usque dum appropinquarunt ipsi ad Nineven,

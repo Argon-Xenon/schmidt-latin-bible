@@ -92,7 +92,7 @@ Obtestor itaque ego coram DEO, et Domino IESU CHRISTO, qu iudicaturus est vivos 
 7. Certamen bonum certavi, cursum absolvi, fidem servavi:
 8. Quod reliquum; reposita est mihi corona iustitiæ, quam dabit mihi Dominus in illa die, iustus iudex; non tantùm autem mihi, sed etiam omnibus, qui amant apparitionem Ipsius.
 9. Operam da, ut venias ad me ocyùs.
-10.Demas enim me dereliquit, dum amavit præsens seculum, et abiit in Thessalonicam; Crescens in Galatiam, Titus in Dalmatiam.
+10. Demas enim me dereliquit, dum amavit præsens seculum, et abiit in Thessalonicam; Crescens in Galatiam, Titus in Dalmatiam.
 11. Lucas solus est mecum, Marcum assumens duc tecum ipso: est enim mihi perutilis ad ministerium.
 12. Tychicum verò misi Ephesum.
 13. Penulam, quam reliqui in Troade apud Carpum, quum veneris, adfer, et libros, maximè membranas.

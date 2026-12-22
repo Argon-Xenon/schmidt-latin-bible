@@ -23,27 +23,27 @@ IN mense octavo, in anno secundo Darii; factum est verbum DOMINI ad Sechariam, f
 <!-- p. 284 | phys 1180 | good -->
 misericordias; (unde) domus Mea ædificabitur in ea, dictum DOMINI Zebaoth; et linea ducetur super Hierosolymam.
 17. Amplius clama, dicendo; sic dixit DOMINUS Zebaoth; Adhuc diffundent se urbes meæ præ bono: pœnitebitque DOMINUM adhuc Ziionis, et eliget adhuc Hierosolymam.
+18. Prætereà sustuli oculos meos, vidique; cùm, ecce, quatuor (essent) cornua.
+19. Dixi ergò ad Angelum loquentem in me; quid hæc? qui dixit ad me; Hæc (sunt) cornua, quæ disperserunt Iehudam, israëlem, et Hierosolymam.
+20. Mox ostendit mihi DOMINUS quatuor fabros.
+21. Dixi ergò; Quid hi (sunt) venientes ad faciendum? qui dixit dicendo; ista cornua, quæ disperserunt Iehudam, (sunt) sicut vir, (qui) non tollit caput suum: venerunt enim hi ad terrendam ea, (et) ad deiciendum cornua gentium, attollentium cornu contrà terram Iehuda, ad dispergendum eam.
 
 ## CAP. II.
 *Caput hoc continuat Visionem præc. Capitis. Partes verò huius tres sunt. I. Est Visio quatuor Cornuum, cum expositione. à v. 1. II. Visio quatuor Fabrorum, etiam cum expositione. à v. 3. III. Visio Viri cum funiculo mensorio; et insignis promissio de Novo Testamento, inprimis, Conversione gentium. à v. 5.*
-Prætereà sustuli oculos meos, vidique; cùm, ecce, quatuor (essent) cornua.
-2. Dixi ergò ad Angelum loquentem in me; quid hæc? qui dixit ad me; Hæc (sunt) cornua, quæ disperserunt Iehudam, israëlem, et Hierosolymam.
-3. Mox ostendit mihi DOMINUS quatuor fabros.
-4. Dixi ergò; Quid hi (sunt) venientes ad faciendum? qui dixit dicendo; ista cornua, quæ disperserunt Iehudam, (sunt) sicut vir, (qui) non tollit caput suum: venerunt enim hi ad terrendam ea, (et) ad deiciendum cornua gentium, attollentium cornu contrà terram Iehuda, ad dispergendum eam.
 
-5. Amplius sustuli oculos meos, et vidi; cùm, ecce, vir: cuius in manu funiculus mensuræ.
-6. Dixi ergò: quò tu (es) pergens? qui dixit ad me; Ad metiendum Hierosolymam, ut videam, quanta latitudo eius, et quanta longitudo eius.
-7. Tum, ecce, Angelus loquens in me exiens, et Angelus alius exiens erga Eum.
-8. Dixit itaque ad hunc; curre, loquere ad puerum hunc, dicendo; (Per) suburbia habitabit Hierosolyma præ multitudine hominum et bestiarum in medio eius.
-9. Ego autem ero illi, dictum DOMINI, murus ignis circumcirca; et in gloriam ero in medio eius.
-10. Heus, heus, fugite è terra Septentrionis, dictum DOMINI: nam sicut quatuor ventos cœlorum expandam vos, dictum DOMINI.
-11. Heus, Ziion, eripe te; quæ habitas cum filia Babelis.
-12. Sic namque dixit DOMINUS Zebaoth post gloriam, (qui) misit me ad gentes spoliantes vos; utique qui (est) attingens vos, attingens (est) pupillam oculi Eius.
-13. Ecce, enim, Ego agitaturus (sum) manum Meam super eos, ut fiant præda servientibus ipsis: unde cognoscetis, quòd DOMINUS Zebaoth miserit me.
-14. (Quare) iubila et lætare filia Ziionis: Ecce, enim, Ego (sum) veniens, ut habitem in medio tui, dictum DOMINI.
-15. Tum adhærebunt gentes multæ DOMINO, in die illo; eruntque Mihi in populum: habitabo namque in te, ut cognoscas, quòd DOMINUS Zebaoth miserit me ad te.
-16. Tum (ergò) DOMINUS hæreditatem Sibi faciet Iehudam, portionem Suam, super terra sanctitatis; et eliget iterùm Hierosolymam.
-17. Sile (itaque) omnis caro coram DOMINO: nam excitabitur ex habitaculo sanctitatis Suæ.
+Amplius sustuli oculos meos, et vidi; cùm, ecce, vir: cuius in manu funiculus mensuræ.
+2. Dixi ergò: quò tu (es) pergens? qui dixit ad me; Ad metiendum Hierosolymam, ut videam, quanta latitudo eius, et quanta longitudo eius.
+3. Tum, ecce, Angelus loquens in me exiens, et Angelus alius exiens erga Eum.
+4. Dixit itaque ad hunc; curre, loquere ad puerum hunc, dicendo; (Per) suburbia habitabit Hierosolyma præ multitudine hominum et bestiarum in medio eius.
+5. Ego autem ero illi, dictum DOMINI, murus ignis circumcirca; et in gloriam ero in medio eius.
+6. Heus, heus, fugite è terra Septentrionis, dictum DOMINI: nam sicut quatuor ventos cœlorum expandam vos, dictum DOMINI.
+7. Heus, Ziion, eripe te; quæ habitas cum filia Babelis.
+8. Sic namque dixit DOMINUS Zebaoth post gloriam, (qui) misit me ad gentes spoliantes vos; utique qui (est) attingens vos, attingens (est) pupillam oculi Eius.
+9. Ecce, enim, Ego agitaturus (sum) manum Meam super eos, ut fiant præda servientibus ipsis: unde cognoscetis, quòd DOMINUS Zebaoth miserit me.
+10. (Quare) iubila et lætare filia Ziionis: Ecce, enim, Ego (sum) veniens, ut habitem in medio tui, dictum DOMINI.
+11. Tum adhærebunt gentes multæ DOMINO, in die illo; eruntque Mihi in populum: habitabo namque in te, ut cognoscas, quòd DOMINUS Zebaoth miserit me ad te.
+12. Tum (ergò) DOMINUS hæreditatem Sibi faciet Iehudam, portionem Suam, super terra sanctitatis; et eliget iterùm Hierosolymam.
+13. Sile (itaque) omnis caro coram DOMINO: nam excitabitur ex habitaculo sanctitatis Suæ.
 
 ## CAP. III.
 *Caput hoc visionem Sacerdotis Iehoschuæ continet. Partes habet tres. In I. est Iehoschua novis vestibus investitus à v. 1. In II. de officii administratione instructus. à v. 6. In III. in signum et typum servi DEI Zemach positus. à v. 8.*

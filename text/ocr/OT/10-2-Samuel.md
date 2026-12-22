@@ -594,60 +594,60 @@ omnis populus audiverunt, quando præcepit Rex omnibus principibus super Abschal
 30. Quare dixit Rex; circumito, (et) stato istic: circumivit itaque, et constitit.
 31. Ecce verò (mox) Kuschius venit: dixit ergò Kuschius; Evangelizandus est Dominus meus, Rex: quia vindicavit te DOMINUS hodiè à manu omnium insurgentium contra te.
 32. Cùm autem diceret Rex ad Kuschium; Num pax puero, Abschalomo? dixit Kuschius; fiant sicut puer inimici Domini mei, Regis, et omnes qui surrexerunt contra te in malum.
+33. Tum perturbatus est Rex, et ascendit super conclave supernum portæ, flevitque: Sic autem dixit, cum ivit; Fili mi, Abschalome; fili mi, fili mi, Abschalome! quis dabit mori me ipsum pro te: Abschalome, fili mi, fili mi!
 
 ## CAP. XIX.
 *David I. Abschalomum valdè luget; unde populus se subducit: sed verbis et minis Ioabi territus populo se sistit propitium gratulanti. à v. 1. israël II. seipsum ob rebellionem redarguit, et de reducendo Rege deliberat. v. 10. 11. Quod III. David resciscens tribum Iehuda, ut præveniat, monet: cui id facienti Schimei et Ziba se miscent. à v. 12. Ubi IV. Schimei peccatum suum deprecatus, obnitente licet Abischaia, veniam à Davide obtinet. à v. 19. Qui contrà V. Mephiboschetho se excusanti minùs æquus. à v. 25. Barsillaio autem VI. gratus et gratiosus offert communis mensæ consuetudinem: quo deprecante beneficium in Kimhamum eius filium transfert. à v. 32. Ita VII. Davide Iordanem transgresso superveniens reliquus israël super re cum tribu Iehuda contendit. à. v. 41.*
-Tum perturbatus est Rex, et ascendit super conclave supernum portæ, flevitque: Sic autem dixit, cum ivit; Fili mi, Abschalome; fili mi, fili mi, Abschalome! quis dabit mori me ipsum pro te: Abschalome, fili mi, fili mi!
-2. Nuntiatum itaque est Ioabo; Ecce, Rex flens (est,) et luget super Abschalomo.
-3. Unde evasit salus in die hoc in luctum universo populo; audivit namque populus die hoc, dicendo; mœstus est Rex super filio suo.
-4. Ideò furtim se subduxit populus in die hoc, ad ingrediendum in urbem; sicut furtim se subducit populus pudibundi, proptereà quòd fugerunt in prælio.
-5. Intereà Rex obvelavit facies suas; clamavitque Rex voce magna;
+Nuntiatum itaque est Ioabo; Ecce, Rex flens (est,) et luget super Abschalomo.
+2. Unde evasit salus in die hoc in luctum universo populo; audivit namque populus die hoc, dicendo; mœstus est Rex super filio suo.
+3. Ideò furtim se subduxit populus in die hoc, ad ingrediendum in urbem; sicut furtim se subducit populus pudibundi, proptereà quòd fugerunt in prælio.
+4. Intereà Rex obvelavit facies suas; clamavitque Rex voce magna;
 <!-- p. 448 | phys 472 | good -->
 Fili mi, Abschalome: Abschalome, fili mi, fili mi!
-6. Quare intravit Ioabus ad Regem in domum, dixitque; Pudefecisti hodiè facies omnium servorum tuorum, qui eripientes (fuerunt) animam tuam hodiè, et animam filiorum tuorum, filiarumque tuarum, et animam uxorum tuarum, et animam pellicum tuarum.
-7. Dum amas osores tuos, et odisti amicos tuos: indicasti namque hodiè, quòd nihili (sint) tibi principes et servi; cognovi enim hodiè, quòd, si modo Abschalomus vivus, nos autem omnes hodiè mortui; quòd (inquam) tunc rectum (foret) in oculis tuis.
-8. Quare surge, exi, et loquere super cor servorum tuorum: nam per DOMINUM iuro, quando tu non exiens (fueris,) si pernoctaverit vir tecum hac nocte; et malum (erit) tibi hoc præ omni malo, quod venit super te à iuventute tua usque nunc.
-9. Tunc surrexit Rex, seditque in porta: omnique populo nuntiarunt, dicendo; Ecce, Rex sedens in porta. Quare venit omnis populus ante Regem. Quum autem israël fugit, vir in tentoria sua;
-10. Fuit universus populus se-redarguens in omnibus tribubus israëlis, dicendo; Rex eripuit nos è manu hostium nostrorum, inprimis idem liberavit nos è manu Philisthæorum: Iam verò fugere coactus est è terra propter Abschalomum:
-11. Abschalomus autem, quem unximus super nos, mortuus est in prælio: nunc ergò quare vos tacentes de reducendo Regem?
-12. Rex ergò David misit ad Zadokum, et ad Abiatharem, Sacerdotes, dicendo; loquimini ad Seniores Iehudæ, dicendo; quare eritis postremi in reducendo Regem ad domum suam? [nam verbum totius israëlis venerat ad Regem, ad domum eius.]
-13. Fratres mei vos, os meum et caro mea vos: quare ergò eritis postremi in reducendo Regem?
-14. Amasæ autem dicetis; nonne os meum, et caro mea tu? sic faciet mihi DEUS, et sic addet, si non princeps exercitus eris coràm me omnibus diebus loco Ioabi.
-15. Inclinavit itaque cor omnis viri Iehudæ, sicut unius viri: unde miserunt ad Regem; Redi tu, et omnes servi tui.
-16. Quare rediit Rex, venitque usque ad Iordanem: Iehudah autem venit in Gilgal, ut iret obviam Regi, ad traducendum Regem trans Iordanem.
+5. Quare intravit Ioabus ad Regem in domum, dixitque; Pudefecisti hodiè facies omnium servorum tuorum, qui eripientes (fuerunt) animam tuam hodiè, et animam filiorum tuorum, filiarumque tuarum, et animam uxorum tuarum, et animam pellicum tuarum.
+6. Dum amas osores tuos, et odisti amicos tuos: indicasti namque hodiè, quòd nihili (sint) tibi principes et servi; cognovi enim hodiè, quòd, si modo Abschalomus vivus, nos autem omnes hodiè mortui; quòd (inquam) tunc rectum (foret) in oculis tuis.
+7. Quare surge, exi, et loquere super cor servorum tuorum: nam per DOMINUM iuro, quando tu non exiens (fueris,) si pernoctaverit vir tecum hac nocte; et malum (erit) tibi hoc præ omni malo, quod venit super te à iuventute tua usque nunc.
+8. Tunc surrexit Rex, seditque in porta: omnique populo nuntiarunt, dicendo; Ecce, Rex sedens in porta. Quare venit omnis populus ante Regem. Quum autem israël fugit, vir in tentoria sua;
+9. Fuit universus populus se-redarguens in omnibus tribubus israëlis, dicendo; Rex eripuit nos è manu hostium nostrorum, inprimis idem liberavit nos è manu Philisthæorum: Iam verò fugere coactus est è terra propter Abschalomum:
+10. Abschalomus autem, quem unximus super nos, mortuus est in prælio: nunc ergò quare vos tacentes de reducendo Regem?
+11. Rex ergò David misit ad Zadokum, et ad Abiatharem, Sacerdotes, dicendo; loquimini ad Seniores Iehudæ, dicendo; quare eritis postremi in reducendo Regem ad domum suam? [nam verbum totius israëlis venerat ad Regem, ad domum eius.]
+12. Fratres mei vos, os meum et caro mea vos: quare ergò eritis postremi in reducendo Regem?
+13. Amasæ autem dicetis; nonne os meum, et caro mea tu? sic faciet mihi DEUS, et sic addet, si non princeps exercitus eris coràm me omnibus diebus loco Ioabi.
+14. Inclinavit itaque cor omnis viri Iehudæ, sicut unius viri: unde miserunt ad Regem; Redi tu, et omnes servi tui.
+15. Quare rediit Rex, venitque usque ad Iordanem: Iehudah autem venit in Gilgal, ut iret obviam Regi, ad traducendum Regem trans Iordanem.
 
-17. Tùm verò festinavit Schimei, filius Geræ, filius Iemini, qui de Bachurim, descenditque cum viro Iehudæ obviam Regi Davidi:
-18. (Erant)que mille viri cum eo de Biniamine, et Ziba puer domus Schaulis, quindecimque filii eius ac viginti servi eius cum eo: perveneruntque ad Iordanem usque ante Regem.
-19. Cùm itaque transiit navis transportatrix, ad transportandum domum Regis, et ad faciendum, quod bonum in oculis eius: Schimei, filius Geræ, cecidit ante Regem, cum transiret Iordanem.
-20. Dixitque ad Regem; ne cogitet mihi Dominus meus iniquitatem, neque recordetur eius, quo perversè egit servus tuus in die, quo exivit Dominus meus, Rex, ex Hierosolyma, ut apponat Rex ad cor suum.
-21. Quia agnoscit servus tuus, quòd ego peccaverim: Unde, ecce, veni hodiè primus præ tota domo Iosephi,
+16. Tùm verò festinavit Schimei, filius Geræ, filius Iemini, qui de Bachurim, descenditque cum viro Iehudæ obviam Regi Davidi:
+17. (Erant)que mille viri cum eo de Biniamine, et Ziba puer domus Schaulis, quindecimque filii eius ac viginti servi eius cum eo: perveneruntque ad Iordanem usque ante Regem.
+18. Cùm itaque transiit navis transportatrix, ad transportandum domum Regis, et ad faciendum, quod bonum in oculis eius: Schimei, filius Geræ, cecidit ante Regem, cum transiret Iordanem.
+19. Dixitque ad Regem; ne cogitet mihi Dominus meus iniquitatem, neque recordetur eius, quo perversè egit servus tuus in die, quo exivit Dominus meus, Rex, ex Hierosolyma, ut apponat Rex ad cor suum.
+20. Quia agnoscit servus tuus, quòd ego peccaverim: Unde, ecce, veni hodiè primus præ tota domo Iosephi,
 <!-- p. 449 | phys 473 | good -->
 sephi, ad descendendum obviam Domino meo, Regi.
-22. Respondit verò Abischaius, filius Zeruiæ, dixitque; num propter hoc non occidetur Schimei, quòd maledixit Uncto DOMINI?
-23. Sed dixit David; Quid mihi et vobis, filii Zeruiæ, quòd evaditis mihi hodiè in adversarium? hodiè(ne) occidetur vir in israële? nonne enim agnoverim, quòd hodiè ego Rex (fio) super israëlem?
-24. Quare dixit Rex ad Schimei; non morieris! iuravitque ei Rex.
-25. Etiam Mephiboschethus, nepos Schaulis, descendit obviam Regi. [Non fecerat autem pedes suos, neque fecerat barbam suam, neque vestes suas laverat, inde à die, quo abiverat Rex, usque ad diem, quo venit cum pace.]
-26. Factum autem est: cum venit Hierosolymam obviam Regi; dixit ei Rex; quare non ivisti mecum, Mephiboschethe?
-27. Qui dixit; Domine mi, Rex, servus meus decepit me: dixit namque servus tuus, insternam mihi asinum, et vehar super eo, ut eam cum Rege: quia claudus (est) servus tuus.
-28. Insuper calumniatus est servum tuum apud Dominum meum, Regem. Sed Dominus meus, Rex, (est) sicut Angelus DEI; ideò fac, quod bonum in oculis tuis.
-29. Quoniam non fuit omnis domus Patris mei, nisi viri mortis Domino meo, Regi: posuisti nihilominus servum tuum inter comedentes de mensa tua. Quid ergò est adhuc mihi iustitiæ, aut ut clamem amplius ad Regem?
-30. Sed dixit ipsi Rex; cur loqueris amplius verba tua? dico; Tu et Ziba partimini agrum.
-31. Dixit verò Mephiboschethus ad Regem; etiam totum accipiat; postquam venit Dominus meus, Rex, in pace ad domum suam.
-32. Prætereà Barsillaius Gileadita descendit è Rogelim, et transiit cum Rege Iordanem, ad dimittendum eum trans Iordanem.
-33. Erat autem Barsillaius senex valdè, filius (nempe) octoginta annorum: idemque sustentavit Regem in mora ipsius in Machanaim; vir namque magnus ille valdè.
-34. Dixit itaque Rex ad Barsillaium; Tu transito mecum, ut sustentem te mecum in Hierosolyma.
-35. Verùm dixit Barsillaius ad Regem; Quotnam (sunt) dies annorum vitæ meæ, quòd ascensurus sim cum Rege Hierosolymam?
-36. Filius octoginta annorum ego hodiè: num discernam inter bonum et malum? num gustaverit servus tuus id, quod comesturus sum, et id, quod bibiturus? num audiverim amplius vocem cantorum et cantatricum? Quare ergò esset servus tuus amplius in onus apud Dominum meum, Regem?
-37. Parumper transibit servus tuus Iordanem cum Rege: at cur retribuet mihi Rex retributionem istam?
-38. Revertatur (itaque) quæso, servus tuus, ut moriar in urbe mea, apud sepulchrum Patris mei et matris meæ. Ecce, tamen servum tuum Kimhamum! transeat cum Domino meo, Rege: cui fac id, quod bonum in oculis tuis.
-39. Dixit itaque Rex; mecum transibit Kimham, ut ego faciam ei, quod bonum in oculis tuis; et omne, quod elegeris super me (esse,) faciam tibi.
-40. Tùm transivit universus populus Iordanem, et (ipse) Rex transivit:
+21. Respondit verò Abischaius, filius Zeruiæ, dixitque; num propter hoc non occidetur Schimei, quòd maledixit Uncto DOMINI?
+22. Sed dixit David; Quid mihi et vobis, filii Zeruiæ, quòd evaditis mihi hodiè in adversarium? hodiè(ne) occidetur vir in israële? nonne enim agnoverim, quòd hodiè ego Rex (fio) super israëlem?
+23. Quare dixit Rex ad Schimei; non morieris! iuravitque ei Rex.
+24. Etiam Mephiboschethus, nepos Schaulis, descendit obviam Regi. [Non fecerat autem pedes suos, neque fecerat barbam suam, neque vestes suas laverat, inde à die, quo abiverat Rex, usque ad diem, quo venit cum pace.]
+25. Factum autem est: cum venit Hierosolymam obviam Regi; dixit ei Rex; quare non ivisti mecum, Mephiboschethe?
+26. Qui dixit; Domine mi, Rex, servus meus decepit me: dixit namque servus tuus, insternam mihi asinum, et vehar super eo, ut eam cum Rege: quia claudus (est) servus tuus.
+27. Insuper calumniatus est servum tuum apud Dominum meum, Regem. Sed Dominus meus, Rex, (est) sicut Angelus DEI; ideò fac, quod bonum in oculis tuis.
+28. Quoniam non fuit omnis domus Patris mei, nisi viri mortis Domino meo, Regi: posuisti nihilominus servum tuum inter comedentes de mensa tua. Quid ergò est adhuc mihi iustitiæ, aut ut clamem amplius ad Regem?
+29. Sed dixit ipsi Rex; cur loqueris amplius verba tua? dico; Tu et Ziba partimini agrum.
+30. Dixit verò Mephiboschethus ad Regem; etiam totum accipiat; postquam venit Dominus meus, Rex, in pace ad domum suam.
+31. Prætereà Barsillaius Gileadita descendit è Rogelim, et transiit cum Rege Iordanem, ad dimittendum eum trans Iordanem.
+32. Erat autem Barsillaius senex valdè, filius (nempe) octoginta annorum: idemque sustentavit Regem in mora ipsius in Machanaim; vir namque magnus ille valdè.
+33. Dixit itaque Rex ad Barsillaium; Tu transito mecum, ut sustentem te mecum in Hierosolyma.
+34. Verùm dixit Barsillaius ad Regem; Quotnam (sunt) dies annorum vitæ meæ, quòd ascensurus sim cum Rege Hierosolymam?
+35. Filius octoginta annorum ego hodiè: num discernam inter bonum et malum? num gustaverit servus tuus id, quod comesturus sum, et id, quod bibiturus? num audiverim amplius vocem cantorum et cantatricum? Quare ergò esset servus tuus amplius in onus apud Dominum meum, Regem?
+36. Parumper transibit servus tuus Iordanem cum Rege: at cur retribuet mihi Rex retributionem istam?
+37. Revertatur (itaque) quæso, servus tuus, ut moriar in urbe mea, apud sepulchrum Patris mei et matris meæ. Ecce, tamen servum tuum Kimhamum! transeat cum Domino meo, Rege: cui fac id, quod bonum in oculis tuis.
+38. Dixit itaque Rex; mecum transibit Kimham, ut ego faciam ei, quod bonum in oculis tuis; et omne, quod elegeris super me (esse,) faciam tibi.
+39. Tùm transivit universus populus Iordanem, et (ipse) Rex transivit:
 <!-- p. 450 | phys 474 | good -->
 osculatus autem est Rex Barsillaium, et benedixit ei; qui reversus est ad locum suum.
-41. Cùm itaque transivisset Rex Gilgalem, et Kimham transivisset cum eo; universus autem populus Iehudæ traduxisset Regem, etiamque pars populi israëlis:
-42. Ecce, demum omnis (reliquus) vir israëlis venientes (erant) ad Regem; dixeruntque ad Regem; Quare suffurati sunt te fratres nostri, viri Iehudæ, dum traduxerunt Regem et domum eius trans Iordanem, et omnes viros Davidis cum eo?
-43. Tùm respondit omnis vir Iehudæ contra viros israëlis; quia propinquior mihi Rex (est:) cur ergò exarsit (ira) tibi propter verbum hoc? num comedendo comedimus de Rege? num donando donatum est nobis?
-44. Respondit autem vir israëlis viro Iehudæ, dixitque; decem partes mihi (sunt) in Rege; itemque in Davide ego (habeo plus) præ te: quare ergò sprevisti me; nec fuit verbum meum primum mihi, ad reducendum Regem meum? sed durius fuit verbum viri Iehudæ, præ verbo viri israëlis.
+40. Cùm itaque transivisset Rex Gilgalem, et Kimham transivisset cum eo; universus autem populus Iehudæ traduxisset Regem, etiamque pars populi israëlis:
+41. Ecce, demum omnis (reliquus) vir israëlis venientes (erant) ad Regem; dixeruntque ad Regem; Quare suffurati sunt te fratres nostri, viri Iehudæ, dum traduxerunt Regem et domum eius trans Iordanem, et omnes viros Davidis cum eo?
+42. Tùm respondit omnis vir Iehudæ contra viros israëlis; quia propinquior mihi Rex (est:) cur ergò exarsit (ira) tibi propter verbum hoc? num comedendo comedimus de Rege? num donando donatum est nobis?
+43. Respondit autem vir israëlis viro Iehudæ, dixitque; decem partes mihi (sunt) in Rege; itemque in Davide ego (habeo plus) præ te: quare ergò sprevisti me; nec fuit verbum meum primum mihi, ad reducendum Regem meum? sed durius fuit verbum viri Iehudæ, præ verbo viri israëlis.
 
 ## CAP. XX.
 *Occasione I. litis inter israëlem et Iehudam Scheba contra Davidem rebellionem movet. v. 1, 2. Unde II. David Hierosolymam reversus, post pellices stupratas domui inclusas, Amasæ persecutionem eius mandat: et hoc tardante, Abischaio. à v. 3. Quod III. Abischaius cum Ioabo, occiso priùs in via Amasâ, strenuè faciunt; tandemque in urbe Abel-Beth-Maachâ Schebam clausum obsident. à v. 7. Ubi IV. mediante apud Ioabum sapienti muliere, Schebæ caput amputatum ad Ioabum proicitur, et Urbs iamiam expugnanda obsidione liberatur. à v. 15. Tandem V. præcipui Davidis aulici et ministri recensentur. à v. 13.*

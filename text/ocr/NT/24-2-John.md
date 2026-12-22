@@ -15,7 +15,6 @@ Senior Electæ Dominæ, et filiis eius, quos diligo in veritate, et non ego solu
 9. Omnis qui transgreditur, et non manet in doctrina CHRISTI, DEUM non habet: qui manet (verò) in doctrina CHRISTI, hic et Patrem et Filium habet.
 10. Si quis venit ad vos, et hanc doctrinam non affert, ne suscipite illum in domum, et gaudere (salutem) illi ne dicite.
 11. Qui enim dicit illi gaudere, particeps fit operum illius malorum.
-12. Cùm multa habeam, quæ vobis scriberem: non volui per chartam et atramentum (scribere:)
-13. Sed spero venturum me ad vos, et ore ad os locuturum, ut gaudium nostrum sit impletum.
-14. Salutant te liberi sororis tuæ electæ, Amen.
+12. Cùm multa habeam, quæ vobis scriberem: non volui per chartam et atramentum (scribere:) Sed spero venturum me ad vos, et ore ad os locuturum, ut gaudium nostrum sit impletum.
+13. Salutant te liberi sororis tuæ electæ, Amen.
 

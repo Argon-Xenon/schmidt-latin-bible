@@ -77,24 +77,24 @@ ERit tamen in extremitate dierum: erit mons domus DOMINI constitutus in caput mo
 11. Nunc quidem congregatæ sunt contra te gentes multæ, dicentes; contaminabitur, ut videat in Ziione oculus noster, (quod vult:)
 12. Sed illi non noverunt cogitationes DOMINI, nec intelligunt consilium Eius; quòd congregaverit eos sicut mergetem in aream.
 13. Surge (igitur,) et tritura, ô filia Ziionis; quia cornu tuum faciam ferrum, et ungulas tuas faciam æs, ut comminuas populos multos: devovi enim quæsitum eorum DOMINO, et opes eorum Domino totius terræ.
-14. Nunc (ergò) turmas contrahe, filia turmæ; obsidionem (quæ) disponat contra nos: virga (tamen tantùm) percutient super maxillam, iudicem Israëlis.
 <!-- p. 269 | phys 1165 | good -->
 ## CAP. V.
 *Continuatur hoc Capite prophetia de N. Testam. Partes eius tres sunt. I. Est de loco nativitatis Messiæ, persona et officio Eius. à v. 1. II. De congregatione gentium ad Ecclesiam Christi. à v. 4. III. De reformatione Ecclesiæ. à v. 9.*
-TU autem, ô Beth-lehem Ephrathæa: parùm (est,) ut sis inter millenas Iehudæ: (nam) ex te Mihi exibit, qui sit Dominator in israële, et Cuius exitus (sunt) ab antiquo, à diebus æternitatis.
-2. Dabit itaque eos usque ad tempus, (quo) pariens pepererit; donec residuum fratrum eius revertentur ad filios israëlis.
-3. Tunc stabit, et pascet in robore DOMINI, in excellentia Nominis DOMINI DEI sui: sedebuntque (securi;) quia nunc crescet usque ad fines terræ.
-4. Erit namque pax hæc: Aschur cum venerit in terram nostram, et quum calcaverit palatia nostra; tum constituemus super eum septem pastores, et octo Principes hominum.
-5. Qui pascent terram Aschuris gladio, et terram Nimrodi in portis eius: atque (sic) liberabit (nos) ab Aschure, quum venerit in terram nostram, et cum calcaverit terminum nostrum.
-6. Tum erunt reliquiæ Iacobi in medio populorum multorum, sicut ros à-cum DOMINO, sicut guttæ super herba: (quippe) qui non expectabit virum, nec confidet filiis hominis.
-7. Contra erunt reliquiæ Iacobi inter gentes, in medio populorum multorum, sicut leo inter bestias sylvæ, sicut iuvenis leo inter greges ovium; qui si transiverit, conculcabit et discerpet, ut non (sit) eripiens.
-8. Exaltabitur (enim) manus tua super hostes tuos: omnes autem inimici tui excindentur.
-9. Fiet ergò in die illo, dictum DOMINI: excindam equos tuos è medio tui; et perdam currus tuos.
-10. Et excindam urbes terræ tuæ; ac destruam omnia munimenta tua.
-11. Et excindam præstigias à manu tua; et harioli non erunt tibi.
-12. Et excindam sculptilia tua, et statuas tuas è medio tui: ut non adores amplius opus manuum tuarum.
-13. Et extirpabo lucos tuos è medio tui; et perdam urbes tuas.
-14. Agamque in ira et in excandescentia vindictam cum gentibus; quæ non obediverint.
+Nunc (ergò) turmas contrahe, filia turmæ; obsidionem (quæ) disponat contra nos: virga (tamen tantùm) percutient super maxillam, iudicem Israëlis.
+2. TU autem, ô Beth-lehem Ephrathæa: parùm (est,) ut sis inter millenas Iehudæ: (nam) ex te Mihi exibit, qui sit Dominator in israële, et Cuius exitus (sunt) ab antiquo, à diebus æternitatis.
+3. Dabit itaque eos usque ad tempus, (quo) pariens pepererit; donec residuum fratrum eius revertentur ad filios israëlis.
+4. Tunc stabit, et pascet in robore DOMINI, in excellentia Nominis DOMINI DEI sui: sedebuntque (securi;) quia nunc crescet usque ad fines terræ.
+5. Erit namque pax hæc: Aschur cum venerit in terram nostram, et quum calcaverit palatia nostra; tum constituemus super eum septem pastores, et octo Principes hominum.
+6. Qui pascent terram Aschuris gladio, et terram Nimrodi in portis eius: atque (sic) liberabit (nos) ab Aschure, quum venerit in terram nostram, et cum calcaverit terminum nostrum.
+7. Tum erunt reliquiæ Iacobi in medio populorum multorum, sicut ros à-cum DOMINO, sicut guttæ super herba: (quippe) qui non expectabit virum, nec confidet filiis hominis.
+8. Contra erunt reliquiæ Iacobi inter gentes, in medio populorum multorum, sicut leo inter bestias sylvæ, sicut iuvenis leo inter greges ovium; qui si transiverit, conculcabit et discerpet, ut non (sit) eripiens.
+9. Exaltabitur (enim) manus tua super hostes tuos: omnes autem inimici tui excindentur.
+10. Fiet ergò in die illo, dictum DOMINI: excindam equos tuos è medio tui; et perdam currus tuos.
+11. Et excindam urbes terræ tuæ; ac destruam omnia munimenta tua.
+12. Et excindam præstigias à manu tua; et harioli non erunt tibi.
+13. Et excindam sculptilia tua, et statuas tuas è medio tui: ut non adores amplius opus manuum tuarum.
+14. Et extirpabo lucos tuos è medio tui; et perdam urbes tuas.
+15. Agamque in ira et in excandescentia vindictam cum gentibus; quæ non obediverint.
 
 ## CAP. VI.
 *Caput hoc partes tres habet. Estque I. litigatio DOMINI per prophetam cum israële super beneficiis. à v. 1. II. Modus pœnitentiæ veræ præscriptus. à v. 6. III. Redargutio et comminatio pœnæ. à v. 16.*

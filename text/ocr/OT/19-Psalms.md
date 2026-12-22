@@ -31,118 +31,118 @@ Quare tumultuatæ sunt gentes, et populi meditati vanitatem?
 ## PSALM. III.
 *Preces sunt hominis (1) hostibus et adversitatibus, sicut David olim, circumdati. à v. 1. Sed (2) DEO confidentis, et ad Eum clamantis. à v. 3. Adeóque (3) sub scuto eius securi et gloriantis. à v. 6.*
 PSalmus; Davidis; cùm hic fugeret coràm Abschalomo, filio suo.
-2. DOMINE! quantopere multiplicati sunt hostes mei? (quàm) multi (sunt) insurgentes contra me?
-3. (Quàm) multi (sunt) dicentes de anima mea; non (est) salus illi in DEO? Selah.
-4. Veruntamen Tu DOMINE (es) scutum pro me; gloria mea, et Erigens caput meum.
-5. Voce mea ad DOMINUM clamo: qui exaudit me de monte Sanctitatis Suæ. Selah.
-6. (Imò) ego cubabo (securus,) et dormiam, (et) expergiscar (in tempore:) nam DOMINUS sustentabit me (intereà.)
-7. (Quare) non timebo mihi à myriadibus populi; qui circumcirca posuerint se contra me.
-8. (Dicam verò;) Surge, DOMINE; serva me, DEUS mi: quia percuties omnes hostes meos maxillam, dentes impiorum confringes.
-9. DOMINI (enim est) salus; (et) super populum Tuum benedictio Tua. Selah.
+1. DOMINE! quantopere multiplicati sunt hostes mei? (quàm) multi (sunt) insurgentes contra me?
+2. (Quàm) multi (sunt) dicentes de anima mea; non (est) salus illi in DEO? Selah.
+3. Veruntamen Tu DOMINE (es) scutum pro me; gloria mea, et Erigens caput meum.
+4. Voce mea ad DOMINUM clamo: qui exaudit me de monte Sanctitatis Suæ. Selah.
+5. (Imò) ego cubabo (securus,) et dormiam, (et) expergiscar (in tempore:) nam DOMINUS sustentabit me (intereà.)
+6. (Quare) non timebo mihi à myriadibus populi; qui circumcirca posuerint se contra me.
+7. (Dicam verò;) Surge, DOMINE; serva me, DEUS mi: quia percuties omnes hostes meos maxillam, dentes impiorum confringes.
+8. DOMINI (enim est) salus; (et) super populum Tuum benedictio Tua. Selah.
 
 ## PSALM. IV.
 *Preces (1) hominis iusti contra suos in affictione contemtores. v. 2. 3. quos (2) ad pœnitentiam, et meliora hortatur. à v. 4. contra (3) eos renuentes confidit tamen, in DEO se securum fore. à v. 7.*
 PRæfecto (Musices;) super Neginoth; Psalmus; Davidis.
-2. Quum clamavero, responde mihi, DEUS iustitiæ meæ; in angustia da latitudinem mihi; miserere mei, et audi preces meas.
-3. (At ô) filii viri (superbi,) quousque (erit vobis) gloria mea in ignominia? amabitis vanum? quæretis mendacium? Selah.
-4. Agnoscite potius, quòd mirabilem faciat DOMINUS sanctum Ipsi (me;) DOMINUS exaudiat, cùm clamo ad Ipsum.
-5. Commovemini, et ne peccate: loquimini cum corde vestro super cubili vestro; et acquiescite. Selah.
-6. Sacrificate sacrificia iustitiæ; et confidite super DOMINO.
-7. (Sed) multi (sunt) dicentes; quis ostendet nobis bonum? Tolle (ergò) super nos lucem facierum Tuarum, DOMINE.
-8. Das (enim) gaudium in corde meo (magnum) præ tempore, (quo) frumentum eorum et mustum eorum multiplicantur.
-9. (Unde) in pace simul cubo, et dormio: nam Tu, DOMINE, solus (es, qui) securum me habitare facis (bonâ conscientia.)
+1. Quum clamavero, responde mihi, DEUS iustitiæ meæ; in angustia da latitudinem mihi; miserere mei, et audi preces meas.
+2. (At ô) filii viri (superbi,) quousque (erit vobis) gloria mea in ignominia? amabitis vanum? quæretis mendacium? Selah.
+3. Agnoscite potius, quòd mirabilem faciat DOMINUS sanctum Ipsi (me;) DOMINUS exaudiat, cùm clamo ad Ipsum.
+4. Commovemini, et ne peccate: loquimini cum corde vestro super cubili vestro; et acquiescite. Selah.
+5. Sacrificate sacrificia iustitiæ; et confidite super DOMINO.
+6. (Sed) multi (sunt) dicentes; quis ostendet nobis bonum? Tolle (ergò) super nos lucem facierum Tuarum, DOMINE.
+7. Das (enim) gaudium in corde meo (magnum) præ tempore, (quo) frumentum eorum et mustum eorum multiplicantur.
+8. (Unde) in pace simul cubo, et dormio: nam Tu, DOMINE, solus (es, qui) securum me habitare facis (bonâ conscientia.)
 
 ## PSALM. V.
 *Preces hominis fidelis (1) pro exauditione orantis. v. 2. quia (2) oret non ut homo impius; pius, nec gloriabundus in sua iustitia; sed fidens bonitate DEI. v. 5. Nec (3) petat vana, sed ductum verbi DEI, contra mendacia hominum huius mundi. v. 9. Quibus propterea mala; piis autem bona precatur. v. 11.*
 <!-- p. 729 | phys 753 | good -->
 Præfecto (Musices;) super Nechiloth; Psalmus; Davidis.
-2. Verba mea attende, DOMINE: intellige meditationem meam.
-3. Audi vocem clamoris mei, Rex mi, et DEUS mi: quum ad Te oravero.
-4. (Ergò) DOMINE, manè audies vocem meam: manè (enim) disponam me Tibi, et speculabor.
-5. Non enim DEUS, approbans impietatem Tu (es;) non manebit apud Te malus.
-6. Non consistent gloriabundi coràm oculis Tuis: odisti omnes operatores iniquitatis.
-7. Perdes loquentes mendacium; virum sanguinum et doli abominabitur DOMINUS.
-8. Ego verò in multitudine misericordiæ Tuæ veniam (in) domum Tuam; incurvabo me versùs templum sanctitatis Tuæ in timore Tui.
-9. (Precans;) DOMINE duc me in iustitia Tua, propter inimicos meos; dirige coràm me viam Tuam.
-10. Nam non (est) in ore cuiusque (eorum) certum: medium eorum (sunt) perditiones: sepulchrum apertum guttur eorum (est:) linguâ suâ blandiuntur.
-11. (Ideò) reos eos perage, DEUS; cadant de consiliis suis; propter multitudinem prævaricationum eorum impelle eos; quia rebellant contra Te.
-12. Lætentur verò omnes confidentes in Te; in æternum iubilent, et protegas eos: ut exultent in Te amantes Nomen Tuum.
-13. Tu enim benedices iusto, DOMINE, sicut clypeo beneplacito circundabis eos.
+1. Verba mea attende, DOMINE: intellige meditationem meam.
+2. Audi vocem clamoris mei, Rex mi, et DEUS mi: quum ad Te oravero.
+3. (Ergò) DOMINE, manè audies vocem meam: manè (enim) disponam me Tibi, et speculabor.
+4. Non enim DEUS, approbans impietatem Tu (es;) non manebit apud Te malus.
+5. Non consistent gloriabundi coràm oculis Tuis: odisti omnes operatores iniquitatis.
+6. Perdes loquentes mendacium; virum sanguinum et doli abominabitur DOMINUS.
+7. Ego verò in multitudine misericordiæ Tuæ veniam (in) domum Tuam; incurvabo me versùs templum sanctitatis Tuæ in timore Tui.
+8. (Precans;) DOMINE duc me in iustitia Tua, propter inimicos meos; dirige coràm me viam Tuam.
+9. Nam non (est) in ore cuiusque (eorum) certum: medium eorum (sunt) perditiones: sepulchrum apertum guttur eorum (est:) linguâ suâ blandiuntur.
+10. (Ideò) reos eos perage, DEUS; cadant de consiliis suis; propter multitudinem prævaricationum eorum impelle eos; quia rebellant contra Te.
+11. Lætentur verò omnes confidentes in Te; in æternum iubilent, et protegas eos: ut exultent in Te amantes Nomen Tuum.
+12. Tu enim benedices iusto, DOMINE, sicut clypeo beneplacito circundabis eos.
 
 ## PSALM. VI.
 *Preces hominis in angustia hostium, et conscientiæ constituti: quam (1) gravissimam describit. v. 3. 4. 7. 8. (2) deprecatur. v. 2. 3. 5. Et (3) se exauditum credens, contra hostes gloriatur. v. 9. sqq.*
 Præfecto (Musices;) in Neginoth, super octava; Psalmus; Davidis.
-2. DOMINE, ne in ira Tua corripe me; et ne in excandescentia Tua castiga me.
-3. Miserere mei, DOMINE, quia languidus ego; (ideò) sana me, DOMINE, quia perturbata sunt ossa mea:
-4. Et anima mea perturbata est valdè. Tu ergò, DOMINE, quousque?
-5. Revertere, (quæso,) DOMINE, eripe animam meam; serva me propter misericordiam Tuam.
-6. Non enim in morte (est) memoria Tui: in inferno quis confitebitur Tibi?
-7. Fessus sum anhelitu meo: lavo per totam noctem lectum meum; lachrymâ meâ cubile meum liquefacio:
-8. Contabuit præ indignatione oculus meus; inveteravit inter omnes hostes meos.
-9. Recedite à me, omnes operatores iniquitatis: quia audivit DOMINUS vocem fletus mei:
-10. Audivit DOMINUS precationem meam; DOMINUS preces meas accipiet.
-11. Pudesient, et perturbabuntur valdè omnes hostes mei; revertentur, pudesient subitò.
+1. DOMINE, ne in ira Tua corripe me; et ne in excandescentia Tua castiga me.
+2. Miserere mei, DOMINE, quia languidus ego; (ideò) sana me, DOMINE, quia perturbata sunt ossa mea:
+3. Et anima mea perturbata est valdè. Tu ergò, DOMINE, quousque?
+4. Revertere, (quæso,) DOMINE, eripe animam meam; serva me propter misericordiam Tuam.
+5. Non enim in morte (est) memoria Tui: in inferno quis confitebitur Tibi?
+6. Fessus sum anhelitu meo: lavo per totam noctem lectum meum; lachrymâ meâ cubile meum liquefacio:
+7. Contabuit præ indignatione oculus meus; inveteravit inter omnes hostes meos.
+8. Recedite à me, omnes operatores iniquitatis: quia audivit DOMINUS vocem fletus mei:
+9. Audivit DOMINUS precationem meam; DOMINUS preces meas accipiet.
+10. Pudesient, et perturbabuntur valdè omnes hostes mei; revertentur, pudesient subitò.
 
 ## PSALM. VII.
 *Preces Davidis, et cuiusque innocentis contra hostes persecutores, in quibus (1) suam innocentiam docet. à v. 4. (2) restitutionem suam petit. v. 7. 8. (3) Iustitiam DEI appellat. v. 9. 10. quam sibi scutum. v. 11. hostibus gravissimam non pœnitentibus fore, certus est. à v. 12. adeò ut (4) gratias illi agat. v. ult.*
 <!-- p. 730 | phys 754 | good -->
 SChiggaion; Davidis, quod cecinit DOMINO, propter verba Kuschi, Beniaminitæ.
-2. DOMINE, Deus mi, in Te confisus sum: serva (itaque) me ab omnibus persecutoribus meis, et eripe me:
-3. Ne rapiant sicut leo animam meam: discerpens (sit,) sed non eripiens.
-4. DOMINE, Deus mi, si feci hoc; si est perversitas in manibus meis;
-5. Si retribui pacifico mecum malum; aut dispoliavi (vel) hostem meum temerè:
-6. Persequatur hostis animam meam, assequaturque; et conculcet in terram vitam meam: gloriamque meam in pulvere habitare faciat. Selah.
-7. Surge (ergò,) DOMINE, in ira Tua; effer Te in excandescentiis contra hostes meos; et excita Te (veniendo) ad me, (qui) iudicium præcepisti.
-8. Congregatio enim populorum circumdat Te: ideò contra eam in altum revertere.
-9. DOMINUS iudicabit populos: Iudica (ergò) me, DOMINE, iuxta iustitiam meam, et iuxta integritatem meam, (quæ est) super me.
-10. Consumatur, quæso, malum impiorum; confirma autem iustum: nam qui probas corda et renes, DEUS (es) iustus.
-11. Scutum (itaque) meum super DEO (est) servante rectos corde.
-12. DEUS, (inquam, est) Iudex iustus; et DEUS indignans (malo) in toto die.
-13. Si non reversus fuerit, gladium Suum acuit; arcum Suum tetendit, et direxit eum.
-14. Præparavitque Sibi vasa mortis; tela Sua ardentia fecit.
-15. En (ergò!) concipiet (impius) iniquitatem, sed gravidus erit labore, parietque mendacium.
-16. Foveam fodit, effoditque eam; sed cadet in foveam, (quam) fecit.
-17. Revertetur labor eius in caput eius; et super verticem eius violentia eius descendet.
-18. Confitebor (itaque) DOMINO iuxta iustitiam Ipsius; et cantabo Nomen DOMINI Altissimi.
+1. DOMINE, Deus mi, in Te confisus sum: serva (itaque) me ab omnibus persecutoribus meis, et eripe me:
+2. Ne rapiant sicut leo animam meam: discerpens (sit,) sed non eripiens.
+3. DOMINE, Deus mi, si feci hoc; si est perversitas in manibus meis;
+4. Si retribui pacifico mecum malum; aut dispoliavi (vel) hostem meum temerè:
+5. Persequatur hostis animam meam, assequaturque; et conculcet in terram vitam meam: gloriamque meam in pulvere habitare faciat. Selah.
+6. Surge (ergò,) DOMINE, in ira Tua; effer Te in excandescentiis contra hostes meos; et excita Te (veniendo) ad me, (qui) iudicium præcepisti.
+7. Congregatio enim populorum circumdat Te: ideò contra eam in altum revertere.
+8. DOMINUS iudicabit populos: Iudica (ergò) me, DOMINE, iuxta iustitiam meam, et iuxta integritatem meam, (quæ est) super me.
+9. Consumatur, quæso, malum impiorum; confirma autem iustum: nam qui probas corda et renes, DEUS (es) iustus.
+10. Scutum (itaque) meum super DEO (est) servante rectos corde.
+11. DEUS, (inquam, est) Iudex iustus; et DEUS indignans (malo) in toto die.
+12. Si non reversus fuerit, gladium Suum acuit; arcum Suum tetendit, et direxit eum.
+13. Præparavitque Sibi vasa mortis; tela Sua ardentia fecit.
+14. En (ergò!) concipiet (impius) iniquitatem, sed gravidus erit labore, parietque mendacium.
+15. Foveam fodit, effoditque eam; sed cadet in foveam, (quam) fecit.
+16. Revertetur labor eius in caput eius; et super verticem eius violentia eius descendet.
+17. Confitebor (itaque) DOMINO iuxta iustitiam Ipsius; et cantabo Nomen DOMINI Altissimi.
 
 ## PSALM. IIX.
 *Prophetia Davidis est: in qua Ecclesia DEI DEUM suum laudat, quòd in N. T. nomen Suum per Christum et Evangelium gloriosum reddiderit: dum inprimis Christum post breve exinanitionis tempus super omnia manuum suarum opera exaltaverit.*
 PRæfecto (Musices;) super Gitthith (instrumento:) Psalmus, (qui) Davidi.
-2. DOMINE, Domine noster, quàm magnificum (est) Nomen Tuum in universa terra: cuius dare honorem (est) super cœlo.
-3. Ex ore infantium et lactentium fundasti robur propter inimicos Tuos; ut cessare facias hostem et vindictæ cupidum.
-4. Quando adspicio cœlos Tuos, opus digitorum Tuorum; Lunam et stellas, quas præparasti:
-5. (Admirabundus dico;) Quid (est) homo; quòd recordaris eius? Et filius hominis, quòd visitas eum?
-6. Carere quidem eum fecisti paululum præ Angelis: sed (mox) gloria et honore coronasti eum.
-7. Dominari fecisti eum super
+1. DOMINE, Domine noster, quàm magnificum (est) Nomen Tuum in universa terra: cuius dare honorem (est) super cœlo.
+2. Ex ore infantium et lactentium fundasti robur propter inimicos Tuos; ut cessare facias hostem et vindictæ cupidum.
+3. Quando adspicio cœlos Tuos, opus digitorum Tuorum; Lunam et stellas, quas præparasti:
+4. (Admirabundus dico;) Quid (est) homo; quòd recordaris eius? Et filius hominis, quòd visitas eum?
+5. Carere quidem eum fecisti paululum præ Angelis: sed (mox) gloria et honore coronasti eum.
+6. Dominari fecisti eum super
 <!-- p. 731 | phys 755 | good -->
 per opera manuum Tuarum: omnia posuisti sub pedes eius.
-8. Gregem et armenta omnia; etiamque bestias agrorum.
-9. Avem cœli, et pisces maris; (omnem) transeuntem vias marium.
-10. DOMINE, Domine noster, quàm magnificum (est) Nomen Tuum in universa terra.
+7. Gregem et armenta omnia; etiamque bestias agrorum.
+8. Avem cœli, et pisces maris; (omnem) transeuntem vias marium.
+9. DOMINE, Domine noster, quàm magnificum (est) Nomen Tuum in universa terra.
 
 ## PSALM. IX.
 *Psalmus Davidis est. In quo confitetur (1) seu gratias agit DEO pro hostium suorum aversione. à v. 2. (2) Simile DEI iudicium iustum orbi et piis promittit. à v. 8. Cui (3) propterea confiteri debeant. à v. 12. Cùm contra (4) omnes impios perditurus sit malè. à v. 16.*
 Præfecto (Musices;) super Muth-Labben; Psalmus; Davidis.
-2. Confitebor DOMINO in toto corde meo: enarrabo omnia mirabilia Tua.
-3. Gaudebo et exultabo in Te: cantabo Nomini Tuo, Altissime.
-4. Pro eo, quòd reversi sunt hostes mei retrò, impegerunt, et perierunt coràm Te.
-5. Fecisti enim iudicium meum, et causam meam: sedisti super throno iudex iustitiæ.
-6. Increpasti gentes, perdidisti impium: nomen eorum delevisti in perpetuum et æternum.
-7. (Quod ad) hostes; consumti sunt gladii in perpetuum; urbesque evertisti: periit memoria illorum ipsorum.
-8. At DOMINUS in æternum manebit: præparavit ad iudicium thronum Suum.
-9. Idemque iudicabit orbem in iustitia: iudicabit populos in rectitudinibus.
-10. Erit enim DOMINUS propugnaculum contrito; propugnaculum in tempora (iusta) in angustia.
-11. Unde confident in Te scientes Nomen Tuum: quòd non deseras quærentes Te, DOMINE.
-12. Cantate DOMINO, habitanti in Ziione: annuntiate inter gentes opera Eius.
-13. Quia (est) quærens sanguines; eorum recordatur: Non obliviscitur clamoris miserorum.
-14. (Dicentium;) Miserere mei, DOMINE, vide miseriam meam ab osoribus meis; qui extollis me è portis mortis:
-15. Ut enumerem omnes laudes Tuas in portis filiæ Ziionis; exultem in salute Tua.
-16. (Contrà) submersæ sunt gentes in fovea, (quam) fecerunt; in reti, quod absconderunt, captus est pes earum.
-17. Notus factus est DOMINUS iudicio, (quod) fecit; (dum) per opus manuum suarum illaqueatus est impius: (in) memoriale. Selah.
-18. (Quòd) reversuri sint impii in infernum; omnes gentes obliviscentes DEUM:
-19. Non enim in perpetuum oblivioni tradetur egenus; (aut) spes miserorum peribit in æternum.
-20. Surge (itaque) DOMINE; ne invalescat homo; iudicentur (verò) gentes coràm Te.
-21. Inice, DOMINE, timorem illis, (ut) agnoscant gentes, (quòd) homo illi. Selah.
+1. Confitebor DOMINO in toto corde meo: enarrabo omnia mirabilia Tua.
+2. Gaudebo et exultabo in Te: cantabo Nomini Tuo, Altissime.
+3. Pro eo, quòd reversi sunt hostes mei retrò, impegerunt, et perierunt coràm Te.
+4. Fecisti enim iudicium meum, et causam meam: sedisti super throno iudex iustitiæ.
+5. Increpasti gentes, perdidisti impium: nomen eorum delevisti in perpetuum et æternum.
+6. (Quod ad) hostes; consumti sunt gladii in perpetuum; urbesque evertisti: periit memoria illorum ipsorum.
+7. At DOMINUS in æternum manebit: præparavit ad iudicium thronum Suum.
+8. Idemque iudicabit orbem in iustitia: iudicabit populos in rectitudinibus.
+9. Erit enim DOMINUS propugnaculum contrito; propugnaculum in tempora (iusta) in angustia.
+10. Unde confident in Te scientes Nomen Tuum: quòd non deseras quærentes Te, DOMINE.
+11. Cantate DOMINO, habitanti in Ziione: annuntiate inter gentes opera Eius.
+12. Quia (est) quærens sanguines; eorum recordatur: Non obliviscitur clamoris miserorum.
+13. (Dicentium;) Miserere mei, DOMINE, vide miseriam meam ab osoribus meis; qui extollis me è portis mortis:
+14. Ut enumerem omnes laudes Tuas in portis filiæ Ziionis; exultem in salute Tua.
+15. (Contrà) submersæ sunt gentes in fovea, (quam) fecerunt; in reti, quod absconderunt, captus est pes earum.
+16. Notus factus est DOMINUS iudicio, (quod) fecit; (dum) per opus manuum suarum illaqueatus est impius: (in) memoriale. Selah.
+17. (Quòd) reversuri sint impii in infernum; omnes gentes obliviscentes DEUM:
+18. Non enim in perpetuum oblivioni tradetur egenus; (aut) spes miserorum peribit in æternum.
+19. Surge (itaque) DOMINE; ne invalescat homo; iudicentur (verò) gentes coràm Te.
+20. Inice, DOMINE, timorem illis, (ut) agnoscant gentes, (quòd) homo illi. Selah.
 
 ## PSALM. X.
 *Preces Ecclesiæ contra impios suos, et miserorum piorum persecutores. Quorum (1) insolentiam, blasphemias et fraudes prolixè describit. à v. 2. contra quæ (2) DEUM invocat. v. 1. 12. sqq. Et (3) exauditione precum, et interitu persecutorum se et miseros consolatur. à v. 16.*
@@ -180,23 +180,24 @@ PRæfecto (Musices;) Davidis. In DOMINO confisus sum: quomodo (ergò) dicitis an
 *Est Psalmus I. querela Ecclesiæ, tùm de paucitate piorum; tùm de multitudine falsorum doctorum. v. 2. 3. II. Preces eiusdem contra eiusmodi falsos doctores, ut excindantur: miseri autem pii iuxta promissiones serventur. à v. 4.*
 <!-- p. 733 | phys 757 | good -->
 PRæfecto (Musices;) super Scheminith; Psalmus; Davidis.
-2. Salutem præsta, DOMINE, nam consumtus est pius: quia defecerunt fidelitates à filiis hominis.
-3. Vanitatem loquuntur vir cum socio suo; labio blanditiarum in corde et corde loquuntur.
-4. (Sed) excindet DOMINUS omnia labia blanditiarum, linguam loquentem magna.
-5. Qui dicunt; linguâ nostrâ prævalebimus; labia nostra nobiscum (stabunt,) quis Dominus nobis?
-6. (Nam) ob devastationem miserorum, ob gemitum egenorum iam surgam, dicit DOMINUS; ponam in salute (eum,) quem exufflat (impius.)
-7. Sermones DOMINI (in promissionibus) sermones (sunt) puri, (sicut) argentum conflatum in catino terræ, purificatum septies.
-8. (Unde) Tu, DOMINE, custodies eos (miseros,) servabis quemque à generatione hac in æternum.
-9. Circumcirca impii vagabuntur, quando efferent se vilitates apud filios hominis.
+1. Salutem præsta, DOMINE, nam consumtus est pius: quia defecerunt fidelitates à filiis hominis.
+2. Vanitatem loquuntur vir cum socio suo; labio blanditiarum in corde et corde loquuntur.
+3. (Sed) excindet DOMINUS omnia labia blanditiarum, linguam loquentem magna.
+4. Qui dicunt; linguâ nostrâ prævalebimus; labia nostra nobiscum (stabunt,) quis Dominus nobis?
+5. (Nam) ob devastationem miserorum, ob gemitum egenorum iam surgam, dicit DOMINUS; ponam in salute (eum,) quem exufflat (impius.)
+6. Sermones DOMINI (in promissionibus) sermones (sunt) puri, (sicut) argentum conflatum in catino terræ, purificatum septies.
+7. (Unde) Tu, DOMINE, custodies eos (miseros,) servabis quemque à generatione hac in æternum.
+8. Circumcirca impii vagabuntur, quando efferent se vilitates apud filios hominis.
 
 ## PSALM. XIII.
 *Psalmus de Christo loquitur: habetque I. Christi passionem et tentationem. à v. 1. II. Sub tentatione et passione Orationem. à v. 4. III. Sub passione consolationem. v. 6.*
 PRæcentori; Psalmus; Davidis.
-2. Quousque, ô DOMINE, oblivisceris mei (quasi in) æternum? quousque occultabis facies Tuas à me?
-3. Quousque disponam consilia in anima mea? mœrorem in corde meo diu? quousque exaltabit se hostis meus super me?
-4. Respice, exaudi me, ô DOMINE, Deus mi! Illumina oculos meos; ne fortè dormiam mortem:
-5. Ne forte dicat hostis meus; prævalui illi: (et) inimici mei lætentur, quòd dimovear.
-6. Ego tamen in misericordia Tua confisus sum: lætatur cor meum in salute Tuâ: cantabo DOMINO; quia retribuit mihi.
+1. Quousque, ô DOMINE, oblivisceris mei (quasi in) æternum? quousque occultabis facies Tuas à me?
+2. Quousque disponam consilia in anima mea? mœrorem in corde meo diu? quousque exaltabit se hostis meus super me?
+3. Respice, exaudi me, ô DOMINE, Deus mi! Illumina oculos meos; ne fortè dormiam mortem:
+4. Ne forte dicat hostis meus; prævalui illi: (et) inimici mei lætentur, quòd dimovear.
+5. Ego tamen in misericordia Tua confisus sum: lætatur cor meum in salute Tuâ:
+6. cantabo DOMINO; quia retribuit mihi.
 
 ## PSALM. XIV.
 *Est in hoc Psalmo I. Universalis humani generis per lapsum Adami descriptio. à v. 1. II. Redargutio falsorum doctorum seducentium. à v 4. III. Piorum desiderium adventus Christi. v. ult.*
@@ -252,185 +253,185 @@ Precatio; Davidis. Exaudi, DOMINE, iustitiam; attende ad clamorem meum; adverte 
 ## PSALM. XIIX.
 *Psalmus hic ita de Davide agit, ut nobis semen Davidis Christum repræsentet. Habet autem I. Exauditionem precantis in eo. à v. 1. II. Liberationem eiusdem ex omni angustia. à v. 8. III. Retributionem integritatis. à v. 21. IV. Conservationem et defensionem in officio. à v. 33. V. Gratiarum actionem et glorificationem. à v. 47.*
 Præfecto (Musices;) servi DOMINI, Davidis; qui locutus est DOMINO verba Cantici huius; in die, (quo) eripuit DOMINUS illum è manu omnium hostium illius, inprimis è manu Schaulis.
-2. Dixit ergò; Diligam Te, DOMINE, robur meum.
-3. DOMINUS (enim est) petra mea, et propugnaculum meum, et ereptor meus; DEUS meus, rupes mea, in qua confido; scutum meum, et cornu salutis meæ, refugium meum.
-4. Laudatum invocabo DOMINUM: tùm ab hostibus meis servabor (liberabor.)
-5. Circumdederunt (quidem enim) me funes mortis: et torrentes Belialis terruerunt me.
-6. Funes inferni circumdederunt me: prævenerunt me laquei mortis.
-7. (Sed) quum angustia mihi (esset,) invocavi DOMINUM, et ad DEUM meum clamavi: (qui) audivit de templo Suo vocem meam; et clamor meus ante Ipsum venit in aures Ipsius.
-8. Unde commota est, et contremuit terra, et fundamenta montium trepidarunt, et comoverunt se, quando exarsit Illi (ira.)
-9. Ascendit (enim) fumus in naso Eius, et ignis ex ore Eius comedit: prunæ arserunt ex Eo.
-10. Et inclinavit cœlum, atque descendit; caligoque (fuit) sub pedibus Eius.
-11. Equitavitque super Cherubo, et (sic) volavit; ac vectus est super alis venti.
-12. Posuit tenebras latibulum Suum;
+1. Dixit ergò; Diligam Te, DOMINE, robur meum.
+2. DOMINUS (enim est) petra mea, et propugnaculum meum, et ereptor meus; DEUS meus, rupes mea, in qua confido; scutum meum, et cornu salutis meæ, refugium meum.
+3. Laudatum invocabo DOMINUM: tùm ab hostibus meis servabor (liberabor.)
+4. Circumdederunt (quidem enim) me funes mortis: et torrentes Belialis terruerunt me.
+5. Funes inferni circumdederunt me: prævenerunt me laquei mortis.
+6. (Sed) quum angustia mihi (esset,) invocavi DOMINUM, et ad DEUM meum clamavi: (qui) audivit de templo Suo vocem meam; et clamor meus ante Ipsum venit in aures Ipsius.
+7. Unde commota est, et contremuit terra, et fundamenta montium trepidarunt, et comoverunt se, quando exarsit Illi (ira.)
+8. Ascendit (enim) fumus in naso Eius, et ignis ex ore Eius comedit: prunæ arserunt ex Eo.
+9. Et inclinavit cœlum, atque descendit; caligoque (fuit) sub pedibus Eius.
+10. Equitavitque super Cherubo, et (sic) volavit; ac vectus est super alis venti.
+11. Posuit tenebras latibulum Suum;
 <!-- p. 736 | phys 760 | good -->
 circuitus Suos tentorium
 Suum: tenebræ aquarum (erant) nubes cœlorum.
-13. A splendore, (qui) ante Ipsum,
+12. A splendore, (qui) ante Ipsum,
 nubes Eius transierunt; (à) grandine, et prunis ignis.
-14. Tonavit enim in cœlis DOMINUS; et altissimus dedit vocem Suam, grandinem et prunas ignis:
-15. Ita ut miserit tela Sua, et disperserit illos; et fulmina multa, conturbaveritque illos.
-16. Tùm apparuerunt alvei aquarum, et revelata sunt fundamenta orbis, ab increpatione Tua, DOMINE,
+13. Tonavit enim in cœlis DOMINUS; et altissimus dedit vocem Suam, grandinem et prunas ignis:
+14. Ita ut miserit tela Sua, et disperserit illos; et fulmina multa, conturbaveritque illos.
+15. Tùm apparuerunt alvei aquarum, et revelata sunt fundamenta orbis, ab increpatione Tua, DOMINE,
 à flatu spiritus nasi Tui.
-17. (Sic) misit de alto, (et) eripuit
+16. (Sic) misit de alto, (et) eripuit
 me; extraxit me ex aquis multis.
-18. Liberavit me ab hoste meo
+17. Liberavit me ab hoste meo
 forti; et ab osoribus meis, quando
 validiores fuerunt me.
-19. (Quive) prævenerunt me in die
+18. (Quive) prævenerunt me in die
 perniciei meæ; sed fuit DOMINUS
 in fulcimentum mihi:
-20. Eduxitque me in latitudinem; (ac)
+19. Eduxitque me in latitudinem; (ac)
 eripuit me; quia benè placebam Ipsi.
-21. (Nimirum) retribuit mihi DOMINUS iuxta iustitiam meam; iuxta puritatem manuum mearum reddit mihi.
-22. Quia custodivi vias DOMINI;
+20. (Nimirum) retribuit mihi DOMINUS iuxta iustitiam meam; iuxta puritatem manuum mearum reddit mihi.
+21. Quia custodivi vias DOMINI;
 et non impiè egi contra DEUM meum.
-23. Sed omnia iudicia Eius (sunt)
+22. Sed omnia iudicia Eius (sunt)
 coràm me; et statuta Eius non removeo à me.
-24. Ut sim integer cum Ipso: et
+23. Ut sim integer cum Ipso: et
 caveam mihi ab iniquitate meâ.
-25. Ideò (inquam) reddidit DOMINUS mihi iuxta iustitiam meam; iuxta puritatem manuum mearum coràm oculis Ipsius.
-26. (Nam) cum sancto sanctè Te
+24. Ideò (inquam) reddidit DOMINUS mihi iuxta iustitiam meam; iuxta puritatem manuum mearum coràm oculis Ipsius.
+25. (Nam) cum sancto sanctè Te
 geris; cum viro integro integrum Te
 præbes;
-27. Cum puro purum Te præstas:
+26. Cum puro purum Te præstas:
 sed cum perverso ut cum perverso
 certas.
-28. Tu enim populum miserum
+27. Tu enim populum miserum
 servas: at oculos altos humilias.
-29. Unde Tu (etiam) illuminas lucernam meam (miseri:) DOMINUS
+28. Unde Tu (etiam) illuminas lucernam meam (miseri:) DOMINUS
 DEUS meus splendere facit tenebras
 meas.
-30. Adeò ut Tecum contundam
+29. Adeò ut Tecum contundam
 turmam (hostilem,) et cum DEO meo
 transiliam murum.
-31. (Quod enim ad) DEUM; integra
+30. (Quod enim ad) DEUM; integra
 (est) via Eius; sermo DOMINI purgatus: scutum (est) Ille omnibus confidentibus in Eo.
-32. Quis namque DEUS (est) præter DOMINUM? aut quæ petra (est,)
+31. Quis namque DEUS (est) præter DOMINUM? aut quæ petra (est,)
 nisi DEUS noster?
-33. DEUS (est,) qui me accingit
+32. DEUS (est,) qui me accingit
 robore; et dat integram viam meam:
-34. Qui similes facit pedes meos,
+33. Qui similes facit pedes meos,
 sicut cervarum; et super excelsa mea
 collocat me:
-35. Qui docet manus meas bellum; ut demittat se arcus æneus (super) brachia mea.
-36. Dasque mihi (ô DEUS) scutum
+34. Qui docet manus meas bellum; ut demittat se arcus æneus (super) brachia mea.
+35. Dasque mihi (ô DEUS) scutum
 salutis Tuæ, et dextera Tua sustentat
 me; atque afflictio Tua magnum me
 facit.
-37. Amplos facis gressus meos subter me; nec vacillant malleoli mei:
-38. (Ita ut) persequar hostes meos,
+36. Amplos facis gressus meos subter me; nec vacillant malleoli mei:
+37. (Ita ut) persequar hostes meos,
 et comprehendam eos; nec revertar,
 usque dum consumsero eos:
-39. Percussero eos, ut resurgere
+38. Percussero eos, ut resurgere
 non possint; ceciderint sub pedes
 meos.
-40. Accinges itaque me robore ad
+39. Accinges itaque me robore ad
 bellum; incurvabis insurgentes contra me, sub me;
-41. Dabisque mihi hostes meos
+40. Dabisque mihi hostes meos
 (in) tergum, (h.e. in fugam;) utque
 osores meos excindam.
-42. Clamabunt (quidem,) sed non
+41. Clamabunt (quidem,) sed non
 (erit) servans; ad(que) DOMINUM, sed
 non respondebit illis.
-43. Unde conteram eos, (ut sint)
+42. Unde conteram eos, (ut sint)
 <!-- p. 737 | phys 761 | good -->
 sicut pulvis coram faciebus venti; sicut cœnum platearum attenuabo eos.
-44. Liberabis me à contentionibus populi; pones me in caput gentium: populus, (quem) non noveram, servient mihi.
-45. Ad auditum auris obedient mihi; filii alienigenæ adblandientur mihi.
-46. Filii alienigenæ decidunt; et cohorrescunt è claustris suis.
-47. Vivus DOMINUS, et benedicta petra mea: et exaltabitur DEUS salutis meæ.
-48. DEUS, qui dat ultiones mihi: et coërcet populos sub me:
-49. Qui liberat me ab hostibus meis; etiam ex insurgentibus contra me exaltabis me; à viro violentiæ eripies me.
-50. Proptereà confitebor Tibi in gentibus, ô DOMINE: et Nomini Tuo canam.
-51. Qui magnas facit salutes Regis Sui; facitque misericordiam uncto Suo; Davidi et semini eius usque in seculum.
+43. Liberabis me à contentionibus populi; pones me in caput gentium: populus, (quem) non noveram, servient mihi.
+44. Ad auditum auris obedient mihi; filii alienigenæ adblandientur mihi.
+45. Filii alienigenæ decidunt; et cohorrescunt è claustris suis.
+46. Vivus DOMINUS, et benedicta petra mea: et exaltabitur DEUS salutis meæ.
+47. DEUS, qui dat ultiones mihi: et coërcet populos sub me:
+48. Qui liberat me ab hostibus meis; etiam ex insurgentibus contra me exaltabis me; à viro violentiæ eripies me.
+49. Proptereà confitebor Tibi in gentibus, ô DOMINE: et Nomini Tuo canam.
+50. Qui magnas facit salutes Regis Sui; facitque misericordiam uncto Suo; Davidi et semini eius usque in seculum.
 
 ## PSALM. XIX.
 *Psalmus hic Prophetia est de Evangelio sub Novo Testamento prædicando. Partes eius tres. I. Encomium Ecclesiæ N. T. Evangelium sub Christo prædicantis. à v. 2. II. Evangelii prædicandi commendatio. à v. 8. III. Usus et fructus Evangelii. à v. 12.*
 Præfecto (Musices;) Psalmus; Davidi (Davidis.)
-2. Cœli enumerant gloriam DEI: et opus manuum Eius annuntiat firmamentum.
-3. Dies diei profert sermonem; et nox nocti indicat scientiam.
-4. Non (est) sermo, neque (sunt) verba: (ubi) non (est) audita vox eorum.
-5. In omnem terram exivit linea eorum; et in finem orbis verba eorum; Soli posuit tentorium in iis.
-6. Et hic (est) sicut sponsus exiens è conclavi suo: gaudet sicut Heros ad currendum viam.
-7. A fine cœlorum (est) exitus eius; et circuitio eius ad fines eorum: nec (est) occultatus à calore eius.
-8. Lex DOMINI (est) perfecta, recreans animam: testimonium DOMINI firmum (est,) sapientem reddens simplicem.
-9. Mandata DOMINI recta (sunt,) lætificantia cor: præceptum DOMINI purum (est,) illuminans oculos.
-10. Timor DOMINI mundus (est,) permanens in æternum: iudicia DOMINI veritas (sunt,) iusta sunt simul.
-11. Desiderabilia præ auro, et præ obryzo multo, et dulcia præ melle, et stillatione favorum.
-12. Etiam servus Tuus monetur per ea: in custodiendo ea commodum multum.
-13. Errores quis intelligit? ab occultis munda me.
-14. Etiam à superbis prohibe servum Tuum, ut non dominentur in me: (quia) tùm perfectus, et mundus ero à prævaricatione multa.
-15. Sint in beneplacitum sermones oris mei, et meditatio cordis mei coràm Te, ô DOMINE, petra mea, et Redemptor mi.
+1. Cœli enumerant gloriam DEI: et opus manuum Eius annuntiat firmamentum.
+2. Dies diei profert sermonem; et nox nocti indicat scientiam.
+3. Non (est) sermo, neque (sunt) verba: (ubi) non (est) audita vox eorum.
+4. In omnem terram exivit linea eorum; et in finem orbis verba eorum; Soli posuit tentorium in iis.
+5. Et hic (est) sicut sponsus exiens è conclavi suo: gaudet sicut Heros ad currendum viam.
+6. A fine cœlorum (est) exitus eius; et circuitio eius ad fines eorum: nec (est) occultatus à calore eius.
+7. Lex DOMINI (est) perfecta, recreans animam: testimonium DOMINI firmum (est,) sapientem reddens simplicem.
+8. Mandata DOMINI recta (sunt,) lætificantia cor: præceptum DOMINI purum (est,) illuminans oculos.
+9. Timor DOMINI mundus (est,) permanens in æternum: iudicia DOMINI veritas (sunt,) iusta sunt simul.
+10. Desiderabilia præ auro, et præ obryzo multo, et dulcia præ melle, et stillatione favorum.
+11. Etiam servus Tuus monetur per ea: in custodiendo ea commodum multum.
+12. Errores quis intelligit? ab occultis munda me.
+13. Etiam à superbis prohibe servum Tuum, ut non dominentur in me: (quia) tùm perfectus, et mundus ero à prævaricatione multa.
+14. Sint in beneplacitum sermones oris mei, et meditatio cordis mei coràm Te, ô DOMINE, petra mea, et Redemptor mi.
 
 ## PSALM. XX.
 *Psalmus hic de Christo agit, et fidelibus in regno Ipsius. Estque in eo I. Votum pium populi Christi pro felici successu operis Redemptionis. à v. 2. II. Congratulatio pro opere hoc perfecto. à v. 7. III. Pia Ecclesiæ preces. v. 10.*
 Præfecto (Musices;) Psalmus; Davidis.
-2. Respondeat tibi DOMINUS in
+1. Respondeat tibi DOMINUS in
 <!-- p. 738 | phys 762 | good -->
 die angustiæ: exaltet te Nomen DEI Iacobi.
-3. Mittat auxilium tuum è Sanctuario; et ex Ziione sustentet te.
-4. Recordetur omnium oblationum tuarum; et holocaustum tuum pingue faciat. Selah.
-5. Det tibi iuxta cor tuum; et omne consilium tuum impleat.
-6. (Tum) cantabimus in salute tua, et in nomine DEI nostri vexilla tollemus: implebit DOMINUS omnes petitiones tuas.
-7. Nunc novi, quòd salvet DOMINUS unctum Suum, respondeat ipsi è cœlo Sanctitatis Suæ, per virtutes salutis dextræ Suæ.
-8. Hi in curru; et isti in equis: nos verò in Nomine DOMINI DEI nostri gloriabimur.
-9. Illi incurvati sunt, et ceciderunt: nos verò stamus, et suffulti persistimus.
-10. O DOMINE, salva: Rex respondeat nobis in die, quo invocabimus.
+2. Mittat auxilium tuum è Sanctuario; et ex Ziione sustentet te.
+3. Recordetur omnium oblationum tuarum; et holocaustum tuum pingue faciat. Selah.
+4. Det tibi iuxta cor tuum; et omne consilium tuum impleat.
+5. (Tum) cantabimus in salute tua, et in nomine DEI nostri vexilla tollemus: implebit DOMINUS omnes petitiones tuas.
+6. Nunc novi, quòd salvet DOMINUS unctum Suum, respondeat ipsi è cœlo Sanctitatis Suæ, per virtutes salutis dextræ Suæ.
+7. Hi in curru; et isti in equis: nos verò in Nomine DOMINI DEI nostri gloriabimur.
+8. Illi incurvati sunt, et ceciderunt: nos verò stamus, et suffulti persistimus.
+9. O DOMINE, salva: Rex respondeat nobis in die, quo invocabimus.
 
 ## PSALM. XXI.
 *Psalmus hic Prophetia est de Christo. Et quidem I. de Exaltatione ad dextram DEI Patris. à v. 1. II. De operibus Christi ad dextram DEI Patris exaltati. à v. 9.*
 Præfecto (Musices;) Psalmus; Davidis.
-2. DOMINE, in robore Tuo lætatur Rex: Et in salute Tua quam exultat valdè?
-3. Desiderium cordis ipsius dedisti ipsi: et petitum labiorum ipsius non prohibuisti (ab eo.) Selah.
-4. Quoniam prævenisti (etiam) ipsum benedictionibus boni: posuisti super caput eius coronam auri optimi.
-5. Vitam petiit à Te: dedisti ipsi longitudinem dierum, (in) seculum et æternum.
-6. Magna (est) gloria ipsius in salute Tua: decus et honorem ponis super ipsum.
-7. Quoniam ponis eum benedictiones in perpetuum: exhilarabis eum gaudio ante facies Tuas.
-8. Eò quòd Rex confisus est in DOMINO: ideò per misericordiam Altissimi non dimovebitur.
+1. DOMINE, in robore Tuo lætatur Rex: Et in salute Tua quam exultat valdè?
+2. Desiderium cordis ipsius dedisti ipsi: et petitum labiorum ipsius non prohibuisti (ab eo.) Selah.
+3. Quoniam prævenisti (etiam) ipsum benedictionibus boni: posuisti super caput eius coronam auri optimi.
+4. Vitam petiit à Te: dedisti ipsi longitudinem dierum, (in) seculum et æternum.
+5. Magna (est) gloria ipsius in salute Tua: decus et honorem ponis super ipsum.
+6. Quoniam ponis eum benedictiones in perpetuum: exhilarabis eum gaudio ante facies Tuas.
+7. Eò quòd Rex confisus est in DOMINO: ideò per misericordiam Altissimi non dimovebitur.
 
-9. (Sed) inveniet manus Tua omnes hostes Tuos: dextera Tua inveniet osores Tuos.
-10. Pones eos sicut clibanum ignis tempore iræ Tuæ: DOMINUS in indignatione Sua absorbebit eos; comedetque eos ignis.
-11. Fructum eorum de terra perdes; et semen eorum de filiis hominis.
-12. Quia inclinarunt super Te malum: cogitarunt facinus; (sed) non prævaluerunt.
-13. Quoniam pones eos (sicut) humerum: nervis Tuis diriges (tela) contra facies eorum.
-14. Extolle Te, DOMINE, in robore Tuo: (tùm) canemus et cantabimus de virtute Tua.
+8. (Sed) inveniet manus Tua omnes hostes Tuos: dextera Tua inveniet osores Tuos.
+9. Pones eos sicut clibanum ignis tempore iræ Tuæ: DOMINUS in indignatione Sua absorbebit eos; comedetque eos ignis.
+10. Fructum eorum de terra perdes; et semen eorum de filiis hominis.
+11. Quia inclinarunt super Te malum: cogitarunt facinus; (sed) non prævaluerunt.
+12. Quoniam pones eos (sicut) humerum: nervis Tuis diriges (tela) contra facies eorum.
+13. Extolle Te, DOMINE, in robore Tuo: (tùm) canemus et cantabimus de virtute Tua.
 
 ## PSALM. XXII.
 *Hic etiam Psalmus Prophetia est de Christo. Contineturque in eo I. Querela et descriptio maxima Christi tàm internæ, quam externæ, passionis, cum precibus pro liberatione. à v. 1. II. Votum gratitudinis Christi pro liberatione. à v. 23.*
 Præfecto (Musices;) de Cerva Auroræ; Psalmus; Davidis.
-2. DEUS mi, DEUS mi, quare me dereliquisses? Procul (quidem) absunt à salute mea verba clamoris mei.
-3. (Nam) ô DEUS mi, clamo interdiu; sed non respondes: et noctu (etiam clamo,) sed non (est) cessatio mihi.
-4. Tu tamen sanctus (es,) sedens (super) laudibus israëlis.
+1. DEUS mi, DEUS mi, quare me dereliquisses? Procul (quidem) absunt à salute mea verba clamoris mei.
+2. (Nam) ô DEUS mi, clamo interdiu; sed non respondes: et noctu (etiam clamo,) sed non (est) cessatio mihi.
+3. Tu tamen sanctus (es,) sedens (super) laudibus israëlis.
 <!-- p. 739 | phys 763 | good -->
-5. (Ideò) in Te confisi sunt Patres nostri: confisi (inquam) sunt, et eripuisti illos.
-6. Ad Te clamarunt, et erepti sunt: in Te confisi, et non pudefacti sunt.
-7. Ego quidem (iam sum) vermis, et non vir: probrum hominis, et contemtus populi.
-8. Omnes videntes me, subsannant me: dilatant labium, (et) movent caput.
-9. (Dicentes;) Volvendo (volvat) super DOMINUM; (qui scil.) eripiet ipsum: liberabit eum (scil.) quia delectatur eo.
-10. Quoniam Tu (tamen es) eductor meus ex utero; fiduciam mihi faciens super uberibus matris meæ.
-11. (Et) super Te proiectus sum ab utero; (ac) à ventre matris meæ DEUS meus Tu (es.)
-12. (Ideò) ne absis procul à me: quia angustia propinqua (est;) (et) quia non auxiliator.
-13. Circumdederunt (enim) me iuvenci magni; (et) fortes (boves) Baschanis circumcinxerunt me.
-14. Aperuerunt (etiam) contra me os suum; (sicut) leo diripiens et rugiens.
-15. (Unde) sicut aquæ effusus sum, et dissoluta sunt omnia ossa mea; factum (etiam) est cor meum, sicut cera: (imò) liquefactum est in medio viscerum meorum.
-16. Exaruit (quoque) sicut testa virtus mea; et lingua mea adhæsit faucibus meis: nimirum in pulverem mortis deposuisti me.
-17. Quia (porrò) circumdederunt me canes: congregatio malignorum circumcinxerunt me: (qui sunt) perfodientes manus meas, et pedes meos.
-18. Numerare possum (etiam) omnia ossa mea: (sed) illi vident, (et) spectant me (læti.)
-19. (Etiamque) diviserunt vestes meas sibi; et super vestimentum meum iecerunt sortem.
-20. Tu ergò, ô DOMINE, ne absis procul: ô robur meum, ad auxilium meum propera.
-21. Libera à gladio animam meam; è manu canis solitariam meam.
-22. Serva me ex ore leonis; et à cornibus Monocerotum (ut liberer) exaudi me.
-23. (Tum) enarrabo Nomen Tuum fratribus meis: in medio congregationis laudabo Te.
-24. (Etiam) timentes DOMINUM laudabunt Illum: omne semen Iacobi honorabunt Eum: et metuent Eum omne semen israëlis.
-25. Ideò quòd non sprevit, neque abominatus est miseriam miseri, neque abscondidit facies Suas ab eo: sed quando clamavit ad Ipsum, exaudivit.
-26. A Tecum (erit) laus mea (de Te) in congregatione magna: (et) vota mea reddam coràm timentibus Ipsum.
-27. Comedent (quoque) miseri, et saturabuntur; (et) laudabunt DOMINUM quærentes Ipsum; vivet cor vestrum in æternum (lætum.)
-28. Recordabuntur (etiam,) et convertentur ad DOMINUM omnes fines terræ; adorabuntque coràm Te omnes familiæ gentium.
-29. Quia DOMINI (erit) regnum: et dominans (erit) inter gentes.
-30. Comedent et adorabunt omnes pingues terræ; coràm Ipso incurvabunt se omnes descendentes in pulverem; et (qui) animam suam non vivificavit.
-31. Semen, (quod) serviet Ipsi, numerabitur ADONAIO (Domino) in generationem.
-32. Venient, qui enarrabunt iustitiam
+4. (Ideò) in Te confisi sunt Patres nostri: confisi (inquam) sunt, et eripuisti illos.
+5. Ad Te clamarunt, et erepti sunt: in Te confisi, et non pudefacti sunt.
+6. Ego quidem (iam sum) vermis, et non vir: probrum hominis, et contemtus populi.
+7. Omnes videntes me, subsannant me: dilatant labium, (et) movent caput.
+8. (Dicentes;) Volvendo (volvat) super DOMINUM; (qui scil.) eripiet ipsum: liberabit eum (scil.) quia delectatur eo.
+9. Quoniam Tu (tamen es) eductor meus ex utero; fiduciam mihi faciens super uberibus matris meæ.
+10. (Et) super Te proiectus sum ab utero; (ac) à ventre matris meæ DEUS meus Tu (es.)
+11. (Ideò) ne absis procul à me: quia angustia propinqua (est;) (et) quia non auxiliator.
+12. Circumdederunt (enim) me iuvenci magni; (et) fortes (boves) Baschanis circumcinxerunt me.
+13. Aperuerunt (etiam) contra me os suum; (sicut) leo diripiens et rugiens.
+14. (Unde) sicut aquæ effusus sum, et dissoluta sunt omnia ossa mea; factum (etiam) est cor meum, sicut cera: (imò) liquefactum est in medio viscerum meorum.
+15. Exaruit (quoque) sicut testa virtus mea; et lingua mea adhæsit faucibus meis: nimirum in pulverem mortis deposuisti me.
+16. Quia (porrò) circumdederunt me canes: congregatio malignorum circumcinxerunt me: (qui sunt) perfodientes manus meas, et pedes meos.
+17. Numerare possum (etiam) omnia ossa mea: (sed) illi vident, (et) spectant me (læti.)
+18. (Etiamque) diviserunt vestes meas sibi; et super vestimentum meum iecerunt sortem.
+19. Tu ergò, ô DOMINE, ne absis procul: ô robur meum, ad auxilium meum propera.
+20. Libera à gladio animam meam; è manu canis solitariam meam.
+21. Serva me ex ore leonis; et à cornibus Monocerotum (ut liberer) exaudi me.
+22. (Tum) enarrabo Nomen Tuum fratribus meis: in medio congregationis laudabo Te.
+23. (Etiam) timentes DOMINUM laudabunt Illum: omne semen Iacobi honorabunt Eum: et metuent Eum omne semen israëlis.
+24. Ideò quòd non sprevit, neque abominatus est miseriam miseri, neque abscondidit facies Suas ab eo: sed quando clamavit ad Ipsum, exaudivit.
+25. A Tecum (erit) laus mea (de Te) in congregatione magna: (et) vota mea reddam coràm timentibus Ipsum.
+26. Comedent (quoque) miseri, et saturabuntur; (et) laudabunt DOMINUM quærentes Ipsum; vivet cor vestrum in æternum (lætum.)
+27. Recordabuntur (etiam,) et convertentur ad DOMINUM omnes fines terræ; adorabuntque coràm Te omnes familiæ gentium.
+28. Quia DOMINI (erit) regnum: et dominans (erit) inter gentes.
+29. Comedent et adorabunt omnes pingues terræ; coràm Ipso incurvabunt se omnes descendentes in pulverem; et (qui) animam suam non vivificavit.
+30. Semen, (quod) serviet Ipsi, numerabitur ADONAIO (Domino) in generationem.
+31. Venient, qui enarrabunt iustitiam
 <!-- p. 740 | phys 764 | good -->
 Ipsius, populo nascendo: quòd (istac) fecerit.
 
@@ -546,49 +547,49 @@ PSalmus, (qui) Davidi. Date, DOMINO, filii Deorum; date DOMINO gloriam et robur.
 ## PSALM. XXX.
 *Cantat I. Homo fidelis in hoc Psalmo Domino pro liberatione ex afflictione. à v. 1. Ad similes II. laudes sanctos eius invitat. v. 5. 6. Suo III. docet exemplo, quòd Dominus afflictione fideles ex securitate excitet, et tandem tamen ex ea illos liberet. a v. 7.*
 PSalmus; Canticum initiationis domus; Davidis.
-2. Exaltabo Te, DOMINE, quia afflixisti (quidem) me; sed non lætificasti inimicos meos de me.
-3. DOMINE (enim) DEUS mi, clamavi ad Te, ac sanasti me.
-4. (Quin,) DOMINE, ascendere fecisti ex inferno animam meam, vivificasti me ex descendentibus in foveam.
-5. Cantate (itaque) DOMINO, sancti Eius; et confitemini memoriæ Sanctitatis Eius.
-6. Nam momentum (est) in ira Eius; vitæ (autem) in beneplacito Eius: (unde) in vespera pernoctabit (quidem) fletus; sed manè (erit) cantus.
-7. Sed ego dixeram, in tranquillitate meâ; non dimovebor in æternum.
-8. (Equidem) DOMINE, in beneplacito Tuo stabiliveras montem meum robore: (cum) abscondisti facies Tuas, perturbatus sum.
-9. Ad Te (tamen) DOMINE clamavi, et ad DOMINUM precatus sum; (dicens:)
-10. Quid lucri (erit Tibi) in sanguine meo, si descendero in foveam? num confitebitur Tibi pulvis? num annuntiabit veritatem Tuam?
-11. Audi (ergò) DOMINE; et miserere mei; DOMINE, esto auxiliator mihi.
+1. Exaltabo Te, DOMINE, quia afflixisti (quidem) me; sed non lætificasti inimicos meos de me.
+2. DOMINE (enim) DEUS mi, clamavi ad Te, ac sanasti me.
+3. (Quin,) DOMINE, ascendere fecisti ex inferno animam meam, vivificasti me ex descendentibus in foveam.
+4. Cantate (itaque) DOMINO, sancti Eius; et confitemini memoriæ Sanctitatis Eius.
+5. Nam momentum (est) in ira Eius; vitæ (autem) in beneplacito Eius: (unde) in vespera pernoctabit (quidem) fletus; sed manè (erit) cantus.
+6. Sed ego dixeram, in tranquillitate meâ; non dimovebor in æternum.
+7. (Equidem) DOMINE, in beneplacito Tuo stabiliveras montem meum robore: (cum) abscondisti facies Tuas, perturbatus sum.
+8. Ad Te (tamen) DOMINE clamavi, et ad DOMINUM precatus sum; (dicens:)
+9. Quid lucri (erit Tibi) in sanguine meo, si descendero in foveam? num confitebitur Tibi pulvis? num annuntiabit veritatem Tuam?
+10. Audi (ergò) DOMINE; et miserere mei; DOMINE, esto auxiliator mihi.
 <!-- p. 744 | phys 768 | good -->
-12. (Tùm) convertisti luctum meum in choream mihi; aperuisti saccum meum; et accinxisti me gaudio:
-13. Ut psallat Tibi gloria (mea,) et non sileat. DOMINE, DEUS mi, in æternum confitebor Tibi.
+11. (Tùm) convertisti luctum meum in choream mihi; aperuisti saccum meum; et accinxisti me gaudio:
+12. Ut psallat Tibi gloria (mea,) et non sileat. DOMINE, DEUS mi, in æternum confitebor Tibi.
 
 ## PSALM. XXXI.
 *Psalmus propheticus est: in quo sistitur Christus orans. Petit autem I. liberationem ab hostibus et passionibus. à v. 1. II. Orat contra hostes suos. à v. 18. III. Gratias agit pro exauditione. à v. 20.*
 PRæfecto (Musices;) Psalmus; Davidis.
-2 In Te DOMINE speravi, ne pudefiam in æternum: propter iustitiam Tuam eripe me.
-3. Inclina ad me aurem Tuam citò, libera me: esto mihi in petram roboris, in domum propugnaculorum, ad servandum me.
-4. Quia petra mea, et propugnaculum meum Tu: ideò propter Nomen Tuum duc me, et deduc me.
-5. Educ me è reti, quòd absconderunt mihi: quia Tu robur meum.
-6. In manum Tuam commendabo spiritum meum: (quando) redemeris me, DOMINE, DEUS veritatis.
-7. Odi observantes vanitates vanitatis: ego verò super DOMINO confido.
-8. Exultem et læter in benignitate Tua, quòd respexeris afflictionem meam; agnoveris in angustiis animam meam.
-9. Et non concluseris me in manum inimici: (sed) stare feceris in latitudine pedes meos.
-10. Miserere mei, DOMINE, quia angustia mihi: contabuit præ indignatione oculus meus, anima mea, et venter meus.
-11. Quoniam consumta est præ mœrore vita mea, et anni mei præ luctu: labefactata est præ iniquitate mea virtus mea, et ossa mea contabuerunt.
-12. Ab omnibus hostibus meis factus sum opprobrium; et vicinis meis inprimis, terror autem notis meis; videntes me in platea, diffugiunt à me.
-13. Oblivioni traditus sum, sicut mortuus, de corde: factus sum sicut vas perditum.
-14. Audivi enim diffamationem multorum, in (quorum) circuitu terror (est,) quando consultant unà contra me: ut eripiant animam meam, meditantur.
-15. Ego verò super Te confisus sum, DOMINE; dixi, DEUS meus Tu.
-16. In manu Tua (sunt) tempora mea: libera me à manu hostium meorum et persecutorum meorum.
-17. Illumina facies Tuas super servum Tuum: serva me propter benignitatem Tuam.
-18. DOMINE, ne pudefiam; quia invocavi Te: pudefiant (verò) impii, (et) conticeantur in inferno.
-19. Obmutescant labia mendacii; loquentia contra iustum durum cum superbia et contemtu.
-20. Quam magna (est) bonitas Tua, quam recondidisti timentibus Te; fecisti confidentibus in Te coràm filiis hominis.
-21. Occultas eos in abdito facierum Tuarum præ elationibus viri, abscondis eos in tabernaculo à lite linguarum.
-22. Benedictus DOMINUS: quia admirabilem fecit benignitatem Suam mihi in urbe angustiæ.
-23. Ego quidem dixeram in perturbatione mea; excisus sum à coràm oculis Tuis: verùm exaudivisti vocem
+1. 2 In Te DOMINE speravi, ne pudefiam in æternum: propter iustitiam Tuam eripe me.
+2. Inclina ad me aurem Tuam citò, libera me: esto mihi in petram roboris, in domum propugnaculorum, ad servandum me.
+3. Quia petra mea, et propugnaculum meum Tu: ideò propter Nomen Tuum duc me, et deduc me.
+4. Educ me è reti, quòd absconderunt mihi: quia Tu robur meum.
+5. In manum Tuam commendabo spiritum meum: (quando) redemeris me, DOMINE, DEUS veritatis.
+6. Odi observantes vanitates vanitatis: ego verò super DOMINO confido.
+7. Exultem et læter in benignitate Tua, quòd respexeris afflictionem meam; agnoveris in angustiis animam meam.
+8. Et non concluseris me in manum inimici: (sed) stare feceris in latitudine pedes meos.
+9. Miserere mei, DOMINE, quia angustia mihi: contabuit præ indignatione oculus meus, anima mea, et venter meus.
+10. Quoniam consumta est præ mœrore vita mea, et anni mei præ luctu: labefactata est præ iniquitate mea virtus mea, et ossa mea contabuerunt.
+11. Ab omnibus hostibus meis factus sum opprobrium; et vicinis meis inprimis, terror autem notis meis; videntes me in platea, diffugiunt à me.
+12. Oblivioni traditus sum, sicut mortuus, de corde: factus sum sicut vas perditum.
+13. Audivi enim diffamationem multorum, in (quorum) circuitu terror (est,) quando consultant unà contra me: ut eripiant animam meam, meditantur.
+14. Ego verò super Te confisus sum, DOMINE; dixi, DEUS meus Tu.
+15. In manu Tua (sunt) tempora mea: libera me à manu hostium meorum et persecutorum meorum.
+16. Illumina facies Tuas super servum Tuum: serva me propter benignitatem Tuam.
+17. DOMINE, ne pudefiam; quia invocavi Te: pudefiant (verò) impii, (et) conticeantur in inferno.
+18. Obmutescant labia mendacii; loquentia contra iustum durum cum superbia et contemtu.
+19. Quam magna (est) bonitas Tua, quam recondidisti timentibus Te; fecisti confidentibus in Te coràm filiis hominis.
+20. Occultas eos in abdito facierum Tuarum præ elationibus viri, abscondis eos in tabernaculo à lite linguarum.
+21. Benedictus DOMINUS: quia admirabilem fecit benignitatem Suam mihi in urbe angustiæ.
+22. Ego quidem dixeram in perturbatione mea; excisus sum à coràm oculis Tuis: verùm exaudivisti vocem
 <!-- p. 745 | phys 769 | good -->
 precum mearum, quando clamavi ad Te.
-24. Diligite DOMINUM omnes sancti Eius: fideles custodiens (est) DOMINUS, et retribuens iuxta abundantiam exercenti superbiam.
-25. Confirmemini, et confortetur cor vestrum, quotquot (estis) expectantes DOMINUM.
+23. Diligite DOMINUM omnes sancti Eius: fideles custodiens (est) DOMINUS, et retribuens iuxta abundantiam exercenti superbiam.
+24. Confirmemini, et confortetur cor vestrum, quotquot (estis) expectantes DOMINUM.
 
 ## PSALM. XXXII.
 *Oratio est, non Davidis tantùm, sed pro omni fideli composita. in quo gratiæ 1. aguntur pro remissione peccatorum. v. 3. sqq. Per quam homo, 2. beatus redditur. v. 1. 2. 6. Et DEUS fit protector et ductor. v. 7. 8. modò 4. homo non malitiosè resistat. v. 9. Unde 5. gaudium rectis corde. v. ult.*
@@ -635,30 +636,30 @@ consilium gentium; subvertit cogitationes populorum.
 ## PSALM. XXXIV.
 *Psalmus Didascalicus. In quo David I. suum exemplum divinæ ex angustiis liberationis proponit et celebrat. à v. 1. II. Omnes homines docet, quomodo eo moti DEUM timere, Illi confidere, bonis et custodia Ipsius frui possint, et debeant. à v. 10.*
 Davidis: quùm mutaret ille mentem suam coràm Abimelecho, ut expelleret eum, abiretque.
-2. Benedicam DOMINO in omni tempore; iugiter laus Eius (erit) in ore meo.
-3. In DOMINO gloriabitur anima mea: audient miseri, et gaudebunt.
-4. Magnificate DOMINUM mecum; et exaltabimus Nomen Eius unà.
-5. Quæsivi (enim) DOMINUM, et respondit mihi, et ex omnibus timoribus meis eripuit me.
-6. (Ideò) respicient ad Illum, et confluent; et facies eorum ne erubescant.
-7. (Dicite;) hic miser clamavit, et DOMINUS audivit, ac ex omnibus angustiis eius eripuit eum.
-8. Castrametans (enim) Angelus DOMINI circa timentes Ipsum, et liberat eos.
-9. Gustate (itaque,) et videte, quòd bonus DOMINUS: beatus vir, (qui) confidit in eo.
-10. Timete DOMINUM (inprimis) sancti Illius; quia non (est) defectus timentibus Ipsum.
-11. Leones iuvenes (quidem) egebunt et esurient: sed quærentes DOMINUM non egebunt ullo bono.
-12. Ite filii, audite me: timorem DOMINI docebo vos.
-13. Quis (est) vir desiderans vitam? amans dies ad videndum bonum?
-14. Custodi linguam tuam à malo; et labia tua à loquendo dolum.
-15. Recede à malo, et fac bonum: quære pacem, et persequere eam.
-16. Oculi (enim) DOMINI (sunt) super iustis; et aures Eius versùs clamorem eorum.
-17. Facies (autem) DOMINI contrà facientes malum, ad excindendum è terra memoriam eorum.
-18. Clamant (iusti,) et DOMINUS
+1. Benedicam DOMINO in omni tempore; iugiter laus Eius (erit) in ore meo.
+2. In DOMINO gloriabitur anima mea: audient miseri, et gaudebunt.
+3. Magnificate DOMINUM mecum; et exaltabimus Nomen Eius unà.
+4. Quæsivi (enim) DOMINUM, et respondit mihi, et ex omnibus timoribus meis eripuit me.
+5. (Ideò) respicient ad Illum, et confluent; et facies eorum ne erubescant.
+6. (Dicite;) hic miser clamavit, et DOMINUS audivit, ac ex omnibus angustiis eius eripuit eum.
+7. Castrametans (enim) Angelus DOMINI circa timentes Ipsum, et liberat eos.
+8. Gustate (itaque,) et videte, quòd bonus DOMINUS: beatus vir, (qui) confidit in eo.
+9. Timete DOMINUM (inprimis) sancti Illius; quia non (est) defectus timentibus Ipsum.
+10. Leones iuvenes (quidem) egebunt et esurient: sed quærentes DOMINUM non egebunt ullo bono.
+11. Ite filii, audite me: timorem DOMINI docebo vos.
+12. Quis (est) vir desiderans vitam? amans dies ad videndum bonum?
+13. Custodi linguam tuam à malo; et labia tua à loquendo dolum.
+14. Recede à malo, et fac bonum: quære pacem, et persequere eam.
+15. Oculi (enim) DOMINI (sunt) super iustis; et aures Eius versùs clamorem eorum.
+16. Facies (autem) DOMINI contrà facientes malum, ad excindendum è terra memoriam eorum.
+17. Clamant (iusti,) et DOMINUS
 <!-- p. 747 | phys 771 | good -->
 audit; atque ex omnibus angustiis eorum eripit eos.
-19. Propinquus (enim) DOMINUS (est) fractis corde; et contritos spiritu servat.
-20. Multa (quidem sunt) mala iusti; sed ex omnibus eripit eum DOMINUS.
-21. Custodiens (est) omnia ossa eius: unum de illis non frangetur.
-22. Occidet impium malum; et osores iusti reatum habebunt.
-23. Redimens (contrà est) DOMINUS animam servorum Suorum: nec reatum habebunt omnes confidentes in Ipso.
+18. Propinquus (enim) DOMINUS (est) fractis corde; et contritos spiritu servat.
+19. Multa (quidem sunt) mala iusti; sed ex omnibus eripit eum DOMINUS.
+20. Custodiens (est) omnia ossa eius: unum de illis non frangetur.
+21. Occidet impium malum; et osores iusti reatum habebunt.
+22. Redimens (contrà est) DOMINUS animam servorum Suorum: nec reatum habebunt omnes confidentes in Ipso.
 
 ## PSALM. XXXV.
 *Psalmus hic propheticus est Precatio Christi pro liberatione sui contra hostes, inprimis tempore passionis et crucifixionis. Suntque partim preces generales Christi pro se contra hostes quosvis, in genere à v. 1. partim speciales contra certas hostium classes, in specie; falsos testes, et illusores. à v. 11.*
@@ -695,18 +696,18 @@ Davidis (vel Davidis:) Litiga, DOMINE, cum litigatoribus meis: pugna cum oppugna
 ## PSALM. XXXVI.
 *Pia hominis pii et servi DEI, qualis David, oratio est. In qua I. describitur homo impius. à v. 1. II. Misericordia DEI celebratur. à v. 6. Quæ III. contra impium imploratur. v. 11. 12.*
 ### Præfecto (Musices;) servi DOMINI, Davidis.
-2. Dictum prævaricationis, (quod est) impio, in medio cordis mei (notum est mihi:) non (est scil.) pavor DEI coràm oculis eius.
-3. Nam blanditur (quidem) illi oculis suis; (sed) ad inveniendum iniquitatem suam, ad odio habendum (eum.)
-4. Verba oris eius (sunt) iniquitas et dolus: cessat ab intelligendo, (et) à faciendo bonum.
-5. Iniquitatem cogitat super cubili suo; consistit super via non bona; malum non aversatur.
-6. (Verùm) ô DOMINE, in cœlis (est) misericordia Tua; veritas Tua usque ad ætheres.
-7. Iustitia Tua (est) sicut montes DEI; iudicia Tua abyssus magna: hominem (enim) et bestiam servas, ô DOMINE.
-8. Quàm pretiosa (est) misericordia Tua, ô DEUS! Et filii hominis in umbra alarum Tuarum confidunt.
-9. Implentur pinguedine domus Tuæ; et flumine deliciarum Tuarum potas eos.
-10. Quia Tecum (est) scaturigo vitæ: in luce Tua videmus lucem.
-11. Extende misericordiam Tuam agnoscentibus Te; et iustitiam Tuam rectis corde.
-12. Ne veniat (ergò) super me pes superbiæ; et manus impiorum ne transeat super me:
-13. Ibi (potius) cadant operantes iniquitatem: impellantur, ut non possint resurgere.
+1. Dictum prævaricationis, (quod est) impio, in medio cordis mei (notum est mihi:) non (est scil.) pavor DEI coràm oculis eius.
+2. Nam blanditur (quidem) illi oculis suis; (sed) ad inveniendum iniquitatem suam, ad odio habendum (eum.)
+3. Verba oris eius (sunt) iniquitas et dolus: cessat ab intelligendo, (et) à faciendo bonum.
+4. Iniquitatem cogitat super cubili suo; consistit super via non bona; malum non aversatur.
+5. (Verùm) ô DOMINE, in cœlis (est) misericordia Tua; veritas Tua usque ad ætheres.
+6. Iustitia Tua (est) sicut montes DEI; iudicia Tua abyssus magna: hominem (enim) et bestiam servas, ô DOMINE.
+7. Quàm pretiosa (est) misericordia Tua, ô DEUS! Et filii hominis in umbra alarum Tuarum confidunt.
+8. Implentur pinguedine domus Tuæ; et flumine deliciarum Tuarum potas eos.
+9. Quia Tecum (est) scaturigo vitæ: in luce Tua videmus lucem.
+10. Extende misericordiam Tuam agnoscentibus Te; et iustitiam Tuam rectis corde.
+11. Ne veniat (ergò) super me pes superbiæ; et manus impiorum ne transeat super me:
+12. Ibi (potius) cadant operantes iniquitatem: impellantur, ut non possint resurgere.
 
 ## PSALM. XXXVII.
 *Psalmus didascalicus est. In quo homo pius I. munitur contra scandalum ex felicitate impiorum: et contrà ad constans pietatis studium excitatur. à v. 1. Proposito inprimis II. diverso tùm pii tùm impii eventu. à v. 9.*
@@ -758,104 +759,104 @@ Ne exardescas in malos: ne zelum exerce contra facientes perversitatem.
 ## PSALM. XXXIIX.
 *Oratio est hominis graviter tentati ob peccata et hostes suos In qua deprecatur 1. desertionem DEI ob peccata. v. 2. 22. Et auxilium petit contra hostes. v. 23. Ita II. ut dolores ob peccata describat. à v. 3. Ut et III. malitiam et insidias hostium. à v. 13.*
 Psalmus; Davidis; ad rememorandum.
-2. DOMINE, ne in ira Tua redargue me; et in excandescentia Tua (ne) castiga me.
-3. Quia tela Tua descenderunt in me, et descendit super me manus Tua.
-4. Non (est) integritas in carne mea propter indignationem Tuam: non (est) pax in ossibus meis propter peccatum meum.
-5. Nam iniquitates meæ transiverunt caput meum: sicut onus grave aggravatæ sunt præ me.
-6. Computruerunt, contabuerunt vulnera mea, propter stultitiam meam.
-7. Eversus sum, incurvatus sum usque valdè: toto die atratus incessi.
-8. Nam intestina mea repleta sunt ardore, nec (est) integritas in carne mea.
-9. Debilitatus sum, et contritus sum usque valdè: rugivi præ rugitu cordis mei.
-10. ADONAI, coràm Te (est) omne desiderium meum; et gemitus meus à Te non est absconditus.
-11. Cor meum circumactum est; deseruit me robur meum; et lux oculorum meorum etiam ipsorum non (est) mecum.
-12. Amici mei et socii mei à-coràm plaga mea stant; et propinqui mei è longinquo stant.
-13. Laqueos autem tendunt quærentes animam meam; et quærentes malum meum loquuntur perditiones: et dolos toto die meditantur.
-14. Ego verò, sicut surdus, non audio; et sicut mutus (sum, qui) non aperit os suum.
-15. (Ego,) inquam, sum sicut vir, qui non audiens, nec (sunt) in ore eius redargutiones.
-16. Quia Te, DOMINE, expectavi: (ideò) Tu respondebis, ADONAI, DEUS mi.
-17. Dixi enim; ne fortè gaudeant super me: si dimoveatur pes meus, contra me magna loquentur.
-18. Ego enim ad claudicationem paratus (sum,) et dolor meus coràm me (est) iugiter.
-19. Quia iniquitatem meam indico: solicitus sum ob peccatum meum.
-20. Hostes autem mei vivi, validi sunt; et multiplicantur odio habentes me temerè.
-21. Et retribuentes (mihi) malum pro bono, adversantur mihi, eò quòd persequor bonum.
-22. Ne (itaque) desere me, DOMINE; DEUS mi, ne procul absis à me.
-23. Festina ad auxilium meum, ADONAI, salus mea.
+1. DOMINE, ne in ira Tua redargue me; et in excandescentia Tua (ne) castiga me.
+2. Quia tela Tua descenderunt in me, et descendit super me manus Tua.
+3. Non (est) integritas in carne mea propter indignationem Tuam: non (est) pax in ossibus meis propter peccatum meum.
+4. Nam iniquitates meæ transiverunt caput meum: sicut onus grave aggravatæ sunt præ me.
+5. Computruerunt, contabuerunt vulnera mea, propter stultitiam meam.
+6. Eversus sum, incurvatus sum usque valdè: toto die atratus incessi.
+7. Nam intestina mea repleta sunt ardore, nec (est) integritas in carne mea.
+8. Debilitatus sum, et contritus sum usque valdè: rugivi præ rugitu cordis mei.
+9. ADONAI, coràm Te (est) omne desiderium meum; et gemitus meus à Te non est absconditus.
+10. Cor meum circumactum est; deseruit me robur meum; et lux oculorum meorum etiam ipsorum non (est) mecum.
+11. Amici mei et socii mei à-coràm plaga mea stant; et propinqui mei è longinquo stant.
+12. Laqueos autem tendunt quærentes animam meam; et quærentes malum meum loquuntur perditiones: et dolos toto die meditantur.
+13. Ego verò, sicut surdus, non audio; et sicut mutus (sum, qui) non aperit os suum.
+14. (Ego,) inquam, sum sicut vir, qui non audiens, nec (sunt) in ore eius redargutiones.
+15. Quia Te, DOMINE, expectavi: (ideò) Tu respondebis, ADONAI, DEUS mi.
+16. Dixi enim; ne fortè gaudeant super me: si dimoveatur pes meus, contra me magna loquentur.
+17. Ego enim ad claudicationem paratus (sum,) et dolor meus coràm me (est) iugiter.
+18. Quia iniquitatem meam indico: solicitus sum ob peccatum meum.
+19. Hostes autem mei vivi, validi sunt; et multiplicantur odio habentes me temerè.
+20. Et retribuentes (mihi) malum pro bono, adversantur mihi, eò quòd persequor bonum.
+21. Ne (itaque) desere me, DOMINE; DEUS mi, ne procul absis à me.
+22. Festina ad auxilium meum, ADONAI, salus mea.
 
 ## PSALM. XXXIX.
 *Preces sunt hominis petentis refocillationem ex morbo gravi. à v. 11. In quo tamen silentium 1. patientiæ sub doloribus promittit. à v. 2. Vitæ 2. brevitatem agnoscit à v. 5. Et 3. remissionem iniquitatum petit. v. 9.*
 Præfecto (Musices,) Ieduthuni; Psalmus; Davidis.
-2. Dixi; custodiam vias meas à peccando
+1. Dixi; custodiam vias meas à peccando
 <!-- p. 751 | phys 775 | good -->
 linguâ meâ; custodiam ori meo frenum: dum adhuc impius (est) coràm me.
-3. Obmutui silentio; silui à bono. Sed dolor meus turbatus est:
-4. Incaluit cor meum in medio mei; in meditatione mea exarsit ignis: (ideò) locutus sum lingua mea.
-5. Notum fac mihi, DOMINE, finem meum: et mensura dierum meorum, quæ illa? (ut) agnoscam, quàm brevi cessans ego.
-6. Ecce, palmos dedisti dies meos; et tempus meum sicut nihil coràm Te. Profectò omnis vanitas omnis hominis fixa est. Selah.
-7. Profectò in imagine ambulat vir; profectò (cum) vanitate tumultuantur; colligit (quis,) et non scit, quis colligens ea.
-8. Iam ergò quid expectem, ADONAI? spes mea, Tibi (data est) illa.
-9. (Ideò) ab omnibus prævaricationibus meis libera me; opprobrium (autem) stulti ne ponas me.
-10. Obmutescam, non aperiam os meum: quia Tu fecisti.
-11. Remove (modò) desuper me plagam Tuam: (aliàs) à conflictu manus Tuæ ego consumar.
-12. Redargutionibus super iniquitate castigas virum, ut contabescat sicut tinea humor eius. Profectò vanitas (est) omnis homo. Selah.
-13. Audi (ergò) preces meas, ô DOMINE, et clamorem meum aure percipe; ad lachrymam meam ne taceas, quia peregrinus ego Tecum; inquilinus sicut omnes Patres mei.
-14. Respice à me, ut refociller; antequam abeam, ut non (sim) ego.
+2. Obmutui silentio; silui à bono. Sed dolor meus turbatus est:
+3. Incaluit cor meum in medio mei; in meditatione mea exarsit ignis: (ideò) locutus sum lingua mea.
+4. Notum fac mihi, DOMINE, finem meum: et mensura dierum meorum, quæ illa? (ut) agnoscam, quàm brevi cessans ego.
+5. Ecce, palmos dedisti dies meos; et tempus meum sicut nihil coràm Te. Profectò omnis vanitas omnis hominis fixa est. Selah.
+6. Profectò in imagine ambulat vir; profectò (cum) vanitate tumultuantur; colligit (quis,) et non scit, quis colligens ea.
+7. Iam ergò quid expectem, ADONAI? spes mea, Tibi (data est) illa.
+8. (Ideò) ab omnibus prævaricationibus meis libera me; opprobrium (autem) stulti ne ponas me.
+9. Obmutescam, non aperiam os meum: quia Tu fecisti.
+10. Remove (modò) desuper me plagam Tuam: (aliàs) à conflictu manus Tuæ ego consumar.
+11. Redargutionibus super iniquitate castigas virum, ut contabescat sicut tinea humor eius. Profectò vanitas (est) omnis homo. Selah.
+12. Audi (ergò) preces meas, ô DOMINE, et clamorem meum aure percipe; ad lachrymam meam ne taceas, quia peregrinus ego Tecum; inquilinus sicut omnes Patres mei.
+13. Respice à me, ut refociller; antequam abeam, ut non (sim) ego.
 
 ## PSALM. XL.
 *Psalmus propheticus est de Christo. In quo est I. Præcognitio et fiducia certa exauditionis et liberationis divinæ ex passione gravissima. à v. 2. II. Deprædicatio consilii divini super redemtione hominum. à v. 6. III. Preces Christi pro se contra hostes. à v. 10.*
 PRæfecto (Musices;) Davidis; Psalmus.
-2. Expectando expectavi DOMINUM: qui inclinavit ad me Se, et exaudivit clamorem meum.
-3. Fecitque ascendere me è foveâ devastationis, è cœno luti: ac constituit super petra pedes meos; firmos reddidit gressus meos:
-4. Ita ut dederit in os meum canticum novum, laudem DEO nostro (dicendam: quod) videbunt multi, et timebunt; confidentque in DOMINO:
-5. (Dicentes;) Beatus vir, qui posuit DOMINUM fiduciam suam, nec respexit ad superbos, et declinantes ad mendacium.
-6. Magna (enim) fecisti Tu, ô DOMINE, DEUS mi, mirabilia Tua, et cogitationes Tuas super nobis, (ut) non (sit, qui) comparetur Tecum: (ideò) annuntiabo, et eloquar (ea, quòd) maiora sint, quàm ut enarrentur.
-7. (Nimirum) sacrificium et munus non voluisti; (ideò) aures fodisti mihi; holocaustum et peccatum (sacrificium pro peccato) non petisti.
-8. Tunc (ergò) dixi; Ecce, veni; in volumine libri scriptum (est) de me.
-9. Facere voluntatem Tuam, DEUS mi, desideravi; et lex Tua (est) in visceribus meis.
-10. Evangelizavi iustitiam in congregatione magna: ecce, labia mea non cohibebo; (quod) Tu, ô DOMINE, novisti.
-11. Iustitiam Tuam non abscondidi in medio cordis mei: fidem Tuam et salutem Tuam elocutus sum:
+1. Expectando expectavi DOMINUM: qui inclinavit ad me Se, et exaudivit clamorem meum.
+2. Fecitque ascendere me è foveâ devastationis, è cœno luti: ac constituit super petra pedes meos; firmos reddidit gressus meos:
+3. Ita ut dederit in os meum canticum novum, laudem DEO nostro (dicendam: quod) videbunt multi, et timebunt; confidentque in DOMINO:
+4. (Dicentes;) Beatus vir, qui posuit DOMINUM fiduciam suam, nec respexit ad superbos, et declinantes ad mendacium.
+5. Magna (enim) fecisti Tu, ô DOMINE, DEUS mi, mirabilia Tua, et cogitationes Tuas super nobis, (ut) non (sit, qui) comparetur Tecum: (ideò) annuntiabo, et eloquar (ea, quòd) maiora sint, quàm ut enarrentur.
+6. (Nimirum) sacrificium et munus non voluisti; (ideò) aures fodisti mihi; holocaustum et peccatum (sacrificium pro peccato) non petisti.
+7. Tunc (ergò) dixi; Ecce, veni; in volumine libri scriptum (est) de me.
+8. Facere voluntatem Tuam, DEUS mi, desideravi; et lex Tua (est) in visceribus meis.
+9. Evangelizavi iustitiam in congregatione magna: ecce, labia mea non cohibebo; (quod) Tu, ô DOMINE, novisti.
+10. Iustitiam Tuam non abscondidi in medio cordis mei: fidem Tuam et salutem Tuam elocutus sum:
 <!-- p. 752 | phys 776 | good -->
 non celavi misericordiam Tuam veritatemque Tuam, congregationi magnæ.
-12. (Quare) Tu, ô DOMINE, non prohibebis (etiam) à me misericordias Tuas: (sed) misericordia Tua et veritas Tua perpetuò custodient me.
-13. Quoniam (nunc) circumdederunt me mala, ut (eorum) non (sit iam) numerus: apprehenderunt me iniquitates meæ, (tot,) ut non valeam videre (omnes: quia) plures sunt, quàm pili capitis mei; unde et cor meum destituit me:
-14. Placeat (verò) ô DOMINE, eripere me: ô DOMINE, ad auxilium meum festina.
-15. (Contrà) pudefiant, et rubore suffundantur simul, quærentes animam meam ad consumendum eam: convertantur retrorsum, et erubescant cupientes malum meum.
-16. Obstupescant super pudore suo, qui dicunt mihi; Euge, Euge:
-17. (Ita ut) gaudeant et lætentur in Te omnes quærentes Te: (et) dicant iugiter; Magnificetur DOMINUS, diligentes salutem Tuam.
-18. Intereà ego afflictus (sum) et miser; (Ideò) ADONAI (Domine,) memento mei: auxilium meum, et ereptor meus Tu (es: ideò) DEUS mi, ne tarda.
+11. (Quare) Tu, ô DOMINE, non prohibebis (etiam) à me misericordias Tuas: (sed) misericordia Tua et veritas Tua perpetuò custodient me.
+12. Quoniam (nunc) circumdederunt me mala, ut (eorum) non (sit iam) numerus: apprehenderunt me iniquitates meæ, (tot,) ut non valeam videre (omnes: quia) plures sunt, quàm pili capitis mei; unde et cor meum destituit me:
+13. Placeat (verò) ô DOMINE, eripere me: ô DOMINE, ad auxilium meum festina.
+14. (Contrà) pudefiant, et rubore suffundantur simul, quærentes animam meam ad consumendum eam: convertantur retrorsum, et erubescant cupientes malum meum.
+15. Obstupescant super pudore suo, qui dicunt mihi; Euge, Euge:
+16. (Ita ut) gaudeant et lætentur in Te omnes quærentes Te: (et) dicant iugiter; Magnificetur DOMINUS, diligentes salutem Tuam.
+17. Intereà ego afflictus (sum) et miser; (Ideò) ADONAI (Domine,) memento mei: auxilium meum, et ereptor meus Tu (es: ideò) DEUS mi, ne tarda.
 
 ## PSALM. XLI.
 *Psalmus hic etiam de Christo prophetat. Habet autem I. Christum, Virum ad afflictum attendentem, deprædicantem. à v. 1. II. De credulitate hostium conquerentem. à v. 6. III. Orantem. v. 5. 11. sqq.*
 PRæfecto (Musices;) Psalmus; Davidis.
-2. Beatus (est,) quisquis animum suum attendit ad afflictum (attritum: nam) in die mali eripiet eum DOMINUS.
-3. DOMINUS custodiet eum, et vivificabit eum: beatus reddetur in terra; nec dabis eum (ô DOMINE) in animam (desiderium) hostium eius.
-4. DOMINUS sustentabit eum super sponda (lecto) infirmitatis: totum cubile eius vertisti in morbo eius.
-5. Ego (verò) dixi (dicere cogor;) DOMINE, miserere mei; sana animam meam; quia peccavi Tibi.
-6. Hostes mei loquuntur malum contra me; quando morietur, ut pereat nomen eius.
-7. Quòd si (utique aliquis eorum) venit, ad videndum (me:) vanitatem (tamen) loquitur cor eius; captat cumulum criminum (de me) sibi: (moxque) exit, (et) eloquitur foris (illa de me falsò.)
-8. (Deinde) simul mussitant omnes osores mei contra me: cogitant malum contra me:
-9. (Dicentes;) Verbum (crimen) Belialis effundatur super eum (à nobis;) ut, quando (semel deiectus) cubuerit, non addat resurgere.
-10. Etiam vir pacis meæ, cui confisus sum, comedens panem meum, extulit super me calcaneum.
-11. Tu ergò, ô DOMINE, miserere mei, et erige me, ut retribuam illis.
-12. Ex hoc (namque) cogniturus sum, quòd complacitum tuum sit in me, quando non iubilabit hostis meus super me.
-13. Contrà verò (quantum ad) me; propter integritatem meam sustentaveris me; et constitueris me coràm Te in æternum.
-14. (Et dicam;) Benedictus DOMINUS, DEUS Israëlis, à seculo in seculum usque. Amen, et Amen.
+1. Beatus (est,) quisquis animum suum attendit ad afflictum (attritum: nam) in die mali eripiet eum DOMINUS.
+2. DOMINUS custodiet eum, et vivificabit eum: beatus reddetur in terra; nec dabis eum (ô DOMINE) in animam (desiderium) hostium eius.
+3. DOMINUS sustentabit eum super sponda (lecto) infirmitatis: totum cubile eius vertisti in morbo eius.
+4. Ego (verò) dixi (dicere cogor;) DOMINE, miserere mei; sana animam meam; quia peccavi Tibi.
+5. Hostes mei loquuntur malum contra me; quando morietur, ut pereat nomen eius.
+6. Quòd si (utique aliquis eorum) venit, ad videndum (me:) vanitatem (tamen) loquitur cor eius; captat cumulum criminum (de me) sibi: (moxque) exit, (et) eloquitur foris (illa de me falsò.)
+7. (Deinde) simul mussitant omnes osores mei contra me: cogitant malum contra me:
+8. (Dicentes;) Verbum (crimen) Belialis effundatur super eum (à nobis;) ut, quando (semel deiectus) cubuerit, non addat resurgere.
+9. Etiam vir pacis meæ, cui confisus sum, comedens panem meum, extulit super me calcaneum.
+10. Tu ergò, ô DOMINE, miserere mei, et erige me, ut retribuam illis.
+11. Ex hoc (namque) cogniturus sum, quòd complacitum tuum sit in me, quando non iubilabit hostis meus super me.
+12. Contrà verò (quantum ad) me; propter integritatem meam sustentaveris me; et constitueris me coràm Te in æternum.
+13. (Et dicam;) Benedictus DOMINUS, DEUS Israëlis, à seculo in seculum usque. Amen, et Amen.
 
 ## PSALM. XLII.
 *Desiderium hominis DEUM timentis: conquerentis 1. prohibitum sibi ad impiis hostibus stibus suis esse exercitium cultus divini, in ira DEI gravi. à v. 2. confirmantis tamen II. animam suam misericordia et auxilio DEI. v. 6. 9. sqq.*
 <!-- p. 753 | phys 777 | good -->
 PRæfecto (Musices;) Didascalicum;
 Filiorum Korahi.
-2. Sicut cervus vociferatur super rivis aquarum: sic anima mea vociferatur ad Te, DEUS.
-3. Sitit anima mea DEUM, DEUM vivum: (dicens;) quando venero, ut videar (coràm) faciebus DEI?
-4. Facta est mihi lachryma mea panis diu noctuque: dum dicitur ad me toto die; Ubi (est) DEUS tuus?
-5. Hæc memorabo, et effundam super me animam meam: quando in numero transivero, movero me cum illis usque ad domum DEI, cum voce cantus, et confessionis, (cum) multitudine feriante.
-6. Quid incurvas te anima mea, et tumultuaris super me? expecta DEUM: nam adhuc confitebor Illi: salutes (enim sunt) facies Eius.
-7. DEUS mi, super me anima mea incurvat se: proptereà meminero Tui è terra Iordanis; et (ex) Chermonim, ex monte exiguitatis.
-8. Abyssus ad abyssum (est) clamans ad vocem canalium Tuorum: omnes confractiones Tuæ et fluctus Tui super me transiverunt.
-9. Interdiu (tamen) præcipit DOMINUS misericordiæ Suæ, et noctu canticum Eius mecum (est;) preces (meæ fiunt) DEO vitæ meæ.
-10. Dico DEO, petræ meæ, quare oblitus es mei? quare atratus incedam in oppressione hostis?
-11. Quum cædes (est) in ossibus meis, opprobrio afficiunt me hostes mei; dum dicunt ad me toto die; Ubi (est) DEUS tuus?
-12. Quid incurvas te, anima mea, et quid tumultuaris super me? Expecta DEUM, quia adhuc confitebor Illi; salutes facierum mearum (Ille,) et DEUS meus.
+1. Sicut cervus vociferatur super rivis aquarum: sic anima mea vociferatur ad Te, DEUS.
+2. Sitit anima mea DEUM, DEUM vivum: (dicens;) quando venero, ut videar (coràm) faciebus DEI?
+3. Facta est mihi lachryma mea panis diu noctuque: dum dicitur ad me toto die; Ubi (est) DEUS tuus?
+4. Hæc memorabo, et effundam super me animam meam: quando in numero transivero, movero me cum illis usque ad domum DEI, cum voce cantus, et confessionis, (cum) multitudine feriante.
+5. Quid incurvas te anima mea, et tumultuaris super me? expecta DEUM: nam adhuc confitebor Illi: salutes (enim sunt) facies Eius.
+6. DEUS mi, super me anima mea incurvat se: proptereà meminero Tui è terra Iordanis; et (ex) Chermonim, ex monte exiguitatis.
+7. Abyssus ad abyssum (est) clamans ad vocem canalium Tuorum: omnes confractiones Tuæ et fluctus Tui super me transiverunt.
+8. Interdiu (tamen) præcipit DOMINUS misericordiæ Suæ, et noctu canticum Eius mecum (est;) preces (meæ fiunt) DEO vitæ meæ.
+9. Dico DEO, petræ meæ, quare oblitus es mei? quare atratus incedam in oppressione hostis?
+10. Quum cædes (est) in ossibus meis, opprobrio afficiunt me hostes mei; dum dicunt ad me toto die; Ubi (est) DEUS tuus?
+11. Quid incurvas te, anima mea, et quid tumultuaris super me? Expecta DEUM, quia adhuc confitebor Illi; salutes facierum mearum (Ille,) et DEUS meus.
 
 ## PSALM. XLIII.
 *Oratio est eiusdem argumenti. In qua homo pius I. petit liberationem ab hostibus, et reditum ad cultum DEI publicum. à v. 1. Et II. animam suam ad patientiam componit. v. 5.*
@@ -868,127 +869,127 @@ Iudica me, DEUS, et litiga litem meam à gente non sancta; à viro doli et perve
 ## PSALM. XLIV.
 *Querela Ecclesiæ seu populi DEI est de persecutoribus suis. In quâ I. DEO revocat in memoriam, auxilium populo veteribus temporibus præstitum. à v. 2. Suam II. in DEO fiduciam exponit. à v. 7. III. Iam se deseri conqueritur. à v. 10. Auxiliumque IV. petit. v. 5. 6. 24. seqq.*
 PRæfecto (Musices;) Filiorum Korachi; Didascalicum.
-2. DEUS, auribus nostris audivimus; Patres nostri enarrarunt nobis: Opus operatus es in diebus illorum, in diebus antiquitatis.
+1. DEUS, auribus nostris audivimus; Patres nostri enarrarunt nobis: Opus operatus es in diebus illorum, in diebus antiquitatis.
 <!-- p. 754 | phys 778 | good -->
-3. Tu (enim) manu Tua gentes expulisti, et ipsos plantasti; malis affecisti populos, et eiecisti eos,
-4. Non enim gladio suo possederunt terram; et brachium eorum non servavit eos: sed dextra Tua et brachium Tuum, et lux facierum Tuarum; eò quòd beneplacitum Tuum fuit in illis.
-5. Tu Ipse (es) Rex meus, DEUS: præcipe salutes Iacobi.
-6. Per Te hostes nostros feriemus: in Nomine Tuo conculcabimus insurgentes contra nos.
-7. Non enim in arcu meo confido; et gladius meus non servabit me:
-8. Sed servasti nos ab hostibus nostris; et osores nostros pudefecisti.
-9. In DEO gloriamur toto die: et Nomini Tuo in æternum confitebimur. Selah.
-10. Nihilominus deseruisti, et ignominiæ tradidisti nos; nec exivisti in exercitibus nostris.
-11. Reverti facis nos retrorsum ab hoste: et osores nostri deprædantur sibi.
-12. Tradis nos sicut gregem cibi; et inter gentes dispergis nos.
-13. Vendis populum Tuum pro non opibus; et non multiplicas pretia eorum.
-14. Ponis nos opprobrium vicinis nostris; subsannationem et illusionem circuitibus nostris.
-15. Ponis nos proverbium inter gentes; motionem capitis inter populos.
-16. Omni die ignominia mea (est) coràm me; et pudor facierum mearum operit me:
-17. Ob vocem opprobrantis et blasphemantis; ob hostem et vindictæ cupidum.
-18. Omne hoc obvenit nobis; non tamen obliti sumus Tui; nec fefellimus fœdus Tuum.
-19. Non recessit retrò cor nostrum; aut declinavit gressus noster à via Tua.
-20. Nam contrivisti nos in loco draconum; et obduxisti super nos umbram mortis.
-21. Si obliti fuissemus Nominis DEI nostri, et expandissemus manus nostras DEO alieno:
-22. Nonne DEUS scrutaretur hoc? quia Ille (est) cognoscens occulta cordis.
-23. Sed propter Te occisi sumus omni die; reputati sumus sicut grex mactationis.
-24. Evigila (ergò:) quare dormis, ADONAI? expergiscere, ne desere in perpetuum.
-25. Quare facies Tuas abscondis; oblivisceris miseriæ nostræ et oppressionis nostræ?
-26. Incurvata enim est ad pulverem anima nostra; adhæsit terræ venter noster.
-27. (Quare) surge in auxilium nobis; et redime nos propter misericordiam Tuam.
+2. Tu (enim) manu Tua gentes expulisti, et ipsos plantasti; malis affecisti populos, et eiecisti eos,
+3. Non enim gladio suo possederunt terram; et brachium eorum non servavit eos: sed dextra Tua et brachium Tuum, et lux facierum Tuarum; eò quòd beneplacitum Tuum fuit in illis.
+4. Tu Ipse (es) Rex meus, DEUS: præcipe salutes Iacobi.
+5. Per Te hostes nostros feriemus: in Nomine Tuo conculcabimus insurgentes contra nos.
+6. Non enim in arcu meo confido; et gladius meus non servabit me:
+7. Sed servasti nos ab hostibus nostris; et osores nostros pudefecisti.
+8. In DEO gloriamur toto die: et Nomini Tuo in æternum confitebimur. Selah.
+9. Nihilominus deseruisti, et ignominiæ tradidisti nos; nec exivisti in exercitibus nostris.
+10. Reverti facis nos retrorsum ab hoste: et osores nostri deprædantur sibi.
+11. Tradis nos sicut gregem cibi; et inter gentes dispergis nos.
+12. Vendis populum Tuum pro non opibus; et non multiplicas pretia eorum.
+13. Ponis nos opprobrium vicinis nostris; subsannationem et illusionem circuitibus nostris.
+14. Ponis nos proverbium inter gentes; motionem capitis inter populos.
+15. Omni die ignominia mea (est) coràm me; et pudor facierum mearum operit me:
+16. Ob vocem opprobrantis et blasphemantis; ob hostem et vindictæ cupidum.
+17. Omne hoc obvenit nobis; non tamen obliti sumus Tui; nec fefellimus fœdus Tuum.
+18. Non recessit retrò cor nostrum; aut declinavit gressus noster à via Tua.
+19. Nam contrivisti nos in loco draconum; et obduxisti super nos umbram mortis.
+20. Si obliti fuissemus Nominis DEI nostri, et expandissemus manus nostras DEO alieno:
+21. Nonne DEUS scrutaretur hoc? quia Ille (est) cognoscens occulta cordis.
+22. Sed propter Te occisi sumus omni die; reputati sumus sicut grex mactationis.
+23. Evigila (ergò:) quare dormis, ADONAI? expergiscere, ne desere in perpetuum.
+24. Quare facies Tuas abscondis; oblivisceris miseriæ nostræ et oppressionis nostræ?
+25. Incurvata enim est ad pulverem anima nostra; adhæsit terræ venter noster.
+26. (Quare) surge in auxilium nobis; et redime nos propter misericordiam Tuam.
 
 ## PSALM. XLV.
 *Prophetia hic Psalmus est de Messia seu Christo. In quo post I. Titulum Psalmi. v. 1. Eiusque II. exordium. v. 2. Agitur de Regno III. Christi. Et quidem (1) Rege Christo Ipso. à v. 3. (2) Subditis Regni h. e. Ecclesia. à v. 10. Tandem IV. concluditur cum laude. v. 18.*
 Præfecto (Musices) super Schoschannim; filiis (filiorum) Korachi; Doctrinale; Canticum amorum.
-2. Volvit cor meum verbum bonum: dicens (sum) ego; opera mea (carmen meum) Regi (Regum:) lingua mea stylus (est) Scribæ expediti (Spiritus Sancti.)
+1. Volvit cor meum verbum bonum: dicens (sum) ego; opera mea (carmen meum) Regi (Regum:) lingua mea stylus (est) Scribæ expediti (Spiritus Sancti.)
 <!-- p. 755 | phys 779 | good -->
-3. Pulcher es longè præ filiis hominum: effusa est gratia super labia Tua: proptereà benedixit Tibi DEUS in æternum.
-4. Accinge (igitur) gladium Tuum super femur, ô Potens (Heros, in) decore Tuo, et (in) honore Tuo.
-5. Et (in) honore Tuo conscende (quasi currum, et) equita super verbo veritatis, et mansuetudinis, iustitiæ(que,) et (sic) docebit Te mirabilia dextra Tua.
-6. Tela Tua (sunt) acuta, (ut) populi cadant sub Te; ex corde hostes Regis (sub Te cadent humiles.)
-7. Thronus Tuus, ô DEUS, (manet in) seculum, et æternum: Sceptrum rectitudinis (est) sceptrum regni Tui.
-8. Dilexisti iustitiam, et odio habuisti impietatem: proptereà unxit Te, ô DEUS, DEUS Tuus oleo lætitiæ præ sociis Tuis.
-9. Myrrha, et aloe, (et) Kezia (sunt) omnes vestes Tuæ: de palatiis eboris, chordis lætificarunt Te.
-10. Filiæ Regum (sunt) inter pretiosas (filias) Tuas: consistit Regina ad dextram Tuam in auro optimo Ophiris.
-11. Audi, Filia, et vide, et inclina aurem tuam: ut obliviscaris populi tui, et domus Patris tui.
-12. Tùm (enim) delectabitur Rex pulchritudine tua; Ipse namque (est) Dominus tuus; ideò incurva te Illi.
-13. Filia autem Tyri (erit) munus (Tibi:) facies(que) Tuas deprecabuntur divites populi. [vel: filiam autem Tyri (quod attinet;) cum munere facies Tuas deprecabuntur divites populi (Tyri.)]
-14. Tota gloriosa (est) Filia Regis, intus: (et) de implexis auri vestis eius.
-15. In acupictis adducetur Regi: virgines (autem, quæ) post illam, (erunt) amicæ eius, quæ adducentur Tibi (ô Rex.)
-16. Adducentur cum gaudiis et exultatione: venient in palatium Regis.
-17. Loco Patrum Tuorum erunt (ô Rex) filii Tui: pones eos in Principes in universa terra.
-18. Commemorabo Nomen Tuum in omni generatione et generatione, (usque dum veneris:) proptereà populi (posteà) confitebuntur Tibi in seculum, et æternum.
+2. Pulcher es longè præ filiis hominum: effusa est gratia super labia Tua: proptereà benedixit Tibi DEUS in æternum.
+3. Accinge (igitur) gladium Tuum super femur, ô Potens (Heros, in) decore Tuo, et (in) honore Tuo.
+4. Et (in) honore Tuo conscende (quasi currum, et) equita super verbo veritatis, et mansuetudinis, iustitiæ(que,) et (sic) docebit Te mirabilia dextra Tua.
+5. Tela Tua (sunt) acuta, (ut) populi cadant sub Te; ex corde hostes Regis (sub Te cadent humiles.)
+6. Thronus Tuus, ô DEUS, (manet in) seculum, et æternum: Sceptrum rectitudinis (est) sceptrum regni Tui.
+7. Dilexisti iustitiam, et odio habuisti impietatem: proptereà unxit Te, ô DEUS, DEUS Tuus oleo lætitiæ præ sociis Tuis.
+8. Myrrha, et aloe, (et) Kezia (sunt) omnes vestes Tuæ: de palatiis eboris, chordis lætificarunt Te.
+9. Filiæ Regum (sunt) inter pretiosas (filias) Tuas: consistit Regina ad dextram Tuam in auro optimo Ophiris.
+10. Audi, Filia, et vide, et inclina aurem tuam: ut obliviscaris populi tui, et domus Patris tui.
+11. Tùm (enim) delectabitur Rex pulchritudine tua; Ipse namque (est) Dominus tuus; ideò incurva te Illi.
+12. Filia autem Tyri (erit) munus (Tibi:) facies(que) Tuas deprecabuntur divites populi. [vel: filiam autem Tyri (quod attinet;) cum munere facies Tuas deprecabuntur divites populi (Tyri.)]
+13. Tota gloriosa (est) Filia Regis, intus: (et) de implexis auri vestis eius.
+14. In acupictis adducetur Regi: virgines (autem, quæ) post illam, (erunt) amicæ eius, quæ adducentur Tibi (ô Rex.)
+15. Adducentur cum gaudiis et exultatione: venient in palatium Regis.
+16. Loco Patrum Tuorum erunt (ô Rex) filii Tui: pones eos in Principes in universa terra.
+17. Commemorabo Nomen Tuum in omni generatione et generatione, (usque dum veneris:) proptereà populi (posteà) confitebuntur Tibi in seculum, et æternum.
 
 ## PSALM. XLVI.
 *Celebrat I. Ecclesia DEI favorem et auxilium DEI sui contra hostes. v. 2. Unde II. perpetuò se mansuram laudat. à v. 3. Hostes autem suos à DEO III. devictum iri, quantumcunque apparatum fecerint et habuerint. à v. 7.*
 PRæfecto (Musices;) Filiorum Korachi; super Alamoth, Canticum.
-2. DEUS nobis refugium et robur; auxilium in angustiis inventus valdè.
-3. Proptereà non timebimus, cùm mutabitur terra, et cùm movebuntur montes in corde marium:
-4. (Cùm) tumultuabuntur, turbabuntur aquæ eius; contremiscent montes in exaltatione eius. Selah.
-5. Fluvius (enim erit,) cuius rivi lætificabunt urbem DEI; Sancti habitationum Altissimi.
-6. DEUS (est) in medio eius; (unde) non dimovebitur: adiuvabit eam DEUS, cùm respiciet matuta.
-7. Tumultuentur (ergò) gentes, commoveant se regna: (cùm) dederit vocem Suam, liquescet terra.
-8. DOMINUS (enim) Zebaoth (est) nobiscum; refugium nobis DEUS Iacobi. Selah.
+1. DEUS nobis refugium et robur; auxilium in angustiis inventus valdè.
+2. Proptereà non timebimus, cùm mutabitur terra, et cùm movebuntur montes in corde marium:
+3. (Cùm) tumultuabuntur, turbabuntur aquæ eius; contremiscent montes in exaltatione eius. Selah.
+4. Fluvius (enim erit,) cuius rivi lætificabunt urbem DEI; Sancti habitationum Altissimi.
+5. DEUS (est) in medio eius; (unde) non dimovebitur: adiuvabit eam DEUS, cùm respiciet matuta.
+6. Tumultuentur (ergò) gentes, commoveant se regna: (cùm) dederit vocem Suam, liquescet terra.
+7. DOMINUS (enim) Zebaoth (est) nobiscum; refugium nobis DEUS Iacobi. Selah.
 <!-- p. 756 | phys 780 | good -->
-9. Ite, videte opera DOMINI; qui ponit vastitates in terra.
-10. Cessare faciens (est) bella usque ad extremitatem terræ; arcum frangit; et amputat hastam, currus comburit igne.
-11. Cessate, et agnoscite, quòd Ego (sim) DEUS: exaltabor inter gentes, exaltabor in terra.
-12. DOMINUS Zebaoth (est) nobiscum; refugium nobis DEUS Iacobi. Selah.
+8. Ite, videte opera DOMINI; qui ponit vastitates in terra.
+9. Cessare faciens (est) bella usque ad extremitatem terræ; arcum frangit; et amputat hastam, currus comburit igne.
+10. Cessate, et agnoscite, quòd Ego (sim) DEUS: exaltabor inter gentes, exaltabor in terra.
+11. DOMINUS Zebaoth (est) nobiscum; refugium nobis DEUS Iacobi. Selah.
 
 ## PSALM. XLVII.
 *Prophetia est de Novo Testamento. In qua est I. Apostolica omnium populorum ad fidem et laudem Christi invitatio. à v. 2. II. Apostolica invitationis, per Angelici cantici triumphalis consensum, commendatio. à v. 6.*
 PRæfecto (Musices;) Filiorum Korachi, Psalmus.
-2. Omnes populi, clangite manu, concinite DEO voce cantus.
-3. Quia DOMINUS (est) excelsus, venerabilis: Rex Magnus super omnem terram.
-4. Subiciet populos sub nos, et gentes sub pedes nostros.
-5. Eliget nobis hæreditatem nostram (ex illis scil. populis et gentibus;) cum magnificentia (h. e. magnificis) Iacobi, quem dilexit. Selah.
-6. Ascendit DEUS cum clangore; DOMINUS cum voce buccinæ.
-7. Canite DEO, canite: canite Regi nostro, canite.
-8. Quia Rex omnis terræ DEUS (est: ideò) canite (canticum) Maskil.
-9. Regnavit DEUS super gentes: DEUS consedit super throno Sanctitatis Suæ.
-10. Spontanei populorum congregati sunt; populus DEI Abrahami: quia DEO (sunt) scuta terræ; (ideò) valdè (ille) exaltatus est.
+1. Omnes populi, clangite manu, concinite DEO voce cantus.
+2. Quia DOMINUS (est) excelsus, venerabilis: Rex Magnus super omnem terram.
+3. Subiciet populos sub nos, et gentes sub pedes nostros.
+4. Eliget nobis hæreditatem nostram (ex illis scil. populis et gentibus;) cum magnificentia (h. e. magnificis) Iacobi, quem dilexit. Selah.
+5. Ascendit DEUS cum clangore; DOMINUS cum voce buccinæ.
+6. Canite DEO, canite: canite Regi nostro, canite.
+7. Quia Rex omnis terræ DEUS (est: ideò) canite (canticum) Maskil.
+8. Regnavit DEUS super gentes: DEUS consedit super throno Sanctitatis Suæ.
+9. Spontanei populorum congregati sunt; populus DEI Abrahami: quia DEO (sunt) scuta terræ; (ideò) valdè (ille) exaltatus est.
 
 ## PSALM. XLIIX.
 *Prophetat Psalmus de Ecclesia Christi in Novo Testamento Habetque post titulum I. Descriptionem Spiritualis Ziionis seu Ecclesiæ Christi. à v. 2. II. Fidelium Ecclesiæ membrorum confessionem. à v. 9. III. Ad fidelia Ecclesiæ membra adhortationem. à v. 13.*
 CAnticum, Psalmus, Filiorum Korachi.
-2. Magnus (est) DOMINUS, et collaudatus valdè; in urbe DEI nostri, monte Sanctitatis Eius.
-3. Pulcher tractu, gaudium totius terræ (est) mons Ziionis, latera Septentrionis; urbs Regis Magni.
-4. DEUS in palatiis eius notus (est) tanquam refugium.
-5. Ecce namque Reges se congregarunt; præteriverunt unà.
-6. Hi (cùm) viderunt, statim admirati sunt, confusi sunt, festinarunt (etiam, ut aufugerent.)
-7. Terror (enim) arripuit eos ibi; dolor sicut parturientis.
-8. Per ventum Orientalem confringes (DEUS) naves Tharschischi.
-9. Quemadmodum audivimus, ita vidimus in urbe DOMINI Zebaoth, in urbe DEI nostri, (quod) DEUS stabiliat eam in æternum. Selah.
-10. Consideravimus, ô DEUS, misericordiam Tuam, in medio Templi Tui.
-11. Quemadmodum Nomen Tuum (est) DEUS, sic laus Tua (est) usque ad fines terræ: iustitia plena est dextra Tua.
-12. Lætabitur mons Ziionis, exultabunt filiæ Iehudæ propter iudicia Tua.
-13. Circumdate Ziionem, et circumcingite eam: numerate turres eius.
-14. Ponite cor vestrum ad antemurale eius; distinguite palatia eius: ut enarretis generationi insequenti.
+1. Magnus (est) DOMINUS, et collaudatus valdè; in urbe DEI nostri, monte Sanctitatis Eius.
+2. Pulcher tractu, gaudium totius terræ (est) mons Ziionis, latera Septentrionis; urbs Regis Magni.
+3. DEUS in palatiis eius notus (est) tanquam refugium.
+4. Ecce namque Reges se congregarunt; præteriverunt unà.
+5. Hi (cùm) viderunt, statim admirati sunt, confusi sunt, festinarunt (etiam, ut aufugerent.)
+6. Terror (enim) arripuit eos ibi; dolor sicut parturientis.
+7. Per ventum Orientalem confringes (DEUS) naves Tharschischi.
+8. Quemadmodum audivimus, ita vidimus in urbe DOMINI Zebaoth, in urbe DEI nostri, (quod) DEUS stabiliat eam in æternum. Selah.
+9. Consideravimus, ô DEUS, misericordiam Tuam, in medio Templi Tui.
+10. Quemadmodum Nomen Tuum (est) DEUS, sic laus Tua (est) usque ad fines terræ: iustitia plena est dextra Tua.
+11. Lætabitur mons Ziionis, exultabunt filiæ Iehudæ propter iudicia Tua.
+12. Circumdate Ziionem, et circumcingite eam: numerate turres eius.
+13. Ponite cor vestrum ad antemurale eius; distinguite palatia eius: ut enarretis generationi insequenti.
 <!-- p. 757 | phys 781 | good -->
-15. Quòd hic Deus (sit) Deus noster (in) seculum et (in) æternum: Ille ducet nos (cum cantico) Almuth.
+14. Quòd hic Deus (sit) Deus noster (in) seculum et (in) æternum: Ille ducet nos (cum cantico) Almuth.
 
 ## PSALM. XLIX.
 *Ecclesiæ DEI didascalicum est. In quo I. gloriatur in DEO, diem etiam mali sibi timendum non esse. à v. 2. Et v. 16. Describit II. Vanitatem hominum confidentium super opibus et gloria mundi. à v. 7. Unde III. neminem felicitate eorum scandalizari debere, monet. à v. 17.*
 PRæfecto (Musices;) Filiorum Korachi; Psalmus.
-2. Audite hoc omnes populi; aure percipite omnes habitatores seculi:
-3. Tàm filii hominis, quàm filii viri; unà dives et egenus.
-4. Os (enim) meum loquetur sapientias; et meditatio cordis mei (erit) intelligentiæ.
-5. Inclinabo ad proverbium aurem meam; aperiam in cithara ænigma meum.
-6. Quare timuerim in diebus mali; (quibus) iniquitas calcaneorum meorum circumdabit me?
-7. O confidentes super opibus suis! Et (eos, qui) in magnitudine divitiarum suarum gloriantur!
-8. (Atqui) frater non redimendo redimet virum: non dabit DEO expiationem eius.
-9. Pretiosior namque est redemtio animæ eorum, ut omittat in æternum:
-10. Si (maximè) vivat in perpetuum adhuc; non videat foveam.
-11. Videbit enim sapientes (quòd) moriantur; simul stultus et stolidus pereant; relinquantque aliis opes suas.
-12. Intra se (dicunt,) domos suas (fore) in æternum; habitacula sua in generationem et generationem: vocant de nominibus suis terras.
-13. Atqui homo in gloria non permanebit; assimilatur, sicut bestiæ, (quæ) excinduntur.
-14. Hæc via eorum (tamen) spes illis (est:) et post eos ore suo approbant (homines.) Selah.
-15. (Sed) sicut pecus in inferno ponentur; mors pascet eos, et dominabuntur in eos recti manè; species quoque eorum (erit) ad inveterascendum; infernus pro habitaculo illi.
-16. Verùm DEUS redimet animam meam è manu inferni; acceptabit enim me. Selah.
-17. Ne (itaque) time, quando ditescet vir; quando multiplicabitur gloria domus eius.
-18. Non enim in morte sua accipiet (secum) quicquam: non descendet post eum gloria eius.
-19. (Sed) quum animæ suæ in vita sua benedixerit; et laudaverint te, quòd benefacias tibi;
-20. Veniet (illa) ad generationem Patrum ipsius; (et) usque in æternum non videbunt lucem.
-21. Homo (itaque, qui) in gloria (est,) et non intelligit, assimilatur, sicut bestiæ, (quæ) excinduntur.
+1. Audite hoc omnes populi; aure percipite omnes habitatores seculi:
+2. Tàm filii hominis, quàm filii viri; unà dives et egenus.
+3. Os (enim) meum loquetur sapientias; et meditatio cordis mei (erit) intelligentiæ.
+4. Inclinabo ad proverbium aurem meam; aperiam in cithara ænigma meum.
+5. Quare timuerim in diebus mali; (quibus) iniquitas calcaneorum meorum circumdabit me?
+6. O confidentes super opibus suis! Et (eos, qui) in magnitudine divitiarum suarum gloriantur!
+7. (Atqui) frater non redimendo redimet virum: non dabit DEO expiationem eius.
+8. Pretiosior namque est redemtio animæ eorum, ut omittat in æternum:
+9. Si (maximè) vivat in perpetuum adhuc; non videat foveam.
+10. Videbit enim sapientes (quòd) moriantur; simul stultus et stolidus pereant; relinquantque aliis opes suas.
+11. Intra se (dicunt,) domos suas (fore) in æternum; habitacula sua in generationem et generationem: vocant de nominibus suis terras.
+12. Atqui homo in gloria non permanebit; assimilatur, sicut bestiæ, (quæ) excinduntur.
+13. Hæc via eorum (tamen) spes illis (est:) et post eos ore suo approbant (homines.) Selah.
+14. (Sed) sicut pecus in inferno ponentur; mors pascet eos, et dominabuntur in eos recti manè; species quoque eorum (erit) ad inveterascendum; infernus pro habitaculo illi.
+15. Verùm DEUS redimet animam meam è manu inferni; acceptabit enim me. Selah.
+16. Ne (itaque) time, quando ditescet vir; quando multiplicabitur gloria domus eius.
+17. Non enim in morte sua accipiet (secum) quicquam: non descendet post eum gloria eius.
+18. (Sed) quum animæ suæ in vita sua benedixerit; et laudaverint te, quòd benefacias tibi;
+19. Veniet (illa) ad generationem Patrum ipsius; (et) usque in æternum non videbunt lucem.
+20. Homo (itaque, qui) in gloria (est,) et non intelligit, assimilatur, sicut bestiæ, (quæ) excinduntur.
 
 ## PSALM. L.
 *Prophetiam habet Psalmus de Christo. In qua est I. Exordium Psaltæ attentionem concilians Christo mox locuturo. à v. 1. II. DOMINI Messiæ seu Christi ad populum suum oratio duplex: una ad sanctos et electos. à v. 5. altera ad hypocritas impios et reiectos. à v. 16.*
@@ -1020,257 +1021,257 @@ PSalmus; Asaphi. DEUS, DEUS, DOMINUS loquetur, et vocabit terram ab ortu Solis u
 ## PSALM. LI.
 *Egregium exemplum Psalmus hic sistit peccatoribus in pœnitentia et confessione Davidis. In qua I. humiliter peccati remissionem et gratiam DEI petit. à v. 3. II. Renovationem cordis per Spiritum Sanctum DEI cum gaudio. à v. 11. Novam III. obedientiam et veram promittit. à v. 15. tandem IV. Pro Ecclesia etiam orat. v. 20. 21.*
 ### Præfecto (Musices;) Psalmus; Davidis:
-2. Quum venisset ad ipsum Nathan Propheta, postquam ingressus erat ad Bath-schebam.
-3. Miserere mei, DEUS, iuxta misericordiam Tuam; iuxta multitudinem miserationum Tuarum dele prævaricationes meas.
-4. Multiplica, lava me ab iniquitate mea; et à peccato meo munda me.
-5. Nam prævaricationes meas ego agnosco; et peccatum meum coràm me (est) iugiter.
-6. Tibi soli peccavi, et malum in oculis Tuis feci; ut iustificeris in loquendo Tuo, (et) purus sis in iudicando Tuo.
-7. Ecce in iniquitate formatus sum; et in peccato calefecit me mater mea.
-8. Ecce, veritatem desideras in renibus; et in occulto sapientiam notam facis mihi.
-9. Expiabis me hyssopo, ut mundus fiam; lavabis me, et præ nive dealbabor.
+Quum venisset ad ipsum Nathan Propheta, postquam ingressus erat ad Bath-schebam.
+1. Miserere mei, DEUS, iuxta misericordiam Tuam; iuxta multitudinem miserationum Tuarum dele prævaricationes meas.
+2. Multiplica, lava me ab iniquitate mea; et à peccato meo munda me.
+3. Nam prævaricationes meas ego agnosco; et peccatum meum coràm me (est) iugiter.
+4. Tibi soli peccavi, et malum in oculis Tuis feci; ut iustificeris in loquendo Tuo, (et) purus sis in iudicando Tuo.
+5. Ecce in iniquitate formatus sum; et in peccato calefecit me mater mea.
+6. Ecce, veritatem desideras in renibus; et in occulto sapientiam notam facis mihi.
+7. Expiabis me hyssopo, ut mundus fiam; lavabis me, et præ nive dealbabor.
 <!-- p. 759 | phys 783 | good -->
-10. Audire facies me gaudium et lætitiam; exultabunt ossa, (quæ) contrivisti.
-11. Absconde (ergò) facies Tuas à peccatis meis; et omnes iniquitates meas dele.
-12. Cor mundum crea mihi Deus; et spiritum firmum innova in medio mei.
-13. Ne abice me à-coràm Te; et Spiritum Sanctitatis Tuæ ne aufer à me.
-14. Reduc (autem) mihi gaudium salutis Tuæ, et Spiritus spontaneus sustentet me.
-15. (Tum) docebo prævaricatores vias Tuas; et peccatores ad Te revertentur.
-16. Libera (ergò) me à sanguinibus, DEUS, Deus salutis meæ: (tum) cantabit lingua mea iustitiam Tuam.
-17. ADONAI, labia mea aperies, et os meum annuntiabit laudem Tuam.
-18. Non enim delectaris sacrificio, ut dem; holocaustum non approbas:
-19. (Sed) sacrificia DEI (sunt) Spiritus infractus; cor infractum et contritum Deus non spernes.
-20. Benè fac in beneplacito Tuo (etiam) Ziioni; ædifica muros Hierosolymæ:
-21. Tunc delectaberis sacrificiis iustitiæ, holocausto, et adusto: tunc ascendere facient super altare Tuum iuvencos.
+8. Audire facies me gaudium et lætitiam; exultabunt ossa, (quæ) contrivisti.
+9. Absconde (ergò) facies Tuas à peccatis meis; et omnes iniquitates meas dele.
+10. Cor mundum crea mihi Deus; et spiritum firmum innova in medio mei.
+11. Ne abice me à-coràm Te; et Spiritum Sanctitatis Tuæ ne aufer à me.
+12. Reduc (autem) mihi gaudium salutis Tuæ, et Spiritus spontaneus sustentet me.
+13. (Tum) docebo prævaricatores vias Tuas; et peccatores ad Te revertentur.
+14. Libera (ergò) me à sanguinibus, DEUS, Deus salutis meæ: (tum) cantabit lingua mea iustitiam Tuam.
+15. ADONAI, labia mea aperies, et os meum annuntiabit laudem Tuam.
+16. Non enim delectaris sacrificio, ut dem; holocaustum non approbas:
+17. (Sed) sacrificia DEI (sunt) Spiritus infractus; cor infractum et contritum Deus non spernes.
+18. Benè fac in beneplacito Tuo (etiam) Ziioni; ædifica muros Hierosolymæ:
+19. Tunc delectaberis sacrificiis iustitiæ, holocausto, et adusto: tunc ascendere facient super altare Tuum iuvencos.
 
 ## PSALM. LII.
 *Oratio est contra hostes potentes, qualis Doëg Davidi fuit. Cuius I. de superbia et impiis factis conqueritur. à v. 3. II. Pœnam et interitum prædicit. à v. 7. Sui autem III. conservationem lætam expectat. v. 10, 11.*
 PRæfecto (Musices;) Didascalicum; Davidis.
-2. Quum venisset Doëg Edomita, indicassetque Schauli, et dixisset illi; Venit David in domum Achimelechi.
-3. Quid gloriaris malo, potens? Misericordia DEI (durat) toto die.
-4. Perditiones cogitat lingua tua, sicut novacula acuta faciens (es) dolum.
-5. Diligis malum præ bono; mendacium præ loquendo iustitiam. Selah.
-6. Diligis omnia verba absorptionis, linguam doli.
-7. (Ideò) etiam DEUS destruet te in perpetuum; conteret te; et evellet te è tentorio; et eradicabit te è terra vivorum. Selah.
-8. Ut videant iusti, et timeant, superque illo rideant.
-9. (Dicentes;) Ecce virum, (qui) non posuit DEUM robur suum; sed confisus est in magnitudine divitiarum suarum: (unde) validus factus est in perditione sua.
-10. Ego verò (ero) sicut olea virens in domo DEI: confido (enim) in misericordia DEI (in) seculum et æternum.
-11. (Quare) confitebor Tibi in æternum; quòd feceris: et expectabo Nomen Tuum, quia bonum (est,) coram sanctis Tuis.
+Quum venisset Doëg Edomita, indicassetque Schauli, et dixisset illi; Venit David in domum Achimelechi.
+1. Quid gloriaris malo, potens? Misericordia DEI (durat) toto die.
+2. Perditiones cogitat lingua tua, sicut novacula acuta faciens (es) dolum.
+3. Diligis malum præ bono; mendacium præ loquendo iustitiam. Selah.
+4. Diligis omnia verba absorptionis, linguam doli.
+5. (Ideò) etiam DEUS destruet te in perpetuum; conteret te; et evellet te è tentorio; et eradicabit te è terra vivorum. Selah.
+6. Ut videant iusti, et timeant, superque illo rideant.
+7. (Dicentes;) Ecce virum, (qui) non posuit DEUM robur suum; sed confisus est in magnitudine divitiarum suarum: (unde) validus factus est in perditione sua.
+8. Ego verò (ero) sicut olea virens in domo DEI: confido (enim) in misericordia DEI (in) seculum et æternum.
+9. (Quare) confitebor Tibi in æternum; quòd feceris: et expectabo Nomen Tuum, quia bonum (est,) coram sanctis Tuis.
 
 ## PSALM. LIII.
 *Psalmus hic idem ferè est cum Psalm. XIV. unde cum hoc habet I. Universalem humanæ naturæ per lapsum Adami corruptæ descriptionem. à v. 1. II. Falsorum Doctorum redargutionem. à v. 4. III. Piorum desiderium adventus Christi. v. 7.*
 PRæfecto (Musices) super Machalath; Didascalicum; Davidis.
-2. Dixit stultus in corde suo; non (est) DEUS: (hinc) corruptam fecerunt, et abominabilem reddiderunt iniquitatem (suam: adeò ut) non (sit) faciens bonum.
+1. Dixit stultus in corde suo; non (est) DEUS: (hinc) corruptam fecerunt, et abominabilem reddiderunt iniquitatem (suam: adeò ut) non (sit) faciens bonum.
 <!-- p. 760 | phys 784 | good -->
-3. DEUS (enim quidem) è cœlo prospexit super filios hominis ad videndum; num esset intelligens (quis,) quærens DEUM.
-4. (Verùm) unusquisque avertit se, unà putidi facti fuerant: non (erat) faciens bonum; non etiam unus.
-5. Annon cognoverunt (hoc) operantes iniquitatem; comedentes populum meum, (sicut qui) comedunt panem: (qui verò) DEUM non invocant?
-6. Ibi paverunt pavorem, (cùm) non esset pavor; quia DEUS dispersit ossa castrametantium contra te: pudefecisti (eos,) quia DEUS reiecit eos.
-7. Quis dabit (tandem) ex Ziione salutes israëlis? Quum (enim) reducet DEUS captivitatem populi Sui: (tùm) exultabit Iacob, lætabitur israël.
+2. DEUS (enim quidem) è cœlo prospexit super filios hominis ad videndum; num esset intelligens (quis,) quærens DEUM.
+3. (Verùm) unusquisque avertit se, unà putidi facti fuerant: non (erat) faciens bonum; non etiam unus.
+4. Annon cognoverunt (hoc) operantes iniquitatem; comedentes populum meum, (sicut qui) comedunt panem: (qui verò) DEUM non invocant?
+5. Ibi paverunt pavorem, (cùm) non esset pavor; quia DEUS dispersit ossa castrametantium contra te: pudefecisti (eos,) quia DEUS reiecit eos.
+6. Quis dabit (tandem) ex Ziione salutes israëlis? Quum (enim) reducet DEUS captivitatem populi Sui: (tùm) exultabit Iacob, lætabitur israël.
 
 ## PSALM. LIV.
 *Preces habet Psalmus contra hostes, quales Siphita Davidi. Contra quos I. iudicium DEI imploratur. à v. 3. II. Auxilium DEI speratur. v. 5. 6. III. Confessio gratitudinis promittitur. v. 8. 9.*
 PRæfecto (Musices;) In Neginoth; Didascalicum; Davidis:
-2. Quum venissent Siphithæ, dixissentque Schauli; Nonne David latet nobiscum?
-3. DEUS, propter Nomen Tuum serva me; et per potentiam Tuam iudica me.
-4. DEUS audi preces meas; aure percipe verba oris mei.
-5. Quia alieni surrexerunt contra me; et violenti quæsiverunt animam meam: non posuerunt DEUM ante se. Selah.
-6. (Sed,) ecce, DEUS (est) auxiliator mihi; ADONAI inter sustentantes animam meam:
-7. Retribuet (ergò) malum hostibus meis: in veritate Tua excinde illos.
-8. (Unde) voluntarium sacrificabo Tibi; confitebor Nomini Tuo, DOMINE, quod bonum.
-9. Nam ex omni angustia eripuit me; ut spectaverit in adversariis meis oculus meus.
+Quum venissent Siphithæ, dixissentque Schauli; Nonne David latet nobiscum?
+1. DEUS, propter Nomen Tuum serva me; et per potentiam Tuam iudica me.
+2. DEUS audi preces meas; aure percipe verba oris mei.
+3. Quia alieni surrexerunt contra me; et violenti quæsiverunt animam meam: non posuerunt DEUM ante se. Selah.
+4. (Sed,) ecce, DEUS (est) auxiliator mihi; ADONAI inter sustentantes animam meam:
+5. Retribuet (ergò) malum hostibus meis: in veritate Tua excinde illos.
+6. (Unde) voluntarium sacrificabo Tibi; confitebor Nomini Tuo, DOMINE, quod bonum.
+7. Nam ex omni angustia eripuit me; ut spectaverit in adversariis meis oculus meus.
 
 ## PSALM. LV.
 *Preces hic etiam Psalmus habet contra hostes. In quibus I. ingens describitur cordis angustia, et quò fugiendum, ubi manendum, nescitur. à v. 2. Unde II. interitus eorum, inprimis falsi amici à DEO petitur. à v. 10. III. Clamans verò iustus exauditionem et redemtionem sui sibi promittit, et in DEum onus iustorum proiciendum docet. à v. 17.*
 PRæfecto (Musices;) In Neginoth; Didascalicum; Davidis.
-2. Aure percipe, DEUS, preces meas; et ne absconde Te coràm precatione mea.
-3. Attende ad me, et responde mihi; (nam) plango in meditatione mea, et perstrepo:
-4. Ob vocem hostis, propter oppressionem impii: quia coniciunt in me iniquitatem, et cum ira oderunt me.
-5. (Unde) cor meum trepidat in medio mei, et terrores mortis ceciderunt super me.
-6. Timor et tremor venit in me; et operuit me horror.
-7. Unde dixi; quis dabit mihi alam, sicut columbæ? avolabo (enim,) ubi habitem.
-8. Ecce, elongabo vagari; Pernoctabo in deserto. Selah.
-9. Festinabo ereptionem mihi, à vento impetuoso, à procella.
-10. Absorbe, ADONAI, divide linguam eorum: vidi namque violentiam et contentionem in urbe.
-11. Interdiu noctuque circumeunt
+1. Aure percipe, DEUS, preces meas; et ne absconde Te coràm precatione mea.
+2. Attende ad me, et responde mihi; (nam) plango in meditatione mea, et perstrepo:
+3. Ob vocem hostis, propter oppressionem impii: quia coniciunt in me iniquitatem, et cum ira oderunt me.
+4. (Unde) cor meum trepidat in medio mei, et terrores mortis ceciderunt super me.
+5. Timor et tremor venit in me; et operuit me horror.
+6. Unde dixi; quis dabit mihi alam, sicut columbæ? avolabo (enim,) ubi habitem.
+7. Ecce, elongabo vagari; Pernoctabo in deserto. Selah.
+8. Festinabo ereptionem mihi, à vento impetuoso, à procella.
+9. Absorbe, ADONAI, divide linguam eorum: vidi namque violentiam et contentionem in urbe.
+10. Interdiu noctuque circumeunt
 <!-- p. 761 | phys 785 | good -->
 in eâ super muris eius; et iniquitas ac labor (est) in medio eius.
-12. Perditiones (sunt) in medio eius; nec recedit à platea eius fraus et dolus.
-13. Quia non hostis opprobrio afficit me, quem feram; non osor meus contra me se exaltat, à quo abscondam me:
-14. Sed tu, homo, sicut ego ipse, dux meus et notus meus:
-15. Qui unà suaviter egimus arcanum; in domo DEI ambulavimus cum turba.
-16. Defraudet (itaque) mors eos; descendant (in) infernum vivi: quia mala (sunt) in habitaculo eorum, in medio eorum.
-17. Ego (autem) ad DEUM clamabo; ac DOMINUS servabit me.
-18. Vesperi, et manè, et (in) meridie meditabor, et gemam: ac exaudiet vocem meam.
-19. Redimet cum pace animam meam, ne appropinquent mihi; quando cum multis erunt mecum.
-20. Audiet (enim) DEUS, et affliget eos, et habitare faciet (me, sicut) olim, Selah; quippe quibus non (sunt) mutationes (in melius,) neque timent DEUM.
-21. (Sed) immisit (quisque) manus suas in pacificos Ipsius; profanavit fœdus Ipsius.
-22. Blandum faciunt (sicut) butyra os suum; et cùm appropinquat cor cuiusvis, mollia sunt verba eius præ oleo; cùm (sint) illa stricti gladii.
-23. (Sed) proice super DOMINUM onus tuum; Ille enim sustentabit te; non dabit in æternum dimoveri iusto.
-24. Tu verò, DEUS, deicies eos in puteum foveæ; viri sanguinum et doli non dimidiabunt dies suos: ego autem confidam in Te.
+11. Perditiones (sunt) in medio eius; nec recedit à platea eius fraus et dolus.
+12. Quia non hostis opprobrio afficit me, quem feram; non osor meus contra me se exaltat, à quo abscondam me:
+13. Sed tu, homo, sicut ego ipse, dux meus et notus meus:
+14. Qui unà suaviter egimus arcanum; in domo DEI ambulavimus cum turba.
+15. Defraudet (itaque) mors eos; descendant (in) infernum vivi: quia mala (sunt) in habitaculo eorum, in medio eorum.
+16. Ego (autem) ad DEUM clamabo; ac DOMINUS servabit me.
+17. Vesperi, et manè, et (in) meridie meditabor, et gemam: ac exaudiet vocem meam.
+18. Redimet cum pace animam meam, ne appropinquent mihi; quando cum multis erunt mecum.
+19. Audiet (enim) DEUS, et affliget eos, et habitare faciet (me, sicut) olim, Selah; quippe quibus non (sunt) mutationes (in melius,) neque timent DEUM.
+20. (Sed) immisit (quisque) manus suas in pacificos Ipsius; profanavit fœdus Ipsius.
+21. Blandum faciunt (sicut) butyra os suum; et cùm appropinquat cor cuiusvis, mollia sunt verba eius præ oleo; cùm (sint) illa stricti gladii.
+22. (Sed) proice super DOMINUM onus tuum; Ille enim sustentabit te; non dabit in æternum dimoveri iusto.
+23. Tu verò, DEUS, deicies eos in puteum foveæ; viri sanguinum et doli non dimidiabunt dies suos: ego autem confidam in Te.
 
 ## PSALM. LVI.
 *Psalmo huic occasionem dedit proditio Siphitharum, et persecutio Saulis adversus Davidem: qui non tantùm ipse eo usus est, sed Ecclesia quoque DEI et cuivis fideli in similibus adversitatibus utendum reliquit.*
 PRæfecto (Musices;) de columba obmutescentiæ (inter) longinquos; Davidis; Michtham: quum comprehenderunt eum Philisthæi in Gath.
-2. Miserere mei, DEUS: quia homo absorbet me; toto die oppugnator opprimit me.
-3. Absorbent hostes mei toto die: (sunt) namque multi oppugnantes me (in) alto (loco.)
-4. (Sed) die, (quo) timeo mihi, ego super Te confido.
-5. In DEO gloriabor de verbo Eius: in DEO confido, nec timeo mihi: quid (enim) faciet caro mihi?
-6. Toto die verba mea exagitant: contra me omnes cogitationes eorum (sunt) in malum.
-7. Congregant se, occultant se; iidem calcaneos meos observant; sicut expectarunt animam meam.
-8. Ob iniquitatem (eorum) eripe (me) illis; in ira populos deice, ô DEUS.
-9. Fugam meam numeras Tu; pone lachrymam meam in utrem Tuum: nonne (est) in numero Tuo?
-10. Tunc revertentur hostes mei retrò, in die (scil. quo) clamavero: hoc novi, quòd DEUS (sit) pro me.
-11. In DEO gloriabor de verbo (Eius;) in DOMINO gloriabor de verbo (Eius.)
-12. In DEO confidam, nec timebo mihi: quid (enim) faciet homo mihi?
-13. Super me (sunt,) ô DEUS, vota tua: retribuam confessiones Tibi.
+1. Miserere mei, DEUS: quia homo absorbet me; toto die oppugnator opprimit me.
+2. Absorbent hostes mei toto die: (sunt) namque multi oppugnantes me (in) alto (loco.)
+3. (Sed) die, (quo) timeo mihi, ego super Te confido.
+4. In DEO gloriabor de verbo Eius: in DEO confido, nec timeo mihi: quid (enim) faciet caro mihi?
+5. Toto die verba mea exagitant: contra me omnes cogitationes eorum (sunt) in malum.
+6. Congregant se, occultant se; iidem calcaneos meos observant; sicut expectarunt animam meam.
+7. Ob iniquitatem (eorum) eripe (me) illis; in ira populos deice, ô DEUS.
+8. Fugam meam numeras Tu; pone lachrymam meam in utrem Tuum: nonne (est) in numero Tuo?
+9. Tunc revertentur hostes mei retrò, in die (scil. quo) clamavero: hoc novi, quòd DEUS (sit) pro me.
+10. In DEO gloriabor de verbo (Eius;) in DOMINO gloriabor de verbo (Eius.)
+11. In DEO confidam, nec timebo mihi: quid (enim) faciet homo mihi?
+12. Super me (sunt,) ô DEUS, vota tua: retribuam confessiones Tibi.
 <!-- p. 762 | phys 786 | good -->
-14. Liberasti enim animam meam à morte: nonne pedes meos ab impulsione, ad ambulandum coràm DEO in luce vivorum?
+13. Liberasti enim animam meam à morte: nonne pedes meos ab impulsione, ad ambulandum coràm DEO in luce vivorum?
 
 ## PSALM. LVII.
 *Psalmus hic cum præcedenti eiusdem argumenti est compositus à Davide occasione fugæ in speluncam coràm Saule: utendus Ecclesiæ et fidelibus tempore adversitatum et hostilis persecutionis.*
 Præfecto (Musices;) Ne perde; Davidis; Michtham: quum fugeret coràm Schaule in speluncam.
-2. Miserere mei, DEUS, miserere mei; quia in Te confidit anima mea, et in umbra alarum Tuarum confido; usque dum transeant ærumnæ.
-3. Invoco DEUM Altissimum; DEUM perficientem pro me.
-4. Mittet (enim) è cœlis, et servabit me, (quum) opprobrat absorbens me, Selah: mittet (inquam) DEUS misericordiam Suam et veritatem Suam.
-5. Animâ meâ in medio leonum cubo; inflammantur filii hominis; dentes eorum (sunt) hasta et tela; et lingua eorum gladius acutus.
-6. Extolle Te, DEUS, super cœlos; super omnem terram gloriam Tuam.
-7. Rete pararunt gressibus meis, (ut) incurvet (quisque) animam meam; foderunt coràm me foveam, (sed) ceciderunt in medium eius. Selah.
-8. Paratum est cor meum, DEUS, paratum est cor meum: cantabo et psallam.
-9. Excita te, gloria mea; excita te, nablium et cithara: evigilabo manè.
-10. Confitebor Tibi inter gentes, ADONAI; psallam Tibi inter populos.
-11. Quia magna (est) usque ad cœlum misericordia Tua; et usque ad ætherem veritas Tua,
-12. Exalta Te, DEUS, super cœlos; super omnem terram gloriam Tuam.
+1. Miserere mei, DEUS, miserere mei; quia in Te confidit anima mea, et in umbra alarum Tuarum confido; usque dum transeant ærumnæ.
+2. Invoco DEUM Altissimum; DEUM perficientem pro me.
+3. Mittet (enim) è cœlis, et servabit me, (quum) opprobrat absorbens me, Selah: mittet (inquam) DEUS misericordiam Suam et veritatem Suam.
+4. Animâ meâ in medio leonum cubo; inflammantur filii hominis; dentes eorum (sunt) hasta et tela; et lingua eorum gladius acutus.
+5. Extolle Te, DEUS, super cœlos; super omnem terram gloriam Tuam.
+6. Rete pararunt gressibus meis, (ut) incurvet (quisque) animam meam; foderunt coràm me foveam, (sed) ceciderunt in medium eius. Selah.
+7. Paratum est cor meum, DEUS, paratum est cor meum: cantabo et psallam.
+8. Excita te, gloria mea; excita te, nablium et cithara: evigilabo manè.
+9. Confitebor Tibi inter gentes, ADONAI; psallam Tibi inter populos.
+10. Quia magna (est) usque ad cœlum misericordia Tua; et usque ad ætherem veritas Tua,
+11. Exalta Te, DEUS, super cœlos; super omnem terram gloriam Tuam.
 
 ## PSALM. LIIX.
 *Preces hic Psalmus habet contra impios Ecclesiæ et piorum hostes. Quorum I. impietas et facta describuntur et arguuntur. à v. 2. II. DEUS contra eos invocatur. à v. 7. III. Eventus illis tristis, iustis lætus prædicitur. v. 11. 12.*
 Præfecto (Musices;) ne perde; Davidis; Michtham.
-2. Ergone obmutescentia (est) iustitia, (quam) loquimini; rectitudines, (quas) iudicatis, ô filii hominis?
-3. Etiam in corde perversitates operamini? in terra violentiam manuum vestrarum expenditis?
-4. Abalienati (verò) sunt impii ab utero; aberrant à ventre loquentes mendacium.
-5. Venenum illorum (est) instar veneni serpentis; sicut aspidis surdæ, (quæ) obturat aurem suam:
-6. Ut non audiat vocem mussitantium; incantatoris incantationum sapientis.
-7. DEUS (ergò) destrue dentes eorum in ore eorum; molares leonum iuvenum everte, DOMINE.
-8. Colliquescant sicut aquæ, (ut) abeant sibi: tendat tela sua, ita ut exscindantur.
-9. Sicut testudo (in) liquefactionem abeant; (sicut) abortus mulieris, ne videant solem.
-10. Antequam sentiant (homines,) spinæ vestræ (fiant) rubus; quem sive vivum sive adustum procellet.
-11. (Tùm) lætabitur iustus, quum viderit vindictam; (et) gressus suos laverit in sanguine impii.
-12. Dicetque homo; Utique fructus (est) iusto: utique est DEUS iudex in terra.
+1. Ergone obmutescentia (est) iustitia, (quam) loquimini; rectitudines, (quas) iudicatis, ô filii hominis?
+2. Etiam in corde perversitates operamini? in terra violentiam manuum vestrarum expenditis?
+3. Abalienati (verò) sunt impii ab utero; aberrant à ventre loquentes mendacium.
+4. Venenum illorum (est) instar veneni serpentis; sicut aspidis surdæ, (quæ) obturat aurem suam:
+5. Ut non audiat vocem mussitantium; incantatoris incantationum sapientis.
+6. DEUS (ergò) destrue dentes eorum in ore eorum; molares leonum iuvenum everte, DOMINE.
+7. Colliquescant sicut aquæ, (ut) abeant sibi: tendat tela sua, ita ut exscindantur.
+8. Sicut testudo (in) liquefactionem abeant; (sicut) abortus mulieris, ne videant solem.
+9. Antequam sentiant (homines,) spinæ vestræ (fiant) rubus; quem sive vivum sive adustum procellet.
+10. (Tùm) lætabitur iustus, quum viderit vindictam; (et) gressus suos laverit in sanguine impii.
+11. Dicetque homo; Utique fructus (est) iusto: utique est DEUS iudex in terra.
 <!-- p. 763 | phys 787 | good -->
 ## PSALM. LIX.
 *Preces habet Psalmus contra insidias hostium, quales David à Saule passus, Ecclesia et fideles ab hominibus huius mundi patiuntur: quorum atrocitas DEO proponitur, et liberatio ab iis petitur, cum gratitudinis promissione.*
 Præfecto (Musices;) ne perde; Davidis; Michtham: quum mitteret Schaul, et custodirent domum ad occidendum eum.
-2. Libera me ab hostibus meis, DEUS mi: ab insurgentibus contra me exalta me.
-3. Libera me ab operatoribus iniquitatis; et à viris sanguinum serva me.
-4. Nam, ecce, insidiantur animæ meæ, congregant se contra me fortes, sine prævaricatione mea, et sine peccato meo, ô DOMINE.
-5. Sine iniquitate (mea) currunt et præparant se: evigila (ergò) erga me, et vide.
-6. Tu, inquam, DOMINE DEUS, (DEUS) exercituum, DEUS israëlis, expergiscere ad visitandum omnes gentes: ne parce ullis perfidis iniquitate. Selah.
-7. Revertantur vesperi, tumultuentur sicut canis, circumeantque in urbe.
-8. Ecce, eructant ore suo; gladii (sunt) in labiis eorum: quis namque (aiunt) audiens?
-9. Sed Tu, DOMINE, ridebis eos; subsannabis omnes gentes.
-10. (Cùm) robur illi (erit;) Te observo: nam DEUS (est) refugium meum.
-11. DEUS misericordiæ meæ præveniet me: DEUS faciet me videre in hostibus meis (malum.)
-12. Ne (quidem) occide eos, ne fortè obliviscantur populus meus: dimove (tamen) eos per robur Tuum, et deice eos, ô scutum nostrum, ADONAI.
-13. Peccatum oris eorum (est) verbum labiorum eorum: capiantur ergò in superbia sua, ut de maledictione et de mendacio narrent.
-14. Consume in excandescentia, consume, ut non (sint) illi; quòd cognoscant, quòd DEUS (sit) dominans in Iacobo, usque ad fines terræ. Selah.
-15. Revertantur itaque vesperi, tumultuentur sicut canis, et circumeant in urbe.
-16. Iidem vagentur ad comedendum; si non satientur, ita pernoctent.
-17. Ego verò canam robur Tuum, et decantabo sub auroram misericordiam Tuam; quòd fueris refugium mihi, et perfugium in die, (quo) angustia mihi.
-18. O robur meum, de Te psallam; quòd DEUS (sit) refugium meum, DEUS misericordiæ meæ.
+1. Libera me ab hostibus meis, DEUS mi: ab insurgentibus contra me exalta me.
+2. Libera me ab operatoribus iniquitatis; et à viris sanguinum serva me.
+3. Nam, ecce, insidiantur animæ meæ, congregant se contra me fortes, sine prævaricatione mea, et sine peccato meo, ô DOMINE.
+4. Sine iniquitate (mea) currunt et præparant se: evigila (ergò) erga me, et vide.
+5. Tu, inquam, DOMINE DEUS, (DEUS) exercituum, DEUS israëlis, expergiscere ad visitandum omnes gentes: ne parce ullis perfidis iniquitate. Selah.
+6. Revertantur vesperi, tumultuentur sicut canis, circumeantque in urbe.
+7. Ecce, eructant ore suo; gladii (sunt) in labiis eorum: quis namque (aiunt) audiens?
+8. Sed Tu, DOMINE, ridebis eos; subsannabis omnes gentes.
+9. (Cùm) robur illi (erit;) Te observo: nam DEUS (est) refugium meum.
+10. DEUS misericordiæ meæ præveniet me: DEUS faciet me videre in hostibus meis (malum.)
+11. Ne (quidem) occide eos, ne fortè obliviscantur populus meus: dimove (tamen) eos per robur Tuum, et deice eos, ô scutum nostrum, ADONAI.
+12. Peccatum oris eorum (est) verbum labiorum eorum: capiantur ergò in superbia sua, ut de maledictione et de mendacio narrent.
+13. Consume in excandescentia, consume, ut non (sint) illi; quòd cognoscant, quòd DEUS (sit) dominans in Iacobo, usque ad fines terræ. Selah.
+14. Revertantur itaque vesperi, tumultuentur sicut canis, et circumeant in urbe.
+15. Iidem vagentur ad comedendum; si non satientur, ita pernoctent.
+16. Ego verò canam robur Tuum, et decantabo sub auroram misericordiam Tuam; quòd fueris refugium mihi, et perfugium in die, (quo) angustia mihi.
+17. O robur meum, de Te psallam; quòd DEUS (sit) refugium meum, DEUS misericordiæ meæ.
 
 ## PSALM. LX.
 *Psalmus hic occasione belli cum Syris gravissimi à Davide compositus, ab Ecclesia tristissimorum inprimis bellorum et periculorum tempore usurpatur meritò; ne DEUS ipsam potestati hostium permittat, sed ab iis potenter liberet.*
 Præfecto (Musices;) super Schuschan testimonii; Michtham; Davidis; ad docendum:
-2. Quum certaret cum Syro fluviorum, et cum Syro Zobæ, et reverteretur Ioabus, percuteretque Edomum in valle Salis, duodecim millia.
-3. DEUS, (qui) deseruisti nos, rupturam fecisti in nobis; succensuisti, reduc nobis quietem.
-4. (Qui) tremefecisti terram, diffregisti; sana fracturas eius, quia commota est.
-5. Ostendisti populo Tuo durum; potasti nos vino trepidationis.
+Quum certaret cum Syro fluviorum, et cum Syro Zobæ, et reverteretur Ioabus, percuteretque Edomum in valle Salis, duodecim millia.
+1. DEUS, (qui) deseruisti nos, rupturam fecisti in nobis; succensuisti, reduc nobis quietem.
+2. (Qui) tremefecisti terram, diffregisti; sana fracturas eius, quia commota est.
+3. Ostendisti populo Tuo durum; potasti nos vino trepidationis.
 <!-- p. 764 | phys 788 | good -->
-6. Dedisti (tamen) timentibus Te signum, quod attollerent, propter veritatem. Selah.
-7. Ut liberarentur dilecti Tui: serva (itaque) dextrâ Tuâ, et responde nobis.
-8. DEUS locutus est per Sanctitatem Suam: (ideò) exultabo, dividam Schechemum, et vallem Succoth dimetiar.
-9. Mihi (erit) Gilead, et mihi Menascheh; et Ephraim robur capitis mei: Iehudah legislator meus.
-10. Moabus pelvis lotionis meæ; super Edomum extendam calceum meum; super me Philisthæa iubilum aget.
-11. Quis deducet (verò) me (ad) urbem obsidionis; quis ducet me usque ad Edomum?
-12. Nonne Tu, DEUS, (qui) deseruisti nos, et non exivisti, DEUS, in exercitibus nostris?
-13. Præsta (ergò) nobis auxilium contra hostem: nam vanitas (est) salus hominis.
-14. Cùm DEO faciemus robur; Ille enim conculcabit hostes nostros.
+4. Dedisti (tamen) timentibus Te signum, quod attollerent, propter veritatem. Selah.
+5. Ut liberarentur dilecti Tui: serva (itaque) dextrâ Tuâ, et responde nobis.
+6. DEUS locutus est per Sanctitatem Suam: (ideò) exultabo, dividam Schechemum, et vallem Succoth dimetiar.
+7. Mihi (erit) Gilead, et mihi Menascheh; et Ephraim robur capitis mei: Iehudah legislator meus.
+8. Moabus pelvis lotionis meæ; super Edomum extendam calceum meum; super me Philisthæa iubilum aget.
+9. Quis deducet (verò) me (ad) urbem obsidionis; quis ducet me usque ad Edomum?
+10. Nonne Tu, DEUS, (qui) deseruisti nos, et non exivisti, DEUS, in exercitibus nostris?
+11. Præsta (ergò) nobis auxilium contra hostem: nam vanitas (est) salus hominis.
+12. Cùm DEO faciemus robur; Ille enim conculcabit hostes nostros.
 
 ## PSALM. LXI.
 *Preces pias Davidis Regis pro seipso habet Psalmus hic: quas communes sibi facere possunt pii Reges et Magistratus inprimis. Materiam tamen etiam præbet quibusvis piis orandi tùm pro se, tùm pro Magistratibus suis.*
 Præfecto (Musices;) super Neginoth; Davidis.
-2. Audi, Deus, clamorem meum; attende ad preces meas.
-3. Ab extremitate terræ ad Te clamo, cùm deficit cor meum; in petra, (quæ) alta est præ me, duces me.
-4. Nam factus es refugium mihi; turris roboris coràm hoste.
-5. (Unde) manebo in tentorio Tuo (in) æternitates; confidam in latibulo alarum Tuarum. Selah.
-6. Quia Tu, DEUS, exaudivisti vota mea; dedisti hæreditatem timentium Nomen Tuum.
-7. Dies super dies Regis addes; anni eius (erunt) iuxta generationem et generationem.
-8. Habitabit æternùm coràm DEO: misericordiam et veritatem para, (quæ) custodiant eum.
-9. Ità canam Nomen Tuum in perpetuum, reddendo vota mea quovis die.
+1. Audi, Deus, clamorem meum; attende ad preces meas.
+2. Ab extremitate terræ ad Te clamo, cùm deficit cor meum; in petra, (quæ) alta est præ me, duces me.
+3. Nam factus es refugium mihi; turris roboris coràm hoste.
+4. (Unde) manebo in tentorio Tuo (in) æternitates; confidam in latibulo alarum Tuarum. Selah.
+5. Quia Tu, DEUS, exaudivisti vota mea; dedisti hæreditatem timentium Nomen Tuum.
+6. Dies super dies Regis addes; anni eius (erunt) iuxta generationem et generationem.
+7. Habitabit æternùm coràm DEO: misericordiam et veritatem para, (quæ) custodiant eum.
+8. Ità canam Nomen Tuum in perpetuum, reddendo vota mea quovis die.
 
 ## PSALM. LXII.
 *Psalmus hic piam quamvis animam ad patientiam sub cruce et persecutione hostium hortatur: spem eidem facit liberationis et salutis divinæ certam: tandemque ad confidentiam, non in hominibus, sed in DEO cohortatur.*
 Præfecto (Musices;) pro Ieduthune; Psalmus; Davidis.
-2. Tantummodò erga DEUM silentium (esto tibi,) anima mea: ab Illo (enim erit) salus mea.
-3. Utique Ille (est) petra mea, et salus mea, refugium meum; (ut) non dimovear multùm.
-4. Quousque extendetis linguam contra virum, (ut) occidatis (eum) vos omnes, sicut parietem inclinatum? (sicut) maceriem impulsam?
-5. Utique præ elatione suâ consultant ad impellendum (eum,) delectantur mendacio: ore (quidem) suo benedicunt, sed in medio sui maledicunt. Selah.
-6. Veruntamen DEO sile, anima mea: quia ab Eo (erit) spes mea.
-7. Utique Ille (est) petra mea, et salus mea; refugium meum, (ut) non dimovear.
-8. Super DEO (est) salus mea, et
+1. Tantummodò erga DEUM silentium (esto tibi,) anima mea: ab Illo (enim erit) salus mea.
+2. Utique Ille (est) petra mea, et salus mea, refugium meum; (ut) non dimovear multùm.
+3. Quousque extendetis linguam contra virum, (ut) occidatis (eum) vos omnes, sicut parietem inclinatum? (sicut) maceriem impulsam?
+4. Utique præ elatione suâ consultant ad impellendum (eum,) delectantur mendacio: ore (quidem) suo benedicunt, sed in medio sui maledicunt. Selah.
+5. Veruntamen DEO sile, anima mea: quia ab Eo (erit) spes mea.
+6. Utique Ille (est) petra mea, et salus mea; refugium meum, (ut) non dimovear.
+7. Super DEO (est) salus mea, et
 <!-- p. 765 | phys 789 | good -->
 gloria mea: petra roboris mei, fiducia mea (est) in DEO.
-9. Confidite in Eo in omni tempore, popule; effundite coràm Ipso cor vestrum: DEUS (dicite) refugium (est) nobis. Selah.
-10. Utique vanitas (sunt) filii hominis; mendacium filii viri; in libra ad ascendendum, illi præ vanitate simul.
-11. Ne (ergò) confidite in oppressione; et in rapina ne evanescite: opes quando proveniunt, ne apponite cor.
-12. Semel locutus est DEUS, quod bis audivi; quòd robur DEO (sit.)
-13. Et Tibi, ADONAI, misericordia: quia Tu retribues viro iuxta opus ipsius.
+8. Confidite in Eo in omni tempore, popule; effundite coràm Ipso cor vestrum: DEUS (dicite) refugium (est) nobis. Selah.
+9. Utique vanitas (sunt) filii hominis; mendacium filii viri; in libra ad ascendendum, illi præ vanitate simul.
+10. Ne (ergò) confidite in oppressione; et in rapina ne evanescite: opes quando proveniunt, ne apponite cor.
+11. Semel locutus est DEUS, quod bis audivi; quòd robur DEO (sit.)
+12. Et Tibi, ADONAI, misericordia: quia Tu retribues viro iuxta opus ipsius.
 
 ## PSALM. LXIII.
 *Psalmum hunc à Davide, cum in deserto Iuda propter Saulem esset, compositum esse, inscriptio eius docet; Preces autem in eo sunt, quas utique Ecclesia DEI inprimis contra hostes suos usurpare potest, quos saltem spirituales semper habet.*
 PSalmus; Davidis: quum esset in deserto Iehudæ.
-2. DEUS, DEUS meus Tu (es:) manè quæro Te; sitit anima mea Tibi; desiderat Te caro mea in terra siccitatis, et (ubi) lassus (sum) sine aquis.
-3. Ita in Sanctuario videam Te; ad spectandum robur Tuum, et gloriam Tuam.
-4. Bona enim est misericordia Tua præ vita: (ideò) labia mea laudabunt Te.
-5. Ita benedicam Tibi in vita mea; (et) in Nomine Tuo tollam manus meas.
-6. Quasi adipe et pinguedine saturabitur anima mea; et labiis canticorum laudabit os meum.
-7. Quum recordabor Tui super cubili meo; in vigiliis meditabor de Te.
-8. Nam factus es auxilium mihi; ideò in umbra alarum Tuarum cantabo.
-9. Adhæret anima mea Tibi: me (autem) sustentat dextra Tua.
-10. At isti ad devastationem quærunt animam meam: (ideò) venient in inferiora terræ.
-11. Defluere facient quemque per manus gladii; portio vulpium erunt.
-12. Rex verò gaudebit in DEO: gloriabitur omnis iurans per Eum; obturabitur enim os loquentium mendacium.
+1. DEUS, DEUS meus Tu (es:) manè quæro Te; sitit anima mea Tibi; desiderat Te caro mea in terra siccitatis, et (ubi) lassus (sum) sine aquis.
+2. Ita in Sanctuario videam Te; ad spectandum robur Tuum, et gloriam Tuam.
+3. Bona enim est misericordia Tua præ vita: (ideò) labia mea laudabunt Te.
+4. Ita benedicam Tibi in vita mea; (et) in Nomine Tuo tollam manus meas.
+5. Quasi adipe et pinguedine saturabitur anima mea; et labiis canticorum laudabit os meum.
+6. Quum recordabor Tui super cubili meo; in vigiliis meditabor de Te.
+7. Nam factus es auxilium mihi; ideò in umbra alarum Tuarum cantabo.
+8. Adhæret anima mea Tibi: me (autem) sustentat dextra Tua.
+9. At isti ad devastationem quærunt animam meam: (ideò) venient in inferiora terræ.
+10. Defluere facient quemque per manus gladii; portio vulpium erunt.
+11. Rex verò gaudebit in DEO: gloriabitur omnis iurans per Eum; obturabitur enim os loquentium mendacium.
 
 ## PSALM. LXIV.
 *Psalmo hoc pro precibus contra falsos doctores eorumque asseclas Ecclesia meritò utitur, ne fideles seducant; sed à DEO potiùs repellantur vel extinguantur.*
 PRæfecto (Musices;) Psalmus; Davidis.
-2. Audi, DEUS, vocem meam in meditatione mea; à timore hostis custodi vitam meam.
-3. Absconde me ab arcano malorum; à tumultu operantium iniquitatem:
-4. Qui acuunt sicut gladium linguam suam: tendunt telum suum, verbo amaro:
-5. Ut iaculentur in latibulis integrum; quem subitò ferient, nec timebunt.
-6. Firmum faciunt sibi verbum malum; narrant ad occultandum tendiculas; dicunt, quis providebit illis?
-7. Investigant perversitates; consumti sumus investigatione investigata; nam intimum viri atque cor (est) profundum.
+1. Audi, DEUS, vocem meam in meditatione mea; à timore hostis custodi vitam meam.
+2. Absconde me ab arcano malorum; à tumultu operantium iniquitatem:
+3. Qui acuunt sicut gladium linguam suam: tendunt telum suum, verbo amaro:
+4. Ut iaculentur in latibulis integrum; quem subitò ferient, nec timebunt.
+5. Firmum faciunt sibi verbum malum; narrant ad occultandum tendiculas; dicunt, quis providebit illis?
+6. Investigant perversitates; consumti sumus investigatione investigata; nam intimum viri atque cor (est) profundum.
 <!-- p. 766 | phys 790 | good -->
-8. Sed iaciet eos DEUS telo subitò; erunt plagæ eorum.
-9. Impelletque quemque, (ut fit) contra eos lingua eorum; fugiant sibi omnis videns eos.
-10. Timebunt enim omnis homo, annuntiabuntque opus DEI, et factum Eius intelligent.
-11. Lætabitur iustus in DOMINO, confidetque in Eo; ac gloriabuntur omnes recti corde.
+7. Sed iaciet eos DEUS telo subitò; erunt plagæ eorum.
+8. Impelletque quemque, (ut fit) contra eos lingua eorum; fugiant sibi omnis videns eos.
+9. Timebunt enim omnis homo, annuntiabuntque opus DEI, et factum Eius intelligent.
+10. Lætabitur iustus in DOMINO, confidetque in Eo; ac gloriabuntur omnes recti corde.
 
 ## PSALM. LXV.
 *Gratiarum actio Ecclesiæ et fidelium est pro publico cultus divini et quieto exercitio: in quo Verbum DEI et mirabilia Eius prædicantur; DEUSque Ipse invocatur et celebratur, Ecclesiæque et timentibus Ipsum benedicit.*
 Præfecto (Musices;) Psalmus; Davidis; Canticum.
-2. Tibi (est) silentium laudis, DEUS, in Ziione; et Tibi redditur votum (ibi.)
-3. O audiens preces, ad Te omnis caro venient.
-4. Verba iniquitatum invaluerunt (quidem) præ me: (sed) prævaricationes nostras (quod attinet;) Tu expiabis eas.
-5. Beatus (est, quem) eligis, et appropinquare facis; (qui) inhabitabit atria Tua: saturabimur (enim) bono domus Tuæ; sancto templi Tui.
-6. Mirabilia in iustitia respondebis nobis, DEUS salutis nostræ; fiducia omnium finium terræ et maris longinquorum.
-7. Qui firmat montes virtute Sua; accinctus est potentia.
-8. Qui cessare facit tumultum marium, tumultum fluctuum eorum, et strepitum populorum;
-9. Ut timeant habitatores finium à signis tuis: exitus auroræ et vesperæ canere facias.
-10. (Quando) visitas terram, et delectaris eâ, valdè ditas eam: rivus (enim) DEI plenus (est) aquis: præparas frumentum eorum: sic enim stabilis eam.
+1. Tibi (est) silentium laudis, DEUS, in Ziione; et Tibi redditur votum (ibi.)
+2. O audiens preces, ad Te omnis caro venient.
+3. Verba iniquitatum invaluerunt (quidem) præ me: (sed) prævaricationes nostras (quod attinet;) Tu expiabis eas.
+4. Beatus (est, quem) eligis, et appropinquare facis; (qui) inhabitabit atria Tua: saturabimur (enim) bono domus Tuæ; sancto templi Tui.
+5. Mirabilia in iustitia respondebis nobis, DEUS salutis nostræ; fiducia omnium finium terræ et maris longinquorum.
+6. Qui firmat montes virtute Sua; accinctus est potentia.
+7. Qui cessare facit tumultum marium, tumultum fluctuum eorum, et strepitum populorum;
+8. Ut timeant habitatores finium à signis tuis: exitus auroræ et vesperæ canere facias.
+9. (Quando) visitas terram, et delectaris eâ, valdè ditas eam: rivus (enim) DEI plenus (est) aquis: præparas frumentum eorum: sic enim stabilis eam.
 11 Sulcos (ergò) eius irriga; demitte turmas eius; stillis liquefac eam; germini eius benedic.
-12. Coronasti annum bonitatis Tuæ; et orbitæ Tuæ stillant pinguedine.
-13. Stillant habitacula deserti; et exultatione colles cingunt se.
-14. Induunt prata gregem; et valles operiuntur frumento: (ut) plaudant, etiam(que) cantent (homines.)
+11. Coronasti annum bonitatis Tuæ; et orbitæ Tuæ stillant pinguedine.
+12. Stillant habitacula deserti; et exultatione colles cingunt se.
+13. Induunt prata gregem; et valles operiuntur frumento: (ut) plaudant, etiam(que) cantent (homines.)
 
 ## PSALM. LXVI.
 *Ecclesiæ Canticum Psalmus est, quo DEUM laudibus debitis extollit, et pro beneficiis Ipsius gratias agit: quo uti imprimis potest, quando ex adversitatibus et ab hostibus liberata est.*
@@ -1312,117 +1313,117 @@ Suam à mecum.
 ## PSALM. LXVII.
 *Psalmus egregius est. Habet autem I. preces Ecclesiæ V. T. pro maturando Messiæ adventu. à v. 2 II. Precum rationes ad movendum DEUM. v. 3. sqq. III. Precum repetitionem et instantiam. v. 7. 8.*
 Præfecto (Musices;) super Neginoth instrumentis;) Psalmus, Canticum.
-2. DEUS miserebitur nostri, et
+1. DEUS miserebitur nostri, et
 benedicet nobis; illuminabit facies
 Suas nobiscum. Selah.
-3. Ad cognoscendum in terra viam Tuam; inter omnes gentes salutem Tuam.
-4. (Tùm) confitebuntur Tibi populi, ô DEUS; confitebuntur Tibi populi omnes.
-5. Lætabuntur et iubilabunt gentes: eò quòd iudicaturus es populos
+2. Ad cognoscendum in terra viam Tuam; inter omnes gentes salutem Tuam.
+3. (Tùm) confitebuntur Tibi populi, ô DEUS; confitebuntur Tibi populi omnes.
+4. Lætabuntur et iubilabunt gentes: eò quòd iudicaturus es populos
 (cùm) rectitudine; et gentes in terra
 (quod attinet,) ducturus es eas. Selah.
-6. Confitebuntur Tibi (inquam,
+5. Confitebuntur Tibi (inquam,
 proptereà) populi, ô DEUS: confitebuntur Tibi populi omnes:
-7. (Dicentes;) Terra dedit proventum suum; Benedicat (ergò) nobis
+6. (Dicentes;) Terra dedit proventum suum; Benedicat (ergò) nobis
 DEUS, DEUS noster:
-8. Benedicat nobis DEUS, ut timeant Ipsum omnes fines terræ.
+7. Benedicat nobis DEUS, ut timeant Ipsum omnes fines terræ.
 
 ## PSALM. LXIIX.
 *Psalmus de Christo agit. Cuius asseritur I. adventus certitudo. à v. 2. II. In carne præsentis doctrina seu Evangelium. à v. 8. III. In cœlum abeuntis triumphus. à v. 18. IV. Regnantis imperium. à v. 20.*
 Præfecto (Musices;) Davidis; Psalmus, Canticum.
-2. Exurget DEUS: (tùm) dispergentur hostes Eius: et fugient osores Eius coràm Ipso.
-3. Secundùm impellere fumum,
+1. Exurget DEUS: (tùm) dispergentur hostes Eius: et fugient osores Eius coràm Ipso.
+2. Secundùm impellere fumum,
 impelles (eos;) secundùm liquefieri
 ceram coràm igne, (ita) peribunt impii coràm DEO.
-4. Contrà iusti lætabuntur, (et)
+3. Contrà iusti lætabuntur, (et)
 exultabunt coràm DEO, et gaudebunt in lætitia.
-5. (Dicentes;) Cantate DEO, laudate Nomen Eius, extollite equitantem super nubibus, per IAH nomen
+4. (Dicentes;) Cantate DEO, laudate Nomen Eius, extollite equitantem super nubibus, per IAH nomen
 Ipsius, et exultate coràm Ipso.
-6. (Qui est) Pater pupillorum, et
+5. (Qui est) Pater pupillorum, et
 Iudex viduarum: DEUS in habitaculo Sanctitatis Suæ;
-7. DEUS habitare faciens solitarios
+6. DEUS habitare faciens solitarios
 <!-- p. 768 | phys 792 | good -->
 tarios in domo; educens vinctos compedibus; contrà autem rebelles habitârunt in siccitate.
-8. DEUS, quum Tu exires coràm populo Tuo; quum incederes Tu in deserto. Selah:
-9. Terra contremuit; etiam cœli stillârunt coràm DEO; hic Sinai (contremuit) coràm DEO, DEO israëlis.
-10. (Nunc verò) pluviam benevolentiarum stillare facis, ô DEUS; hæreditatem Tuam, (eam)que laborantem (quòd attinet;) Tu confirmabis eam.
-11. Bestia Tua (Alii; cœtus Tuus) habitabunt in eâ: confirmabis bono Tuo miserum, ô DEUS.
-12. ADONAI (Dominus) dabit sermonem; bonas nuntias, exercitum magnum.
-13. Reges exercituum discurrent, discurrent; et habitatrix domus dividet spolium.
-14. Si cubueritis inter ordines, (eritis sicut) alæ columbæ, obductæ argento, et (sicut) pennæ eius (obductæ) flavêdine auri.
-15. Quum expandes, ô Fulminator, Reges in eâ, albescet (dealbabitur sicut) in Zalmone.
-16. Mons DEI (est) mons Baschanis: mons collium (est) mons Baschanis, (vel;) Mons DEI (est:) mons Baschanis: mons collium (est) mons Baschanis.
-17. Quare subsilitis, montes, colles montis? (Atqui) desiderat DEUS inhabitare illum; etiam DOMINUS habitabit in perpetuum.
-18. Currus DEI (sunt) binæ myriades, milleni pacificorum: ADONAI (Dominus) in illis; (sicut in) Sinai in Sanctuario.
-19. Ascendisti in altum; captivam duxisti captivitatem; accepisti dona pro homine: etiamque rebelles (quod attinet, erunt) ad habitandum (in iis) IAH DEUM.
-20. Benedictus ADONAI de die in diem! (si) onus grave est nobis, DEUS (est) salus nostra. Selah.
-21. DEUS nobis (est) DEUS in salutes: et quantum ad Dominum DEUM (Dominum,) morti exitus (novit.)
-22. Contrà DEUS contundet caput hostium Ipsius; verticem capilli; ambulantis in reatibus suis (hostis.)
-23. Dixit (enim) ADONAI; è Baschane adducam; adducam è profunditatibus maris;
-24. Ut imprimat pes tuus in sanguinem linguam canum tuorum; de hostibus, de unoquoque (eorum.)
-25. Viderunt gressus Tuos, ô DEUS. gressus DEI mei, Regis mei in Sanctuario.
-26. (Ideò) præcesserunt cantantes post pulsantes; in medio virginum tympanizantium:
-27. (Dicentes,) In congregationibus benedicite DEO; ADONAIO (Domino) è fonte israëlis.
-28. Ibi Biniamin parvus præest illis; Principes Iehudæ, cœtus eorum; Principes Sebulunis, Principes Naphthali.
-29. Præcepit DEUS tuus robur tuum; indue robur, ô DEUS: hoc fecisti nobis.
-30. Inde à templo tuo super Hierosolymam (usque ad fines terræ;) Tibi adducent Reges munus.
-31. Increpa feram arundinis (in arundinibus pascentem,) congregationem fortium, inter vitulos populorum; conculcatus pro fragmentis argenti (triginta argenteis emtus et venditus:) dispersit populos, (qui) bella desiderant.
-32. Venient pingues ex Ægypto: Æthiopia accelerabit manus suas DEO.
-33. O Regna terræ, cantate DEO: psallite ADONAIO (Domino.) Selah.
+7. DEUS, quum Tu exires coràm populo Tuo; quum incederes Tu in deserto. Selah:
+8. Terra contremuit; etiam cœli stillârunt coràm DEO; hic Sinai (contremuit) coràm DEO, DEO israëlis.
+9. (Nunc verò) pluviam benevolentiarum stillare facis, ô DEUS; hæreditatem Tuam, (eam)que laborantem (quòd attinet;) Tu confirmabis eam.
+10. Bestia Tua (Alii; cœtus Tuus) habitabunt in eâ: confirmabis bono Tuo miserum, ô DEUS.
+11. ADONAI (Dominus) dabit sermonem; bonas nuntias, exercitum magnum.
+12. Reges exercituum discurrent, discurrent; et habitatrix domus dividet spolium.
+13. Si cubueritis inter ordines, (eritis sicut) alæ columbæ, obductæ argento, et (sicut) pennæ eius (obductæ) flavêdine auri.
+14. Quum expandes, ô Fulminator, Reges in eâ, albescet (dealbabitur sicut) in Zalmone.
+15. Mons DEI (est) mons Baschanis: mons collium (est) mons Baschanis, (vel;) Mons DEI (est:) mons Baschanis: mons collium (est) mons Baschanis.
+16. Quare subsilitis, montes, colles montis? (Atqui) desiderat DEUS inhabitare illum; etiam DOMINUS habitabit in perpetuum.
+17. Currus DEI (sunt) binæ myriades, milleni pacificorum: ADONAI (Dominus) in illis; (sicut in) Sinai in Sanctuario.
+18. Ascendisti in altum; captivam duxisti captivitatem; accepisti dona pro homine: etiamque rebelles (quod attinet, erunt) ad habitandum (in iis) IAH DEUM.
+19. Benedictus ADONAI de die in diem! (si) onus grave est nobis, DEUS (est) salus nostra. Selah.
+20. DEUS nobis (est) DEUS in salutes: et quantum ad Dominum DEUM (Dominum,) morti exitus (novit.)
+21. Contrà DEUS contundet caput hostium Ipsius; verticem capilli; ambulantis in reatibus suis (hostis.)
+22. Dixit (enim) ADONAI; è Baschane adducam; adducam è profunditatibus maris;
+23. Ut imprimat pes tuus in sanguinem linguam canum tuorum; de hostibus, de unoquoque (eorum.)
+24. Viderunt gressus Tuos, ô DEUS. gressus DEI mei, Regis mei in Sanctuario.
+25. (Ideò) præcesserunt cantantes post pulsantes; in medio virginum tympanizantium:
+26. (Dicentes,) In congregationibus benedicite DEO; ADONAIO (Domino) è fonte israëlis.
+27. Ibi Biniamin parvus præest illis; Principes Iehudæ, cœtus eorum; Principes Sebulunis, Principes Naphthali.
+28. Præcepit DEUS tuus robur tuum; indue robur, ô DEUS: hoc fecisti nobis.
+29. Inde à templo tuo super Hierosolymam (usque ad fines terræ;) Tibi adducent Reges munus.
+30. Increpa feram arundinis (in arundinibus pascentem,) congregationem fortium, inter vitulos populorum; conculcatus pro fragmentis argenti (triginta argenteis emtus et venditus:) dispersit populos, (qui) bella desiderant.
+31. Venient pingues ex Ægypto: Æthiopia accelerabit manus suas DEO.
+32. O Regna terræ, cantate DEO: psallite ADONAIO (Domino.) Selah.
 <!-- p. 769 | phys 793 | good -->
-34. Equitanti super cœlo cœli antiquitatis: Ecce, dabit in voce Sua, vocem roboris.
-35. Date robur DEO: super israële, elatio Ipsius; et robur Eius super nubibus.
-36. Formidabilis (es) DEUS; à Sanctuariis Tuis, DEUS israëlis: Ipse dans robur et vires populo. Benedictus DEUS.
+33. Equitanti super cœlo cœli antiquitatis: Ecce, dabit in voce Sua, vocem roboris.
+34. Date robur DEO: super israële, elatio Ipsius; et robur Eius super nubibus.
+35. Formidabilis (es) DEUS; à Sanctuariis Tuis, DEUS israëlis: Ipse dans robur et vires populo. Benedictus DEUS.
 
 ## PSALM. LXIX.
 *Totus hic Psalmus preces Christi patientis ad DEUM Patrem habet. Et I. quidem precationem pro liberatione ex angustiis ab hostibus. à v. 1. II. Vindictæ de hostibus petitionem. à v. 23. III. Gratiarum actionem: tum Christi. à v. 30. tum piorum. à v. 33. tum creaturarum. à v. 35.*
 Præfecto (Musices;) super Schoschannim; Davidis.
-2. Salvum fac me, DEUS: quia venerunt aquæ (mihi) usque ad animam.
-3. Submersus sum in luto profunditatis; nec (sum) consistens: veni in profunditates aquarum, et fluctus obruit me.
-4. Delassatus sum clamando; incaluit guttur meum; consumti sunt oculi mei: expectans (tamen sum) DEUM meum.
-5. Multiplicati sunt præ pilis capitis mei osores mei gratis: prævaluerunt excisores mei, hostes mei mendacii: quod non rapui, attamen restituo.
-6. DEUS, Tu novisti stultitiam meam, (pro qua patior;) et reatus mei (pro quibus satisfacio) à Te occultati non sunt.
-7. Ne pudefiant in me expectantes Te, Domine DEUS Zebaoth: ne ignominia afficiantur in me quærentes Te, DEUS israëlis.
-8. Quia propter Te fero opprobrium: obtexit ignominia facies meas.
-9. Alienus factus sum fratribus meis; et extraneus filiis matris meæ.
-10. Quia zelus domus Tuæ consumsit me; et opprobria opprobrio afficientium Te, ceciderunt super me.
-11. Sed quum flevi in ieiunio animæ meæ, factum (hoc) mihi est in opprobria.
-12. (Sic) quum dedi vestem meam saccum, factus sum illis in dicterium.
-13. Nugantur de me habitatores portæ; et cantilenas (faciunt) ingurgitantes siceram.
-14. Me tamen (quod attinet;) precatio mea erga Te (est,) DOMINE, (in) tempore beneplaciti: (ideò,) ô DEUS, propter magnitudinem misericordiæ Tuæ responde mihi in veritate salutis Tuæ.
-15. Eripe me è luto, ne submergar: eripiar ab osoribus meis, et è profunditatibus aquarum.
-16. Ne obruat me fluctus aquarum: neque absorbeat me profunditas; nec claudat super me fovea os suum.
-17. Responde mihi DOMINE; quia bona (est) misericordia Tua: propter multitudinem miserationum Tuarum respice ad me.
-18. Ne abscondas facies Tuas à servo Tuo: quia angustum mihi (est,) festina, responde mihi.
-19. Appropinqua ad animam meam, libera eam: propter inimicos meos redime me.
-20. Tu novisti opprobrium meum, et pudorem meum, et ignominiam meam; coràm Te omnes angustatores mei.
-21. Opprobrium fregit cor meum: et ægrotavi, ac expectavi, ut consolationem acciperem; sed nulla
+1. Salvum fac me, DEUS: quia venerunt aquæ (mihi) usque ad animam.
+2. Submersus sum in luto profunditatis; nec (sum) consistens: veni in profunditates aquarum, et fluctus obruit me.
+3. Delassatus sum clamando; incaluit guttur meum; consumti sunt oculi mei: expectans (tamen sum) DEUM meum.
+4. Multiplicati sunt præ pilis capitis mei osores mei gratis: prævaluerunt excisores mei, hostes mei mendacii: quod non rapui, attamen restituo.
+5. DEUS, Tu novisti stultitiam meam, (pro qua patior;) et reatus mei (pro quibus satisfacio) à Te occultati non sunt.
+6. Ne pudefiant in me expectantes Te, Domine DEUS Zebaoth: ne ignominia afficiantur in me quærentes Te, DEUS israëlis.
+7. Quia propter Te fero opprobrium: obtexit ignominia facies meas.
+8. Alienus factus sum fratribus meis; et extraneus filiis matris meæ.
+9. Quia zelus domus Tuæ consumsit me; et opprobria opprobrio afficientium Te, ceciderunt super me.
+10. Sed quum flevi in ieiunio animæ meæ, factum (hoc) mihi est in opprobria.
+11. (Sic) quum dedi vestem meam saccum, factus sum illis in dicterium.
+12. Nugantur de me habitatores portæ; et cantilenas (faciunt) ingurgitantes siceram.
+13. Me tamen (quod attinet;) precatio mea erga Te (est,) DOMINE, (in) tempore beneplaciti: (ideò,) ô DEUS, propter magnitudinem misericordiæ Tuæ responde mihi in veritate salutis Tuæ.
+14. Eripe me è luto, ne submergar: eripiar ab osoribus meis, et è profunditatibus aquarum.
+15. Ne obruat me fluctus aquarum: neque absorbeat me profunditas; nec claudat super me fovea os suum.
+16. Responde mihi DOMINE; quia bona (est) misericordia Tua: propter multitudinem miserationum Tuarum respice ad me.
+17. Ne abscondas facies Tuas à servo Tuo: quia angustum mihi (est,) festina, responde mihi.
+18. Appropinqua ad animam meam, libera eam: propter inimicos meos redime me.
+19. Tu novisti opprobrium meum, et pudorem meum, et ignominiam meam; coràm Te omnes angustatores mei.
+20. Opprobrium fregit cor meum: et ægrotavi, ac expectavi, ut consolationem acciperem; sed nulla
 <!-- p. 770 | phys 794 | good -->
 (fuit;) et consolatores, sed non inveni.
-22. Dederunt autem in cibum meum fel; et in siti mea potarunt me aceto.
-23. (Ideò) fiat mensa eorum coràm illis in laqueum: et pro retributionibus (sit ipsis) tendicula.
-24. Obscurentur oculi eorum, ut non videant: et lumbos eorum iugiter concute.
-25. Effunde iram Tuam super eos; et excandescentia indignationis Tuæ assequatur eos.
-26. Sit habitatio eorum devastata: in tentoriis eorum ne sit habitans.
-27. Quia quem Tu percussisti, (illi) persecuti sunt; et super dolore confossorum Tuorum nugantur.
-28. Da iniquitatem super iniquitatem eorum: et ne perveniant ad iustitiam Tuam.
-29. Deleantur è libro vitarum: et cum iustis ne scribantur.
-30. Cæterùm ego miser et dolens (licet sim;) salus Tua, ô DEUS, in altum educet me.
-31. Laudabo Nomen DEI cantico (tùm:) et magnum faciam Eum confessione.
-32. Et placebit DOMINO præ bove iuvenco, cornuto, (et) ungulas findente.
-33. Videbunt mansueti, (et) lætabuntur; quærentes DEUM, et vivet cor vestrum.
-34. Quia exaudit egenos DOMINUS: et vinctos Suos non spernit.
-35. Laudent Eum cœlum et terra; maria, et omne reptitans in iis.
-36. Quia DEUS salvabit Ziionem, et ædificabit urbes Iehudæ: habitabuntque ibi, et hæreditabunt eam.
-37. Et semen servorum Ipsius hæreditabunt eam, et diligentes Nomen Ipsius habitabunt in eâ.
+21. Dederunt autem in cibum meum fel; et in siti mea potarunt me aceto.
+22. (Ideò) fiat mensa eorum coràm illis in laqueum: et pro retributionibus (sit ipsis) tendicula.
+23. Obscurentur oculi eorum, ut non videant: et lumbos eorum iugiter concute.
+24. Effunde iram Tuam super eos; et excandescentia indignationis Tuæ assequatur eos.
+25. Sit habitatio eorum devastata: in tentoriis eorum ne sit habitans.
+26. Quia quem Tu percussisti, (illi) persecuti sunt; et super dolore confossorum Tuorum nugantur.
+27. Da iniquitatem super iniquitatem eorum: et ne perveniant ad iustitiam Tuam.
+28. Deleantur è libro vitarum: et cum iustis ne scribantur.
+29. Cæterùm ego miser et dolens (licet sim;) salus Tua, ô DEUS, in altum educet me.
+30. Laudabo Nomen DEI cantico (tùm:) et magnum faciam Eum confessione.
+31. Et placebit DOMINO præ bove iuvenco, cornuto, (et) ungulas findente.
+32. Videbunt mansueti, (et) lætabuntur; quærentes DEUM, et vivet cor vestrum.
+33. Quia exaudit egenos DOMINUS: et vinctos Suos non spernit.
+34. Laudent Eum cœlum et terra; maria, et omne reptitans in iis.
+35. Quia DEUS salvabit Ziionem, et ædificabit urbes Iehudæ: habitabuntque ibi, et hæreditabunt eam.
+36. Et semen servorum Ipsius hæreditabunt eam, et diligentes Nomen Ipsius habitabunt in eâ.
 
 ## PSALM. LXX.
 *Hic etiam Psalmus preces habet Christi patientis. In quibus notanda I. Precum apud DEUM Patrem propositio. à v. 2. II. Precum instantia, per repetitionem, et novas rationes à v. 6.*
 ### Præfecto (Musices;) Davidis; ad commonefaciendum.
-2. DEUS, ad eripiendum me; DOMINE, ad auxilium meum, festina:
-3. (Ut) erubescant, et pudefiant, quærentes animam meam: reiciantur retrorsum, et ignominia afficiantur cupientes malum meum.
-4. Revertantur propter pudorem suum, dicentes; heah, heah!
-5. (E contrario) lætentur, et gaudeant in Te omnes quærentes Te: et dicant iugiter, Magnus fiat DEUS, amantes salutem Tuam.
-6. Ego ergò afflictus (cum sim,) et egenus, ô DEUS, festina mihi: (quia) auxilium meum, et ereptor meus (Tu es,) ô DOMINE, ne moreris.
+1. DEUS, ad eripiendum me; DOMINE, ad auxilium meum, festina:
+2. (Ut) erubescant, et pudefiant, quærentes animam meam: reiciantur retrorsum, et ignominia afficiantur cupientes malum meum.
+3. Revertantur propter pudorem suum, dicentes; heah, heah!
+4. (E contrario) lætentur, et gaudeant in Te omnes quærentes Te: et dicant iugiter, Magnus fiat DEUS, amantes salutem Tuam.
+5. Ego ergò afflictus (cum sim,) et egenus, ô DEUS, festina mihi: (quia) auxilium meum, et ereptor meus (Tu es,) ô DOMINE, ne moreris.
 
 ## PSALM. LXXI.
 *Preces ad DEUM Psalmus habet hominis pii persecutionem ab hostibus, etiam in senectute suâ, patientis. Suntque in eo I. preces pro liberatione ab hostibus. a v. 1. II. Rationes variæ DEUM ad liberandum moventes. à v. 5. III. Gratiarum actionis promissio. à v. 22.*
@@ -1542,57 +1543,57 @@ Didaskalicum; Asaphi. Quare, ô DEUS, deseruisiti in perpetuum? fumat ira Tua co
 *Oratio est Ecclesiæ contra insolentes et gloriabundos hostes suos. In quâ I. confitetur DEO pro promissione Ipsius. à v. 1. Cui confisa II. hostes à gloriatione dehortatur. à v. 5. Ipsa verò III. in DEO gloriatur spe felicis eventus. à v. 10.*
 
 Præfecto (Musices;) ne perde; Psalmus; Asaphi; Canticum.
-2. Confitemur Tibi, DEUS, confitemur, et propinquum (labiis nostris) Nomen Tuum: enarrant mirabilia Tua:
-3. (Dicentis;) Quum apprehendero tempus statum; Ego (cum) rectitudinibus iudicabo.
-4. Liquescentes (fient) terra, et omnes habitatores eius: ego (tamen) firmabo columnas eius. Selah.
-5. (Ideo) dixi gloriabundis; ne gloriamini; et impiis, ne attollite cornu.
-6. Ne attollite in altum cornu vestrum; (nec) loquimini collo duro:
-7. Quasi non ab ortu, et ab occasu; neque à deserto montium (venturum malum.)
-8. Nam DEUS (est) iudex: (qui) hunc humiliabit, et istum exaltabit.
-9. Nam calix (est) in manu IE-HOVÆ, et vino miscuit: implevit mixto, et effudit inde; sed fæces eius exugent, bibent omnes impii terræ.
-10. Ego verò annuntiabo in æternum: canam DEO Iacobi.
-11. Omnia autem cornua impiorum amputabo; (ut) exaltentur cornua iusti.
+1. Confitemur Tibi, DEUS, confitemur, et propinquum (labiis nostris) Nomen Tuum: enarrant mirabilia Tua:
+2. (Dicentis;) Quum apprehendero tempus statum; Ego (cum) rectitudinibus iudicabo.
+3. Liquescentes (fient) terra, et omnes habitatores eius: ego (tamen) firmabo columnas eius. Selah.
+4. (Ideo) dixi gloriabundis; ne gloriamini; et impiis, ne attollite cornu.
+5. Ne attollite in altum cornu vestrum; (nec) loquimini collo duro:
+6. Quasi non ab ortu, et ab occasu; neque à deserto montium (venturum malum.)
+7. Nam DEUS (est) iudex: (qui) hunc humiliabit, et istum exaltabit.
+8. Nam calix (est) in manu IE-HOVÆ, et vino miscuit: implevit mixto, et effudit inde; sed fæces eius exugent, bibent omnes impii terræ.
+9. Ego verò annuntiabo in æternum: canam DEO Iacobi.
+10. Omnia autem cornua impiorum amputabo; (ut) exaltentur cornua iusti.
 
 ## PSALM. LXXVI.
 *Ecclesia I. agnoscit beneficium DEI, dantis sibi sedem certam, et in eâ publicum divini cultus exercitium. à v. 2. Ubi II. quòd ipsam protegat, contra hostes, laudat. à v. 4. III. Laudes proptereà eius canit. à v. 8. Et IV. omnes ad sincerum eius cultum hortatur. à v. 12.*
 
 Præfecto (Musices;) in Neginoth; Psalmus; Asaphi; Canticum.
-2. Notus (est) in Iehudah DEUS: in israële magnum Nomen Eius.
-3. Estque in Schalem tabernaculum Eius; et habitaculum Eius in Ziione.
-4. Ibi fregit scintillas arcus; scutum, et gladium, et bellum. Selah.
-5. Illuminatus (es) Tu, magnificus præ montibus rapinæ.
-6. Præda facti sunt fortes corde; dormitarunt somnum suum: nec invenerunt omnes viri roboris manus suas.
-7. Præ increpatione Tua, DEUS Iacobi, obdormivit et currus et equus.
-8. Tu formidabilis (es,) Tu, (inquam:) et quis consistet coràm Te, ex quo ira Tua (exarsit?)
-9. E cœlo audiri fecisti iudicium; terra timuit, et quievit:
-10. Quum surgit ad iudicium DEUS; ad servandum omnes miseros terræ. Selah.
-11. Nam ira hominis confitebitur Tibi, (cum) residuo irarum accinges Te.
-12. Vovete (itaque,) et reddite IE-HOVÆ DEO vestro, omnes circuitus Eius; adducite munus formidabili:
-13. (Qui) vindemiat spiritum principum; formidabilis (est) Regibus terræ.
+1. Notus (est) in Iehudah DEUS: in israële magnum Nomen Eius.
+2. Estque in Schalem tabernaculum Eius; et habitaculum Eius in Ziione.
+3. Ibi fregit scintillas arcus; scutum, et gladium, et bellum. Selah.
+4. Illuminatus (es) Tu, magnificus præ montibus rapinæ.
+5. Præda facti sunt fortes corde; dormitarunt somnum suum: nec invenerunt omnes viri roboris manus suas.
+6. Præ increpatione Tua, DEUS Iacobi, obdormivit et currus et equus.
+7. Tu formidabilis (es,) Tu, (inquam:) et quis consistet coràm Te, ex quo ira Tua (exarsit?)
+8. E cœlo audiri fecisti iudicium; terra timuit, et quievit:
+9. Quum surgit ad iudicium DEUS; ad servandum omnes miseros terræ. Selah.
+10. Nam ira hominis confitebitur Tibi, (cum) residuo irarum accinges Te.
+11. Vovete (itaque,) et reddite IE-HOVÆ DEO vestro, omnes circuitus Eius; adducite munus formidabili:
+12. (Qui) vindemiat spiritum principum; formidabilis (est) Regibus terræ.
 <!-- p. 775 | phys 799 | good -->
 ## PSALM. LXXVII.
 *Canticum est Ecclesiæ. In quo I. DEUM laudat pro exauditione sui in angustiis. v. 2. II. Quas angustias, et in iis tentationes describit. à v. 3. III. In quibus tamen se confirmavit, et precata est. v. 11. Recordata inprimis IV. veterum DEI operum et redemptionis populi sui. à v. 12.*
 Præfecto (Musices;) pro Ieduthune; Asaphi; Psalmus.
-2. Vox mea ad DEUM (directa est,) ut clamem; vox mea ad DEUM, et aurem advertit ad me.
-3. In die angustiæ meæ ADONAI quæro; manus mea noctu extensa est, et non remittit, renuit anima mea consolationem accipere.
-4. Recordor DEI, et ingemisco; meditor ita, ut deficiat spiritus meus. Selah.
-5. Tenuisti (enim) custodiis oculos meos: concussus sum, ut non loquar.
-6. Cogitavi dies ab antiquo, annos seculorum (priorum.)
-7. Recordor pulsationis meæ, in nocte cum corde meo meditor; et scrutatur spiritus meus.
-8. Num (inquam) in secula deseret, ADONAI; et non addet propitius esse amplius.
-9. Num desiit in perpetuum misericordia Eius? defecit verbum in generationem et generationem?
-10. Num oblitus est misereri DEUS? an præclusit in ira miserationes Suas? Selah.
-11. Dixi tamen; Precari meum est; mutare (verò) dextræ Altissimi.
-12. Recordor (simul) operum IAH; recordor namque ab antiquo mirabile Tuum.
-13. Et considero omne opus Tuum; ac in operibus Tuis meditor.
-14. DEUS in Sanctitate (est) via Tua: quis (est) DEUS magnus, sicut (est) DEUS?
-15. Tu (enim es) DEUS faciens mirabile: (qui) notum fecisti inter populos robur Tuum.
-16. Redemisti brachio (Tuo) populum Tuum; filios Iacobi et Iosephi. Selah.
-17. Viderunt Te aquæ, DEUS; viderunt Te aquæ, (et) extimuerunt; etiam commotæ sunt abyssi.
-18. Stillarunt aquas nubes; vocem dederunt ætheres; etiam tela Tua iverunt.
-19. Vox tonitrui Tui (fuit) in orbem; illustrarunt fulgura orbem; commota est et contremuit terra.
-20. In mari (fuit) via Tua; et semita Tua in aquis multis: vestigia tamen Tua non nota facta sunt.
-21. Duxisti sicut gregem populum Tuum per manum Mosis et Aharonis.
+1. Vox mea ad DEUM (directa est,) ut clamem; vox mea ad DEUM, et aurem advertit ad me.
+2. In die angustiæ meæ ADONAI quæro; manus mea noctu extensa est, et non remittit, renuit anima mea consolationem accipere.
+3. Recordor DEI, et ingemisco; meditor ita, ut deficiat spiritus meus. Selah.
+4. Tenuisti (enim) custodiis oculos meos: concussus sum, ut non loquar.
+5. Cogitavi dies ab antiquo, annos seculorum (priorum.)
+6. Recordor pulsationis meæ, in nocte cum corde meo meditor; et scrutatur spiritus meus.
+7. Num (inquam) in secula deseret, ADONAI; et non addet propitius esse amplius.
+8. Num desiit in perpetuum misericordia Eius? defecit verbum in generationem et generationem?
+9. Num oblitus est misereri DEUS? an præclusit in ira miserationes Suas? Selah.
+10. Dixi tamen; Precari meum est; mutare (verò) dextræ Altissimi.
+11. Recordor (simul) operum IAH; recordor namque ab antiquo mirabile Tuum.
+12. Et considero omne opus Tuum; ac in operibus Tuis meditor.
+13. DEUS in Sanctitate (est) via Tua: quis (est) DEUS magnus, sicut (est) DEUS?
+14. Tu (enim es) DEUS faciens mirabile: (qui) notum fecisti inter populos robur Tuum.
+15. Redemisti brachio (Tuo) populum Tuum; filios Iacobi et Iosephi. Selah.
+16. Viderunt Te aquæ, DEUS; viderunt Te aquæ, (et) extimuerunt; etiam commotæ sunt abyssi.
+17. Stillarunt aquas nubes; vocem dederunt ætheres; etiam tela Tua iverunt.
+18. Vox tonitrui Tui (fuit) in orbem; illustrarunt fulgura orbem; commota est et contremuit terra.
+19. In mari (fuit) via Tua; et semita Tua in aquis multis: vestigia tamen Tua non nota facta sunt.
+20. Duxisti sicut gregem populum Tuum per manum Mosis et Aharonis.
 
 ## PSALM. LXXIIX.
 *Psalmus hic Prophetia est, continens concionem Christi ad populum Iudaicum sui temporis. In quâ I. notandum est Exordium; excitans ad attentionem audiendi, cum rationibus. à v. 1. II. Rerum Concionis narratio. à v. 10.*
@@ -1691,48 +1692,48 @@ PSalmus; Asaphi. DEUS, venerunt gentes in hæreditatem Tuam; polluerunt templum 
 ## PSALM. XXC.
 *Habet Psalmus preces pro reductione è captivitate Babylonica. Quam I. ardenter et aliquoties petit. v. 2. 3. 4. Et v. 8. v. 15. 18. 19. 20. II. Miseriam populi describit. v. 5 6. 7. 13. 14. 17. Inprimis III. DEO in memoriam revocat veterem erga populum favorem. v. 9. sqq. v. 16.*
 PRæfecto (Musices;) super Schoschannim; Testimonium; Asaphi; Psalmus.
-2. Pastor israëlis, adverte aurem; qui ducis sicut gregem Iosephum:
+1. Pastor israëlis, adverte aurem; qui ducis sicut gregem Iosephum:
 <!-- p. 779 | phys 803 | good -->
 qui sedes super Cherubim, effulge.
-3. Coràm Ephraim, et Biniamine, et Menascheh excita potentiam Tuam; et ito in salutem nobis.
-4. DEUS reduc nos, et lucere fac facies Tuas, ut servemur.
-5. DOMINE, DEUS Zebaoth, quo-usque succenses precibus populi Tui.
-6. Cibasti eos pane lachrymæ; et potasti eos lachrymis trientali.
-7. Posuisti nos litem vicinis nostris, et hostes nostri subsannant sibi.
-8. DEUS Zebaoth, reduc nos; et lucere fac facies Tuas, ut servemur.
-9. Vitem ex Ægypto proficisci fecisti; expulisti gentes, et plantasti eam.
-10. Purgasti ante eam, et radicari fecisti radices eius, ut impleverit terram.
-11. Operti sunt montes umbra eius; et ramis eius cedri DEI.
-12. Emisisti propagines eius usque ad mare; et ad fluvium (Euphratem) ramusculos eius.
-13. Quare (ergò) perrupisti maceries eius; ut discerpant eam omnes transeuntes per viam?
-14. Conculcat eam aper è silva, et fera agrorum depascit eam?
-15. DEUS Zebaoth, revertere, quæso, respice de cœlis, et vide, et visita vitem hanc;
-16. Et surculum, quem plantavit dextra Tua; et super filium, (quem) confortaveras Tibi.
-17. Combusta (enim est) igne, succisa (est:) ab increpatione facierum Tuarum perierunt.
-18. Sit manus Tua pro viro dexteræ Tuæ; pro filio hominis, (quem) confortasti Tibi.
-19. Tùm non recedemus à Te; vivifica nos, ut nomen Tuum invocemus.
-20. DOMINE, DEUS Zebaoth, reduc (ergò) nos, lucere fac facies Tuas, ut servemur.
+2. Coràm Ephraim, et Biniamine, et Menascheh excita potentiam Tuam; et ito in salutem nobis.
+3. DEUS reduc nos, et lucere fac facies Tuas, ut servemur.
+4. DOMINE, DEUS Zebaoth, quo-usque succenses precibus populi Tui.
+5. Cibasti eos pane lachrymæ; et potasti eos lachrymis trientali.
+6. Posuisti nos litem vicinis nostris, et hostes nostri subsannant sibi.
+7. DEUS Zebaoth, reduc nos; et lucere fac facies Tuas, ut servemur.
+8. Vitem ex Ægypto proficisci fecisti; expulisti gentes, et plantasti eam.
+9. Purgasti ante eam, et radicari fecisti radices eius, ut impleverit terram.
+10. Operti sunt montes umbra eius; et ramis eius cedri DEI.
+11. Emisisti propagines eius usque ad mare; et ad fluvium (Euphratem) ramusculos eius.
+12. Quare (ergò) perrupisti maceries eius; ut discerpant eam omnes transeuntes per viam?
+13. Conculcat eam aper è silva, et fera agrorum depascit eam?
+14. DEUS Zebaoth, revertere, quæso, respice de cœlis, et vide, et visita vitem hanc;
+15. Et surculum, quem plantavit dextra Tua; et super filium, (quem) confortaveras Tibi.
+16. Combusta (enim est) igne, succisa (est:) ab increpatione facierum Tuarum perierunt.
+17. Sit manus Tua pro viro dexteræ Tuæ; pro filio hominis, (quem) confortasti Tibi.
+18. Tùm non recedemus à Te; vivifica nos, ut nomen Tuum invocemus.
+19. DOMINE, DEUS Zebaoth, reduc (ergò) nos, lucere fac facies Tuas, ut servemur.
 
 ## PSALM. XXCI.
 *Excitat Psalmus populum. I. Ad feriam pœnitentiam, cultum et laudes DOMINI. à v. 2. Quam II. necessariam esse ostendit inde, quia DOMINUS habeat, quod conqueratur de inobedientia eius pro beneficiis. à v. 7. Qui tamen III. pœnitenti iterùm benefacturus sit. à v. 14.*
 PRæfecto (Musices;) super Gitthith; Asaphi.
-2. Iubilate DEO, robori nostro: acclamate DEO Iacobi.
-3. Extollite cantum, et date tympanum; citharam iucundam cum nablio.
-4. Clangite in mense buccinâ; in stata feriâ ad diem festi nostri.
-5. Nam statutum (est) Israëli hoc, Iudicium DEO Iacobi.
-6. Testimonium Iosepho posuit illud, quum exiret contra terram Ægypti: (ubi) labium, (quod) non noveram, audivi.
-7. Removi ab onere humerum eius; manus eius à fornace, (quam) transiverunt.
-8. In angustia invocasti (Me,) et eripui te; respondi tibi in occulto (cum) tonitru: probavi te iuxta aquas contentionis. Selah.
-9. Audi, popule Mi, ut testificer contra te; Israël, si audiveris Me.
-10. Ne sit in te Deus alienus; nec incurves te Deo alienigenæ.
-11. Ego (enim sum) DOMINUS, DEUS tuus, qui ascendere feci te è terra Ægypti: dilata (quoque) os tuum, ut impleam illud.
-12. Sed non obedivit populus Meus voci Meæ, et Israël non acquievit Mihi.
-13. Ideò dimisi eum in duritie cordis eorum; (ut) irent in consiliis suis.
+1. Iubilate DEO, robori nostro: acclamate DEO Iacobi.
+2. Extollite cantum, et date tympanum; citharam iucundam cum nablio.
+3. Clangite in mense buccinâ; in stata feriâ ad diem festi nostri.
+4. Nam statutum (est) Israëli hoc, Iudicium DEO Iacobi.
+5. Testimonium Iosepho posuit illud, quum exiret contra terram Ægypti: (ubi) labium, (quod) non noveram, audivi.
+6. Removi ab onere humerum eius; manus eius à fornace, (quam) transiverunt.
+7. In angustia invocasti (Me,) et eripui te; respondi tibi in occulto (cum) tonitru: probavi te iuxta aquas contentionis. Selah.
+8. Audi, popule Mi, ut testificer contra te; Israël, si audiveris Me.
+9. Ne sit in te Deus alienus; nec incurves te Deo alienigenæ.
+10. Ego (enim sum) DOMINUS, DEUS tuus, qui ascendere feci te è terra Ægypti: dilata (quoque) os tuum, ut impleam illud.
+11. Sed non obedivit populus Meus voci Meæ, et Israël non acquievit Mihi.
+12. Ideò dimisi eum in duritie cordis eorum; (ut) irent in consiliis suis.
 <!-- p. 780 | phys 804 | good -->
-14. Utinam populus Meus (esset) obediens Mihi, israël in viis Meis ambularent.
-15. (Nam) brevi hostes eorum humiliarem; et hostes eorum averterem manu Mea.
-16. Osores DOMINI blandirentur illi; essetque tempus eorum in æternum:
-17. Cibaretque (cibaremque) eos ex adipe tritici; et è petra melle saturarem eos,
+13. Utinam populus Meus (esset) obediens Mihi, israël in viis Meis ambularent.
+14. (Nam) brevi hostes eorum humiliarem; et hostes eorum averterem manu Mea.
+15. Osores DOMINI blandirentur illi; essetque tempus eorum in æternum:
+16. Cibaretque (cibaremque) eos ex adipe tritici; et è petra melle saturarem eos,
 
 ## PSALM. XXCII.
 *Sistit Psalmus DEUM I. de iniustitia iudicum terræ conquerentem, et iusta iudicia requirentem. à v. 1. Quibus II. non obedientibus pœna indicitur: quam oppressi etiam petunt. à v. 5.*
@@ -1748,59 +1749,59 @@ Psalmus; Asaphi. DEUS constitit in cœtu DEI; in medio Deorum iudicabit.
 ## PSALM. XXCIII.
 *Oratio est Ecclesiæ israëliticæ contra multos hostes suos. Quorum I. de consiliis, fœderibus, et factis contra se DEO exponit. à v. 2. II. Contra eos auxilium et vindictam à DEO petit. v. 2. inpr. à v. 10.*
 ### Canticum; Psalmus; Asaphi.
-2. DEUS ne sileto Tibi; ne taceto, et ne quiescito, DEUS.
-3. Ecce enim, hostes Tui tumultuantur, et osores Tui tollunt caput.
-4. Contra populum Tuum excogitant arcanum: et consultant contra absconditos Tuos.
-5. Dicunt; Ite, excindamus eos, ut non (sint) gens; nec memoretur nomen israëlis amplius:
-6. Nam consultant corde unà; contra Te fœdus excîdunt:
-7. Tentoria Edomi, et ischmaëlitæ; Moabus et Hagræi;
-8. Gebal, et Ammon, et Amalek; Philischæa cum habitatoribus Tyri.
-9. Etiam Aschur associatur cum illis: facti sunt brachium filiis Lot. Selah.
-10. Fac (ergò) illis sicut Midiani, sicut Siseræ, sicut Iabino in torrente Kischon.
-11. (Qui) perditi sunt in En-dor; facti sunt simus terræ.
-12. Pone eos, Principes (inprimis) eorum, sicut Orebum, et sicut Seebum; et sicut Sebachum, et sicut Zalmunam omnes magnates eorum.
-13. Quia dixerunt; possidebimus nobis habitacula DEI.
-14. (Ergò) Deus mi, pone eos sicut turbinem, sicut stipulam coràm vento:
-15. Sicut ignem, (qui) incendit silvam; et sicut flammam, (quæ) inflammat montes.
-16. Sic persequere eos per procellam Tuam; et per tempestatem Tuam terre illos.
-17. Imple facies eorum ignominia, ut quærant Nomen Tuum, DOMINE.
-18. Pudefiant, et confundantur usque in æternum; erubescantque, ac pereant:
+1. DEUS ne sileto Tibi; ne taceto, et ne quiescito, DEUS.
+2. Ecce enim, hostes Tui tumultuantur, et osores Tui tollunt caput.
+3. Contra populum Tuum excogitant arcanum: et consultant contra absconditos Tuos.
+4. Dicunt; Ite, excindamus eos, ut non (sint) gens; nec memoretur nomen israëlis amplius:
+5. Nam consultant corde unà; contra Te fœdus excîdunt:
+6. Tentoria Edomi, et ischmaëlitæ; Moabus et Hagræi;
+7. Gebal, et Ammon, et Amalek; Philischæa cum habitatoribus Tyri.
+8. Etiam Aschur associatur cum illis: facti sunt brachium filiis Lot. Selah.
+9. Fac (ergò) illis sicut Midiani, sicut Siseræ, sicut Iabino in torrente Kischon.
+10. (Qui) perditi sunt in En-dor; facti sunt simus terræ.
+11. Pone eos, Principes (inprimis) eorum, sicut Orebum, et sicut Seebum; et sicut Sebachum, et sicut Zalmunam omnes magnates eorum.
+12. Quia dixerunt; possidebimus nobis habitacula DEI.
+13. (Ergò) Deus mi, pone eos sicut turbinem, sicut stipulam coràm vento:
+14. Sicut ignem, (qui) incendit silvam; et sicut flammam, (quæ) inflammat montes.
+15. Sic persequere eos per procellam Tuam; et per tempestatem Tuam terre illos.
+16. Imple facies eorum ignominia, ut quærant Nomen Tuum, DOMINE.
+17. Pudefiant, et confundantur usque in æternum; erubescantque, ac pereant:
 <!-- p. 781 | phys 805 | good -->
-19. Ut agnoscant, quòd Tu (sis) Nomine Tuo DOMINUS solus; Altissimus supra omnem terram.
+18. Ut agnoscant, quòd Tu (sis) Nomine Tuo DOMINUS solus; Altissimus supra omnem terram.
 
 ## PSALM. XXCIV.
 *Psalmus I. laudibus extollit locum, in quo cultus DEI publicus exercetur. à v. 2. II. Beatos prædicat habitatores eius. à v. 5. DEUM III. invocat pro conservatione eius, et benedicendis piis Ipsi confidentibus. à v. 9.*
 PRæfecto (Musices;) super Gitthith, Filiorum Korachi; Psalmus.
-2. Quàm amabilia (sunt) habitacula Tua, DOMINE Zebaoth.
-3. Desideravit, imò consumta est anima mea erga atria DOMINI; cor meum et caro mea iubilant erga DEUM vivum.
-4. Etiam avis invenit domum; et hirundo nidum sibi, ubi ponat pullos suos, (scil.) altaria Tua, DOMINE Zebaoth, Rex mi et DEUS mi.
-5. Beati habitatores domus Tuæ: amplius laudabunt Te. Selah.
-6. Beatus homo, cui robur (est) in Te: semitæ (Tuæ) in corde eorum.
-7. Transeuntes in valle mori fontem ponent illam; etiam benedictionibus operiet se doctor.
-8. Ibunt de virtute in virtutem; videbitur (homo) apud DEUM in Ziione.
-9. DOMINE DEUS Zebaoth, audi preces meas: aure attende, Deus Iacobi. Selah.
-10. Scutum nostrum, vide DEUS: et respice facies uncti Tui.
-11. Quia bonus (est) dies in atriis Tuis præ millibus; elegi ad ianuam stare in domo DEI mei, præ habitare in tentoriis impietatis.
-12. Nam Sol et scutum (est) DOMINUS DEUS: gratiam et gloriam dabit DOMINUS; non prohibebit bonum ab ambulantibus in integritate.
-13. DOMINE Zebaoth, beatus homo, qui confidit in Te.
+1. Quàm amabilia (sunt) habitacula Tua, DOMINE Zebaoth.
+2. Desideravit, imò consumta est anima mea erga atria DOMINI; cor meum et caro mea iubilant erga DEUM vivum.
+3. Etiam avis invenit domum; et hirundo nidum sibi, ubi ponat pullos suos, (scil.) altaria Tua, DOMINE Zebaoth, Rex mi et DEUS mi.
+4. Beati habitatores domus Tuæ: amplius laudabunt Te. Selah.
+5. Beatus homo, cui robur (est) in Te: semitæ (Tuæ) in corde eorum.
+6. Transeuntes in valle mori fontem ponent illam; etiam benedictionibus operiet se doctor.
+7. Ibunt de virtute in virtutem; videbitur (homo) apud DEUM in Ziione.
+8. DOMINE DEUS Zebaoth, audi preces meas: aure attende, Deus Iacobi. Selah.
+9. Scutum nostrum, vide DEUS: et respice facies uncti Tui.
+10. Quia bonus (est) dies in atriis Tuis præ millibus; elegi ad ianuam stare in domo DEI mei, præ habitare in tentoriis impietatis.
+11. Nam Sol et scutum (est) DOMINUS DEUS: gratiam et gloriam dabit DOMINUS; non prohibebit bonum ab ambulantibus in integritate.
+12. DOMINE Zebaoth, beatus homo, qui confidit in Te.
 
 ## PSALM. XXCV.
 *Preces habet Psalmus populi seu Ecclesiæ pro suâ reductione. v. 5. In quibus I. DEO revocat in memoriam iam olim sibi exhibitam misericordiam et reductionem. à v. 2. Cui II. similem nunc etiam sibi exhiberi humiliter petit: à v. 5. Et III. Eius in fide spem certam sibi facit. à v. 9.*
 PRæfecto (Musices;) Filiorum Korachi; Psalmus.
-2. Propitius fuisti DOMINE terræ Tuæ; reduxisti captivitatem Iacobi.
-3. Remisisti iniquitatem populi Tui: operuisti omnia peccata eorum. Selah.
-4. Collegisti omnem iram Tuam: convertisti Te ab excandescentia iræ Tuæ.
-5. Reduc (ergò etiam nunc) nos, DEUS salutis nostræ; et dissolve indignationem Tuam contra nos.
-6. Num (enim) in æternum irasceris nobis? protrahes iram Tuam in generationem et generationem?
-7. Nonne Tu reverteris, vivificabis nos; ut populus Tuus lætentur in Te?
-8. Ostende nobis DOMINE misericordiam Tuam: et salutem Tuam da nobis.
-9. Audiam (verò,) quid locuturus sit DEUS DOMINUS: nam (utique) loquetur pacem ad populum Suum et ad Sanctos Suos; ut ne revertantur ad stultitiam.
-10. Utique propinqua (est) timentibus Eum salus Eius, ut habitet gloria in terra nostra:
-11. Misericordia et veritas obvient: iustitia et pax osculentur se:
-12. Veritas è terra germinet; et iustitia è cœlo prospectet.
-13. Etiam DOMINUS dabit bonum; et terra nostra dabit proventum suum,
+1. Propitius fuisti DOMINE terræ Tuæ; reduxisti captivitatem Iacobi.
+2. Remisisti iniquitatem populi Tui: operuisti omnia peccata eorum. Selah.
+3. Collegisti omnem iram Tuam: convertisti Te ab excandescentia iræ Tuæ.
+4. Reduc (ergò etiam nunc) nos, DEUS salutis nostræ; et dissolve indignationem Tuam contra nos.
+5. Num (enim) in æternum irasceris nobis? protrahes iram Tuam in generationem et generationem?
+6. Nonne Tu reverteris, vivificabis nos; ut populus Tuus lætentur in Te?
+7. Ostende nobis DOMINE misericordiam Tuam: et salutem Tuam da nobis.
+8. Audiam (verò,) quid locuturus sit DEUS DOMINUS: nam (utique) loquetur pacem ad populum Suum et ad Sanctos Suos; ut ne revertantur ad stultitiam.
+9. Utique propinqua (est) timentibus Eum salus Eius, ut habitet gloria in terra nostra:
+10. Misericordia et veritas obvient: iustitia et pax osculentur se:
+11. Veritas è terra germinet; et iustitia è cœlo prospectet.
+12. Etiam DOMINUS dabit bonum; et terra nostra dabit proventum suum,
 <!-- p. 782 | phys 806 | good -->
-14. Iustitia ante Ipsum ibit; ponetque in via gressus suos.
+13. Iustitia ante Ipsum ibit; ponetque in via gressus suos.
 
 ## PSALM. XXCVI.
 *Psalmus, ut titulus habet, est Precatio. In qua I. homo pius cum Davide petit exauditionem precum. v. 1. 6. 7. additis rationibus. à v. 1. Petita exaudienda II. sunt, custodia et lætificatio animæ per misericordiam DEI. à v. 2. ductus in via. v. 11. corroboratio et conservatio. v. 16. 17. Pro quibus III. gratam promittit confessionem. à v. 12.*
@@ -1837,84 +1838,84 @@ FIliis (Filiorum) Korachi; Psalmus; Canticum. O fundata ab Eo (DOMINO) in montib
 ## PSALM. XXCIIX.
 *Prophetat Psalmus hic de Christo: sed valdè tristia. Est namque I. in eo, Oratio Christi pro precum continuarum non differenda exauditione. à v. 2. II. Precum instantia. à v. 10.*
 Canticum; Psalmus; Filiis (Filiorum) Korachi; Præfecto (Musices) super (instrumento) Machalath, ad mutuò respondendum: Didacticum, Hemani Esrachitæ.
-2. DOMINE, DEUS salutis meæ, interdiu clamavi, (et) in nocte coràm Te.
-3. Veniat ante Te oratio mea; inclina aurem Tuam ad clamorem meum.
-4. Quoniam saturata est anima mea malis; et vitæ meæ ad infernum pertigerunt.
-5. Reputatus sum cum descendentibus in foveam; factus sum sicut vir, (cui) non (est) robur.
-6. (Reputatus inquam sum) inter mortuos neglectus; sicut confossi, cubantes in sepulchro: quorum non meministi amplius; quique à manu Tua excisi sunt.
-7. Posuisti me in fovea inferiorum; in tenebris, in profunditatibus.
-8. Super me incubuit excandescentia Tua; et omnes fluctus Tuos inflixisti (mihi.) Selah.
-9. Procul abesse fecisti notos meos à me; posuisti me abominationes illis: clausus (sum,) neque exeo.
-10. Oculus meus indoluit, præ miseria; (ideò) clamavi ad Te, ô DOMINE, in omni die; expandi ad Te manus meas.
-11. Num mortuis facies miraculum? num Rephaim (mortui) surgent, (et) confitebuntur Tibi? Selah.
-12. Num enarrabitur in sepulchro misericordia Tua; (et) veritas Tua in perditione?
-13. Num nota fiet in tenebris mirabilitas Tua; et iustitia Tua in terra oblivionis?
-14. Atqui ego ad Te, ô DOMINE, clamavi; et manè oratio mea prævenit Te.
-15. Quare (ergò) ô DOMINE, deferes animam meam? abscondes facies Tuas à me?
-16. Miser (sum) ego et suspirans præ excussione: portavi terrores Tuos, (adeò ut) dubius sim (de me.)
-17. Super me transiverunt excandescentiæ Tuæ: terrores Tui exciderunt me (propè totum.)
-18. Circumdederunt me sicut aquæ omni die: circumposuerunt se contra me simul.
-19. Procul abegisti à me (omnem) amicum et socium: noti mei tenebræ (sunt, nusquam comparent.)
+1. DOMINE, DEUS salutis meæ, interdiu clamavi, (et) in nocte coràm Te.
+2. Veniat ante Te oratio mea; inclina aurem Tuam ad clamorem meum.
+3. Quoniam saturata est anima mea malis; et vitæ meæ ad infernum pertigerunt.
+4. Reputatus sum cum descendentibus in foveam; factus sum sicut vir, (cui) non (est) robur.
+5. (Reputatus inquam sum) inter mortuos neglectus; sicut confossi, cubantes in sepulchro: quorum non meministi amplius; quique à manu Tua excisi sunt.
+6. Posuisti me in fovea inferiorum; in tenebris, in profunditatibus.
+7. Super me incubuit excandescentia Tua; et omnes fluctus Tuos inflixisti (mihi.) Selah.
+8. Procul abesse fecisti notos meos à me; posuisti me abominationes illis: clausus (sum,) neque exeo.
+9. Oculus meus indoluit, præ miseria; (ideò) clamavi ad Te, ô DOMINE, in omni die; expandi ad Te manus meas.
+10. Num mortuis facies miraculum? num Rephaim (mortui) surgent, (et) confitebuntur Tibi? Selah.
+11. Num enarrabitur in sepulchro misericordia Tua; (et) veritas Tua in perditione?
+12. Num nota fiet in tenebris mirabilitas Tua; et iustitia Tua in terra oblivionis?
+13. Atqui ego ad Te, ô DOMINE, clamavi; et manè oratio mea prævenit Te.
+14. Quare (ergò) ô DOMINE, deferes animam meam? abscondes facies Tuas à me?
+15. Miser (sum) ego et suspirans præ excussione: portavi terrores Tuos, (adeò ut) dubius sim (de me.)
+16. Super me transiverunt excandescentiæ Tuæ: terrores Tui exciderunt me (propè totum.)
+17. Circumdederunt me sicut aquæ omni die: circumposuerunt se contra me simul.
+18. Procul abegisti à me (omnem) amicum et socium: noti mei tenebræ (sunt, nusquam comparent.)
 
 ## PSALM. XXCIX.
 *Psalmus hic de Christo prophetat: cuius continet in acerbissima passione preces. Ubi notandum I. Precum Messiæ Fundamentum, scil. promissio Davidi olim facta. à v. 2. II. Ipsa Messiæ in passione preces. à v. 39.*
 Maskil (seu Didascalicum;) Ethanis Esrachitæ.
-2. Misericordias DOMINI (in) æternum canam: in generationem et generationem notam faciam veritatem Tuam ore meo.
-3. Quoniam dixi; (in) æternum misericordia ædificabitur: in ipsis cœlis confirmabis veritatem Tuam.
-4. (Dicendo;) Pepigi fœdus electo Meo: iuravi Davidi servo Meo.
-5. In æternum usque firmabo semen tuum: et ædificabo in generationem et generationem thronum tuum. Selah.
+1. Misericordias DOMINI (in) æternum canam: in generationem et generationem notam faciam veritatem Tuam ore meo.
+2. Quoniam dixi; (in) æternum misericordia ædificabitur: in ipsis cœlis confirmabis veritatem Tuam.
+3. (Dicendo;) Pepigi fœdus electo Meo: iuravi Davidi servo Meo.
+4. In æternum usque firmabo semen tuum: et ædificabo in generationem et generationem thronum tuum. Selah.
 <!-- p. 784 | phys 808 | good -->
-6. Et confitebuntur cœli mirabile Tuum, ô DOMINE: etiam veritatem Tuam in congregatione Sanctorum.
-7. Quis namque in cœlis comparabit se cum DOMINO: par erit DOMINO in filiis Deorum?
-8. DEUS terribilis (est) in arcano sanctorum magno: et timendus super omnes circumstantes Ipsum.
-9. O DOMINE, DEUS Zebaoth (exercituum,) quis sicut Tu fortis IAH: et veritas Tua (in) circuitibus Tuis (est.)
-10. Tu dominaris in elationem maris: quum attollit fluctus suos, Tu quiescere facis eos.
-11. Tu contrivisti sicut confossum (unum) Rahabam: per brachium roboris Tui dispersisti inimicos Tuos.
-12. Tui (sunt) cœli, etiam Tua (est) terra; orbem et plenitudinem eius Tu fundasti.
-13. Septentrionem et dexteram (plagam) Tu creasti: Thabor, et Chermon per Nomen Tuum exultabunt.
-14. Tibi (est) brachium cum virtute: fortis est manus Tua, exaltabitur dextra Tua.
-15. Iustitia et iudicium (sunt) fulcrum throni Tui: misericordia et veritas consistent ante facies Tuas.
-16. Beatus populus eorum, qui clangorem norunt: ô DOMINE, in luce facierum Tuarum ambulabunt.
-17. In Nomine Tuo exultabunt omni die; et in iustitia Tua exaltabuntur.
-18. Quia decus fortitudinis eorum Tu (es:) et per beneplacitum Tuum exaltabis cornu nostrum.
-19. Quoniam DOMINI (est) scutum nostrum: et Sancto israëlis Rex noster.
-20. Tunc locutus es in visione sancto Tuo, et dixisti; posui auxilium super potentem: exaltavi electum è populo.
-21. Inveni Davidem servum Meum: oleo Sanctitatis Meæ unxi eum.
-22. Cum quo manus Mea firma erit: etiam brachium Meum corroborabit eum.
-23. Non decipiet hostis eum: nec filius perversitatis affliget eum.
-24. Contundam enim coràm eo hostes eius: et osores eius percutiam.
-25. Veritas autem Mea et misericordia Mea (erit) cum ipso: et in Nomine Meo exaltabitur cornu eius.
-26. Ponamque in mari manum eius: et in fluviis dextram eius.
-27. Ille vocabit Me; Pater meus (es) Tu; DEUS meus, et petra salutis meæ.
-28. Etiam Ego primogenitum dabo eum: altum Regibus terræ.
-29. In æternum servabo illi misericordiam Meam: et fœdus Meum stabile (erit) illi.
-30. Ponamque in æternum semen eius: et thronum eius, sicut dies cœlorum.
-31. Si deserent filii eius legem Meam: et in iudiciis Meis non ambulabunt.
-32. Si statuta Mea profanabunt; et præcepta Mea non servabunt:
-33. Tùm visitabo virgâ prævaricationem eorum; et plagis iniquitatem eorum.
-34. Misericordiam tamen Meam non irritam reddam à-cum ipso: neque mendacem faciam veritatem Meam.
-35. Non profanabo fœdus Meum: et pronunciatum labiorum Meorum non mutabo.
-36. Semel iuravi per Sanctitatem Meam; si Davidi mentiar.
-37. Semen eius in æternum
+5. Et confitebuntur cœli mirabile Tuum, ô DOMINE: etiam veritatem Tuam in congregatione Sanctorum.
+6. Quis namque in cœlis comparabit se cum DOMINO: par erit DOMINO in filiis Deorum?
+7. DEUS terribilis (est) in arcano sanctorum magno: et timendus super omnes circumstantes Ipsum.
+8. O DOMINE, DEUS Zebaoth (exercituum,) quis sicut Tu fortis IAH: et veritas Tua (in) circuitibus Tuis (est.)
+9. Tu dominaris in elationem maris: quum attollit fluctus suos, Tu quiescere facis eos.
+10. Tu contrivisti sicut confossum (unum) Rahabam: per brachium roboris Tui dispersisti inimicos Tuos.
+11. Tui (sunt) cœli, etiam Tua (est) terra; orbem et plenitudinem eius Tu fundasti.
+12. Septentrionem et dexteram (plagam) Tu creasti: Thabor, et Chermon per Nomen Tuum exultabunt.
+13. Tibi (est) brachium cum virtute: fortis est manus Tua, exaltabitur dextra Tua.
+14. Iustitia et iudicium (sunt) fulcrum throni Tui: misericordia et veritas consistent ante facies Tuas.
+15. Beatus populus eorum, qui clangorem norunt: ô DOMINE, in luce facierum Tuarum ambulabunt.
+16. In Nomine Tuo exultabunt omni die; et in iustitia Tua exaltabuntur.
+17. Quia decus fortitudinis eorum Tu (es:) et per beneplacitum Tuum exaltabis cornu nostrum.
+18. Quoniam DOMINI (est) scutum nostrum: et Sancto israëlis Rex noster.
+19. Tunc locutus es in visione sancto Tuo, et dixisti; posui auxilium super potentem: exaltavi electum è populo.
+20. Inveni Davidem servum Meum: oleo Sanctitatis Meæ unxi eum.
+21. Cum quo manus Mea firma erit: etiam brachium Meum corroborabit eum.
+22. Non decipiet hostis eum: nec filius perversitatis affliget eum.
+23. Contundam enim coràm eo hostes eius: et osores eius percutiam.
+24. Veritas autem Mea et misericordia Mea (erit) cum ipso: et in Nomine Meo exaltabitur cornu eius.
+25. Ponamque in mari manum eius: et in fluviis dextram eius.
+26. Ille vocabit Me; Pater meus (es) Tu; DEUS meus, et petra salutis meæ.
+27. Etiam Ego primogenitum dabo eum: altum Regibus terræ.
+28. In æternum servabo illi misericordiam Meam: et fœdus Meum stabile (erit) illi.
+29. Ponamque in æternum semen eius: et thronum eius, sicut dies cœlorum.
+30. Si deserent filii eius legem Meam: et in iudiciis Meis non ambulabunt.
+31. Si statuta Mea profanabunt; et præcepta Mea non servabunt:
+32. Tùm visitabo virgâ prævaricationem eorum; et plagis iniquitatem eorum.
+33. Misericordiam tamen Meam non irritam reddam à-cum ipso: neque mendacem faciam veritatem Meam.
+34. Non profanabo fœdus Meum: et pronunciatum labiorum Meorum non mutabo.
+35. Semel iuravi per Sanctitatem Meam; si Davidi mentiar.
+36. Semen eius in æternum
 <!-- p. 785 | phys 809 | good -->
 erit: et thronus eius sicut Sol coràm Me.
-38. Sicut Luna firmus erit (in) æternum; et (sicut) testis in nubibus fidelis. Selah.
+37. Sicut Luna firmus erit (in) æternum; et (sicut) testis in nubibus fidelis. Selah.
 
-39. Atqui Tu dereliquisti, et repudiasti: (et) iram exerces cum uncto Tuo.
-40. Detestatus es fœdus servi Tui: profanasti in terram usque coronam eius.
-41. Dirupisti omnes macerias eius: posuisti munitiones eius (in) horrorem.
-42. Spoliarunt eum omnes transeuntes in via: factus est opprobrium vicinis suis.
-43. Exaltasti dextram inimicorum eius: gaudere fecisti omnes hostes eius.
-44. Etiam reverti facis aciem gladii eius: et non consistere fecisti eum in bello.
-45. Cessare fecisti puritatem eius: et thronum eius in terram proiecisti.
-46. Abrupisti dies iuventutis eius: operuisti eum pudore. Selah.
-47. Quousque, ô DOMINE, abscondes Te in perpetuum? ardebit sicut ignis excandescentia Tua?
-48. Memento, ego cur brevissimi temporis (futurus?) quare frustra creaveris omnes filios hominis?
-49. Quis vir vivet, et non videbit mortem? eripiet animam suam è manu inferni? Selah.
-50. Ubi (sunt) misericordiæ Tuæ priores, ADONAI (Domine?) iurasti Davidi in veritate Tua?
-51. Memento, ADONAI (Domine,) opprobrii servorum Tuorum: portare mei in sinu meo omnes magnos populos.
-52. Quia ignominia afficiunt hostes Tui, ô DOMINE: quia ignominia afficiunt vestigia uncti Tui.
-53. Benedictus DOMINUS in æternum. Amen, et Amen.
+38. Atqui Tu dereliquisti, et repudiasti: (et) iram exerces cum uncto Tuo.
+39. Detestatus es fœdus servi Tui: profanasti in terram usque coronam eius.
+40. Dirupisti omnes macerias eius: posuisti munitiones eius (in) horrorem.
+41. Spoliarunt eum omnes transeuntes in via: factus est opprobrium vicinis suis.
+42. Exaltasti dextram inimicorum eius: gaudere fecisti omnes hostes eius.
+43. Etiam reverti facis aciem gladii eius: et non consistere fecisti eum in bello.
+44. Cessare fecisti puritatem eius: et thronum eius in terram proiecisti.
+45. Abrupisti dies iuventutis eius: operuisti eum pudore. Selah.
+46. Quousque, ô DOMINE, abscondes Te in perpetuum? ardebit sicut ignis excandescentia Tua?
+47. Memento, ego cur brevissimi temporis (futurus?) quare frustra creaveris omnes filios hominis?
+48. Quis vir vivet, et non videbit mortem? eripiet animam suam è manu inferni? Selah.
+49. Ubi (sunt) misericordiæ Tuæ priores, ADONAI (Domine?) iurasti Davidi in veritate Tua?
+50. Memento, ADONAI (Domine,) opprobrii servorum Tuorum: portare mei in sinu meo omnes magnos populos.
+51. Quia ignominia afficiunt hostes Tui, ô DOMINE: quia ignominia afficiunt vestigia uncti Tui.
+52. Benedictus DOMINUS in æternum. Amen, et Amen.
 
 ## PSALM. XC.
 *Moses, Vir DEI, deplorat I. vitæ humanæ miseriam et brevitatem comparatione cum DEI æternitate. à v. 1. Causam eius II. ostendit esse peccatum hominis, et ob id DEI iram promeritam. à v. 7. Precatur III. piis servis rei huius intelligentiam, et vitæ directionem. à v. 12.*
@@ -1961,24 +1962,24 @@ Qui sedet in latibulo Altissimi; in umbra Fulminatoris permanet:
 *Commendat hic Psalmus I. Confessionem fidelem, quæ DOMINO sit, tùm voce, tùm instrumentis musicis. à v. 2. Et quidem II. ex agnitione beneficiorum et operum DOMINI: quæ stulti non intelligunt: à v. 5. Quique propterea III. citò perduntur à DEO, tanquam hostes Eius. à v. 8. Cum IV. pii et iusti semper floreant et prosperentur. à v. 11.*
 ### Psalmus; Canticum; in diem Sab-
 bathi.
-2. Bonum (est) confiteri DOMINO, et canere Nomini Tuo, Altissime.
-3. Annuntiare sub auroram misericordiam Tuam; et veritatem Tuam in noctibus.
-4. Super decachordio, et super nablio; super Higgaion in cithara.
-5. Nam lætificasti me, DOMINE,
+1. Bonum (est) confiteri DOMINO, et canere Nomini Tuo, Altissime.
+2. Annuntiare sub auroram misericordiam Tuam; et veritatem Tuam in noctibus.
+3. Super decachordio, et super nablio; super Higgaion in cithara.
+4. Nam lætificasti me, DOMINE,
 
 <!-- p. 787 | phys 811 | good -->
 opere Tuo; ob opera manuum Tuarum iubilabo.
-6. Quàm magna sunt opera Tua, DOMINE? valdè profundæ sunt cogitationes Tuæ.
-7. Vir stolidus non agnoscit; et stultus non intelligit hoc.
-8. Quum germinant impii sicut herba, et florent omnes operantes iniquitatem: (fit hoc) ad perdendum eos in æternum usque.
-9. Tu autem (in) alto (manes) in æternum, DOMINE.
-10. Nam, ecce, hostes Tui, ô DOMINE; nam, ecce, hostes Tui peribunt; disicientur omnes operantes iniquitatem.
-11. Exaltabis autem sicut Monocerotis cornu meum, consenescam in oleo viridi.
-12. Videbitque oculus meus hostes meos; de insurgentibus contra me malis audient aures meæ (grata.)
-13. Iustus sicut palma florebit; sicut cedrus in Libano crescet.
-14. Plantati (erunt) in domo DOMINI; in atriis DEI nostri germinabunt.
-15. Adhuc proventum habebunt in senio; pingues et virides erunt;
-16. Ad annuntiandum, quòd rectus (sit) DOMINUS, petra mea; et perversitas non in Eo.
+5. Quàm magna sunt opera Tua, DOMINE? valdè profundæ sunt cogitationes Tuæ.
+6. Vir stolidus non agnoscit; et stultus non intelligit hoc.
+7. Quum germinant impii sicut herba, et florent omnes operantes iniquitatem: (fit hoc) ad perdendum eos in æternum usque.
+8. Tu autem (in) alto (manes) in æternum, DOMINE.
+9. Nam, ecce, hostes Tui, ô DOMINE; nam, ecce, hostes Tui peribunt; disicientur omnes operantes iniquitatem.
+10. Exaltabis autem sicut Monocerotis cornu meum, consenescam in oleo viridi.
+11. Videbitque oculus meus hostes meos; de insurgentibus contra me malis audient aures meæ (grata.)
+12. Iustus sicut palma florebit; sicut cedrus in Libano crescet.
+13. Plantati (erunt) in domo DOMINI; in atriis DEI nostri germinabunt.
+14. Adhuc proventum habebunt in senio; pingues et virides erunt;
+15. Ad annuntiandum, quòd rectus (sit) DOMINUS, petra mea; et perversitas non in Eo.
 
 ## PSALM. XCIII.
 *Psalmus hic Propheticus est de Messia seu Christo et regno Eius. In quo est I. Regni Messiæ seu Christi commendatio et laudes. à v. 1. II. Mundi contra Regnum Eius tumultus et bellum vanum. à v. 3.*
@@ -2113,42 +2114,42 @@ quousque venies ad me? ambulabo in integritate cordis mei in medio domus meæ.
 ## PSALM. CII.
 *Psalmus hic aliàs inter Pœnitentiales numeratus, simul egregiam de Christo et Novo Testamento prophetiam continet. Et notandus in eo est I. Titulus. v. 1. II. Preces miseri. à v. 2. III. Solatium sub miseria. à v. 13. IV. Miseri in patientia ex solatio confirmatio. à v. 24.*
 Precatio; pro misero, quando deficit, et coràm DOMINO effundere vult lamentationem suam.
-2. DOMINE audi precationem meam, et clamor meus ad Te veniat.
-3. Ne abscondas facies Tuas à me, in die, quo angustia mihi (est: sed) inclina ad me aurem Tuam; (et) in die, (quo) clamo, festina (ac) responde mihi.
-4. Quoniam consumti sunt sicut fumus dies mei, et ossa mea sicut titio combusta sunt.
-5. Percussum est sicut herba, et exaruit cor meum: nam oblitus sum comedere panem meum.
-6. Præ voce gemitus mei adhæsit os meum carni meæ.
-7. Similis factus sum plateæ deserti: factus sum sicut bubo vastitatum.
-8. Vigilavi, et factus sum, sicut avis solitaria super tecto.
-9. Toto die ignominiâ afficiunt me hostes mei; insanientes contra me per me iurant.
-10. Quoniam cinerem, sicut panem, comedi; et potus meos cum lachrymis miscui.
-11. Propter indignationem Tuam et iram Tuam: quia extulisti me, et proiecisti me.
-12. Dies mei (sunt) sicut umbra inclinata: et ego sicut herba exaresco.
-13. Tu autem, ô DOMINE, in æternum permanebis, et memoria Tua in generationem et generationem.
-14. Tu surges (et) misereberis Ziionis: quia tempus ad miserandum eam; nam venit tempus statutum.
-15. Quia desiderant servi Tui lapides eius, et pulverem eius miserantur (gratum habituri sunt :)
-16. Ut timeant gentes Nomen DOMINI, et omnes Reges terræ gloriam Tuam.
-17. Quod ædificaverit DOMINUS Ziionem; (et) apparuerit in gloria Sua.
-18. Respexerit ad precationem solitarii; et non contemserit precationem eorum.
-19. Scribetur hoc in generationem posteriorem; et populus, qui creabitur, laudabit IAH (DOMINUM.)
-20. Quòd prospexerit ex alto Sanctitatis Suæ; DOMINUS è cœlis ad terram respexerit:
-21. Ad audiendum gemitum vincti; ad aperiendum filios mortis:
-22. Ad annuntiandum in Ziione
+1. DOMINE audi precationem meam, et clamor meus ad Te veniat.
+2. Ne abscondas facies Tuas à me, in die, quo angustia mihi (est: sed) inclina ad me aurem Tuam; (et) in die, (quo) clamo, festina (ac) responde mihi.
+3. Quoniam consumti sunt sicut fumus dies mei, et ossa mea sicut titio combusta sunt.
+4. Percussum est sicut herba, et exaruit cor meum: nam oblitus sum comedere panem meum.
+5. Præ voce gemitus mei adhæsit os meum carni meæ.
+6. Similis factus sum plateæ deserti: factus sum sicut bubo vastitatum.
+7. Vigilavi, et factus sum, sicut avis solitaria super tecto.
+8. Toto die ignominiâ afficiunt me hostes mei; insanientes contra me per me iurant.
+9. Quoniam cinerem, sicut panem, comedi; et potus meos cum lachrymis miscui.
+10. Propter indignationem Tuam et iram Tuam: quia extulisti me, et proiecisti me.
+11. Dies mei (sunt) sicut umbra inclinata: et ego sicut herba exaresco.
+12. Tu autem, ô DOMINE, in æternum permanebis, et memoria Tua in generationem et generationem.
+13. Tu surges (et) misereberis Ziionis: quia tempus ad miserandum eam; nam venit tempus statutum.
+14. Quia desiderant servi Tui lapides eius, et pulverem eius miserantur (gratum habituri sunt :)
+15. Ut timeant gentes Nomen DOMINI, et omnes Reges terræ gloriam Tuam.
+16. Quod ædificaverit DOMINUS Ziionem; (et) apparuerit in gloria Sua.
+17. Respexerit ad precationem solitarii; et non contemserit precationem eorum.
+18. Scribetur hoc in generationem posteriorem; et populus, qui creabitur, laudabit IAH (DOMINUM.)
+19. Quòd prospexerit ex alto Sanctitatis Suæ; DOMINUS è cœlis ad terram respexerit:
+20. Ad audiendum gemitum vincti; ad aperiendum filios mortis:
+21. Ad annuntiandum in Ziione
 <!-- p. 792 | phys 816 | good -->
 Nomen DOMINI; et laudem Eius in
 Hierosolyma.
-23. Quando congregabuntur populi unà, et regna ad serviendum
+22. Quando congregabuntur populi unà, et regna ad serviendum
 DOMINO.
-24. Afflixit in via vires meas; abbreviavit dies meos.
-25. Dico, DEUS mi, ne auferas me
+23. Afflixit in via vires meas; abbreviavit dies meos.
+24. Dico, DEUS mi, ne auferas me
 in dimidio dierum meorum. In generationem generationum anni Tui.
-26. Anteà terram fundasti; et
+25. Anteà terram fundasti; et
 opus manuum Tuarum (sunt) cœli.
-27. Illi peribunt; sed Tu perstabis;
+26. Illi peribunt; sed Tu perstabis;
 et omnes sicut vestis veterascent: sicut vestem mutabis eos, et mutabuntur.
-28. Tu autem idem (es:) et anni
+27. Tu autem idem (es:) et anni
 Tui non consumuntur.
-29. Filii servorum Tuorum habitabunt; et semen eorum coràm Te stabilietur.
+28. Filii servorum Tuorum habitabunt; et semen eorum coràm Te stabilietur.
 
 ## PSALM. CIII.
 *Psalmus hic est canticum Eucharisticum. In quo I. homo pius et fidelis DEO pro beneficiis animæ suæ exhibitis gratias agit. à v. 1. II. Misericordiam DEI multam et paternam celebrat. à v. 8. III. Hominum brevitatem et Misericordiæ DEI æternitatem admiratur. à v. 14. IV. Ad benedicendum DOMINO cœlum et terram excitat. à v. 19.*
@@ -2398,21 +2399,21 @@ Eius; et mirabilia Eius filiis hominis:
 ## PSALM. CIIX.
 *Excitat I. Psalmus ad laudes misericordiæ et veritatis DEI. à v. 1. A qua II. petit liberationem dilectorum DEI. v. 6. 7. Quam III. sibi certam facit ex promissione DEI, et de hostibus victoriam. a v. 8.*
 ### Canticum; Psalmus; Davidis.
-2. Paratum (est) cor meum, DEUS: canam et psallam, etiam gloria mea.
-3. Excita te nablium et cithara; experiscar manè.
-4. Confitebor Te in populis, DOMINE; et canam Te inter gentes.
-5. Quia magna (est) præ-supra cœlum misericordia Tua; et usque ad ætheres veritas Tua.
-6. Extolle Te supra cœlos, DEUS; et super universam terram gloriam Tuam.
-7. (Ut) liberentur dilecti Tui: serva dextera Tua, et responde mihi.
-8. DEUS locutus est in Sanctuario Suo; (ideò) exulto: dividam (itaque) Schechemum; et vallem Succoth dimetiar.
-9. Mihi (est) Gilead, mihi Menascheh
+1. Paratum (est) cor meum, DEUS: canam et psallam, etiam gloria mea.
+2. Excita te nablium et cithara; experiscar manè.
+3. Confitebor Te in populis, DOMINE; et canam Te inter gentes.
+4. Quia magna (est) præ-supra cœlum misericordia Tua; et usque ad ætheres veritas Tua.
+5. Extolle Te supra cœlos, DEUS; et super universam terram gloriam Tuam.
+6. (Ut) liberentur dilecti Tui: serva dextera Tua, et responde mihi.
+7. DEUS locutus est in Sanctuario Suo; (ideò) exulto: dividam (itaque) Schechemum; et vallem Succoth dimetiar.
+8. Mihi (est) Gilead, mihi Menascheh
 <!-- p. 799 | phys 823 | good -->
 nascheh; et Ephraim robur capitis mei; Iehudah legislator meus.
-10. Moabus pelvis lotionis meæ; super Edomum extendam calceum meum; super Philisthæa clangam.
-11. Quis deducet me in urbem munimenti? quis ducet me usque ad Edomum?
-12. Nonne, DEUS, deseruisti nos, et non exis, DEUS, cum exercitibus nostris?
-13. Præsta nobis auxilium ab hoste: nam vanitas (est) salus hominis.
-14. Cum DEO faciemus robur; et Ille conculcabit hostes nostros.
+9. Moabus pelvis lotionis meæ; super Edomum extendam calceum meum; super Philisthæa clangam.
+10. Quis deducet me in urbem munimenti? quis ducet me usque ad Edomum?
+11. Nonne, DEUS, deseruisti nos, et non exis, DEUS, cum exercitibus nostris?
+12. Præsta nobis auxilium ab hoste: nam vanitas (est) salus hominis.
+13. Cum DEO faciemus robur; et Ille conculcabit hostes nostros.
 
 ## PSALM. CIX.
 *Psalmus hic de Christo ità prophetat, ut sit in eo I. Petitio Christi, postulantis divinam vindictam contra hostes suos: à v. 1. 11. Oratio Christi pro sui liberatione, à v. 21.*
@@ -3043,20 +3044,20 @@ Præfecto (Musices;) Davidis; Psalmus: DOMINE perscrutatus es me, et cognovisti.
 ## PSALM. CXL.
 *Preces habet Psalmus hominis pii ab hostibus afflicti. In quibus petit I. sui liberationem ab hostibus eorumque insidiis. à v. 1. II. Exauditionem harum precum. à v. 7. III. Vindictam contra hostes. à v. 9.*
 Præfecto (Musices;) Psalmus; Davidis.
-2. Libera me, DOMINE, ab homine malo; à viro violentiarum serva me.
+1. Libera me, DOMINE, ab homine malo; à viro violentiarum serva me.
 <!-- p. 817 | phys 841 | good -->
-3. Qui cogitant mala in corde; toto die congregant se (ad) bella.
-4. Exacuerunt linguam suam, sicut serpens; venenum aspidis (est) sub labiis eorum. Selah.
-5. Custodi (itaque) me, DOMINE, à manibus impii; à viro violentiarum serva me: qui cogitant impellere gressus meos.
-6. Occultarunt (enim) superbi laqueum mihi, et funes; expanderunt rete ad latus orbitæ: tendiculas posuerunt mihi. Selah.
-7. (Sed) dixi DOMINO; DEUS meus Tu: exaudi, DOMINE, vocem precum mearum.
-8. Domine DEUS, robur (es) salutis meæ: texisti caput meum in die armorum.
-9. Ne des, DOMINE, desideria impii; cogitationem eius ne secundes, (ne) efferant se. Selah.
-10. Fel (sunt) circumdantes me; molestia labiorum eorum contegat eos.
-11. Obruant eos prunæ: igne deiciat eos, in foveas, (unde) non resurgant.
-12. Vir linguæ (malæ) ne subsistat in terra; virum violentiæ malum venetur in subversiones.
-13. Scio (verò,) quòd facturus sit DOMINUS iudicium miseri, iudicium egenorum.
-14. Unde iusti confitebuntur Nomini Tuo: habitabunt recti coràm Te.
+2. Qui cogitant mala in corde; toto die congregant se (ad) bella.
+3. Exacuerunt linguam suam, sicut serpens; venenum aspidis (est) sub labiis eorum. Selah.
+4. Custodi (itaque) me, DOMINE, à manibus impii; à viro violentiarum serva me: qui cogitant impellere gressus meos.
+5. Occultarunt (enim) superbi laqueum mihi, et funes; expanderunt rete ad latus orbitæ: tendiculas posuerunt mihi. Selah.
+6. (Sed) dixi DOMINO; DEUS meus Tu: exaudi, DOMINE, vocem precum mearum.
+7. Domine DEUS, robur (es) salutis meæ: texisti caput meum in die armorum.
+8. Ne des, DOMINE, desideria impii; cogitationem eius ne secundes, (ne) efferant se. Selah.
+9. Fel (sunt) circumdantes me; molestia labiorum eorum contegat eos.
+10. Obruant eos prunæ: igne deiciat eos, in foveas, (unde) non resurgant.
+11. Vir linguæ (malæ) ne subsistat in terra; virum violentiæ malum venetur in subversiones.
+12. Scio (verò,) quòd facturus sit DOMINUS iudicium miseri, iudicium egenorum.
+13. Unde iusti confitebuntur Nomini Tuo: habitabunt recti coràm Te.
 
 ## PSALM. CXLI.
 *Oratio Ecclesiæ DEI. In qua petit I. precum exauditionem. v. 1. 2. II. Retentionem à communione cum impiis. v. 3. 4. III. Castigationem piorum. v. 5. 6. IV. Liberationem ab hostibus graviter affligentibus. à v. 7.*
@@ -3075,13 +3076,13 @@ PSalmus; Davidis. DOMINE (quando) clamo ad Te, festina ad me: attende aurem ad v
 *Psalmus hic preces habet contra hostes. Ubi I. precum exordium. v. 2. 3. II. Precum rationes: quia periculum DEO notum. v. 4. Et solus iuvare possit. v. 5. 6. III. Precum petitio: liberatio. v. 7. 8.*
 DIdascalicum; Davidis, quum esset in spelunca; Precatio.
 <!-- p. 118 | phys 842 | good -->
-2. Voce mea ad DOMINUM clamabo; voce mea ad DOMINUM precabor.
-3. Effundam coràm Illo meditationem meam; angustiam meam coràm Illo indicabo.
-4. Quum deficit super me spiritus meus: Tu novisti semitam meam, (quod) in via, qua ambulo, absconderint laqueum mihi.
-5. Specta (tùm ad) dextram, et vide (ad sinistram;) non (erit) mihi agnoscens; periit refugium à me; non (erit) quærens animæ meæ.
-6. Clamo (ergò) ad Te, DOMINE; dico, Tu (es) fiducia mea; pars mea in terra viventium.
-7. Attende (itaque) ad clamorem meum; quia attritus sum valdè: libera me à persecutoribus meis, quia prævaluerunt mihi.
-8. Educ è carcere animam meam, ad confitendum Nomini Tuo: me (namque) circumdabunt iusti, quando retribueris mihi.
+1. Voce mea ad DOMINUM clamabo; voce mea ad DOMINUM precabor.
+2. Effundam coràm Illo meditationem meam; angustiam meam coràm Illo indicabo.
+3. Quum deficit super me spiritus meus: Tu novisti semitam meam, (quod) in via, qua ambulo, absconderint laqueum mihi.
+4. Specta (tùm ad) dextram, et vide (ad sinistram;) non (erit) mihi agnoscens; periit refugium à me; non (erit) quærens animæ meæ.
+5. Clamo (ergò) ad Te, DOMINE; dico, Tu (es) fiducia mea; pars mea in terra viventium.
+6. Attende (itaque) ad clamorem meum; quia attritus sum valdè: libera me à persecutoribus meis, quia prævaluerunt mihi.
+7. Educ è carcere animam meam, ad confitendum Nomini Tuo: me (namque) circumdabunt iusti, quando retribueris mihi.
 
 ## PSALM. CXLIII.
 *Precatio est contra hostes. In qua I. exauditio precum petitur cum remissione peccatorum impedientium. v. 1. 2. II. Periculum ab hostibus et cordis angustia describitur. à v. 3. III. Festinatio auxilii, et deductio in bona via petitur. à. v. 7.*

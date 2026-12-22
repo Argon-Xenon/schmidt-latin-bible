@@ -21,21 +21,21 @@ Factum autem est verbum DOMINI ad Ionam, filium Amitthai, dicendo;
 14. Quare clamarunt ad DOMINUM, dixeruntque; quæso, DOMINE, ne, quæso, pereamus propter animam viri huius, neque des super nos sanguinem innocentem: Tu enim (es) DOMINUS; sicut voluisti, fecisti.
 15. Tumque sustulerunt Ionam, proieceruntque eum in mare: destitit autem mare à furore suo.
 16. Quare timuerunt viri timore magno DOMINUM; sacrificaruntque sacrificium DOMINO, ac voverunt vota.
+17. VErùm DOMINUS præparavit piscem magnum, ad absorbendum Ionam: fuitque Ionah in visceribus piscis, tres dies et tres noctes.
 ## CAP. II.
 *Partes huius Capitis sunt tres. I. Deglutitio Ionæ à pisce. v. 1. II. Preces Ionæ in ventre piscis. à v. 2. III. Eiectio Ionæ in aridam. v. ult.*
-VErùm DOMINUS præparavit piscem magnum, ad absorbendum Ionam: fuitque Ionah in visceribus piscis, tres dies et tres noctes.
-2. Tum oravit Ionah ad DOMINUM DEUM suum, è visceribus piscis:
-3. Dixitque, clamavi ex angustia, (quæ) mihi, ad DOMINUM, qui respondit mihi: è ventre inferni vociferatus
+Tum oravit Ionah ad DOMINUM DEUM suum, è visceribus piscis:
+2. Dixitque, clamavi ex angustia, (quæ) mihi, ad DOMINUM, qui respondit mihi: è ventre inferni vociferatus
 <!-- p. 264 | phys 1160 | good -->
 sum, (ac) exaudivisti vocem meam.
-4. Proieceras quidem me (in) profunditatem, in cor usque marium, et flumen circumdederat me; omnes fluctus Tui et undæ Tuæ super me transiverant:
-5. Adeò ut ego dixerim; expulsus sum à-coram oculis Tuis: sed tamen (iam) addam respicere ad templum Sanctitatis Tuæ.
-6. Circumdederant me aquæ usque ad animam, abyssus circumcinxerat me: alga alligata (erat) capiti meo.
-7. Ad excisiones montium descenderam; terræ vectes super me (erant) in æternum: nihilominus adscendere fecisti è foveâ vitam meam, ô DOMINE, DEUS mi.
-8. Quum deficeret super me anima mea, DOMINI recordatus sum; venitque ad Te oratio mea, ad templum usque Sanctitatis Tuæ.
-9. Observantes vanitates falsitatis, misericordiam suam derelinquent.
-10. Ego verò cum voce confessionis sacrificabo Tibi; quod vovi, exsolvam; salutem (esse) DOMINI.
-11. Dixit verò DOMINUS pisci, ut exspueret Ionam in aridam.
+3. Proieceras quidem me (in) profunditatem, in cor usque marium, et flumen circumdederat me; omnes fluctus Tui et undæ Tuæ super me transiverant:
+4. Adeò ut ego dixerim; expulsus sum à-coram oculis Tuis: sed tamen (iam) addam respicere ad templum Sanctitatis Tuæ.
+5. Circumdederant me aquæ usque ad animam, abyssus circumcinxerat me: alga alligata (erat) capiti meo.
+6. Ad excisiones montium descenderam; terræ vectes super me (erant) in æternum: nihilominus adscendere fecisti è foveâ vitam meam, ô DOMINE, DEUS mi.
+7. Quum deficeret super me anima mea, DOMINI recordatus sum; venitque ad Te oratio mea, ad templum usque Sanctitatis Tuæ.
+8. Observantes vanitates falsitatis, misericordiam suam derelinquent.
+9. Ego verò cum voce confessionis sacrificabo Tibi; quod vovi, exsolvam; salutem (esse) DOMINI.
+10. Dixit verò DOMINUS pisci, ut exspueret Ionam in aridam.
 
 ## CAP. III.
 *Quatuor huius Capitis partes sunt. I. Iteratum super Nineve mandatum DOMINI ad Ionam. v. 1. 2. II. Ionæ paritio et Concio in Nineve. v. 3. 4. III. Ninevitarum cum Rege suo pœnitentia. à v. 5. IV. DOMINI acceptatio et condonatio. v. ult.*

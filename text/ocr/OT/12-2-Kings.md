@@ -239,7 +239,8 @@ nos (simus;) ideò exiverunt è castris, ut occultarent se in agro, dicendo; si 
 16. Tùm exivit populus, et spoliarunt castra Syrorum: venitque Seah similæ pro siclo, et duæ Seæ hordeorum pro siclo, iuxta verbum DOMINI.
 17. Rex autem constituerat Principem tertianum, super cuius manu nitebatur, super portam: sed conculcarunt eum populus in porta, ut mortuus sit: sicut locutus erat vir DEI, qui locutus est, cum descenderet Rex ad ipsum.
 18. Factum, inquam, est, sicut locutus erat vir DEI ad Regem, dicendo; duæ Seæ hordeorum pro siclo, et Seah similæ pro siclo venibit, iuxta tempus hoc cras in porta Samariæ.
-19. Cumque responderet Princeps tertianus viro DEI, diceretque; Ecce, (si) DOMINUS faciens (sit) fenestras in cœlis, num futurum esset iuxta verbum hoc? dixit; Ecce, tu videns (eris) oculis tuis, sed inde non comedes. Factum itaque illi est sic: nam conculcarunt eum populus in porta, ut mortuus sit.
+19. Cumque responderet Princeps tertianus viro DEI, diceretque; Ecce, (si) DOMINUS faciens (sit) fenestras in cœlis, num futurum esset iuxta verbum hoc? dixit; Ecce, tu videns (eris) oculis tuis, sed inde non comedes.
+20. Factum itaque illi est sic: nam conculcarunt eum populus in porta, ut mortuus sit.
 
 ## CAP. IIX.
 *Elischa I. Schunammitidem cum filio revivificato peregrinari iubet, ob famem, quam prædixit, septennem. à v. 1. Post quos annos II. illa cum filio reversa omnia bona et agros à Rege israëlis, ob narratum à Gechasio revivificationis miraculum, recipit. à v. 3. Elischa III. Damascum veniens et à Benhadado de morbo interrogatus, Benhadadi mortem, regnum Chasaëli prædicit tristissimus ob futura israëlis inde mala. à v. 7. IV. In regno Iehuda Iehoramus impius succedit Patri pio Iehoshaphato. à v. 17. à quo ideò defecit Edom. à v. 20. Ei V. succedit mortuo æquè impius filius Achasiah: qui cum Ioramo Rege israëlis in bellum contrà Chasaëlem Syrum egressus, eum ex vulneribus decumbentem in isreele etiam visitavit infeliciter à v. 25.*
@@ -387,33 +388,33 @@ domum DOMINI, et pepigit cum iis fœdus, ac adiuravit eos in domo DOMINI, et ost
 18. Deinde venerunt omnis populus terræ (in) domum Baalis, et destruxerunt eam; altaria eius et imagines eius fregerunt probè; Mattanem autem Sacerdotem Baalis interfecerunt ante altaria. Posuit autem Sacerdos præfecturas super domum DOMINI.
 19. Posteà accepit Principes centuriarum, et primarios (milites,) et satellites, et omnem populum terræ, deduxeruntque Regem è domo DOMINI, ac venerunt via portæ satellitum (in) domum Regis, ubi sedit super throno Regum.
 20. Lætatus verò est omnis populus terræ, et urbs pacata fuit: at Athaliam occiderant gladio (apud) domum Regis.
+21. Filius septem annorum Iehoaschus, cùm regnaret.
 <!-- p. 524 | phys 548 | good -->
 ## CAP. XII.
 *Iehoaschus I. puer septennis benè vivit et regnat, duce Iehoiada Sacerdote. à v. 1. II. Inprimis per Sacerdotes pro reparandi templi rupturis pecuniam colligit et erogat. v. 5. 6. Et III. ob illorum segnitiem aliter disponit. à v. 7. relictis tamen Sacerdotibus, quæ ipsis competebant. v. 17. Sed IV. impius tandem factus partim à Chaiaële Syro gravi exactione mulctatur. v. 18. 19. Partim V. à servis occiditur, succedente Amaziah filio. à v. 20.*
-Filius septem annorum Iehoaschus, cùm regnaret.
-2. In anno septimo Iehu, Rex factus est Iehoaschus, et quadraginta annos regnavit in Hierosolyma: nomen autem matris eius Zibiah de Beer-Scheba.
-3. Fecit autem Iehoaschus bonum in oculis DOMINI omnibus diebus suis, quibus docuit eum Iehoiada Sacerdos.
-4. Excelsa tantùm non cessarunt: adhuc populus sacrificantes (erant) et suffientes in excelsis.
-5. Cæterùm dixit Iehoaschus ad Sacerdotes; omne argentum sanctificatorum, quod adferetur (ad) domum DOMINI, (tanquam) argentum usuarium; (quoad) virum, cuius æstimatio (erit) argentum animarum: omne (etiam) argentum, quod ascenderit super cor viri, ad adferendum (in) domum DOMINI;
-6. Accipient sibi Sacerdotes, vir à noto suo: iidemque firment rupturam domus, quoad omne, ubi invenietur ruptura.
-7. Factum verò est in anno vigesimo et tertio, annorum, (qui) Regi Iehoascho; non firmarunt Sacerdotes rupturam domus.
-8. Quare vocavit Rex Iehoaschus Iehoiadam Sacerdotem, et Sacerdotes, dixitque ad eos; Quare vos non (estis) firmantes rupturam domus? Iam itaque ne accipite argentum à-cum notis vestris; quia pro ruptura domus daturi sitis illud.
-9. Acquieverunt autem Sacerdotes; ut non acciperent argentum à-cum populo, neque firmarent rupturam domus.
-10. Contrà sumsit Iehoiada Sacerdos arcam unius, ac perforavit foramen in ianua eius; posuitque eam iuxta altare ad dextram, si intrat vir (in) domum DOMINI; posuerunt autem eò Sacerdotes, custodes liminis, omne argentum, adductum (in) domum DOMINI.
-11. Factum autem est; quando viderunt, quòd multum argentum in arca, ascendit scriba Regis, et Sacerdos magnus, et colligarunt ac numerarunt argentum, inventum (in) domo DOMINI.
-12. Deinde dederunt argentum destinatum super manus facientium opus, præfecti (in) domo DOMINI; expenderuntque illud fabris ligni, et ædificantibus, laborantibus (in) domo DOMINI.
-13. Item cæmentariis et excisoribus lapidum; ac ad emendum ligna et lapides excisionis, ad firmandam rupturam domus DOMINI: et in omne, quod expendendum erat pro domo ad firmandum.
-14. Verùm non fiebant (in) domo DOMINI, pelves argenti, psalteria, crateres, tubæ, ulla vasa auri, et (ulla) vasa argenti, ex argento, adducto (in) domum DOMINI:
-15. Sed (tantùm) facientibus opus dederunt illud, ut firmarent eo domum DOMINI.
-16. Neque rationes inierunt cum viris, in quorum manum dederunt argentum, ut darent facientibus opus: sed in veritate illi (erant) facientes.
-17. Argentum (tamen) sacrificii pro reatu,
+In anno septimo Iehu, Rex factus est Iehoaschus, et quadraginta annos regnavit in Hierosolyma: nomen autem matris eius Zibiah de Beer-Scheba.
+2. Fecit autem Iehoaschus bonum in oculis DOMINI omnibus diebus suis, quibus docuit eum Iehoiada Sacerdos.
+3. Excelsa tantùm non cessarunt: adhuc populus sacrificantes (erant) et suffientes in excelsis.
+4. Cæterùm dixit Iehoaschus ad Sacerdotes; omne argentum sanctificatorum, quod adferetur (ad) domum DOMINI, (tanquam) argentum usuarium; (quoad) virum, cuius æstimatio (erit) argentum animarum: omne (etiam) argentum, quod ascenderit super cor viri, ad adferendum (in) domum DOMINI;
+5. Accipient sibi Sacerdotes, vir à noto suo: iidemque firment rupturam domus, quoad omne, ubi invenietur ruptura.
+6. Factum verò est in anno vigesimo et tertio, annorum, (qui) Regi Iehoascho; non firmarunt Sacerdotes rupturam domus.
+7. Quare vocavit Rex Iehoaschus Iehoiadam Sacerdotem, et Sacerdotes, dixitque ad eos; Quare vos non (estis) firmantes rupturam domus? Iam itaque ne accipite argentum à-cum notis vestris; quia pro ruptura domus daturi sitis illud.
+8. Acquieverunt autem Sacerdotes; ut non acciperent argentum à-cum populo, neque firmarent rupturam domus.
+9. Contrà sumsit Iehoiada Sacerdos arcam unius, ac perforavit foramen in ianua eius; posuitque eam iuxta altare ad dextram, si intrat vir (in) domum DOMINI; posuerunt autem eò Sacerdotes, custodes liminis, omne argentum, adductum (in) domum DOMINI.
+10. Factum autem est; quando viderunt, quòd multum argentum in arca, ascendit scriba Regis, et Sacerdos magnus, et colligarunt ac numerarunt argentum, inventum (in) domo DOMINI.
+11. Deinde dederunt argentum destinatum super manus facientium opus, præfecti (in) domo DOMINI; expenderuntque illud fabris ligni, et ædificantibus, laborantibus (in) domo DOMINI.
+12. Item cæmentariis et excisoribus lapidum; ac ad emendum ligna et lapides excisionis, ad firmandam rupturam domus DOMINI: et in omne, quod expendendum erat pro domo ad firmandum.
+13. Verùm non fiebant (in) domo DOMINI, pelves argenti, psalteria, crateres, tubæ, ulla vasa auri, et (ulla) vasa argenti, ex argento, adducto (in) domum DOMINI:
+14. Sed (tantùm) facientibus opus dederunt illud, ut firmarent eo domum DOMINI.
+15. Neque rationes inierunt cum viris, in quorum manum dederunt argentum, ut darent facientibus opus: sed in veritate illi (erant) facientes.
+16. Argentum (tamen) sacrificii pro reatu,
 <!-- p. 525 | phys 549 | good -->
 reatu, et argentum sacrificiorum pro peccatis non adductum est (in) domum DOMINI: Sacerdotibus fuerunt.
-18. Tunc ascendit Chasaël, Rex Syriæ, et pugnavit adversus Gath, cepitque eam: ac posuit Chasaël facies suas ad ascendendum contra Hierosolymam.
-19. Sumsit itaque Iehoaschus, Rex Iehudæ, omnia sanctificata, quæ sanctificaverant Iehoschaphatus, et Iehoramus, et Achasiah, Patres ipsius, Reges Iehudæ, et sua sanctificata, et omne aurum, inventum in thesauris domus DOMINI, et domus Regis; misitque Chasaëli, Regi Syriæ: qui ascendit à-contra Hierosolymam.
-20. (Quod) verò (ad) reliquum verborum Ioaschi, et omne, quod fecit; nonne hæc scripta (sunt) super libro verborum dierum, (qui) Regibus Iehudæ?
-21. Insurrexerunt verò servi eius, et coniurarunt coniurationem: ac percusserunt Ioaschum (in) domo Millo, quæ descendit (ad) Sillam.
-22. Nimirum Iosacharus, filius Schimeathæ, et Iehosabadus, filius Schomeri servi eius, percusserunt eum, ut moreretur: sepeliverunt autem eum cum Patribus eius in urbe Davidis: ac regnavit Amaziah, filius eius, loco eius.
+17. Tunc ascendit Chasaël, Rex Syriæ, et pugnavit adversus Gath, cepitque eam: ac posuit Chasaël facies suas ad ascendendum contra Hierosolymam.
+18. Sumsit itaque Iehoaschus, Rex Iehudæ, omnia sanctificata, quæ sanctificaverant Iehoschaphatus, et Iehoramus, et Achasiah, Patres ipsius, Reges Iehudæ, et sua sanctificata, et omne aurum, inventum in thesauris domus DOMINI, et domus Regis; misitque Chasaëli, Regi Syriæ: qui ascendit à-contra Hierosolymam.
+19. (Quod) verò (ad) reliquum verborum Ioaschi, et omne, quod fecit; nonne hæc scripta (sunt) super libro verborum dierum, (qui) Regibus Iehudæ?
+20. Insurrexerunt verò servi eius, et coniurarunt coniurationem: ac percusserunt Ioaschum (in) domo Millo, quæ descendit (ad) Sillam.
+21. Nimirum Iosacharus, filius Schimeathæ, et Iehosabadus, filius Schomeri servi eius, percusserunt eum, ut moreretur: sepeliverunt autem eum cum Patribus eius in urbe Davidis: ac regnavit Amaziah, filius eius, loco eius.
 
 ## CAP. XIII.
 *Iehoachasus I. filius Iehu regnat in israële impiè. v. 1. 2. Unde II. à DOMINO in manus Chasaëlis Syri traditur, et DOMINUM deprecatus vix servatur. à v. 3. Donec III. moritur, et filio Iehoascho regnum relinquit. à v. 8. Qui IV. æquè malum in oculis DOMINI facit: et ita moritur. à v. 10. Eliia tamen V. ægrotus, et à Rege Ioascho tristi visitatus, huic victorias contra Syros prædicit, et moritur. à v. 14. Post cuius VI. mortem mortuus in sepulchrum eius coniectus reviviscit. à v. 20. Et Rex VII. Ioaschus prædictas victorias de Syris obtinet. à v. 22.*

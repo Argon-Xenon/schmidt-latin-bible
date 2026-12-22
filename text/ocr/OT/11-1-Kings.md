@@ -177,45 +177,45 @@ FUit itaque Rex Schélomoh Rex super universum israëlem.
 18. Schimei, filius Elæ, in Biniamine.
 19. Geber, filius Uri, in terra Gileadis (reliqua, nimirum) terra Sichonis, Regis Emoræi, et Ogi, Regis Baschanis; præfectus enim unus, qui (erat) in terra hac.
 20. Iehudah (autem) et israël (erant) multi, sicut arena, quæ iuxta mare (est,) quoad multitudinem; comedentes et bibentes, et læti.
+21. Prætereà Schelomoh fuit dominans in omnia regna à fluvio (Euphrate, ad) terram Philisthæorum, et usque ad terminum Ægypti: (erantque) afferentes munus, et servientes Schelomoni omnibus diebus vitæ eius.
+22. Fuit autem cibus Schelomonis in dies singulos; triginta cori similæ, et sexaginta cori farinæ:
+23. Decem boves saginati, et viginti boves pascui: et centum pecudes; præter cervum, et capream, et damam, et gallos sylvestres saginatos.
+<!-- p. 467 | phys 491 | good -->
+24. Dominans enim ille (erat) in omnem transitum (citeriorem) fluvii (Euphratis,) à Thiphsach usque Gazam; in omnes Reges transitus (istius) fluvii (Euphratis:) paxque fuit illi ab omnibus transitibus eius à circuitu.
+25. Unde habitavit Iehudah et israël in securitate, vir sub vite suâ, et sub ficu sua, à Dane usque ad Beer-schebam, omnibus diebus Schelomonis.
+26. Fuerunt etiam Schelomoni quadraginta millia præsepium equorum pro curribus ipsius: et duodecim millia equitum.
+27. Cæterùm sustentarunt præfecti isti (non tantùm) Regem Schelomonem, et omnem accedentem ad mensam Regis Schelomonis, singuli mense suo, (ut) non deesse facerent verbum:
+28. (Sed) et hordea, ac paleam equis et mulis attulerunt ad locum, ubi erant; vir iuxta præscriptum suum.
+29. Porrò dedit DEUS sapientiam Schelomoni, et intelligentiam multam valdè; et amplitudinem cordis, sicut arenam, quæ ad litus maris.
+30. Multiplicata namque est sapientia Schelomonis præ sapientia omnium filiorum orientis, et præ omni sapientia Ægyptiorum:
+31. Adeò ut sapiens fuerit præ omnibus hominibus, præ Ethane Esrachita, et Hemane, et Kalkole, et Dardao, filiis Macholis: unde fuit nomen eius (celebre) inter omnes gentes circumcirca.
+32. Locutus autem est tria millia proverbiorum; at canticum eius fuit quinque et mille.
+33. Insuper locutus est de lignis à cedro, quæ in Libano, usque ad hyssopum, quæ exiens in pariete: locutus etiam est de bestia, et de ave, et de reptili, et de piscibus.
+34. Ideò venerunt ex omnibus populis, ad audiendum sapientiam Schelomonis, à - cum omnibus Regibus terræ, qui audiverunt de sapientia eius.
 
 ## CAP. V.
 *Commendatur I. Regnum Schelomonis, tùm (1) ab amplitudine. v. 1. 4. tùm (2) à magnificentiâ cibi quotidiani. v. 2. 3. tùm (3) à pacis securitate. v. 5. tùm (4) à multitudine equitum, curruum et equorum. v. 6. tùm (5) à sustentationis menstrua ordinatione pro hominibus et bestiis. v. 7. 8. Ipsa II. laudatur inprimis Schelomonis sapientia supra omnes Reges et sapientes ubique celebrata, cum scriptis eius. à v. 9. III. Unde ipsi etiam Chiramus, Rex Tyri, gratulatus per Legatos est. v. 15. A quo IV. petit cedros ad ædificandum domum DOMINI, et pro dato in singulos annos cibo, obtinet cum pace et fœdere. à v. 16. Mox V. Schelomoh opus aggrediens tributum israëli et præfectos constituit. à v. 27.*
-Prætereà Schelomoh fuit dominans in omnia regna à fluvio (Euphrate, ad) terram Philisthæorum, et usque ad terminum Ægypti: (erantque) afferentes munus, et servientes Schelomoni omnibus diebus vitæ eius.
-2. Fuit autem cibus Schelomonis in dies singulos; triginta cori similæ, et sexaginta cori farinæ:
-3. Decem boves saginati, et viginti boves pascui: et centum pecudes; præter cervum, et capream, et damam, et gallos sylvestres saginatos.
-<!-- p. 467 | phys 491 | good -->
-4. Dominans enim ille (erat) in omnem transitum (citeriorem) fluvii (Euphratis,) à Thiphsach usque Gazam; in omnes Reges transitus (istius) fluvii (Euphratis:) paxque fuit illi ab omnibus transitibus eius à circuitu.
-5. Unde habitavit Iehudah et israël in securitate, vir sub vite suâ, et sub ficu sua, à Dane usque ad Beer-schebam, omnibus diebus Schelomonis.
-6. Fuerunt etiam Schelomoni quadraginta millia præsepium equorum pro curribus ipsius: et duodecim millia equitum.
-7. Cæterùm sustentarunt præfecti isti (non tantùm) Regem Schelomonem, et omnem accedentem ad mensam Regis Schelomonis, singuli mense suo, (ut) non deesse facerent verbum:
-8. (Sed) et hordea, ac paleam equis et mulis attulerunt ad locum, ubi erant; vir iuxta præscriptum suum.
-9. Porrò dedit DEUS sapientiam Schelomoni, et intelligentiam multam valdè; et amplitudinem cordis, sicut arenam, quæ ad litus maris.
-10. Multiplicata namque est sapientia Schelomonis præ sapientia omnium filiorum orientis, et præ omni sapientia Ægyptiorum:
-11. Adeò ut sapiens fuerit præ omnibus hominibus, præ Ethane Esrachita, et Hemane, et Kalkole, et Dardao, filiis Macholis: unde fuit nomen eius (celebre) inter omnes gentes circumcirca.
-12. Locutus autem est tria millia proverbiorum; at canticum eius fuit quinque et mille.
-13. Insuper locutus est de lignis à cedro, quæ in Libano, usque ad hyssopum, quæ exiens in pariete: locutus etiam est de bestia, et de ave, et de reptili, et de piscibus.
-14. Ideò venerunt ex omnibus populis, ad audiendum sapientiam Schelomonis, à - cum omnibus Regibus terræ, qui audiverunt de sapientia eius.
-15. Cæterùm misit Chiramus, Rex Tyri, servos suos ad Schelomonem; quia audivit, quòd ipsum unxissent in Regem loco Patris eius: fuit namque amicus Chiramus Davidi omnibus diebus.
-16. Misit verò (vicissim) Schelomoh ad Chiramum, dicendo;
-17. Tu novisti Davidem Patrem meum, quòd non potuerit ædificare domum Nomini DOMINI, DEI sui, propter bellum, quo circumdederunt eum, donec dedit DOMINUS eos sub volas pedis eius:
-18. Iam verò quietem dedit DOMINUS, DEUS meus, mihi à circuitu; non (est) adversarius, neque plaga mala.
-19. Unde, ecce, ego dicens (sum,) ad ædificandum domum Nomini DOMINI, DEI mei: quemadmodum locutus est DOMINUS ad Davidem, Patrem meum, dicendo; Filius tuus quem dabo in locum tui super thronum tuum, hic (inquam) ædificabit domum Nomini Meo.
-20. Quare præcipe, ut excidant mihi cedros è Libano: ubi servi mei erunt cum servis tuis, mercedemque servorum tuorum dabo tibi, secundùm omne, quod dixeris: quoniam tu nosti, quòd non (sit) inter nos vir peritus excidendi ligna, sicut Zidonii (sunt.)
-21. Factum autem est: quum audivit Chiramus verba Schelomonis, lætatus est valdè; dixitque; Benedictus DOMINUS hodiè, qui dedit Davidi filium sapientem super populum multum hunc.
-22. Ideò misit Chiramus ad Schelomonem, dicendo; Audivi (id,) propter
+Cæterùm misit Chiramus, Rex Tyri, servos suos ad Schelomonem; quia audivit, quòd ipsum unxissent in Regem loco Patris eius: fuit namque amicus Chiramus Davidi omnibus diebus.
+2. Misit verò (vicissim) Schelomoh ad Chiramum, dicendo;
+3. Tu novisti Davidem Patrem meum, quòd non potuerit ædificare domum Nomini DOMINI, DEI sui, propter bellum, quo circumdederunt eum, donec dedit DOMINUS eos sub volas pedis eius:
+4. Iam verò quietem dedit DOMINUS, DEUS meus, mihi à circuitu; non (est) adversarius, neque plaga mala.
+5. Unde, ecce, ego dicens (sum,) ad ædificandum domum Nomini DOMINI, DEI mei: quemadmodum locutus est DOMINUS ad Davidem, Patrem meum, dicendo; Filius tuus quem dabo in locum tui super thronum tuum, hic (inquam) ædificabit domum Nomini Meo.
+6. Quare præcipe, ut excidant mihi cedros è Libano: ubi servi mei erunt cum servis tuis, mercedemque servorum tuorum dabo tibi, secundùm omne, quod dixeris: quoniam tu nosti, quòd non (sit) inter nos vir peritus excidendi ligna, sicut Zidonii (sunt.)
+7. Factum autem est: quum audivit Chiramus verba Schelomonis, lætatus est valdè; dixitque; Benedictus DOMINUS hodiè, qui dedit Davidi filium sapientem super populum multum hunc.
+8. Ideò misit Chiramus ad Schelomonem, dicendo; Audivi (id,) propter
 <!-- p. 468 | phys 492 | good -->
 quod misisti ad me: ego faciam omne desiderium tuum, quantum ad ligna cedrorum, et quantum ad ligna abietum.
-23. Servi mei descendere facient ex Libano ad mare; egoque ponam illa rates in mari usque ad locum, de quo miseris ad me; ibique dispergam ea; tu verò auferes: sed tu facies (etiam) desiderium meum, ut des panem domui meæ.
-24. Fuit itaque Chiramus dans Schelomoni ligna cedrorum et ligna abietum, (iuxta) omne desiderium eius.
-25. At Schelomoh dedit Chiramo viginti millia cori triticorum, (in) cibum domui eius; et viginti coros olei contusi: sic dedit Schelomoh (de) anno in annum.
-26. DOMINUS verò dedit sapientiam Schelomoni, sicut locutus erat illi: fuitque pax inter Chiramum et inter Schelomonem: fœdus enim pepigerunt ambo.
+9. Servi mei descendere facient ex Libano ad mare; egoque ponam illa rates in mari usque ad locum, de quo miseris ad me; ibique dispergam ea; tu verò auferes: sed tu facies (etiam) desiderium meum, ut des panem domui meæ.
+10. Fuit itaque Chiramus dans Schelomoni ligna cedrorum et ligna abietum, (iuxta) omne desiderium eius.
+11. At Schelomoh dedit Chiramo viginti millia cori triticorum, (in) cibum domui eius; et viginti coros olei contusi: sic dedit Schelomoh (de) anno in annum.
+12. DOMINUS verò dedit sapientiam Schelomoni, sicut locutus erat illi: fuitque pax inter Chiramum et inter Schelomonem: fœdus enim pepigerunt ambo.
 
-27. Sustulit autem Rex Schelomoh tributum ex universo Israële: fuitque tributum hoc, tricies mille viri.
-28. Ac misit eos in Libanum; decem millia in mensem per vices: (per) mensem fuerunt in Libano, (per) duos menses in domo suâ: Adoniram autem (erat) super tributum hoc.
-29. Insuper fuerunt Schelomoni septuaginta millia portantium onus: et octoginta millia excisorum in monte.
-30. Præter principes præfectorum à Schelomone, qui super opus: (nempe) tria millia et trecenti, qui dominantes in populum, facientes opus.
-31. Prætereà præcepit Rex, ut abstulerint lapides magnos, lapides præstantes, ad fundandum domum, lapides excisionis.
-32. Dedolarunt etiam architecti Schelomonis, et architecti Chiromi, et Giblæi (artifices;) præpararuntque ligna et lapides ad ædificandum domum.
+13. Sustulit autem Rex Schelomoh tributum ex universo Israële: fuitque tributum hoc, tricies mille viri.
+14. Ac misit eos in Libanum; decem millia in mensem per vices: (per) mensem fuerunt in Libano, (per) duos menses in domo suâ: Adoniram autem (erat) super tributum hoc.
+15. Insuper fuerunt Schelomoni septuaginta millia portantium onus: et octoginta millia excisorum in monte.
+16. Præter principes præfectorum à Schelomone, qui super opus: (nempe) tria millia et trecenti, qui dominantes in populum, facientes opus.
+17. Prætereà præcepit Rex, ut abstulerint lapides magnos, lapides præstantes, ad fundandum domum, lapides excisionis.
+18. Dedolarunt etiam architecti Schelomonis, et architecti Chiromi, et Giblæi (artifices;) præpararuntque ligna et lapides ad ædificandum domum.
 
 ## CAP. VI.
 *Est in hoc Capite I. Tempus cœpti et absoluti Templi. v. 1. 37. 38. II. Structura domus, cum atrio, fenestris, substructionibus, earumque ostiis et cochleis, obtectione trabium; et totius domus substructione à v. 2. A DEO approbata cum admonitione et promissione. à v. 11. III. Ædificatio parietum, Sancti Sanctorum, Sancti, altaris ante adytum; quæ omnia auro obducta. à v. 15. IV. Factura Cheruborum duorum. à v. 23. V. Parietum, soli, ostiorum foriumque structura et ornatus. à v. 29. Tandem VI. Atrii ædificatio. v. 36.*
@@ -994,16 +994,15 @@ et omne, quod fecit, et domum eboris, quam ædificavit, et omnes urbes, quas æd
 40. Sic cubuit Achabus cum Patribus suis: regnavit autem Achasiah, filius eius, loco eius.
 41. At Iehoschaphatus, filius Asæ, regnavit super Iehudam: in anno quarto, (qui) Achabo, Regi Israëlis.
 42. Iehoschaphatus (hic fuit) filius triginta et quinque annorum, cùm Rex factus est; et viginti quinque annis regnavit in Hierosolyma: nomenque matris eius Asubah, filia Schilchii.
-43. Ambulavit autem in omni via Asæ, Patris sui: non recessit ab ea, faciendo bonum in oculis DOMINI.
-44. Tantummodò excelsa non remota sunt: adhuc populus (erant) sacrificantes et suffientes in excelsis.
-45. Pacem quoque coluit Iehoschaphatus cum Rege Israëlis.
-46. Reliquum verò verborum Iehoschaphati, et potentiam eius, quam acquisivit, et quâ bella gessit, (quod attinet;) nonne hæc scripta (sunt) super libro verborum dierum, (qui est) Regibus Iehudæ?
-47. Reliquum tamen cinædorum, quod relictum est in diebus Asæ, Patris eius, expurgavit è terra.
-48. Tunc Rex non (erat) in Edomo; (sed) vicarius Regis.
-49. Iehoschaphatus (insuper) fecit naves Tharschischi, ut abirent in Ophirem ob aurum: sed non abierunt; fractæ enim sunt naves in Ezion-Geber.
-50. Tunc dixit Achasiah, filius Achabi, ad Iehoschaphatum; eant servi mei cum servis tuis in navibus: sed noluit Iehoschaphatus.
-51. Posteà cubuit Iehoschaphatus cum Patribus suis, sepultusque est cum Patribus suis, in urbe Davidis Patris sui: regnavit autem Iehoramus filius eius, loco eius.
-52. Achasiahu, filius Achabi, regnavit super Israëlem in Samaria, in anno septimo decimo, (qui) Iehoschaphato, Regi Iehudæ: regnavitque super Israëlem biennium.
-53. Fecit autem malum in oculis DOMINI: ambulavit enim in via Patris sui, et in via matris suæ, et in via Ierobeami, filii Nebati, qui peccare fecit Israëlem.
-54. Inprimis servivit Baali, et incurvavit se illi: et ad iram provocavit DOMINUM, DEUM Israëlis, iuxta omne, quod fecit Pater eius.
+43. Ambulavit autem in omni via Asæ, Patris sui: non recessit ab ea, faciendo bonum in oculis DOMINI. Tantummodò excelsa non remota sunt: adhuc populus (erant) sacrificantes et suffientes in excelsis.
+44. Pacem quoque coluit Iehoschaphatus cum Rege Israëlis.
+45. Reliquum verò verborum Iehoschaphati, et potentiam eius, quam acquisivit, et quâ bella gessit, (quod attinet;) nonne hæc scripta (sunt) super libro verborum dierum, (qui est) Regibus Iehudæ?
+46. Reliquum tamen cinædorum, quod relictum est in diebus Asæ, Patris eius, expurgavit è terra.
+47. Tunc Rex non (erat) in Edomo; (sed) vicarius Regis.
+48. Iehoschaphatus (insuper) fecit naves Tharschischi, ut abirent in Ophirem ob aurum: sed non abierunt; fractæ enim sunt naves in Ezion-Geber.
+49. Tunc dixit Achasiah, filius Achabi, ad Iehoschaphatum; eant servi mei cum servis tuis in navibus: sed noluit Iehoschaphatus.
+50. Posteà cubuit Iehoschaphatus cum Patribus suis, sepultusque est cum Patribus suis, in urbe Davidis Patris sui: regnavit autem Iehoramus filius eius, loco eius.
+51. Achasiahu, filius Achabi, regnavit super Israëlem in Samaria, in anno septimo decimo, (qui) Iehoschaphato, Regi Iehudæ: regnavitque super Israëlem biennium.
+52. Fecit autem malum in oculis DOMINI: ambulavit enim in via Patris sui, et in via matris suæ, et in via Ierobeami, filii Nebati, qui peccare fecit Israëlem.
+53. Inprimis servivit Baali, et incurvavit se illi: et ad iram provocavit DOMINUM, DEUM Israëlis, iuxta omne, quod fecit Pater eius.
 

@@ -14,8 +14,9 @@ Domine Omnipotens, DEUS patrum nostrorum, Abrahami, et Isaaci et Iacobi et semin
 10. Incurvatus sum multo vinculo ferreo, ut non possim sursum attollere
 <!-- p. 206 | phys 1402 | good -->
 caput meum, nec mihi est relaxatio, quoniam excitavi iram Tuam et malum coram Te feci, non faciens voluntatem Tuam, et non observans mandata Tua, statuens abominationes et multiplicans offensiones.
-11. Et nunc flecto genu cordis mei precans à Te benignitatem, peccavi Domine, peccavi, et iniquitates meas agnosco.
-12. Quare peto rogans Te, remitte mihi Domine, remitte mihi, ac ne perdas me cum iniquitatibus meis,
+11. Et nunc flecto genu cordis mei precans à Te benignitatem,
+12. peccavi Domine, peccavi, et iniquitates meas agnosco.
+13. Quare peto rogans Te, remitte mihi Domine, remitte mihi, ac ne perdas me cum iniquitatibus meis,
 neque in æternum iratus asserves mala mihi, neque damnes me in infima terræ loca, quia Tu DEUS es, DEUS pœnitentium.
-13. Et in me ostende omnem bonitatem Tuam, quia indignum me salvabis secundùm magnam misericordiam Tuam.
-14. Et laudabo Te semper singulis diebus vitæ meæ, quoniam Te laudat omnis virtus cœlorum, et Tua est gloria in secula seculorum, Amen.
+14. Et in me ostende omnem bonitatem Tuam, quia indignum me salvabis secundùm magnam misericordiam Tuam.
+15. Et laudabo Te semper singulis diebus vitæ meæ, quoniam Te laudat omnis virtus cœlorum, et Tua est gloria in secula seculorum, Amen.

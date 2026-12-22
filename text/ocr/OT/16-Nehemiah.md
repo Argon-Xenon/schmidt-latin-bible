@@ -78,35 +78,35 @@ Surrexit itaque Eliaschib, Sacerdos magnus, et fratres eius Sacerdotes, ædifica
 31. Post eum confirmavit Malkiiah, filius Zorephi, usque ad domum Nethinæorum, et pharmacopœorum, è regione portæ Miphkad, usque ad ascensum (anguli) Pinnah (dicti.)
 32. At inter ascensum (anguli) Pinnæ, (qui est) portæ gregis, confirmarunt conflatores, et pharmacopœi.
 
-33. Cæterùm quum audivit Sanballat, quòd nos ædificaremus murum, excanduit, et ira commotus est valdè; interim irrisit Iudæos:
-34. Et dixit coràm fratribus suis, et exercitu Samaritanorum; dixit inquam; quid Iudæi miseri faciunt? num deponent à se (periculum?) num sacrificabunt? num absolvent hodiè?
-<!-- p. 660 | phys 684 | good -->
-num vivificabunt lapides ex cumulis pulveris, cum combusti sint?
-35. Tobiiah autem Ammonita (erat) apud ipsum, et dicebat; Etiam, quem hi ædificant, si ascendat vulpes, perruperit murum lapidum eorum.
-36. Audi, DEUS noster, quòd facti simus contemtus, et retribue ignominiam eorum super caput eorum: et trade illos contemtui in terra captivitatis.
-37. Nec tegas iniquitatem eorum; et peccatum eorum à-coràm Te ne deleatur: quia indignationem moverunt coràm ædificantibus.
-38. Sic ædificavimus murum, et cohæsit totus murus usque ad dimidium eius: fuitque cor populo ad faciendum (reliquum.)
-
 ## CAP. IV.
 *Sanballat I. Et socii contra Iudæos murum Hierosolymæ ædificantes coniurant. v. 1. 2. Contra quos II. Nechemia cum suis orat et excubias constituit. v. 3. III. Cum Iehudah laboris impatiens, hostes insidiantes, Iudæi exteri avocantes sunt: Nechemiah contra populum armat, disponit, opus urget, ipse cum suis diu noctuque vigilat; atque sic hostium consilium irritum facit. à v 4.*
-Sed factum est; quum audivit Sanballat, et Tobiiah, et Arabes, et Ammonitæ, et Aschdodæi, quòd ascendisset sanitas muris Hierosolymæ: [quia cœperunt perrupta obstrui,] excanduit ipsis (ira) valdè.
-2. Ideò coniurarunt omnes simul, ut venirent ad oppugnandum Hierosolymam, et ad faciendum ei impedimentum.
-3. Sed oravimus ad DEUM nostrum: et constituimus excubias adversus illos diu noctuque, propter illos.
-4. Tùm dixit Iehudah; debilitatæ sunt vires baiuli, pulvisque multus (est:) ideò nos non poterimus ædificare murum.
-5. Contra dixerunt hostes nostri; non cognoscent, neque videbunt, donec venerimus in medium eorum, occiderimusque eos: atque sic cessare faciemus opus.
-6. Sed factum est; cùm venirent Iudæi, habitantes apud illos, dicerentque nobis decem vicibus; ex omnibus locis quin revertimini ad nos:
-7. Constitui ab inferioribus (partibus) loci, (qui) post murum (erat,) in arduis locis; constitui, inquam, populum, iuxta familias, cum gladiis suis, hastis suis, et arcubus suis;
-8. Lustravique, et steti, atque dixi ad nobiles, et ad antistites, et ad reliquum populum; ne timeatis ab iis: ADONAI (Domini) magni et terribilis mementote, et pugnate pro fratribus vestris, filiis vestris, et filiabus vestris, uxoribus vestris et domibus vestris.
-9. Itaque factum est; quum audiverunt hostes nostri, quòd notum factum esset nobis, irritum fecit DEUS consilium eorum: reversi autem sumus omnes nos ad murum, vir ad opus suum.
-10. Factum insuper est à die hoc; dimidium puerorum meorum faciebant opus: dimidium autem eorum (manebant) tenentes nimirum hastas, clypeos, et arcus, et loricas: Principes autem (erant); post omnem domum Iehudæ.
-11. Ædificantes in muro, et portantes onus (quod attinet,) qui portabant: unâ manu sua faciebant opus, alterâque tenebant missile.
-12. Sed qui ædificabant, vir gladio suo accincti (erant) super lumbis suis, atque sic ædificabant: qui autem buccina clangebat, apud me (erat.)
-13. Dixi namque ad nobiles, et ad antistites, et ad reliquum populum; Opus multum et latum (est,) unde nos dispersi (sumus) super muro, longinqui vir à fratre suo:
+
+Cæterùm quum audivit Sanballat, quòd nos ædificaremus murum, excanduit, et ira commotus est valdè; interim irrisit Iudæos:
+2. Et dixit coràm fratribus suis, et exercitu Samaritanorum; dixit inquam; quid Iudæi miseri faciunt? num deponent à se (periculum?) num sacrificabunt? num absolvent hodiè?
+<!-- p. 660 | phys 684 | good -->
+num vivificabunt lapides ex cumulis pulveris, cum combusti sint?
+3. Tobiiah autem Ammonita (erat) apud ipsum, et dicebat; Etiam, quem hi ædificant, si ascendat vulpes, perruperit murum lapidum eorum.
+4. Audi, DEUS noster, quòd facti simus contemtus, et retribue ignominiam eorum super caput eorum: et trade illos contemtui in terra captivitatis.
+5. Nec tegas iniquitatem eorum; et peccatum eorum à-coràm Te ne deleatur: quia indignationem moverunt coràm ædificantibus.
+6. Sic ædificavimus murum, et cohæsit totus murus usque ad dimidium eius: fuitque cor populo ad faciendum (reliquum.)
+7. Sed factum est; quum audivit Sanballat, et Tobiiah, et Arabes, et Ammonitæ, et Aschdodæi, quòd ascendisset sanitas muris Hierosolymæ: [quia cœperunt perrupta obstrui,] excanduit ipsis (ira) valdè.
+8. Ideò coniurarunt omnes simul, ut venirent ad oppugnandum Hierosolymam, et ad faciendum ei impedimentum.
+9. Sed oravimus ad DEUM nostrum: et constituimus excubias adversus illos diu noctuque, propter illos.
+10. Tùm dixit Iehudah; debilitatæ sunt vires baiuli, pulvisque multus (est:) ideò nos non poterimus ædificare murum.
+11. Contra dixerunt hostes nostri; non cognoscent, neque videbunt, donec venerimus in medium eorum, occiderimusque eos: atque sic cessare faciemus opus.
+12. Sed factum est; cùm venirent Iudæi, habitantes apud illos, dicerentque nobis decem vicibus; ex omnibus locis quin revertimini ad nos:
+13. Constitui ab inferioribus (partibus) loci, (qui) post murum (erat,) in arduis locis; constitui, inquam, populum, iuxta familias, cum gladiis suis, hastis suis, et arcubus suis;
+14. Lustravique, et steti, atque dixi ad nobiles, et ad antistites, et ad reliquum populum; ne timeatis ab iis: ADONAI (Domini) magni et terribilis mementote, et pugnate pro fratribus vestris, filiis vestris, et filiabus vestris, uxoribus vestris et domibus vestris.
+15. Itaque factum est; quum audiverunt hostes nostri, quòd notum factum esset nobis, irritum fecit DEUS consilium eorum: reversi autem sumus omnes nos ad murum, vir ad opus suum.
+16. Factum insuper est à die hoc; dimidium puerorum meorum faciebant opus: dimidium autem eorum (manebant) tenentes nimirum hastas, clypeos, et arcus, et loricas: Principes autem (erant); post omnem domum Iehudæ.
+17. Ædificantes in muro, et portantes onus (quod attinet,) qui portabant: unâ manu sua faciebant opus, alterâque tenebant missile.
+18. Sed qui ædificabant, vir gladio suo accincti (erant) super lumbis suis, atque sic ædificabant: qui autem buccina clangebat, apud me (erat.)
+19. Dixi namque ad nobiles, et ad antistites, et ad reliquum populum; Opus multum et latum (est,) unde nos dispersi (sumus) super muro, longinqui vir à fratre suo:
 <!-- p. 661 | phys 685 | good -->
-14. Quo (ergò) loco audiveritis vocem buccinæ, eò congregabimini ad nos: DEUS noster pugnabit pro nobis.
-15. Sic itaque nos fecimus opus: at dimidium eorum tenebant hastas, ab ascensu auroræ, usque dum ortæ sunt stellæ.
-16. Insuper tempore isto dixi populo; Vir et puer eius pernoctabunt in medio Hierosolymæ: ut sint nobis noctu custodia, interdiu autem (fiet) opus.
-17. Neque verò ego, et fratres mei, et pueri mei, et viri custodiæ, qui post me (erant;) neque (inquam) nos exuebamus vestes nostras: viro spiculum eius pro aquis (balnei erat.)
+20. Quo (ergò) loco audiveritis vocem buccinæ, eò congregabimini ad nos: DEUS noster pugnabit pro nobis.
+21. Sic itaque nos fecimus opus: at dimidium eorum tenebant hastas, ab ascensu auroræ, usque dum ortæ sunt stellæ.
+22. Insuper tempore isto dixi populo; Vir et puer eius pernoctabunt in medio Hierosolymæ: ut sint nobis noctu custodia, interdiu autem (fiet) opus.
+23. Neque verò ego, et fratres mei, et pueri mei, et viri custodiæ, qui post me (erant;) neque (inquam) nos exuebamus vestes nostras: viro spiculum eius pro aquis (balnei erat.)
 
 ## CAP. V.
 *Populus I. Iudæorum clamat contra divitum usuras et oppressiones. à v. 1. Ideò II. iratus Nechemiah contra nobiles et antistites concionem congregat, eosque reprehendit, et dehortatur. à v. 6. Et III. restitutionem promittentes iuramento suâque maledictione obligat. à v. 12. Ipse IV. Nechemiah duodecim annis præfecturæ suæ nihil à populo exegit; sed maximis suis sumtibus, se, suos et aulam suam sustentavit: à v. 14.*
@@ -302,52 +302,52 @@ miserationes Tuas multas sæpissimè.
 35. Cumque illi in regno eorum, et in bono Tuo multo, quod dedisti illis, et in terra lata atque pingui, quam dedisti coràm illis, non serviverint Tibi, nec reversi sint ab operibus suis malis:
 36. (Ideò) ecce, nos hodiè servi (sumus:) et terram (quod attinet,) quam dedisti Patribus nostris, ad comedendum fructum eius, et bonum eius; ecce, nos servi (sumus) super illâ.
 37. Proventum autem suum multiplicat Regibus; quos posuisti super nos propter peccata nostra; et super corpora nostra dominantur, et super bestias nostras, iuxta placitum suum; nosque in angustia magna (sumus.)
+38. CÆterùm post hoc omne nos pepigimus stabilitatem, et scripsimus: ac super obsignatum, Principes nostri, Levitæ nostri, Sacerdotes nostri (scripserunt.)
 
 ## CAP. X.
 *Universus I populus fœdus super Lege DEI facit, scribit et obsignat. v. 1. Cui II. obsignato subscribunt (1) Principes et Sacerdotes. à v. 2. (2) Levitæ. à v. 10. (3) Capita populi. à v. 15. Populus verò III. in verba eius iurat. à v. 29. IV. Et quidem in specie (1) non contracturos affinitates cum gentibus. v. 31. (2) Sabbatha servaturos. v. 32. (3) daturos tertiam partem Sicli pro Templo. v. 33. 34. (4) adducturos ligna Templo. v. 35. (5) primitias. v. 36. (6) primogenita. v. 37. (7) alia debita cum decimis. à v. 38.*
-CÆterùm post hoc omne nos pepigimus stabilitatem, et scripsimus: ac super obsignatum, Principes nostri, Levitæ nostri, Sacerdotes nostri (scripserunt.)
-2. Inter verò obsignatos (obsignatione se obligantes erant ex Principibus) Nechemiah Thirschatha, filius Chachaliæ, et Zidkiiah:
-3. Seraiah, Asariah, irmeiah:
-4. Paschchur, Amariah, Malkiiah:
-5. Chattusch, Schebaniah, Malluch.
-6. Charim, Meremoth, Obadiah:
-7. Daniiel, Ginnethon, Baruch:
-8. Meschullam, Abiiah, Miiamin:
-9. Maasiah, Bilgai, Schemaiah. [Hi (erant) Sacerdotes.
-10. Levitæ autem;] et Ieschua, filius Asaniæ, Binnui, ex filiis Chenadad, Kadmiel.
+Inter verò obsignatos (obsignatione se obligantes erant ex Principibus) Nechemiah Thirschatha, filius Chachaliæ, et Zidkiiah:
+2. Seraiah, Asariah, irmeiah:
+3. Paschchur, Amariah, Malkiiah:
+4. Chattusch, Schebaniah, Malluch.
+5. Charim, Meremoth, Obadiah:
+6. Daniiel, Ginnethon, Baruch:
+7. Meschullam, Abiiah, Miiamin:
+8. Maasiah, Bilgai, Schemaiah. [Hi (erant) Sacerdotes.
+9. Levitæ autem;] et Ieschua, filius Asaniæ, Binnui, ex filiis Chenadad, Kadmiel.
 <!-- p. 670 | phys 694 | good -->
-11. Quorum fratres: Schebaniah, Hodiiah, Kelita, Pelaiah, Chanan:
-12. Micha, Rechob, Chaschabiah:
-13. Saccur, Scherebiah, Schebaniah:
-14. Hodiiah, Bani, Beninu.
-15. Capita (verò) populi: Parosch, Pachath-Moab, Elam, Satthu, Bani:
-16. Bunni, Asgad, Bebai:
-17. Adoniiah, Bigvai, Adin:
-18. Ater, Chiskiiah, Assur:
-19. Hodiiah, Chaschum, Bezai:
-20. Chariph, Anathoth, Nebai:
-21. Magpiasch, Meschullam, Chesir:
-22. Meschesabeel, Zadok, Iaddua:
-23. Pelatiah, Chanan, Anaiah:
-24. Hoschea, Chananiah, Chaschub:
-25. Hallochesch, Pilcha, Schobek:
-26. Rechum, Chaschabnah, Maaseiah:
-27. Et Achiiah, Chanan, Anan.
-28. Malluch, Charim, Baanah.
+10. Quorum fratres: Schebaniah, Hodiiah, Kelita, Pelaiah, Chanan:
+11. Micha, Rechob, Chaschabiah:
+12. Saccur, Scherebiah, Schebaniah:
+13. Hodiiah, Bani, Beninu.
+14. Capita (verò) populi: Parosch, Pachath-Moab, Elam, Satthu, Bani:
+15. Bunni, Asgad, Bebai:
+16. Adoniiah, Bigvai, Adin:
+17. Ater, Chiskiiah, Assur:
+18. Hodiiah, Chaschum, Bezai:
+19. Chariph, Anathoth, Nebai:
+20. Magpiasch, Meschullam, Chesir:
+21. Meschesabeel, Zadok, Iaddua:
+22. Pelatiah, Chanan, Anaiah:
+23. Hoschea, Chananiah, Chaschub:
+24. Hallochesch, Pilcha, Schobek:
+25. Rechum, Chaschabnah, Maaseiah:
+26. Et Achiiah, Chanan, Anan.
+27. Malluch, Charim, Baanah.
 
-29. Reliquus autem populus, Sacerdotes, Levitæ, Ianitores, Cantores, Nethinæi, et omnis separatus ex populis terrarum ad Legem DEI, uxores eorum, filii eorum, et filiæ eorum, omnis (inquam) qui sciens (erat, et) intelligens,
-30. Adiungebat se fratribus suis, potentibus suis, ita ut intrarent in execrationem et in iuramentum (per verba concepta,) ituros in Lege DEI, quæ data est per manum Mosis, servi DEI; et observaturos ac facturos omnia præcepta DOMINI Domini nostri, et iudicia Eius, et statuta Eius.
-31. Et quod non daturi essemus filias nostras populis terræ, et filias eorum non accepturi filiis nostris.
-32. Et (quantum ad) populos terræ, adducentes merces, et quodcunque vendibile in die Sabbathi ad vendendum, (quòd) non emturi ab iis (quicquam) essemus in Sabbatho, et in die sancto: relicturique annum septimum, et omne debitum cuiuscunque oneris.
-33. Constituimus etiam super nos præcepta, daturos super nos tertiam (partem) sicli in anno, in ministerium domus DEI nostri:
-34. Pro pane dispositionis, et oblatione iugis, et pro holocausto iugis, Sabbatorum (et) Mensium, iuxta stata tempora, et pro sanctis et pro sacrificiis, pro peccato, ad expiandum super israële, et (pro) omni opere domus DEI nostri.
-35. Sortesque iecimus super oblatione lignorum, Sacerdotes, Levitæ, et populus; ad adducendum ad domum DEI nostri, iuxta domum Patrum nostrorum ad tempora destinata, singulis annis; ad accendendum super altari DOMINI DEI nostri, secundùm quod scriptum (est) in Lege.
-36. Atque ad adducendum primitias terræ nostræ, et primitias omnis fructus omnis ligni singulis annis ad domum DOMINI.
-37. Et primogenita filiorum nostrorum, et bestiarum nostrarum, secundùm quod scriptum (est) in Lege; inprimis primogenita armentorum nostrorum, et gregum nostrorum, ut adduceremus ad domum DEI nostri Sacerdotibus, ministrantibus in domo DEI nostri.
-38. (Ut)que primitias massarum nostrarum, et Thrumas nostras, et fructum omnis ligni, musti et olei, adduceremus Sacerdotibus ad cellas domus DEI nostri; decimas autem terræ nostræ Levitis: [qui Levitæ decimas colligere deberent in omnibus urbibus laboris nostri;
-39. Ita ut esset Sacerdos, filius Aaronis, cum Levitis, quum decimas colligerent Levitæ; Levitæque tollerent decimas decimarum in domum DEI nostri, ad cellas in domum thesauri:
+28. Reliquus autem populus, Sacerdotes, Levitæ, Ianitores, Cantores, Nethinæi, et omnis separatus ex populis terrarum ad Legem DEI, uxores eorum, filii eorum, et filiæ eorum, omnis (inquam) qui sciens (erat, et) intelligens,
+29. Adiungebat se fratribus suis, potentibus suis, ita ut intrarent in execrationem et in iuramentum (per verba concepta,) ituros in Lege DEI, quæ data est per manum Mosis, servi DEI; et observaturos ac facturos omnia præcepta DOMINI Domini nostri, et iudicia Eius, et statuta Eius.
+30. Et quod non daturi essemus filias nostras populis terræ, et filias eorum non accepturi filiis nostris.
+31. Et (quantum ad) populos terræ, adducentes merces, et quodcunque vendibile in die Sabbathi ad vendendum, (quòd) non emturi ab iis (quicquam) essemus in Sabbatho, et in die sancto: relicturique annum septimum, et omne debitum cuiuscunque oneris.
+32. Constituimus etiam super nos præcepta, daturos super nos tertiam (partem) sicli in anno, in ministerium domus DEI nostri:
+33. Pro pane dispositionis, et oblatione iugis, et pro holocausto iugis, Sabbatorum (et) Mensium, iuxta stata tempora, et pro sanctis et pro sacrificiis, pro peccato, ad expiandum super israële, et (pro) omni opere domus DEI nostri.
+34. Sortesque iecimus super oblatione lignorum, Sacerdotes, Levitæ, et populus; ad adducendum ad domum DEI nostri, iuxta domum Patrum nostrorum ad tempora destinata, singulis annis; ad accendendum super altari DOMINI DEI nostri, secundùm quod scriptum (est) in Lege.
+35. Atque ad adducendum primitias terræ nostræ, et primitias omnis fructus omnis ligni singulis annis ad domum DOMINI.
+36. Et primogenita filiorum nostrorum, et bestiarum nostrarum, secundùm quod scriptum (est) in Lege; inprimis primogenita armentorum nostrorum, et gregum nostrorum, ut adduceremus ad domum DEI nostri Sacerdotibus, ministrantibus in domo DEI nostri.
+37. (Ut)que primitias massarum nostrarum, et Thrumas nostras, et fructum omnis ligni, musti et olei, adduceremus Sacerdotibus ad cellas domus DEI nostri; decimas autem terræ nostræ Levitis: [qui Levitæ decimas colligere deberent in omnibus urbibus laboris nostri;
+38. Ita ut esset Sacerdos, filius Aaronis, cum Levitis, quum decimas colligerent Levitæ; Levitæque tollerent decimas decimarum in domum DEI nostri, ad cellas in domum thesauri:
 <!-- p. 671 | phys 695 | good -->
-40. Quia ad cellas adducere deberent filii israël et filii Levi Thrumam frumenti, musti, et olei, ubi (essent) vasa Sanctuarii, et Sacerdotes ministrantes, et Ianitores, et Cantores:] et (quòd) non deserturi essemus domum DEI nostri.
+39. Quia ad cellas adducere deberent filii israël et filii Levi Thrumam frumenti, musti, et olei, ubi (essent) vasa Sanctuarii, et Sacerdotes ministrantes, et Ianitores, et Cantores:] et (quòd) non deserturi essemus domum DEI nostri.
 
 ## CAP. XI.
 *Hierosolyma I. habitatoribus ferè vacua dati sunt plures, spontanei et selecti. à v. 1. Qui II. distinctiùs recensentur. Et quidem (1) de filiis Iehuda à v. 4. (2) de filiis Biniaminis. à v. 7. (3) de Sacerdotibus. à v. 10. (4) de Levitis. à v. 15. (5) de Ianitoribus. v. 19. Recensentur III. etiam habitatores urbium, cum aliquot præfectis. à v. 20. Ut et IV. Habitatores villarum, in agris. à v. 25.*

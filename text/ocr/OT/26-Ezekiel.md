@@ -615,49 +615,49 @@ Patres vestri, quando prævaricati sunt contra Me prævaricatione.
 42. Tum agnoscetis, quòd Ego (sim) DOMINUS, quando reduxero vos in terram israëlis, in terram, (super) qua sustuli manum Meam, daturum eam Patribus vestris.
 43. Tum recordabimini ibi viarum vestrarum, et omnium operum vestrorum, quibus polluti fuistis, et fastidietis in faciebus vestris omnia mala vestra, quæ fecistis.
 44. Cognoscetis verò, quòd Ego (sim) DOMINUS; quando egero vobiscum propter Nomen Meum: non (autem) iuxta vias vestras malas, et iuxta facta vestra corrupta, ô domus israëlis, dictum Domini DEI.
+45. Factum porrò est verbum DOMINI ad me, dicendo;
+46. Fili hominis pone facies tuas (versùs) viam meridiei, et stilla versùs meridiem: ac propheta contra silvam agri, (ad) meridiem:
+47. Ac dic silvæ meridiei; audi verbum DOMINI; sic dixit Dominus DEUS; ecce, Ego (sum) incendens in te ignem, qui comedet in te omnem arborem viridem, et omnem arborem aridam: non extinguetur flamma flammæ gravis; unde comburentur in ea omnes facies, à meridie usque ad septentrionem;
+48. Ut videant omnis caro, quòd Ego DOMINUS accenderim illum: non (enim) extinguetur.
+49. Dixi verò; Ah Domine DEUS; (Atqui) illi dicunt mihi; nonne parabolas parabolizat hic?
 <!-- p. 176 | phys 1072 | good -->
 ## CAP. XXI.
 *Partes huius Capitis sunt quinque,. I. Est prophetia contra Hierosolymam et terram israëlis. (1.) proposita parabolicè sub nomine silvæ meridiei. à v. 1. (2.) exposita verbis propriis. à v. 5. II. Est gemitus propheticus cum expositione. v. 11. 12. III. Prophetia de gladio acuto veniente contra Iudæos à v. 13. IV. Prophetia de via Regis Babelis eligenda. à v. 23. V. Prophetia contra filios Ammonis. à v. 33.*
-Factum porrò est verbum DOMINI ad me, dicendo;
-2. Fili hominis pone facies tuas (versùs) viam meridiei, et stilla versùs meridiem: ac propheta contra silvam agri, (ad) meridiem:
-3. Ac dic silvæ meridiei; audi verbum DOMINI; sic dixit Dominus DEUS; ecce, Ego (sum) incendens in te ignem, qui comedet in te omnem arborem viridem, et omnem arborem aridam: non extinguetur flamma flammæ gravis; unde comburentur in ea omnes facies, à meridie usque ad septentrionem;
-4. Ut videant omnis caro, quòd Ego DOMINUS accenderim illum: non (enim) extinguetur.
-5. Dixi verò; Ah Domine DEUS; (Atqui) illi dicunt mihi; nonne parabolas parabolizat hic?
-6. Quare factum est verbum DOMINI ad me, dicendo;
-7. Fili hominis, pone (ergò) facies tuas versùs Hierosolymam, et stilla contra sanctuaria, et propheta contra terram israëlis:
-8. Et dic ad terram israëlis; sic dixit DOMINUS; ecce Me contra te: educam enim gladium Meum è vagina eius, ut excindam ex te iustum et impium.
-9. Quoniam ergo excisurus sum ex te iustum et impium: ideò exibit gladius Meus è vagina sua contra omnem carnem à meridie (usque ad) septentrionem:
-10. Ut cognoscant omnis caro, quòd Ego DOMINUS eduxerim gladium Meum è vagina eius, nec reversurus sit amplius.
-11. Tu autem fili hominis ingemisce, cum infractione lumborum, et cum amaritudine; ingemisce in oculis eorum.
-12. Fiet verò: quum dixerint ad te; propter quid tu ingemisces? dices; propter famam: quia veniet, utliquescat omne cor, et remittantur omnes manus, et contrahatur omnis spiritus, et omnia genua abeant (in) aquas: ecce, venit, et facta est; dictum Domini DEI,
-13. Porrò factum est verbum DOMINI ad me, dicendo;
-14. Fili hominis, propheta, et dic; sic dixit DOMINUS; dic, gladius, gladius exacutus est, etiamque expolitus.
-15. Ut mactet mactationem, exacutus est, ut sit illi splendor, expolitus (est:) aut (num) lætabimur? (Atqui) virga filii Mei (esse) renuit omne lignum.
-16. Ideò dedit eum ad expoliendum, ad apprehendendum (eum) manu: idem exacutus est gladius, idemque expolitus, ad dandum eum in manum occisoris.
-17. (Quare) clama, et eiula, fili hominis; quia ille futurus est contra populum Meum; ille, contra omnes Principes israëlis: pavores ob gladium erunt apud populum Meum; ideò plaude in femur tuum.
-18. Nam probatio (hæc est:) Quid enim (aliud faciendum?) cum etiam virga renuens non sit (satis;) dictum Domini DEI.
-19. Tu autem, Fili hominis, propheta, et complode manum ad manum: iteretur autem (à te dicendo, heu!) gladius tertiatus; gladius confossorum; gladius ille confossi magni, penetralia illis penetrans:
+Quare factum est verbum DOMINI ad me, dicendo;
+2. Fili hominis, pone (ergò) facies tuas versùs Hierosolymam, et stilla contra sanctuaria, et propheta contra terram israëlis:
+3. Et dic ad terram israëlis; sic dixit DOMINUS; ecce Me contra te: educam enim gladium Meum è vagina eius, ut excindam ex te iustum et impium.
+4. Quoniam ergo excisurus sum ex te iustum et impium: ideò exibit gladius Meus è vagina sua contra omnem carnem à meridie (usque ad) septentrionem:
+5. Ut cognoscant omnis caro, quòd Ego DOMINUS eduxerim gladium Meum è vagina eius, nec reversurus sit amplius.
+6. Tu autem fili hominis ingemisce, cum infractione lumborum, et cum amaritudine; ingemisce in oculis eorum.
+7. Fiet verò: quum dixerint ad te; propter quid tu ingemisces? dices; propter famam: quia veniet, utliquescat omne cor, et remittantur omnes manus, et contrahatur omnis spiritus, et omnia genua abeant (in) aquas: ecce, venit, et facta est; dictum Domini DEI,
+8. Porrò factum est verbum DOMINI ad me, dicendo;
+9. Fili hominis, propheta, et dic; sic dixit DOMINUS; dic, gladius, gladius exacutus est, etiamque expolitus.
+10. Ut mactet mactationem, exacutus est, ut sit illi splendor, expolitus (est:) aut (num) lætabimur? (Atqui) virga filii Mei (esse) renuit omne lignum.
+11. Ideò dedit eum ad expoliendum, ad apprehendendum (eum) manu: idem exacutus est gladius, idemque expolitus, ad dandum eum in manum occisoris.
+12. (Quare) clama, et eiula, fili hominis; quia ille futurus est contra populum Meum; ille, contra omnes Principes israëlis: pavores ob gladium erunt apud populum Meum; ideò plaude in femur tuum.
+13. Nam probatio (hæc est:) Quid enim (aliud faciendum?) cum etiam virga renuens non sit (satis;) dictum Domini DEI.
+14. Tu autem, Fili hominis, propheta, et complode manum ad manum: iteretur autem (à te dicendo, heu!) gladius tertiatus; gladius confossorum; gladius ille confossi magni, penetralia illis penetrans:
 <!-- p. 177 | phys 1073 | good -->
-20. Ut colliquescat cor, et multiplicentur offendicula; contra omnes portas illorum dabo aciem gladii: Ah! factus (est) in fulgur, exacutus ad mactationem.
-21. Quære solitudinem, verte te ad dextram; dispone te, (et) verte te ad sinistram: (sed) quò (vertes) facies tuas nutantes?
-22. Ideò etiam Ego complodam manum Meam ad manum Meam, et quiescere faciam iram Meam: Ego DOMINUS locutus sum.
+15. Ut colliquescat cor, et multiplicentur offendicula; contra omnes portas illorum dabo aciem gladii: Ah! factus (est) in fulgur, exacutus ad mactationem.
+16. Quære solitudinem, verte te ad dextram; dispone te, (et) verte te ad sinistram: (sed) quò (vertes) facies tuas nutantes?
+17. Ideò etiam Ego complodam manum Meam ad manum Meam, et quiescere faciam iram Meam: Ego DOMINUS locutus sum.
 
-23. Factum porrò est verbum DOMINI ad me, dicendo;
-24. Tu verò, fili hominis, pone tibi duas vias: unde veniat gladius Regis Babelis; è terra una exibunt ambæ: manum autem constitue; in principio viæ urbis constitue.
-25. (Terminum) viæ pones, quò veniat gladius, Rabbath filiorum Ammonis, et Iehudam in Hierosolyma munita.
-26. Stabit enim Rex Babelis ad bivium viæ, in principio duarum viarum, ad utendum divinatione; adiurabit tela, interrogabit Theraphim; inspiciet iecur.
-27. In dextra (autem) eius erit divinatio Hierosolymæ, ad ponendum Principes, ad aperiendum os cum cæde, ad extollendum vocem cum vociferatione; ad ponendum Principes contra portas, ad fundendum aggerem, ad extruendum antemurale.
-28. Erit (quidem) autem illis, quasi divinare vanum, in oculis eorum: (sed) iuramenta iuramentorum (erunt) illis: quin ille (Iudah) recordari facit iniquitatis, ut capiatur.
-29. Proptereà sic dixit Dominus DEUS; ideò quòd recordari facitis vos iniquitatis vestræ, dum revelantur prævaricationes vestræ, ut appareant peccata vestra in omnibus operibus vestris; ideò (inquam) quòd recordari facitis, manu capiemini.
-30. Tu verò (eris quasi) confossus impius, ô Princeps israëlis: cuius venit dies, in tempore iniquitatis finis.
-31. Sic dixit Dominus DEUS; (Meum est,) removere cidarim, et extollere coronam, (facere ut) hoc non (sit) hoc; humilem exaltare, et altum humiliare.
-32. (Quare) perversam, perversam, perversam ponam eam: (etsi) etiam hoc (prius) non factum sit, donec venit, cuius (est) iudicium, quod (Ego) illi dedi.
+18. Factum porrò est verbum DOMINI ad me, dicendo;
+19. Tu verò, fili hominis, pone tibi duas vias: unde veniat gladius Regis Babelis; è terra una exibunt ambæ: manum autem constitue; in principio viæ urbis constitue.
+20. (Terminum) viæ pones, quò veniat gladius, Rabbath filiorum Ammonis, et Iehudam in Hierosolyma munita.
+21. Stabit enim Rex Babelis ad bivium viæ, in principio duarum viarum, ad utendum divinatione; adiurabit tela, interrogabit Theraphim; inspiciet iecur.
+22. In dextra (autem) eius erit divinatio Hierosolymæ, ad ponendum Principes, ad aperiendum os cum cæde, ad extollendum vocem cum vociferatione; ad ponendum Principes contra portas, ad fundendum aggerem, ad extruendum antemurale.
+23. Erit (quidem) autem illis, quasi divinare vanum, in oculis eorum: (sed) iuramenta iuramentorum (erunt) illis: quin ille (Iudah) recordari facit iniquitatis, ut capiatur.
+24. Proptereà sic dixit Dominus DEUS; ideò quòd recordari facitis vos iniquitatis vestræ, dum revelantur prævaricationes vestræ, ut appareant peccata vestra in omnibus operibus vestris; ideò (inquam) quòd recordari facitis, manu capiemini.
+25. Tu verò (eris quasi) confossus impius, ô Princeps israëlis: cuius venit dies, in tempore iniquitatis finis.
+26. Sic dixit Dominus DEUS; (Meum est,) removere cidarim, et extollere coronam, (facere ut) hoc non (sit) hoc; humilem exaltare, et altum humiliare.
+27. (Quare) perversam, perversam, perversam ponam eam: (etsi) etiam hoc (prius) non factum sit, donec venit, cuius (est) iudicium, quod (Ego) illi dedi.
 
-33. Tu tamen, fili hominis, propheta (etiam,) et dic; sic dixit Dominus DEUS de filiis Ammonis, et de opprobrio eorum: dic, inquam; gladius, gladius apertus (est,) ad mactationem expolitus, ad comedendum per fulgur.
-34. In videndo pro te, vanitas (est:) in divinando pro te, mendacium (est:) ut dem te super colla confossorum de impiis; quorum venit dies, in tempore iniquitatis finis.
-35. Reconde (gladium) in vaginam suam: (quid tum? nihilominus) in loco, (in) quo creata es, in terra negotiationum tuarum iudicabo te:
-36. Effundamque super te iram Meam; ignem excandescentiæ Meæ spirabo super te; et dabo te in manum virorum ardentium, fabrorum perditionis.
-37. Igni (ergò) eris in cibum; sanguis tuus erit in medio terræ: non mentio fiet de te; quia Ego DOMINUS locutus sum.
+28. Tu tamen, fili hominis, propheta (etiam,) et dic; sic dixit Dominus DEUS de filiis Ammonis, et de opprobrio eorum: dic, inquam; gladius, gladius apertus (est,) ad mactationem expolitus, ad comedendum per fulgur.
+29. In videndo pro te, vanitas (est:) in divinando pro te, mendacium (est:) ut dem te super colla confossorum de impiis; quorum venit dies, in tempore iniquitatis finis.
+30. Reconde (gladium) in vaginam suam: (quid tum? nihilominus) in loco, (in) quo creata es, in terra negotiationum tuarum iudicabo te:
+31. Effundamque super te iram Meam; ignem excandescentiæ Meæ spirabo super te; et dabo te in manum virorum ardentium, fabrorum perditionis.
+32. Igni (ergò) eris in cibum; sanguis tuus erit in medio terræ: non mentio fiet de te; quia Ego DOMINUS locutus sum.
 
 ## CAP. XXII.
 *Prophetiam habet hoc Caput contra populum israëliticum triplicem. I. Directa est contra urbem Hierosolymam, et peccata eius gravissima severè punienda. à v. 1. II. Contra domum israëlis, et scorias eius. à v. 17. III. Contra terram israëlis, et omnes status eius. à v. 23.*

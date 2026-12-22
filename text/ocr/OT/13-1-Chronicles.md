@@ -233,94 +233,94 @@ Filii porrò Reübenis, primogeniti Israëlis: hic enim primogenitus; sed quia p
 26. Ideò excitavit DEUS israëlis spiritum Pulis, Regis Aschuris, et spiritum Thilgath-Pilneseris, Regisgis
 <!-- p. 556 | phys 580 | good -->
 Aschuris, qui in captivitatem abduxit eos; Reübenitam, et Gaditam, et dimidium tribus Menascheh; deduxitque eos in Chalach, et Chabor, et Hara, et (ad) fluvium Gosan, usque ad diem hunc.
-27. Filii Levi (fuerunt) Gerschon, Kehath, et Merari.
-28. Filii autem Kehath; Amram, izhar, et Chebron, et Ussiel.
-29. Filii verò Amrami, Aharon et Moses, et Miriam: filii autem Aharonis, Nadab, et Abihu, Eleasar, et Ithamar.
-30. Eleasar genuit Pinechasum; Pinechasus genuit Abischuam.
-31. Abischua verò genuit Bukium; et Buki genuit Ussium.
-32. Ussi verò genuit Serachiam: et Serachiah genuit Meraiothum.
-33. Meraioth genuit Amariam; et Amariah genuit Achitubum.
-34. Achitub verò genuit Zadokum: at Zadok genuit Achimaazum.
-35. Achimaaz porrò genuit Asariam, et Asariah genuit Iochananem.
-36. Iochanan autem genuit Asariam. Hic (est,) qui sacerdotio functus est in domo, quam ædificavit Schelomoh in Hierosolyma.
-37. Asariah porrò genuit Amariam; et Amariah genuit Achitubum:
-38. Achitub autem genuit Zadokum; et Zadok genuit Schallumum:
-39. Schallum verò genuit Chilkiiam; et Chilkiiah genuit Asariam:
-40. At Asariah genuit Seraiam; et Seraiah genuit Iehozadakum.
-41. Iehozadak denique abivit, cum in captivitatem eiceret DOMINUS Iehudam et Hierosolymam per manum Nebucadnezaris.
 
 ## CAP. VI.
 *Continuatur Genealogia filiorum Levitæ, ut I. recenseantur familiæ Levitarum, ex Merari, Gerschomo, Kehatho. à v. 1. II. Officia (1) Cantorum in tabernaculo et in templo Schelomonis: inprimis Hemanu, Asaphi et Ethanis. à v. 16. (2) omnis ministerii in habitaculo domus DEI. v. 33. (3) omnis ministerii in habitaculo domus DEI. v. 33. (3) Sacerdotum Aharonicorum. à v. 34. III. Habitationes eorum. (1) filiorum Aharonis, et reliquorum Kehathitarum. à v. 39. Et à v. 51. (2) Gerschomitarum v. 47. Et à v. 56. (3) Meraritarum. v. 48. Et à v. 62.*
-Filii Levi (fuerunt) Gerschom, Kehath, et Merari.
-2. Hæc porrò (sunt) nomina filiorum Gerschom; Libni, et Schimei.
-3. Filii autem Kehathi; Amram, et izhar, et Chebron, et Ussiel.
-4. Filii Merari, Machli et Muschi. Hæ ergò (sunt) familiæ Levitarum iuxta Patres eorum.
-5. Quoad Gerschomum: Libni, filius eius; Iachath, filius huius; Simmah, filius huius:
-6. Ioach, filius huius; Iddo, filius huius; Serach, filius huius; Ieathrai, filius huius.
-7. Filii Kehathi: Amminadab, filius eius; Korach, filius eius; Assir, filius eius:
-8. Elkanah, filius eius; et Ebiasaph, filius huius; et Assir, filius huius.
-9. Thachath, filius huius; Uriel, filius huius; Ussiiah, filius eius; et Schaul, filius eius.
-10. Filii porrò Elkanæ; Amasai et Achimoth.
-11. (Porrò) Elkanah; filii Elkanæ: Zophai filius eius; et Nachath, filius huius:
-12. Eliab, filius eius; Ierocham, filius huius; Elkanah, filius huius.
-13. Iam filii Schemuelis; primogenitus Vaschni, deinde Abiiah.
-14. Filii (verò) Merari: Machli; Libni, filius eius; Schimei, filius huius: Ussa, filius huius:
-15. Schimea, filius huius; Chaggiiah,
+Filii Levi (fuerunt) Gerschon, Kehath, et Merari.
+2. Filii autem Kehath; Amram, izhar, et Chebron, et Ussiel.
+3. Filii verò Amrami, Aharon et Moses, et Miriam: filii autem Aharonis, Nadab, et Abihu, Eleasar, et Ithamar.
+4. Eleasar genuit Pinechasum; Pinechasus genuit Abischuam.
+5. Abischua verò genuit Bukium; et Buki genuit Ussium.
+6. Ussi verò genuit Serachiam: et Serachiah genuit Meraiothum.
+7. Meraioth genuit Amariam; et Amariah genuit Achitubum.
+8. Achitub verò genuit Zadokum: at Zadok genuit Achimaazum.
+9. Achimaaz porrò genuit Asariam, et Asariah genuit Iochananem.
+10. Iochanan autem genuit Asariam. Hic (est,) qui sacerdotio functus est in domo, quam ædificavit Schelomoh in Hierosolyma.
+11. Asariah porrò genuit Amariam; et Amariah genuit Achitubum:
+12. Achitub autem genuit Zadokum; et Zadok genuit Schallumum:
+13. Schallum verò genuit Chilkiiam; et Chilkiiah genuit Asariam:
+14. At Asariah genuit Seraiam; et Seraiah genuit Iehozadakum.
+15. Iehozadak denique abivit, cum in captivitatem eiceret DOMINUS Iehudam et Hierosolymam per manum Nebucadnezaris.
+16. Filii Levi (fuerunt) Gerschom, Kehath, et Merari.
+17. Hæc porrò (sunt) nomina filiorum Gerschom; Libni, et Schimei.
+18. Filii autem Kehathi; Amram, et izhar, et Chebron, et Ussiel.
+19. Filii Merari, Machli et Muschi. Hæ ergò (sunt) familiæ Levitarum iuxta Patres eorum.
+20. Quoad Gerschomum: Libni, filius eius; Iachath, filius huius; Simmah, filius huius:
+21. Ioach, filius huius; Iddo, filius huius; Serach, filius huius; Ieathrai, filius huius.
+22. Filii Kehathi: Amminadab, filius eius; Korach, filius eius; Assir, filius eius:
+23. Elkanah, filius eius; et Ebiasaph, filius huius; et Assir, filius huius.
+24. Thachath, filius huius; Uriel, filius huius; Ussiiah, filius eius; et Schaul, filius eius.
+25. Filii porrò Elkanæ; Amasai et Achimoth.
+26. (Porrò) Elkanah; filii Elkanæ: Zophai filius eius; et Nachath, filius huius:
+27. Eliab, filius eius; Ierocham, filius huius; Elkanah, filius huius.
+28. Iam filii Schemuelis; primogenitus Vaschni, deinde Abiiah.
+29. Filii (verò) Merari: Machli; Libni, filius eius; Schimei, filius huius: Ussa, filius huius:
+30. Schimea, filius huius; Chaggiiah,
 <!-- p. 557 | phys 581 | good -->
 filius huius; Asaiah, filius huius.
-16. Porrò hi (sunt,) quos constituit David super ministeria Cantus, (in) domo DOMINI, ex quo quies data Arcæ.
-17. Fuerunt ergò ministrantes coràm Habitaculo Tentorii Conventus in cantu, usque dum ædificavit Schelomoh domum DOMINI in Hierosolyma: qui steterunt iuxta morem suum super ministerio suo.
-18. Hi, inquam, (sunt) stantes, et filii eorum: (nimirum) de filiis Kehathitæ; Heman, Cantor, filius Ioëlis, filii Schemuelis;
-19. Filii Elkanæ, filii Ierochami, filii Elielis, filii Thoachi;
-20. Filii Zuphi, filii Elkanæ, filii Machathi, filii Amasai;
-21. Filii Elkanæ; filii Ioëlis, filii Asariæ, filii Zephaniæ;
-22. Filii Thachathi, filii Assiris, filii Ebiasaphi, filii Korachi;
-23. Filii izeharis, filii Kehathi, filii Levi, filii israëlis.
-24. Frater autem eius Asaphus, stans (erat) ad dextram eius; Asaph (inquam) filius Berechiæ, filii Schimeæ;
-25. Filii Michaëlis, filii Baaseiæ, filii Malkiiæ;
-26. Filii Ethni, filii Serachi, filii Adaiæ;
-27. Filii Ethanis, filii Simmæ, filii Schimei;
-28. Filii Iachathi, filii Gerschomi, filii Levi.
-29. At filii Merari, fratres eorum, ad sinistram; (inprimis) Ethan, filius Kischii, filii Abdii, filii Malluchi;
-30. Filii Chaschabiæ, filii Amaziæ, filii Chilkiiæ;
-31. Filii Amzii, filii Banii, filii Schemeri;
-32. Filii Machlii, filii Muschii, filii Merari, filii Levi.
-33. Fratres autem eorum Levitæ dispositi (erant) ad omne ministerium Habitaculi domus DEI.
-34. Sed Aharon, et filii eius (erant) adolentes super altari holocausti, et super altari suffimenti, quoad omne opus Sancti sanctorum, et ad expiandum pro israële; iuxta omne, quod præcepit Moses, servus DEI.
-35. Et hi (sunt) filii Aharonis; Eleasar (erat) filius eius; Pinechasus, filius huius; Abischua, filius huius;
-36. Buki, filius huius; Ussi, filius huius; Serachiah, filius huius;
-37. Meraioth, filius huius; Amariah, filius huius; Achitub, filius huius;
-38. Zadok, filius huius; Achimaaz, filius huius.
-39. Porrò hæ (sunt) habitationes eorum iuxta ordines eorum, in termino eorum. Quoad filios Aharonis, iuxta familiam Kehathithæ; nam his contigit sors (prima.)
-40. Dederunt, inquam, illis Chebronem in terra Iehudæ; et suburbia eius, circum eam.
-41. Agrum verò urbis et villas eius dederunt Kalebo, filio Iephunneh.
-42. Filiis enim Aharonis dederunt urbes refugii; (nimirum) Chebronem, et Libnam, ac suburbia eius; et Iatthirem (ac suburbia eius;) et Eschthemoam, ac suburbia eius;
-43. Et Chilenem, ac suburbia eius; Debirem, ac suburbia eius;
-44. Et Aschanem, ac suburbia eius; et Bethschemesch, ac suburbia eius.
-45. Item de tribu Biniaminis; Gebam, ac suburbia eius; et Allemeth, ac suburbia eius; et Anathoth, ac suburbia eius. Omnes urbes eorum (erant) tredecim urbes pro familiis eorum.
+31. Porrò hi (sunt,) quos constituit David super ministeria Cantus, (in) domo DOMINI, ex quo quies data Arcæ.
+32. Fuerunt ergò ministrantes coràm Habitaculo Tentorii Conventus in cantu, usque dum ædificavit Schelomoh domum DOMINI in Hierosolyma: qui steterunt iuxta morem suum super ministerio suo.
+33. Hi, inquam, (sunt) stantes, et filii eorum: (nimirum) de filiis Kehathitæ; Heman, Cantor, filius Ioëlis, filii Schemuelis;
+34. Filii Elkanæ, filii Ierochami, filii Elielis, filii Thoachi;
+35. Filii Zuphi, filii Elkanæ, filii Machathi, filii Amasai;
+36. Filii Elkanæ; filii Ioëlis, filii Asariæ, filii Zephaniæ;
+37. Filii Thachathi, filii Assiris, filii Ebiasaphi, filii Korachi;
+38. Filii izeharis, filii Kehathi, filii Levi, filii israëlis.
+39. Frater autem eius Asaphus, stans (erat) ad dextram eius; Asaph (inquam) filius Berechiæ, filii Schimeæ;
+40. Filii Michaëlis, filii Baaseiæ, filii Malkiiæ;
+41. Filii Ethni, filii Serachi, filii Adaiæ;
+42. Filii Ethanis, filii Simmæ, filii Schimei;
+43. Filii Iachathi, filii Gerschomi, filii Levi.
+44. At filii Merari, fratres eorum, ad sinistram; (inprimis) Ethan, filius Kischii, filii Abdii, filii Malluchi;
+45. Filii Chaschabiæ, filii Amaziæ, filii Chilkiiæ;
+46. Filii Amzii, filii Banii, filii Schemeri;
+47. Filii Machlii, filii Muschii, filii Merari, filii Levi.
+48. Fratres autem eorum Levitæ dispositi (erant) ad omne ministerium Habitaculi domus DEI.
+49. Sed Aharon, et filii eius (erant) adolentes super altari holocausti, et super altari suffimenti, quoad omne opus Sancti sanctorum, et ad expiandum pro israële; iuxta omne, quod præcepit Moses, servus DEI.
+50. Et hi (sunt) filii Aharonis; Eleasar (erat) filius eius; Pinechasus, filius huius; Abischua, filius huius;
+51. Buki, filius huius; Ussi, filius huius; Serachiah, filius huius;
+52. Meraioth, filius huius; Amariah, filius huius; Achitub, filius huius;
+53. Zadok, filius huius; Achimaaz, filius huius.
+54. Porrò hæ (sunt) habitationes eorum iuxta ordines eorum, in termino eorum. Quoad filios Aharonis, iuxta familiam Kehathithæ; nam his contigit sors (prima.)
+55. Dederunt, inquam, illis Chebronem in terra Iehudæ; et suburbia eius, circum eam.
+56. Agrum verò urbis et villas eius dederunt Kalebo, filio Iephunneh.
+57. Filiis enim Aharonis dederunt urbes refugii; (nimirum) Chebronem, et Libnam, ac suburbia eius; et Iatthirem (ac suburbia eius;) et Eschthemoam, ac suburbia eius;
+58. Et Chilenem, ac suburbia eius; Debirem, ac suburbia eius;
+59. Et Aschanem, ac suburbia eius; et Bethschemesch, ac suburbia eius.
+60. Item de tribu Biniaminis; Gebam, ac suburbia eius; et Allemeth, ac suburbia eius; et Anathoth, ac suburbia eius. Omnes urbes eorum (erant) tredecim urbes pro familiis eorum.
 <!-- p. 558 | phys 582 | good -->
-46. Filiis autem Kehathi reliquis de familia tribus, de dimidia parte tribus dimidii Menascheh, per sortem, urbes decem.
-47. Filiis verò Gerschomi, secundùm familias eorum; de tribu issacharis, et de tribu Ascheris, et de tribu Naphthali, et de tribu Menascheh, in Baschane, urbes tredecim.
-48. Filiis Merari, iuxta familias eorum; de tribu Rëubenis, et de tribu Gadis, et de tribu Sebulunis, per sortem, urbes duodecim.
+61. Filiis autem Kehathi reliquis de familia tribus, de dimidia parte tribus dimidii Menascheh, per sortem, urbes decem.
+62. Filiis verò Gerschomi, secundùm familias eorum; de tribu issacharis, et de tribu Ascheris, et de tribu Naphthali, et de tribu Menascheh, in Baschane, urbes tredecim.
+63. Filiis Merari, iuxta familias eorum; de tribu Rëubenis, et de tribu Gadis, et de tribu Sebulunis, per sortem, urbes duodecim.
 
-49. Dederunt ergò filii Israëlis Levitis urbes et suburbia earum.
-50. Dederunt, inquam, per sortem, de tribu filiorum Iehudæ, et de tribu filiorum Schimeonis, et de tribu filiorum Biniaminis urbes istas, quas vocarunt nominibus (suis.)
-51. Porrò (reliquis) de familiis filiorum Kehathi; ut essent urbes termini eorum, de tribu Ephraim.
-52. Inprimis autem dederunt illis urbes refugii; Schechemum, ac suburbia eius in monte Ephraim; et Geser, ac suburbia eius;
-53. Et Iokmeam ac suburbia eius; et Beth-Choron, ac suburbia eius;
-54. Et Aialonem ac suburbia eius; et Gath-Rimmon ac suburbia eius;
-55. Et de dimidio tribus Menascheh, Anerem, ac suburbia eius; et Bileam ac suburbia eius; familiæ (scilicet) filiorum Kehathi reliquorum.
-56. (At) filiis Gerschomi; de familia dimidii tribus Menascheh, Golonem, in Baschane, ac suburbia eius; et Aschtharoth, ac suburbia eius.
-57. De tribu verò issacharis; Kedesch, ac suburbia eius; Dobrath, ac suburbia eius;
-58. Et Ramoth, ac suburbia eius; et Anem, ac suburbia eius.
-59. Ac de tribu Ascheris; Maschalem, ac suburbia eius, et Abdonem ac suburbia eius;
-60. Et Chukok, ac suburbia eius; et Rechob, ac suburbia eius.
-61. De tribu verò Naphthali; Kedesch in Galilæa, ac suburbia eius; et Chammon, ac suburbia eius, et Kiriathaim, ac suburbia eius.
-62. Filiis Merari reliquis; de tribu Sebulunis, Rimmono, ac suburbia eius; Thabor, ac suburbia eius.
-63. Et à-citra Iordanem Iericho, ab oriente Iordanis, de tribu Rëubenis, Bezer in deserto, ac suburbia eius; et Iahza, ac suburbia eius;
-64. Et Kedemoth, ac suburbia eius; et Mephaath ac suburbia eius.
-65. De tribu verò Gadis; Ramoth in Gileade, ac suburbia eius; et Machanaim, ac suburbia eius;
-66. Et Cheschbonem ac suburbia eius; et Iaafer, ac suburbia eius.
+64. Dederunt ergò filii Israëlis Levitis urbes et suburbia earum.
+65. Dederunt, inquam, per sortem, de tribu filiorum Iehudæ, et de tribu filiorum Schimeonis, et de tribu filiorum Biniaminis urbes istas, quas vocarunt nominibus (suis.)
+66. Porrò (reliquis) de familiis filiorum Kehathi; ut essent urbes termini eorum, de tribu Ephraim.
+67. Inprimis autem dederunt illis urbes refugii; Schechemum, ac suburbia eius in monte Ephraim; et Geser, ac suburbia eius;
+68. Et Iokmeam ac suburbia eius; et Beth-Choron, ac suburbia eius;
+69. Et Aialonem ac suburbia eius; et Gath-Rimmon ac suburbia eius;
+70. Et de dimidio tribus Menascheh, Anerem, ac suburbia eius; et Bileam ac suburbia eius; familiæ (scilicet) filiorum Kehathi reliquorum.
+71. (At) filiis Gerschomi; de familia dimidii tribus Menascheh, Golonem, in Baschane, ac suburbia eius; et Aschtharoth, ac suburbia eius.
+72. De tribu verò issacharis; Kedesch, ac suburbia eius; Dobrath, ac suburbia eius;
+73. Et Ramoth, ac suburbia eius; et Anem, ac suburbia eius.
+74. Ac de tribu Ascheris; Maschalem, ac suburbia eius, et Abdonem ac suburbia eius;
+75. Et Chukok, ac suburbia eius; et Rechob, ac suburbia eius.
+76. De tribu verò Naphthali; Kedesch in Galilæa, ac suburbia eius; et Chammon, ac suburbia eius, et Kiriathaim, ac suburbia eius.
+77. Filiis Merari reliquis; de tribu Sebulunis, Rimmono, ac suburbia eius; Thabor, ac suburbia eius.
+78. Et à-citra Iordanem Iericho, ab oriente Iordanis, de tribu Rëubenis, Bezer in deserto, ac suburbia eius; et Iahza, ac suburbia eius;
+79. Et Kedemoth, ac suburbia eius; et Mephaath ac suburbia eius.
+80. De tribu verò Gadis; Ramoth in Gileade, ac suburbia eius; et Machanaim, ac suburbia eius;
+81. Et Cheschbonem ac suburbia eius; et Iaafer, ac suburbia eius.
 
 ## CAP. VII.
 *Genealogia tribuum, secundum Capita, familias, habitationes, numerum et alia. I. issacharis. à v. 1. II. Biniaminis. à v. 6. III. Naphthali. v. 13. IV. Menascheh. à v. 14. V. Ephraimi. à v. 20. VI. Ascheris. à v. 30.*

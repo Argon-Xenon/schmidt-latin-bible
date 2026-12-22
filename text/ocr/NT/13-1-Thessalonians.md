@@ -40,7 +40,8 @@ IPsi enim scitis, fratres, introitum nostrum apud vos illum, quòd non vanus fue
 16. Qui (etiam) prohibent nos gentibus loqui, ut salventur, ut compleant sua peccata semper: venit verò super eos ira in finem.
 17. Nos verò, fratres, orbati à vobis ad tempus horæ, facie, non corde, amplius studuimus faciem vestram videre cum multo desiderio.
 18. Proptereà volumus venire ad vos, ego quidem Paulus et semel et bis, sed impedivit nos Satanas.
-19. Quæ enim (est) spes nostra, aut gaudium, aut corona gloriationis? Annon etiam vos coram Domino nostro IESU CHRISTO, in Ipsius adventu? Vos enim estis gloria nostra et gaudium,
+19. Quæ enim (est) spes nostra, aut gaudium, aut corona gloriationis? Annon etiam vos coram Domino nostro IESU CHRISTO, in Ipsius adventu?
+20. Vos enim estis gloria nostra et gaudium,
 <!-- p. 282 | phys 1686 | good -->
 ## CAP. III.
 *Partes habet tres. I. Est de misso ad illos Timotheo, ad consolandum illos sub afflictionibus. à v. 1. II. Gaudium et solamen super illis ex nuntio reversi Timothei. à v. 6. Pro quo III. gratias DEO agit, et precatur, ut ipsi detur ad illos venire, ad confirmanda corda illorum. à v. 9.*

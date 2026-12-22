@@ -715,51 +715,50 @@ itaque mitte, et accipe eum ad me; quia filius mortis ille.
 39. Sed puer non scivit quicquam: tantùm Ionathan et David sciverunt verbum.
 40. Dedit itaque Ionathan arma sua puero, qui ipsi (aderat,) dixitque ei; ito, refer in urbem.
 41. Puer reversus est: cum David surrexit è iuxta meridiem, ceciditque in facies suas super terram, et incurvavit se tribus vicibus: mox osculati sunt vir socium suum, fleveruntque vir cum socio suo, usque dum David superavit.
-42. Tùm dixit Ionathan Davidi; Abi in pace: quod iuravimus ambo nos in nomine DOMINI, dicendo; DOMINUS erit (testis) inter me et inter te, et inter semen meum, et inter semen tuum, usque in seculum (firmum esto.)
+42. Tùm dixit Ionathan Davidi; Abi in pace: quod iuravimus ambo nos in nomine DOMINI, dicendo; DOMINUS erit (testis) inter me et inter te, et inter semen meum, et inter semen tuum, usque in seculum (firmum esto.) Surrexit itaque (David,) et abivit: Ionathan autem rediit in urbem.
 
 ## CAP. XXI.
 *David I. à Ionathane abiens venit in Nob ad Achimelechum Sacerdotem. v. 1. Et 2. A quo II. simulata Regis Schaulis arcana missione, pro se et sociis impetrat, partim panes propositionis sanctos, partim verò gladium Goliathi; observante omnia proditorio animo Doëgo Edomita. à v. 3. Unde III. fugit David ad Achischum, Regem Gath. v. 11. Ad quem IV. à servis introductus et malè recommendatus mente insanum agit, vita sua timens. à v. 12. Unde V. ab Achischo, tanquam insanus, eiectus est. v. 15. Et 16.*
-Surrexit itaque (David,) et abivit: Ionathan autem rediit in urbem.
-2. Cæterùm venit David in Nob ad Achimelechum Sacerdotem: cùm trepidatione autem Achimelechus ivit obviam Davidi, dixitque ei; quare tu solus (es;) et vir non (est) tecum?
-3. Sed dixit David Achimelecho Sacerdoti; Rex præcepit mihi verbum, ac dixit ad me; vir ne sciat quicquam, quod ad verbum attinet, ad quod mittens sum te, et quod præcepi tibi: pueris autem indixi ad locum istum et istum.
-4. Iam ergò, quid est sub manu tua? panes quinque da in manum meam (mihi;) aut quantum adest.
-5. Tùm respondit Sacerdos Davidi, dixitque; non (est) panis communis sub manu mea, sed tantùm panis sanctitatis est: si abstinuerunt se pueri modò à muliere.
-6. Respondit verò David Sacerdoti, et dixit ei; atqui mulier semota nobis, sicut heri (et) nudius tertius, cum exirem: fueruntque vasa puerorum sanctificata: sed et ipse (panis)
+Cæterùm venit David in Nob ad Achimelechum Sacerdotem: cùm trepidatione autem Achimelechus ivit obviam Davidi, dixitque ei; quare tu solus (es;) et vir non (est) tecum?
+2. Sed dixit David Achimelecho Sacerdoti; Rex præcepit mihi verbum, ac dixit ad me; vir ne sciat quicquam, quod ad verbum attinet, ad quod mittens sum te, et quod præcepi tibi: pueris autem indixi ad locum istum et istum.
+3. Iam ergò, quid est sub manu tua? panes quinque da in manum meam (mihi;) aut quantum adest.
+4. Tùm respondit Sacerdos Davidi, dixitque; non (est) panis communis sub manu mea, sed tantùm panis sanctitatis est: si abstinuerunt se pueri modò à muliere.
+5. Respondit verò David Sacerdoti, et dixit ei; atqui mulier semota nobis, sicut heri (et) nudius tertius, cum exirem: fueruntque vasa puerorum sanctificata: sed et ipse (panis)
 <!-- p. 404 | phys 428 | good -->
 instar profani (est:) insuper tamen
 hodiè sanctè tractabitur per vas.
-7. Dedit ergò ei Sacerdos sanctum (panem:) eò quòd non fuit ibi
+6. Dedit ergò ei Sacerdos sanctum (panem:) eò quòd non fuit ibi
 panis (communis) nisi panes facierum,
 remoti à coràm DOMINO, ut ponerent panem calidum in die, quo auferendus erat.
-8. Verumenimvero ibi (erat) vir
+7. Verumenimvero ibi (erat) vir
 de servis Schaulis in die hoc, continens se coràm DOMINO; cuius nomen Doëg Edomita, præfectus
 pastorum, qui (erant) Schauli.
-9. Porrò dixit David Achimelecho;
+8. Porrò dixit David Achimelecho;
 Annon verò est hic sub manu tua hasta aut gladius? tâm enim gladium
 meum, quàm arma mea (reliqua) non
 sumsi in manum meam; fuit namque
 verbum Regis festinandum.
-10. Cui dixit Sacerdos; gladius
+9. Cui dixit Sacerdos; gladius
 Goliathi Philisthæi (adest,) quem percussisti in valle Quercus: ecce, ille involutus (est) in veste post Ephod: si
 hunc (tu) accipere vis tibi, accipe:
 non enim alius præter hunc hîc (est.)
 Dixit autem David; non (est) par
 illi: da eum mihi.
-11. Tunc surrexit David, et fugit
+10. Tunc surrexit David, et fugit
 in die hoc coràm Schaule, venitque
 ad Achisch, Regem Gath.
-12. Cùm verò dicerent servi Achisch, ad eum; nonne hic (est) David, Rex terræ? nonne de hoc responderunt in choreis, dicendo; percussit
+11. Cùm verò dicerent servi Achisch, ad eum; nonne hic (est) David, Rex terræ? nonne de hoc responderunt in choreis, dicendo; percussit
 Schaul millia sua, David autem myriadas suas?
-13. Posuit David verba hæc in
+12. Posuit David verba hæc in
 corde suo, timuitque sibi valdè coràm
 Achisch, Rege Gath.
-14. Ideò immutavit mentem
+13. Ideò immutavit mentem
 suam in oculis eorum, et insanum se
 gessit in manu eorum, et allisit se ad
 ianuas portæ, ac descendere fecit salivam suam super barbam suam.
-15. Unde dixit Achisch ad servos
+14. Unde dixit Achisch ad servos
 suos; En! videtis virum insanientem: quare adduxistis eum ad me?
-16. (Num) carens insanis ego;
+15. (Num) carens insanis ego;
 quòd adduxistis hunc, ut insanum agat coràm me? num hic veniet in domum meam?
 
 ## CAP. XXII.
@@ -833,34 +832,34 @@ Posteà annuntiaverunt Davidi, dicendo; Ecce Philisthæi (sunt) pugnantes contra
 26. Cùm verò iret Schaul à latere montis hinc, David autem et viri eius à latere montis illinc; et David quidem festinaret ad evadendum ante Schaulem, Schaul autem et viri eius circumdantes (essent) Davidem, et viros eius, ut caperent eos:
 27. Nuntius (subitò) venit ad Schaulem, dicendo; festina, et abi, quia effuderunt se Philisthæi super terram.
 28. Ideò reversus est Schaul à persequendo post Davidem, ivitque contra Philisthæos: proptereà vocarunt locum hunc petram divisionum.
+29. David autem ascendit inde: et consedit in munimentis Engedi.
 
 ## CAP. XXIV.
 *David I. considet in Engedi: ubi quæritur à Schaule. v. 1. Cui II. speluncam ingresso David, cùm occidere posset, pepercit, et alam amiculi tantùm abscidit. à v. 4. Per quam III. Schaulem iniquitatis convincit. à v. 9. Qui IV. convictus et confessus, accepto de non ulciscendo iuramento, eum cum pace dimittit. à v. 17.*
-David autem ascendit inde: et consedit in munimentis Engedi.
-2. Sed factum est: postquam reversus est Schaul à-post Philisthæos, annuntiaruntque ei, dicendo; ecce, David (est) in deserto Engedi:
-3. Sumsit Schaul tria millia virorum electorum ex omni israële, ivitque ad quærendum Davidem et viros eius, super faciebus petrarum damarum.
-4. Cùm autem venisset ad caulas gregum iuxta viam, ubi spelunca (erat,) et intraret Schaul ad tegendum pedes suos; David verò et viri eius in lateribus speluncæ (essent) sedentes:
-5. Dixerunt viri Davidis ad eum; En diem! de quo locutus est DOMINUS ad te: Ecce, Ego dans hostem tuum in manum tuam, ut facias ei,
+Sed factum est: postquam reversus est Schaul à-post Philisthæos, annuntiaruntque ei, dicendo; ecce, David (est) in deserto Engedi:
+2. Sumsit Schaul tria millia virorum electorum ex omni israële, ivitque ad quærendum Davidem et viros eius, super faciebus petrarum damarum.
+3. Cùm autem venisset ad caulas gregum iuxta viam, ubi spelunca (erat,) et intraret Schaul ad tegendum pedes suos; David verò et viri eius in lateribus speluncæ (essent) sedentes:
+4. Dixerunt viri Davidis ad eum; En diem! de quo locutus est DOMINUS ad te: Ecce, Ego dans hostem tuum in manum tuam, ut facias ei,
 <!-- p. 408 | phys 432 | good -->
 prout bonum erit in oculis tuis. Et surrexerat quidem David, abscideratque alam amiculi, quod Schauli (erat,) in occulto:
-6. Sed factum tamen est posteà, ut percusserit cor Davidis eum, ideò quòd abscidisset (iam) alam, quæ (erat) Schauli.
-7. Quare dixit viris suis; absit à DOMINO mihi! si fecero verbum hoc Domino meo, uncto DOMINI, ut mittam manum meam in eum: quia Unctus DOMINI ille.
-8. Sed et abstraxit David viros suos verbis, nec permisit illis insurgere contra Schaulem. Sic Schaul surrexit è spelunca, et abivit in viam.
-9. Verùm surrexit (etiam) David posteà, exivitque è spelunca, ac clamavit post Schaulem, dicendo; Domine mi, Rex. Cumque respiceret Schaul post se, incurvavit David facies in terram, et adoravit:
-10. Ac dixit David ad Schaulem; quare audis verba hominum (dicentium) dicendo; En, David quærit malum tuum?
-11. Ecce, die hoc viderunt oculi tui (hoc,) quod tradiderit te DOMINUS hodiè in manum meam in spelunca. Et dixit (quis,) occidendum te esse: sed parcitum tibi est: dixi enim; non mittam manum meam in Dominum meum; quia Unctus DOMINI ille.
-12. Pater namque mi, vide; iterumque vide alam amiculi tui in manu mea: quoniam, quum absciderim alam amiculi tui, tamen non occidi te. Cognosce (ergò) et vide, quòd non (sit) in manu mea malum aut prævaricatio, neque peccaverim tibi. Tu nihilominus venaris animam meam ad capiendum eam.
-13. Iudicabit DOMINUS inter me et inter te, et ultionem mei sumet DOMINUS à te: manus autem mea non erit contra te.
-14. Sicut dicit proverbium antiqui (antiquorum;) ab impiis exibit impietas: at manus mea non erit contra te.
-15. Post quem exivit Rex Israëlis? post quem tu persequeris? post canem mortuum: post pulicem unum.
-16. Sed erit DOMINUS iudex, et iudicabit inter me, et inter te: videbitque, et peraget litem meam, ut vindicet me è manu tua.
-17. Factum ergò est: quum absolvisset David loqui verba ista ad Schaulem: dixit Schaul; Num vox tua hæc, fili mi David? sustulitque Schaul vocem suam, et flevit.
-18. Porrò dixit ad Davidem, iustus tu præ me: quia tu retribuisti mihi bonum; ego contra retribui tibi malum.
-19. Tu namque demonstrasti hodiè, quòd feceris mecum bonum: (nimirum hoc,) quòd concluserit me DOMINUS in manum tuam, nec occideris me.
-20. Num verò inveniat vir hostem suum, et dimittat eum in viam bonam? Sed DOMINUS retribuet tibi bonum pro die hoc, quo (id) fecisti mihi.
-21. Nunc itaque novi, quòd regnando regnabis, et consistet in manu tua regnum Israëlis.
-22. Quare iura mihi per DOMINUM; si excideris semen meum post me: et si deleveris nomen meum è domo Patris mei.
-23. Tùm iuravit David Schauli. Sic ivit Schaul in domum suam: David autem et viri eius ascenderunt super munimentum.
+5. Sed factum tamen est posteà, ut percusserit cor Davidis eum, ideò quòd abscidisset (iam) alam, quæ (erat) Schauli.
+6. Quare dixit viris suis; absit à DOMINO mihi! si fecero verbum hoc Domino meo, uncto DOMINI, ut mittam manum meam in eum: quia Unctus DOMINI ille.
+7. Sed et abstraxit David viros suos verbis, nec permisit illis insurgere contra Schaulem. Sic Schaul surrexit è spelunca, et abivit in viam.
+8. Verùm surrexit (etiam) David posteà, exivitque è spelunca, ac clamavit post Schaulem, dicendo; Domine mi, Rex. Cumque respiceret Schaul post se, incurvavit David facies in terram, et adoravit:
+9. Ac dixit David ad Schaulem; quare audis verba hominum (dicentium) dicendo; En, David quærit malum tuum?
+10. Ecce, die hoc viderunt oculi tui (hoc,) quod tradiderit te DOMINUS hodiè in manum meam in spelunca. Et dixit (quis,) occidendum te esse: sed parcitum tibi est: dixi enim; non mittam manum meam in Dominum meum; quia Unctus DOMINI ille.
+11. Pater namque mi, vide; iterumque vide alam amiculi tui in manu mea: quoniam, quum absciderim alam amiculi tui, tamen non occidi te. Cognosce (ergò) et vide, quòd non (sit) in manu mea malum aut prævaricatio, neque peccaverim tibi. Tu nihilominus venaris animam meam ad capiendum eam.
+12. Iudicabit DOMINUS inter me et inter te, et ultionem mei sumet DOMINUS à te: manus autem mea non erit contra te.
+13. Sicut dicit proverbium antiqui (antiquorum;) ab impiis exibit impietas: at manus mea non erit contra te.
+14. Post quem exivit Rex Israëlis? post quem tu persequeris? post canem mortuum: post pulicem unum.
+15. Sed erit DOMINUS iudex, et iudicabit inter me, et inter te: videbitque, et peraget litem meam, ut vindicet me è manu tua.
+16. Factum ergò est: quum absolvisset David loqui verba ista ad Schaulem: dixit Schaul; Num vox tua hæc, fili mi David? sustulitque Schaul vocem suam, et flevit.
+17. Porrò dixit ad Davidem, iustus tu præ me: quia tu retribuisti mihi bonum; ego contra retribui tibi malum.
+18. Tu namque demonstrasti hodiè, quòd feceris mecum bonum: (nimirum hoc,) quòd concluserit me DOMINUS in manum tuam, nec occideris me.
+19. Num verò inveniat vir hostem suum, et dimittat eum in viam bonam? Sed DOMINUS retribuet tibi bonum pro die hoc, quo (id) fecisti mihi.
+20. Nunc itaque novi, quòd regnando regnabis, et consistet in manu tua regnum Israëlis.
+21. Quare iura mihi per DOMINUM; si excideris semen meum post me: et si deleveris nomen meum è domo Patris mei.
+22. Tùm iuravit David Schauli. Sic ivit Schaul in domum suam: David autem et viri eius ascenderunt super munimentum.
 
 <!-- p. 409 | phys 433 | good -->
 ## CAP. XXV.

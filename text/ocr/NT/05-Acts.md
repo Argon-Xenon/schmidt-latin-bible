@@ -816,7 +816,8 @@ et Erastum, ipse mansit per tempus in Asia.
 37. Adduxistis enim viros hos neque sacrilegos, neque blasphemantes Deam vestram.
 38. Si quidem igitur Demetrius, et qui cum eo artifices contra quendam causam habent, forenses (dies) habentur, et proconsules sunt: accusent se invicem.
 39. Si verò quid de aliis disquiritis, in legitima Ecclesia solvetur.
-40. Nam etiam periclitamur, ne accusemur seditionis ob hodiernum (factum,) cùm tamen nulla causa sit, ob quam possimus reddere rationem concursus huius. Quæ cùm dixisset, dimisit Ecclesiam.
+40. Nam etiam periclitamur, ne accusemur seditionis ob hodiernum (factum,) cùm tamen nulla causa sit, ob quam possimus reddere rationem concursus huius.
+41. Quæ cùm dixisset, dimisit Ecclesiam.
 
 ## CAP. XX.
 *Partes habet quatuor. In I. Paulus Hierosolymam contendens per Macedoniam iter instituit. à v. 1. In II. itinere isto impedito in Troada usque regreditur. à v. 3. In III. Concionatus in Troade adolescentem Eutychum fenestra delapsum et mortuum resuscitat. à v. 7. In IV. Ephesinos presbyteros Miletum evocatos paternè adhortatur, iisque valedicit cum lachrimis dimissus. à v. 17.*

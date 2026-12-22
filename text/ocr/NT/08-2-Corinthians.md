@@ -312,7 +312,8 @@ Tertiâ hâc vice veniam ad vos: in ore duorum testium et trium stabit omne verb
 10. Proptèr hoc hæc absens scribo, ut præsens non severitate uti cogar iuxta potestatem, quam dedit mihi Dominus in ædificationem, non autem in destructionem.
 
 11. Cæterùm, fratres, gaudete, instauramini, consolationem percipite, idem sentite, pacem colite: ita DEUS amoris et pacis erit vobiscum.
-12. Salutate vos invicem sancto osculo. Salutant vos omnes Sancti.
-13. Gratia Domini IESU CHRISTI, et amor DEI, et communicatio Sancti Spiritus (sit) cum omnibus vobis, Amen.
+12. Salutate vos invicem sancto osculo.
+13. Salutant vos omnes Sancti.
+14. Gratia Domini IESU CHRISTI, et amor DEI, et communicatio Sancti Spiritus (sit) cum omnibus vobis, Amen.
 Ad Corinthios secunda scripta fuit à Philippis (urbe) Macedoniæ per Titum et Lucam.
 

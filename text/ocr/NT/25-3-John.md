@@ -19,6 +19,5 @@ apud illos ambit Diotrephes, non admittit nos.
 11. Dilecte, ne imitare malum, sed bonum: qui bonum facit, ex DEO est: qui verò malum facit, non vidit DEUM.
 12. Demetrio testimonium datur ab omnibus, et ab ipsa veritate: sed et nos testamur, et scitis, quòd testimonium nostrum verum sit.
 13. Multa haberem scribere, sed non volo per atramentum et calamum tibi scribere.
-14. Spero verò, mox visurum me te, ubi ore ad os loquemur.
-15. Pax (sit) tibi. Salutant te Amici. Saluta amicos nominatim.
+14. Spero verò, mox visurum me te, ubi ore ad os loquemur. Pax (sit) tibi. Salutant te Amici. Saluta amicos nominatim.
 

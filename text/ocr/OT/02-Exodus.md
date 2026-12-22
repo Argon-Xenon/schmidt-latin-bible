@@ -217,44 +217,44 @@ Deò dixit DOMINUS ad Mosen; Vide, dedi te DEUM Pharaoni: et Aharon frater tuus 
 <!-- p. 86 | phys 110 | good -->
 circa flumen aquas ad bibendum: quia non potuerunt bibere de aquis fluminis.
 25. Ita impleti sunt septem dies, postquàm percussit DOMINUS flumen.
-26. Posteà dixit DOMINUS ad Mosen; Intra ad Pharaonem, et dic ad eum; sic dixit DOMINUS; dimitte populum Meum, ut serviant Mihi:
-27. Quòd si renueris tu dimittere; ecce, Ego percutiam omnem terminum tuum ranis:
-28. Prorepere enim faciet flumen (Nilus) ranas, ascendentque, et venient in domum tuam, et in conclave cubilis tui, et super lectum tuum; et in domum servorum tuorum, et in populum tuum, et in clibanos tuos, et in mactras tuas:
-29. Quin in te, et in populum tuum, et in omnes servos tuos ascendent ranæ.
 
 ## CAP. IIX.
 *Plaga I. prodigii Ranarum, quam DEUS comminatus fuit, immittitur. à v. 1. Quam II. Pharao per Mosen et Aharonem deprecatur. à v. 4. Et III. per intercessionem remotionem obtinet. à v. 8. Sed aggravanti iterùm cor IV. immittitur pediculorum prodigiosa plaga. à v. 11. Et mox V. plaga noxiorum volatilium, salvis Israëlitis. à v. 16. Quâ VI. supplicatione Mosis ablatâ, denuò cor Pharao obfirmat. à v. 25.*
-Cumque (renuente Pharaone) diceret DOMINUS ad Mosen; dic ad Aharonem; Extende manum tuam cum baculo tuo super fluvios, super flumina, et super stagna; et ascendere fac ranas super terram Ægypti:
-2. Extendit Aharon manum suam super aquas Ægypti; ascenditque rana, et operuit terram Ægypti.
-3. Equidem fecerunt sic incantatores Ægypti incantationibus suis, feceruntque ascendere ranas super terram Ægypti:
-4. Sed tamen vocavit Pharao Mosen et Aharonem, et dixit; Supplicate DOMINO, ut removeat ranas à me, et à populo meo: posteà dimittam populum, ut sacrificent DOMINO.
-5. Tùm dixit Moses Pharaoni; honorem tibi habe super me: quousque supplicare debeo pro te, et pro servis tuis, et pro populo tuo, ad excindendum ranas, à te, et è domibus tuis: (ut) tantùm in flumine supersint?
-6. Qui dixit; in crastinum. Dixit ergò; iuxta verbum tuum (fiet;) ut cognoscas, quòd non (sit quisquam) sicut DOMINUS, DEUS noster.
-7. Removebuntur enim ranæ à te, et è domibus tuis, et à servis tuis, et à populo tuo: tantùm in flumine supererunt.
-8. Ita exivit Moses et Aharon àcum Pharaone: clamavitque Moses ad DOMINUM super verbo ranarum, quas imposuerat Pharaoni.
-9. Et fecit DOMINUS iuxta verbum Mosis: mortuæ namque sunt ranæ è domibus, ex atriis, et ex agris.
-10. Quas congregarunt (Ægyptii) in acervos; et fœtuit terra.
-11. Sed cùm videret Pharao, quòd facta esset respiratio: aggravavit cor suum, nec audivit eos, sicut locutus erat DOMINUS.
-12. Quare dixit DOMINUS ad Mosen; dic ad Aharonem; Extende baculum tuum, et percute pulverem terræ: fietque in pediculos in omni terra Ægypti.
-13. Qui fecerunt sic: extendit enim Aharon manum suam cum baculo suo, et percussit pulverem terræ: undè facta est multitudo pediculorum in homine, et in bestia; omnis
+Posteà dixit DOMINUS ad Mosen; Intra ad Pharaonem, et dic ad eum; sic dixit DOMINUS; dimitte populum Meum, ut serviant Mihi:
+2. Quòd si renueris tu dimittere; ecce, Ego percutiam omnem terminum tuum ranis:
+3. Prorepere enim faciet flumen (Nilus) ranas, ascendentque, et venient in domum tuam, et in conclave cubilis tui, et super lectum tuum; et in domum servorum tuorum, et in populum tuum, et in clibanos tuos, et in mactras tuas:
+4. Quin in te, et in populum tuum, et in omnes servos tuos ascendent ranæ.
+5. Cumque (renuente Pharaone) diceret DOMINUS ad Mosen; dic ad Aharonem; Extende manum tuam cum baculo tuo super fluvios, super flumina, et super stagna; et ascendere fac ranas super terram Ægypti:
+6. Extendit Aharon manum suam super aquas Ægypti; ascenditque rana, et operuit terram Ægypti.
+7. Equidem fecerunt sic incantatores Ægypti incantationibus suis, feceruntque ascendere ranas super terram Ægypti:
+8. Sed tamen vocavit Pharao Mosen et Aharonem, et dixit; Supplicate DOMINO, ut removeat ranas à me, et à populo meo: posteà dimittam populum, ut sacrificent DOMINO.
+9. Tùm dixit Moses Pharaoni; honorem tibi habe super me: quousque supplicare debeo pro te, et pro servis tuis, et pro populo tuo, ad excindendum ranas, à te, et è domibus tuis: (ut) tantùm in flumine supersint?
+10. Qui dixit; in crastinum. Dixit ergò; iuxta verbum tuum (fiet;) ut cognoscas, quòd non (sit quisquam) sicut DOMINUS, DEUS noster.
+11. Removebuntur enim ranæ à te, et è domibus tuis, et à servis tuis, et à populo tuo: tantùm in flumine supererunt.
+12. Ita exivit Moses et Aharon àcum Pharaone: clamavitque Moses ad DOMINUM super verbo ranarum, quas imposuerat Pharaoni.
+13. Et fecit DOMINUS iuxta verbum Mosis: mortuæ namque sunt ranæ è domibus, ex atriis, et ex agris.
+14. Quas congregarunt (Ægyptii) in acervos; et fœtuit terra.
+15. Sed cùm videret Pharao, quòd facta esset respiratio: aggravavit cor suum, nec audivit eos, sicut locutus erat DOMINUS.
+16. Quare dixit DOMINUS ad Mosen; dic ad Aharonem; Extende baculum tuum, et percute pulverem terræ: fietque in pediculos in omni terra Ægypti.
+17. Qui fecerunt sic: extendit enim Aharon manum suam cum baculo suo, et percussit pulverem terræ: undè facta est multitudo pediculorum in homine, et in bestia; omnis
 <!-- p. 87 | phys 111 | good -->
 pulvis terræ factus est pediculi in omni terra Ægypti.
-14. Fecerunt quidem sic incantatores incantationibus suis, ut educerent pediculos; sed non potuerunt. Licet verò esset multitudo pediculorum in homine et in bestia:
-15. Dicerentque incantatores ad Pharaonem; digitus DEI hic (est:) obfirmatum tamen est cor Pharaonis, ut non audiret eos; sicut locutus erat DOMINUS.
+18. Fecerunt quidem sic incantatores incantationibus suis, ut educerent pediculos; sed non potuerunt. Licet verò esset multitudo pediculorum in homine et in bestia:
+19. Dicerentque incantatores ad Pharaonem; digitus DEI hic (est:) obfirmatum tamen est cor Pharaonis, ut non audiret eos; sicut locutus erat DOMINUS.
 
-16. Quare dixit DOMINUS ad Mosen; surge manè sub auroram, et consiste coram Pharaone [ecce egredietur ad aquas,] et dic ad eum; Sic dixit DOMINUS; dimitte populum Meum, ut serviant Mihi.
-17. Quia si non dimiseris populum Meum: ecce, Ego immittam in te, et in servos tuos, et in populum tuum, et in domos tuas, colluviem volatilium noxiorum: implebunturque domus Ægypti colluvie volatilium noxiorum, etiamque terra, super qua illi (Ægyptii sunt.)
-18. Mirabilem autem reddam in die isto terram Goshen, super qua populus Meus stat, ut non sit illic colluvies volatilium noxiorum: quò cognoscas, quòd Ego (sim) DOMINUS in medio terræ.
-19. Ponam namque redemtionem inter populum Meum, et inter populum tuum. Cras fiet signum hoc.
-20. Fecit itaque sic DOMINUS: venitque colluvies volatilium noxiorum ingens, in domum Pharaonis, et (in) domum servorum eius; et in omni terra Ægypti perdita est terra à faciebus colluviei.
-21. Ideò vocavit Phàrao Mosen et Aharonem, dixitque; abite, sacrificate DEO vestro in terrâ.
-22. Verùm dixit Moses; Non consultum (est) facere sic: quia abominationem Ægyptiorum sacrificabimus DOMINO, DEO nostro: ecce, si sacrificemus abominationem Ægyptiorum in oculis eorum; non(ne) lapidabunt nos?
-23. Iter (ergò) trium dierum ibimus in desertum; et sacrificabimus DOMINO, DEO nostro; prout dicet nobis.
-24. Dixit itaque Pharao; Ego dimittam vos, ut sacrificetis DOMINO, DEO vestro, in deserto; modò non longiùs pergatis eundo: supplicate (ergò) pro me.
-25. Tùm dixit Moses; Ecce, ego exibo à-cum te, et supplicabo ad DOMINUM, ut recedat colluvies volatilium noxiorum à Pharaone, à servis eius, et à populo eius cras: modò non addat Pharao illudere, ut non dimittat populum ad sacrificandum DOMINO.
-26. Ita exivit Moses à-cum Pharaone, et supplicavit ad DOMINUM.
-27. Fecitque DOMINUS iuxta verbum Mosis, et recedere fecit colluviem à Pharaone, à servis eius, et à populo eius: non relictum unum (quid.)
-28. Sed aggravavit Phàrao cor suum etiam vice hâc; nec dimisit populum.
+20. Quare dixit DOMINUS ad Mosen; surge manè sub auroram, et consiste coram Pharaone [ecce egredietur ad aquas,] et dic ad eum; Sic dixit DOMINUS; dimitte populum Meum, ut serviant Mihi.
+21. Quia si non dimiseris populum Meum: ecce, Ego immittam in te, et in servos tuos, et in populum tuum, et in domos tuas, colluviem volatilium noxiorum: implebunturque domus Ægypti colluvie volatilium noxiorum, etiamque terra, super qua illi (Ægyptii sunt.)
+22. Mirabilem autem reddam in die isto terram Goshen, super qua populus Meus stat, ut non sit illic colluvies volatilium noxiorum: quò cognoscas, quòd Ego (sim) DOMINUS in medio terræ.
+23. Ponam namque redemtionem inter populum Meum, et inter populum tuum. Cras fiet signum hoc.
+24. Fecit itaque sic DOMINUS: venitque colluvies volatilium noxiorum ingens, in domum Pharaonis, et (in) domum servorum eius; et in omni terra Ægypti perdita est terra à faciebus colluviei.
+25. Ideò vocavit Phàrao Mosen et Aharonem, dixitque; abite, sacrificate DEO vestro in terrâ.
+26. Verùm dixit Moses; Non consultum (est) facere sic: quia abominationem Ægyptiorum sacrificabimus DOMINO, DEO nostro: ecce, si sacrificemus abominationem Ægyptiorum in oculis eorum; non(ne) lapidabunt nos?
+27. Iter (ergò) trium dierum ibimus in desertum; et sacrificabimus DOMINO, DEO nostro; prout dicet nobis.
+28. Dixit itaque Pharao; Ego dimittam vos, ut sacrificetis DOMINO, DEO vestro, in deserto; modò non longiùs pergatis eundo: supplicate (ergò) pro me.
+29. Tùm dixit Moses; Ecce, ego exibo à-cum te, et supplicabo ad DOMINUM, ut recedat colluvies volatilium noxiorum à Pharaone, à servis eius, et à populo eius cras: modò non addat Pharao illudere, ut non dimittat populum ad sacrificandum DOMINO.
+30. Ita exivit Moses à-cum Pharaone, et supplicavit ad DOMINUM.
+31. Fecitque DOMINUS iuxta verbum Mosis, et recedere fecit colluviem à Pharaone, à servis eius, et à populo eius: non relictum unum (quid.)
+32. Sed aggravavit Phàrao cor suum etiam vice hâc; nec dimisit populum.
 
 ## CAP. IX.
 *Pharaoni I. Et Ægyptiis, salvis iterùm israëlitis, plaga pecorum pestilens indicitur, et immittitur. à v. 1. Itemque II. plaga ulcerum in hominibus et bestiis. à v. 8. Et III. plaga grandinis. à v. 18. excepta terra israëlitarum.*
@@ -648,18 +648,21 @@ mille generationes, quantum ad amantes Me, et observantes præcepta Mea.
 10. At dies septimus Sabbathum (esto) DOMINO DEO tuo; non facies ullum opus, tu et filius tuus, et filia tua, servus tuus, et ancilla tua, et bestia tua, et peregrinus tuus, qui in portis tuis:
 11. Quia sex diebus fecit DOMINUS cœlum, et terram, mare et omne, quod in iis (est,) quievitque in die septimo; ideò benedixit DOMINUS diei Sabbathi, et sanctificavit eum.
 12. Honora patrem tuum, et matrem tuam: ut prolongentur dies tui super terra, quam DOMINUS DEUS tuus dat tibi.
-13. Non occides: non mœchaberis: non furaberis: non respondebis contra proximum tuum (ita, ut sis) testis falsus.
-14. Non concupisces domum proximi tui: non concupisces uxorem proximi tui, et servum eius, et ancillam eius, et bovem eius, et asinum eius, et omne quod (est) proximo tuo.
+13. Non occides:
+14. non mœchaberis:
+15. non furaberis:
+16. non respondebis contra proximum tuum (ita, ut sis) testis falsus.
+17. Non concupisces domum proximi tui: non concupisces uxorem proximi tui, et servum eius, et ancillam eius, et bovem eius, et asinum eius, et omne quod (est) proximo tuo.
 
-15. Cùm autem omnis populus videret voces, et faces, et voces buccinæ, et montem fumantem: cùm videret (inquam) populus, commoti sunt, steteruntque è longinquo;
-16. Dixeruntque ad Mosen; Loquere tu nobiscum, nam (te) audiemus: non autem loquatur nobiscum DEUS, ne fortè moriamur.
-17. Sed dixit Moses ad populum; ne timeatis; quia proptereà (tantùm,) ut tentaret vos, venit DEUS (hoc modo terribili,) et ut sit timor ipsius ante facies vestras, ne peccetis.
-18. Stetit tamen populus è longinquo: Moses autem accessit ad caliginem, ubi DEUS (erat.)
-19. Tùm dixit DOMINUS ad Mosen; Sic dices ad filios israël; Vos vidistis, quòd è cœlo locutus sim vobiscum:
-20. Non (ergò) facietis Mecum (quicquam:) DEOS argenti, aut DEOS auri (inprimis) non facietis vobis.
-21. Altare terræ facies Mihi, ut sacrifices super illo holocausta tua, et pacifica tua; greges tuos, et armenta tua: in quovis (donec) loco, ubi memoriam statuero nominis Mei, veniam ad te, et benedicam tibi.
-22. Quòd si tamen altare lapidum facies Mihi, non ædificabis illos cæsos: quia, si cœlum moveris super eos, profanabis eos.
-23. Sed nec ascendes in gradibus (altis) super altare Meum; ne reveletur nuditas tua super illo.
+18. Cùm autem omnis populus videret voces, et faces, et voces buccinæ, et montem fumantem: cùm videret (inquam) populus, commoti sunt, steteruntque è longinquo;
+19. Dixeruntque ad Mosen; Loquere tu nobiscum, nam (te) audiemus: non autem loquatur nobiscum DEUS, ne fortè moriamur.
+20. Sed dixit Moses ad populum; ne timeatis; quia proptereà (tantùm,) ut tentaret vos, venit DEUS (hoc modo terribili,) et ut sit timor ipsius ante facies vestras, ne peccetis.
+21. Stetit tamen populus è longinquo: Moses autem accessit ad caliginem, ubi DEUS (erat.)
+22. Tùm dixit DOMINUS ad Mosen; Sic dices ad filios israël; Vos vidistis, quòd è cœlo locutus sim vobiscum:
+23. Non (ergò) facietis Mecum (quicquam:) DEOS argenti, aut DEOS auri (inprimis) non facietis vobis.
+24. Altare terræ facies Mihi, ut sacrifices super illo holocausta tua, et pacifica tua; greges tuos, et armenta tua: in quovis (donec) loco, ubi memoriam statuero nominis Mei, veniam ad te, et benedicam tibi.
+25. Quòd si tamen altare lapidum facies Mihi, non ædificabis illos cæsos: quia, si cœlum moveris super eos, profanabis eos.
+26. Sed nec ascendes in gradibus (altis) super altare Meum; ne reveletur nuditas tua super illo.
 
 ## CAP. XXI.
 *Leges forenses DEUS sancit I. de servo Hebræo. à v. 1. II. De filia in ancillam vendita. à v. 7. III. De homicidio et parricidio. à. v. 12. IV. De plagio. v. 16. V. De maledicente patri vel matri. v. 17. VI. De percussione viri lapide aut pugno, servi, vel ancillæ, mulieris gravidæ. à v. 18. VII. De bove cornupeta, aut in foveam incidente, aut furto ablato. à v. 29.*
@@ -703,42 +706,42 @@ maritus mulieris (venit,) exibit uxor eius cum ipso.
 34. Dominus foveæ restituet, argentum reddet domino eius; at cadaver ipsius erit.
 35. Si quando percusserit bos viri bovem socii eius, ut moriatur: vendent bovem vivum, et divident argentum eius; etiamque cadaver divident.
 36. Si autem notum fuit, quòd bos cornupeta fuisset, ab heri (et) nudius tertius; nec custodivit eum Dominus eius: restituendo restituet bovem pro bove; cadaver autem ipsius erit.
-37. Quando furatus fuerit vir bovem aut pecudem, et mactaverit illud, aut vendiderit illud: quinque boves restituet pro bove; et quatuor pecudes pro pecude.
 
 ## CAP. XXII.
 *Leges forenses continuantur: IIX. de fure in perfossione deprehenso. à v. 1. IX. De restitutione furti. à v. 2. 3. X. De depastione et incendio agri vel vineæ. v. 4. 5. De deposito XI. argenti, aut vasis, aut bestiæ. à v. 6. XII. De commodato. v. 13. 14. XIII. De virgine ad stuprum persuasa. v. 15. 16. XIV. De præstigiatrice, bestiario, idololatra. à v. 17. XV. De peregrino, vidua et orphano. à v. 20. XVI. De mutuo et pignore pauperis. à v. 24. XVII. De non maledicendo DEO aut principi. v. 27. XIIX. De primitiis et primogenitis. v. 28. 29. XIX. De discerpto in agro. v. 30.*
-I in perfossione deprehensus fuerit fur, percussusque, ut moriatur: non (imputabuntur) illi (percussori) sanguines.
-2. Sin exortus fuit Sol super eo, sanguines ipsi (imputabuntur.) Restituendo (autem) restituet (aliàs, ut dixi;) sin non (tantùm sit) ei, vendetur pro furto suo.
-3. Sin inveniendo invenietur in manu eius furtum à bove usque ad asinum, (et) usque ad pecudem, viventes: duplum restituet (tantùm.)
-4. Si depaverit vir agrum aut vineam, dum immiserit bestiam suam, ut pascat in agro alterius: optimum agri sui et optimum vineæ suæ restituet.
-5. Quando exit ignis, et apprehendit spinas, ita ut comedatur acervus (frumenti,) aut seges stans aut ager: restituendo restituet is, qui autor fuit incendii.
-6. Si quando dabit vir socio suo argentum aut vasa ad custodiendum; sed furto (res) auferetur è domo viri: si inventus fuerit fur, duplum restituet.
-7. Si non invenietur fur, adducetur Dominus domûs ad DEUM: an non miserit manum suam in opus (rem) socii sui?
-8. Super quocunque verbo prævaricationis (negantis) super bove, super asino, super pecude, super veste, super omni re perditâ, de qua dixerit (quis,)
+Quando furatus fuerit vir bovem aut pecudem, et mactaverit illud, aut vendiderit illud: quinque boves restituet pro bove; et quatuor pecudes pro pecude.
+2. I in perfossione deprehensus fuerit fur, percussusque, ut moriatur: non (imputabuntur) illi (percussori) sanguines.
+3. Sin exortus fuit Sol super eo, sanguines ipsi (imputabuntur.) Restituendo (autem) restituet (aliàs, ut dixi;) sin non (tantùm sit) ei, vendetur pro furto suo.
+4. Sin inveniendo invenietur in manu eius furtum à bove usque ad asinum, (et) usque ad pecudem, viventes: duplum restituet (tantùm.)
+5. Si depaverit vir agrum aut vineam, dum immiserit bestiam suam, ut pascat in agro alterius: optimum agri sui et optimum vineæ suæ restituet.
+6. Quando exit ignis, et apprehendit spinas, ita ut comedatur acervus (frumenti,) aut seges stans aut ager: restituendo restituet is, qui autor fuit incendii.
+7. Si quando dabit vir socio suo argentum aut vasa ad custodiendum; sed furto (res) auferetur è domo viri: si inventus fuerit fur, duplum restituet.
+8. Si non invenietur fur, adducetur Dominus domûs ad DEUM: an non miserit manum suam in opus (rem) socii sui?
+9. Super quocunque verbo prævaricationis (negantis) super bove, super asino, super pecude, super veste, super omni re perditâ, de qua dixerit (quis,)
 <!-- p. 108 | phys 132 | good -->
 quod (suum) hoc (vel) illud (fit,) usque ad DEUM veniet verbum utriusque: quem condemnabit DEUS: restituet duplum socio suo.
-9. Si quando dederit vir ad socium suum asinum, aut bovem, aut pecudem, vel quamcunque bestiam ad custodiendum: mortuumque fuerit (istud,) aut fractum, aut captivum abductum, nec viderit quisquam:
-10. Iuramentum DOMINI erit inter ambos; annon miserit manum suam in opus socii sui? tùm sumet (reliquum) dominus eius, nec (alter) restituet.
-11. Si furto ablatum fuerit à-cum ipso, rependet Domino eius.
-12. Si discerpendo discerptum fuerit, adducet de eo testem: (tùm) discerptum non restituet.
-13. Si quando commodato acceperit vir à-cum socio suo (quid,) fractum verò vel mortuum fuerit: (si) Dominus eius non (sit) cum eo, restituendo restituet.
-14. Sin dominus eius cum ipso (sit,) non restituet. Si mercede conductum sit: veniet pro mercede sua.
-15. Si persuaserit vir virgini, quæ non desponsata, ut cubet cum ea: dote dotabit eam sibi in uxorem.
-16. Si renuendo renuet pater eius dare eam illi: argentum pendet, quantum (est) dos virginum.
-17. Præstigiatricem non vivificabis.
-18. Quisquis cum bestia coiverit, moriendo morietur.
-19. Sanctificans Diis, devovebitur; nisi DOMINO soli.
-20. Peregrinum autem non premes, neque eum opprimes: quia peregrini fuistis in terra Ægypti.
-21. Ullam viduam aut orphanum non affligetis.
-22. Sin affligendo afflixeris eum: tùm, si clamando clamaverit ad Me, audiendo audiam clamorem eius:
-23. Exardescetque ira Mea, et occisurus sum vos gladio; ut fiant uxores vestræ viduæ, et filii vestri orphani.
-24. Si argentum mutuò dederis populo Meo, pauperi apud te; non eris ei sicut fœnerator: non ponetis super eum fœnus.
-25. Si oppignerando oppigneraveris vestem socii tui: antequam occidat Sol, restitues eam illi.
-26. Quia hæc operimentum eius sola, vestis hæc eius pro cute eius: super quô (ergò) cubabit? érit itaque, quando clamabit ad Me, ut audiam; quoniam miserans Ego (sum.)
-27. DEO non maledices, et principem in populo tuo non execraberis:
-28. Primitias frugum tuarum, et primitias vini tui non differes: primogenitum filiorum tuorum dabis Mihi.
-29. Sic facies bovi tuo, (et) pecori tuo: septem diebus erit cum matre sua; octavo die dabis illud Mihi.
-30. Porrò viri sanctitatis eritis Mihi: Ideò carnem in agro discerptam non comedetis, canibus proicietis eam.
+10. Si quando dederit vir ad socium suum asinum, aut bovem, aut pecudem, vel quamcunque bestiam ad custodiendum: mortuumque fuerit (istud,) aut fractum, aut captivum abductum, nec viderit quisquam:
+11. Iuramentum DOMINI erit inter ambos; annon miserit manum suam in opus socii sui? tùm sumet (reliquum) dominus eius, nec (alter) restituet.
+12. Si furto ablatum fuerit à-cum ipso, rependet Domino eius.
+13. Si discerpendo discerptum fuerit, adducet de eo testem: (tùm) discerptum non restituet.
+14. Si quando commodato acceperit vir à-cum socio suo (quid,) fractum verò vel mortuum fuerit: (si) Dominus eius non (sit) cum eo, restituendo restituet.
+15. Sin dominus eius cum ipso (sit,) non restituet. Si mercede conductum sit: veniet pro mercede sua.
+16. Si persuaserit vir virgini, quæ non desponsata, ut cubet cum ea: dote dotabit eam sibi in uxorem.
+17. Si renuendo renuet pater eius dare eam illi: argentum pendet, quantum (est) dos virginum.
+18. Præstigiatricem non vivificabis.
+19. Quisquis cum bestia coiverit, moriendo morietur.
+20. Sanctificans Diis, devovebitur; nisi DOMINO soli.
+21. Peregrinum autem non premes, neque eum opprimes: quia peregrini fuistis in terra Ægypti.
+22. Ullam viduam aut orphanum non affligetis.
+23. Sin affligendo afflixeris eum: tùm, si clamando clamaverit ad Me, audiendo audiam clamorem eius:
+24. Exardescetque ira Mea, et occisurus sum vos gladio; ut fiant uxores vestræ viduæ, et filii vestri orphani.
+25. Si argentum mutuò dederis populo Meo, pauperi apud te; non eris ei sicut fœnerator: non ponetis super eum fœnus.
+26. Si oppignerando oppigneraveris vestem socii tui: antequam occidat Sol, restitues eam illi.
+27. Quia hæc operimentum eius sola, vestis hæc eius pro cute eius: super quô (ergò) cubabit? érit itaque, quando clamabit ad Me, ut audiam; quoniam miserans Ego (sum.)
+28. DEO non maledices, et principem in populo tuo non execraberis:
+29. Primitias frugum tuarum, et primitias vini tui non differes: primogenitum filiorum tuorum dabis Mihi.
+30. Sic facies bovi tuo, (et) pecori tuo: septem diebus erit cum matre sua; octavo die dabis illud Mihi.
+31. Porrò viri sanctitatis eritis Mihi: Ideò carnem in agro discerptam non comedetis, canibus proicietis eam.
 
 ## CAP. XXIII.
 *Alia Leges forenses. XX. De vitanda in Iudicio vana fama, et communione cum impiis. à v. 1. XXI. De bove inimici errante et asino succumbente v. 4. 5. XXII. De non flectendo Iudicio, vitando mendacio, non occidendo iusto, non accipiendo munere. à v. 6. XXIII. De peregrino. v. 9. XXIV. Anno septimo intermissionis et Sabbatho. v. 10. 11. XXV De Diis falsis non nominandis. v. 13 XXVI. De tribus anni festis. à v. 14. XXVII. De sacrificiis et primitiis. v. 19. Additis promissionibus. I. De Angelo Domini ductore. à v. 20. II. Pro colentibus, non Deos falsos, sed DOMINUM. à v. 24. III. De Expulsione Canaanæorum. à v. 27.*

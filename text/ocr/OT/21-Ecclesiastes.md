@@ -103,30 +103,30 @@ nec filius nec frater (est) illi; non tamen finis omni labori eius: et ne oculus
 14. Nam de domo captivorum exivit ad regnandum: quin etiam, (qui iam est) in regno suo, natus est pauper.
 15. Vidi omnes vivos, ambulantes sub Sole, cum puero secundo, qui stabit loco eius.
 16. Non (est) finis omni populo; quoad omne, quod fuit ante illos; (sed) nec posteriores lætabuntur eo. Nam et hoc vanitas (est) et afflictio spiritus.
-17. Custodi pedem tuum, quando iveris ad domum DEI, et propinquior (esto) ad audiendum, quàm ubi dant stulti sacrificium: non enim illi (sunt) scientes, quòd faciant malum.
 
 ## CAP. V.
 *Quatuor huius Capitis partes. Quarum continet I. Præceptum secundum. v. 1, 2. II. Præceptum tertium. à v. 3. III. Præceptum quartum. v. 7. 8. IV. Præcepti quinti nonnulla. à v. 9.*
-NE præcipites os tuum, et cor tuum ne festinet educere verbum còram DEO: nam DEUS in cœlis (est,) tu autem super terra; proptereà sint verba tua pauca.
-2. Nam (sicut) venit somnium cum multitudine molestæ rei: ita etiam vox stulti cum multitudine verborum.
-3. Cùm voveris votum DEO, ne tardes exolvere illud: non enim beneplacitum (est) in (talibus) stultis: (ideò,) quod voveris, exolve.
-4. Bonum (est,) ut non voveas, præ, ut voveas, et non exolvas.
-5. Ne permittas ori tuo, ut faciat peccare carnem tuam; nec dicas coràm Angelo; atqui erratum hoc (est:) quare (enim) succenseret DEUS propter (istam) vocem tuam, ut corrumpat opus manuum tuarum?
-6. Nam (ut) in multitudine somniorum (sunt) etiam vanitates; (sic se habent) quoque verba multa: ideò DEUM time.
-7. Si oppressionem pauperis, et raptum iudicii, et iustitiæ videris in provincia (aliqua,) ne mireris super hac re: nam (est) altus supra altum observator; et alti supra istos.
-8. Et excellentia terræ in omnibus Ille (est: Idemque) Rex agro culto.
-9. Qui amat argentum, non saturatur argento: et quis amat multitudinem, (in qua) non proventus (erit?) Etiam hoc (est) vanitas.
-10. Cùm multiplicatur bonum, multiplicantur comedentes illud: Et quid rectitudinis (est) possessori eius, nisi aspectus oculorum ipsius?
-11. Suavis (est) somnus laborantis, sive parùm, sive multum comederit: sed satietas divitis non finit eum dormire.
+Custodi pedem tuum, quando iveris ad domum DEI, et propinquior (esto) ad audiendum, quàm ubi dant stulti sacrificium: non enim illi (sunt) scientes, quòd faciant malum.
+2. NE præcipites os tuum, et cor tuum ne festinet educere verbum còram DEO: nam DEUS in cœlis (est,) tu autem super terra; proptereà sint verba tua pauca.
+3. Nam (sicut) venit somnium cum multitudine molestæ rei: ita etiam vox stulti cum multitudine verborum.
+4. Cùm voveris votum DEO, ne tardes exolvere illud: non enim beneplacitum (est) in (talibus) stultis: (ideò,) quod voveris, exolve.
+5. Bonum (est,) ut non voveas, præ, ut voveas, et non exolvas.
+6. Ne permittas ori tuo, ut faciat peccare carnem tuam; nec dicas coràm Angelo; atqui erratum hoc (est:) quare (enim) succenseret DEUS propter (istam) vocem tuam, ut corrumpat opus manuum tuarum?
+7. Nam (ut) in multitudine somniorum (sunt) etiam vanitates; (sic se habent) quoque verba multa: ideò DEUM time.
+8. Si oppressionem pauperis, et raptum iudicii, et iustitiæ videris in provincia (aliqua,) ne mireris super hac re: nam (est) altus supra altum observator; et alti supra istos.
+9. Et excellentia terræ in omnibus Ille (est: Idemque) Rex agro culto.
+10. Qui amat argentum, non saturatur argento: et quis amat multitudinem, (in qua) non proventus (erit?) Etiam hoc (est) vanitas.
+11. Cùm multiplicatur bonum, multiplicantur comedentes illud: Et quid rectitudinis (est) possessori eius, nisi aspectus oculorum ipsius?
+12. Suavis (est) somnus laborantis, sive parùm, sive multum comederit: sed satietas divitis non finit eum dormire.
 <!-- p. 857 | phys 881 | good -->
-12. Est malum ægritudine plenum, (quod) vidi sub sole; divitiæ custoditæ possessori suo in malum eius:
-13. Sed perierunt etiam divitiæ istæ per casum infelicem: ut, quum genuisset filium, non (esset) in manu eius quicquam.
-14. Sicut exivit ex utero matris suæ, nudus reversurus est, ad eundum, sicut venerat, et quicquam non portabit de labore suo, quod auferat in manu sua.
-15. Certè etiam hoc malum (est) ægritudine plenum: quemadmodum venit, ita ibit: et quid lucri illi, quòd laborat in ventum?
-16. Etiam omnibus diebus ipsius in tenebris comedit; et indignatur multum, et morbus ipsi, et ira.
-17. Ecce, quod vidi ego; Bonum, ut placeat comedere, et bibere, et videre bonum in omni labore suo, quo laborabit (quis) sub Sole, numero dierum vitæ ipsius, quos dederit ipsi DEUS: hoc namque (est) pars eius.
-18. Cuicunque etiam homini dederit DEUS divitias et opes, et dominari illum fecerit (illis) ad comedendum de illis, et ad sumendum partem suam, et ad lætandum labore suo: hoc donum DEI est.
-19. Nam non multum recordabitur dierum vitæ suæ; sed DEUS (Ipse) approbat lætitiam cordis eius.
+13. Est malum ægritudine plenum, (quod) vidi sub sole; divitiæ custoditæ possessori suo in malum eius:
+14. Sed perierunt etiam divitiæ istæ per casum infelicem: ut, quum genuisset filium, non (esset) in manu eius quicquam.
+15. Sicut exivit ex utero matris suæ, nudus reversurus est, ad eundum, sicut venerat, et quicquam non portabit de labore suo, quod auferat in manu sua.
+16. Certè etiam hoc malum (est) ægritudine plenum: quemadmodum venit, ita ibit: et quid lucri illi, quòd laborat in ventum?
+17. Etiam omnibus diebus ipsius in tenebris comedit; et indignatur multum, et morbus ipsi, et ira.
+18. Ecce, quod vidi ego; Bonum, ut placeat comedere, et bibere, et videre bonum in omni labore suo, quo laborabit (quis) sub Sole, numero dierum vitæ ipsius, quos dederit ipsi DEUS: hoc namque (est) pars eius.
+19. Cuicunque etiam homini dederit DEUS divitias et opes, et dominari illum fecerit (illis) ad comedendum de illis, et ad sumendum partem suam, et ad lætandum labore suo: hoc donum DEI est.
+20. Nam non multum recordabitur dierum vitæ suæ; sed DEUS (Ipse) approbat lætitiam cordis eius.
 
 ## CAP. VI.
 *Caput hoc habet reliqua de Præcepto quinto; ita ut I. pro fuga avaritiæ Ratio quinta à pœna divina. à v. 1. adferatur. II. Ratio Sexta, ab absurdo. à v. 7.*

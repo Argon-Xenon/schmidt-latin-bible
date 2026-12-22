@@ -281,11 +281,10 @@ CÆterùm signum magnum visum est in cœlo; mulier circumdata solem, et luna sub
 15. Eiecit quidem serpens post mulierem, ex ore suo, aquam sicut fluvium, ut hanc à flumine absorptam faceret:
 16. Sed adiuvit terra mulierem; aperuit enim terra os suum, et deglutivit fluvium, quem eiecit draco ex ore suo.
 17. Unde iratus est draco contra mulierem, abivitque, ut faceret bellum cum reliquis seminis eius, qui tenebant mandata DEI, et habent testimonium IESU CHRISTI.
-18. Tunc stare factus sum iuxta arenam maris.
 
 ## CAP. XIII.
 *Partes habet Tres: In I. ascendit è mari bestia septiceps, cum decem cornibus: quæ prolixè describitur cum potestate à dracone accepta. à v. 1. In II. Animal bicorne ascendit è terra, bestiæ parastata. à v. 11. In III. habetur Imago bestiæ, et character eius. à v. 14.*
-ET vidi ex mari bestiam ascendentem, quæ habebat capita septem, et cornua decem, et super cornibus suis decem diademata, super capitibus autem suis nomen blasphemiæ.
+Tunc stare factus sum iuxta arenam maris. ET vidi ex mari bestiam ascendentem, quæ habebat capita septem, et cornua decem, et super cornibus suis decem diademata, super capitibus autem suis nomen blasphemiæ.
 2. Bestia verò, quam vidi, erat similis pardali: pedes tamen eius quasi ursi, at os eius sicut os leonis: cui dedit draco virtutem suam, et thronum suum, et potestatem magnam.
 3. Posteà vidi unum capitum illius, quasi sauciatum ad mortem: sed plaga mortis eius sanata est, ita ut admiratione capti sint in totâ terrâ post bestiam (euntes.)
 4. Unde adorarunt draconem, qui dedit potestatem bestiæ; itemque adorarunt bestiam, dicentes; Quis similis (est) bestiæ? quis potest pugnare cum eâ?
@@ -494,7 +493,8 @@ sanctam Ierusalem novam descendentem à DEO è cœlo, paratam sicut sponsam orna
 23. Urbs porrò non opus habet sole, neque lunâ, ut luceant in eâ: Gloria enim DEI illustravit eam, et lucerna eius Agnus (est.)
 24. Gentes verò, quæ servantur, in luce eius ambulabunt; et Reges terræ adferent gloriam et honorem suum in eam.
 25. Portæ autem eius non claudentur interdiu: nox enim non est ibi.
-26. Adferentque gloriam et honorem gentium in eam. Sed non ingredietur in eam ullum immundum, et faciens abominationem et mendacium; nisi qui scripti in libro vitæ Agni.
+26. Adferentque gloriam et honorem gentium in eam.
+27. Sed non ingredietur in eam ullum immundum, et faciens abominationem et mendacium; nisi qui scripti in libro vitæ Agni.
 
 ## CAP. XXII.
 *Partes sunt quinque,. In I. describuntur fluvius, ligna, et universus status novæ Hierosolymæ. à v. 1. In II. Ioannes Angelum adoraturus prohibetur ab illo. à v. 8. In III. idem instruitur de libro Apocalypseos. v 10. 11. In IV. est valedictio IEsu absunt. v. 16. In V. Conclusio libri totius. à v. 17.*

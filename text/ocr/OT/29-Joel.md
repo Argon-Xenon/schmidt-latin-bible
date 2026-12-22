@@ -60,16 +60,14 @@ habitacula deserti: quia arbor feret fructum suum; (et) ficus atque vitis dabunt
 25. Atque (sic) compensabo vobis annos, quos consumsit locusta, melolontha, et bruchus, et eruca; exercitus Meus magnus, quem misi inter vos.
 26. Tum comedetis comedendo, ita ut saturemini; et laudabitis Nomen DOMINI DEI vestri, qui egit vobiscum mirabilia faciendo: nec pudefient populus Meus in æternum.
 27. Tum cognoscetis, quod in medio israëlis Ego; et Ego DOMINUS DEUS vester (sim,) nec (quisquam) amplius: ideò (inquam) non pudefient populus Meus in æternum.
+*Partes huius Capitis duæ sunt, iuxta duplicem promissionem. Quarum I. Effusio Spiritus Sancti super Apostolos in N. Test. à v. 1. II. Ereptio credentium in Ziione N. T. v. ult.*
+28. Fiet etiam posteà: Effundam Spiritum Meum super omnem carnem, ita ut (etiam) prophetent filii vestri, et filiæ vestræ: Senes vestri somnia somnient; iuvenes vestri visiones videant.
+29. Etiamque super servos, et superancillas, in diebus illis effundam Spiritum Meum.
+30. Quin dabo prodigia in cœlis et in terra; sanguinem, et ignem, et columnas fumi.
+31. Sol vertetur in tenebras, et luna in sanguinem; antequam veniat dies DOMINI magnus et terribilis.
+32. Fiet autem; omnis qui invocaverit Nomen DOMINI, eripietur: quia in monte Ziionis, et in Hierosolyma erit evasio, sicut dixit DOMINUS, et inter residuos, quos DOMINUS (erit) vocans.
 
 ## CAP. III.
-*Partes huius Capitis duæ sunt, iuxta duplicem promissionem. Quarum I. Effusio Spiritus Sancti super Apostolos in N. Test. à v. 1. II. Ereptio credentium in Ziione N. T. v. ult.*
-Fiet etiam posteà: Effundam Spiritum Meum super omnem carnem, ita ut (etiam) prophetent filii vestri, et filiæ vestræ: Senes vestri somnia somnient; iuvenes vestri visiones videant.
-2. Etiamque super servos, et superancillas, in diebus illis effundam Spiritum Meum.
-3. Quin dabo prodigia in cœlis et in terra; sanguinem, et ignem, et columnas fumi.
-4. Sol vertetur in tenebras, et luna in sanguinem; antequam veniat dies DOMINI magnus et terribilis.
-5. Fiet autem; omnis qui invocaverit Nomen DOMINI, eripietur: quia in monte Ziionis, et in Hierosolyma erit evasio, sicut dixit DOMINUS, et inter residuos, quos DOMINUS (erit) vocans.
-
-## CAP. IV.
 *Partes huius Capitis duæ sunt. I. Liberatio Israëlis et Iuda è captivitate, et ab hostibus. à v. 1. II. Conversio gentium per iudicium in valle Iehoschaphati. v. 2. Ubi (1.) citatio ad iudicium. à v. 9. (2.) Iudicii processus. à v. 12. (3.) Eventus. à v. 17.*
 Ecce enim in diebus istis, et in tempore isto (fiet,) quibus reducam captivitatem Iehudæ et Hierosolymæ:
 2. Congregabo omnes gentes, et descendere faciam eas ad vallem Iehoschaphati; ut disceptem cum illis ibi super populo Meo, et super hæreditate Mea, israële, quem disperserunt inter gentes, et terram Meam diviserunt.

@@ -116,51 +116,51 @@ opus habemus nos super hoc verbo respondere tibi.
 28. (Quare) respondens (fuit) Nebucadnezar, et dicens; Benedictus DEUS eorum, (scil.) Schadrachi, Meschachi, et Abed-Negonis: qui misit Angelum Suum, et eripuit servos Suos, qui confisi fuerunt super Ipso: quando verbum Regis neglexerunt, et tradiderunt corpora sua, ut non colerent, nec adorarent ullum DEUM, præter DEUM suum.
 29. À me itaque positum (esto) decretum, ut omnis populus, gens, et lingua, qui dixerit errorem contra DEUM eorum, (scil.) Schadrachi, Meschachi, et Abed-Negonis, frusta fiat, et domus eius sterquilinium ponatur: proptereà quòd non est DEUS alius, qui possit liberare, sicut hic.
 30. Tunc Rex promovit Schadrachum, Meschachum et Abed-Negonem in provincia Babelis.
-31. (Scripsit posteà Rex:) Nebucadnezar Rex omnibus populis, gentibus et linguis, qui habitant in omni terra, pax vestra augeatur.
-32. Signa et mirabilia, quæ fecit mecum Deus Altissimus, placuit coram me, indicare.
-<!-- p. 225 | phys 1121 | good -->
-33. (Nam) signa Eius quàm magna (sunt,) et mirabilia Eius, quàm potentia? Regnum Eius (est) regnum seculi, et dominium Eius cum seculo et seculo.
 
 ## CAP. IV.
 *Est in hoc Capite Epistola Nebucadnezaris, cuius titulus Cap. præc. à v. 31. Partes autem habet duas. In I. ipsa est Regis Epistola seu rescriptum. In quo (1.) narratur somnium Regis de arbore: à v. 1. (2.) Eius interpretatio à Daniiele data: à v. 15. In II. Consequentia. Ubi (1.) consilium Daniielis. v. 24. (2.) Eventus somnii: à v. 25. (3.) Nebucadnezaris conversio: v. ult.*
-EGo Nebucadnezar quietus eram in domo mea, et virens (vegetus) in palatio meo.
-2. (Cùm) somnium vidi, quod terruit me; et cogitationes super cubili meo, et visiones capitis mei perturbarunt me.
-3. A me itaque positum (est) decretum, ut introducerent ante me omnes sapientes Babelis, ut interpretationem somnii notam facerent mihi.
-4. Tunc ingressi (sunt) Astrologi, divinatores, Chaldæi, et decisores: somniumque dicens (fui) ego ante ipsos: sed interpretationem eius non (fuerunt) notam facientes mihi.
-5. Tandem verò ingressus est ante me Daniiel, cuius nomen Belteschazar, iuxta nomen Dei mei; et in quo Spiritus Deorum sanctorum (est:) Somnium itaque coram eo dixi.
-6. Belteschazar, princeps Astrologorum, de quo ego scio, quòd Spiritus Deorum sanctorum in te (sit,) et ullum arcanum non difficile (sit) tibi, visiones somnii mei, quod vidi, et interpretationem eius dic.
-7. Visiones autem capitis mei super cubili meo (hæ sunt:) videns fui; cùm, ecce, arbor in medio terræ (fuit,) et altitudo eius magna.
-8. Crevit arbor, et robusta facta est, ut altitudo eius pertigerit usque ad cœlum, et prospectus eius ad finem omnis terræ.
-9. Folium eius pulchrum, et flos eius multus, et cibus omnibus in ea (erat:) sub illa umbram habebat bestia agri, et in ramis eius habitabant aves cœli, et ex ea alebatur omnis caro.
-10. Videns fui in visionibus capitis mei super cubili meo; et, ecce, Vigil et Sanctus de cœlo descendens (erat.)
-11. Clamans (erat) ex viribus, et sic dicens; excidite arborem, et amputate ramos eius; discutite folium eius, et dispergite florem eius: fugiat bestia à-sub ea, et aves à ramis eius.
-12. Verùm stirpem radicum eius in terra relinquite; et in vinculo ferri et æris, in herba agri: et in rore cœlorum tingatur; et cum bestia pars eius (fit) in gramine terræ.
-13. Cor eius ab homine mutabunt, et cor bestiæ dabitur ei; dum septem tempora transibunt super eum.
-14. Per decretum vigilum verbum (factum,) et per dictum Sanctorum (est) quæsitum: usque dum noverint viventes, quòd Dominus (sit) Altissimus in regno hominis, et ei, cui vult, det illud, ut humillimum hominum excitet super illud.
-15. Hoc somnium vidi ego Rex Nebucadnezar: tu ergò, Belteschazar, interpretationem eius dic: quoniam omnes sapientes regni mei non possunt interpretationem notam facere mihi: tu verò potes, quia Spiritus Deorum sanctorum in te (est.)
-16. Tunc Daniiel, cuius nomen (est) Belteschazar, obstupuit circiter horam unam; et cogitationes eius perturbarunt eum: (cumque) responderet Rex, et diceret; Belteschazar, somnium et interpretatio eius ne perturbet te: (Posteà) respondens fuit Belteschazar, et dicens; Domine, mi, somnium (utinam datum esset) osoribus tuis, et interpretatio eius inimicis tuis!
-17. Arbor, quam vidisti, quod creverit,
+(Scripsit posteà Rex:) Nebucadnezar Rex omnibus populis, gentibus et linguis, qui habitant in omni terra, pax vestra augeatur.
+2. Signa et mirabilia, quæ fecit mecum Deus Altissimus, placuit coram me, indicare.
+<!-- p. 225 | phys 1121 | good -->
+3. (Nam) signa Eius quàm magna (sunt,) et mirabilia Eius, quàm potentia? Regnum Eius (est) regnum seculi, et dominium Eius cum seculo et seculo.
+4. EGo Nebucadnezar quietus eram in domo mea, et virens (vegetus) in palatio meo.
+5. (Cùm) somnium vidi, quod terruit me; et cogitationes super cubili meo, et visiones capitis mei perturbarunt me.
+6. A me itaque positum (est) decretum, ut introducerent ante me omnes sapientes Babelis, ut interpretationem somnii notam facerent mihi.
+7. Tunc ingressi (sunt) Astrologi, divinatores, Chaldæi, et decisores: somniumque dicens (fui) ego ante ipsos: sed interpretationem eius non (fuerunt) notam facientes mihi.
+8. Tandem verò ingressus est ante me Daniiel, cuius nomen Belteschazar, iuxta nomen Dei mei; et in quo Spiritus Deorum sanctorum (est:) Somnium itaque coram eo dixi.
+9. Belteschazar, princeps Astrologorum, de quo ego scio, quòd Spiritus Deorum sanctorum in te (sit,) et ullum arcanum non difficile (sit) tibi, visiones somnii mei, quod vidi, et interpretationem eius dic.
+10. Visiones autem capitis mei super cubili meo (hæ sunt:) videns fui; cùm, ecce, arbor in medio terræ (fuit,) et altitudo eius magna.
+11. Crevit arbor, et robusta facta est, ut altitudo eius pertigerit usque ad cœlum, et prospectus eius ad finem omnis terræ.
+12. Folium eius pulchrum, et flos eius multus, et cibus omnibus in ea (erat:) sub illa umbram habebat bestia agri, et in ramis eius habitabant aves cœli, et ex ea alebatur omnis caro.
+13. Videns fui in visionibus capitis mei super cubili meo; et, ecce, Vigil et Sanctus de cœlo descendens (erat.)
+14. Clamans (erat) ex viribus, et sic dicens; excidite arborem, et amputate ramos eius; discutite folium eius, et dispergite florem eius: fugiat bestia à-sub ea, et aves à ramis eius.
+15. Verùm stirpem radicum eius in terra relinquite; et in vinculo ferri et æris, in herba agri: et in rore cœlorum tingatur; et cum bestia pars eius (fit) in gramine terræ.
+16. Cor eius ab homine mutabunt, et cor bestiæ dabitur ei; dum septem tempora transibunt super eum.
+17. Per decretum vigilum verbum (factum,) et per dictum Sanctorum (est) quæsitum: usque dum noverint viventes, quòd Dominus (sit) Altissimus in regno hominis, et ei, cui vult, det illud, ut humillimum hominum excitet super illud.
+18. Hoc somnium vidi ego Rex Nebucadnezar: tu ergò, Belteschazar, interpretationem eius dic: quoniam omnes sapientes regni mei non possunt interpretationem notam facere mihi: tu verò potes, quia Spiritus Deorum sanctorum in te (est.)
+19. Tunc Daniiel, cuius nomen (est) Belteschazar, obstupuit circiter horam unam; et cogitationes eius perturbarunt eum: (cumque) responderet Rex, et diceret; Belteschazar, somnium et interpretatio eius ne perturbet te: (Posteà) respondens fuit Belteschazar, et dicens; Domine, mi, somnium (utinam datum esset) osoribus tuis, et interpretatio eius inimicis tuis!
+20. Arbor, quam vidisti, quod creverit,
 <!-- p. 226 | phys 1122 | good -->
 et robusta facta sit, ita ut altitudo eius attingeret cœlos, et prospectus eius in omnem terram:
-18. Folium autem eius (fuerit) pulchrum, et flos eius multus, et cibus omnibus in ea: sub ea habitaverit bestia agri, et in ramis eius habitaculum habuerint aves cœlorum:
-19. (Hæc) tu es Rex, qui crevisti et robustus factus es; ita ut magnitudo tua creverit, et pervenerit ad cœlos, et dominium tuum ad finem terræ.
-20. Quòd verò vidit Rex Vigilem, et Sanctum descendentem è cœlis, et dicentem; Excidite arborem, et perdite eam: sed stirpem radicum eius in terra relinquite, et in vinculo ferri et æris, in herba agri; et in rore cœlorum tingatur, et cum bestia agri pars eius, usque dum septem tempora transibunt super eam:
-21. Hæc (est) interpretatio, Rex: nimirum decretum Altissimi est, quod venit super dominum meum, Regem.
-22. Te namque expellent ab homine, et cum bestia agri futura est habitatio tua, et herbam, sicut boves, gustare te facient, et à rore cœlorum te sinent tingi, atque septem tempora transibunt super te, usque dum cognoscas, quòd dominator (sit) Altissimus in regnum hominis, et ei, cui vult, det illud.
-23. Quod porrò dixerunt, ut relinquerent stirpem radicum arboris; (hoc vult:) Regnum tuum tibi manebit; ex quo cognoveris, quòd dominatores (sint) cœli.
-24. Quare Rex consilium meum placeat tibi, ut peccata tua in iustitiam abrumpas (mutes,) et iniquitates tuas in misereri (miserationem) afflictorum: si futura sit diuturnitas tranquillitati tuæ.
-25. Omne (hoc) pervenit super Nebucadnezarem Regem.
-26. Sub finem (enim) mensium duodecim, super palatio regni Babelis, ambulans fuit:
-27. (Atque) respondens Rex et dicens; nonne hæc est Babel magna, quam ego ædificavi in domum (sedem) regni, per robur fortitudinis meæ, et in gloriam honoris mei?
-28. Adhuc verbum in ore Regis, (cum) vox è cœlis cecidit; Tibi dicentes (sunt) Nebucadnezar Rex; regnum transivit de te:
-29. Et ab homine expellent te, et cum bestia agri (erit) habitatio tua: herbam, sicut boves, te gustare facient, et septem tempora transibunt super te; usque dum scias, quòd dominator (sit) Altissimus in regnum hominis, et ei, cui vult, det illud.
-30. In ea ipsa hora verbum impletum est super Nebucadnezare: nam ab homine expulsus est, ut herbam, sicut boves, comederet, et à rore cœlorum corpus eius tingeretur; usque dum crinis eius, sicut aquilarum (pennæ,) cresceret, et ungues eius, sicut avium.
-31. Sed sub finem dierum ego Nebucadnezar oculos meos in cœlum sustuli, et ratio mea super me rediit, et Altissimo benedixi, et Viventem in seculum laudavi et honoravi: Cuius dominium (est) dominium seculi, et regnum Eius cum generatione et generatione.
-32. At omnes habitatores terræ sicut nihil æstimati (sunt;) et iuxta velle Suum agit cum exercitu cœlorum, et habitatoribus terræ: nec est, qui inhibeat manum Eius, et dicat Ipsi; quid facis?
-33. In isto ipso tempore ratio mea rediit super me; et in gloriam regni mei honor meus et splendor meus rediit super me; meque gubernatores (duces) mei et magnates mei quæsiverunt
+21. Folium autem eius (fuerit) pulchrum, et flos eius multus, et cibus omnibus in ea: sub ea habitaverit bestia agri, et in ramis eius habitaculum habuerint aves cœlorum:
+22. (Hæc) tu es Rex, qui crevisti et robustus factus es; ita ut magnitudo tua creverit, et pervenerit ad cœlos, et dominium tuum ad finem terræ.
+23. Quòd verò vidit Rex Vigilem, et Sanctum descendentem è cœlis, et dicentem; Excidite arborem, et perdite eam: sed stirpem radicum eius in terra relinquite, et in vinculo ferri et æris, in herba agri; et in rore cœlorum tingatur, et cum bestia agri pars eius, usque dum septem tempora transibunt super eam:
+24. Hæc (est) interpretatio, Rex: nimirum decretum Altissimi est, quod venit super dominum meum, Regem.
+25. Te namque expellent ab homine, et cum bestia agri futura est habitatio tua, et herbam, sicut boves, gustare te facient, et à rore cœlorum te sinent tingi, atque septem tempora transibunt super te, usque dum cognoscas, quòd dominator (sit) Altissimus in regnum hominis, et ei, cui vult, det illud.
+26. Quod porrò dixerunt, ut relinquerent stirpem radicum arboris; (hoc vult:) Regnum tuum tibi manebit; ex quo cognoveris, quòd dominatores (sint) cœli.
+27. Quare Rex consilium meum placeat tibi, ut peccata tua in iustitiam abrumpas (mutes,) et iniquitates tuas in misereri (miserationem) afflictorum: si futura sit diuturnitas tranquillitati tuæ.
+28. Omne (hoc) pervenit super Nebucadnezarem Regem.
+29. Sub finem (enim) mensium duodecim, super palatio regni Babelis, ambulans fuit:
+30. (Atque) respondens Rex et dicens; nonne hæc est Babel magna, quam ego ædificavi in domum (sedem) regni, per robur fortitudinis meæ, et in gloriam honoris mei?
+31. Adhuc verbum in ore Regis, (cum) vox è cœlis cecidit; Tibi dicentes (sunt) Nebucadnezar Rex; regnum transivit de te:
+32. Et ab homine expellent te, et cum bestia agri (erit) habitatio tua: herbam, sicut boves, te gustare facient, et septem tempora transibunt super te; usque dum scias, quòd dominator (sit) Altissimus in regnum hominis, et ei, cui vult, det illud.
+33. In ea ipsa hora verbum impletum est super Nebucadnezare: nam ab homine expulsus est, ut herbam, sicut boves, comederet, et à rore cœlorum corpus eius tingeretur; usque dum crinis eius, sicut aquilarum (pennæ,) cresceret, et ungues eius, sicut avium.
+34. Sed sub finem dierum ego Nebucadnezar oculos meos in cœlum sustuli, et ratio mea super me rediit, et Altissimo benedixi, et Viventem in seculum laudavi et honoravi: Cuius dominium (est) dominium seculi, et regnum Eius cum generatione et generatione.
+35. At omnes habitatores terræ sicut nihil æstimati (sunt;) et iuxta velle Suum agit cum exercitu cœlorum, et habitatoribus terræ: nec est, qui inhibeat manum Eius, et dicat Ipsi; quid facis?
+36. In isto ipso tempore ratio mea rediit super me; et in gloriam regni mei honor meus et splendor meus rediit super me; meque gubernatores (duces) mei et magnates mei quæsiverunt
 <!-- p. 227 | phys 1123 | good -->
 verunt, et super regnum meum restitutus sum (restitutio mihi facta est,) et magnitudo amplior addita est mihi.
-34. Nunc (ergò) ego Nebucadnezar laudans (sum,) et extollens, et honorans Regem cœlorum, Cuius omnia opera (sunt) veritas, et viæ Eius iudicium: et qui ambulant in superbia, (eos) potest humiliare.
+37. Nunc (ergò) ego Nebucadnezar laudans (sum,) et extollens, et honorans Regem cœlorum, Cuius omnia opera (sunt) veritas, et viæ Eius iudicium: et qui ambulant in superbia, (eos) potest humiliare.
 
 ## CAP. V.
 *Capitis huius Partes quinque sunt. In I. Belschazar Rex in convivio vasa DEI profanat. à v. 1. Ideò in II. à manu miraculosè scribente in pariete terretur. à v. 5. In III. consolationem et consilium à Regina accipit. à v. 10. In IV. Daniiel vocatus scripturam legit et interpretatur. à v. 13. In V. Daniiel honoratur: at Belschazar occiditur. v. 29. 30.*
@@ -195,42 +195,42 @@ BElschazar Rex fecit convivium magnum Magnatibus suis mille, et coram mille (his
 28. Peres, (divisus:) divisum est regnum tuum, datumque Medo et Persæ.
 29. Tunc dixit Belschazar, ut vestirent Daniielem purpura, et torques auri (esset) super collo eius; et proclamarent de eo, ut esset dominator tertius in regno.
 30. (Sed) in illa ipsa nocte occisus est Belschazar Rex Chaldæus.
+31. Darius autem Medus accepit regnum, quasi filius annorum sexaginta et duorum.
 
 <!-- p. 229 | phys 1125 | good -->
 ## CAP. VI.
 *Caput hoc Partes habet quinque. In I. Daniieli, in regno Darii Medi evecto, à Principibus Regis insidiæ struuntur per edictum Regium. à v. 1. In II. ob edicti transgressionem ab iisdem Daniiel accusatur. à v. 11. In II. ob edicti transgressionem ab iisdem Daniiel accusatur. à v. 11. In III. in foveam leonum frustra renitente Rege conicitur. à v. 15. In IV. verò salvus educitur. à v. 20. Inde in V. secutum (1.) ut hostes eius in foveam conicerentur. v. 25. (2.) Darius autem pro DEO Daniielis colendo ad omnes populos scriberet. à v. 26.*
-Darius autem Medus accepit regnum, quasi filius annorum sexaginta et duorum.
-2. Placuit (itaque) Dario, ut constitueret super regnum Satrapas centum et viginti, qui essent in toto regno.
-3. Super verò eos principes tres, ex quibus Daniiel unus (erat;) ut Satrapæ isti essent dantes illis rationem, nec Rex esset damnum patiens.
-4. Tunc Daniiel hic fuit superans Principes et Satrapas: proptereà quòd Spiritus excellentior in ipso: ideò Rex cogitabat constituere eum super totum regnum.
-5. Tum (verò) Principes et Satrapæ quærentes fuerunt causam, ut invenirent contra Daniielem, ex parte regni: sed nullam causam, aut culpam potuerunt invenire; proptereà quòd fidelis ille, et ullus error, aut culpa non inventa est contra eum.
-6. Tunc viri isti (erant) dicentes; quia (certè) non inveniemus contra Daniielem hunc ullam causam: nisi invenerimus contra eum in lege DEI ipsius.
-7. Ideoque Principes et Satrapæ isti congregati sunt ad Regem, et sic dicentes (fuerunt) ei; Darie Rex, in secula vive.
-8. Consilium inierunt omnes Principes regni, Antistites et Satrapæ, gubernatores (Duces) et præfecti, ut constituatur statutum, Rex, et corroboretur interdictum, quo omnis, qui petierit petitionem ab ullo Deo aut homine, intra dies triginta, nisi à te, Rex, coniciatur in foveam leonum.
-9. Iam (itaque) Rex, constitue interdictum, et obsigna scripturam, quam non liceat immutare, iuxta ius Medorum et Persarum, quod non abrogatur.
-10. Quapropter Rex Darius obsignavit scripturam et interdictum.
-11. Daniiel autem, quum cognovit, quòd obsignata esset scriptura, ingressus est in domum suam, et fenestræ apertæ ipsi (erant) in cœnaculo ipsius versus Hierosolymam: ubi vicibus tribus in die ille benedicebat super genubus suis, et orans (erat,) et confitens coram DEO suo; eò quod erat (hoc) faciens antehac.
-12. Tunc viri isti congregati sunt, et invenerunt Daniielem petentem et orantem coram DEO suo.
-13. Ideò accesserunt, et dicentes (fuerunt) coram Rege de interdicto Regis; Nonne interdictum obsignasti, ut omnis homo, qui petierit ab ullo DEO aut homine (quid) intra dies triginta, nisi à te, Rex, coniciatur in foveam leonum? Respondens (fuit) Rex, et dicens; Firmum verbum (est) sicut ius Medorum et Persarum, quod non abrogatur.
-14. Tunc responderunt, et dicentes (fuerunt) coram Rege: Atqui Daniiel, qui (est) de filiis migrationis Iehudæ, non posuit super te, Rex, animum, et super edictum, quod obsignasti: sed tribus vicibus in die petit petitionem suam.
-15. Tum Rex ubi verbum audivit, valdè malum fuit super eo, ut super Daniielem posuerit studium ad eripiendum eum; adeò ut usque occasum solis fuerit negotiosus ad liberandum eum.
-16. Tum (verò) viri isti congregarunt
+Placuit (itaque) Dario, ut constitueret super regnum Satrapas centum et viginti, qui essent in toto regno.
+2. Super verò eos principes tres, ex quibus Daniiel unus (erat;) ut Satrapæ isti essent dantes illis rationem, nec Rex esset damnum patiens.
+3. Tunc Daniiel hic fuit superans Principes et Satrapas: proptereà quòd Spiritus excellentior in ipso: ideò Rex cogitabat constituere eum super totum regnum.
+4. Tum (verò) Principes et Satrapæ quærentes fuerunt causam, ut invenirent contra Daniielem, ex parte regni: sed nullam causam, aut culpam potuerunt invenire; proptereà quòd fidelis ille, et ullus error, aut culpa non inventa est contra eum.
+5. Tunc viri isti (erant) dicentes; quia (certè) non inveniemus contra Daniielem hunc ullam causam: nisi invenerimus contra eum in lege DEI ipsius.
+6. Ideoque Principes et Satrapæ isti congregati sunt ad Regem, et sic dicentes (fuerunt) ei; Darie Rex, in secula vive.
+7. Consilium inierunt omnes Principes regni, Antistites et Satrapæ, gubernatores (Duces) et præfecti, ut constituatur statutum, Rex, et corroboretur interdictum, quo omnis, qui petierit petitionem ab ullo Deo aut homine, intra dies triginta, nisi à te, Rex, coniciatur in foveam leonum.
+8. Iam (itaque) Rex, constitue interdictum, et obsigna scripturam, quam non liceat immutare, iuxta ius Medorum et Persarum, quod non abrogatur.
+9. Quapropter Rex Darius obsignavit scripturam et interdictum.
+10. Daniiel autem, quum cognovit, quòd obsignata esset scriptura, ingressus est in domum suam, et fenestræ apertæ ipsi (erant) in cœnaculo ipsius versus Hierosolymam: ubi vicibus tribus in die ille benedicebat super genubus suis, et orans (erat,) et confitens coram DEO suo; eò quod erat (hoc) faciens antehac.
+11. Tunc viri isti congregati sunt, et invenerunt Daniielem petentem et orantem coram DEO suo.
+12. Ideò accesserunt, et dicentes (fuerunt) coram Rege de interdicto Regis; Nonne interdictum obsignasti, ut omnis homo, qui petierit ab ullo DEO aut homine (quid) intra dies triginta, nisi à te, Rex, coniciatur in foveam leonum? Respondens (fuit) Rex, et dicens; Firmum verbum (est) sicut ius Medorum et Persarum, quod non abrogatur.
+13. Tunc responderunt, et dicentes (fuerunt) coram Rege: Atqui Daniiel, qui (est) de filiis migrationis Iehudæ, non posuit super te, Rex, animum, et super edictum, quod obsignasti: sed tribus vicibus in die petit petitionem suam.
+14. Tum Rex ubi verbum audivit, valdè malum fuit super eo, ut super Daniielem posuerit studium ad eripiendum eum; adeò ut usque occasum solis fuerit negotiosus ad liberandum eum.
+15. Tum (verò) viri isti congregarunt
 <!-- p. 230 | phys 1126 | good -->
 se ad Regem, et dicentes (fuerunt) Regi; Scito, Rex, quòd ius (sit) Medis et Persis, ut omne interdictum aut statutum, quod Rex constituerit, non liceat immutare.
-17. Quare dixit Rex, ut adducerent Daniielem, et conicerent in foveam leonum: respondit (tamen) Rex, et dixit Daniieli; Deus tuus, quem tu colens (es) iugiter, hic (inquam) eripiat te.
-18. Allatus etiam est lapis unus, et positus super os foveæ, obsignavitque eum Rex annulo suo, et annulo Magnatum suorum, ut non immutaretur quicquam circa Daniielem.
-19. Tum abivit Rex in palatium suum, et pernoctavit ieiunus, et Musicos (somnum allicientes) non inferri fecit ante se: somnusque eius abiit ab ipso.
-20. Posteà Rex sub auroram surrexit cum luce (cum illucesceret:) cumque festinatione ad foveam leonum abiit.
-21. Cumque appropinquasset ad foveam, ad Daniielem voce tristi clamavit: respondens, (inquam, fuit) Rex, et dicens Daniieli; Daniiel, serve DEI Vivi, Deus tuus, quem tu colens (eras) iugiter, potuitne eripere te à leonibus?
-22. Tunc Daniiel cum Rege locutus est; Rex, in secula vive.
-23. DEUS meus misit Angelum suum, et clausit os leonum, ut non læserint me: ideò quòd coram Eo innocentia inventa est mihi; sed etiam coram te, Rex, perditionem non feci.
-24. Tunc (quod ad) Regem, valdè bonum (hoc) fuit super eo, et Daniielem dixit, ut ascendere facerent è fovea: ascendere itaque factus est Daniiel è fovea, et ulla læsio non inventa est in eo; quia confisus erat DEO suo.
-25. Dixit verò Rex, ut adducerent viros istos, qui accusaverant Daniielem; quos in foveam leonum coniecerunt; ipsos, filios ipsorum et uxores eorum; nec pervenerunt ad imum foveæ, cum iam corripuerunt eos leones, et omnia ossa eorum contriverunt.
+16. Quare dixit Rex, ut adducerent Daniielem, et conicerent in foveam leonum: respondit (tamen) Rex, et dixit Daniieli; Deus tuus, quem tu colens (es) iugiter, hic (inquam) eripiat te.
+17. Allatus etiam est lapis unus, et positus super os foveæ, obsignavitque eum Rex annulo suo, et annulo Magnatum suorum, ut non immutaretur quicquam circa Daniielem.
+18. Tum abivit Rex in palatium suum, et pernoctavit ieiunus, et Musicos (somnum allicientes) non inferri fecit ante se: somnusque eius abiit ab ipso.
+19. Posteà Rex sub auroram surrexit cum luce (cum illucesceret:) cumque festinatione ad foveam leonum abiit.
+20. Cumque appropinquasset ad foveam, ad Daniielem voce tristi clamavit: respondens, (inquam, fuit) Rex, et dicens Daniieli; Daniiel, serve DEI Vivi, Deus tuus, quem tu colens (eras) iugiter, potuitne eripere te à leonibus?
+21. Tunc Daniiel cum Rege locutus est; Rex, in secula vive.
+22. DEUS meus misit Angelum suum, et clausit os leonum, ut non læserint me: ideò quòd coram Eo innocentia inventa est mihi; sed etiam coram te, Rex, perditionem non feci.
+23. Tunc (quod ad) Regem, valdè bonum (hoc) fuit super eo, et Daniielem dixit, ut ascendere facerent è fovea: ascendere itaque factus est Daniiel è fovea, et ulla læsio non inventa est in eo; quia confisus erat DEO suo.
+24. Dixit verò Rex, ut adducerent viros istos, qui accusaverant Daniielem; quos in foveam leonum coniecerunt; ipsos, filios ipsorum et uxores eorum; nec pervenerunt ad imum foveæ, cum iam corripuerunt eos leones, et omnia ossa eorum contriverunt.
 
-26. Tunc Darius Rex scripsit omnibus populis, gentibus, et linguis, qui habitarunt in omni terra; pax vestra multiplicetur.
-27. A-coram me positum est edictum, ut in omni dominio Regni mei vereantur et timeant à-coram DEO Daniielis; quia Ille (est) DEUS Vivus et permanens in secula; et regnum Eius quia non interit, et dominatio Eius (est) ad finem usque.
-28. Eripiens (est) et liberans, et faciens signa et miracula in cœlo et in terra: quoniam eripuit Daniielem è manu leonum.
-29. Daniiel autem hic feliciter egit in regno Darii, et in regno Cyri Persæ.
+25. Tunc Darius Rex scripsit omnibus populis, gentibus, et linguis, qui habitarunt in omni terra; pax vestra multiplicetur.
+26. A-coram me positum est edictum, ut in omni dominio Regni mei vereantur et timeant à-coram DEO Daniielis; quia Ille (est) DEUS Vivus et permanens in secula; et regnum Eius quia non interit, et dominatio Eius (est) ad finem usque.
+27. Eripiens (est) et liberans, et faciens signa et miracula in cœlo et in terra: quoniam eripuit Daniielem è manu leonum.
+28. Daniiel autem hic feliciter egit in regno Darii, et in regno Cyri Persæ.
 
 ## CAP. VII.
 *Habet hoc Caput primam Visionem Daniielis in somnio de quatuor bestiis; et iudicio Senis de iis. Partes Eius tres sunt. I. Est ipsius Visionis descriptio. à v. 1. II. Visionis interpretatio. à v. 15. III. Visionis conservatio apud cor Daniielis, licet perturbati. v. ult.*

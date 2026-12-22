@@ -276,39 +276,38 @@ VEritatem dico in CHRISTO, non mentior, testante mecum conscientia mea in Spirit
 2. Quòd tristitia mihi sit magna, et indesinens cruciatus cordi meo.
 3 Optarim enim ipse ego anathema esse à CHRISTO pro fratribus meis, cognatis meis iuxta carnem.
 4 Qui sunt Israëlitæ, quorum (est) adoptio, et gloria, et testamenta, et legislatio, et cultus, et promissiones:
-5. Quorum (sunt) Patres, et ex quibus (est) CHRISTUS, quantum ad carnem, qui est super omnia DEUS benedictus in secula, Amen.
+3. Quorum (sunt) Patres, et ex quibus (est) CHRISTUS, quantum ad carnem, qui est super omnia DEUS benedictus in secula, Amen.
 
-6. Non ita tamen, quòd exciderit verbum DEI: non enim omnes, qui ex Israële (sunt,) hi (sunt) Israël:
-7. Neque quia sunt semen Abrahami, (ideò) omnes (hi) filii: sed in Isaac vocabitur tibi semen.
-8. Hoc est, non filii carnis, hi filii DEI (sunt:) sed filii promissionis reputantur pro semine.
-9. Promissionis enim sermo hic (est:) iuxta tempus hoc veniam, et erit Saræ filius.
-10. Non solùm etiam (hoc:) sed etiam Rebecca (huc pertinet,) quæ ex uno conceptum habebat, (scil.) Isaaco patre nostro.
-11. Cùm enim nondum nati essent (pueri,) neque fecissent quicquam boni aut mali, ut, quod secundùm electionem DEI, propositum maneret:
-12. Non ex operibus, sed ex vocante dictum illi est: quia maior serviet minori.
-13. Sicut scriptum est; Iacobum amavi, Esavum verò odio habui.
-14. Quid ergò dicemus? Num iniustitia (est) apud DEUM? Absit.
-15. Mosi namque dicit; miserebor, cuius miserebor, et commiserabor, cuius commiseror.
-16. Quare non (est) volentis, neque currentis, sed miserentis DEI.
-17. Dicit namque scriptura Pharaoni, quia in hoc ipsum excitavi te, ut demonstrem in te virtutem Meam, et ut divulgetur Nomen Meum per universam terram.
-18. Quare quem vult, (eius) miseretur: quem verò vult, indurat.
-19. Dices igitur mihi; quid adhuc accusat? voluntati (enim) Eius quis restiterit?
-20. Veruntamen, ô homo, tu quis es, qui contra responsas DEO? num dicet figmentum factori; quare me fecisti sic?
+4. Non ita tamen, quòd exciderit verbum DEI: non enim omnes, qui ex Israële (sunt,) hi (sunt) Israël:
+5. Neque quia sunt semen Abrahami, (ideò) omnes (hi) filii: sed in Isaac vocabitur tibi semen.
+6. Hoc est, non filii carnis, hi filii DEI (sunt:) sed filii promissionis reputantur pro semine.
+7. Promissionis enim sermo hic (est:) iuxta tempus hoc veniam, et erit Saræ filius.
+8. Non solùm etiam (hoc:) sed etiam Rebecca (huc pertinet,) quæ ex uno conceptum habebat, (scil.) Isaaco patre nostro.
+9. Cùm enim nondum nati essent (pueri,) neque fecissent quicquam boni aut mali, ut, quod secundùm electionem DEI, propositum maneret:
+10. Non ex operibus, sed ex vocante dictum illi est: quia maior serviet minori.
+11. Sicut scriptum est; Iacobum amavi, Esavum verò odio habui.
+12. Quid ergò dicemus? Num iniustitia (est) apud DEUM? Absit.
+13. Mosi namque dicit; miserebor, cuius miserebor, et commiserabor, cuius commiseror.
+14. Quare non (est) volentis, neque currentis, sed miserentis DEI.
+15. Dicit namque scriptura Pharaoni, quia in hoc ipsum excitavi te, ut demonstrem in te virtutem Meam, et ut divulgetur Nomen Meum per universam terram.
+16. Quare quem vult, (eius) miseretur: quem verò vult, indurat.
+17. Dices igitur mihi; quid adhuc accusat? voluntati (enim) Eius quis restiterit?
+18. Veruntamen, ô homo, tu quis es, qui contra responsas DEO? num dicet figmentum factori; quare me fecisti sic?
 <!-- p. 219 | phys 1623 | good -->
-21. Aut nonne habet potestatem figulus luti, ut ex eadem massa faciat (vasa) unum quidem in honorem, alterum verò in ignominiam?
-22. Quòd si, cùm vult DEUS demonstrare iram, et notam facere potentiam suam, tulit cum multa longanimitate vasa iræ, apparata ad interitum?
-23. Et ut notas faceret divitias gloriæ suæ super vasa misericordiæ, quæ præparavit ad gloriam?
-24. Quos etiam vocavit nos, non solùm ex Iudæis, sed etiam ex gentibus.
-25. Sicut etiam in Osea dicit; vocabo eum, qui non est populus Meus, populum Meum, et eam, quæ non dilecta erat, dilectam.
-26. Et erit, in loco, ubi dictum est illis; non populus Meus vos, ibi vocabuntur filii DEI Viventis,
-27. Esaias verò clamat super Israële; etiamsi sit numerus filiorum Israëlis, sicut arena maris, reliquiæ salvabuntur (tantùm.)
-28. Verbum enim conficiet, et concidet cum iustitia, quia verbum concisum faciet Dominus in terrâ.
-29. Et quemadmodum prius dixerat (idem) Esaias; nisi Dominus Sabaoth, reliquisset nobis semen, sicut Sodoma facti essemus, et sicut Gomorrha assimilati fuissemus.
+19. Aut nonne habet potestatem figulus luti, ut ex eadem massa faciat (vasa) unum quidem in honorem, alterum verò in ignominiam?
+20. Quòd si, cùm vult DEUS demonstrare iram, et notam facere potentiam suam, tulit cum multa longanimitate vasa iræ, apparata ad interitum?
+21. Et ut notas faceret divitias gloriæ suæ super vasa misericordiæ, quæ præparavit ad gloriam?
+22. Quos etiam vocavit nos, non solùm ex Iudæis, sed etiam ex gentibus.
+23. Sicut etiam in Osea dicit; vocabo eum, qui non est populus Meus, populum Meum, et eam, quæ non dilecta erat, dilectam.
+24. Et erit, in loco, ubi dictum est illis; non populus Meus vos, ibi vocabuntur filii DEI Viventis,
+25. Esaias verò clamat super Israële; etiamsi sit numerus filiorum Israëlis, sicut arena maris, reliquiæ salvabuntur (tantùm.)
+26. Verbum enim conficiet, et concidet cum iustitia, quia verbum concisum faciet Dominus in terrâ.
+27. Et quemadmodum prius dixerat (idem) Esaias; nisi Dominus Sabaoth, reliquisset nobis semen, sicut Sodoma facti essemus, et sicut Gomorrha assimilati fuissemus.
 
-30. Quid ergò dicemus? Quòd gentes, quæ non persequebantur (investigabant) iustitiam, prehenderunt iustitiam: iustitiam verò, quæ ex fide:
-31. Israël verò persequens legem iustitiæ, ad legem iustitiæ non pervenit.
-32. Quare? quòd non ex fide, sed quasi ex operibus legis: impegerunt enim ad lapidem offensionis.
-33. Sicut scriptum est; Ecce pono in Sione lapidem offensionis, et petram scandali.
-34. Sed omnis credens in Eum, pudore non afficitur.
+28. Quid ergò dicemus? Quòd gentes, quæ non persequebantur (investigabant) iustitiam, prehenderunt iustitiam: iustitiam verò, quæ ex fide:
+29. Israël verò persequens legem iustitiæ, ad legem iustitiæ non pervenit.
+30. Quare? quòd non ex fide, sed quasi ex operibus legis: impegerunt enim ad lapidem offensionis.
+31. Sicut scriptum est; Ecce pono in Sione lapidem offensionis, et petram scandali. Sed omnis credens in Eum, pudore non afficitur.
 
 ## CAP. X.
 *Præcedent. Cap. IX. Apostolus causam reiectionis Iudæorum in ipsos Iudæos reiecit. Hoc capite quænam sit ista causa docet, scil. quòd ex ignorantia Iustitiam DEI in Evangelio non agnoverunt. Partes Caput hoc duas habet. In I. ostenditur, quænam sit ista iustitia DEI non agnita. à v. 1. In II. exponitur, causa, quare non agnoverint eam: scil. quia non audiverunt, nec crediderunt verbo Evangelii prædicato. à v. 14. simulque obiectioni occurritur. à v. 18.*

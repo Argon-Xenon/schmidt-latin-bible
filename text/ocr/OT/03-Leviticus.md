@@ -135,43 +135,43 @@ caprarum, in Peccatum (in sacrificium pro peccato: ) quo expiabit ipsum Sacerdos
 18. Ideò adducet arietem integrum de grege, iuxta æstimationem tuam, in Reatum (sacrificium pro reatu) ad Sacerdotem: expiabitque eum Sacerdos super errore eius, quem erravit, ita ut non nosset: tùm condonabitur illi.
 19. Reatus (sacrificium pro reatu) hoc (erit:) reatum enim contraxit DOMINO.
 
-20. Locutus porrò est DOMINUS ad Mosen, dicendo;
-21. Quando anima (aliqua) peccaverit, et prævaricata fuerit prævaricationem contra DOMINUM; dum negavit proximo suo depositum, aut societatem, aut raptum; aut oppressit proximum suum:
-22. Aut invenit amissum, sed negavit illud, iuravitque super mendacio; propter ullum de omnibus, quæ facere potest homo peccando in illis:
-23. Quando, (inquam,) fiet, ut (ita)
-<!-- p. 144 | phys 168 | good -->
-peccet (quis,) et reus fiat: tum restituet rapinam, quam rapuit; aut vi ablatum, quod vi abstulit; aut depositum, quod depositum fuit apud ipsum; aut amissum, quod invenit.
-24. Aut (quicquid fuerit) de omnibus, super quo iuraverit cum mendacio: restituet autem illud in capitali suo (in specie suâ,) et quintam eius (partem) addet super illud; illi, cuius id (fuit,) dabit illud in die reatus sui.
-25. Reatum denique suum (sacrificium suum pro reatu) adducet DOMINO, arietem integrum de grege, iuxta æstimationem tuam, in reatum (sacrificium pro reatu) ad Sacerdotem.
-26. Sacerdos autem expiabit eum coram DOMINO; condonabiturque illi; quodcunque (etiam fuerit) de omnibus, quæ fecerit, reum se constituendo per illud.
-
 ## CAP. VI.
 *Leges dantur Sacerdotibus, quomodo offerre debeant. I. Holocaustum. à v. 1. II. Mincham. à v. 7. III. Munus Aharonis et filiorum eius. à v. 12. IV. Sacrificium pro peccato. à v. 17.*
-Locutus etiam est DOMINUS ad Mosen, dicendo;
-2. Præcipe Aharoni, et filiis eius, dicendo; Hæc (est) lex holocausti. Ascendere hoc debet super focum, (qui) super altari tota nocte usque ad auroram; et ignis altaris accendi in illud.
-3. Deinde induet Sacerdos amictum suum lini, et femoralia lini induet super carnem suam, tolletque cinerem, (in) quem combussit ignis holocaustum super altari; ac ponet eum iuxta altare.
-4. Pòst exuet vestes suas, induetque vestes alias; ac educet cinerem foràs extra castra in locum mundum.
-5. Ignis autem super altari ardebit, nec extinguetur: Sacerdos enim accendet super eo ligna sub auroras singulas, disponetque super eo holocaustum, adolebitque super eo adipes pacificorum.
-6. (Ideò) ignis iugiter ardebit super altari, nec extinguetur.
-7. Hæc autem (est) lex Minchæ. Afferre eam debent filii Aharonis coràm DOMINO ad altare.
-8. Deinde tollet (eorum quis) pugillo suo de similagine Minchæ, et de oleo eius, et omne thus, quod super Minchah: adolebitque super altari: odor quietationis (erit in) memoriale eius DOMINO.
-9. Residuum autem de illa comedent Aharon et filii eius: azyma autem comedetur in loco sanctitatis, in atrio (scil.) Tentorii Conventus comedent eam.
-10. Non coquetur fermentata: (quia) partem ipsorum dedi eam de ignitis: (ideò) sanctum sanctorum illa, sicut Peccatum (sacrificium pro peccato,) et sicut reatus (sacrificium pro reatu.)
-11. Omnis masculus inter filios Aharonis comedere poterit eam; statutum æternitatis in generationes vestras (erit) de ignitis DOMINI. Omne (etiam,) quod attigerit illa, sanctum erit.
-12. Locutus porrò est DOMINUS ad Mosen, dicendo;
-13. Hoc (erit) munus Aharonis et filiorum eius, quod adferent DOMINO in die, quo ungetur ille; Decima Ephæ similaginis Minchæ (cum) iugi: dimidium eius sub auroram, et dimidium eius in vespera.
-14. Super sartagine cum oleo fiet, bullatam adferes eam, coctionibus Minchæ frustorum offeres (in) odorem quietationis DOMINO.
-<!-- p. 145 | phys 169 | good -->
-15. Sacerdos autem, unctus in vicarium ipsius de filiis ipsius, faciet eam: Statutum æternitatis DOMINO; (ideo) tota adolebitur.
-16. Omnis namque Minchah Sacerdotis tota comburetur; nec comedetur.
 
-17. Prætereà locutus est DOMINUS ad Mosen, dicendo;
-18. Loquere ad Aharonem et ad filios eius, dicendo; Hæc Lex (est) Peccati (sacrificii pro peccato.) In loco, quo mactatur holocaustum, mactabitur Peccatum (sacrificium pro peccato) coràm DOMINO: sanctum sanctorum (erit) illud.
-19. Sacerdos, qui Peccatum (sacrificium pro peccato) faciet illud, comedet illud: in loco sancto comedetur; (scil.) in atrio Tentorii Conventus.
-20. Quicquid tetigerit carnem illius, sanctum erit; et super quamcunque vestem spargetur de sanguine eius; super quamcunque (inquam) spargetur, lavabis (eam) in loco sancto.
-21. Item vas testæ, in quo elixabitur, frangetur: sed si in vase æris elixatum fuerit, abradetur, et immergetur in aquas.
-22. Omnis masculus inter Sacerdotes comedet illud: sanctum (enim) sanctorum illud (est.)
-23. Veruntamen omne Peccatum (sacrificium pro peccato,) de cuius sanguine (aliquid) inferetur in Tentorium Conventus, ad expiandum in sancto, non comedetur: (sed) igne comburetur.
+Locutus porrò est DOMINUS ad Mosen, dicendo;
+2. Quando anima (aliqua) peccaverit, et prævaricata fuerit prævaricationem contra DOMINUM; dum negavit proximo suo depositum, aut societatem, aut raptum; aut oppressit proximum suum:
+3. Aut invenit amissum, sed negavit illud, iuravitque super mendacio; propter ullum de omnibus, quæ facere potest homo peccando in illis:
+4. Quando, (inquam,) fiet, ut (ita)
+<!-- p. 144 | phys 168 | good -->
+peccet (quis,) et reus fiat: tum restituet rapinam, quam rapuit; aut vi ablatum, quod vi abstulit; aut depositum, quod depositum fuit apud ipsum; aut amissum, quod invenit.
+5. Aut (quicquid fuerit) de omnibus, super quo iuraverit cum mendacio: restituet autem illud in capitali suo (in specie suâ,) et quintam eius (partem) addet super illud; illi, cuius id (fuit,) dabit illud in die reatus sui.
+6. Reatum denique suum (sacrificium suum pro reatu) adducet DOMINO, arietem integrum de grege, iuxta æstimationem tuam, in reatum (sacrificium pro reatu) ad Sacerdotem.
+7. Sacerdos autem expiabit eum coram DOMINO; condonabiturque illi; quodcunque (etiam fuerit) de omnibus, quæ fecerit, reum se constituendo per illud.
+8. Locutus etiam est DOMINUS ad Mosen, dicendo;
+9. Præcipe Aharoni, et filiis eius, dicendo; Hæc (est) lex holocausti. Ascendere hoc debet super focum, (qui) super altari tota nocte usque ad auroram; et ignis altaris accendi in illud.
+10. Deinde induet Sacerdos amictum suum lini, et femoralia lini induet super carnem suam, tolletque cinerem, (in) quem combussit ignis holocaustum super altari; ac ponet eum iuxta altare.
+11. Pòst exuet vestes suas, induetque vestes alias; ac educet cinerem foràs extra castra in locum mundum.
+12. Ignis autem super altari ardebit, nec extinguetur: Sacerdos enim accendet super eo ligna sub auroras singulas, disponetque super eo holocaustum, adolebitque super eo adipes pacificorum.
+13. (Ideò) ignis iugiter ardebit super altari, nec extinguetur.
+14. Hæc autem (est) lex Minchæ. Afferre eam debent filii Aharonis coràm DOMINO ad altare.
+15. Deinde tollet (eorum quis) pugillo suo de similagine Minchæ, et de oleo eius, et omne thus, quod super Minchah: adolebitque super altari: odor quietationis (erit in) memoriale eius DOMINO.
+16. Residuum autem de illa comedent Aharon et filii eius: azyma autem comedetur in loco sanctitatis, in atrio (scil.) Tentorii Conventus comedent eam.
+17. Non coquetur fermentata: (quia) partem ipsorum dedi eam de ignitis: (ideò) sanctum sanctorum illa, sicut Peccatum (sacrificium pro peccato,) et sicut reatus (sacrificium pro reatu.)
+18. Omnis masculus inter filios Aharonis comedere poterit eam; statutum æternitatis in generationes vestras (erit) de ignitis DOMINI. Omne (etiam,) quod attigerit illa, sanctum erit.
+19. Locutus porrò est DOMINUS ad Mosen, dicendo;
+20. Hoc (erit) munus Aharonis et filiorum eius, quod adferent DOMINO in die, quo ungetur ille; Decima Ephæ similaginis Minchæ (cum) iugi: dimidium eius sub auroram, et dimidium eius in vespera.
+21. Super sartagine cum oleo fiet, bullatam adferes eam, coctionibus Minchæ frustorum offeres (in) odorem quietationis DOMINO.
+<!-- p. 145 | phys 169 | good -->
+22. Sacerdos autem, unctus in vicarium ipsius de filiis ipsius, faciet eam: Statutum æternitatis DOMINO; (ideo) tota adolebitur.
+23. Omnis namque Minchah Sacerdotis tota comburetur; nec comedetur.
+
+24. Prætereà locutus est DOMINUS ad Mosen, dicendo;
+25. Loquere ad Aharonem et ad filios eius, dicendo; Hæc Lex (est) Peccati (sacrificii pro peccato.) In loco, quo mactatur holocaustum, mactabitur Peccatum (sacrificium pro peccato) coràm DOMINO: sanctum sanctorum (erit) illud.
+26. Sacerdos, qui Peccatum (sacrificium pro peccato) faciet illud, comedet illud: in loco sancto comedetur; (scil.) in atrio Tentorii Conventus.
+27. Quicquid tetigerit carnem illius, sanctum erit; et super quamcunque vestem spargetur de sanguine eius; super quamcunque (inquam) spargetur, lavabis (eam) in loco sancto.
+28. Item vas testæ, in quo elixabitur, frangetur: sed si in vase æris elixatum fuerit, abradetur, et immergetur in aquas.
+29. Omnis masculus inter Sacerdotes comedet illud: sanctum (enim) sanctorum illud (est.)
+30. Veruntamen omne Peccatum (sacrificium pro peccato,) de cuius sanguine (aliquid) inferetur in Tentorium Conventus, ad expiandum in sancto, non comedetur: (sed) igne comburetur.
 
 ## CAP. VII.
 *Continuantur Leges Sacerdotibus datæ; quomodo scil. offerre debeant V. Sacrificium pro reatu. à v. 1. VI. Sacrificium Pacificorum. à v. 11. tùm Confessionis. à v. 12. tùm votivum et voluntarium. à v. 16. VII. Munus impletionum. à v. 29. Adduntur tandem Leges VIII. pro populo (1) de adipe. à v. 23. (2) sanguine. à v. 26. non comedendis.*
