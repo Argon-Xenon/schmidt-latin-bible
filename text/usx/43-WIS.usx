@@ -7,554 +7,476 @@
   <para style="toc3">WIS</para>
   <para style="mt1">(LIBER) SAPIENTIA SALOMONIS (dictus.)</para>
   <chapter style="c" number="1" sid="WIS 1" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 1:1" />Diligite iustitiam, o iudicantes terram; sentite de Domino in bonitate, et in simplicitate cordis quaerite eum,<verse eid="WIS 1:1" /></para>
-  <para style="q2"><verse style="v" number="2" sid="WIS 1:2" />quia invenitur non tentantibus ipsum, manifestatur vero iis, qui non infidi sunt ipsi.<verse eid="WIS 1:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 1:3" />Perversae enim cogitationes separant a Deo, probata vero potentia arguit imprudentes.<verse eid="WIS 1:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 1:4" />Quia in malitiosam animam non ingreditur sapientia, neque habitat in corpore, quod subiectum peccato.<verse eid="WIS 1:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 1:5" />Sanctus enim Spiritus disciplinae fugit dolum, et absistit a cogitationibus non intelligentium, et arguitur superveniente iniquitate.<verse eid="WIS 1:5" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="6" sid="WIS 1:6" />Humanus enim <char style="add">est</char> spiritus sapientia, et non liberat blasphemum a labiis eius,</para>
-  <para style="q2" vid="WIS 1:6">quia renum eius <char style="add">est</char> testis Deus, et cordis eius inspector verus, et linguae auditor;<verse eid="WIS 1:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 1:7" />quia Spiritus Domini implevit orbem, et quod continet omnia cognitionem habet vocis.<verse eid="WIS 1:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 1:8" />Propter quod loquens iniusta nullus latet, neque praeteritura est ipsum arguens iustitia.<verse eid="WIS 1:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 1:9" />In consiliis enim impii inquisitio est;</para>
-  <para style="q2" vid="WIS 1:9">sermonum vero eius auditus ad Dominum venit, ad redargutionem iniquitatum eius,<verse eid="WIS 1:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 1:10" />nam auris zelotypiae audit omnia, et sonus murmurationum non absconditur.<verse eid="WIS 1:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 1:11" />Cavete ergo murmurationem inutilem, et ab obtrectatione tenete linguam, quia sermo occultus vanus non abibit; os vero mentiens perdit animam.<verse eid="WIS 1:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 1:12" />Ne studeatis morti in errore vitae vestrae, neque attrahite interitum operibus manuum vestrarum,<verse eid="WIS 1:12" /></para>
-  <para style="q2"><verse style="v" number="13" sid="WIS 1:13" />quia Deus mortem non fecit, neque delectatur interitu viventium;<verse eid="WIS 1:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 1:14" />creavit enim, ut essent omnia, et salutares <char style="add">sunt</char> generationes mundi, et non est in illis venenum interitus, neque inferni regnum super terra:<verse eid="WIS 1:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 1:15" />iustitia enim immortalis est.<verse eid="WIS 1:15" /></para>
-  <para style="q2"><verse style="v" number="16" sid="WIS 1:16" />Impii vero manibus et verbis suis advocant eam; amicam existimantes eam contabuerunt, et foedus fecerunt cum ipsa, quia digni sunt, ut partis illius sint.<verse eid="WIS 1:16" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 1:1" />Diligite iustitiam, o iudicantes terram; sentite de Domino in bonitate, et in simplicitate cordis quaerite eum,
+<verse eid="WIS 1:1" /><verse style="v" number="2" sid="WIS 1:2" />quia invenitur non tentantibus ipsum, manifestatur vero iis, qui non infidi sunt ipsi.
+<verse eid="WIS 1:2" /><verse style="v" number="3" sid="WIS 1:3" />Perversae enim cogitationes separant a Deo, probata vero potentia arguit imprudentes.
+<verse eid="WIS 1:3" /><verse style="v" number="4" sid="WIS 1:4" />Quia in malitiosam animam non ingreditur sapientia, neque habitat in corpore, quod subiectum peccato.
+<verse eid="WIS 1:4" /><verse style="v" number="5" sid="WIS 1:5" />Sanctus enim Spiritus disciplinae fugit dolum, et absistit a cogitationibus non intelligentium, et arguitur superveniente iniquitate.<verse eid="WIS 1:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="WIS 1:6" />Humanus enim <char style="add">est</char> spiritus sapientia, et non liberat blasphemum a labiis eius, quia renum eius <char style="add">est</char> testis Deus, et cordis eius inspector verus, et linguae auditor;
+<verse eid="WIS 1:6" /><verse style="v" number="7" sid="WIS 1:7" />quia Spiritus Domini implevit orbem, et quod continet omnia cognitionem habet vocis.
+<verse eid="WIS 1:7" /><verse style="v" number="8" sid="WIS 1:8" />Propter quod loquens iniusta nullus latet, neque praeteritura est ipsum arguens iustitia.
+<verse eid="WIS 1:8" /><verse style="v" number="9" sid="WIS 1:9" />In consiliis enim impii inquisitio est; sermonum vero eius auditus ad Dominum venit, ad redargutionem iniquitatum eius,
+<verse eid="WIS 1:9" /><verse style="v" number="10" sid="WIS 1:10" />nam auris zelotypiae audit omnia, et sonus murmurationum non absconditur.
+<verse eid="WIS 1:10" /><verse style="v" number="11" sid="WIS 1:11" />Cavete ergo murmurationem inutilem, et ab obtrectatione tenete linguam, quia sermo occultus vanus non abibit; os vero mentiens perdit animam.
+<verse eid="WIS 1:11" /><verse style="v" number="12" sid="WIS 1:12" />Ne studeatis morti in errore vitae vestrae, neque attrahite interitum operibus manuum vestrarum,
+<verse eid="WIS 1:12" /><verse style="v" number="13" sid="WIS 1:13" />quia Deus mortem non fecit, neque delectatur interitu viventium;
+<verse eid="WIS 1:13" /><verse style="v" number="14" sid="WIS 1:14" />creavit enim, ut essent omnia, et salutares <char style="add">sunt</char> generationes mundi, et non est in illis venenum interitus, neque inferni regnum super terra:
+<verse eid="WIS 1:14" /><verse style="v" number="15" sid="WIS 1:15" />iustitia enim immortalis est.
+<verse eid="WIS 1:15" /><verse style="v" number="16" sid="WIS 1:16" />Impii vero manibus et verbis suis advocant eam; amicam existimantes eam contabuerunt, et foedus fecerunt cum ipsa, quia digni sunt, ut partis illius sint.<verse eid="WIS 1:16" /></para>
   <chapter eid="WIS 1" />
   <chapter style="c" number="2" sid="WIS 2" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 2:1" />Dixerunt enim qui secum ratiocinantur non recte: “Exigua est et afflicta vita nostra, et non est remedium contra mortem hominis, et non notus est reversus ex inferno.<verse eid="WIS 2:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 2:2" />Quia casu generati sumus, et post hoc erimus, quasi nunquam fuissemus, quia fumus spiritus in naribus nostris, et sermo <char style="add">est</char> scintilla motus cordis nostri;<verse eid="WIS 2:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 2:3" />qua extincta, cinis evadit corpus, et spiritus diffundetur sicut mollis aër.<verse eid="WIS 2:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 2:4" />Et nomen nostrum oblivioni tradetur in tempore, et nemo recordabitur operum nostrorum; et transibit vita nostra sicut vestigia nubis, et sicut nebula dispergetur, disiecta a radiis solis, et a calore eius impulsa graviter.<verse eid="WIS 2:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 2:5" />Umbrae enim transitus <char style="add">est</char> vita nostra, et non est remeatio mortis nostrae, quia obsignata est, et nemo redit.<verse eid="WIS 2:5" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="6" sid="WIS 2:6" />Agite ergo, et fruamur praesentibus bonis, et utamur creatura ut iuventute studiose.<verse eid="WIS 2:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 2:7" />Vino pretioso et unguentis impleamur, et non praetereat nos flos aëris;<verse eid="WIS 2:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 2:8" />coronemur rosarum calycibus, antequam marcescant,<verse eid="WIS 2:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 2:9" />nemo nostrum expers sit nostrae lasciviae; ubique relinquamus symbola laetitiae, quia haec <char style="add">est</char> portio nostra, et sors haec.<verse eid="WIS 2:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 2:10" />Opprimamus pauperem iustum, non parcamus viduis, neque senis veneremur canos longaevos.<verse eid="WIS 2:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 2:11" />Esto vero nostrum robur lex iustitiae; infirmum enim <char style="add">ut</char> inutile arguitur.<verse eid="WIS 2:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 2:12" />Insidiemur vero iusto, quia incommodus nobis est, et contrariatur operibus nostris, et reprehendit nobis peccata legis, et diffamat nobis peccata disciplinae nostrae.<verse eid="WIS 2:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 2:13" />Pronunciat cognitionem se habere Dei, et filium Domini seipsum vocat.<verse eid="WIS 2:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 2:14" />Factus est nobis in redargutionem cogitationum nostrarum;<verse eid="WIS 2:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 2:15" />gravis est nobis etiam, quando videtur, quia dissimilis aliis vita eius, et immutatae semitae eius.<verse eid="WIS 2:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 2:16" />Scoria reputati sumus ipsi, et abstinet a viis nostris sicut ab immunditiebus; beata praedicat ultima iustorum, et iactat Patrem Deum.<verse eid="WIS 2:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 2:17" />Videamus, num sermones eius <char style="add">sint</char> veri, et tentemus, quae in exitu eius;<verse eid="WIS 2:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 2:18" />si enim est iustus filius Dei, assumet eum, et liberabit eum de manu resistentium.<verse eid="WIS 2:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 2:19" />Contumelia et tormento exquiramus eum, ut cognoscamus aequitatem eius, et probemus patientiam malorum eius;<verse eid="WIS 2:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 2:20" />morte inhonesta condemnemus eum: erit enim eius inspectio ex sermonibus eius.”<verse eid="WIS 2:20" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="21" sid="WIS 2:21" />Haec cogitant, et errant;</para>
-  <para style="q2" vid="WIS 2:21">excaecavit enim eos malitia eorum,<verse eid="WIS 2:21" /></para>
-  <para style="q1"><verse style="v" number="22" sid="WIS 2:22" />et non noverunt mysteria Dei, neque mercedem sperant sanctitatis, neque iudicant praemium animarum immaculatarum.<verse eid="WIS 2:22" /></para>
-  <para style="q1"><verse style="v" number="23" sid="WIS 2:23" />Quia Deus creavit hominem in incorruptione, et imaginem propriae proprietatis fecit eum;<verse eid="WIS 2:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 2:24" />invidia vero diaboli mors ingressa est in mundum; tentant autem eam, qui illius partis sunt.<verse eid="WIS 2:24" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 2:1" />Dixerunt enim qui secum ratiocinantur non recte: “Exigua est et afflicta vita nostra, et non est remedium contra mortem hominis, et non notus est reversus ex inferno.
+<verse eid="WIS 2:1" /><verse style="v" number="2" sid="WIS 2:2" />Quia casu generati sumus, et post hoc erimus, quasi nunquam fuissemus, quia fumus spiritus in naribus nostris, et sermo <char style="add">est</char> scintilla motus cordis nostri;
+<verse eid="WIS 2:2" /><verse style="v" number="3" sid="WIS 2:3" />qua extincta, cinis evadit corpus, et spiritus diffundetur sicut mollis aër.
+<verse eid="WIS 2:3" /><verse style="v" number="4" sid="WIS 2:4" />Et nomen nostrum oblivioni tradetur in tempore, et nemo recordabitur operum nostrorum; et transibit vita nostra sicut vestigia nubis, et sicut nebula dispergetur, disiecta a radiis solis, et a calore eius impulsa graviter.
+<verse eid="WIS 2:4" /><verse style="v" number="5" sid="WIS 2:5" />Umbrae enim transitus <char style="add">est</char> vita nostra, et non est remeatio mortis nostrae, quia obsignata est, et nemo redit.<verse eid="WIS 2:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="WIS 2:6" />Agite ergo, et fruamur praesentibus bonis, et utamur creatura ut iuventute studiose.
+<verse eid="WIS 2:6" /><verse style="v" number="7" sid="WIS 2:7" />Vino pretioso et unguentis impleamur, et non praetereat nos flos aëris;
+<verse eid="WIS 2:7" /><verse style="v" number="8" sid="WIS 2:8" />coronemur rosarum calycibus, antequam marcescant,
+<verse eid="WIS 2:8" /><verse style="v" number="9" sid="WIS 2:9" />nemo nostrum expers sit nostrae lasciviae; ubique relinquamus symbola laetitiae, quia haec <char style="add">est</char> portio nostra, et sors haec.
+<verse eid="WIS 2:9" /><verse style="v" number="10" sid="WIS 2:10" />Opprimamus pauperem iustum, non parcamus viduis, neque senis veneremur canos longaevos.
+<verse eid="WIS 2:10" /><verse style="v" number="11" sid="WIS 2:11" />Esto vero nostrum robur lex iustitiae; infirmum enim <char style="add">ut</char> inutile arguitur.
+<verse eid="WIS 2:11" /><verse style="v" number="12" sid="WIS 2:12" />Insidiemur vero iusto, quia incommodus nobis est, et contrariatur operibus nostris, et reprehendit nobis peccata legis, et diffamat nobis peccata disciplinae nostrae.
+<verse eid="WIS 2:12" /><verse style="v" number="13" sid="WIS 2:13" />Pronunciat cognitionem se habere Dei, et filium Domini seipsum vocat.
+<verse eid="WIS 2:13" /><verse style="v" number="14" sid="WIS 2:14" />Factus est nobis in redargutionem cogitationum nostrarum;
+<verse eid="WIS 2:14" /><verse style="v" number="15" sid="WIS 2:15" />gravis est nobis etiam, quando videtur, quia dissimilis aliis vita eius, et immutatae semitae eius.
+<verse eid="WIS 2:15" /><verse style="v" number="16" sid="WIS 2:16" />Scoria reputati sumus ipsi, et abstinet a viis nostris sicut ab immunditiebus; beata praedicat ultima iustorum, et iactat Patrem Deum.
+<verse eid="WIS 2:16" /><verse style="v" number="17" sid="WIS 2:17" />Videamus, num sermones eius <char style="add">sint</char> veri, et tentemus, quae in exitu eius;
+<verse eid="WIS 2:17" /><verse style="v" number="18" sid="WIS 2:18" />si enim est iustus filius Dei, assumet eum, et liberabit eum de manu resistentium.
+<verse eid="WIS 2:18" /><verse style="v" number="19" sid="WIS 2:19" />Contumelia et tormento exquiramus eum, ut cognoscamus aequitatem eius, et probemus patientiam malorum eius;
+<verse eid="WIS 2:19" /><verse style="v" number="20" sid="WIS 2:20" />morte inhonesta condemnemus eum: erit enim eius inspectio ex sermonibus eius.”<verse eid="WIS 2:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="WIS 2:21" />Haec cogitant, et errant; excaecavit enim eos malitia eorum,
+<verse eid="WIS 2:21" /><verse style="v" number="22" sid="WIS 2:22" />et non noverunt mysteria Dei, neque mercedem sperant sanctitatis, neque iudicant praemium animarum immaculatarum.
+<verse eid="WIS 2:22" /><verse style="v" number="23" sid="WIS 2:23" />Quia Deus creavit hominem in incorruptione, et imaginem propriae proprietatis fecit eum;
+<verse eid="WIS 2:23" /><verse style="v" number="24" sid="WIS 2:24" />invidia vero diaboli mors ingressa est in mundum; tentant autem eam, qui illius partis sunt.<verse eid="WIS 2:24" /></para>
   <chapter eid="WIS 2" />
   <chapter style="c" number="3" sid="WIS 3" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 3:1" />Iustorum vero animae in manu Dei <char style="add">sunt,</char> et non tangit eas tormentum.<verse eid="WIS 3:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 3:2" />Visae sunt in oculis imprudentium mortuae esse, et reputatur poena exitus eorum,<verse eid="WIS 3:2" /></para>
-  <para style="q2"><verse style="v" number="3" sid="WIS 3:3" />et is, qui a nobis, abitus contritio; atqui illi sunt in pace.<verse eid="WIS 3:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 3:4" />Si enim in visu hominum puniantur, spes eorum immortalitate plena est;<verse eid="WIS 3:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 3:5" />et paucis castigati, magnis beneficiis ornantur, quia Deus tentavit eos, et invenit eos dignos seipso.<verse eid="WIS 3:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 3:6" />Ut argentum in fornace probavit eos, et sicut holocaustum sacrificii suscepit eos,<verse eid="WIS 3:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 3:7" />et in tempore visitationis eorum splendebunt, et sicut scintillae in calamo percurrent;<verse eid="WIS 3:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 3:8" />iudicabunt gentes, et dominabuntur populis, et regnabit ipsis Dominus in aeternum.<verse eid="WIS 3:8" /></para>
-  <para style="q2"><verse style="v" number="9" sid="WIS 3:9" />Qui confidunt in eo, intelligent veritatem, et qui fidi in amore, manebunt apud eum, quia gratia et misericordia electis eius <char style="add">erit.</char><verse eid="WIS 3:9" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="10" sid="WIS 3:10" />Impii vero, quemadmodum cogitarunt, habebunt correptionem; qui negligunt iustum, et Dominum deserentes.<verse eid="WIS 3:10" /></para>
-  <para style="q2"><verse style="v" number="11" sid="WIS 3:11" />Sapientiam enim et disciplinam qui contemnit, miser; et vana spes eorum, et labores inutiles, et infructuosa opera eorum.<verse eid="WIS 3:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 3:12" />Mulieres eorum imprudentes, et pravi liberi eorum,<verse eid="WIS 3:12" /></para>
-  <para style="q2"><verse style="v" number="13" sid="WIS 3:13" />maledicta generatio eorum. Quia beata sterilis immaculata, quae non cognovit thalamum in transgressione, habebit fructum in visitatione animarum.<verse eid="WIS 3:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 3:14" />Et eunuchus, qui non operatur manu iniquitatem, neque cogitat contra Dominum mala, dabitur enim ipsi fidei gratia electa, et fors in templo Domini gratissima.<verse eid="WIS 3:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 3:15" />Bonorum enim laborum fructus gloriosus; et, indeficiens radix prudentiae.<verse eid="WIS 3:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 3:16" />Liberi vero adulterorum perfecti non erunt, et ex illegitimo thoro semen annihilabitur.<verse eid="WIS 3:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 3:17" />Eteamsi enim longaevi fiant, in nihilum reputabuntur, et inhonesta in extremitatibus senectus ipsorum <char style="add">erit;</char><verse eid="WIS 3:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 3:18" />si <char style="add">vero</char> etiam celeriter moriantur, non habebunt spem, neque in die diiudicationis consolationem:<verse eid="WIS 3:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 3:19" />generis enim iniusti duri <char style="add">sunt</char> fines.<verse eid="WIS 3:19" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 3:1" />Iustorum vero animae in manu Dei <char style="add">sunt,</char> et non tangit eas tormentum.
+<verse eid="WIS 3:1" /><verse style="v" number="2" sid="WIS 3:2" />Visae sunt in oculis imprudentium mortuae esse, et reputatur poena exitus eorum,
+<verse eid="WIS 3:2" /><verse style="v" number="3" sid="WIS 3:3" />et is, qui a nobis, abitus contritio; atqui illi sunt in pace.
+<verse eid="WIS 3:3" /><verse style="v" number="4" sid="WIS 3:4" />Si enim in visu hominum puniantur, spes eorum immortalitate plena est;
+<verse eid="WIS 3:4" /><verse style="v" number="5" sid="WIS 3:5" />et paucis castigati, magnis beneficiis ornantur, quia Deus tentavit eos, et invenit eos dignos seipso.
+<verse eid="WIS 3:5" /><verse style="v" number="6" sid="WIS 3:6" />Ut argentum in fornace probavit eos, et sicut holocaustum sacrificii suscepit eos,
+<verse eid="WIS 3:6" /><verse style="v" number="7" sid="WIS 3:7" />et in tempore visitationis eorum splendebunt, et sicut scintillae in calamo percurrent;
+<verse eid="WIS 3:7" /><verse style="v" number="8" sid="WIS 3:8" />iudicabunt gentes, et dominabuntur populis, et regnabit ipsis Dominus in aeternum.
+<verse eid="WIS 3:8" /><verse style="v" number="9" sid="WIS 3:9" />Qui confidunt in eo, intelligent veritatem, et qui fidi in amore, manebunt apud eum, quia gratia et misericordia electis eius <char style="add">erit.</char><verse eid="WIS 3:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="WIS 3:10" />Impii vero, quemadmodum cogitarunt, habebunt correptionem; qui negligunt iustum, et Dominum deserentes.
+<verse eid="WIS 3:10" /><verse style="v" number="11" sid="WIS 3:11" />Sapientiam enim et disciplinam qui contemnit, miser; et vana spes eorum, et labores inutiles, et infructuosa opera eorum.
+<verse eid="WIS 3:11" /><verse style="v" number="12" sid="WIS 3:12" />Mulieres eorum imprudentes, et pravi liberi eorum,
+<verse eid="WIS 3:12" /><verse style="v" number="13" sid="WIS 3:13" />maledicta generatio eorum. Quia beata sterilis immaculata, quae non cognovit thalamum in transgressione, habebit fructum in visitatione animarum.
+<verse eid="WIS 3:13" /><verse style="v" number="14" sid="WIS 3:14" />Et eunuchus, qui non operatur manu iniquitatem, neque cogitat contra Dominum mala, dabitur enim ipsi fidei gratia electa, et fors in templo Domini gratissima.
+<verse eid="WIS 3:14" /><verse style="v" number="15" sid="WIS 3:15" />Bonorum enim laborum fructus gloriosus; et, indeficiens radix prudentiae.
+<verse eid="WIS 3:15" /><verse style="v" number="16" sid="WIS 3:16" />Liberi vero adulterorum perfecti non erunt, et ex illegitimo thoro semen annihilabitur.
+<verse eid="WIS 3:16" /><verse style="v" number="17" sid="WIS 3:17" />Eteamsi enim longaevi fiant, in nihilum reputabuntur, et inhonesta in extremitatibus senectus ipsorum <char style="add">erit;</char>
+<verse eid="WIS 3:17" /><verse style="v" number="18" sid="WIS 3:18" />si <char style="add">vero</char> etiam celeriter moriantur, non habebunt spem, neque in die diiudicationis consolationem:
+<verse eid="WIS 3:18" /><verse style="v" number="19" sid="WIS 3:19" />generis enim iniusti duri <char style="add">sunt</char> fines.<verse eid="WIS 3:19" /></para>
   <chapter eid="WIS 3" />
   <chapter style="c" number="4" sid="WIS 4" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 4:1" />Melior est vita improlis cum virtute;</para>
-  <para style="q2" vid="WIS 4:1">immortalitas enim est in memoria illius, quia et apud Deum cognoscitur et apud homines.<verse eid="WIS 4:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 4:2" />Et praesentem ipsam imitantur, et desiderant, cum abiit; et in seculo coronam portans triumphat, immaculatorum praemiorum certamen postquam superavit.<verse eid="WIS 4:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 4:3" />Multifaria vero liberorum multitudo impiorum non prodest, et ex nothis stolonibus non dabit <char style="add">quisquam</char> radicem in profundum neque stabilem basin ponet.<verse eid="WIS 4:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 4:4" />Quanquam enim in ramis ad tempus florebunt, infirme progressi a vento commovebuntur, et a violentia ventorum eradicabuntur.<verse eid="WIS 4:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 4:5" />Diffringentur rami imperfecti, et fructus eorum inutilis <char style="add">est,</char> immaturus in cibum et ad nihil aptus.<verse eid="WIS 4:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 4:6" />Ex illegitimis enim congressibus liberi nati testes sunt malitiae contra parentes in inquisitione eorum.<verse eid="WIS 4:6" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="7" sid="WIS 4:7" />Iustus vero si festinaverit mori, in requie erit.<verse eid="WIS 4:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 4:8" />Senectus enim honorata non <char style="add">est,</char> quae longaeva, neque numero annorum mensurata est;<verse eid="WIS 4:8" /></para>
-  <para style="q2"><verse style="v" number="9" sid="WIS 4:9" />Canities vero est prudentia hominibus, et aetas senii vita immaculata.<verse eid="WIS 4:9" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="10" sid="WIS 4:10" />Beneplacens Deo qui factus, dilectus est, et vivens inter peccatores translatus est;<verse eid="WIS 4:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 4:11" />Raptus est, ne malitia immutaret intelligentiam eius, aut dolus deciperet animam eius.<verse eid="WIS 4:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 4:12" />Nam fascinatio pravitatis obscurat, quae bona sunt, et circumagitatio concupiscentiae transvertit mentem non malam.<verse eid="WIS 4:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 4:13" />Perfectus factus brevi implevit tempora longa;<verse eid="WIS 4:13" /></para>
-  <para style="q2"><verse style="v" number="14" sid="WIS 4:14" />Placens enim erat Domino anima ipsius:</para>
-  <para style="q2" vid="WIS 4:14">propterea festinavit e medio malitiae.<verse eid="WIS 4:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 4:15" />Populi vero <char style="add">sunt</char> videntes, et non intelligentes, neque ponentes super mentem hoc, quia gratia et misericordia <char style="add">est</char> in electis eius, et visitatio in sanctis eius.<verse eid="WIS 4:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 4:16" />Condemnat vero iustus moriens viventes impios, et iuventus perfecta facta cito longaevam senectutem iniusti.<verse eid="WIS 4:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 4:17" />Videbunt enim mortem sapientis, sed non intelligent quid consuluerit super eo, et in quid securum fecerit eum Dominus.<verse eid="WIS 4:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 4:18" />Videbunt et contemnent; sed ipsos Dominus irridebit,</para>
-  <para style="q2" vid="WIS 4:18">et erunt posthaec in cadaver inhonestum, et in contumeliam inter mortuos per seculum,<verse eid="WIS 4:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 4:19" />Quoniam franget eos praerepta voce praecipites et commovebit eos ex fundamentis, et usque ad extremum desolabuntur et erunt in dolore, et memoria eorum peribit.<verse eid="WIS 4:19" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="20" sid="WIS 4:20" />Venient in computatione peccatorum suorum timidi, et arguent eos e contrario iniquitates eorum.<verse eid="WIS 4:20" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 4:1" />Melior est vita improlis cum virtute; immortalitas enim est in memoria illius, quia et apud Deum cognoscitur et apud homines.
+<verse eid="WIS 4:1" /><verse style="v" number="2" sid="WIS 4:2" />Et praesentem ipsam imitantur, et desiderant, cum abiit; et in seculo coronam portans triumphat, immaculatorum praemiorum certamen postquam superavit.
+<verse eid="WIS 4:2" /><verse style="v" number="3" sid="WIS 4:3" />Multifaria vero liberorum multitudo impiorum non prodest, et ex nothis stolonibus non dabit <char style="add">quisquam</char> radicem in profundum neque stabilem basin ponet.
+<verse eid="WIS 4:3" /><verse style="v" number="4" sid="WIS 4:4" />Quanquam enim in ramis ad tempus florebunt, infirme progressi a vento commovebuntur, et a violentia ventorum eradicabuntur.
+<verse eid="WIS 4:4" /><verse style="v" number="5" sid="WIS 4:5" />Diffringentur rami imperfecti, et fructus eorum inutilis <char style="add">est,</char> immaturus in cibum et ad nihil aptus.
+<verse eid="WIS 4:5" /><verse style="v" number="6" sid="WIS 4:6" />Ex illegitimis enim congressibus liberi nati testes sunt malitiae contra parentes in inquisitione eorum.<verse eid="WIS 4:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="WIS 4:7" />Iustus vero si festinaverit mori, in requie erit.
+<verse eid="WIS 4:7" /><verse style="v" number="8" sid="WIS 4:8" />Senectus enim honorata non <char style="add">est,</char> quae longaeva, neque numero annorum mensurata est;
+<verse eid="WIS 4:8" /><verse style="v" number="9" sid="WIS 4:9" />Canities vero est prudentia hominibus, et aetas senii vita immaculata.<verse eid="WIS 4:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="WIS 4:10" />Beneplacens Deo qui factus, dilectus est, et vivens inter peccatores translatus est;
+<verse eid="WIS 4:10" /><verse style="v" number="11" sid="WIS 4:11" />Raptus est, ne malitia immutaret intelligentiam eius, aut dolus deciperet animam eius.
+<verse eid="WIS 4:11" /><verse style="v" number="12" sid="WIS 4:12" />Nam fascinatio pravitatis obscurat, quae bona sunt, et circumagitatio concupiscentiae transvertit mentem non malam.
+<verse eid="WIS 4:12" /><verse style="v" number="13" sid="WIS 4:13" />Perfectus factus brevi implevit tempora longa;
+<verse eid="WIS 4:13" /><verse style="v" number="14" sid="WIS 4:14" />Placens enim erat Domino anima ipsius: propterea festinavit e medio malitiae.
+<verse eid="WIS 4:14" /><verse style="v" number="15" sid="WIS 4:15" />Populi vero <char style="add">sunt</char> videntes, et non intelligentes, neque ponentes super mentem hoc, quia gratia et misericordia <char style="add">est</char> in electis eius, et visitatio in sanctis eius.
+<verse eid="WIS 4:15" /><verse style="v" number="16" sid="WIS 4:16" />Condemnat vero iustus moriens viventes impios, et iuventus perfecta facta cito longaevam senectutem iniusti.
+<verse eid="WIS 4:16" /><verse style="v" number="17" sid="WIS 4:17" />Videbunt enim mortem sapientis, sed non intelligent quid consuluerit super eo, et in quid securum fecerit eum Dominus.
+<verse eid="WIS 4:17" /><verse style="v" number="18" sid="WIS 4:18" />Videbunt et contemnent; sed ipsos Dominus irridebit, et erunt posthaec in cadaver inhonestum, et in contumeliam inter mortuos per seculum,
+<verse eid="WIS 4:18" /><verse style="v" number="19" sid="WIS 4:19" />Quoniam franget eos praerepta voce praecipites et commovebit eos ex fundamentis, et usque ad extremum desolabuntur et erunt in dolore, et memoria eorum peribit.<verse eid="WIS 4:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="WIS 4:20" />Venient in computatione peccatorum suorum timidi, et arguent eos e contrario iniquitates eorum.<verse eid="WIS 4:20" /></para>
   <chapter eid="WIS 4" />
   <chapter style="c" number="5" sid="WIS 5" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 5:1" />Tunc stabit in confidentia multa iustus coram facie eorum, qui afflixerant ipsum et qui reprobarunt labores ipsius.<verse eid="WIS 5:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 5:2" />Videntes perturbabuntur timore gravi et obstupescent super paradoxo salutis,<verse eid="WIS 5:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 5:3" />Dicent sibi invicem paenitentes et propter angustiam spiritus ingemiscentes: “Hic erat, quem habuimus olim in risum et in parabolam contumeliae.<verse eid="WIS 5:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 5:4" />Imprudentes vitam eius reputavimus insaniam et mortem eius inhonestam.<verse eid="WIS 5:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 5:5" />Quomodo numeratus est in filios Dei, et in sanctis sors eius est?<verse eid="WIS 5:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 5:6" />Quare erravimus a via veritatis, et iustitiae lux non illuxit nobis, et sol non ortus est nobis;<verse eid="WIS 5:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 5:7" />Iniquitatis impleti sumus semitis et interitus et perambulavimus deserta invia, viam vero Domini non cognovimus.<verse eid="WIS 5:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 5:8" />Quid profuit nobis superbia, et quid divitiae cum arrogantia contulerunt nobis?<verse eid="WIS 5:8" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="9" sid="WIS 5:9" />Transiverunt ista omnia sicut umbra et sicut nuncius, qui <char style="add">celer</char> praetercurrit,<verse eid="WIS 5:9" /></para>
-  <para style="q2"><verse style="v" number="10" sid="WIS 5:10" />Sicut navis transiens fluctuantem aquam, cuius transitus non est vestigium invenire, neque viam meatus eius in fluctibus,<verse eid="WIS 5:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 5:11" />Aut sicut ave volante per aërem, nullum invenitur signum viae; plaga vero alarum verberatum aërem levem et scissum vi stridoris, motis alis penetrat, et post hoc non invenitur signum penetrationis in eo,<verse eid="WIS 5:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 5:12" />Aut sicut telo iacto ad scopum, dissectus aër statim in seipsum resolvitur, ut non cognoscatur transitus eius.<verse eid="WIS 5:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 5:13" />Sic etiam nos nati defecimus, et virtutis quidem signum nullum habemus demonstrare; in malitia vero nostra consumti sumus.”<verse eid="WIS 5:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 5:14" />Quia spes impii <char style="add">est</char> sicut ablatus pulvis a vento, et sicut spuma a procella iactata tenuis, et sicut fumus a vento diffunditur, et sicut memoria hospitii unius diei transit.<verse eid="WIS 5:14" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="15" sid="WIS 5:15" />Iusti vero in aeternum vivunt, et in Domino merces eorum, et cura eorum apud Altissimum.<verse eid="WIS 5:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 5:16" />Propterea accipient regnum decoris et diadema pulchritudinis ex manu Domini, quoniam dextra obteget eos, et brachio <char style="add">suo</char> defendet eos.<verse eid="WIS 5:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 5:17" />Sumet <char style="add">in</char> panopliam zelum suum, et armabit creaturam in ultionem inimicorum,<verse eid="WIS 5:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 5:18" />Induet <char style="add">in</char> thoracem iustitiam, et circumponet <char style="add">in</char> galeam iudicium non simulatum;<verse eid="WIS 5:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 5:19" />Accipiet <char style="add">in</char> scutum inexpugnabilem sanctitatem.<verse eid="WIS 5:19" /></para>
-  <para style="q2"><verse style="v" number="20" sid="WIS 5:20" />Acuet vero severam iram in romphaeam, una cum ipso pugnabit mundus contra imprudentes.<verse eid="WIS 5:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 5:21" />Ibunt bene directa tela fulminum, et sicut ex arcu probe adducto nubium ad scopum insilient,<verse eid="WIS 5:21" /></para>
-  <para style="q1"><verse style="v" number="22" sid="WIS 5:22" />Et ex lapides iaciente ira plenae proicientur grandines;</para>
-  <para style="q2" vid="WIS 5:22">indignabitur contra illos aqua maris, fluvii vero inundabunt severe.<verse eid="WIS 5:22" /></para>
-  <para style="q1"><verse style="v" number="23" sid="WIS 5:23" />Resistet ipsis ventus potentiae, et sicut procella ventilabit eos; imo devastabit omnem terram iniquitas, et maleficium evertet thronos potentum.<verse eid="WIS 5:23" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 5:1" />Tunc stabit in confidentia multa iustus coram facie eorum, qui afflixerant ipsum et qui reprobarunt labores ipsius.
+<verse eid="WIS 5:1" /><verse style="v" number="2" sid="WIS 5:2" />Videntes perturbabuntur timore gravi et obstupescent super paradoxo salutis,
+<verse eid="WIS 5:2" /><verse style="v" number="3" sid="WIS 5:3" />Dicent sibi invicem paenitentes et propter angustiam spiritus ingemiscentes: “Hic erat, quem habuimus olim in risum et in parabolam contumeliae.
+<verse eid="WIS 5:3" /><verse style="v" number="4" sid="WIS 5:4" />Imprudentes vitam eius reputavimus insaniam et mortem eius inhonestam.
+<verse eid="WIS 5:4" /><verse style="v" number="5" sid="WIS 5:5" />Quomodo numeratus est in filios Dei, et in sanctis sors eius est?
+<verse eid="WIS 5:5" /><verse style="v" number="6" sid="WIS 5:6" />Quare erravimus a via veritatis, et iustitiae lux non illuxit nobis, et sol non ortus est nobis;
+<verse eid="WIS 5:6" /><verse style="v" number="7" sid="WIS 5:7" />Iniquitatis impleti sumus semitis et interitus et perambulavimus deserta invia, viam vero Domini non cognovimus.
+<verse eid="WIS 5:7" /><verse style="v" number="8" sid="WIS 5:8" />Quid profuit nobis superbia, et quid divitiae cum arrogantia contulerunt nobis?<verse eid="WIS 5:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="WIS 5:9" />Transiverunt ista omnia sicut umbra et sicut nuncius, qui <char style="add">celer</char> praetercurrit,
+<verse eid="WIS 5:9" /><verse style="v" number="10" sid="WIS 5:10" />Sicut navis transiens fluctuantem aquam, cuius transitus non est vestigium invenire, neque viam meatus eius in fluctibus,
+<verse eid="WIS 5:10" /><verse style="v" number="11" sid="WIS 5:11" />Aut sicut ave volante per aërem, nullum invenitur signum viae; plaga vero alarum verberatum aërem levem et scissum vi stridoris, motis alis penetrat, et post hoc non invenitur signum penetrationis in eo,
+<verse eid="WIS 5:11" /><verse style="v" number="12" sid="WIS 5:12" />Aut sicut telo iacto ad scopum, dissectus aër statim in seipsum resolvitur, ut non cognoscatur transitus eius.
+<verse eid="WIS 5:12" /><verse style="v" number="13" sid="WIS 5:13" />Sic etiam nos nati defecimus, et virtutis quidem signum nullum habemus demonstrare; in malitia vero nostra consumti sumus.”
+<verse eid="WIS 5:13" /><verse style="v" number="14" sid="WIS 5:14" />Quia spes impii <char style="add">est</char> sicut ablatus pulvis a vento, et sicut spuma a procella iactata tenuis, et sicut fumus a vento diffunditur, et sicut memoria hospitii unius diei transit.<verse eid="WIS 5:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="WIS 5:15" />Iusti vero in aeternum vivunt, et in Domino merces eorum, et cura eorum apud Altissimum.
+<verse eid="WIS 5:15" /><verse style="v" number="16" sid="WIS 5:16" />Propterea accipient regnum decoris et diadema pulchritudinis ex manu Domini, quoniam dextra obteget eos, et brachio <char style="add">suo</char> defendet eos.
+<verse eid="WIS 5:16" /><verse style="v" number="17" sid="WIS 5:17" />Sumet <char style="add">in</char> panopliam zelum suum, et armabit creaturam in ultionem inimicorum,
+<verse eid="WIS 5:17" /><verse style="v" number="18" sid="WIS 5:18" />Induet <char style="add">in</char> thoracem iustitiam, et circumponet <char style="add">in</char> galeam iudicium non simulatum;
+<verse eid="WIS 5:18" /><verse style="v" number="19" sid="WIS 5:19" />Accipiet <char style="add">in</char> scutum inexpugnabilem sanctitatem.
+<verse eid="WIS 5:19" /><verse style="v" number="20" sid="WIS 5:20" />Acuet vero severam iram in romphaeam, una cum ipso pugnabit mundus contra imprudentes.
+<verse eid="WIS 5:20" /><verse style="v" number="21" sid="WIS 5:21" />Ibunt bene directa tela fulminum, et sicut ex arcu probe adducto nubium ad scopum insilient,
+<verse eid="WIS 5:21" /><verse style="v" number="22" sid="WIS 5:22" />Et ex lapides iaciente ira plenae proicientur grandines; indignabitur contra illos aqua maris, fluvii vero inundabunt severe.
+<verse eid="WIS 5:22" /><verse style="v" number="23" sid="WIS 5:23" />Resistet ipsis ventus potentiae, et sicut procella ventilabit eos; imo devastabit omnem terram iniquitas, et maleficium evertet thronos potentum.<verse eid="WIS 5:23" /></para>
   <chapter eid="WIS 5" />
   <chapter style="c" number="6" sid="WIS 6" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 6:1" />Audite itaque, reges, et intelligite; discite, iudices finium terrae.<verse eid="WIS 6:1" /></para>
-  <para style="q2"><verse style="v" number="2" sid="WIS 6:2" />Percipite auribus dominantes plebibus, et elati super turbas gentium.<verse eid="WIS 6:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 6:3" />Quia data est a Domino dominatio vobis, et potentia ab Altissimo, qui examinabit vestra opera et consilia <char style="add">vestra</char> perscrutabitur,<verse eid="WIS 6:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 6:4" />Quia, qui estis ministri eius regni, non iudicastis recte, neque custodivistis legem, neque secundum voluntatem Dei ambulastis.<verse eid="WIS 6:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 6:5" />Terribiliter et celeriter instabit vobis,</para>
-  <para style="q2" vid="WIS 6:5">quia iudicium severum in supereminentibus fiet;<verse eid="WIS 6:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 6:6" />Quia minimus condonatione dignus est misericordiae, potentes vero potenter examinabuntur.<verse eid="WIS 6:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 6:7" />Non enim acceptat faciem omnium Dominus, neque veretur magnitudinem,</para>
-  <para style="q2" vid="WIS 6:7">quia parvum et magnum ipse fecit, similiter vero providet omnibus;<verse eid="WIS 6:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 6:8" />Potentibus vero fortis instat inquisitio.<verse eid="WIS 6:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 6:9" />Ad vos igitur, o tyranni, sermones mei <char style="add">pertinent,</char> ut discatis sapientiam et non deficiatis.<verse eid="WIS 6:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 6:10" />Custodientes enim sancte sancta sanctificabuntur, et edocti illa invenient apologiam.<verse eid="WIS 6:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 6:11" />Concupiscite igitur sermones meos, desiderate et erudiemini.<verse eid="WIS 6:11" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="12" sid="WIS 6:12" />Splendida et immarcessibilis est sapientia; et facile spectatur ab amantibus eam, et invenitur a quaerentibus eam.<verse eid="WIS 6:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 6:13" />Praevenit concupiscentes ante nosci.<verse eid="WIS 6:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 6:14" />Qui mane surgit ad eam, non laborabit, assidentem enim inveniet ianuis suis.<verse eid="WIS 6:14" /></para>
-  <para style="q2"><verse style="v" number="15" sid="WIS 6:15" />Nam cogitare de ea <char style="add">est</char> prudentiae perfectio; et qui vigilat propter eam, cito sine sollicitudine erit.<verse eid="WIS 6:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 6:16" />Quia qui digni ea, illa circumit quaerens, et in semitis apparet ipsis benevole, et in omni cogitatione occurrit ipsis.<verse eid="WIS 6:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 6:17" />Principium enim eius <char style="add">est</char> verissima disciplinae concupiscentia, cura vero disciplinae amor,<verse eid="WIS 6:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 6:18" />Amor vero <char style="add">est</char> observatio legum eius, attentio vero legum firmamentum incorruptionis.<verse eid="WIS 6:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 6:19" />Incorruptio vero propinquum esse facit Deo;<verse eid="WIS 6:19" /></para>
-  <para style="q2"><verse style="v" number="20" sid="WIS 6:20" />Quare concupiscentia sapientiae deducit super regnum.<verse eid="WIS 6:20" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="21" sid="WIS 6:21" />Si ergo delectamini super thronis et sceptris, o tyranni populorum! Honorate sapientiam, ut in aeternum regnetis.<verse eid="WIS 6:21" /></para>
-  <para style="q1"><verse style="v" number="22" sid="WIS 6:22" />Quid vero sit sapientia et quomodo acquiratur, annuntiabo et non abscondam vobis mysteria, sed ab initio generationis investigabo, et ponam in apricum cognitionem eius et non praeteribo veritatem.<verse eid="WIS 6:22" /></para>
-  <para style="q1"><verse style="v" number="23" sid="WIS 6:23" />Neque cum invidia tabescente ambulabo, quia haec non communicat de sapientia.<verse eid="WIS 6:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 6:24" />Multitudo vero sapientum <char style="add">sunt</char> salus mundi, et rex prudens status optimus populi.<verse eid="WIS 6:24" /></para>
-  <para style="q1"><verse style="v" number="25" sid="WIS 6:25" />Quare erudimini verbis meis, et utilitatem habebitis.<verse eid="WIS 6:25" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 6:1" />Audite itaque, reges, et intelligite; discite, iudices finium terrae.
+<verse eid="WIS 6:1" /><verse style="v" number="2" sid="WIS 6:2" />Percipite auribus dominantes plebibus, et elati super turbas gentium.
+<verse eid="WIS 6:2" /><verse style="v" number="3" sid="WIS 6:3" />Quia data est a Domino dominatio vobis, et potentia ab Altissimo, qui examinabit vestra opera et consilia <char style="add">vestra</char> perscrutabitur,
+<verse eid="WIS 6:3" /><verse style="v" number="4" sid="WIS 6:4" />Quia, qui estis ministri eius regni, non iudicastis recte, neque custodivistis legem, neque secundum voluntatem Dei ambulastis.
+<verse eid="WIS 6:4" /><verse style="v" number="5" sid="WIS 6:5" />Terribiliter et celeriter instabit vobis, quia iudicium severum in supereminentibus fiet;
+<verse eid="WIS 6:5" /><verse style="v" number="6" sid="WIS 6:6" />Quia minimus condonatione dignus est misericordiae, potentes vero potenter examinabuntur.
+<verse eid="WIS 6:6" /><verse style="v" number="7" sid="WIS 6:7" />Non enim acceptat faciem omnium Dominus, neque veretur magnitudinem, quia parvum et magnum ipse fecit, similiter vero providet omnibus;
+<verse eid="WIS 6:7" /><verse style="v" number="8" sid="WIS 6:8" />Potentibus vero fortis instat inquisitio.
+<verse eid="WIS 6:8" /><verse style="v" number="9" sid="WIS 6:9" />Ad vos igitur, o tyranni, sermones mei <char style="add">pertinent,</char> ut discatis sapientiam et non deficiatis.
+<verse eid="WIS 6:9" /><verse style="v" number="10" sid="WIS 6:10" />Custodientes enim sancte sancta sanctificabuntur, et edocti illa invenient apologiam.
+<verse eid="WIS 6:10" /><verse style="v" number="11" sid="WIS 6:11" />Concupiscite igitur sermones meos, desiderate et erudiemini.<verse eid="WIS 6:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="WIS 6:12" />Splendida et immarcessibilis est sapientia; et facile spectatur ab amantibus eam, et invenitur a quaerentibus eam.
+<verse eid="WIS 6:12" /><verse style="v" number="13" sid="WIS 6:13" />Praevenit concupiscentes ante nosci.
+<verse eid="WIS 6:13" /><verse style="v" number="14" sid="WIS 6:14" />Qui mane surgit ad eam, non laborabit, assidentem enim inveniet ianuis suis.
+<verse eid="WIS 6:14" /><verse style="v" number="15" sid="WIS 6:15" />Nam cogitare de ea <char style="add">est</char> prudentiae perfectio; et qui vigilat propter eam, cito sine sollicitudine erit.
+<verse eid="WIS 6:15" /><verse style="v" number="16" sid="WIS 6:16" />Quia qui digni ea, illa circumit quaerens, et in semitis apparet ipsis benevole, et in omni cogitatione occurrit ipsis.
+<verse eid="WIS 6:16" /><verse style="v" number="17" sid="WIS 6:17" />Principium enim eius <char style="add">est</char> verissima disciplinae concupiscentia, cura vero disciplinae amor,
+<verse eid="WIS 6:17" /><verse style="v" number="18" sid="WIS 6:18" />Amor vero <char style="add">est</char> observatio legum eius, attentio vero legum firmamentum incorruptionis.
+<verse eid="WIS 6:18" /><verse style="v" number="19" sid="WIS 6:19" />Incorruptio vero propinquum esse facit Deo;
+<verse eid="WIS 6:19" /><verse style="v" number="20" sid="WIS 6:20" />Quare concupiscentia sapientiae deducit super regnum.<verse eid="WIS 6:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="WIS 6:21" />Si ergo delectamini super thronis et sceptris, o tyranni populorum! Honorate sapientiam, ut in aeternum regnetis.
+<verse eid="WIS 6:21" /><verse style="v" number="22" sid="WIS 6:22" />Quid vero sit sapientia et quomodo acquiratur, annuntiabo et non abscondam vobis mysteria, sed ab initio generationis investigabo, et ponam in apricum cognitionem eius et non praeteribo veritatem.
+<verse eid="WIS 6:22" /><verse style="v" number="23" sid="WIS 6:23" />Neque cum invidia tabescente ambulabo, quia haec non communicat de sapientia.
+<verse eid="WIS 6:23" /><verse style="v" number="24" sid="WIS 6:24" />Multitudo vero sapientum <char style="add">sunt</char> salus mundi, et rex prudens status optimus populi.
+<verse eid="WIS 6:24" /><verse style="v" number="25" sid="WIS 6:25" />Quare erudimini verbis meis, et utilitatem habebitis.<verse eid="WIS 6:25" /></para>
   <chapter eid="WIS 6" />
   <chapter style="c" number="7" sid="WIS 7" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 7:1" />Sum quidem etiam ego mortalis homo, aequalis omnibus, et prognatus e terra formati protoplasti;<verse eid="WIS 7:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 7:2" />et in utero matris formatus sum caro decemestri tempore, compactus sanguine ex semine viri, et somno voluptatis congredientis.<verse eid="WIS 7:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 7:3" />Etiam ego vero cum natus sum, traxi communem aërem, et super similis passionis cecidi terram,</para>
-  <para style="q2" vid="WIS 7:3">prima voce simili omnibus pariter plorans.<verse eid="WIS 7:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 7:4" />In fasciis innutritus sum, et cum curis;<verse eid="WIS 7:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 7:5" />nullus enim rex aliud habuit generationis principium.<verse eid="WIS 7:5" /></para>
-  <para style="q2"><verse style="v" number="6" sid="WIS 7:6" />Unus vero <char style="add">est</char> omnium ingressus in vitam, egressus etiam aequalis.<verse eid="WIS 7:6" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="7" sid="WIS 7:7" />Propterea precatus sum, et prudentia data est mihi; invocavi, et datus est mihi spiritus sapientiae.<verse eid="WIS 7:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 7:8" />Maiorem eam feci sceptris et thronis, et divitias nihil existimavi collatas cum illa;<verse eid="WIS 7:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 7:9" />neque parem habui illi lapidem inaestimabilem, quia omne aurum respectu eius <char style="add">est</char> arena parva, et sicut lutum reputatur argentum erga ipsam.<verse eid="WIS 7:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 7:10" />Supra sanitatem, et formositatem dilexi eam, et elegi eam, prae luce, habere, quia non extinguitur, quod <char style="add">est</char> ex illa lumen.<verse eid="WIS 7:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 7:11" />Venerunt vero mihi bona simul omnia cum illa, et innumerabiles divitiae per manus eius;<verse eid="WIS 7:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 7:12" />laetatus vero sum super omnibus, quod eorum dux sit sapientia, ignorabam vero ipsam genitricem esse horum.<verse eid="WIS 7:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 7:13" />Sine dolo vero didici, sineque invidia trado, divitias eius non abscondo.<verse eid="WIS 7:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 7:14" />Indeficiens enim thesaurus est hominibus, quo qui utuntur, cum Deo contrahunt amicitiam, propter ea, quae ex disciplina <char style="add">sunt,</char> dona commendati.<verse eid="WIS 7:14" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="15" sid="WIS 7:15" />Mihi vero det Deus loqui secundum sententiam, et cogitare digne iis, quae data sunt, quia ipse etiam sapientiae dux est, et sapientum director;<verse eid="WIS 7:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 7:16" />in manu enim eius et nos <char style="add">sumus</char> et sermones nostri, omnisque prudentia et opificiorum scientia.<verse eid="WIS 7:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 7:17" />Ipse enim mihi dedit, eorum, quae sunt, scientiam infallibilem, ut sciam constitutionem mundi, et efficaciam elementorum,<verse eid="WIS 7:17" /></para>
-  <para style="q2"><verse style="v" number="18" sid="WIS 7:18" />principium et finem et medietatem temporum, solstitiorum mutationes et immutationes temporum,<verse eid="WIS 7:18" /></para>
-  <para style="q2"><verse style="v" number="19" sid="WIS 7:19" />annorum circulos, et astrorum positiones,<verse eid="WIS 7:19" /></para>
-  <para style="q2"><verse style="v" number="20" sid="WIS 7:20" />naturas animalium, et affectus bestiarum, spirituum virtutes, et cogitationes hominum, differentias plantarum, et virtutes radicum.<verse eid="WIS 7:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 7:21" />Et quaecunque sunt occulta et manifesta, cognovi.<verse eid="WIS 7:21" /></para>
-  <para style="q2"><verse style="v" number="22" sid="WIS 7:22" />Nam omnium artifex docuit me sapientia: est enim in illa spiritus intelligens, sanctus, unigenitus, multiplex, subtilis, facile mobilis, splendidus, impollutus, perspicuus, passionum expers, boni amans, acutus, expeditus, beneficus,<verse eid="WIS 7:22" /></para>
-  <para style="b" />
-  <para style="q2"><verse style="v" number="23" sid="WIS 7:23" />humanus, firmus, certus, non sollicitus, omnium potens, omnia inspiciens, et per omnes penetrans spiritus intelligibiles puros subtilissimos.<verse eid="WIS 7:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 7:24" />Omni enim motu mobilior <char style="add">est</char> sapientia, permeat autem et comprehendit per omnia propter puritatem.<verse eid="WIS 7:24" /></para>
-  <para style="q1"><verse style="v" number="25" sid="WIS 7:25" />Vapor enim est Dei potentiae, et defluxio Omnipotentis gloriae sincera; propterea nihil pollutum in illam incidit.<verse eid="WIS 7:25" /></para>
-  <para style="q1"><verse style="v" number="26" sid="WIS 7:26" />Splendor enim est lucis aeternae, et speculum immaculatum divinae efficaciae, et imago bonitatis eius.<verse eid="WIS 7:26" /></para>
-  <para style="q1"><verse style="v" number="27" sid="WIS 7:27" />Una vero cum sit, omnia tamen potest, et manens in seipsa omnia innovat, et secundum generationes in animas sanctas descendens, amicos Dei et prophetas comparat.<verse eid="WIS 7:27" /></para>
-  <para style="q2"><verse style="v" number="28" sid="WIS 7:28" />Nihil enim diligit Deus, nisi eum qui sapientiae cohabitat.<verse eid="WIS 7:28" /></para>
-  <para style="q1"><verse style="v" number="29" sid="WIS 7:29" />Est enim ipsa splendidior sole, et super omnem astrorum positum, luci comparata invenitur prior:<verse eid="WIS 7:29" /></para>
-  <para style="q1"><verse style="v" number="30" sid="WIS 7:30" />hanc enim quidem occultat nox, sapientiae vero non praevalet malitia.<verse eid="WIS 7:30" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 7:1" />Sum quidem etiam ego mortalis homo, aequalis omnibus, et prognatus e terra formati protoplasti;
+<verse eid="WIS 7:1" /><verse style="v" number="2" sid="WIS 7:2" />et in utero matris formatus sum caro decemestri tempore, compactus sanguine ex semine viri, et somno voluptatis congredientis.
+<verse eid="WIS 7:2" /><verse style="v" number="3" sid="WIS 7:3" />Etiam ego vero cum natus sum, traxi communem aërem, et super similis passionis cecidi terram, prima voce simili omnibus pariter plorans.
+<verse eid="WIS 7:3" /><verse style="v" number="4" sid="WIS 7:4" />In fasciis innutritus sum, et cum curis;
+<verse eid="WIS 7:4" /><verse style="v" number="5" sid="WIS 7:5" />nullus enim rex aliud habuit generationis principium.
+<verse eid="WIS 7:5" /><verse style="v" number="6" sid="WIS 7:6" />Unus vero <char style="add">est</char> omnium ingressus in vitam, egressus etiam aequalis.<verse eid="WIS 7:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="WIS 7:7" />Propterea precatus sum, et prudentia data est mihi; invocavi, et datus est mihi spiritus sapientiae.
+<verse eid="WIS 7:7" /><verse style="v" number="8" sid="WIS 7:8" />Maiorem eam feci sceptris et thronis, et divitias nihil existimavi collatas cum illa;
+<verse eid="WIS 7:8" /><verse style="v" number="9" sid="WIS 7:9" />neque parem habui illi lapidem inaestimabilem, quia omne aurum respectu eius <char style="add">est</char> arena parva, et sicut lutum reputatur argentum erga ipsam.
+<verse eid="WIS 7:9" /><verse style="v" number="10" sid="WIS 7:10" />Supra sanitatem, et formositatem dilexi eam, et elegi eam, prae luce, habere, quia non extinguitur, quod <char style="add">est</char> ex illa lumen.
+<verse eid="WIS 7:10" /><verse style="v" number="11" sid="WIS 7:11" />Venerunt vero mihi bona simul omnia cum illa, et innumerabiles divitiae per manus eius;
+<verse eid="WIS 7:11" /><verse style="v" number="12" sid="WIS 7:12" />laetatus vero sum super omnibus, quod eorum dux sit sapientia, ignorabam vero ipsam genitricem esse horum.
+<verse eid="WIS 7:12" /><verse style="v" number="13" sid="WIS 7:13" />Sine dolo vero didici, sineque invidia trado, divitias eius non abscondo.
+<verse eid="WIS 7:13" /><verse style="v" number="14" sid="WIS 7:14" />Indeficiens enim thesaurus est hominibus, quo qui utuntur, cum Deo contrahunt amicitiam, propter ea, quae ex disciplina <char style="add">sunt,</char> dona commendati.<verse eid="WIS 7:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="WIS 7:15" />Mihi vero det Deus loqui secundum sententiam, et cogitare digne iis, quae data sunt, quia ipse etiam sapientiae dux est, et sapientum director;
+<verse eid="WIS 7:15" /><verse style="v" number="16" sid="WIS 7:16" />in manu enim eius et nos <char style="add">sumus</char> et sermones nostri, omnisque prudentia et opificiorum scientia.
+<verse eid="WIS 7:16" /><verse style="v" number="17" sid="WIS 7:17" />Ipse enim mihi dedit, eorum, quae sunt, scientiam infallibilem, ut sciam constitutionem mundi, et efficaciam elementorum,
+<verse eid="WIS 7:17" /><verse style="v" number="18" sid="WIS 7:18" />principium et finem et medietatem temporum, solstitiorum mutationes et immutationes temporum,
+<verse eid="WIS 7:18" /><verse style="v" number="19" sid="WIS 7:19" />annorum circulos, et astrorum positiones,
+<verse eid="WIS 7:19" /><verse style="v" number="20" sid="WIS 7:20" />naturas animalium, et affectus bestiarum, spirituum virtutes, et cogitationes hominum, differentias plantarum, et virtutes radicum.
+<verse eid="WIS 7:20" /><verse style="v" number="21" sid="WIS 7:21" />Et quaecunque sunt occulta et manifesta, cognovi.
+<verse eid="WIS 7:21" /><verse style="v" number="22" sid="WIS 7:22" />Nam omnium artifex docuit me sapientia: est enim in illa spiritus intelligens, sanctus, unigenitus, multiplex, subtilis, facile mobilis, splendidus, impollutus, perspicuus, passionum expers, boni amans, acutus, expeditus, beneficus,<verse eid="WIS 7:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="WIS 7:23" />humanus, firmus, certus, non sollicitus, omnium potens, omnia inspiciens, et per omnes penetrans spiritus intelligibiles puros subtilissimos.
+<verse eid="WIS 7:23" /><verse style="v" number="24" sid="WIS 7:24" />Omni enim motu mobilior <char style="add">est</char> sapientia, permeat autem et comprehendit per omnia propter puritatem.
+<verse eid="WIS 7:24" /><verse style="v" number="25" sid="WIS 7:25" />Vapor enim est Dei potentiae, et defluxio Omnipotentis gloriae sincera; propterea nihil pollutum in illam incidit.
+<verse eid="WIS 7:25" /><verse style="v" number="26" sid="WIS 7:26" />Splendor enim est lucis aeternae, et speculum immaculatum divinae efficaciae, et imago bonitatis eius.
+<verse eid="WIS 7:26" /><verse style="v" number="27" sid="WIS 7:27" />Una vero cum sit, omnia tamen potest, et manens in seipsa omnia innovat, et secundum generationes in animas sanctas descendens, amicos Dei et prophetas comparat.
+<verse eid="WIS 7:27" /><verse style="v" number="28" sid="WIS 7:28" />Nihil enim diligit Deus, nisi eum qui sapientiae cohabitat.
+<verse eid="WIS 7:28" /><verse style="v" number="29" sid="WIS 7:29" />Est enim ipsa splendidior sole, et super omnem astrorum positum, luci comparata invenitur prior:
+<verse eid="WIS 7:29" /><verse style="v" number="30" sid="WIS 7:30" />hanc enim quidem occultat nox, sapientiae vero non praevalet malitia.<verse eid="WIS 7:30" /></para>
   <chapter eid="WIS 7" />
   <chapter style="c" number="8" sid="WIS 8" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 8:1" />Extendit vero se a fine ad finem fortiter, et administrat omnia utiliter.<verse eid="WIS 8:1" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="2" sid="WIS 8:2" />Hanc amavi et inquisivi a iuventute mea, et quaesivi nympham ducere mihi ipsi, et amator fui pulchritudinis eius.<verse eid="WIS 8:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 8:3" />Nobilitatem glorificat, habens conversationem Dei, et omnium Dominus <char style="add">Dominator</char> dilexit eam.<verse eid="WIS 8:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 8:4" />Eruditrix enim est Dei scientiae, et electrix operum eius.<verse eid="WIS 8:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 8:5" />Quod si divitiae sunt desiderabilis possessio in vita, quid <char style="add">ergo</char> locupletius sapientia, quae omnia operatur?<verse eid="WIS 8:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 8:6" />Si vero prudentia operatur, quis ea entium potius est artifex?<verse eid="WIS 8:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 8:7" />Et si iustitiam amat quis, labores huius sunt virtutes:</para>
-  <para style="q2" vid="WIS 8:7">temperantiam enim et prudentiam edocet, iustitiam et fortitudinem, quibus utilius nihil est in vita hominibus.<verse eid="WIS 8:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 8:8" />Si quis vero etiam multam experientiam desiderat, novit vetera et futura repraesentare, novit strophas sermonum, et solutiones aenigmatum; signa et prodigia praecognoscit, et exitus tempestatum et temporum.<verse eid="WIS 8:8" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="9" sid="WIS 8:9" />Iudicavi ergo hanc ducere in convictum, sciens, quod esset mihi consiliaria futura bonorum, et consolatio curarum et molestiae.<verse eid="WIS 8:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 8:10" />Habebo propter eam gloriam in populis, et honorem apud seniores iuvenis.<verse eid="WIS 8:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 8:11" />Acutus inveniar in iudicio, et in conspectu potentium admirabilis ero.<verse eid="WIS 8:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 8:12" />Me silentem expectabunt, et loquenti attendent, et loquente amplius, manum ponent super os suum.<verse eid="WIS 8:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 8:13" />Habebo propter eam immortalitatem, et memoriam aeternam iis, qui post me <char style="add">sunt,</char> relinquam.<verse eid="WIS 8:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 8:14" />Administrabo populos, et gentes subditae erunt mihi.<verse eid="WIS 8:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 8:15" />Timebunt me audientes tyranni terribiles, in multitudine apparebo bonus, et in bello fortis.<verse eid="WIS 8:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 8:16" />Ingressus in domum meam acquiescam in ea:</para>
-  <para style="q2" vid="WIS 8:16">non enim habet amaritudinem conversatio eius, neque dolorem convictus eius, sed laetitiam et gaudium.<verse eid="WIS 8:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 8:17" />Haec cogitans intra meipsum, et solicite considerans in corde meo, quod sit immortalitas in cognatione sapientiae,<verse eid="WIS 8:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 8:18" />et in amicitia eius delectatio bona, et in operibus manuum eius divitiae non deficientes, et in communi exercitatione colloquii eius prudentia, et celebritas in communione sermonum eius:</para>
-  <para style="q2" vid="WIS 8:18">circumivi quaerens, ut reciperem eam intra meipsum.<verse eid="WIS 8:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 8:19" />Puer vero eram ingenuus, animamque fortitus bonam;<verse eid="WIS 8:19" /></para>
-  <para style="q2"><verse style="v" number="20" sid="WIS 8:20" />magis autem bonus existens veni in corpus impollutum.<verse eid="WIS 8:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 8:21" />Cognoscens vero, quod non aliter compos futurus essem, nisi Deus daret — et hoc erat prudentiae, scire, cuius <char style="add">esset</char> gratia — accedens Dominum, precatus sum eum, et dixi ex toto corde meo:<verse eid="WIS 8:21" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 8:1" />Extendit vero se a fine ad finem fortiter, et administrat omnia utiliter.<verse eid="WIS 8:1" /></para>
+  <para style="p"><verse style="v" number="2" sid="WIS 8:2" />Hanc amavi et inquisivi a iuventute mea, et quaesivi nympham ducere mihi ipsi, et amator fui pulchritudinis eius.
+<verse eid="WIS 8:2" /><verse style="v" number="3" sid="WIS 8:3" />Nobilitatem glorificat, habens conversationem Dei, et omnium Dominus <char style="add">Dominator</char> dilexit eam.
+<verse eid="WIS 8:3" /><verse style="v" number="4" sid="WIS 8:4" />Eruditrix enim est Dei scientiae, et electrix operum eius.
+<verse eid="WIS 8:4" /><verse style="v" number="5" sid="WIS 8:5" />Quod si divitiae sunt desiderabilis possessio in vita, quid <char style="add">ergo</char> locupletius sapientia, quae omnia operatur?
+<verse eid="WIS 8:5" /><verse style="v" number="6" sid="WIS 8:6" />Si vero prudentia operatur, quis ea entium potius est artifex?
+<verse eid="WIS 8:6" /><verse style="v" number="7" sid="WIS 8:7" />Et si iustitiam amat quis, labores huius sunt virtutes: temperantiam enim et prudentiam edocet, iustitiam et fortitudinem, quibus utilius nihil est in vita hominibus.
+<verse eid="WIS 8:7" /><verse style="v" number="8" sid="WIS 8:8" />Si quis vero etiam multam experientiam desiderat, novit vetera et futura repraesentare, novit strophas sermonum, et solutiones aenigmatum; signa et prodigia praecognoscit, et exitus tempestatum et temporum.<verse eid="WIS 8:8" /></para>
+  <para style="p"><verse style="v" number="9" sid="WIS 8:9" />Iudicavi ergo hanc ducere in convictum, sciens, quod esset mihi consiliaria futura bonorum, et consolatio curarum et molestiae.
+<verse eid="WIS 8:9" /><verse style="v" number="10" sid="WIS 8:10" />Habebo propter eam gloriam in populis, et honorem apud seniores iuvenis.
+<verse eid="WIS 8:10" /><verse style="v" number="11" sid="WIS 8:11" />Acutus inveniar in iudicio, et in conspectu potentium admirabilis ero.
+<verse eid="WIS 8:11" /><verse style="v" number="12" sid="WIS 8:12" />Me silentem expectabunt, et loquenti attendent, et loquente amplius, manum ponent super os suum.
+<verse eid="WIS 8:12" /><verse style="v" number="13" sid="WIS 8:13" />Habebo propter eam immortalitatem, et memoriam aeternam iis, qui post me <char style="add">sunt,</char> relinquam.
+<verse eid="WIS 8:13" /><verse style="v" number="14" sid="WIS 8:14" />Administrabo populos, et gentes subditae erunt mihi.
+<verse eid="WIS 8:14" /><verse style="v" number="15" sid="WIS 8:15" />Timebunt me audientes tyranni terribiles, in multitudine apparebo bonus, et in bello fortis.
+<verse eid="WIS 8:15" /><verse style="v" number="16" sid="WIS 8:16" />Ingressus in domum meam acquiescam in ea: non enim habet amaritudinem conversatio eius, neque dolorem convictus eius, sed laetitiam et gaudium.
+<verse eid="WIS 8:16" /><verse style="v" number="17" sid="WIS 8:17" />Haec cogitans intra meipsum, et solicite considerans in corde meo, quod sit immortalitas in cognatione sapientiae,
+<verse eid="WIS 8:17" /><verse style="v" number="18" sid="WIS 8:18" />et in amicitia eius delectatio bona, et in operibus manuum eius divitiae non deficientes, et in communi exercitatione colloquii eius prudentia, et celebritas in communione sermonum eius: circumivi quaerens, ut reciperem eam intra meipsum.
+<verse eid="WIS 8:18" /><verse style="v" number="19" sid="WIS 8:19" />Puer vero eram ingenuus, animamque fortitus bonam;
+<verse eid="WIS 8:19" /><verse style="v" number="20" sid="WIS 8:20" />magis autem bonus existens veni in corpus impollutum.
+<verse eid="WIS 8:20" /><verse style="v" number="21" sid="WIS 8:21" />Cognoscens vero, quod non aliter compos futurus essem, nisi Deus daret — et hoc erat prudentiae, scire, cuius <char style="add">esset</char> gratia — accedens Dominum, precatus sum eum, et dixi ex toto corde meo:<verse eid="WIS 8:21" /></para>
   <chapter eid="WIS 8" />
   <chapter style="c" number="9" sid="WIS 9" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 9:1" />“Deus patrum, et Domine misericordiae tuae, qui fecisti omnia in verbo tuo,<verse eid="WIS 9:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 9:2" />et sapientia tua formasti hominem, ut dominaretur iis, quae a te factae sunt, creaturis,<verse eid="WIS 9:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 9:3" />et dirigeret mundum in sanctitate, et iustitia, et in rectitudine animae iudicium iudicaret:<verse eid="WIS 9:3" /></para>
-  <para style="q2"><verse style="v" number="4" sid="WIS 9:4" />da mihi thronis tuis assidentem sapientiam, et ne me repudies ex servis tuis,<verse eid="WIS 9:4" /></para>
-  <para style="q2"><verse style="v" number="5" sid="WIS 9:5" />quia ego <char style="add">sum</char> servus tuus, et filius ancillae tuae, homo infirmus et brevis aetatis, et exiguus in intelligentia iudicii et legum.<verse eid="WIS 9:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 9:6" />Licet enim quis sit perfectus in filiis hominum, si abfuerit ea, quae a te <char style="add">est,</char> sapientia, pro nihilo reputabitur.<verse eid="WIS 9:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 9:7" />Tu me elegisti regem populi tui, et iudicem filiorum tuorum et filiarum.<verse eid="WIS 9:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 9:8" />Dixisti, me aedificaturum templum in monte sancto tuo, et in urbe habitationis tuae altare, imaginem tabernaculi sancti, quod praeparasti ab initio.<verse eid="WIS 9:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 9:9" />Et tecum <char style="add">est</char> sapientia, quae scit opera tua, et praesens fuit, quando fecisti mundum, et scit, quid beneplacitum in oculis tuis, et quid rectum in mandatis tuis.<verse eid="WIS 9:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 9:10" />Emitte <char style="add">ergo</char> eam e sanctis caelis, et a throno gloriae tuae mitte eam, ut simul praesens mihi laboret, et sciam, quid beneplacitum sit apud te.<verse eid="WIS 9:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 9:11" />Scit enim illa omnia, et intelligit, et ducet me in factis meis prudenter, et custodiet me in gloria ipsius.<verse eid="WIS 9:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 9:12" />Unde erunt accepta opera mea, et iudicabo populum tuum iuste, et ero dignus thronis patris mei.<verse eid="WIS 9:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 9:13" />Quis enim homo cognoscet consilium Dei, et quis cogitabit, quid velit Dominus?<verse eid="WIS 9:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 9:14" />Cogitationes enim mortalium dubiae, et incerti sensus nostri:<verse eid="WIS 9:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 9:15" />corruptibile enim corpus aggravat animam, etiam deprimit terrenum tentorium mentem multis curis plenam.<verse eid="WIS 9:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 9:16" />Et aegre conicimus ea, quae super terra, et ea, quae <char style="add">sunt</char> sub manibus, invenimus cum labore:</para>
-  <para style="q2" vid="WIS 9:16">ea vero, quae in caelis, quis pervestigavit?<verse eid="WIS 9:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 9:17" />Consilium vero tuum quis cognovit, nisi tu dederis sapientiam, et miseris Sanctum tuum Spiritum ab altissimis?<verse eid="WIS 9:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 9:18" />Et sic directae sunt semitae eorum, qui super terra, et beneplacita tibi edocti sunt homines, et sapientia servati sunt.”<verse eid="WIS 9:18" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 9:1" />“Deus patrum, et Domine misericordiae tuae, qui fecisti omnia in verbo tuo,
+<verse eid="WIS 9:1" /><verse style="v" number="2" sid="WIS 9:2" />et sapientia tua formasti hominem, ut dominaretur iis, quae a te factae sunt, creaturis,
+<verse eid="WIS 9:2" /><verse style="v" number="3" sid="WIS 9:3" />et dirigeret mundum in sanctitate, et iustitia, et in rectitudine animae iudicium iudicaret:
+<verse eid="WIS 9:3" /><verse style="v" number="4" sid="WIS 9:4" />da mihi thronis tuis assidentem sapientiam, et ne me repudies ex servis tuis,
+<verse eid="WIS 9:4" /><verse style="v" number="5" sid="WIS 9:5" />quia ego <char style="add">sum</char> servus tuus, et filius ancillae tuae, homo infirmus et brevis aetatis, et exiguus in intelligentia iudicii et legum.
+<verse eid="WIS 9:5" /><verse style="v" number="6" sid="WIS 9:6" />Licet enim quis sit perfectus in filiis hominum, si abfuerit ea, quae a te <char style="add">est,</char> sapientia, pro nihilo reputabitur.
+<verse eid="WIS 9:6" /><verse style="v" number="7" sid="WIS 9:7" />Tu me elegisti regem populi tui, et iudicem filiorum tuorum et filiarum.
+<verse eid="WIS 9:7" /><verse style="v" number="8" sid="WIS 9:8" />Dixisti, me aedificaturum templum in monte sancto tuo, et in urbe habitationis tuae altare, imaginem tabernaculi sancti, quod praeparasti ab initio.
+<verse eid="WIS 9:8" /><verse style="v" number="9" sid="WIS 9:9" />Et tecum <char style="add">est</char> sapientia, quae scit opera tua, et praesens fuit, quando fecisti mundum, et scit, quid beneplacitum in oculis tuis, et quid rectum in mandatis tuis.
+<verse eid="WIS 9:9" /><verse style="v" number="10" sid="WIS 9:10" />Emitte <char style="add">ergo</char> eam e sanctis caelis, et a throno gloriae tuae mitte eam, ut simul praesens mihi laboret, et sciam, quid beneplacitum sit apud te.
+<verse eid="WIS 9:10" /><verse style="v" number="11" sid="WIS 9:11" />Scit enim illa omnia, et intelligit, et ducet me in factis meis prudenter, et custodiet me in gloria ipsius.
+<verse eid="WIS 9:11" /><verse style="v" number="12" sid="WIS 9:12" />Unde erunt accepta opera mea, et iudicabo populum tuum iuste, et ero dignus thronis patris mei.
+<verse eid="WIS 9:12" /><verse style="v" number="13" sid="WIS 9:13" />Quis enim homo cognoscet consilium Dei, et quis cogitabit, quid velit Dominus?
+<verse eid="WIS 9:13" /><verse style="v" number="14" sid="WIS 9:14" />Cogitationes enim mortalium dubiae, et incerti sensus nostri:
+<verse eid="WIS 9:14" /><verse style="v" number="15" sid="WIS 9:15" />corruptibile enim corpus aggravat animam, etiam deprimit terrenum tentorium mentem multis curis plenam.
+<verse eid="WIS 9:15" /><verse style="v" number="16" sid="WIS 9:16" />Et aegre conicimus ea, quae super terra, et ea, quae <char style="add">sunt</char> sub manibus, invenimus cum labore: ea vero, quae in caelis, quis pervestigavit?
+<verse eid="WIS 9:16" /><verse style="v" number="17" sid="WIS 9:17" />Consilium vero tuum quis cognovit, nisi tu dederis sapientiam, et miseris Sanctum tuum Spiritum ab altissimis?
+<verse eid="WIS 9:17" /><verse style="v" number="18" sid="WIS 9:18" />Et sic directae sunt semitae eorum, qui super terra, et beneplacita tibi edocti sunt homines, et sapientia servati sunt.”<verse eid="WIS 9:18" /></para>
   <chapter eid="WIS 9" />
   <chapter style="c" number="10" sid="WIS 10" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 10:1" />Haec protoplastum patrem mundi solum creatum custodivit, et exemit eum a lapsu proprio,<verse eid="WIS 10:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 10:2" />Deditque illi virtutem dominandi omnibus.<verse eid="WIS 10:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 10:3" />Discedens vero ab ea iniustus in ira sua, fratricidialibus una periit cum furoribus.<verse eid="WIS 10:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 10:4" />Propter quem diluvio terram obrutam iterum servavit sapientia, per vile lignum iustum gubernans.<verse eid="WIS 10:4" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="5" sid="WIS 10:5" />Haec etiam in consensu malitiae, cum gentes confusae essent, invenit iustum, etiam servavit eum irreprehensibilem Deo, et super filii visceribus fortem custodivit.<verse eid="WIS 10:5" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="6" sid="WIS 10:6" />Haec iustum, cum perirent iniusti, eripuit fugientem ignem descendentem super quinque urbes;<verse eid="WIS 10:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 10:7" />Quibus in monumentum malitiae fumigans constituta est solitudo, et imperfectis temporibus fructus ferentes plantae; infidelis animae signum stans columna salis.<verse eid="WIS 10:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 10:8" />Sapientiam enim praetereuntes non solum damnum passi sunt, ut non cognoverint bona, sed etiam insipientiae reliquerint vitae monumentum, ut <char style="add">in iis,</char> in quibus lapsi sunt, neque latere possent.<verse eid="WIS 10:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 10:9" />Sapientia vero eos, qui coluerunt eam, ex laboribus eripuit.<verse eid="WIS 10:9" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="10" sid="WIS 10:10" />Haec fugacem irae fratris iustum deduxit in viis rectis, demonstravit ipsi regnum Dei, et dedit ipsi scientiam sanctorum, benedixit ei in laboribus, et multiplicavit labores eius.<verse eid="WIS 10:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 10:11" />Cum per avaritiam opprimerent ipsum, adstitit et locupletavit eum.<verse eid="WIS 10:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 10:12" />Custodivit eum ab inimicis, et ab insidiantibus securum fecit, et certamen forte brabeo ornavit ei, ut sciret, quod omni re potentior sit pietas.<verse eid="WIS 10:12" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="13" sid="WIS 10:13" />Haec venditum iustum non dereliquit, sed ex peccato eripuit eum;</para>
-  <para style="q2" vid="WIS 10:13">una descendit cum ipso in foveam.<verse eid="WIS 10:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 10:14" />Et in vinculis non deseruit eum, donec attulit ipsi sceptra regni, et potestatem super tyrannos suos;</para>
-  <para style="q2" vid="WIS 10:14">falsosque demonstravit contumeliatores suos, et dedit ei gloriam aeternam.<verse eid="WIS 10:14" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="15" sid="WIS 10:15" />Haec populum sanctum et semen irreprehensibile eripuit ex gente affligentium.<verse eid="WIS 10:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 10:16" />Ingressa est in animam servi Domini <char style="add">Moysis,</char> et restitit regibus terribilibus per prodigia et signa.<verse eid="WIS 10:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 10:17" />Reddidit sanctis mercedem laborum suorum, deduxit eos in via admirabili, et fuit ipsis in tegumentum diei, et in flammam astrorum noctu.<verse eid="WIS 10:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 10:18" />Traduxit eos <char style="add">per</char> mare rubrum, et perduxit eos per aquam multam;<verse eid="WIS 10:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 10:19" />Hostes vero eorum inundavit, sed ex profundis abyssi eduxit ipsos.<verse eid="WIS 10:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 10:20" />Propter hoc iusti spoliarunt impios, et cantarunt, Domine, nomini sancto tuo, victricem tuam manum laudarunt unanimiter,<verse eid="WIS 10:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 10:21" />Quia sapientia aperuit os mutorum, et linguas infantium posuit disertas.<verse eid="WIS 10:21" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 10:1" />Haec protoplastum patrem mundi solum creatum custodivit, et exemit eum a lapsu proprio,
+<verse eid="WIS 10:1" /><verse style="v" number="2" sid="WIS 10:2" />Deditque illi virtutem dominandi omnibus.
+<verse eid="WIS 10:2" /><verse style="v" number="3" sid="WIS 10:3" />Discedens vero ab ea iniustus in ira sua, fratricidialibus una periit cum furoribus.
+<verse eid="WIS 10:3" /><verse style="v" number="4" sid="WIS 10:4" />Propter quem diluvio terram obrutam iterum servavit sapientia, per vile lignum iustum gubernans.<verse eid="WIS 10:4" /></para>
+  <para style="p"><verse style="v" number="5" sid="WIS 10:5" />Haec etiam in consensu malitiae, cum gentes confusae essent, invenit iustum, etiam servavit eum irreprehensibilem Deo, et super filii visceribus fortem custodivit.<verse eid="WIS 10:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="WIS 10:6" />Haec iustum, cum perirent iniusti, eripuit fugientem ignem descendentem super quinque urbes;
+<verse eid="WIS 10:6" /><verse style="v" number="7" sid="WIS 10:7" />Quibus in monumentum malitiae fumigans constituta est solitudo, et imperfectis temporibus fructus ferentes plantae; infidelis animae signum stans columna salis.
+<verse eid="WIS 10:7" /><verse style="v" number="8" sid="WIS 10:8" />Sapientiam enim praetereuntes non solum damnum passi sunt, ut non cognoverint bona, sed etiam insipientiae reliquerint vitae monumentum, ut <char style="add">in iis,</char> in quibus lapsi sunt, neque latere possent.
+<verse eid="WIS 10:8" /><verse style="v" number="9" sid="WIS 10:9" />Sapientia vero eos, qui coluerunt eam, ex laboribus eripuit.<verse eid="WIS 10:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="WIS 10:10" />Haec fugacem irae fratris iustum deduxit in viis rectis, demonstravit ipsi regnum Dei, et dedit ipsi scientiam sanctorum, benedixit ei in laboribus, et multiplicavit labores eius.
+<verse eid="WIS 10:10" /><verse style="v" number="11" sid="WIS 10:11" />Cum per avaritiam opprimerent ipsum, adstitit et locupletavit eum.
+<verse eid="WIS 10:11" /><verse style="v" number="12" sid="WIS 10:12" />Custodivit eum ab inimicis, et ab insidiantibus securum fecit, et certamen forte brabeo ornavit ei, ut sciret, quod omni re potentior sit pietas.<verse eid="WIS 10:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="WIS 10:13" />Haec venditum iustum non dereliquit, sed ex peccato eripuit eum; una descendit cum ipso in foveam.
+<verse eid="WIS 10:13" /><verse style="v" number="14" sid="WIS 10:14" />Et in vinculis non deseruit eum, donec attulit ipsi sceptra regni, et potestatem super tyrannos suos; falsosque demonstravit contumeliatores suos, et dedit ei gloriam aeternam.<verse eid="WIS 10:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="WIS 10:15" />Haec populum sanctum et semen irreprehensibile eripuit ex gente affligentium.
+<verse eid="WIS 10:15" /><verse style="v" number="16" sid="WIS 10:16" />Ingressa est in animam servi Domini <char style="add">Moysis,</char> et restitit regibus terribilibus per prodigia et signa.
+<verse eid="WIS 10:16" /><verse style="v" number="17" sid="WIS 10:17" />Reddidit sanctis mercedem laborum suorum, deduxit eos in via admirabili, et fuit ipsis in tegumentum diei, et in flammam astrorum noctu.
+<verse eid="WIS 10:17" /><verse style="v" number="18" sid="WIS 10:18" />Traduxit eos <char style="add">per</char> mare rubrum, et perduxit eos per aquam multam;
+<verse eid="WIS 10:18" /><verse style="v" number="19" sid="WIS 10:19" />Hostes vero eorum inundavit, sed ex profundis abyssi eduxit ipsos.
+<verse eid="WIS 10:19" /><verse style="v" number="20" sid="WIS 10:20" />Propter hoc iusti spoliarunt impios, et cantarunt, Domine, nomini sancto tuo, victricem tuam manum laudarunt unanimiter,
+<verse eid="WIS 10:20" /><verse style="v" number="21" sid="WIS 10:21" />Quia sapientia aperuit os mutorum, et linguas infantium posuit disertas.<verse eid="WIS 10:21" /></para>
   <chapter eid="WIS 10" />
   <chapter style="c" number="11" sid="WIS 11" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 11:1" />Secundavit opera eorum per manum prophetae sancti.<verse eid="WIS 11:1" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="2" sid="WIS 11:2" /><char style="add">Ut</char> transirent desertum inhabitabile, et in inviis ponerent tentoria;<verse eid="WIS 11:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 11:3" />Restiterunt bellatoribus, et ulti sunt hostes.<verse eid="WIS 11:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 11:4" />Sitiverunt, et invocarunt te, et data est ipsis ex petra abrupta aqua, et remedium sitis ex lapide duro.<verse eid="WIS 11:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 11:5" />Per quae enim puniti sunt hostes eorum, per ea ipsi dubitantes <char style="add">in fide</char> beneficium acceperunt.<verse eid="WIS 11:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 11:6" />Pro quidem fonte perennis fluvii sanguine sanioso turbatis <char style="add">Aegyptiis</char><verse eid="WIS 11:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 11:7" />In redargutionem infanticidialis mandati, dedisti his <char style="add">Israelitis</char> largam aquam praeter spem,<verse eid="WIS 11:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 11:8" />Demonstrans per eam, quam tunc <char style="add">patiebantur</char> sitim, quomodo inimicos puniveris.<verse eid="WIS 11:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 11:9" />Quando enim tentati sunt, licet in misericordia castigati sint, agnoverunt, quomodo in ira iudicati impii cruciati sint.<verse eid="WIS 11:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 11:10" />Ipsos quidem enim sicut pater commonefaciens probasti;</para>
-  <para style="q2" vid="WIS 11:10">hos vero sicut severus rex condemnans exquisivisti.<verse eid="WIS 11:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 11:11" />Tam absentes vero quam praesentes similiter cruciati sunt;<verse eid="WIS 11:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 11:12" />Duplex namque eos apprehendit dolor et gemitus ob memorias eorum, quae praeterierunt.<verse eid="WIS 11:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 11:13" />Quando enim audiverunt per proprias poenas beneficio affectos illos, senserunt Dominum.<verse eid="WIS 11:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 11:14" />Quem enim in expositione olim abiectum abnegaverunt ludificantes, in fine eventuum admirati sunt, <char style="add">ut</char> qui non similiter cum iustis sitiverunt.<verse eid="WIS 11:14" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="15" sid="WIS 11:15" />Loco vero cogitationum insipientium iniustitiae ipsorum, in quibus seducti coluerunt reptilia irrationalia, et bestias viles, immisisti ipsis multitudinem irrationalium animalium in ultionem,<verse eid="WIS 11:15" /></para>
-  <para style="q2"><verse style="v" number="16" sid="WIS 11:16" />Ut cognoscerent, quod, per quae quis peccat, per eadem puniatur.<verse eid="WIS 11:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 11:17" />Non enim difficile erat omnipotenti tuae manui, et quae creavit mundum ex informi materia, immittere illis multitudinem ursorum, aut audaces leones,<verse eid="WIS 11:17" /></para>
-  <para style="q2"><verse style="v" number="18" sid="WIS 11:18" />Aut de novo creata horrore plena animalia ignota, aut ignivomum spirantia halitum, aut strepitum ventilantia fumi; aut terribiles ab oculis scintillas instar fulguris emittentia;<verse eid="WIS 11:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 11:19" />Quorum non modo damnum poterat conterere ipsos, sed etiam visus perterrefaciens perdere.<verse eid="WIS 11:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 11:20" />Imo etiam praeter haec, uno spiritu poterant cadere a iustitia passi persecutionem, et ventilati a spiritu potentiae tuae:</para>
-  <para style="q2" vid="WIS 11:20">sed omnia mensura et numero et pondere disposuisti.<verse eid="WIS 11:20" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="21" sid="WIS 11:21" />Hoc enim, quod multum valeas, adest tibi semper, etiam robori brachii tui quis resistet?<verse eid="WIS 11:21" /></para>
-  <para style="q1"><verse style="v" number="22" sid="WIS 11:22" />Quia sicut momentum ex lancibus <char style="add">est</char> totus mundus respectu tui, et sicut gutta roris matutina descendens super terram.<verse eid="WIS 11:22" /></para>
-  <para style="q1"><verse style="v" number="23" sid="WIS 11:23" />Misereris vero omnium, quia omnia potes, et connives ad peccata hominum in paenitentiam.<verse eid="WIS 11:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 11:24" />Amas enim entia omnia, et nihil abominaris <char style="add">eorum,</char> quae fecisti; neque enim praeparasti quicquam, quod oderis.<verse eid="WIS 11:24" /></para>
-  <para style="q1"><verse style="v" number="25" sid="WIS 11:25" />Quomodo vero manserit aliquid, nisi tu volueris? Aut quod non vocatur a te conservabitur?<verse eid="WIS 11:25" /></para>
-  <para style="q1"><verse style="v" number="26" sid="WIS 11:26" />Parcis vero omnibus, quia tua sunt, Domine amans animarum.<verse eid="WIS 11:26" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 11:1" />Secundavit opera eorum per manum prophetae sancti.<verse eid="WIS 11:1" /></para>
+  <para style="p"><verse style="v" number="2" sid="WIS 11:2" /><char style="add">Ut</char> transirent desertum inhabitabile, et in inviis ponerent tentoria;
+<verse eid="WIS 11:2" /><verse style="v" number="3" sid="WIS 11:3" />Restiterunt bellatoribus, et ulti sunt hostes.
+<verse eid="WIS 11:3" /><verse style="v" number="4" sid="WIS 11:4" />Sitiverunt, et invocarunt te, et data est ipsis ex petra abrupta aqua, et remedium sitis ex lapide duro.
+<verse eid="WIS 11:4" /><verse style="v" number="5" sid="WIS 11:5" />Per quae enim puniti sunt hostes eorum, per ea ipsi dubitantes <char style="add">in fide</char> beneficium acceperunt.
+<verse eid="WIS 11:5" /><verse style="v" number="6" sid="WIS 11:6" />Pro quidem fonte perennis fluvii sanguine sanioso turbatis <char style="add">Aegyptiis</char>
+<verse eid="WIS 11:6" /><verse style="v" number="7" sid="WIS 11:7" />In redargutionem infanticidialis mandati, dedisti his <char style="add">Israelitis</char> largam aquam praeter spem,
+<verse eid="WIS 11:7" /><verse style="v" number="8" sid="WIS 11:8" />Demonstrans per eam, quam tunc <char style="add">patiebantur</char> sitim, quomodo inimicos puniveris.
+<verse eid="WIS 11:8" /><verse style="v" number="9" sid="WIS 11:9" />Quando enim tentati sunt, licet in misericordia castigati sint, agnoverunt, quomodo in ira iudicati impii cruciati sint.
+<verse eid="WIS 11:9" /><verse style="v" number="10" sid="WIS 11:10" />Ipsos quidem enim sicut pater commonefaciens probasti; hos vero sicut severus rex condemnans exquisivisti.
+<verse eid="WIS 11:10" /><verse style="v" number="11" sid="WIS 11:11" />Tam absentes vero quam praesentes similiter cruciati sunt;
+<verse eid="WIS 11:11" /><verse style="v" number="12" sid="WIS 11:12" />Duplex namque eos apprehendit dolor et gemitus ob memorias eorum, quae praeterierunt.
+<verse eid="WIS 11:12" /><verse style="v" number="13" sid="WIS 11:13" />Quando enim audiverunt per proprias poenas beneficio affectos illos, senserunt Dominum.
+<verse eid="WIS 11:13" /><verse style="v" number="14" sid="WIS 11:14" />Quem enim in expositione olim abiectum abnegaverunt ludificantes, in fine eventuum admirati sunt, <char style="add">ut</char> qui non similiter cum iustis sitiverunt.<verse eid="WIS 11:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="WIS 11:15" />Loco vero cogitationum insipientium iniustitiae ipsorum, in quibus seducti coluerunt reptilia irrationalia, et bestias viles, immisisti ipsis multitudinem irrationalium animalium in ultionem,
+<verse eid="WIS 11:15" /><verse style="v" number="16" sid="WIS 11:16" />Ut cognoscerent, quod, per quae quis peccat, per eadem puniatur.
+<verse eid="WIS 11:16" /><verse style="v" number="17" sid="WIS 11:17" />Non enim difficile erat omnipotenti tuae manui, et quae creavit mundum ex informi materia, immittere illis multitudinem ursorum, aut audaces leones,
+<verse eid="WIS 11:17" /><verse style="v" number="18" sid="WIS 11:18" />Aut de novo creata horrore plena animalia ignota, aut ignivomum spirantia halitum, aut strepitum ventilantia fumi; aut terribiles ab oculis scintillas instar fulguris emittentia;
+<verse eid="WIS 11:18" /><verse style="v" number="19" sid="WIS 11:19" />Quorum non modo damnum poterat conterere ipsos, sed etiam visus perterrefaciens perdere.
+<verse eid="WIS 11:19" /><verse style="v" number="20" sid="WIS 11:20" />Imo etiam praeter haec, uno spiritu poterant cadere a iustitia passi persecutionem, et ventilati a spiritu potentiae tuae: sed omnia mensura et numero et pondere disposuisti.<verse eid="WIS 11:20" /></para>
+  <para style="p"><verse style="v" number="21" sid="WIS 11:21" />Hoc enim, quod multum valeas, adest tibi semper, etiam robori brachii tui quis resistet?
+<verse eid="WIS 11:21" /><verse style="v" number="22" sid="WIS 11:22" />Quia sicut momentum ex lancibus <char style="add">est</char> totus mundus respectu tui, et sicut gutta roris matutina descendens super terram.
+<verse eid="WIS 11:22" /><verse style="v" number="23" sid="WIS 11:23" />Misereris vero omnium, quia omnia potes, et connives ad peccata hominum in paenitentiam.
+<verse eid="WIS 11:23" /><verse style="v" number="24" sid="WIS 11:24" />Amas enim entia omnia, et nihil abominaris <char style="add">eorum,</char> quae fecisti; neque enim praeparasti quicquam, quod oderis.
+<verse eid="WIS 11:24" /><verse style="v" number="25" sid="WIS 11:25" />Quomodo vero manserit aliquid, nisi tu volueris? Aut quod non vocatur a te conservabitur?
+<verse eid="WIS 11:25" /><verse style="v" number="26" sid="WIS 11:26" />Parcis vero omnibus, quia tua sunt, Domine amans animarum.<verse eid="WIS 11:26" /></para>
   <chapter eid="WIS 11" />
   <chapter style="c" number="12" sid="WIS 12" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 12:1" />Incorruptibilis enim tuus Spiritus est in omnibus.<verse eid="WIS 12:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 12:2" />Propterea etiam labentes breviter castigas, et, in quibus peccaverunt, commonefaciens adhortaris, ut liberati a malitia credant in te, Domine.<verse eid="WIS 12:2" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="3" sid="WIS 12:3" />Nam etiam veteres incolas sanctae tuae terrae odio habens,<verse eid="WIS 12:3" /></para>
-  <para style="q2"><verse style="v" number="4" sid="WIS 12:4" />Super eo, quod inimicissima fecerunt opera veneficiorum, et sacra impia,<verse eid="WIS 12:4" /></para>
-  <para style="q2"><verse style="v" number="5" sid="WIS 12:5" />Liberorum etiam occisores immisericordes, et devoratorum viscerum humanarum carnium epulum, et sanguinis<verse eid="WIS 12:5" /></para>
-  <para style="q2"><verse style="v" number="6" sid="WIS 12:6" />E medio sacramenti tui, et interfectores parentes animarum auxilio carentium, voluisti delere per manus patrum nostrorum,<verse eid="WIS 12:6" /></para>
-  <para style="q2"><verse style="v" number="7" sid="WIS 12:7" />Ut dignum incolatum acciperet filiorum Dei ea, quae apud te omnium honoratissima <char style="add">est,</char> terra.<verse eid="WIS 12:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 12:8" />Quin etiam his tanquam hominibus pepercisti, misistique praecursores exercitus tui, crabrones, ut eos lente perderent.<verse eid="WIS 12:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 12:9" />Cum non impotens esses in acie impios iustis subiectos dare, aut bestiis terribilibus, aut verbo severo una vice conterere;<verse eid="WIS 12:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 12:10" />Iudicans vero paulatim, dabas locum paenitentiae, non ignorans, quod prava <char style="add">esset</char> generatio ipsorum, et insita malitia eorum, et quod non mutatura esset se cogitatio eorum in seculum:<verse eid="WIS 12:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 12:11" />Semen enim erat maledictum ab initio. Neque timens quenquam, in <char style="add">iis,</char> quae peccarunt, audaciam dabas;<verse eid="WIS 12:11" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="12" sid="WIS 12:12" />Quis enim dicet: “Quid fecisti?”; aut quis resistet iudicio tuo? Quis vero accusabit te ob gentes perditas, quas tu fecisti? Aut quis in contrarium tibi veniet vindex pro iniustis hominibus?<verse eid="WIS 12:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 12:13" />Non enim Deus est praeter te, cui cura est de omnibus, ut demonstres, quod non iniuste iudices.<verse eid="WIS 12:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 12:14" />Neque rex aut tyrannus oculos opponere poterit tibi propter <char style="add">eos,</char> quos perdidisti.<verse eid="WIS 12:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 12:15" />Iustus vero cum sis, iuste <char style="add">etiam</char> omnia disponis; eum, qui non debet puniri, condemnare, alienum iudicans a tua potentia.<verse eid="WIS 12:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 12:16" />Virtus enim tua <char style="add">est</char> iustitiae principium, et quod tu omnibus dominaris, facit omnibus parcere.<verse eid="WIS 12:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 12:17" />Virtutem enim demonstras, si non creditur tibi de potentiae perfectione, et in iis, qui noverunt, audaciam corripis.<verse eid="WIS 12:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 12:18" />Tu vero dominans potentia in aequitate iudicas, et cum magna parcitate administras nos: adest enim tibi, quando volueris, posse.<verse eid="WIS 12:18" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="19" sid="WIS 12:19" />Docuisti vero populum tuum per talia opera, quod oporteat iustum esse amantem homines; et bene sperantes fecisti filios tuos, quod des super peccatis paenitentiam.<verse eid="WIS 12:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 12:20" />Si enim inimicos filiorum tuorum, et reos mortis cum tanta puniveris attentione, et precibus, dans tempora et locum, per quae liberarentur a malitia;<verse eid="WIS 12:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 12:21" />Cum quanta accuratione iudicas filios tuos, quorum patribus iuramenta et foedera dedisti bonarum promissionum!<verse eid="WIS 12:21" /></para>
-  <para style="q1"><verse style="v" number="22" sid="WIS 12:22" />Nos itaque castigans, inimicos nostros myriade vicium flagellas, ut tuam bonitatem curemus iudicantes, iudicati vero expectemus misericordiam.<verse eid="WIS 12:22" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="23" sid="WIS 12:23" />Unde etiam in imprudentia vitae viventes iniustos, per proprias cruciavisti abominationes.<verse eid="WIS 12:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 12:24" />Nam etiam erroris viis longius errarunt, deos suscipientes ea, quae in animalibus hostium inhonorata, infantium imprudentium instar decepti:<verse eid="WIS 12:24" /></para>
-  <para style="q1"><verse style="v" number="25" sid="WIS 12:25" />Propterea <char style="add">etiam</char> quasi pueris, ratione non utentibus, iudicium in ludificationem misisti.<verse eid="WIS 12:25" /></para>
-  <para style="q1"><verse style="v" number="26" sid="WIS 12:26" />Qui vero ludibriis reprehensionis non admoniti sunt, dignum Dei iudicium experientur.<verse eid="WIS 12:26" /></para>
-  <para style="q1"><verse style="v" number="27" sid="WIS 12:27" />Super quibus enim isti patientes indignati sunt, super iis, quos putarunt deos, in istis puniti, videntes, quem olim negabant nosse, Deum cognoverunt verum;</para>
-  <para style="q2" vid="WIS 12:27">propterea etiam finis condemnationis super eos venit.<verse eid="WIS 12:27" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 12:1" />Incorruptibilis enim tuus Spiritus est in omnibus.
+<verse eid="WIS 12:1" /><verse style="v" number="2" sid="WIS 12:2" />Propterea etiam labentes breviter castigas, et, in quibus peccaverunt, commonefaciens adhortaris, ut liberati a malitia credant in te, Domine.<verse eid="WIS 12:2" /></para>
+  <para style="p"><verse style="v" number="3" sid="WIS 12:3" />Nam etiam veteres incolas sanctae tuae terrae odio habens,
+<verse eid="WIS 12:3" /><verse style="v" number="4" sid="WIS 12:4" />Super eo, quod inimicissima fecerunt opera veneficiorum, et sacra impia,
+<verse eid="WIS 12:4" /><verse style="v" number="5" sid="WIS 12:5" />Liberorum etiam occisores immisericordes, et devoratorum viscerum humanarum carnium epulum, et sanguinis
+<verse eid="WIS 12:5" /><verse style="v" number="6" sid="WIS 12:6" />E medio sacramenti tui, et interfectores parentes animarum auxilio carentium, voluisti delere per manus patrum nostrorum,
+<verse eid="WIS 12:6" /><verse style="v" number="7" sid="WIS 12:7" />Ut dignum incolatum acciperet filiorum Dei ea, quae apud te omnium honoratissima <char style="add">est,</char> terra.
+<verse eid="WIS 12:7" /><verse style="v" number="8" sid="WIS 12:8" />Quin etiam his tanquam hominibus pepercisti, misistique praecursores exercitus tui, crabrones, ut eos lente perderent.
+<verse eid="WIS 12:8" /><verse style="v" number="9" sid="WIS 12:9" />Cum non impotens esses in acie impios iustis subiectos dare, aut bestiis terribilibus, aut verbo severo una vice conterere;
+<verse eid="WIS 12:9" /><verse style="v" number="10" sid="WIS 12:10" />Iudicans vero paulatim, dabas locum paenitentiae, non ignorans, quod prava <char style="add">esset</char> generatio ipsorum, et insita malitia eorum, et quod non mutatura esset se cogitatio eorum in seculum:
+<verse eid="WIS 12:10" /><verse style="v" number="11" sid="WIS 12:11" />Semen enim erat maledictum ab initio. Neque timens quenquam, in <char style="add">iis,</char> quae peccarunt, audaciam dabas;<verse eid="WIS 12:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="WIS 12:12" />Quis enim dicet: “Quid fecisti?”; aut quis resistet iudicio tuo? Quis vero accusabit te ob gentes perditas, quas tu fecisti? Aut quis in contrarium tibi veniet vindex pro iniustis hominibus?
+<verse eid="WIS 12:12" /><verse style="v" number="13" sid="WIS 12:13" />Non enim Deus est praeter te, cui cura est de omnibus, ut demonstres, quod non iniuste iudices.
+<verse eid="WIS 12:13" /><verse style="v" number="14" sid="WIS 12:14" />Neque rex aut tyrannus oculos opponere poterit tibi propter <char style="add">eos,</char> quos perdidisti.
+<verse eid="WIS 12:14" /><verse style="v" number="15" sid="WIS 12:15" />Iustus vero cum sis, iuste <char style="add">etiam</char> omnia disponis; eum, qui non debet puniri, condemnare, alienum iudicans a tua potentia.
+<verse eid="WIS 12:15" /><verse style="v" number="16" sid="WIS 12:16" />Virtus enim tua <char style="add">est</char> iustitiae principium, et quod tu omnibus dominaris, facit omnibus parcere.
+<verse eid="WIS 12:16" /><verse style="v" number="17" sid="WIS 12:17" />Virtutem enim demonstras, si non creditur tibi de potentiae perfectione, et in iis, qui noverunt, audaciam corripis.
+<verse eid="WIS 12:17" /><verse style="v" number="18" sid="WIS 12:18" />Tu vero dominans potentia in aequitate iudicas, et cum magna parcitate administras nos: adest enim tibi, quando volueris, posse.<verse eid="WIS 12:18" /></para>
+  <para style="p"><verse style="v" number="19" sid="WIS 12:19" />Docuisti vero populum tuum per talia opera, quod oporteat iustum esse amantem homines; et bene sperantes fecisti filios tuos, quod des super peccatis paenitentiam.
+<verse eid="WIS 12:19" /><verse style="v" number="20" sid="WIS 12:20" />Si enim inimicos filiorum tuorum, et reos mortis cum tanta puniveris attentione, et precibus, dans tempora et locum, per quae liberarentur a malitia;
+<verse eid="WIS 12:20" /><verse style="v" number="21" sid="WIS 12:21" />Cum quanta accuratione iudicas filios tuos, quorum patribus iuramenta et foedera dedisti bonarum promissionum!
+<verse eid="WIS 12:21" /><verse style="v" number="22" sid="WIS 12:22" />Nos itaque castigans, inimicos nostros myriade vicium flagellas, ut tuam bonitatem curemus iudicantes, iudicati vero expectemus misericordiam.<verse eid="WIS 12:22" /></para>
+  <para style="p"><verse style="v" number="23" sid="WIS 12:23" />Unde etiam in imprudentia vitae viventes iniustos, per proprias cruciavisti abominationes.
+<verse eid="WIS 12:23" /><verse style="v" number="24" sid="WIS 12:24" />Nam etiam erroris viis longius errarunt, deos suscipientes ea, quae in animalibus hostium inhonorata, infantium imprudentium instar decepti:
+<verse eid="WIS 12:24" /><verse style="v" number="25" sid="WIS 12:25" />Propterea <char style="add">etiam</char> quasi pueris, ratione non utentibus, iudicium in ludificationem misisti.
+<verse eid="WIS 12:25" /><verse style="v" number="26" sid="WIS 12:26" />Qui vero ludibriis reprehensionis non admoniti sunt, dignum Dei iudicium experientur.
+<verse eid="WIS 12:26" /><verse style="v" number="27" sid="WIS 12:27" />Super quibus enim isti patientes indignati sunt, super iis, quos putarunt deos, in istis puniti, videntes, quem olim negabant nosse, Deum cognoverunt verum; propterea etiam finis condemnationis super eos venit.<verse eid="WIS 12:27" /></para>
   <chapter eid="WIS 12" />
   <chapter style="c" number="13" sid="WIS 13" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 13:1" />Vani quidem enim <char style="add">sunt</char> omnes homines natura, quibus aderat Dei ignorantia; et ex visis bonis non potuerunt cognoscere eum, qui est, neque opera attendentes cognoverunt artificem.<verse eid="WIS 13:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 13:2" />Sed aut ignem, aut spiritum, aut celerem aërem, aut orbem astrorum, aut violentam aquam, aut lumina caeli, rectores mundi deos putarunt.<verse eid="WIS 13:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 13:3" />Quorum si quidem pulchritudine allecti, deos opinati sunt, cognoscere debuerunt, quantum horum Dominus sit melior: ipse enim pulchritudinis autor princeps creavit ea.<verse eid="WIS 13:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 13:4" />Si vero potentiam et efficacitatem admirati, sentire debuerunt ex ipsis, quanto, qui praeparavit ea, potentior sit:<verse eid="WIS 13:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 13:5" />Ex magnitudine enim pulchritudinis creaturarum convenienter autor princeps earum perspicitur.<verse eid="WIS 13:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 13:6" />Sed tamen super his est criminatio exigua;</para>
-  <para style="q2" vid="WIS 13:6">nam etiam ipsi forte errant Deum quaerentes, et volentes invenire.<verse eid="WIS 13:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 13:7" />Nam in operibus eius conversantes scrutantur, et persuadentur visu, quod bona <char style="add">sint,</char> quae videntur.<verse eid="WIS 13:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 13:8" />Iterum tamen neque ipsi veniam merentur:<verse eid="WIS 13:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 13:9" />Si enim tantum potuerunt scire, ut potuerint conicere seculum, horum Dominum quomodo non invenerunt citius?<verse eid="WIS 13:9" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="10" sid="WIS 13:10" />Miseri vero, et in mortuis spes eorum <char style="add">erat, quippe</char> qui vocarunt deos opera manuum hominum, aurum et argentum, artis excogitationem et imagines animalium, aut lapidem inutilem, manus opus antiquae.<verse eid="WIS 13:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 13:11" />Si vero etiam quis materiae caesor faber facile mobilem plantam excindens, circumrasit diligenter omnem corticem eius, et pulchre elaboratam praeparavit, in utile instrumentum in ministerium vitae;<verse eid="WIS 13:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 13:12" />Abscissa vero operationis in praeparationem cibi insumens, satiatus est;<verse eid="WIS 13:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 13:13" />Id vero quod ex his abiectum est ut inutile, lignum tortuosum, et ramis adnatum, accipiens sculpsit cum diligentia otii sui, et peritia intelligentiae figuravit istud, simile fecit illud imagini hominis,<verse eid="WIS 13:13" /></para>
-  <para style="q2"><verse style="v" number="14" sid="WIS 13:14" />Aut animali alicui vili assimilavit illud, inungens rubrica, et fuco rubrificans colorem eius, et omnem maculam, quae in ipso, oblinens;<verse eid="WIS 13:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 13:15" />Et faciens illi illo dignam aediculam, in muro posuit illud, firmum faciens ferro.<verse eid="WIS 13:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 13:16" />Ut quidem ergo non decidat, providit ipsi, sciens quod non possit sibi ipsi auxiliari: est enim imago, et opus habet auxilio.<verse eid="WIS 13:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 13:17" />De possessionibus vero et nuptiis suis et liberis orans, non pudet ipsum non habens mentem alloqui;<verse eid="WIS 13:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 13:18" />Et pro sanitate quidem, quod infirmum est, invocat; pro vero vita id, quod mortuum, rogat; pro vero auxilio imperitissimo supplicat; pro vero successu itineris eum, qui neque gressu uti potest;<verse eid="WIS 13:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 13:19" />Pro vero lucro, et opera, et manuum felicitate ab eo, quod nihil facere potest manibus, felix opus petit.<verse eid="WIS 13:19" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 13:1" />Vani quidem enim <char style="add">sunt</char> omnes homines natura, quibus aderat Dei ignorantia; et ex visis bonis non potuerunt cognoscere eum, qui est, neque opera attendentes cognoverunt artificem.
+<verse eid="WIS 13:1" /><verse style="v" number="2" sid="WIS 13:2" />Sed aut ignem, aut spiritum, aut celerem aërem, aut orbem astrorum, aut violentam aquam, aut lumina caeli, rectores mundi deos putarunt.
+<verse eid="WIS 13:2" /><verse style="v" number="3" sid="WIS 13:3" />Quorum si quidem pulchritudine allecti, deos opinati sunt, cognoscere debuerunt, quantum horum Dominus sit melior: ipse enim pulchritudinis autor princeps creavit ea.
+<verse eid="WIS 13:3" /><verse style="v" number="4" sid="WIS 13:4" />Si vero potentiam et efficacitatem admirati, sentire debuerunt ex ipsis, quanto, qui praeparavit ea, potentior sit:
+<verse eid="WIS 13:4" /><verse style="v" number="5" sid="WIS 13:5" />Ex magnitudine enim pulchritudinis creaturarum convenienter autor princeps earum perspicitur.
+<verse eid="WIS 13:5" /><verse style="v" number="6" sid="WIS 13:6" />Sed tamen super his est criminatio exigua; nam etiam ipsi forte errant Deum quaerentes, et volentes invenire.
+<verse eid="WIS 13:6" /><verse style="v" number="7" sid="WIS 13:7" />Nam in operibus eius conversantes scrutantur, et persuadentur visu, quod bona <char style="add">sint,</char> quae videntur.
+<verse eid="WIS 13:7" /><verse style="v" number="8" sid="WIS 13:8" />Iterum tamen neque ipsi veniam merentur:
+<verse eid="WIS 13:8" /><verse style="v" number="9" sid="WIS 13:9" />Si enim tantum potuerunt scire, ut potuerint conicere seculum, horum Dominum quomodo non invenerunt citius?<verse eid="WIS 13:9" /></para>
+  <para style="p"><verse style="v" number="10" sid="WIS 13:10" />Miseri vero, et in mortuis spes eorum <char style="add">erat, quippe</char> qui vocarunt deos opera manuum hominum, aurum et argentum, artis excogitationem et imagines animalium, aut lapidem inutilem, manus opus antiquae.
+<verse eid="WIS 13:10" /><verse style="v" number="11" sid="WIS 13:11" />Si vero etiam quis materiae caesor faber facile mobilem plantam excindens, circumrasit diligenter omnem corticem eius, et pulchre elaboratam praeparavit, in utile instrumentum in ministerium vitae;
+<verse eid="WIS 13:11" /><verse style="v" number="12" sid="WIS 13:12" />Abscissa vero operationis in praeparationem cibi insumens, satiatus est;
+<verse eid="WIS 13:12" /><verse style="v" number="13" sid="WIS 13:13" />Id vero quod ex his abiectum est ut inutile, lignum tortuosum, et ramis adnatum, accipiens sculpsit cum diligentia otii sui, et peritia intelligentiae figuravit istud, simile fecit illud imagini hominis,
+<verse eid="WIS 13:13" /><verse style="v" number="14" sid="WIS 13:14" />Aut animali alicui vili assimilavit illud, inungens rubrica, et fuco rubrificans colorem eius, et omnem maculam, quae in ipso, oblinens;
+<verse eid="WIS 13:14" /><verse style="v" number="15" sid="WIS 13:15" />Et faciens illi illo dignam aediculam, in muro posuit illud, firmum faciens ferro.
+<verse eid="WIS 13:15" /><verse style="v" number="16" sid="WIS 13:16" />Ut quidem ergo non decidat, providit ipsi, sciens quod non possit sibi ipsi auxiliari: est enim imago, et opus habet auxilio.
+<verse eid="WIS 13:16" /><verse style="v" number="17" sid="WIS 13:17" />De possessionibus vero et nuptiis suis et liberis orans, non pudet ipsum non habens mentem alloqui;
+<verse eid="WIS 13:17" /><verse style="v" number="18" sid="WIS 13:18" />Et pro sanitate quidem, quod infirmum est, invocat; pro vero vita id, quod mortuum, rogat; pro vero auxilio imperitissimo supplicat; pro vero successu itineris eum, qui neque gressu uti potest;
+<verse eid="WIS 13:18" /><verse style="v" number="19" sid="WIS 13:19" />Pro vero lucro, et opera, et manuum felicitate ab eo, quod nihil facere potest manibus, felix opus petit.<verse eid="WIS 13:19" /></para>
   <chapter eid="WIS 13" />
   <chapter style="c" number="14" sid="WIS 14" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 14:1" />Navigare iterum proponens sibi, et feros futurus peragrare fluctus, portante ipsum nave putridius lignum invocat.<verse eid="WIS 14:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 14:2" />Illud enim quidem cupido lucrorum excogitavit, artifex vero sapientia praeparavit.<verse eid="WIS 14:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 14:3" />Tua vero, Pater, gubernat providentia, quia dedisti etiam in mari viam, et in fluctibus semitam certam,<verse eid="WIS 14:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 14:4" />demonstrans, quod possis ex omnibus salvare, ut etiam sine arte quis evadat.<verse eid="WIS 14:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 14:5" />Vis enim non otiosa esse sapientiae tuae opera, propterea etiam minimo ligno credunt homines animas, et pertranseuntes fluctum rate conservantur.<verse eid="WIS 14:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 14:6" />Et <char style="add">in</char> principio enim, cum perderentur superbi gigantes, spes mundi per ratem effugiens, reliquit seculo semen generationis, cum tua gubernata est manu.<verse eid="WIS 14:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 14:7" />Benedictum enim est lignum, per quod fit iustitia.<verse eid="WIS 14:7" /></para>
-  <para style="q2"><verse style="v" number="8" sid="WIS 14:8" />Quod vero manu factum est, maledictum ipsum, et qui fecit ipsum,</para>
-  <para style="q2" vid="WIS 14:8">quoniam hic quidem operatus est, illud vero <char style="add">cum</char> corruptibile <char style="add">sit,</char> Deus nominatus est.<verse eid="WIS 14:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 14:9" />Aequaliter enim exosa <char style="add">sunt</char> Deo, et qui impie agit, et impietas eius;<verse eid="WIS 14:9" /></para>
-  <para style="q2"><verse style="v" number="10" sid="WIS 14:10" />nam etiam quod factum est, cum eo, qui fecit, punietur.<verse eid="WIS 14:10" /></para>
-  <para style="q2"><verse style="v" number="11" sid="WIS 14:11" />Propterea etiam in idolis gentium visitatio erit, quoniam in creatura Dei in abominationem facta sunt, et in scandala animabus hominum, et in laqueum pedibus imprudentium.<verse eid="WIS 14:11" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="12" sid="WIS 14:12" />Principium enim scortationis excogitatio idolorum <char style="add">est,</char> inventio vero eorum corruptio vitae;<verse eid="WIS 14:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 14:13" />neque enim erat ab initio, neque in seculum erit.<verse eid="WIS 14:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 14:14" />Vana gloria enim hominum ingressa est in mundum, et propter hoc praecisus eorum finis excogitatus est.<verse eid="WIS 14:14" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="15" sid="WIS 14:15" />Immaturo enim luctu vexatus pater, filii cito abrepti imaginem faciens, eum, qui tum mortuus homo, nunc ut Deum honoravit, et dedit subiectis <char style="add">suis</char> mysteria et sacrificia.<verse eid="WIS 14:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 14:16" />Deinde in tempore invalescens impia consuetudo tanquam lex observata est, et tyrannorum mandatis culta sunt sculptilia.<verse eid="WIS 14:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 14:17" />Quos in visu non poterant honorare homines, eo quod longe habitabant, eorum, qui procul, visum repraesentantes typo, manifestam imaginem honorati regis fecerunt, ut absenti tanquam praesenti assentarentur cum studio.<verse eid="WIS 14:17" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="18" sid="WIS 14:18" />In augmentum vero cultus etiam ignorantes impulit artificis ambitio.<verse eid="WIS 14:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 14:19" />Qui enim forte potenti volebat placere, detorsit arte similitudinem in pulchrius.<verse eid="WIS 14:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 14:20" />Multitudo autem attracta per gratiam operis, eum, qui paulo ante honoratus est, hominem, nunc in cultum reputarunt.<verse eid="WIS 14:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 14:21" />Et hoc factum est vitae in insidias, quia sive calamitati sive tyrannidi servientes homines, incommunicabile nomen lapidibus et lignis imposuerunt.<verse eid="WIS 14:21" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="22" sid="WIS 14:22" />Deinde non suffecit errasse circa Dei cognitionem, sed etiam magno viventes ignorantiae bello, eiusmodi mala pacem praedicant.<verse eid="WIS 14:22" /></para>
-  <para style="q1"><verse style="v" number="23" sid="WIS 14:23" />Aut enim liberorum caedes, sacrificia, aut occulta sacra, aut furiosas ex aliis legibus comessationes agentes,<verse eid="WIS 14:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 14:24" />neque vitas neque nuptias castas amplius custodiunt, alter vero alterum aut insidiis tollit, aut adulterans dolore afficit.<verse eid="WIS 14:24" /></para>
-  <para style="q1"><verse style="v" number="25" sid="WIS 14:25" />Omnes vero promiscue habet:</para>
-  <para style="q2" vid="WIS 14:25">sanguis et caedes, furtum et dolus, perditio, infidelitas, turbatio, periurium,<verse eid="WIS 14:25" /></para>
-  <para style="q1"><verse style="v" number="26" sid="WIS 14:26" />perturbatio bonorum, gratiae oblivio, animarum pollutio, generationis mutatio, nuptiarum inordinatio, adulterium et impudicitia.<verse eid="WIS 14:26" /></para>
-  <para style="q2"><verse style="v" number="27" sid="WIS 14:27" />Cultus enim non nominandorum idolorum omnis principium mali, et causa, et finis est.<verse eid="WIS 14:27" /></para>
-  <para style="q1"><verse style="v" number="28" sid="WIS 14:28" />Aut enim qui laetantur, furunt, aut prophetant mendacia, aut vivunt iniuste, aut peierant facile.<verse eid="WIS 14:28" /></para>
-  <para style="q1"><verse style="v" number="29" sid="WIS 14:29" />Non animatis enim confidentes idolis, male iurantes, damno affici non expectant.<verse eid="WIS 14:29" /></para>
-  <para style="q1"><verse style="v" number="30" sid="WIS 14:30" />Sed ambo ipsis simul venient post iura, quod male senserint de Deo attendentes idolis, et iniuste iurarunt per dolum contemnentes sanctitatem.<verse eid="WIS 14:30" /></para>
-  <para style="q1"><verse style="v" number="31" sid="WIS 14:31" />Non enim iurantium potentia, sed peccantium ius eveniet perpetuo iniustorum transgressioni.<verse eid="WIS 14:31" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 14:1" />Navigare iterum proponens sibi, et feros futurus peragrare fluctus, portante ipsum nave putridius lignum invocat.
+<verse eid="WIS 14:1" /><verse style="v" number="2" sid="WIS 14:2" />Illud enim quidem cupido lucrorum excogitavit, artifex vero sapientia praeparavit.
+<verse eid="WIS 14:2" /><verse style="v" number="3" sid="WIS 14:3" />Tua vero, Pater, gubernat providentia, quia dedisti etiam in mari viam, et in fluctibus semitam certam,
+<verse eid="WIS 14:3" /><verse style="v" number="4" sid="WIS 14:4" />demonstrans, quod possis ex omnibus salvare, ut etiam sine arte quis evadat.
+<verse eid="WIS 14:4" /><verse style="v" number="5" sid="WIS 14:5" />Vis enim non otiosa esse sapientiae tuae opera, propterea etiam minimo ligno credunt homines animas, et pertranseuntes fluctum rate conservantur.
+<verse eid="WIS 14:5" /><verse style="v" number="6" sid="WIS 14:6" />Et <char style="add">in</char> principio enim, cum perderentur superbi gigantes, spes mundi per ratem effugiens, reliquit seculo semen generationis, cum tua gubernata est manu.
+<verse eid="WIS 14:6" /><verse style="v" number="7" sid="WIS 14:7" />Benedictum enim est lignum, per quod fit iustitia.
+<verse eid="WIS 14:7" /><verse style="v" number="8" sid="WIS 14:8" />Quod vero manu factum est, maledictum ipsum, et qui fecit ipsum, quoniam hic quidem operatus est, illud vero <char style="add">cum</char> corruptibile <char style="add">sit,</char> Deus nominatus est.
+<verse eid="WIS 14:8" /><verse style="v" number="9" sid="WIS 14:9" />Aequaliter enim exosa <char style="add">sunt</char> Deo, et qui impie agit, et impietas eius;
+<verse eid="WIS 14:9" /><verse style="v" number="10" sid="WIS 14:10" />nam etiam quod factum est, cum eo, qui fecit, punietur.
+<verse eid="WIS 14:10" /><verse style="v" number="11" sid="WIS 14:11" />Propterea etiam in idolis gentium visitatio erit, quoniam in creatura Dei in abominationem facta sunt, et in scandala animabus hominum, et in laqueum pedibus imprudentium.<verse eid="WIS 14:11" /></para>
+  <para style="p"><verse style="v" number="12" sid="WIS 14:12" />Principium enim scortationis excogitatio idolorum <char style="add">est,</char> inventio vero eorum corruptio vitae;
+<verse eid="WIS 14:12" /><verse style="v" number="13" sid="WIS 14:13" />neque enim erat ab initio, neque in seculum erit.
+<verse eid="WIS 14:13" /><verse style="v" number="14" sid="WIS 14:14" />Vana gloria enim hominum ingressa est in mundum, et propter hoc praecisus eorum finis excogitatus est.<verse eid="WIS 14:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="WIS 14:15" />Immaturo enim luctu vexatus pater, filii cito abrepti imaginem faciens, eum, qui tum mortuus homo, nunc ut Deum honoravit, et dedit subiectis <char style="add">suis</char> mysteria et sacrificia.
+<verse eid="WIS 14:15" /><verse style="v" number="16" sid="WIS 14:16" />Deinde in tempore invalescens impia consuetudo tanquam lex observata est, et tyrannorum mandatis culta sunt sculptilia.
+<verse eid="WIS 14:16" /><verse style="v" number="17" sid="WIS 14:17" />Quos in visu non poterant honorare homines, eo quod longe habitabant, eorum, qui procul, visum repraesentantes typo, manifestam imaginem honorati regis fecerunt, ut absenti tanquam praesenti assentarentur cum studio.<verse eid="WIS 14:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="WIS 14:18" />In augmentum vero cultus etiam ignorantes impulit artificis ambitio.
+<verse eid="WIS 14:18" /><verse style="v" number="19" sid="WIS 14:19" />Qui enim forte potenti volebat placere, detorsit arte similitudinem in pulchrius.
+<verse eid="WIS 14:19" /><verse style="v" number="20" sid="WIS 14:20" />Multitudo autem attracta per gratiam operis, eum, qui paulo ante honoratus est, hominem, nunc in cultum reputarunt.
+<verse eid="WIS 14:20" /><verse style="v" number="21" sid="WIS 14:21" />Et hoc factum est vitae in insidias, quia sive calamitati sive tyrannidi servientes homines, incommunicabile nomen lapidibus et lignis imposuerunt.<verse eid="WIS 14:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="WIS 14:22" />Deinde non suffecit errasse circa Dei cognitionem, sed etiam magno viventes ignorantiae bello, eiusmodi mala pacem praedicant.
+<verse eid="WIS 14:22" /><verse style="v" number="23" sid="WIS 14:23" />Aut enim liberorum caedes, sacrificia, aut occulta sacra, aut furiosas ex aliis legibus comessationes agentes,
+<verse eid="WIS 14:23" /><verse style="v" number="24" sid="WIS 14:24" />neque vitas neque nuptias castas amplius custodiunt, alter vero alterum aut insidiis tollit, aut adulterans dolore afficit.
+<verse eid="WIS 14:24" /><verse style="v" number="25" sid="WIS 14:25" />Omnes vero promiscue habet: sanguis et caedes, furtum et dolus, perditio, infidelitas, turbatio, periurium,
+<verse eid="WIS 14:25" /><verse style="v" number="26" sid="WIS 14:26" />perturbatio bonorum, gratiae oblivio, animarum pollutio, generationis mutatio, nuptiarum inordinatio, adulterium et impudicitia.
+<verse eid="WIS 14:26" /><verse style="v" number="27" sid="WIS 14:27" />Cultus enim non nominandorum idolorum omnis principium mali, et causa, et finis est.
+<verse eid="WIS 14:27" /><verse style="v" number="28" sid="WIS 14:28" />Aut enim qui laetantur, furunt, aut prophetant mendacia, aut vivunt iniuste, aut peierant facile.
+<verse eid="WIS 14:28" /><verse style="v" number="29" sid="WIS 14:29" />Non animatis enim confidentes idolis, male iurantes, damno affici non expectant.
+<verse eid="WIS 14:29" /><verse style="v" number="30" sid="WIS 14:30" />Sed ambo ipsis simul venient post iura, quod male senserint de Deo attendentes idolis, et iniuste iurarunt per dolum contemnentes sanctitatem.
+<verse eid="WIS 14:30" /><verse style="v" number="31" sid="WIS 14:31" />Non enim iurantium potentia, sed peccantium ius eveniet perpetuo iniustorum transgressioni.<verse eid="WIS 14:31" /></para>
   <chapter eid="WIS 14" />
   <chapter style="c" number="15" sid="WIS 15" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 15:1" />Tu vero, o Deus noster, bonus <char style="add">es</char> et verus, longanimis, et in misericordia dirigens omnia.<verse eid="WIS 15:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 15:2" />Si namque etiam peccamus, tui sumus, scientes tuum robur;</para>
-  <para style="q2" vid="WIS 15:2">non peccabimus autem, scientes, quod tui reputemur.<verse eid="WIS 15:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 15:3" />Nam scire te perfecta <char style="add">est</char> iustitia, et nosse robur tuum, <char style="add">est</char> radix immortalitatis.<verse eid="WIS 15:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 15:4" />Nam neque seduxit nos hominum malorum artificum excogitatio, neque adumbratorum labor infructuosus, species maculata coloribus distinctis,<verse eid="WIS 15:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 15:5" />quorum aspectus insipientibus in ignominiam venit; concupiscitque mortuae imaginis speciem sine spiritu.<verse eid="WIS 15:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 15:6" />Malorum amatores digni etiam talium sperum, et qui facientes, et concupiscentes, et colentes.<verse eid="WIS 15:6" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="7" sid="WIS 15:7" />Nam etiam figulus teneram terram terens laboriosam, format ad ministerium nostrum unumquodque, sed ex eodem luto formavit et purorum operum serva instrumenta et contraria, omnia similiter:</para>
-  <para style="q2" vid="WIS 15:7">horum vero alterutrius, quis cuiusque esse debeat usus, iudex <char style="add">est</char> figulus.<verse eid="WIS 15:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 15:8" />Sed malus laborator Deum vanum ex eodem fingit luto, qui paulo ante e terra natus, paulo post abit <char style="add">in eam,</char> ex qua sumtus est, animae repetitus debitum.<verse eid="WIS 15:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 15:9" />Sed est ipsi cura, non, quod est laboraturus, nec quod brevem vitam habet, sed concertat cum aurifabris aut argenti fusoribus, formatores orichalci etiam imitatur, et gloriam putat, quod adulterina fingit.<verse eid="WIS 15:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 15:10" />Cinis <char style="add">est</char> cor eius, et terra vilior <char style="add">est</char> spes eius, lutoque inhonoratior vita ipsius,<verse eid="WIS 15:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 15:11" />quia ignoravit formatorem suum, et eum, qui inspiravit ipsi animam efficacem, et inflavit spiritum vitalem.<verse eid="WIS 15:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 15:12" />Sed cogitarunt ludibrium esse vitam nostram, et vitam mercatum publicum quaestuosum:</para>
-  <para style="q2" vid="WIS 15:12">oportere enim inquiunt, undecunque, etiam ex malo, lucrum facere.<verse eid="WIS 15:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 15:13" />Hic enim supra omnes cognovit, quod peccet, materiae terrenae fragilia instrumenta et sculptilia fabricans.<verse eid="WIS 15:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 15:14" />Omnes vero insipientissimi et miseri supra animam infantis, inimici populi tui, qui potentia in ipsum abutuntur.<verse eid="WIS 15:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 15:15" />Quia etiam omnia idola gentium putant <char style="add">esse</char> deos, quibus <char style="add">tamen</char> neque oculorum usus ad visionem, neque nares in tractum aëris, neque aures <char style="add">ad</char> audiendum, neque digiti manuum in contactum, et pedes eorum segnes ad gressum.<verse eid="WIS 15:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 15:16" />Homo enim fecit eos, et spiritum mutuatus finxit eos. Nullus enim sibi similem homo valet fingere Deum;<verse eid="WIS 15:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 15:17" />mortalis vero existens mortuum efficit manibus iniquis:</para>
-  <para style="q2" vid="WIS 15:17">melior enim est cultibus suis, quorum ipse quidem vixit, illi vero neutiquam.<verse eid="WIS 15:17" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="18" sid="WIS 15:18" />Et animalia quidem inimicissima colunt; stultitia enim comparata cum aliis sunt peiora.<verse eid="WIS 15:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 15:19" />Neque quantum ad desiderandum, sicut in animalium aspectibus bona sunt, effugerunt autem et Dei laudem et benedictionem eius.<verse eid="WIS 15:19" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 15:1" />Tu vero, o Deus noster, bonus <char style="add">es</char> et verus, longanimis, et in misericordia dirigens omnia.
+<verse eid="WIS 15:1" /><verse style="v" number="2" sid="WIS 15:2" />Si namque etiam peccamus, tui sumus, scientes tuum robur; non peccabimus autem, scientes, quod tui reputemur.
+<verse eid="WIS 15:2" /><verse style="v" number="3" sid="WIS 15:3" />Nam scire te perfecta <char style="add">est</char> iustitia, et nosse robur tuum, <char style="add">est</char> radix immortalitatis.
+<verse eid="WIS 15:3" /><verse style="v" number="4" sid="WIS 15:4" />Nam neque seduxit nos hominum malorum artificum excogitatio, neque adumbratorum labor infructuosus, species maculata coloribus distinctis,
+<verse eid="WIS 15:4" /><verse style="v" number="5" sid="WIS 15:5" />quorum aspectus insipientibus in ignominiam venit; concupiscitque mortuae imaginis speciem sine spiritu.
+<verse eid="WIS 15:5" /><verse style="v" number="6" sid="WIS 15:6" />Malorum amatores digni etiam talium sperum, et qui facientes, et concupiscentes, et colentes.<verse eid="WIS 15:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="WIS 15:7" />Nam etiam figulus teneram terram terens laboriosam, format ad ministerium nostrum unumquodque, sed ex eodem luto formavit et purorum operum serva instrumenta et contraria, omnia similiter: horum vero alterutrius, quis cuiusque esse debeat usus, iudex <char style="add">est</char> figulus.
+<verse eid="WIS 15:7" /><verse style="v" number="8" sid="WIS 15:8" />Sed malus laborator Deum vanum ex eodem fingit luto, qui paulo ante e terra natus, paulo post abit <char style="add">in eam,</char> ex qua sumtus est, animae repetitus debitum.
+<verse eid="WIS 15:8" /><verse style="v" number="9" sid="WIS 15:9" />Sed est ipsi cura, non, quod est laboraturus, nec quod brevem vitam habet, sed concertat cum aurifabris aut argenti fusoribus, formatores orichalci etiam imitatur, et gloriam putat, quod adulterina fingit.
+<verse eid="WIS 15:9" /><verse style="v" number="10" sid="WIS 15:10" />Cinis <char style="add">est</char> cor eius, et terra vilior <char style="add">est</char> spes eius, lutoque inhonoratior vita ipsius,
+<verse eid="WIS 15:10" /><verse style="v" number="11" sid="WIS 15:11" />quia ignoravit formatorem suum, et eum, qui inspiravit ipsi animam efficacem, et inflavit spiritum vitalem.
+<verse eid="WIS 15:11" /><verse style="v" number="12" sid="WIS 15:12" />Sed cogitarunt ludibrium esse vitam nostram, et vitam mercatum publicum quaestuosum: oportere enim inquiunt, undecunque, etiam ex malo, lucrum facere.
+<verse eid="WIS 15:12" /><verse style="v" number="13" sid="WIS 15:13" />Hic enim supra omnes cognovit, quod peccet, materiae terrenae fragilia instrumenta et sculptilia fabricans.
+<verse eid="WIS 15:13" /><verse style="v" number="14" sid="WIS 15:14" />Omnes vero insipientissimi et miseri supra animam infantis, inimici populi tui, qui potentia in ipsum abutuntur.
+<verse eid="WIS 15:14" /><verse style="v" number="15" sid="WIS 15:15" />Quia etiam omnia idola gentium putant <char style="add">esse</char> deos, quibus <char style="add">tamen</char> neque oculorum usus ad visionem, neque nares in tractum aëris, neque aures <char style="add">ad</char> audiendum, neque digiti manuum in contactum, et pedes eorum segnes ad gressum.
+<verse eid="WIS 15:15" /><verse style="v" number="16" sid="WIS 15:16" />Homo enim fecit eos, et spiritum mutuatus finxit eos. Nullus enim sibi similem homo valet fingere Deum;
+<verse eid="WIS 15:16" /><verse style="v" number="17" sid="WIS 15:17" />mortalis vero existens mortuum efficit manibus iniquis: melior enim est cultibus suis, quorum ipse quidem vixit, illi vero neutiquam.<verse eid="WIS 15:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="WIS 15:18" />Et animalia quidem inimicissima colunt; stultitia enim comparata cum aliis sunt peiora.
+<verse eid="WIS 15:18" /><verse style="v" number="19" sid="WIS 15:19" />Neque quantum ad desiderandum, sicut in animalium aspectibus bona sunt, effugerunt autem et Dei laudem et benedictionem eius.<verse eid="WIS 15:19" /></para>
   <chapter eid="WIS 15" />
   <chapter style="c" number="16" sid="WIS 16" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 16:1" />Propterea per similia puniti sunt digne, et per multitudinem bestiarum cruciati sunt.<verse eid="WIS 16:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 16:2" />Pro qua poena benefecisti populo tuo, <char style="add">et</char> in concupiscentiam appetitus alienum gustum, cibum praeparasti coturnicem:<verse eid="WIS 16:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 16:3" />ut illi quidem concupiscentes cibum propter odium transmissorum et a necessario appetitu averterentur, hi vero ad breve indigi fierent, et peregrinum participarent gustum.<verse eid="WIS 16:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 16:4" />Oportebat enim illis quidem inevitabilem indigentiam supervenire, cum tyrannice se gererent;</para>
-  <para style="q2" vid="WIS 16:4">his vero solum ostendi, quomodo inimici ipsorum cruciarentur.<verse eid="WIS 16:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 16:5" />Nam etiam quando illis gravis supervenit animalium furor, morsibusque tortuosorum corrupti sunt serpentium, non ad finem tamen mansit ira tua,<verse eid="WIS 16:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 16:6" />in admonitionem vero ad breve perturbati sunt, symbolum habentes salutis, in recordationem mandati legis tuae.<verse eid="WIS 16:6" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="7" sid="WIS 16:7" />Qui enim conversus, non per id, quod visum est, salvatus est, sed per te, omnium servatorem.<verse eid="WIS 16:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 16:8" />Et per hoc quidem probasti inimicis nostris, quod tu sis, qui eripis ex omni malo.<verse eid="WIS 16:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 16:9" />Quos quidem enim locustarum et muscarum occiderunt morsus, et non inventa est medicina animae eorum, quoniam digni erant a talibus puniri;<verse eid="WIS 16:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 16:10" />filios vero tuos neque virus iaculantium draconum devicerunt dentes: nam misericordia tua contravenit et sanavit eos.<verse eid="WIS 16:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 16:11" />In recordationem enim sermonum tuorum aculeis quidem laesi sunt, sed statim salvabantur, ut non in profundam incidentes oblivionem, abalienati fierent tuo beneficio.<verse eid="WIS 16:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 16:12" />Nam tum neque herba neque emplastrum sanavit eos, sed tuus, Domine, sermo, qui omnia sanat.<verse eid="WIS 16:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 16:13" />Tu enim vitae et mortis potestatem habes, et deducis in portas inferni, et reducis.<verse eid="WIS 16:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 16:14" />Homo vero occidit quidem malitia sua, spiritum vero, cum exiit, non reducit, neque resolvit animam relictam.<verse eid="WIS 16:14" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="15" sid="WIS 16:15" />Tuam vero manum effugere impossibile est:<verse eid="WIS 16:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 16:16" />negantes enim te nosse impii, in robore brachii tui flagellati sunt, alienis pluviis et grandinibus et imbribus persecutionem passi non evitandis, et igne consumpti.<verse eid="WIS 16:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 16:17" />Praecipuum enim paradoxum <char style="add">erat;</char> in omnia extinguente aqua plus fecit ignis:</para>
-  <para style="q2" vid="WIS 16:17">propugnator enim mundus est iustorum.<verse eid="WIS 16:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 16:18" />Nonnunquam enim quidem mitigabatur flamma, ut non combureret ea, quae super impios missa, animalia;</para>
-  <para style="q2" vid="WIS 16:18">sed ipsi spectantes viderent, quod divino iudicio exagitentur.<verse eid="WIS 16:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 16:19" />Nonnunquam vero etiam in media aqua supra ignis potestatem urit, ut iniquae terrae nascentia corrumpat.<verse eid="WIS 16:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 16:20" />Pro quo angelorum cibo cibasti populum tuum, et paratum panem iis de caelo misisti sine labore, omni voluptati parem et ad omnem adaptatum gustum.<verse eid="WIS 16:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 16:21" />Substantia enim quidem tua dulcedinem tuam erga liberos manifestavit; ori autem admoventis concupiscentiae inserviens, ad quod quisque voluit, temperatus est.<verse eid="WIS 16:21" /></para>
-  <para style="q1"><verse style="v" number="22" sid="WIS 16:22" />Nix vero et glacies sustinuit ignem, et non liquefacta est, ut cognoscerent, quod inimicorum fructus corruperit ignis urens, in grandine et in pluviis corruscans;<verse eid="WIS 16:22" /></para>
-  <para style="q1"><verse style="v" number="23" sid="WIS 16:23" />hoc vero rursus, ut alerentur iusti, et propriae obliviscerentur potentiae.<verse eid="WIS 16:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 16:24" />Creatura enim tibi factori inserviens, intenditur in poenam contra iniustos, et remittitur in beneficium super eos, qui tibi confidunt.<verse eid="WIS 16:24" /></para>
-  <para style="q1"><verse style="v" number="25" sid="WIS 16:25" />Propter hoc etiam tunc in omnia transmutata, omnium alenti tuo dono inservivit ad indigentium voluntatem,<verse eid="WIS 16:25" /></para>
-  <para style="q1"><verse style="v" number="26" sid="WIS 16:26" />ut discant filii tui, quos dilexisti, Domine, quod non generationes fructuum nutriant hominem, sed verbum tuum eos, qui tibi credunt, servet.<verse eid="WIS 16:26" /></para>
-  <para style="q1"><verse style="v" number="27" sid="WIS 16:27" />Quod enim ab igne non consumtum est, simpliciter a brevi radio solis calidum factum liquefactum est,<verse eid="WIS 16:27" /></para>
-  <para style="q1"><verse style="v" number="28" sid="WIS 16:28" />ut notum esset, quod oporteat praevenire solem per gratiarum actionem tuam, et ad ortum solis rogare te.<verse eid="WIS 16:28" /></para>
-  <para style="q1"><verse style="v" number="29" sid="WIS 16:29" />Ingrati enim spes sicut hyemalis pruina colliquescet, et diffluet sicut aqua inutilis.<verse eid="WIS 16:29" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 16:1" />Propterea per similia puniti sunt digne, et per multitudinem bestiarum cruciati sunt.
+<verse eid="WIS 16:1" /><verse style="v" number="2" sid="WIS 16:2" />Pro qua poena benefecisti populo tuo, <char style="add">et</char> in concupiscentiam appetitus alienum gustum, cibum praeparasti coturnicem:
+<verse eid="WIS 16:2" /><verse style="v" number="3" sid="WIS 16:3" />ut illi quidem concupiscentes cibum propter odium transmissorum et a necessario appetitu averterentur, hi vero ad breve indigi fierent, et peregrinum participarent gustum.
+<verse eid="WIS 16:3" /><verse style="v" number="4" sid="WIS 16:4" />Oportebat enim illis quidem inevitabilem indigentiam supervenire, cum tyrannice se gererent; his vero solum ostendi, quomodo inimici ipsorum cruciarentur.
+<verse eid="WIS 16:4" /><verse style="v" number="5" sid="WIS 16:5" />Nam etiam quando illis gravis supervenit animalium furor, morsibusque tortuosorum corrupti sunt serpentium, non ad finem tamen mansit ira tua,
+<verse eid="WIS 16:5" /><verse style="v" number="6" sid="WIS 16:6" />in admonitionem vero ad breve perturbati sunt, symbolum habentes salutis, in recordationem mandati legis tuae.<verse eid="WIS 16:6" /></para>
+  <para style="p"><verse style="v" number="7" sid="WIS 16:7" />Qui enim conversus, non per id, quod visum est, salvatus est, sed per te, omnium servatorem.
+<verse eid="WIS 16:7" /><verse style="v" number="8" sid="WIS 16:8" />Et per hoc quidem probasti inimicis nostris, quod tu sis, qui eripis ex omni malo.
+<verse eid="WIS 16:8" /><verse style="v" number="9" sid="WIS 16:9" />Quos quidem enim locustarum et muscarum occiderunt morsus, et non inventa est medicina animae eorum, quoniam digni erant a talibus puniri;
+<verse eid="WIS 16:9" /><verse style="v" number="10" sid="WIS 16:10" />filios vero tuos neque virus iaculantium draconum devicerunt dentes: nam misericordia tua contravenit et sanavit eos.
+<verse eid="WIS 16:10" /><verse style="v" number="11" sid="WIS 16:11" />In recordationem enim sermonum tuorum aculeis quidem laesi sunt, sed statim salvabantur, ut non in profundam incidentes oblivionem, abalienati fierent tuo beneficio.
+<verse eid="WIS 16:11" /><verse style="v" number="12" sid="WIS 16:12" />Nam tum neque herba neque emplastrum sanavit eos, sed tuus, Domine, sermo, qui omnia sanat.
+<verse eid="WIS 16:12" /><verse style="v" number="13" sid="WIS 16:13" />Tu enim vitae et mortis potestatem habes, et deducis in portas inferni, et reducis.
+<verse eid="WIS 16:13" /><verse style="v" number="14" sid="WIS 16:14" />Homo vero occidit quidem malitia sua, spiritum vero, cum exiit, non reducit, neque resolvit animam relictam.<verse eid="WIS 16:14" /></para>
+  <para style="p"><verse style="v" number="15" sid="WIS 16:15" />Tuam vero manum effugere impossibile est:
+<verse eid="WIS 16:15" /><verse style="v" number="16" sid="WIS 16:16" />negantes enim te nosse impii, in robore brachii tui flagellati sunt, alienis pluviis et grandinibus et imbribus persecutionem passi non evitandis, et igne consumpti.
+<verse eid="WIS 16:16" /><verse style="v" number="17" sid="WIS 16:17" />Praecipuum enim paradoxum <char style="add">erat;</char> in omnia extinguente aqua plus fecit ignis: propugnator enim mundus est iustorum.
+<verse eid="WIS 16:17" /><verse style="v" number="18" sid="WIS 16:18" />Nonnunquam enim quidem mitigabatur flamma, ut non combureret ea, quae super impios missa, animalia; sed ipsi spectantes viderent, quod divino iudicio exagitentur.
+<verse eid="WIS 16:18" /><verse style="v" number="19" sid="WIS 16:19" />Nonnunquam vero etiam in media aqua supra ignis potestatem urit, ut iniquae terrae nascentia corrumpat.
+<verse eid="WIS 16:19" /><verse style="v" number="20" sid="WIS 16:20" />Pro quo angelorum cibo cibasti populum tuum, et paratum panem iis de caelo misisti sine labore, omni voluptati parem et ad omnem adaptatum gustum.
+<verse eid="WIS 16:20" /><verse style="v" number="21" sid="WIS 16:21" />Substantia enim quidem tua dulcedinem tuam erga liberos manifestavit; ori autem admoventis concupiscentiae inserviens, ad quod quisque voluit, temperatus est.
+<verse eid="WIS 16:21" /><verse style="v" number="22" sid="WIS 16:22" />Nix vero et glacies sustinuit ignem, et non liquefacta est, ut cognoscerent, quod inimicorum fructus corruperit ignis urens, in grandine et in pluviis corruscans;
+<verse eid="WIS 16:22" /><verse style="v" number="23" sid="WIS 16:23" />hoc vero rursus, ut alerentur iusti, et propriae obliviscerentur potentiae.
+<verse eid="WIS 16:23" /><verse style="v" number="24" sid="WIS 16:24" />Creatura enim tibi factori inserviens, intenditur in poenam contra iniustos, et remittitur in beneficium super eos, qui tibi confidunt.
+<verse eid="WIS 16:24" /><verse style="v" number="25" sid="WIS 16:25" />Propter hoc etiam tunc in omnia transmutata, omnium alenti tuo dono inservivit ad indigentium voluntatem,
+<verse eid="WIS 16:25" /><verse style="v" number="26" sid="WIS 16:26" />ut discant filii tui, quos dilexisti, Domine, quod non generationes fructuum nutriant hominem, sed verbum tuum eos, qui tibi credunt, servet.
+<verse eid="WIS 16:26" /><verse style="v" number="27" sid="WIS 16:27" />Quod enim ab igne non consumtum est, simpliciter a brevi radio solis calidum factum liquefactum est,
+<verse eid="WIS 16:27" /><verse style="v" number="28" sid="WIS 16:28" />ut notum esset, quod oporteat praevenire solem per gratiarum actionem tuam, et ad ortum solis rogare te.
+<verse eid="WIS 16:28" /><verse style="v" number="29" sid="WIS 16:29" />Ingrati enim spes sicut hyemalis pruina colliquescet, et diffluet sicut aqua inutilis.<verse eid="WIS 16:29" /></para>
   <chapter eid="WIS 16" />
   <chapter style="c" number="17" sid="WIS 17" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 17:1" />Magna enim tua <char style="add">sunt</char> iudicia et inenarrabilia; propterea indoctae animae errarunt.<verse eid="WIS 17:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 17:2" />Praesumentes enim potentia praevalere genti sanctae impii, vincti tenebris et longa compediti nocte, conclusi tectis, perfugae aeternae providentiae iacuerunt.<verse eid="WIS 17:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 17:3" />Existimantes enim se latere in occultis criminibus, obscuro oblivionis velamento dispersi sunt, expavescentes graviter, et simulachris perturbati.<verse eid="WIS 17:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 17:4" />Neque enim, quae continebat eos, spelunca sine timore conservavit, soni vero perturbantes eos circumstrepebant, et phasmata tristia flebilibus faciebus apparebant.<verse eid="WIS 17:4" /></para>
-  <para style="q1"><verse style="v" number="5" sid="WIS 17:5" />Et ignis quidem nulla vis valebat illuminare, neque astrorum lucidae flammae illuminare sustinebant densam istam noctem.<verse eid="WIS 17:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 17:6" />Perluxit vero illis tantum ultronea pyra timore plena; exterriti vero ea, quae non videbatur, visione, putarunt peiora <char style="add">esse</char> ea, quae videntur.<verse eid="WIS 17:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 17:7" />Magicae autem ludibria iacebant artis, et eius, quae super prudentia, arrogantiae correptio contumeliosa.<verse eid="WIS 17:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 17:8" />Qui enim promittebant timores et perturbationes abigere animae aegrotantis, illi ridiculo timore aegrotabant.<verse eid="WIS 17:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 17:9" />Etenim si nihil eos perturbans terrebat, bestiarum transvectionibus et reptilium sibilis abacti,<verse eid="WIS 17:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 17:10" />peribant tremebundi, et nullo modo vitabilem aërem videre negantes.<verse eid="WIS 17:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 17:11" />Malum enim proprie improbitas testatur condemnata, semper vero praesumit gravia constricta conscientia.<verse eid="WIS 17:11" /></para>
-  <para style="q2"><verse style="v" number="12" sid="WIS 17:12" />Nihil enim est timor, nisi proditio adiumentorum a cogitatione;<verse eid="WIS 17:12" /></para>
-  <para style="q2"><verse style="v" number="13" sid="WIS 17:13" />intus vero existens minor expectatio, maiorem reputat ignorantiam causae praebentis cruciatum.<verse eid="WIS 17:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 17:14" />Qui vero intolerabilem revera noctem, et ex intolerabilis inferni speluncis supervenientem, eundem somnum erant dormientes,<verse eid="WIS 17:14" /></para>
-  <para style="q2"><verse style="v" number="15" sid="WIS 17:15" />partim prodigiis agitabantur phantasmatum, partim vero animae deficiebant proditione:</para>
-  <para style="q2" vid="WIS 17:15">subitaneus enim illis et inexpectatus timor supervenit.<verse eid="WIS 17:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 17:16" />Postea ita; si quis igitur erat ibi cadens, custoditus est in custodiam non ferream conclusus.<verse eid="WIS 17:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 17:17" />Sive enim agricola erat quis, aut pastor, aut eorum, qui in eremo, operarius laborum, praeoccupatus inevitabilem expectavit necessitatem:</para>
-  <para style="q2" vid="WIS 17:17">una enim catena tenebrarum omnes vincti erant.<verse eid="WIS 17:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 17:18" />Sive ventus sibilans, aut inter densos ramos avium sonus commodus, aut numerus aquae fluentis violentia,<verse eid="WIS 17:18" /></para>
-  <para style="q2"><verse style="v" number="19" sid="WIS 17:19" />aut fragor immanis abruptarum petrarum, aut saltantium animalium cursus non visus, aut rugientium immanissimarum bestiarum vox, aut resonans ex cavitatibus montium echo, exterrentia eos dissolverunt.<verse eid="WIS 17:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 17:20" />Universus enim mundus splendida splenduit luce, et inimpeditis continebatur operibus.<verse eid="WIS 17:20" /></para>
-  <para style="q2"><verse style="v" number="21" sid="WIS 17:21" />Solis vero illis extendebatur gravis nox, imago illos excepturae caliginis:</para>
-  <para style="q2" vid="WIS 17:21">sibi ipsis vero erant graviores tenebris.<verse eid="WIS 17:21" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 17:1" />Magna enim tua <char style="add">sunt</char> iudicia et inenarrabilia; propterea indoctae animae errarunt.
+<verse eid="WIS 17:1" /><verse style="v" number="2" sid="WIS 17:2" />Praesumentes enim potentia praevalere genti sanctae impii, vincti tenebris et longa compediti nocte, conclusi tectis, perfugae aeternae providentiae iacuerunt.
+<verse eid="WIS 17:2" /><verse style="v" number="3" sid="WIS 17:3" />Existimantes enim se latere in occultis criminibus, obscuro oblivionis velamento dispersi sunt, expavescentes graviter, et simulachris perturbati.
+<verse eid="WIS 17:3" /><verse style="v" number="4" sid="WIS 17:4" />Neque enim, quae continebat eos, spelunca sine timore conservavit, soni vero perturbantes eos circumstrepebant, et phasmata tristia flebilibus faciebus apparebant.
+<verse eid="WIS 17:4" /><verse style="v" number="5" sid="WIS 17:5" />Et ignis quidem nulla vis valebat illuminare, neque astrorum lucidae flammae illuminare sustinebant densam istam noctem.
+<verse eid="WIS 17:5" /><verse style="v" number="6" sid="WIS 17:6" />Perluxit vero illis tantum ultronea pyra timore plena; exterriti vero ea, quae non videbatur, visione, putarunt peiora <char style="add">esse</char> ea, quae videntur.
+<verse eid="WIS 17:6" /><verse style="v" number="7" sid="WIS 17:7" />Magicae autem ludibria iacebant artis, et eius, quae super prudentia, arrogantiae correptio contumeliosa.
+<verse eid="WIS 17:7" /><verse style="v" number="8" sid="WIS 17:8" />Qui enim promittebant timores et perturbationes abigere animae aegrotantis, illi ridiculo timore aegrotabant.
+<verse eid="WIS 17:8" /><verse style="v" number="9" sid="WIS 17:9" />Etenim si nihil eos perturbans terrebat, bestiarum transvectionibus et reptilium sibilis abacti,
+<verse eid="WIS 17:9" /><verse style="v" number="10" sid="WIS 17:10" />peribant tremebundi, et nullo modo vitabilem aërem videre negantes.
+<verse eid="WIS 17:10" /><verse style="v" number="11" sid="WIS 17:11" />Malum enim proprie improbitas testatur condemnata, semper vero praesumit gravia constricta conscientia.
+<verse eid="WIS 17:11" /><verse style="v" number="12" sid="WIS 17:12" />Nihil enim est timor, nisi proditio adiumentorum a cogitatione;
+<verse eid="WIS 17:12" /><verse style="v" number="13" sid="WIS 17:13" />intus vero existens minor expectatio, maiorem reputat ignorantiam causae praebentis cruciatum.
+<verse eid="WIS 17:13" /><verse style="v" number="14" sid="WIS 17:14" />Qui vero intolerabilem revera noctem, et ex intolerabilis inferni speluncis supervenientem, eundem somnum erant dormientes,
+<verse eid="WIS 17:14" /><verse style="v" number="15" sid="WIS 17:15" />partim prodigiis agitabantur phantasmatum, partim vero animae deficiebant proditione: subitaneus enim illis et inexpectatus timor supervenit.
+<verse eid="WIS 17:15" /><verse style="v" number="16" sid="WIS 17:16" />Postea ita; si quis igitur erat ibi cadens, custoditus est in custodiam non ferream conclusus.
+<verse eid="WIS 17:16" /><verse style="v" number="17" sid="WIS 17:17" />Sive enim agricola erat quis, aut pastor, aut eorum, qui in eremo, operarius laborum, praeoccupatus inevitabilem expectavit necessitatem: una enim catena tenebrarum omnes vincti erant.
+<verse eid="WIS 17:17" /><verse style="v" number="18" sid="WIS 17:18" />Sive ventus sibilans, aut inter densos ramos avium sonus commodus, aut numerus aquae fluentis violentia,
+<verse eid="WIS 17:18" /><verse style="v" number="19" sid="WIS 17:19" />aut fragor immanis abruptarum petrarum, aut saltantium animalium cursus non visus, aut rugientium immanissimarum bestiarum vox, aut resonans ex cavitatibus montium echo, exterrentia eos dissolverunt.
+<verse eid="WIS 17:19" /><verse style="v" number="20" sid="WIS 17:20" />Universus enim mundus splendida splenduit luce, et inimpeditis continebatur operibus.
+<verse eid="WIS 17:20" /><verse style="v" number="21" sid="WIS 17:21" />Solis vero illis extendebatur gravis nox, imago illos excepturae caliginis: sibi ipsis vero erant graviores tenebris.<verse eid="WIS 17:21" /></para>
   <chapter eid="WIS 17" />
   <chapter style="c" number="18" sid="WIS 18" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 18:1" />Sanctis vero tuis maxima erat lux; quorum vocem quidem audientes, formam vero non videntes, quia quidem etiam illi passi erant, beatos praedicarunt.<verse eid="WIS 18:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 18:2" />Quod vero non nocent prius iniuria affecti, gratias egerunt, et precati sunt, ut differentiam haberent.<verse eid="WIS 18:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 18:3" />Pro quibus igne ardentem columnam, ducem quidem ignotae peregrinationis, solem vero innoxium magnificae peregrinationis praebuisti.<verse eid="WIS 18:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 18:4" />Digni equidem illi privari luce et custodiri in tenebris, qui conclusos custodiebant filios tuos, per quos incorruptibile legis lumen seculo dandum erat.<verse eid="WIS 18:4" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="5" sid="WIS 18:5" />Ipsi vero quia consuluerunt sanctorum occidere infantes — et uno quidem exposito filio, sed servato — in correptionem multitudinem liberorum ipsorum abstulisti, et unanimiter perdidisti in aqua forti.<verse eid="WIS 18:5" /></para>
-  <para style="q1"><verse style="v" number="6" sid="WIS 18:6" />Illa nox praecognita fuit patribus nostris, ut, certo videntes quibus crediderant iuramentis, bono essent animo.<verse eid="WIS 18:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 18:7" />Accepta vero est a populo tuo salus quidem iustorum, ab hostibus vero interitus;<verse eid="WIS 18:7" /></para>
-  <para style="q1"><verse style="v" number="8" sid="WIS 18:8" />quo enim punivisti adversarios, eo nos advocans glorificasti.<verse eid="WIS 18:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 18:9" />Occulte enim sacrificabant sancti pueri bonorum, et legem deitatis in unanimitate disposuerunt, eorundem simul bonorum et periculorum participes fore sanctos, patribus laudes iam praecinentibus.<verse eid="WIS 18:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 18:10" />Resonabat vero incomposita hostium vox, et miserabilis dilata est vox plorantium liberorum.<verse eid="WIS 18:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 18:11" />Simili vero poena servus cum domino punitus, et idiota cum rege eadem patiebatur;<verse eid="WIS 18:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 18:12" />unanimiter vero omnes in uno nomine mortis mortuos habuerunt innumerabiles. Neque enim ad sepeliendum viventes erant sufficientes, quandoquidem ad unum momentum honoratior generatio ipsorum corrupta est.<verse eid="WIS 18:12" /></para>
-  <para style="q1"><verse style="v" number="13" sid="WIS 18:13" />Omnia enim non credentes propter magias, ob primogenitorum interitum confessi sunt Dei filium populum esse.<verse eid="WIS 18:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 18:14" />Cum enim quietum silentium circumdedisset omnia, et nox in sua celeritate mediaret,<verse eid="WIS 18:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 18:15" />omnipotens tuus sermo e caelis de thronis regnorum, severus bellator, in medium exitialis desiliit terrae,<verse eid="WIS 18:15" /></para>
-  <para style="q1"><verse style="v" number="16" sid="WIS 18:16" />gladium acutum non dissimulatum mandatum tuum ferens; et stans implevit omnia morte,</para>
-  <para style="q2" vid="WIS 18:16">et caelum quidem tangebat, descendit vero in terram.<verse eid="WIS 18:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 18:17" />Tunc statim phantasiae quidem somniorum graviter exterrebant eos, timores vero institerunt improvisi;<verse eid="WIS 18:17" /></para>
-  <para style="q1"><verse style="v" number="18" sid="WIS 18:18" />et alius alibi proiectus semimortuus, per quam moriebatur causam patefaciebat.<verse eid="WIS 18:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 18:19" />Somnia autem conturbantia eos hoc praesignificabant, ut non ignorantes propter quod male paterentur, perirent.<verse eid="WIS 18:19" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="20" sid="WIS 18:20" />Tangebat quidem etiam iustos experientia mortis, et fractio in deserto facta est multitudinis, sed non diu mansit ira.<verse eid="WIS 18:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 18:21" />Festinans enim vir inculpatus propugnavit: proprii ministerii arma, preces et suffimenti propitiationem portans, restitit furori et finem imposuit miseriae, ostendens quod tuus sit minister.<verse eid="WIS 18:21" /></para>
-  <para style="q1"><verse style="v" number="22" sid="WIS 18:22" />Vicit vero turbam non robore corporis, non armorum efficacia, sed verbo punientem subiecit, iuramenta patrum et foedera commonefaciens.<verse eid="WIS 18:22" /></para>
-  <para style="q1"><verse style="v" number="23" sid="WIS 18:23" />Acervatim enim iam cadentibus super se invicem mortuis, in medio stans resecuit iram, et divisit eam, quae ad viventes via <char style="add">est.</char><verse eid="WIS 18:23" /></para>
-  <para style="q1"><verse style="v" number="24" sid="WIS 18:24" />Super enim talari vestimento erat totus ornatus, et patrum gloriae super quatuor ordinum lapidis sculptura, et maiestas tua super diademate capitis eius.<verse eid="WIS 18:24" /></para>
-  <para style="q1"><verse style="v" number="25" sid="WIS 18:25" />His cessit perditor, haec vero extimuerunt;</para>
-  <para style="q2" vid="WIS 18:25">erat enim sola tentatio irae sufficiens.<verse eid="WIS 18:25" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 18:1" />Sanctis vero tuis maxima erat lux; quorum vocem quidem audientes, formam vero non videntes, quia quidem etiam illi passi erant, beatos praedicarunt.
+<verse eid="WIS 18:1" /><verse style="v" number="2" sid="WIS 18:2" />Quod vero non nocent prius iniuria affecti, gratias egerunt, et precati sunt, ut differentiam haberent.
+<verse eid="WIS 18:2" /><verse style="v" number="3" sid="WIS 18:3" />Pro quibus igne ardentem columnam, ducem quidem ignotae peregrinationis, solem vero innoxium magnificae peregrinationis praebuisti.
+<verse eid="WIS 18:3" /><verse style="v" number="4" sid="WIS 18:4" />Digni equidem illi privari luce et custodiri in tenebris, qui conclusos custodiebant filios tuos, per quos incorruptibile legis lumen seculo dandum erat.<verse eid="WIS 18:4" /></para>
+  <para style="p"><verse style="v" number="5" sid="WIS 18:5" />Ipsi vero quia consuluerunt sanctorum occidere infantes — et uno quidem exposito filio, sed servato — in correptionem multitudinem liberorum ipsorum abstulisti, et unanimiter perdidisti in aqua forti.
+<verse eid="WIS 18:5" /><verse style="v" number="6" sid="WIS 18:6" />Illa nox praecognita fuit patribus nostris, ut, certo videntes quibus crediderant iuramentis, bono essent animo.
+<verse eid="WIS 18:6" /><verse style="v" number="7" sid="WIS 18:7" />Accepta vero est a populo tuo salus quidem iustorum, ab hostibus vero interitus;
+<verse eid="WIS 18:7" /><verse style="v" number="8" sid="WIS 18:8" />quo enim punivisti adversarios, eo nos advocans glorificasti.
+<verse eid="WIS 18:8" /><verse style="v" number="9" sid="WIS 18:9" />Occulte enim sacrificabant sancti pueri bonorum, et legem deitatis in unanimitate disposuerunt, eorundem simul bonorum et periculorum participes fore sanctos, patribus laudes iam praecinentibus.
+<verse eid="WIS 18:9" /><verse style="v" number="10" sid="WIS 18:10" />Resonabat vero incomposita hostium vox, et miserabilis dilata est vox plorantium liberorum.
+<verse eid="WIS 18:10" /><verse style="v" number="11" sid="WIS 18:11" />Simili vero poena servus cum domino punitus, et idiota cum rege eadem patiebatur;
+<verse eid="WIS 18:11" /><verse style="v" number="12" sid="WIS 18:12" />unanimiter vero omnes in uno nomine mortis mortuos habuerunt innumerabiles. Neque enim ad sepeliendum viventes erant sufficientes, quandoquidem ad unum momentum honoratior generatio ipsorum corrupta est.
+<verse eid="WIS 18:12" /><verse style="v" number="13" sid="WIS 18:13" />Omnia enim non credentes propter magias, ob primogenitorum interitum confessi sunt Dei filium populum esse.
+<verse eid="WIS 18:13" /><verse style="v" number="14" sid="WIS 18:14" />Cum enim quietum silentium circumdedisset omnia, et nox in sua celeritate mediaret,
+<verse eid="WIS 18:14" /><verse style="v" number="15" sid="WIS 18:15" />omnipotens tuus sermo e caelis de thronis regnorum, severus bellator, in medium exitialis desiliit terrae,
+<verse eid="WIS 18:15" /><verse style="v" number="16" sid="WIS 18:16" />gladium acutum non dissimulatum mandatum tuum ferens; et stans implevit omnia morte, et caelum quidem tangebat, descendit vero in terram.
+<verse eid="WIS 18:16" /><verse style="v" number="17" sid="WIS 18:17" />Tunc statim phantasiae quidem somniorum graviter exterrebant eos, timores vero institerunt improvisi;
+<verse eid="WIS 18:17" /><verse style="v" number="18" sid="WIS 18:18" />et alius alibi proiectus semimortuus, per quam moriebatur causam patefaciebat.
+<verse eid="WIS 18:18" /><verse style="v" number="19" sid="WIS 18:19" />Somnia autem conturbantia eos hoc praesignificabant, ut non ignorantes propter quod male paterentur, perirent.<verse eid="WIS 18:19" /></para>
+  <para style="p"><verse style="v" number="20" sid="WIS 18:20" />Tangebat quidem etiam iustos experientia mortis, et fractio in deserto facta est multitudinis, sed non diu mansit ira.
+<verse eid="WIS 18:20" /><verse style="v" number="21" sid="WIS 18:21" />Festinans enim vir inculpatus propugnavit: proprii ministerii arma, preces et suffimenti propitiationem portans, restitit furori et finem imposuit miseriae, ostendens quod tuus sit minister.
+<verse eid="WIS 18:21" /><verse style="v" number="22" sid="WIS 18:22" />Vicit vero turbam non robore corporis, non armorum efficacia, sed verbo punientem subiecit, iuramenta patrum et foedera commonefaciens.
+<verse eid="WIS 18:22" /><verse style="v" number="23" sid="WIS 18:23" />Acervatim enim iam cadentibus super se invicem mortuis, in medio stans resecuit iram, et divisit eam, quae ad viventes via <char style="add">est.</char>
+<verse eid="WIS 18:23" /><verse style="v" number="24" sid="WIS 18:24" />Super enim talari vestimento erat totus ornatus, et patrum gloriae super quatuor ordinum lapidis sculptura, et maiestas tua super diademate capitis eius.
+<verse eid="WIS 18:24" /><verse style="v" number="25" sid="WIS 18:25" />His cessit perditor, haec vero extimuerunt; erat enim sola tentatio irae sufficiens.<verse eid="WIS 18:25" /></para>
   <chapter eid="WIS 18" />
   <chapter style="c" number="19" sid="WIS 19" />
-  <para style="q1"><verse style="v" number="1" sid="WIS 19:1" />Impiis vero usque ad finem immisericors ira institit; praecognovit enim eorum etiam futura,<verse eid="WIS 19:1" /></para>
-  <para style="q1"><verse style="v" number="2" sid="WIS 19:2" />quoniam ipsi permittentes abire, et cum studio praemittentes ipsos, persecuturi essent paenitentes.<verse eid="WIS 19:2" /></para>
-  <para style="q1"><verse style="v" number="3" sid="WIS 19:3" />Adhuc enim in manibus habentes luctus, et lugentes apud sepulchra mortuorum, aliam assumserunt cogitationem stultitiae, et quos supplicantes eiecerant, eos ut profugos persequebantur.<verse eid="WIS 19:3" /></para>
-  <para style="q1"><verse style="v" number="4" sid="WIS 19:4" />Trahebat enim eos digna ad hunc finem necessitas, et eorum quae contigerunt oblivionem iniecit, ut reliquam cruciatibus complerent poenam,<verse eid="WIS 19:4" /></para>
-  <para style="q2"><verse style="v" number="5" sid="WIS 19:5" />et populus tuus quidem paradoxum iter ingrederetur, illi vero insolitam invenirent mortem.<verse eid="WIS 19:5" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="6" sid="WIS 19:6" />Omnis enim creatura in proprio genere iterum de novo reformabatur, inserviens propriis ordinationibus, ut tui filii custodirentur illaesi.<verse eid="WIS 19:6" /></para>
-  <para style="q1"><verse style="v" number="7" sid="WIS 19:7" />Castra obumbrabat nubes: ex vero prius existente aqua siccae fundus terrae visus est, ex rubro mari via inimpedita, et herbam ferens campus ex fluctu violento,<verse eid="WIS 19:7" /></para>
-  <para style="q2"><verse style="v" number="8" sid="WIS 19:8" />per quem totus populus transivit, tua obtectus manu, videntes admirabilia portenta.<verse eid="WIS 19:8" /></para>
-  <para style="q1"><verse style="v" number="9" sid="WIS 19:9" />Sicut enim equi pasti sunt, et sicut agni saltitabant, laudantes te, Domine, qui eripuisti eos.<verse eid="WIS 19:9" /></para>
-  <para style="q1"><verse style="v" number="10" sid="WIS 19:10" />Recordati enim adhuc sunt eorum, quae in peregrinatione eorum <char style="add">erant,</char> quomodo pro quidem generatione animalium eduxit terra muscas, pro vero natatilibus eructavit fluvius multitudinem ranarum.<verse eid="WIS 19:10" /></para>
-  <para style="q1"><verse style="v" number="11" sid="WIS 19:11" />Tandem vero viderunt etiam novam generationem avium, quando concupiscentia provecti petierunt edulia voluptatis;<verse eid="WIS 19:11" /></para>
-  <para style="q1"><verse style="v" number="12" sid="WIS 19:12" />in consolationem enim ascendit ipsis a mari coturnix.<verse eid="WIS 19:12" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="13" sid="WIS 19:13" />Et poenae peccatoribus supervenerunt, non sine factis signis violentia fulgurum. Iuste enim patiebantur ob proprias suas nequitias; etenim gravius erga peregrinos odium exercebant.<verse eid="WIS 19:13" /></para>
-  <para style="q1"><verse style="v" number="14" sid="WIS 19:14" />Qui quidem enim ignorantes non acceperant praesentes,</para>
-  <para style="q2" vid="WIS 19:14">hi vero benefactores peregrinos servos fecerunt.<verse eid="WIS 19:14" /></para>
-  <para style="q1"><verse style="v" number="15" sid="WIS 19:15" />Et non tantum, sed (quae visitatio ipsorum erat) quia inimice exceperunt alienos;<verse eid="WIS 19:15" /></para>
-  <para style="q2"><verse style="v" number="16" sid="WIS 19:16" />hi vero cum festivitatibus suscipientes eos, qui pridem eorum participes facti sunt iustorum, duris tractarunt laboribus.<verse eid="WIS 19:16" /></para>
-  <para style="q1"><verse style="v" number="17" sid="WIS 19:17" />Percussi vero etiam sunt caecitate, sicut illi, <char style="add">qui</char> apud fores iusti, quoniam vasta circumiecti caligine, quilibet suarum forium viam quaesivit.<verse eid="WIS 19:17" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="18" sid="WIS 19:18" />Per seipsa enim elementa commutata, sicut in psalterio soni rythmi nomen mutant, semper manentia sono; quod licet cogitare ex visione factorum accurate.<verse eid="WIS 19:18" /></para>
-  <para style="q1"><verse style="v" number="19" sid="WIS 19:19" />Terrestria enim in aquatilia transmutabantur, et natatilia transibant in terram.<verse eid="WIS 19:19" /></para>
-  <para style="q1"><verse style="v" number="20" sid="WIS 19:20" />Ignis valuit in aquis propria potentia, et aqua extinctivam vim oblita est.<verse eid="WIS 19:20" /></para>
-  <para style="q1"><verse style="v" number="21" sid="WIS 19:21" />Flammae iterum facile corruptibilium animalium non marcescere faciebant carnes ambulantium in iis, neque liquescens facile liquescens glaciale genus cibi ambrosiae.<verse eid="WIS 19:21" /></para>
-  <para style="b" />
-  <para style="q1"><verse style="v" number="22" sid="WIS 19:22" />Iuxta omnia enim, Domine, magnificasti populum tuum, et glorificasti, et non despexisti, in omni tempore et loco assistens.<verse eid="WIS 19:22" /></para>
+  <para style="p"><verse style="v" number="1" sid="WIS 19:1" />Impiis vero usque ad finem immisericors ira institit; praecognovit enim eorum etiam futura,
+<verse eid="WIS 19:1" /><verse style="v" number="2" sid="WIS 19:2" />quoniam ipsi permittentes abire, et cum studio praemittentes ipsos, persecuturi essent paenitentes.
+<verse eid="WIS 19:2" /><verse style="v" number="3" sid="WIS 19:3" />Adhuc enim in manibus habentes luctus, et lugentes apud sepulchra mortuorum, aliam assumserunt cogitationem stultitiae, et quos supplicantes eiecerant, eos ut profugos persequebantur.
+<verse eid="WIS 19:3" /><verse style="v" number="4" sid="WIS 19:4" />Trahebat enim eos digna ad hunc finem necessitas, et eorum quae contigerunt oblivionem iniecit, ut reliquam cruciatibus complerent poenam,
+<verse eid="WIS 19:4" /><verse style="v" number="5" sid="WIS 19:5" />et populus tuus quidem paradoxum iter ingrederetur, illi vero insolitam invenirent mortem.<verse eid="WIS 19:5" /></para>
+  <para style="p"><verse style="v" number="6" sid="WIS 19:6" />Omnis enim creatura in proprio genere iterum de novo reformabatur, inserviens propriis ordinationibus, ut tui filii custodirentur illaesi.
+<verse eid="WIS 19:6" /><verse style="v" number="7" sid="WIS 19:7" />Castra obumbrabat nubes: ex vero prius existente aqua siccae fundus terrae visus est, ex rubro mari via inimpedita, et herbam ferens campus ex fluctu violento,
+<verse eid="WIS 19:7" /><verse style="v" number="8" sid="WIS 19:8" />per quem totus populus transivit, tua obtectus manu, videntes admirabilia portenta.
+<verse eid="WIS 19:8" /><verse style="v" number="9" sid="WIS 19:9" />Sicut enim equi pasti sunt, et sicut agni saltitabant, laudantes te, Domine, qui eripuisti eos.
+<verse eid="WIS 19:9" /><verse style="v" number="10" sid="WIS 19:10" />Recordati enim adhuc sunt eorum, quae in peregrinatione eorum <char style="add">erant,</char> quomodo pro quidem generatione animalium eduxit terra muscas, pro vero natatilibus eructavit fluvius multitudinem ranarum.
+<verse eid="WIS 19:10" /><verse style="v" number="11" sid="WIS 19:11" />Tandem vero viderunt etiam novam generationem avium, quando concupiscentia provecti petierunt edulia voluptatis;
+<verse eid="WIS 19:11" /><verse style="v" number="12" sid="WIS 19:12" />in consolationem enim ascendit ipsis a mari coturnix.<verse eid="WIS 19:12" /></para>
+  <para style="p"><verse style="v" number="13" sid="WIS 19:13" />Et poenae peccatoribus supervenerunt, non sine factis signis violentia fulgurum. Iuste enim patiebantur ob proprias suas nequitias; etenim gravius erga peregrinos odium exercebant.
+<verse eid="WIS 19:13" /><verse style="v" number="14" sid="WIS 19:14" />Qui quidem enim ignorantes non acceperant praesentes, hi vero benefactores peregrinos servos fecerunt.
+<verse eid="WIS 19:14" /><verse style="v" number="15" sid="WIS 19:15" />Et non tantum, sed (quae visitatio ipsorum erat) quia inimice exceperunt alienos;
+<verse eid="WIS 19:15" /><verse style="v" number="16" sid="WIS 19:16" />hi vero cum festivitatibus suscipientes eos, qui pridem eorum participes facti sunt iustorum, duris tractarunt laboribus.
+<verse eid="WIS 19:16" /><verse style="v" number="17" sid="WIS 19:17" />Percussi vero etiam sunt caecitate, sicut illi, <char style="add">qui</char> apud fores iusti, quoniam vasta circumiecti caligine, quilibet suarum forium viam quaesivit.<verse eid="WIS 19:17" /></para>
+  <para style="p"><verse style="v" number="18" sid="WIS 19:18" />Per seipsa enim elementa commutata, sicut in psalterio soni rythmi nomen mutant, semper manentia sono; quod licet cogitare ex visione factorum accurate.
+<verse eid="WIS 19:18" /><verse style="v" number="19" sid="WIS 19:19" />Terrestria enim in aquatilia transmutabantur, et natatilia transibant in terram.
+<verse eid="WIS 19:19" /><verse style="v" number="20" sid="WIS 19:20" />Ignis valuit in aquis propria potentia, et aqua extinctivam vim oblita est.
+<verse eid="WIS 19:20" /><verse style="v" number="21" sid="WIS 19:21" />Flammae iterum facile corruptibilium animalium non marcescere faciebant carnes ambulantium in iis, neque liquescens facile liquescens glaciale genus cibi ambrosiae.<verse eid="WIS 19:21" /></para>
+  <para style="p"><verse style="v" number="22" sid="WIS 19:22" />Iuxta omnia enim, Domine, magnificasti populum tuum, et glorificasti, et non despexisti, in omni tempore et loco assistens.<verse eid="WIS 19:22" /></para>
   <chapter eid="WIS 19" /></usx>

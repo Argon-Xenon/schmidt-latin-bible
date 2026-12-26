@@ -7,7 +7,6 @@
   <para style="toc3">ROM</para>
   <para style="mt1">EPISTOLA D. PAULI AD ROMANOS</para>
   <chapter style="c" number="1" sid="ROM 1" />
-  <para style="cd">Partes habet quatuor. I. Est exordium: constans partim inscriptione, partim salutatione per votum. a v. 1. II. Prooemium seu praeparatio ad rem tractandam, per captationem benevolentiae. a v. 8. III. Propositio tractationis seu rei tractandae. a v. 15. IV. Initium confirmationis per duo argumenta. a v. 16.</para>
   <para style="s1">Inscriptio et salutatio</para>
   <para style="p"><verse style="v" number="1" sid="ROM 1:1" />Paulus servus Iesu Christi, vocatus apostolus, separatus in evangelium Dei,
 <verse eid="ROM 1:1" /><verse style="v" number="2" sid="ROM 1:2" />(Quod prius promisit per prophetas suos in scripturis sanctis.)
@@ -39,7 +38,6 @@
 <verse eid="ROM 1:30" /><verse style="v" number="31" sid="ROM 1:31" />Non intelligentes, foedifragi, charitatum <char style="add">naturalium</char> obliti, implacabiles, immisericordes. <verse eid="ROM 1:31" /><verse style="v" number="32" sid="ROM 1:32" />Qui cum iudicium Dei cognoscant, (quod qui eiusmodi faciunt, digni morte sint,) non tantum ipsa faciunt, sed etiam applaudunt facientibus <char style="add">vel, idem cum facientibus sentiunt.</char><verse eid="ROM 1:32" /></para>
   <chapter eid="ROM 1" />
   <chapter style="c" number="2" sid="ROM 2" />
-  <para style="cd">Partes habet tres. In I. occurritur exceptioni tum Iudaeorum tum gentilium communi, contra id, quod cap. I. dictum, omnes homines extra et ante evangelium consideratos esse sub ira Dei et cetera a v. 1. In II. solvitur specialis gentilium exceptio. a v. 11. In III. solvitur specialis Iudaeorum exceptio. a v. 17.</para>
   <para style="s1">Iustum iudicium Dei in omnes peccatores</para>
   <para style="p"><verse style="v" number="1" sid="ROM 2:1" />Propterea inexcusabilis es, o homo, quisquis es iudicans. In quo enim iudicas alterum, teipsum damnas; eadem enim facis iudicans.
 <verse eid="ROM 2:1" /><verse style="v" number="2" sid="ROM 2:2" />Scimus autem, quod iudicium Dei sit secundum veritatem super eos, qui talia faciunt.
@@ -64,7 +62,6 @@
 <verse eid="ROM 2:28" /><verse style="v" number="29" sid="ROM 2:29" />Sed qui in occulto Iudaeus, et circumcisio cordis in spiritu, non litera, cuius laus non ex hominibus, sed ex Deo <char style="add">est.</char><verse eid="ROM 2:29" /></para>
   <chapter eid="ROM 2" />
   <chapter style="c" number="3" sid="ROM 3" />
-  <para style="cd">Partes habet duas. In I. Apostolus novas quasdam obiectiones vel falsas potius consequentias occupat; tum quasi nihil prorsus privilegii Iudaei habeant; tum quasi nimium. a v. 1. In II. incipit apostolus verum iustificandi modum tradere: tum verum iustificandi modum exponendo; tum eum ab exceptionibus vindicando. a v. 21.</para>
   <para style="s1">Praerogativa Iudaei et universitas peccati</para>
   <para style="p"><verse style="v" number="1" sid="ROM 3:1" />Quae est igitur praerogativa Iudaei? Aut quae utilitas circumcisionis?
 <verse eid="ROM 3:1" /><verse style="v" number="2" sid="ROM 3:2" />Multum <char style="add">est</char> per omnem modum. Primum quidem enim <char style="add">est,</char> quod concredita sunt <char style="add">ipsis</char> oracula Dei. <verse eid="ROM 3:2" /><verse style="v" number="3" sid="ROM 3:3" />Quid tum enim? Si non crediderunt quidam: num incredulitas eorum fidem Dei abrogabit?
@@ -95,7 +92,6 @@
   <para style="p"><verse style="v" number="31" sid="ROM 3:31" />Ergone legem abrogamus per fidem? Absit! Sed legem stabilimus.<verse eid="ROM 3:31" /></para>
   <chapter eid="ROM 3" />
   <chapter style="c" number="4" sid="ROM 4" />
-  <para style="cd">In hoc capite praecipua Iudaeorum contra verum iustificationis modum exceptio ab apostolo solvitur, quasi Abraham et ipsam iustificationem, et derivationem eius ad solos posteros secundum carnem promeruerit. Partes itaque duas habet. In I. Apostolus negat, et probat, Abraham sui iustificationem non accepisse ex merito, sed ex gratia. a v. 1. In II. probat, accepisse illum eam non pro filiis secundum carnem sed pro omnibus filiis spiritus a v. 9.</para>
   <para style="s1">Abraham iustificatus fide non operibus</para>
   <para style="p"><verse style="v" number="1" sid="ROM 4:1" />Quid ergo dicemus, Abraham patrem nostrum invenisse secundum carnem? <char style="add">Nihil certe.</char> <verse eid="ROM 4:1" /><verse style="v" number="2" sid="ROM 4:2" />Si enim Abraham ex operibus iustificatus est, habet gloriationem: atqui non <char style="add">habet</char> apud Deum. <verse eid="ROM 4:2" /><verse style="v" number="3" sid="ROM 4:3" />Quid namque scriptura dicit? “Credidit vero Abraham Deo, et imputatum est illi in iustitiam.”
 <verse eid="ROM 4:3" /><verse style="v" number="4" sid="ROM 4:4" />Iam vero ei, qui operatur, merces non imputatur iuxta gratiam, sed iuxta debitum;
@@ -115,7 +111,6 @@
 <verse eid="ROM 4:23" /><verse style="v" number="24" sid="ROM 4:24" />sed etiam propter nos, quibus futurum, ut imputaretur, <char style="add">nempe</char> credentibus in eum, qui resuscitavit Iesum Dominum nostrum ex mortuis, <verse eid="ROM 4:24" /><verse style="v" number="25" sid="ROM 4:25" />qui traditus est propter peccata nostra, sed resuscitatus est propter iustificationem nostram.<verse eid="ROM 4:25" /></para>
   <chapter eid="ROM 4" />
   <chapter style="c" number="5" sid="ROM 5" />
-  <para style="cd">In hoc capite iustificationis materia continuatur, partes autem habet duas. In I. est thesis doctrinae apostolicae de iustificationis continuatione in renatis et fidelibus. a v. 1. In II. est theseos istius apostolicae confirmatio, duobus argumentis facta, et ab obiectione vindicata. a v. 5.</para>
   <para style="s1">Pax et spes iustificatorum per fidem</para>
   <para style="p"><verse style="v" number="1" sid="ROM 5:1" />Iustificati itaque fide, pacem habemus erga Deum per Dominum nostrum Iesum Christum:
 <verse eid="ROM 5:1" /><verse style="v" number="2" sid="ROM 5:2" />per quem et aditum habuimus fide in gratiam hanc, in qua stamus, et gloriamur super spe gloriae Dei.
@@ -135,7 +130,6 @@
 <verse eid="ROM 5:20" /><verse style="v" number="21" sid="ROM 5:21" />ut sicut regnavit peccatum per mortem, ita etiam gratia regnet per iustitiam in vitam aeternam per Iesum Christum Dominum nostrum.<verse eid="ROM 5:21" /></para>
   <chapter eid="ROM 5" />
   <chapter style="c" number="6" sid="ROM 6" />
-  <para style="cd">In hoc capite apostoli scopus est, docere, quod evangelium gratiae novam in iustificatis etiam gignat obedientiam et vitam. Partes eius sunt duae, iuxta duas obiectiones, quas artificiose sibi obicit, solvit, et contrarium infert. Nam I. sibi obicit, licere nobis manere in peccatis, cum iustificati simus ab eis: respondet autem negando consequentiam, et contrarium inferendo. a v. 1. Obicit II. licere; quia non sub lege, sed sub gratia simus: respondet eodem modo. a v. 15.</para>
   <para style="s1">Vetus homo concrucifixus et novitas vitae</para>
   <para style="p"><verse style="v" number="1" sid="ROM 6:1" />Quid ergo dicemus? Manebimusne in peccato, ut gratia abundet?
 <verse eid="ROM 6:1" /><verse style="v" number="2" sid="ROM 6:2" />Absit! Qui mortui sumus peccato, quomodo adhuc vivemus in eo?
@@ -162,7 +156,6 @@
 <verse eid="ROM 6:22" /><verse style="v" number="23" sid="ROM 6:23" />Stipendia namque peccati mors, donum autem Dei vita aeterna in Christo Iesu Domino nostro.<verse eid="ROM 6:23" /></para>
   <chapter eid="ROM 6" />
   <chapter style="c" number="7" sid="ROM 7" />
-  <para style="cd">Docet apostolus adhuc novam obedientiam ab evangelio in fidelibus gigni, dum liberat eos a condemnatione legis. Partes duae sunt capitis. In I. explicatur liberatio a condemnatione legis ratione et exemplo. a v. 1. In II. obiectioni occurritur, quasi lex arguatur ita peccati. a v. 7. aut mortis causa. a v. 13.</para>
   <para style="s1">Liberatio a condemnatione legis</para>
   <para style="p"><verse style="v" number="1" sid="ROM 7:1" />Aut ignoratisne, fratres? (Intelligentibus enim legem loquor) quod lex dominetur homini, per quantum tempus vivit?
 <verse eid="ROM 7:1" /><verse style="v" number="2" sid="ROM 7:2" />Quae namque sub viro est mulier, viventi viro obligata est lege; quod si moriatur vir, absoluta est a lege viri.
@@ -187,7 +180,6 @@
 <verse eid="ROM 7:24" /><verse style="v" number="25" sid="ROM 7:25" />Gratias ago Deo per Iesum Christum Dominum nostrum! Quare idem ego mente quidem servio legi Dei; carne vero, legi peccati.<verse eid="ROM 7:25" /></para>
   <chapter eid="ROM 7" />
   <chapter style="c" number="8" sid="ROM 8" />
-  <para style="cd">Partes habet tres. In I. infertur et prolixius exponitur conclusio ex praecedenti cap. quod nihil condemnationis sit in iustificatis fidelibus, secundum spiritum ambulantibus. a v. 1. In II. qui sint ambulantes secundum spiritum? nimirum in quibus spiritus Christi habitat. a v. 9. In III quanta bona ex inhabitatione spiritus Christi fideles habeant? ut sunt (1.) vivificatio mortalium corporum. a v. 11. (2.) adoptio filiorum, eiusque testimonium. a v. 14. (3.) glorificatio cum Christo post communionem crucis. a v. 17. (4.) cooperatio Dei in omnibus ad bonum. a v. 28. (5.) victoria contra hostes et mala, salutisque certitudo. a v. 31.</para>
   <para style="s1">Nihil condemnationis ambulantibus secundum Spiritum</para>
   <para style="p"><verse style="v" number="1" sid="ROM 8:1" />Nihil ergo nunc condemnationis <char style="add">est</char> iis, qui in Christo Iesu non secundum carnem ambulant, sed secundum spiritum. <verse eid="ROM 8:1" /><verse style="v" number="2" sid="ROM 8:2" />Nam lex Spiritus vitae in Christo Iesu liberavit me a lege peccati et mortis.
 <verse eid="ROM 8:2" /><verse style="v" number="3" sid="ROM 8:3" />Nam impossibile legis, dum infirmata est per carnem, Deus, qui sui ipsius Filium misit in similitudine carnis peccati et pro peccato, condemnavit peccatum in carne,
@@ -228,7 +220,6 @@
 <verse eid="ROM 8:38" /><verse style="v" number="39" sid="ROM 8:39" />neque altitudo neque profunditas neque aliqua creatura alia poterit nos separare a dilectione Dei, quae in Christo Iesu Domino nostro <char style="add">est.</char><verse eid="ROM 8:39" /></para>
   <chapter eid="ROM 8" />
   <chapter style="c" number="9" sid="ROM 9" />
-  <para style="cd">Hoc et sequentibus capitibus X. Et XI. Apostolus necessitatem novae obedientiae et constantiae in fide inculcat fidelibus exemplo Israelitarum; qui propterea reiecti sint. Partes huius capitis tres sunt. In I. cum condolentia indicatur reiectio Iudaeorum. a v. 1. In II. ostenditur id factum esse, quia non erant Israelitae spirituales, sed carnales; iuxta praedictionem. a v. 6. nec fide agnoverunt gratiam Dei in Christo, sed bonis operibus confisi sunt. a v. 14. In III. obiectio de absoluto decreto solvitur. a v. 19. reiecta in Iudaeos causa reiectionis ex prophetis. a v. 26.</para>
   <para style="s1">Dolor Pauli de reiectione Iudaeorum</para>
   <para style="p"><verse style="v" number="1" sid="ROM 9:1" />Veritatem dico in Christo, non mentior, testante mecum conscientia mea in Spiritu Sancto,
 <verse eid="ROM 9:1" /><verse style="v" number="2" sid="ROM 9:2" />quod tristitia mihi sit magna, et indesinens cruciatus cordi meo.
@@ -257,7 +248,6 @@
 <verse eid="ROM 9:32" /><verse style="v" number="33" sid="ROM 9:33" />Sicut scriptum est; ecce pono in Sion lapidem offensionis, et petram scandali. Sed omnis credens in eum, pudore non afficitur.<verse eid="ROM 9:33" /></para>
   <chapter eid="ROM 9" />
   <chapter style="c" number="10" sid="ROM 10" />
-  <para style="cd">Praecedent. Cap. IX. Apostolus causam reiectionis Iudaeorum in ipsos Iudaeos reiecit. Hoc capite quaenam sit ista causa docet, scilicet quod ex ignorantia iustitiam Dei in evangelio non agnoverunt. Partes caput hoc duas habet. In I. ostenditur, quaenam sit ista iustitia Dei non agnita. a v. 1. In II. exponitur, causa, quare non agnoverint eam: scilicet quia non audiverunt, nec crediderunt verbo evangelii praedicato. a v. 14. simulque obiectioni occurritur. a v. 18.</para>
   <para style="s1">Iustitia Dei per fidem et finis legis Christus</para>
   <para style="p"><verse style="v" number="1" sid="ROM 10:1" />Fratres, beneplacitum cordis mei, et precatio ad Deum super Israel est ad salutem.
 <verse eid="ROM 10:1" /><verse style="v" number="2" sid="ROM 10:2" />Testimonium enim do illis, quod zelum Dei habeant, sed non secundum agnitionem;
@@ -283,7 +273,6 @@
   <para style="p"><verse style="v" number="21" sid="ROM 10:21" />De Israel vero dicit: “Tota die extendi manus meas ad populum qui non credit, et contradicit.”<verse eid="ROM 10:21" /></para>
   <chapter eid="ROM 10" />
   <chapter style="c" number="11" sid="ROM 11" />
-  <para style="cd">Docet hoc capite apostolus, reiectionem Iudaeorum adeo non esse absolutae voluntatis et decreti divini, ut etiam in gratiam Dei redire possint: sicut e contrario gentiles ea excidere. Partes quatuor habet. In I. Apostolus probat, Iudaeos non esse absolute reiectos, a v. 1. In II. solvit obiectionem, quasi necessaria fuerit ista reiectio, ut gentiles acceptarentur eorum loco: cum contrarii illatione. a v. 11. In III. docet, quod etiam gentiles non absolute assumti sint, sed reici etiam possint, si in fide et nova eius obedientia non permaneant. a v. 17. In IV. certo etiam Iudaeos reassumtum iri. a v. 25.</para>
   <para style="s1">Iudaei non absolute reiecti et reliquiae gratiae</para>
   <para style="p"><verse style="v" number="1" sid="ROM 11:1" />Dico igitur: Num reprobavit Deus populum suum? Absit! Nam etiam ego Israelita sum, ex semine Abraham, tribus Beniamin.
 <verse eid="ROM 11:1" /><verse style="v" number="2" sid="ROM 11:2" />Non reprobavit Deus populum suum, quem praescivit. Aut, annon scitis in Elia quid dicat scriptura? Quando precatus est Deum contra Israel, dicens:
@@ -321,7 +310,6 @@
   <para style="p"><verse style="v" number="36" sid="ROM 11:36" />Quia ex ipso, et per ipsum, et in ipsum omnia. Ipsi gloria in secula. Amen.<verse eid="ROM 11:36" /></para>
   <chapter eid="ROM 11" />
   <chapter style="c" number="12" sid="ROM 12" />
-  <para style="cd">Postquam docuit apostolus novae obedientiae ex evangelio oriundae necessitatem, ostendit nunc, nunc, qualis esse debeat. Et hoc quidem caput duas habet partes. In I. dicitur, qualis esse erga Deum debeat. a v. 1. In II. Regulae generales, quomodo se quivis in suo officio et statu, inprimis etiam erga inimicos gerere debeat, traduntur. a v. 3.</para>
   <para style="s1">Cultus Deo acceptus et renovatio mentis</para>
   <para style="p"><verse style="v" number="1" sid="ROM 12:1" />Hortor itaque vos, fratres, per miserationes Dei, ut sistatis corpora vestra sacrificium vivum, sanctum, acceptum Deo, <char style="add">nempe</char> vestrum secundum verbum cultum; <verse eid="ROM 12:1" /><verse style="v" number="2" sid="ROM 12:2" />Et ne conformamini mundo huic, sed transformamini renovatione mentis vestrae, ut probetis vos, quaenam voluntas Dei bona, et acceptum, ac perfectum.<verse eid="ROM 12:2" /></para>
   <para style="s1">Regulae vitae christianae et dilectio mutua</para>
@@ -345,7 +333,6 @@
   <para style="p"><verse style="v" number="21" sid="ROM 12:21" />Ne vincitor a malo; sed vince malum per bonum.<verse eid="ROM 12:21" /></para>
   <chapter eid="ROM 12" />
   <chapter style="c" number="13" sid="ROM 13" />
-  <para style="cd">Partes habet tres. I. Quomodo fidelis se gerere debeat erga magistratum. a v. 1. II. Quod nemini secundum legem quicquam debeat, nisi charitatem. a v. 8. III. Quod tempus lucis digna vita observandum sit. a v. 11.</para>
   <para style="s1">Subiectio erga magistratum a Deo ordinatum</para>
   <para style="p"><verse style="v" number="1" sid="ROM 13:1" />Omnis anima potestatibus supereminentibus subdita esto: non enim est potestas, nisi a Deo: sed quae sunt potestates, a Deo ordinatae sunt.
 <verse eid="ROM 13:1" /><verse style="v" number="2" sid="ROM 13:2" />Quare qui se opponit potestati, Dei ordinationi resistit: qui vero resistunt, sibi ipsis iudicium accipient.
@@ -363,7 +350,6 @@
 <verse eid="ROM 13:13" /><verse style="v" number="14" sid="ROM 13:14" />sed induite Dominum Iesum Christum, et carnis providentiam facite, ut <char style="add">tamen id</char> non faciatis ad concupiscentias.<verse eid="ROM 13:14" /></para>
   <chapter eid="ROM 13" />
   <chapter style="c" number="14" sid="ROM 14" />
-  <para style="cd">Partes habet duas. I. Quod infirmi fide assumendi et tolerandi, non iudicandi sint in rebus adiaphoris. a v. 1. II. Quod in iisdem imprudenti usu scandalizandi non sint. a v. 14.</para>
   <para style="s1">Infirmi fide tolerandi et non iudicandi</para>
   <para style="p"><verse style="v" number="1" sid="ROM 14:1" />Infirmum fide accipite, non ad dubitationes cogitationum.
 <verse eid="ROM 14:1" /><verse style="v" number="2" sid="ROM 14:2" />Hic quidem <char style="add">enim</char> credit, comedere <char style="add">posse</char> omnia; infirmus vero olera comedit. <verse eid="ROM 14:2" /><verse style="v" number="3" sid="ROM 14:3" />Qui comedit, non comedentem ne despicito; et qui non comedit, comedentem ne iudicato: Deus enim illum suscepit.
@@ -386,7 +372,6 @@
 <verse eid="ROM 14:22" /><verse style="v" number="23" sid="ROM 14:23" />Qui vero dubitat, si comedat, condemnatur: quia non ex fide <char style="add">facit.</char> Omne autem, quod non ex fide, peccatum est.<verse eid="ROM 14:23" /></para>
   <chapter eid="ROM 14" />
   <chapter style="c" number="15" sid="ROM 15" />
-  <para style="cd">Partes habet quinque,. In I. commendat tolerantiam infirmorum fide exemplo Christi. a v. 1. In II. est votum pro Romanis. a v. 13. In III. causa redditur, quare hactenus ad eos non venerit, sed scripserit potius. a v. 15. In IV. Romanis iter suum hierosolymitanum significat, post quod ad ipsos venturus sit. a v. 25. In V. preces pro se petit. a v. 30.</para>
   <para style="s1">Tolerantia infirmorum exemplo Christi commendata</para>
   <para style="p"><verse style="v" number="1" sid="ROM 15:1" />Debemus vero nos, qui possumus, infirmitates eorum, qui non possunt, portare et non nobis ipsis placere.
 <verse eid="ROM 15:1" /><verse style="v" number="2" sid="ROM 15:2" />Quilibet enim nostrum proximo placeat in bonum in aedificationem;
@@ -426,7 +411,6 @@
 <verse eid="ROM 15:32" /><verse style="v" number="33" sid="ROM 15:33" />Deus vero pacis <char style="add">sit</char> cum omnibus vobis. Amen.<verse eid="ROM 15:33" /></para>
   <chapter eid="ROM 15" />
   <chapter style="c" number="16" sid="ROM 16" />
-  <para style="cd">Partes habet quinque. In I. Apostolus Romanis commendat Phoeben. a v. 1. In II. salutationes transcribit suas ad fideles Romae. a v. 3. In III. hortatur, ut Romani caveant falsos doctores. a v. 17. In IV. aliorum fratrum salutationes subicit, a v. 21. In V. Epistolam concludit voto, et gratiarum actione. a v. 25.</para>
   <para style="s1">Commendatio Phoebes</para>
   <para style="p"><verse style="v" number="1" sid="ROM 16:1" />Commendo vero vobis Phoeben, sororem nostram, quae est diaconissa ecclesiae, quae in Cenchreis,
 <verse eid="ROM 16:1" /><verse style="v" number="2" sid="ROM 16:2" />ut eam suscipiatis in Domino digne sanctis, et adsitis illi, in qua vobis opus habebit re: nam et haec praesto fuit multis, etiamque mihi ipsi.<verse eid="ROM 16:2" /></para>

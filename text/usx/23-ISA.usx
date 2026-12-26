@@ -7,7 +7,6 @@
   <para style="toc3">ISA</para>
   <para style="mt1">ISAIAS</para>
   <chapter style="c" number="1" sid="ISA 1" />
-  <para style="cd">Capitis huius partes quinque sunt. Prima habet titulum libri prophetiarum. v. 1. Altera querelam de corruptissimo populi Iudaici statu. a v. 2. Tertia invitationem ad paenitentiam. v. 10 eam vero non hypocriticam. a v. 11. Sed veram. a v. 16. Quarta impaenitentium descriptionem. a v. 21. Quinta populi per Messiam repurgationem purgationem. a v. 24.</para>
   <para style="s1">Visio Isaiae</para>
   <para style="p"><verse style="v" number="1" sid="ISA 1:1" />Visio Isaiae, filii Amos, quam vidit super Iuda et Ierusalem in diebus Oziae, Ioatham, Achaz, Ezechiae, regum Iudae.<verse eid="ISA 1:1" /></para>
   <para style="s1">Querela de corrupto statu populi</para>
@@ -68,7 +67,6 @@
   <para style="q2" vid="ISA 1:31">ut comburantur ambo simul, nec <char style="add">sit</char> extinguens.<verse eid="ISA 1:31" /></para>
   <chapter eid="ISA 1" />
   <chapter style="c" number="2" sid="ISA 2" />
-  <para style="cd">Partes hoc caput habet duas. Prior est prophetia de adventu Messiae. a v. 1. Posterior, seria Iudaeorum ad Messiam invitatio. a v. 5.</para>
   <para style="s1">Prophetia de adventu Messiae</para>
   <para style="p"><verse style="v" number="1" sid="ISA 2:1" />Verbum, quod vidit Isaias, filius Amos, super Iudam et Ierusalem.<verse eid="ISA 2:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 2:2" />Fiet vero in posterioritate dierum:</para>
@@ -105,7 +103,6 @@
   <para style="q2" vid="ISA 2:22">quanti namque aestimatus ille <char style="add">est?</char><verse eid="ISA 2:22" /></para>
   <chapter eid="ISA 2" />
   <chapter style="c" number="3" sid="ISA 3" />
-  <para style="cd">Propheta in hoc capite vanam Iudaeorum fiduciam destruit, praedictione perditionis omnium eorum, quibus insistebat. Et I. quidem respectu virorum, a v. 1. II. Respectu mulierum. a v. 16.</para>
   <para style="s1">Destructio vanae fiduciae respectu virorum</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 3:1" />Nam ecce Dominus, <char style="nd">Dominus</char> Zebaoth, <char style="add">erit</char> removens ex Ierusalem et ex Iuda baculum et scipionem,</para>
   <para style="q2" vid="ISA 3:1">omnem baculum panis, et omnem baculum aquae,<verse eid="ISA 3:1" /></para>
@@ -145,7 +142,6 @@
   <para style="q1"><verse style="v" number="26" sid="ISA 3:26" />unde eiulabunt et lugebunt ianuae eius, et quae se mundam fecit in terra sedebit.<verse eid="ISA 3:26" /></para>
   <chapter eid="ISA 3" />
   <chapter style="c" number="4" sid="ISA 4" />
-  <para style="cd">Duae huius capitis partes sunt. In priori habetur mulierum israeliticarum (de quibus in cap. praecedenti dictum) frustraneum miseriae remedium, per ambitionem maritorum inhonestam. v. 1. In posteriori pro residuis piis et electis in populo solacium per Messiam. a v. 2.</para>
   <para style="s1">Frustraneum miseriae remedium mulierum</para>
   <para style="p"><verse style="v" number="1" sid="ISA 4:1" />Tum apprehendent septem mulieres virum unum in die illo, dicendo: “Panem nostrum comedemus, et veste nostra induemus nos; tantummodo nominetur nomen tuum super nos, collige <char style="add">modo</char> opprobrium nostrum.”<verse eid="ISA 4:1" /></para>
   <para style="s1">Solacium pro residuis piis per Messiam</para>
@@ -154,7 +150,6 @@
 <verse eid="ISA 4:4" /><verse style="v" number="5" sid="ISA 4:5" />Creabitque <char style="nd">Dominus</char> super omne habitaculum montis Sion, et super convocationes eius, nubem interdiu, ac fumum et splendorem ignis flammae noctu; nam super omni gloria obtegumentum <char style="add">erit:</char> <verse eid="ISA 4:5" /><verse style="v" number="6" sid="ISA 4:6" />et tabernaculum erit in umbram interdiu ab ardore, et in refugium ac in latibulum contra inundationem et contra pluviam.<verse eid="ISA 4:6" /></para>
   <chapter eid="ISA 4" />
   <chapter style="c" number="5" sid="ISA 5" />
-  <para style="cd">Duae sunt capitis huius partes. Prior est prophetae canticum de vinea Messiae parabolicum. a v. 1. Posterior vero, cantici huius parabolici prolixa expositio. a v. 7.</para>
   <para style="s1">Canticum parabolicum de vinea Messiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 5:1" />Cantabo <char style="add">ergo</char> age, dilecto meo, canticum amici mei de vinea eius: Vinea fuit dilecto meo in cornu <char style="add">loci</char> filii olei;<verse eid="ISA 5:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 5:2" />quam circumdedit, et elapidavit eam, et plantavit eam vite nobili, aedificavitque turrim in medio eius, etiamque torcular excidit in ea; expectavitque ut faceret uvas, sed fecit labruscas.<verse eid="ISA 5:2" /></para>
@@ -206,7 +201,6 @@
   <para style="q2" vid="ISA 5:30">unde despiciet in terram: quae, ecce, tenebrae, anxietas <char style="add">est,</char> et lux obtenebrescit in ruinis eius.<verse eid="ISA 5:30" /></para>
   <chapter eid="ISA 5" />
   <chapter style="c" number="6" sid="ISA 6" />
-  <para style="cd">Partes hoc caput tres habet. Quarum prima habet exhibitam prophetae visionem. a v. 1. Altera incussum prophetae terrorem. a v. 5. Tertia datum prophetae a <char style="nd">Domino</char> mandatum. a v. 8.</para>
   <para style="s1">Visio Domini in templo</para>
   <para style="p"><verse style="v" number="1" sid="ISA 6:1" />In anno, quo mortuus est rex Ozias, vidi Dominum, sedentem super throno alto et elato; ut fimbriae eius implentes <char style="add">essent</char> templum. <verse eid="ISA 6:1" /><verse style="v" number="2" sid="ISA 6:2" />Seraphim stantes <char style="add">erant</char> desuper illo; senae alae unicuique: duabus tegebat facies suas, et duabus tegebat pedes suos, et duabus volabat. <verse eid="ISA 6:2" /><verse style="v" number="3" sid="ISA 6:3" />Clamavit autem hic ad illum, dixitque: “Sanctus, sanctus, sanctus <char style="nd">Dominus</char> Zebaoth; plenitudo omnis terrae <char style="add">est</char> gloria eius.”<verse eid="ISA 6:3" /></para>
   <para style="p"><verse style="v" number="4" sid="ISA 6:4" />Commoti vero sunt postes liminum a voce clamantis, et domus impleta est fumo.<verse eid="ISA 6:4" /></para>
@@ -223,7 +217,6 @@
   <para style="q2" vid="ISA 6:13"><char style="add">ita tantum supererit</char> stirps eius <char style="add">terrae,</char> semen <char style="add">scilicet</char> sanctitatis.”<verse eid="ISA 6:13" /></para>
   <chapter eid="ISA 6" />
   <chapter style="c" number="7" sid="ISA 7" />
-  <para style="cd">Capitis huius duae sunt partes. Prior habet regis Achaz in Ierusalem obsessi consolationem. ubi (1) historica belli narratio. v. 1. 2. (2) ipsa ad Achaz consolatio. a v. 3. Posterior habet regis Achaz Domino non credentis redargutionem: factam (1) per signi oblationem. a v. 10. (2) per signi propositionem et expositionem. a v. 14.</para>
   <para style="s1">Obsidio Ierusalem a Syria et Ephraim</para>
   <para style="p"><verse style="v" number="1" sid="ISA 7:1" />Caeterum factum est in diebus Achaz, filii Ioatham, filii Oziae, regis Iudae: ascendit Rasin, rex Syriae, et Phacee, filius Romeliae, rex Israel, Ierusalem, in bellum contra hanc; sed non valuit expugnare eam.
 <verse eid="ISA 7:1" /><verse style="v" number="2" sid="ISA 7:2" />Nuntiatum autem est domui David, dicendo: “Acquiescit Syria super Ephraim.” Unde titubavit cor eius, et cor populi eius, sicut titubant arbores sylvae coram vento.<verse eid="ISA 7:2" /></para>
@@ -246,7 +239,6 @@
   <para style="p"><verse style="v" number="23" sid="ISA 7:23" />Fiet etiam in die illa: erit omnis locus, in quo fuerint mille vites pro mille <char style="add">siclis</char> argenti, erit <char style="add">inquam</char> in senticetum et vepretum. <verse eid="ISA 7:23" /><verse style="v" number="24" sid="ISA 7:24" />Cum telis et cum arcu veniet eo <char style="add">vir:</char> quia senticetum et vepretum erit omnis terra. <verse eid="ISA 7:24" /><verse style="v" number="25" sid="ISA 7:25" />Contra omnes montes, qui sarculo sarrientur, <char style="add">quod attinet:</char> non veniet eo timor senticeti et vepreti; sed erit missio bovis, et calcatio ovis.<verse eid="ISA 7:25" /></para>
   <chapter eid="ISA 7" />
   <chapter style="c" number="8" sid="ISA 8" />
-  <para style="cd">Duplex in hoc capite prophetia. Prior praedicit interitum Damasci, et depraedationem regni israelitici, confirmatam novo signo, nomine filii prophetae. a v. 1. Posterior continet (1) comminationem divinam contra totum populum israeliticum. a v. 5. (2) consolationem divinam pro piis in populo. a v. 11.</para>
   <para style="s1">Signum Mahersalalhasbaz et ruina Damasci</para>
   <para style="p"><verse style="v" number="1" sid="ISA 8:1" />Praeterea dixit <char style="nd">Dominus</char> ad me: “Sume tibi volumen grande, et scribe super illud stylo hominis: Mahersalalhasbaz <char style="add">ad festinandum praedam festinavit, praedatus est.”</char> <verse eid="ISA 8:1" /><verse style="v" number="2" sid="ISA 8:2" />In testimonium autem vocabo mihi testes fideles, Uriam, sacerdotem, et Zachariam, filium Iabarachiae.<verse eid="ISA 8:2" /></para>
   <para style="p"><verse style="v" number="3" sid="ISA 8:3" />Quare accessi ad prophetissam: quae concepit, et peperit filium. Tum dixit <char style="nd">Dominus</char> ad me: “Voca nomen eius, Mahersalalhasbaz <char style="add">ad festinandum praedam festinavit, praedatus est,</char> <verse eid="ISA 8:3" /><verse style="v" number="4" sid="ISA 8:4" />Nam priusquam noverit puer vocare: ‘Pater mi,’ et ‘mater mea’; auferetur robur Damasci, et praeda Samariae ante regem Assur.”<verse eid="ISA 8:4" /></para>
@@ -261,7 +253,6 @@
   <para style="p"><verse style="v" number="19" sid="ISA 8:19" />Quando vero dixerint ad vos: “Quaerite pythones, et hariolos, sibilantes et mussitantes”: <char style="add">respondeo;</char> “annon populus Deum suum quaeret? pro vivisne mortuos? <verse eid="ISA 8:19" /><verse style="v" number="20" sid="ISA 8:20" /><char style="add">Quare</char> legem, et testimonium <char style="add">quaeret;</char> quod si non dixerint iuxta verbum hoc; profecto non <char style="add">erit</char> ulli aurora.” <verse eid="ISA 8:20" /><verse style="v" number="21" sid="ISA 8:21" />Nam <char style="add">qui</char> transibit eam <char style="add">legem,</char> perplexus et famelicus <char style="add">erit:</char> fietque; cum esuriverit, indignabitur, et maledicet regi suo, et diis suis, suspicietque <char style="add">in ira</char> sursum. <verse eid="ISA 8:21" /><verse style="v" number="22" sid="ISA 8:22" />Ad terram etiam spectabit; sed, ecce, angustia, et caligo, obscuratus <char style="add">enim erit</char> angustia, et caligine impulsus.<verse eid="ISA 8:22" /></para>
   <chapter eid="ISA 8" />
   <chapter style="c" number="9" sid="ISA 9" />
-  <para style="cd">Huius iterum capitis duae partes sunt. In priori continuatur prophetia. v. 5. super cap. IIX. inchoata: ita ut exponatur ratio eius, quod ibi dictum, leviorem fore poenam quarundam israel tribuum, quam Iuda. Idque (1) obscurius. a v. 1. (2) clarius. a v. 5. In posteriori vero incipit prophetica comminatio, et repetita malorum futurorum praedictio. a v 7.</para>
   <para style="s1">Lux magna Galilaeae promissa</para>
   <para style="p"><verse style="v" number="1" sid="ISA 9:1" />Non enim <char style="add">erit quid</char> obscuratum ei, cui angustatum fuit iuxta tempus prius; <char style="add">sed</char> alleviabit in terra Zabulon, et in terra Nephthali: at posteriori <char style="add">tempore</char> aggravabit versus mare, <char style="add">terrae</char> trans Iordanem, Galilaeae gentium.<verse eid="ISA 9:1" /></para>
   <para style="p"><verse style="v" number="2" sid="ISA 9:2" />Populus hic <char style="add">enim</char> ambulantes in tenebris, viderunt lucem magnam: <char style="add">et quod ad</char> habitantes in terra umbrae mortis, lux effulsit super eos.<verse eid="ISA 9:2" /></para>
@@ -293,7 +284,6 @@
   <para style="q1"><verse style="v" number="21" sid="ISA 9:21" />Manasse <char style="add">nimirum</char> Ephraim, et Ephraim Manassen; una <char style="add">enim</char> illi <char style="add">sunt</char> contra Iudam. <char style="add">Sed tamen</char> per omne hoc non revertetur ira eius, sed adhuc manus eius extensa <char style="add">est.</char><verse eid="ISA 9:21" /></para>
   <chapter eid="ISA 9" />
   <chapter style="c" number="10" sid="ISA 10" />
-  <para style="cd">Capitis huius partes tres sunt. Prima continuat comminationem israel factam. a v. 1. Secunda continet vindictam divinam de Assyriis ob israel crudeliter oppressum. a v 5. Tertia habet consolationem israel et Iacob. a v. 20.</para>
   <para style="s1">Vae iniustis iudicibus</para>
   <para style="p"><verse style="v" number="1" sid="ISA 10:1" />Vae statuentibus statuta iniquitatis, et scribentibus, <char style="add">qui</char> molestiam scripserunt, <verse eid="ISA 10:1" /><verse style="v" number="2" sid="ISA 10:2" />ad declinandum a iudicio pauperes, et ad rapiendum iudicium miserorum populi mei; ut sint viduae spolium eorum, et pupillos depraedentur!
 <verse eid="ISA 10:2" /><verse style="v" number="3" sid="ISA 10:3" />Quid vero facietis diei visitationis, et devastationi, <char style="add">quae</char> e longinquo veniet? Ad quem fugietis pro auxilio? Et ubi deponetis gloriam vestram?<verse eid="ISA 10:3" /></para>
@@ -315,7 +305,6 @@
   <para style="p"><verse style="v" number="33" sid="ISA 10:33" />Ecce Dominus, <char style="nd">Dominus</char> Zebaoth, collucabit ramum cum violentia; et altistatura excindentur, et excelsi humiliabuntur; <verse eid="ISA 10:33" /><verse style="v" number="34" sid="ISA 10:34" />excidet etiam implexa silvae ferro, ac Libanus per magnificum cadet.<verse eid="ISA 10:34" /></para>
   <chapter eid="ISA 10" />
   <chapter style="c" number="11" sid="ISA 11" />
-  <para style="cd">Partes hoc caput habet duas. I. Habet descriptionem Messiae egregiam. a v 1. tum ratione personae. v. 1. 2. tum ratione officii. v. 3. 4. II. Vaticinatur de congregatione ecclesiae. a v. 6.</para>
   <para style="s1">Descriptio personae Messiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 11:1" />Postea tamen exibit virga de trunco Isai, et surculus e radicibus eius fructum feret;<verse eid="ISA 11:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 11:2" />quiescet enim super eo spiritus <char style="nd">Domini</char>: spiritus sapientiae et intelligentiae, spiritus consilii et virtutis, spiritus scientiae et timoris <char style="nd">Domini</char>;<verse eid="ISA 11:2" /></para>
@@ -339,13 +328,11 @@
 <verse eid="ISA 11:13" /><verse style="v" number="14" sid="ISA 11:14" />Sed involabunt in humerum Philisthinorum versus mare; una depraedabuntur filios orientis: Edom et Moab <char style="add">erunt</char> emissio manus eorum, et filii Ammon obedientia eorum. <verse eid="ISA 11:14" /><verse style="v" number="15" sid="ISA 11:15" />Contra devovebit <char style="nd">Dominus</char> linguam maris Aegypti, et agitabit manum suam super fluvium <char style="add">Euphraten</char> cum vehementia spiritus sui: percutietque eum in septem rivos, ut viam faciat <char style="add">transeundi</char> cum calceis. <verse eid="ISA 11:15" /><verse style="v" number="16" sid="ISA 11:16" />Tum erit semita reliquiis populi eius, quae residuae erunt ab Assur, quemadmodum fuit Israel in die, cum ascenderet e terra Aegypti.<verse eid="ISA 11:16" /></para>
   <chapter eid="ISA 11" />
   <chapter style="c" number="12" sid="ISA 12" />
-  <para style="cd">Breve hoc caput duas habet partes. I. Prophetae de cantico Sion praedictionem. v. 1. 3. 4. II. Ipsum canticum: quod est gratiarum actio. v. 1. 2. 4. 5. 6.</para>
   <para style="s1">Canticum Sion et gratiarum actio</para>
   <para style="p"><verse style="v" number="1" sid="ISA 12:1" />Dices itaque in die illo: “Confitebor tibi, <char style="nd">Domine</char>, quod succensuisti mihi; reversa <char style="add">tamen</char> est ira tua, et consolatus es me. <verse eid="ISA 12:1" /><verse style="v" number="2" sid="ISA 12:2" />Ecce, Deus salutis meae <char style="add">es; ideo</char> confidam, et non timebo: quia robur meum, et canticum <char style="add">meum</char> Iah <char style="nd">Dominus</char>; fuit enim mihi in salutem.” <verse eid="ISA 12:2" /><verse style="v" number="3" sid="ISA 12:3" />Tum haurietis aquas cum laetitia de fontibus salutis.
 <verse eid="ISA 12:3" /><verse style="v" number="4" sid="ISA 12:4" />Et dicetis in die illo: “Confitemini <char style="nd">Domino</char>, invocate nomen eius, nota facite in populis opera eius; commemorate, quod exaltatum sit nomen eius. <verse eid="ISA 12:4" /><verse style="v" number="5" sid="ISA 12:5" />Cantate <char style="nd">Domino</char>, quia magnificentiam fecit; notum factum hoc in omni terra. <verse eid="ISA 12:5" /><verse style="v" number="6" sid="ISA 12:6" />Exclama et iubila, habitatrix Sion; quia magnus <char style="add">est</char> in medio tui Sanctus Israel.”<verse eid="ISA 12:6" /></para>
   <chapter eid="ISA 12" />
   <chapter style="c" number="13" sid="ISA 13" />
-  <para style="cd">Capitis huius (quod est prophetia contra Babylonem,) partes duae sunt. Quarum I. est, hostium contra Babylonem adventus a v. 1. Ubi (1) divinum de adventu decretum. v. 3. (2) hostium praeparatio. v. 2. (3) ipse hostium adventus. a v. 4. (4) Babyloniorum consternatio. v. 7. 8. II. Babylonis per hostes devastatio. a v. 9.</para>
   <para style="s1">Adventus hostium contra Babylonem</para>
   <para style="p"><verse style="v" number="1" sid="ISA 13:1" />Onus Babylonis, quod vidit Isaias, filius Amos.<verse eid="ISA 13:1" /></para>
   <para style="p"><verse style="v" number="2" sid="ISA 13:2" />Super monte eminente tollite signum, extollite vocem illis, agitate manum, ut veniant portae principum.<verse eid="ISA 13:2" /></para>
@@ -363,7 +350,6 @@
 <verse eid="ISA 13:21" /><verse style="v" number="22" sid="ISA 13:22" />Respondeant etiam Iim in palatiis eius, et dracones in palatiis deliciarum. Propinquum autem <char style="add">est</char> tempus eius, ut veniat, et dies eius non extrahentur.<verse eid="ISA 13:22" /></para>
   <chapter eid="ISA 13" />
   <chapter style="c" number="14" sid="ISA 14" />
-  <para style="cd">Agit adhuc hoc caput, de interitu et vastatione Babylonis. Praecipue partes eius facimus tres. I. Est promissio populo Iudaico facta, de liberatione eius e captivitate Babylonica. a v. 1. II. Habet motus animorum varios super excidio Babylonis: tum in populo Iudaico. a v. 3. tum in inferno. a v 9. III. Complectitur prophetiae de Babylon repetitionem, variato stylo. a v. 12.</para>
   <para style="s1">Promissio de liberatione e captivitate Babylonica</para>
   <para style="p"><verse style="v" number="1" sid="ISA 14:1" />Nam miserebitur <char style="nd">Dominus</char> Iacob, et eliget denuo Israel, ut ponat eos super terram eorum: ubi adhaerebit peregrinus eis, et adiungent se ad domum Iacob. <verse eid="ISA 14:1" /><verse style="v" number="2" sid="ISA 14:2" />Accipient enim eos populi, et deducent eos ad locum suum; in hereditatem autem tenebunt illos domus Israel super terra <char style="nd">Domini</char>, in servos et in ancillas: ita ut sint captivantes captivantes ipsos, dominenturque exactoribus suis.<verse eid="ISA 14:2" /></para>
   <para style="s1">Gaudium populi Iudaici super excidio Babylonis</para>
@@ -387,7 +373,6 @@
 <verse eid="ISA 14:30" /><verse style="v" number="31" sid="ISA 14:31" />Eiula <char style="add">ergo</char> porta, clama urbs! Liquefacta est Philisthaea; tu <char style="add">inquam</char> tota; quia a septentrione fumus venit, nec <char style="add">est</char> solitarius in conventibus eius.” <verse eid="ISA 14:31" /><verse style="v" number="32" sid="ISA 14:32" />Quid tum respondebit <char style="add">respondebunt</char> legati gentis? <char style="add">Hoc;</char> “quod <char style="nd">Dominus</char> fundavit Sion, et in ea sperabunt miseri populi eius.”<verse eid="ISA 14:32" /></para>
   <chapter eid="ISA 14" />
   <chapter style="c" number="15" sid="ISA 15" />
-  <para style="cd">Habet hoc caput prophetiam contra Philisthaea.</para>
   <para style="s1">Prophetia contra Moab</para>
   <para style="p"><verse style="v" number="1" sid="ISA 15:1" />Onus Moab. Utique noctu vastata est Ar, Moab excisus est; utique noctu vastata est Cir Moab, <char style="add">et</char> excisa est. <verse eid="ISA 15:1" /><verse style="v" number="2" sid="ISA 15:2" />Ascendit Baith, et Dibon <char style="add">in</char> excelsa ad fletum; super Nabo, et super Medaba Moab eiulabit: in omnibus capitibus eius <char style="add">est</char> calvities, omnis barba rasa. <verse eid="ISA 15:2" /><verse style="v" number="3" sid="ISA 15:3" />In plateis eius accinxerunt saccum; super tectis eius, et in plateis eius totus eiulabit, descendens in fletum.
 <verse eid="ISA 15:3" /><verse style="v" number="4" sid="ISA 15:4" />Et clamavit Hesebon, et Eleale, usque ad Iasa audita est vox eorum. Propterea armati Moab vociferabuntur; anima eius aegra erit sibi.
@@ -396,7 +381,6 @@
 <verse eid="ISA 15:6" /><verse style="v" number="7" sid="ISA 15:7" />Propterea abundans <char style="add">quod</char> fecit, et depositum eorum, super torrentem salicum asportabunt ea. <verse eid="ISA 15:7" /><verse style="v" number="8" sid="ISA 15:8" />Nam circumdedit clamor terminum Moab; usque ad Eglaim <char style="add">est</char> eiulatus eius, et <char style="add">usque ad</char> Beer Elim eiulatus eius. <verse eid="ISA 15:8" /><verse style="v" number="9" sid="ISA 15:9" />Quia aquae Dimon plenae sunt sanguinis: Dimon enim ponam additamenta <char style="add">malorum; scilicet</char> evasioni Moab leonem, et reliquiis terrae.<verse eid="ISA 15:9" /></para>
   <chapter eid="ISA 15" />
   <chapter style="c" number="16" sid="ISA 16" />
-  <para style="cd">Prophetiam caput hoc habet contra Moabitas. Partes eius duae sunt. In I. est futurorum malorum gravitas et super ea planctus. a v. 1. In II. futurorum malorum immutabilitas. a v. 10.</para>
   <para style="s1">Gravitas malorum Moab et planctus</para>
   <para style="p"><verse style="v" number="1" sid="ISA 16:1" />Mittite agnum dominatoris terrae de petra versus desertum, ad montem filiae Sion.
 <verse eid="ISA 16:1" /><verse style="v" number="2" sid="ISA 16:2" />Erit enim: sicut avis vagabunda, nidus emissus erunt filiae Moab, <char style="add">ad</char> transitus, <char style="add">qui</char> Arnon. <verse eid="ISA 16:2" /><verse style="v" number="3" sid="ISA 16:3" />Proferte consilium, facite iudicium; pone sicut noctem umbram tuam in medio meridiei; absconde expulsos, vagum ne revela.<verse eid="ISA 16:3" /></para>
@@ -410,7 +394,6 @@
 <verse eid="ISA 16:12" /><verse style="v" number="13" sid="ISA 16:13" />Hoc <char style="add">est</char> verbum, quod locutus est <char style="nd">Dominus</char> super Moab tunc. <verse eid="ISA 16:13" /><verse style="v" number="14" sid="ISA 16:14" />Nunc autem locutus est <char style="nd">Dominus</char>, dicendo: “Intra tres annos, quales anni mercenarii, evilescet gloria Moab in omni multitudine magna; residuum autem <char style="add">eius erit</char> parum paululum, non validum.”<verse eid="ISA 16:14" /></para>
   <chapter eid="ISA 16" />
   <chapter style="c" number="17" sid="ISA 17" />
-  <para style="cd">Capitis huius sunt tres partes, I. Habet prophetiam contra Damasci regnum. a v. 1. II. Contra regnum israel. a v. 3. III. Contra Assyrium. a v. 12.</para>
   <para style="s1">Prophetia contra regnum Damasci</para>
   <para style="p"><verse style="v" number="1" sid="ISA 17:1" />Onus Damasci: “Ecce Damascus reiecta est, ut non sit urbs, sed facta est acervus ruinae.
 <verse eid="ISA 17:1" /><verse style="v" number="2" sid="ISA 17:2" />Derelictae <char style="add">sunt</char> urbes Aroer, <char style="add">et</char> gregibus erunt, qui cubabunt <char style="add">ibi,</char> nec <char style="add">erit</char> exterrens.<verse eid="ISA 17:2" /></para>
@@ -424,7 +407,6 @@
   <para style="p"><verse style="v" number="12" sid="ISA 17:12" />Heu! Tumultum populorum multorum; sicut tumultuantur maria, tumultuabuntur; et strepitum gentium <char style="add">quod attinet;</char> iuxta strepitum aquarum multarum perstrepent. <verse eid="ISA 17:12" /><verse style="v" number="13" sid="ISA 17:13" />Populi, <char style="add">inquam</char> iuxta <char style="add">quidem</char> strepitum aquarum multarum perstrepent; sed increpabit eum, ut fugiat e longinquo; patiaturque persecutionem sicut gluma montium coram vento, et sicut stipula coram procella. <verse eid="ISA 17:13" /><verse style="v" number="14" sid="ISA 17:14" />Circa tempus vesperae, ecce, terror; antequam <char style="add">autem fiat</char> mane, non est <char style="add">amplius.</char> Haec pars depraedantium nos, et fors spoliantium nos.<verse eid="ISA 17:14" /></para>
   <chapter eid="ISA 17" />
   <chapter style="c" number="18" sid="ISA 18" />
-  <para style="cd">Partes hoc caput habet duas. I. Habet gentis Aethiopicae calamitatem. a v. 1. II. Genti Aethiopicae promissam felicitatem. v. ult.</para>
   <para style="s1">Calamitas gentis Aethiopicae</para>
   <para style="p"><verse style="v" number="1" sid="ISA 18:1" />Vae terrae inumbranti alis, quae <char style="add">est</char> trans flumina Chusi! <verse eid="ISA 18:1" /><verse style="v" number="2" sid="ISA 18:2" />Qui <char style="add">rex</char> mittit in mari legatos, et in vasis iunci super faciebus aquarum: “Ite, legati celeres, ad gentem distractam, et expilatam, ad populum terribilem, ex <char style="add">quo</char> ille <char style="add">fuit</char> et deinceps: gentem delineatam et conculcatam, cuius terram depraedati sunt fluvii.” <verse eid="ISA 18:2" /><verse style="v" number="3" sid="ISA 18:3" />Omnes habitatores orbis, et incolae terrae, quando tolletur signum montium, aspicite, et cum clangitur buccina, audite.<verse eid="ISA 18:3" /></para>
   <para style="p"><verse style="v" number="4" sid="ISA 18:4" />Nam sic dixit <char style="nd">Dominus</char> ad me: “Quiescam, et spectabo in habitaculo meo, sicut aestus serenus super luce, sicut nubes roris, cum calet messis.” <verse eid="ISA 18:4" /><verse style="v" number="5" sid="ISA 18:5" />Ante enim messem <char style="add">erit, sicut</char> cum consummatus est flos, et uva maturescens erit <char style="add">sicut</char> flos: excindetque flagella cultris putatoriis, et propagines removebit, amputabit; <verse eid="ISA 18:5" /><verse style="v" number="6" sid="ISA 18:6" /><char style="add">tum</char> relinquentur simul avi montium, et bestiae terrae: sed abominabuntur eum avis, et omnis bestia terrae eum contemnet.<verse eid="ISA 18:6" /></para>
@@ -432,7 +414,6 @@
   <para style="p"><verse style="v" number="7" sid="ISA 18:7" />In tempore illo adducetur munus <char style="nd">Domino</char> Zebaoth, <char style="add">nimirum</char> populus distractus et expilatus, et de populo <char style="add">isto</char> terribili, ex <char style="add">quo</char> ille <char style="add">fuit</char> et deinceps, gens <char style="add">inquam</char> delineata et conculcata, cuius terram depraedati sunt fluvii, ad locum nominis <char style="nd">Domini</char> Zebaoth, montem Sion.<verse eid="ISA 18:7" /></para>
   <chapter eid="ISA 18" />
   <chapter style="c" number="19" sid="ISA 19" />
-  <para style="cd">Prophetia haec contra Aegyptum partes habet duas. Quarum I. est Aegyptus humilianda. Cuius notandus (1) motus. v. 1. 2. 3. 4. (2) marcor. a v. 5. (3) maeror. a v. 8. (4) stupor. a v. 11. II. Aegyptus exaltanda: tum conversione ad Deum et Messiam. a v. 18. tum congregatione ad ecclesiam. a v. 23.</para>
   <para style="s1">Motus et humiliatio Aegypti</para>
   <para style="p"><verse style="v" number="1" sid="ISA 19:1" />Onus Aegypti. Ecce, <char style="nd">Dominus</char> <char style="add">est</char> equitans super nube levi, et venit <char style="add">in</char> Aegyptum: unde commovebuntur idola Aegypti coram eo, et cor Aegyptii liquefiet in medio ipsius. <verse eid="ISA 19:1" /><verse style="v" number="2" sid="ISA 19:2" />“Commiscebo enim Aegyptum cum Aegypto, ut pugnent vir contra fratrem suum, et vir contra socium suum, urbs contra urbem, regnum contra regnum.
 <verse eid="ISA 19:2" /><verse style="v" number="3" sid="ISA 19:3" />Et exhaurietur spiritus Aegypti in medio ipsius, consiliumque eius absorbebo: quaerent quidem idola, et praestigiatores, et pythones, et hariolos.
@@ -457,7 +438,6 @@
 <verse eid="ISA 19:24" /><verse style="v" number="25" sid="ISA 19:25" />Cui benedicet <char style="nd">Dominus</char> Zebaoth, dicendo: “Benedictus populum meus, Aegyptus; et opus manuum mearum Assur; et haereditas mea Israel.”<verse eid="ISA 19:25" /></para>
   <chapter eid="ISA 19" />
   <chapter style="c" number="20" sid="ISA 20" />
-  <para style="cd">Continet hoc caput prophetiam contra Aegyptum et Chus seu Aethiopiam: partesque habet duas. In I. habetur typus propheticus. v. 1. 2. In II. typi istius expositio. a v. 3.</para>
   <para style="s1">Typus propheticus Isaiae nudi</para>
   <para style="p"><verse style="v" number="1" sid="ISA 20:1" />In anno, quo venit Tharthan Azotum, cum mitteret eum Sargon, rex Assur, pugnavitque contra Azotum, ac cepit eam;
 <verse eid="ISA 20:1" /><verse style="v" number="2" sid="ISA 20:2" />In tempore <char style="add">inquam</char> illo locutus est <char style="nd">Dominus</char> per manum Isaiae, filii Amos, dicendo: “Abi, et dissolve saccum desuper lumbis tuis, et calceum tuum exues desuper pede tuo.” Et fecit sic, eundo nudus et discalceatus.<verse eid="ISA 20:2" /></para>
@@ -466,7 +446,6 @@
 <verse eid="ISA 20:4" /><verse style="v" number="5" sid="ISA 20:5" />Tum consternabuntur, et erubescent <char style="add">confoederati</char> ob Chus, expectationem ipsorum, et ob Aegyptum, decus ipsorum. <verse eid="ISA 20:5" /><verse style="v" number="6" sid="ISA 20:6" />Dicetque habitator insulae huius in die illa: ‘Ecce, sic <char style="add">est</char> expectatio nostra, quo fugimus in auxilium, ut eriperemur coram rege Assur: quomodo ergo liberabimur nos?’ ”<verse eid="ISA 20:6" /></para>
   <chapter eid="ISA 20" />
   <chapter style="c" number="21" sid="ISA 21" />
-  <para style="cd">Hoc caput de diversis populis agit: habetque partes tres. I. Est prophetia contra Babylon. a v. 1. II. Prophetia contra Duma seu Idumaeam. a v. 11. 12. III. Prophetia contra Arabiam. a v. 13.</para>
   <para style="s1">Prophetia contra Babylonem</para>
   <para style="p"><verse style="v" number="1" sid="ISA 21:1" />Onus deserti maris: <char style="add">quod,</char> sicut turbines in meridie ad transeundum; e deserto venit, <char style="add">hoc est</char> e terra terribili. <verse eid="ISA 21:1" /><verse style="v" number="2" sid="ISA 21:2" />Visio dura indicata est mihi: <char style="add">nimirum, quia</char> perfidus iste <char style="add">est</char> perfide agens, et vastator iste <char style="add">est</char> vastans. “Ascende <char style="add">igitur</char> Elam; obside Madai: <char style="add">nam</char> omnem gemitum eius cessare faciam.” <verse eid="ISA 21:2" /><verse style="v" number="3" sid="ISA 21:3" />Propterea <char style="add">inquit Babylon</char> impleti sunt lumbi mei dolore magno, dolores apprehenderunt me, sicut dolores parturientis: corruptus sum, ut non audiam; perturbatus sum, ut non videam. <verse eid="ISA 21:3" /><verse style="v" number="4" sid="ISA 21:4" />Aberravit cor meum; terror consternavit me: <char style="add">nam</char> crepusculum desiderii mei posuit mihi in trepidationem. <verse eid="ISA 21:4" /><verse style="v" number="5" sid="ISA 21:5" />Disponere mensam, speculari speculationem, comedere, bibere <char style="add">cessate;</char> surgite <char style="add">contra</char> principes, ungite scutum. <verse eid="ISA 21:5" /><verse style="v" number="6" sid="ISA 21:6" />Nam sic dixit ad me Dominus: “Abi, constitue speculatorem; qui spectet <char style="add">et</char> nuntiet. <verse eid="ISA 21:6" /><verse style="v" number="7" sid="ISA 21:7" />Vidit ergo currum, par equitum, currum asini, currum cameli; et auscultavit auscultationem; <char style="add">ubi</char> magna <char style="add">fuit</char> auscultatio <char style="add">hoc est sonus.</char> <verse eid="ISA 21:7" /><verse style="v" number="8" sid="ISA 21:8" />Clamavit enim <char style="add">sicut</char> leo: ‘Super specula, Domine, ego <char style="add">sum</char> stans iugiter interdiu; et super custodia mea ego constitutus omnibus noctibus. <verse eid="ISA 21:8" /><verse style="v" number="9" sid="ISA 21:9" />Tum vero ecce, venit currus viri, par equitum.’ ” responditque <char style="add">Dominus,</char> et dixit: “Cecidit, cecidit Babylon, et omnia sculptilia deorum eius confregit in terram.”<verse eid="ISA 21:9" /></para>
   <para style="p"><verse style="v" number="10" sid="ISA 21:10" />O tritura mea, et fili areae meae! Quae audivi a cum <char style="nd">Domino</char> Zebaoth, Deo Israel, indicavi vobis.<verse eid="ISA 21:10" /></para>
@@ -479,7 +458,6 @@
 <verse eid="ISA 21:15" /><verse style="v" number="16" sid="ISA 21:16" />Sic namque dixit Dominus ad me: “Intra annum, iuxta annos mercenarii, consumetur omnis gloria Cedar <char style="add">Arabiae;</char> <verse eid="ISA 21:16" /><verse style="v" number="17" sid="ISA 21:17" />Et reliquiae numeri arcus fortium filiorum Cedar paucae erunt: nam <char style="nd">Dominus</char>, Deus Israel locutus est.”<verse eid="ISA 21:17" /></para>
   <chapter eid="ISA 21" />
   <chapter style="c" number="22" sid="ISA 22" />
-  <para style="cd">Partes huius capitis duae sunt. I. Habet prophetiam universalem contra vallem visionis. a v. 1. II. Prophetiam particularem contra vallis visionis principem, Sobnam. a v. 15.</para>
   <para style="s1">Prophetia contra vallem visionis</para>
   <para style="p"><verse style="v" number="1" sid="ISA 22:1" />Onus vallis visionis. Quid tibi hic, quod ascendisti universa in tecta,
 <verse eid="ISA 22:1" /><verse style="v" number="2" sid="ISA 22:2" />O tumultibus plena, urbs tumultuans, civitas hilaris! Nec <char style="add">tamen</char> confossi tui <char style="add">sunt</char> confossi gladio, neque occisi bello. <verse eid="ISA 22:2" /><verse style="v" number="3" sid="ISA 22:3" /><char style="add">Sed</char> cuncti dominatores tui vagantur una, prae arcu vincti sunt: omnes, qui inventi sunt in te, vincti sunt una; a longinquo fugerunt. <verse eid="ISA 22:3" /><verse style="v" number="4" sid="ISA 22:4" />Propterea dixi: “Respicite a me, <char style="add">ut</char> amare me geram in fletu: ne instetis ad consolandum me, ob vastationem filiae populi mei.”<verse eid="ISA 22:4" /></para>
@@ -494,7 +472,6 @@
 <verse eid="ISA 22:21" /><verse style="v" number="22" sid="ISA 22:22" />Dabo etiam <char style="add">illi</char> clavem domus David super humerum ipsius; ut aperiat, et non <char style="add">sit</char> claudens; et claudat, nec <char style="add">sit</char> aperiens. <verse eid="ISA 22:22" /><verse style="v" number="23" sid="ISA 22:23" />Imo figam eum <char style="add">sicut</char> clavum in loco fideli, ut sit in thronum gloriae domui patris ipsius. <verse eid="ISA 22:23" /><verse style="v" number="24" sid="ISA 22:24" />Super quo suspendant omnem gloriam domus patris ipsius, filiorum et nepotum, <char style="add">quin</char> omnia vasa parvuli, de vasis craterum usque ad omnia vasa nabliorum. <verse eid="ISA 22:24" /><verse style="v" number="25" sid="ISA 22:25" />In die illo (dictum est <char style="nd">Domini</char> Zebaoth) recedet <char style="add">tandem</char> clavus hic fixus in loco fideli; cumque excidetur et cadet, excindetur etiam onus, quod super eo <char style="add">pependit:</char> nam <char style="nd">Dominus</char> locutus est.”<verse eid="ISA 22:25" /></para>
   <chapter eid="ISA 22" />
   <chapter style="c" number="23" sid="ISA 23" />
-  <para style="cd">Capitis huius partes duae sunt. I. Habet Tyri vastationem. a v. 1. II. vero Tyri restitutionem. a v. 15.</para>
   <para style="s1">Vastatio Tyri</para>
   <para style="p"><verse style="v" number="1" sid="ISA 23:1" />Onus Tyri. Eiulate, naves Tharsis, quia devastata est <char style="add">Tyrus,</char> ut non sit <char style="add">illi</char> domus, nec intret quisquam: e terra Cetthim manifeste veniet <char style="add">hoc</char> illis. <verse eid="ISA 23:1" /><verse style="v" number="2" sid="ISA 23:2" />Silent habitatores insulae; <char style="add">silet</char> mercator Sidonis, <char style="add">et</char> transiens mare, <char style="add">qui</char> impleverunt te. <verse eid="ISA 23:2" /><verse style="v" number="3" sid="ISA 23:3" />Et per aquas multas semen Sihor, <char style="add">et</char> messis Nili <char style="add">erant</char> proventus illius, ut esset mercatura gentium. <verse eid="ISA 23:3" /><verse style="v" number="4" sid="ISA 23:4" />Erubesce, Sidon: dixit enim mare, <char style="add">et</char> munimentum maris, dicendo: “Non parturivi, et non peperi, et non educavi iuvenes, <char style="add">nec</char> adolescere feci virgines.” <verse eid="ISA 23:4" /><verse style="v" number="5" sid="ISA 23:5" />Cum fama Aegypto <char style="add">venerit:</char> dolore corripientur; sicut ad famam Tyri. <verse eid="ISA 23:5" /><verse style="v" number="6" sid="ISA 23:6" />Transite in Tharsis: eiulate, habitatores insulae.
 <verse eid="ISA 23:6" /><verse style="v" number="7" sid="ISA 23:7" />Haeccine <char style="add">est</char> vobis hilaris? <char style="add">Si</char> eius <char style="add">esset</char> antiquitas a diebus aeternitatis; abducent <char style="add">tamen</char> eam pedes eius in longinquum ad exulandum.<verse eid="ISA 23:7" /></para>
@@ -505,7 +482,6 @@
   <para style="p"><verse style="v" number="15" sid="ISA 23:15" />Fiet itaque in die illo: oblivioni tradetur Tyrus septuaginta annos, iuxta dies regis unius: a fine <char style="add">autem</char> septuaginta annorum, erit Tyro iuxta canticum meretricis: <verse eid="ISA 23:15" /><verse style="v" number="16" sid="ISA 23:16" />“Accipe citharam, circumambula <char style="add">in</char> urbe, o meretrix oblivioni tradita: eleganter pulsa, multiplica cantum, ut in memoriam revoceris.” <verse eid="ISA 23:16" /><verse style="v" number="17" sid="ISA 23:17" />Fiet namque a fine septuaginta annorum: visitabit <char style="nd">Dominus</char> Tyrum, ut redeat ad mercedem meretriciam suam; et scortetur cum omnibus regnis terrae super faciebus orbis. <verse eid="ISA 23:17" /><verse style="v" number="18" sid="ISA 23:18" />Tandem vero erit mercatura eius et merces meretricia eius sanctum <char style="nd">Domino</char>; non reponetur, neque detinebitur: sed habitantibus coram <char style="nd">Domino</char> erit mercatura eius, ad comedendum ad satietatem, et tegenti se antiquo.<verse eid="ISA 23:18" /></para>
   <chapter eid="ISA 23" />
   <chapter style="c" number="24" sid="ISA 24" />
-  <para style="cd">Caput hoc de Iudaea agit: et partes habet duas. Quarum I. continet comminationem, tum contra terram; tum contra urbem Ierusalem; tum contra populum. a v. 1. 11. Habet promissionem de liberatione, et regno Domini in Sion. v. 14. 15. 22. 23.</para>
   <para style="s1">Comminatio contra terram, urbem et populum</para>
   <para style="p"><verse style="v" number="1" sid="ISA 24:1" />Ecce <char style="nd">Dominus</char> <char style="add">erit</char> evacuans terram, et exinaniens eam, et evertet facies eius, ac disperget habitatores eius. <verse eid="ISA 24:1" /><verse style="v" number="2" sid="ISA 24:2" />Tum erit sicut populus, ita sacerdos; sicut servus, ita dominus eius; sicut ancilla, ita domina eius; sicut emens, ita vendens; sicut mutuo dans, ita mutuo accipiens; sicut in usuram dans, ita in usuram accipiens.
 <verse eid="ISA 24:2" /><verse style="v" number="3" sid="ISA 24:3" />Evacuando evacuabitur terra, et spoliando spoliabitur: quia <char style="nd">Dominus</char> locutus est verbum hoc. <verse eid="ISA 24:3" /><verse style="v" number="4" sid="ISA 24:4" /><char style="add">Ideo</char> lugebit <char style="add">et</char> confundetur terra habitabilis; languescet <char style="add">et</char> confundetur orbis; languescent, <char style="add">qui sunt</char> altitudo populi terrae. <verse eid="ISA 24:4" /><verse style="v" number="5" sid="ISA 24:5" />Ipsa autem terra profanabitur sub habitatoribus suis: eo quod transgressi sunt leges, transcenderunt statutum, irritum reddiderunt foedus aeternitatis.
@@ -522,7 +498,6 @@
 <verse eid="ISA 24:22" /><verse style="v" number="23" sid="ISA 24:23" />Tum erubescet luna, et pudefiet sol: regnabit enim <char style="nd">Dominus</char> Zebaoth in monte Sion et in Ierusalem; et coram senioribus eius <char style="add">erit</char> gloria.<verse eid="ISA 24:23" /></para>
   <chapter eid="ISA 24" />
   <chapter style="c" number="25" sid="ISA 25" />
-  <para style="cd">Partes capitis huius duae sunt. I. Est laus <char style="nd">Domino</char> Deo dicta a populo Iudaico. a v. 1. II. Habet laudis dictae rationes: sparsim.</para>
   <para style="s1">Laus Domino Deo dicta et rationes eius</para>
   <para style="p"><verse style="v" number="1" sid="ISA 25:1" /><char style="nd">Domine</char>, Deus meus <char style="add">es</char> tu; <char style="add">ideo</char> exaltabo te, confitebor nomini tuo: quia fecisti mirabilia; consilia <char style="add">tua sunt</char> a longinquo, veritas <char style="add">tua est</char> fidelitas. <verse eid="ISA 25:1" /><verse style="v" number="2" sid="ISA 25:2" />Posuisti enim de urbe in acervum; urbem munitam in ruinam: palatium alienorum de urbe, <char style="add">ut</char> in perpetuum non aedificetur. <verse eid="ISA 25:2" /><verse style="v" number="3" sid="ISA 25:3" />Propterea honorabunt te populus validus, urbs gentium violentarum timebunt te;
 <verse eid="ISA 25:3" /><verse style="v" number="4" sid="ISA 25:4" />quia factus es munimentum pauperi, munimentum egeno, cum angustum illi, refugium ab inundatione, umbra ab ardore: nam spiritus violentorum <char style="add">est</char> sicut inundatio parietis. <verse eid="ISA 25:4" /><verse style="v" number="5" sid="ISA 25:5" /><char style="add">At</char> sicut siccitatem in loco arido, tumultum alienorum humiliabis: <char style="add">sicut</char> aestum per umbram nubis, propaginem violentorum reprimet.<verse eid="ISA 25:5" /></para>
@@ -532,7 +507,6 @@
 <verse eid="ISA 25:11" /><verse style="v" number="12" sid="ISA 25:12" />Et munimentum refugii murorum tuorum deprimet, deiciet, prosternet in terram, usque in pulverem.<verse eid="ISA 25:12" /></para>
   <chapter eid="ISA 25" />
   <chapter style="c" number="26" sid="ISA 26" />
-  <para style="cd">Partes huius capitis sunt tres. Quarum I. habet canticum ecclesiae Iudaicae sub novo testamento restitutae. a v. 1. II. Preces ecclesiae Iudaicae sub novo testamento pressae a v. 7. III divinam, ad ecclesiam precantem, consolationem. v. 20. 21.</para>
   <para style="s1">Canticum ecclesiae sub Novo Testamento restitutae</para>
   <para style="p"><verse style="v" number="1" sid="ISA 26:1" />In die illo cantabitur canticum hoc in terra Iudae: “Urbs valida <char style="add">est</char> nobis: salutem ponet muros et antemurale.<verse eid="ISA 26:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 26:2" />Aperite portas, ut ingrediatur gens iusta custodiens fidelitates.<verse eid="ISA 26:2" /></para>
@@ -574,7 +548,6 @@
   <para style="q2" vid="ISA 26:21">tum revelabit terra sanguines suos, et non celabit amplius occisos suos.”<verse eid="ISA 26:21" /></para>
   <chapter eid="ISA 26" />
   <chapter style="c" number="27" sid="ISA 27" />
-  <para style="cd">Partes huius capitis duae sunt. I. Habet de liberatione populi seu ecclesiae Dei e captivitate sua promissionem, a v. 1. II. Describit naturam castigationis populi Dei sive ecclesiae, a v. 7.</para>
   <para style="s1">Promissio de liberatione ecclesiae Dei e captivitate</para>
   <para style="p"><verse style="v" number="1" sid="ISA 27:1" />In die illo visitabit <char style="nd">Dominus</char> gladio suo duro, et magno, et forti Leviathan, serpentem oblongum, et super Leviathan, serpentem tortuosum, occidetque cetos, qui in mari.<verse eid="ISA 27:1" /></para>
   <para style="p"><verse style="v" number="2" sid="ISA 27:2" />In die illo respondete illi, <char style="add">quod sit</char> vinea meri. <verse eid="ISA 27:2" /><verse style="v" number="3" sid="ISA 27:3" />Ego <char style="nd">Dominus</char> <char style="add">sum</char> custodiens eam; in momentis irrigabo eam; ne desideret <char style="add">quis quid</char> super ea, noctu et interdiu custodiam eam. <verse eid="ISA 27:3" /><verse style="v" number="4" sid="ISA 27:4" />Ira <char style="add">inquit</char> mihi non <char style="add">est:</char> quis dabit mihi senticetum <char style="add">et</char> vepretum in bello? Invadam ea, succendam ea una. <verse eid="ISA 27:4" /><verse style="v" number="5" sid="ISA 27:5" />Aut <char style="add">quis</char> apprehendet robur meum? Faciet <char style="add">enim</char> pacem mihi; pacem <char style="add">inquam</char> faciet mihi.<verse eid="ISA 27:5" /></para>
@@ -586,7 +559,6 @@
   <para style="p"><verse style="v" number="13" sid="ISA 27:13" />Erit porro in die illo: clangetur buccina magna, venientque pereuntes in terra Assur, et expulsi in terra Aegypti; et incurvabunt se <char style="nd">Domino</char> in monte sanctitatis, in Ierusalem.<verse eid="ISA 27:13" /></para>
   <chapter eid="ISA 27" />
   <chapter style="c" number="28" sid="ISA 28" />
-  <para style="cd">Partes huius capitis duae sunt. I. Habet prophetiam contra regnum Samariae sive israeliticum, a v. 1. II. Habet prophetiam contra regnum Iuda sive Ierusalem.</para>
   <para style="s1">Prophetia contra regnum Samariae</para>
   <para style="p"><verse style="v" number="1" sid="ISA 28:1" />Vae coronae superbiae, ebriis Ephraim, et <char style="add">vae</char> flori decidentis gloriae <char style="add">quae</char> decoris eius, quae <char style="add">est</char> super capite vallis pinguium, perturbatorum vino! <verse eid="ISA 28:1" /><verse style="v" number="2" sid="ISA 28:2" />Ecce <char style="add">enim</char> fortis et robustus <char style="add">est</char> Dominus <char style="add">qui</char> sicut inundatio grandinis, procella caedis, sicut inundatio aquarum validarum inundantium deiciet in terram manu. <verse eid="ISA 28:2" /><verse style="v" number="3" sid="ISA 28:3" />Pedibus conculcabuntur coronae superbiae, <char style="add">et</char> ebrii Ephraim; <verse eid="ISA 28:3" /><verse style="v" number="4" sid="ISA 28:4" />eritque flos decidui, gloria decoris eius, quae <char style="add">est</char> super capite vallis pinguium, sicut ficus praecox, dum nondum aestas; quam videbit videns illam, dum<char style="add">que</char> adhuc in manu eius, deglutiet eam. <verse eid="ISA 28:4" /><verse style="v" number="5" sid="ISA 28:5" />In die illo erit <char style="nd">Dominus</char> Zebaoth in coronam ornatus et in cidarim decoris reliquiis populi sui, <verse eid="ISA 28:5" /><verse style="v" number="6" sid="ISA 28:6" />et in spiritum iudicii, sedenti super iudicio, et in fortitudinem iis, qui repellunt bellum ante portam.<verse eid="ISA 28:6" /></para>
   <para style="s1">Prophetia contra regnum Iuda et Ierusalem</para>
@@ -605,7 +577,6 @@
 <verse eid="ISA 28:27" /><verse style="v" number="28" sid="ISA 28:28" />Post <char style="add">in</char> panem comminuitur: non enim in perpetuum triturando triturabit ipsum, et <char style="add">qui</char> quatiet rotam currus sui et equitum suorum, non comminuet ipsum. <verse eid="ISA 28:28" /><verse style="v" number="29" sid="ISA 28:29" />Etiam hoc a cum <char style="nd">Domino</char> Zebaoth exivit; <char style="add">qui</char> mirificavit consilium, magnificavit sapientiam.<verse eid="ISA 28:29" /></para>
   <chapter eid="ISA 28" />
   <chapter style="c" number="29" sid="ISA 29" />
-  <para style="cd">Partes huius capitis sunt tres. I. Habet miseriam populi Iudaici sub n. Test. a v. 1. II. Habet miseriae causas, sparsim. III. Ex miseria reliquias. a v. 17.</para>
   <para style="s1">Miseria populi Iudaici</para>
   <para style="p"><verse style="v" number="1" sid="ISA 29:1" />Vae, Ariel, Ariel, urbs, <char style="add">ubi</char> sedem fixit David! Addite annum ad annum, festa definite; <verse eid="ISA 29:1" /><verse style="v" number="2" sid="ISA 29:2" />attamen angustabo Ariel, ut sit maestitia et maeror. Erit enim mihi sicut Ariel <char style="add">hoc est leo Dei.</char> <verse eid="ISA 29:2" /><verse style="v" number="3" sid="ISA 29:3" />Et castra metabor <char style="add">cum</char> acie contra te, et obsidebo te statione, erigamque contra te munitiones. <verse eid="ISA 29:3" /><verse style="v" number="4" sid="ISA 29:4" />Tum humiliaberis, e terra loqueris, et e pulvere humiliter sonabit sermo tuus; dum erit sicut pythonis e terra vox tua, et ex pulvere sermo tuus mussitabit.<verse eid="ISA 29:4" /></para>
   <para style="p"><verse style="v" number="5" sid="ISA 29:5" />Contra erit sicut pulvis tenuis multitudo hostium tuorum, et sicut gluma transiens multitudo violentorum; fietque subito valde.
@@ -624,7 +595,6 @@
 <verse eid="ISA 29:23" /><verse style="v" number="24" sid="ISA 29:24" />Scient namque errantes spiritu intelligentiam, et obstreperi discent disciplinam.”<verse eid="ISA 29:24" /></para>
   <chapter eid="ISA 29" />
   <chapter style="c" number="30" sid="ISA 30" />
-  <para style="cd">Partes huius capitis duae sunt. I. Est prophetica de Iudaeis incredulis querela. a v. 1. II. Prophetica Iudaeis credulis facta promissio. a v. 18.</para>
   <para style="s1">Querela prophetica de Iudaeis incredulis</para>
   <para style="p"><verse style="v" number="1" sid="ISA 30:1" />“Ve filiis refractariis! — dictum <char style="nd">Domini</char> — <char style="add">qui faciunt</char> faciendo consilium, sed non a me; et <char style="add">fundunt</char> fundendo fusile, sed non <char style="add">a</char> Spiritu meo, ut addant peccatum super peccatum; <verse eid="ISA 30:1" /><verse style="v" number="2" sid="ISA 30:2" />qui abeunt ad descendendum <char style="add">in</char> Aegyptum, sed os meum non interrogarunt, ad roborandum se robore Pharaonis et ad confidendum in umbra Aegypti. <verse eid="ISA 30:2" /><verse style="v" number="3" sid="ISA 30:3" />Ideo fiet vobis robur Pharaonis in pudorem, et fiducia in umbra Aegypti in ignominiam.
 <verse eid="ISA 30:3" /><verse style="v" number="4" sid="ISA 30:4" />Cum <char style="add">enim</char> fuerint in Tanis principes eius, et legati eius <char style="add">in</char> Hanes pervenerint, <verse eid="ISA 30:4" /><verse style="v" number="5" sid="ISA 30:5" />unusquisque <char style="add">totus</char> pudefiet super populo, <char style="add">qui</char> non proderunt illis, neque in auxilium neque ut prosit, sed in pudorem etiamque in opprobrium.”<verse eid="ISA 30:5" /></para>
@@ -642,7 +612,6 @@
   <para style="p"><verse style="v" number="27" sid="ISA 30:27" />Ecce nomen <char style="nd">Domini</char> venit a longinquo <char style="add">in longinquum:</char> ardens <char style="add">est</char> ira eius, et gravitas <char style="add">est</char> onus <char style="add">prophetiae;</char> labia eius plena sunt indignatione, et lingua eius sicut ignis comedens. <verse eid="ISA 30:27" /><verse style="v" number="28" sid="ISA 30:28" />Spiritus autem eius <char style="add">est</char> sicut fluvius inundans, usque ad collum dimidiabit, ad cribrandum gentes cribro vanitatis; et frenum seducentis super maxillis populorum <char style="add">erit.</char> <verse eid="ISA 30:28" /><verse style="v" number="29" sid="ISA 30:29" />Cantus <char style="add">autem</char> erit vobis sicut noctis sanctificandi festum, et gaudium cordis sicut incedentis cum fistula ad veniendum in montem <char style="nd">Domini</char>, ad petram Israel. <verse eid="ISA 30:29" /><verse style="v" number="30" sid="ISA 30:30" />Tum audiri faciet <char style="nd">Dominus</char> gloriam vocis suae, et quietem brachium eius videre faciet, in indignatione irae, et flamma ignis comedentis, dispersione et inundatione, et lapide grandinis. <verse eid="ISA 30:30" /><verse style="v" number="31" sid="ISA 30:31" />Nam a voce <char style="nd">Domini</char> consternabitur Assur, baculo percutiet <char style="add">eum.</char> <verse eid="ISA 30:31" /><verse style="v" number="32" sid="ISA 30:32" />Tum erit omnis <char style="add">transitus</char> transitus virgae fundamenti, super quo faciet requiescere <char style="nd">Dominus</char>, cum tympanis et citharis; et in bellis agitationis pugnabit contra eum. <verse eid="ISA 30:32" /><verse style="v" number="33" sid="ISA 30:33" />Nam paratum <char style="add">est</char> ab heri Topheth; etiam hoc regi praeparatum est, <char style="add">qui</char> in profundum <char style="add">et</char> latum descendet: rogus eius <char style="add">est</char> ignis et ligna multa; flatus <char style="nd">Domini</char>, sicut fluvius sulphuris, accendens est eum.<verse eid="ISA 30:33" /></para>
   <chapter eid="ISA 30" />
   <chapter style="c" number="31" sid="ISA 31" />
-  <para style="cd">Partes huius capitis duae sunt. I. Est comminatio contra Iudaeos descendentes in Aegyptum. a v. 1. II. Promissio Iudaeis Hierosolymitanis facta. a v. 4.</para>
   <para style="s1">Comminatio contra Iudaeos descendentes in Aegyptum</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 31:1" />Vae descendentibus <char style="add">in</char> Aegyptum pro auxilio, et <char style="add">qui</char> super equis innituntur, confiduntque super curru, quod multus, et super equitibus, quod validi sint valde;</para>
   <para style="q2" vid="ISA 31:1">sed non respiciunt ad Sanctum Israel, et <char style="nd">Dominum</char> non quaerunt!<verse eid="ISA 31:1" /></para>
@@ -660,7 +629,6 @@
   <para style="q2" vid="ISA 31:9">dictum <char style="add">hoc est</char> <char style="nd">Domini</char>, cui focus in Sion, et clibanus illi in Ierusalem.<verse eid="ISA 31:9" /></para>
   <chapter eid="ISA 31" />
   <chapter style="c" number="32" sid="ISA 32" />
-  <para style="cd">Partes capitis huius duae sunt. I. Est de regno Christi spirituali. a v. 1. II. Est prophetia contra mulieres otiosas et superbas. a v. 9.</para>
   <para style="s1">Regnum Christi spirituale</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 32:1" />Ecce, ad iustitiam regnabit rex, et quod ad principes, ad iudicium principatum gerent.<verse eid="ISA 32:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 32:2" />Tum erit vir sicut latibulum venti, et latebra inundationis; sicut rivuli aquarum in loco arido, sicut umbra petrae gravis in terra lassa.<verse eid="ISA 32:2" /></para>
@@ -690,7 +658,6 @@
   <para style="q1"><verse style="v" number="20" sid="ISA 32:20" />Beati <char style="add">ergo</char> vos seminantes super omnes aquas, emittentes pedem bovis et asini.<verse eid="ISA 32:20" /></para>
   <chapter eid="ISA 32" />
   <chapter style="c" number="33" sid="ISA 33" />
-  <para style="cd">Partes huius capitis duae sunt. I. Habet Assyriorum vastationem, verbis prophetae tradictam. a v. 1. II. Vero scandali ex ea remotionem. a v. 14.</para>
   <para style="s1">Vastatio Assyriorum praedicta</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 33:1" />Vae, o vastans, cum non <char style="add">esses</char> vastatus, et o perfide agens, cum non perfide egissent contra te!</para>
   <para style="q2" vid="ISA 33:1">Quando <char style="add">ergo</char> absolveris vastatorem, <char style="add">etiam</char> vastaberis; et quando perfeceris perfide agere, perfide <char style="add">quoque</char> agent contra te.<verse eid="ISA 33:1" /></para>
@@ -733,7 +700,6 @@
   <para style="q1"><verse style="v" number="24" sid="ISA 33:24" />Nec dicet vicinus: “Aeger sum”; populus qui habitans in ea, remissionem habebit iniquitatis.<verse eid="ISA 33:24" /></para>
   <chapter eid="ISA 33" />
   <chapter style="c" number="34" sid="ISA 34" />
-  <para style="cd">Partes huius capitis duae sunt. I. Continet prophetiam contra varias gentes. a v. 1. II. Vero prophetiam contra Edom: cui horrendum bellum praedicitur. a v. 5.</para>
   <para style="s1">Prophetia contra omnes gentes</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 34:1" />Appropinquate, gentes, ad audiendum; et populi, auscultate: audiat terra et plenitudo eius; orbis et omnes prognati eius.<verse eid="ISA 34:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 34:2" />Nam ira <char style="add">est</char> <char style="nd">Domini</char> contra omnes gentes, et excandescentia contra omnem exercitum earum; devovit eas, tradidit eas ad mactationem.<verse eid="ISA 34:2" /></para>
@@ -762,7 +728,6 @@
   <para style="q1"><verse style="v" number="17" sid="ISA 34:17" />Idemque iecit illis sortem, et manus eius distribuit eam illis per normam; usque in aeternum possidebunt eam, in generationem habitabunt in ea.<verse eid="ISA 34:17" /></para>
   <chapter eid="ISA 34" />
   <chapter style="c" number="35" sid="ISA 35" />
-  <para style="cd">Partes huius capitis sunt tres. I. Habet adventus Messiae promissionem. a v. 1. II. Adventus Messiae praedicationem. v. 3. 4. III. Adventus Messiae effectus. a v. 5.</para>
   <para style="s1">Promissio adventus Messiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 35:1" />Laetamini <char style="add">de</char> iis desertum et locus aridus; exultetque planities deserti, floreatque sicut rosa.<verse eid="ISA 35:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 35:2" />Florendo floreat, et exultet, etiam exultatione et cantando:</para>
@@ -782,7 +747,6 @@
   <para style="q1"><verse style="v" number="10" sid="ISA 35:10" />Sic redemti <char style="nd">Domini</char> revertentur, et venient <char style="add">in</char> Sion cum cantu; et gaudium aeternitatis <char style="add">erit</char> super capite eorum; laetitia et gaudium assequentur; fugient autem tristitia et gemitus.<verse eid="ISA 35:10" /></para>
   <chapter eid="ISA 35" />
   <chapter style="c" number="36" sid="ISA 36" />
-  <para style="cd">Partes huius capitis duae sunt. In I. est Ezechias bello ab Assyrio petitus. v. 1. In II. est Ezechias ad deditionem ab Assyrio sollicitatus. a v. 2.</para>
   <para style="s1">Ezechias bello ab Assyrio petitus</para>
   <para style="p"><verse style="v" number="1" sid="ISA 36:1" />Factum autem est in quarto decimo anno, <char style="add">qui</char> regi Ezechiae: ascendit Sennacherib, rex Assur, contra omnes urbes Iudae munitas, et cepit eas.<verse eid="ISA 36:1" /></para>
   <para style="s1">Ezechias ad deditionem a Rabsace sollicitatus</para>
@@ -800,7 +764,6 @@
   <para style="p"><verse style="v" number="22" sid="ISA 36:22" />Venit autem Eliachim, filius Helciae, qui super domum, et Sobna scriba, et Ioah filius Asaph, qui a commentariis, ad Ezechiam, discissi <char style="add">quoad</char> vestes, nuntiaruntque illi <char style="add">omnia</char> verba Rabsacis.<verse eid="ISA 36:22" /></para>
   <chapter eid="ISA 36" />
   <chapter style="c" number="37" sid="ISA 37" />
-  <para style="cd">Partes huius capitis sunt quinque. Sistitur enim in eo I. Ezechias minis assyriacis perturbatus. a v. 1. II. Responso Isaia confirmatus. a v. 5. III. Minis Assyrii iterum territus. a v. 8. IV. Prophetia Isaiae iterum confirmatus. a v. 21. V. Ab Assyriis liberatus. a v. 36.</para>
   <para style="s1">Ezechias minis assyriacis perturbatus</para>
   <para style="p"><verse style="v" number="1" sid="ISA 37:1" />Factum vero est, cum audivit rex Ezechias, discidit vestes suas, et obtexit se sacco, venitque <char style="add">in</char> domum <char style="nd">Domini</char>. <verse eid="ISA 37:1" /><verse style="v" number="2" sid="ISA 37:2" />Misit autem Eliachim, qui super domum, et Sobnam scribam, et seniores sacerdotum, obtectos saccis ad Isaiam, filium Amos, prophetam:
 <verse eid="ISA 37:2" /><verse style="v" number="3" sid="ISA 37:3" />Qui dixerunt ad eum: “Sic dixit Ezechias: Dies angustiae et obiurgationis, et contumeliae <char style="add">est</char> dies hic; venerunt enim filii ad os matricis, nec <char style="add">sunt</char> vires ad pariendum. <verse eid="ISA 37:3" /><verse style="v" number="4" sid="ISA 37:4" />Forte audiet <char style="nd">Dominus</char>, Deus tuus, verba Rabsacis, quem misit rex Assur, dominus eius, ad blasphemandum Deum vivum, et <char style="add">ad</char> obiurgandum verbis, quae audivit <char style="nd">Dominus</char> Deus tuus: ideo suscipies preces pro reliquiis inventis.”<verse eid="ISA 37:4" /></para>
@@ -825,7 +788,6 @@
 <verse eid="ISA 37:37" /><verse style="v" number="38" sid="ISA 37:38" />Ubi factum est, cum incurvaret se <char style="add">in</char> domo Nesroch, Dei ipsius, Adramelech et Sarasar, filii eius, percusserunt eum gladio; ipsi vero evaserunt <char style="add">in</char> terram Ararat; ac regnavit Asarhaddon, filius eius, loco eius.<verse eid="ISA 37:38" /></para>
   <chapter eid="ISA 37" />
   <chapter style="c" number="38" sid="ISA 38" />
-  <para style="cd">Partes huius capitis duae sunt. In I. habemus Ezechiam aegrotantem, et ex morbo convalescentem. a v. 1. In II. habemus Ezechiam ob convalescentiam gratum se sistentem. a v. 9</para>
   <para style="s1">Ezechias aegrotans et ex morbo convalescens</para>
   <para style="p"><verse style="v" number="1" sid="ISA 38:1" />In diebus illis aegrotavit Ezechias usque ad mori <char style="add">lethaliter:</char> venit ergo ad eum Isaias, filius Amos, propheta, dixitque ad eum: “Sic dixit <char style="nd">Dominus</char>: Praecipe domui tuae, quia moriens <char style="add">eris</char> tu, et non vives.”<verse eid="ISA 38:1" /></para>
   <para style="p"><verse style="v" number="2" sid="ISA 38:2" />Convertit itaque Ezechias facies suas ad parietem, et precatus est ad <char style="nd">Dominum</char>, <verse eid="ISA 38:2" /><verse style="v" number="3" sid="ISA 38:3" />Dixitque: “Quaeso, <char style="nd">Domine</char>, recordare, quaeso, <char style="add">huius,</char> quod ambulaverim coram te in veritate, et in corde perfecto, et, quod bonum in oculis tuis, fecerim.” Flevit simul Ezechias fletum magnum.<verse eid="ISA 38:3" /></para>
@@ -855,7 +817,6 @@
 <verse eid="ISA 38:21" /><verse style="v" number="22" sid="ISA 38:22" />At Ezechias dixerat: “Quodnam signum, quod ascensurus sim <char style="add">in</char> domum <char style="nd">Domini</char>?”<verse eid="ISA 38:22" /></para>
   <chapter eid="ISA 38" />
   <chapter style="c" number="39" sid="ISA 39" />
-  <para style="cd">Partes hoc caput habet duas. In I. habemus Ezechiam a Babylonio per legatos visitatum. a v. 1. II. A Deo per prophetam Isaiam reprehensum. a v. 3.</para>
   <para style="s1">Ezechias a legatis Babylonis visitatus</para>
   <para style="p"><verse style="v" number="1" sid="ISA 39:1" />In tempore illo misit Merodach Baladan, filius Baladan, rex Babylonis, literas et munus ad Ezechiam: audiverat enim, quod aegrotasset et convaluisset.
 <verse eid="ISA 39:1" /><verse style="v" number="2" sid="ISA 39:2" />Laetatus vero est Ezechias super illis; ideo ostendit illis domum thesaurorum suorum, argentum, et aurum, et aromata, et oleum bonum, et totam domum vasorum suorum, et omne, quod inventum est in thesauris eius: non fuit quicquam, quod non ostenderit illis Ezechias, in domo ipsius, et in toto regno ipsius.<verse eid="ISA 39:2" /></para>
@@ -866,7 +827,6 @@
   <para style="p"><verse style="v" number="8" sid="ISA 39:8" />Dixit autem Ezechias ad Isaiam: “Bonum <char style="add">est</char> verbum <char style="nd">Domini</char>, quod locutus es.” Dixit porro: “Utique erit pax et veritas in diebus meis.”<verse eid="ISA 39:8" /></para>
   <chapter eid="ISA 39" />
   <chapter style="c" number="40" sid="ISA 40" />
-  <para style="cd">Partes huius capitis duae sunt. I. Est insignis de temporibus novi testamenti et adventu Messiae prophetia: inprimis etiam de praecursore Messiae. a v. 1. II. Est tentationis fidelium discussio. a v. 12.</para>
   <para style="s1">Prophetia de adventu Messiae et eius praecursore</para>
   <para style="p"><verse style="v" number="1" sid="ISA 40:1" />“Consolamini, consolamini populum meum, dixit Deus vester.
 <verse eid="ISA 40:1" /><verse style="v" number="2" sid="ISA 40:2" />Loquimini super cor Ierusalem, et clamate ad eam, quod impleta sit militia eius; eo quod expiata sit iniquitas eius; accepit namque e manu <char style="nd">Domini</char> duplum <char style="add">expiationis</char> in omnibus peccatis eius.”<verse eid="ISA 40:2" /></para>
@@ -918,7 +878,6 @@
   <para style="q2" vid="ISA 40:31">Currunt, et non delassantur; ambulant, et non defatigantur.<verse eid="ISA 40:31" /></para>
   <chapter eid="ISA 40" />
   <chapter style="c" number="41" sid="ISA 41" />
-  <para style="cd">Partes huius capitis sunt tres. In I. habetur gentilium ad Christum conversio. a v. 1. II habet ecclesiae Iudaicae confirmationem. a v. 8. III. Habet gloriationis gentilium adversus Deum et ecclesiam confutationem. a v. 21.</para>
   <para style="s1">Conversio gentilium ad Christum</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 41:1" />Tacete erga me, o insulae; et populi innovent vires:</para>
   <para style="q2" vid="ISA 41:1">appropinquent, tunc loquantur; una ad iudicium accedamus.<verse eid="ISA 41:1" /></para>
@@ -969,7 +928,6 @@
   <para style="q1"><verse style="v" number="29" sid="ISA 41:29" />Ecce <char style="add">ergo</char> omnes iniquitas <char style="add">sunt,</char> nihil opera eorum; ventus et inanitas fusilia eorum.<verse eid="ISA 41:29" /></para>
   <chapter eid="ISA 41" />
   <chapter style="c" number="42" sid="ISA 42" />
-  <para style="cd">Partes huius capitis sunt quinque. In I. est Messiae commendatio. a v. 1. In II. Messiae celebratio a v. 10. In III. Messiani adventus descriptio. a v. 13. In IV. Surdorum et caecorum consolatio a v. 18. In V. Desperandorum erectio. a v. 22.</para>
   <para style="s1">Commendatio Messiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 42:1" /><char style="add">Contra</char> ecce, servus meus, in quem incumbo <char style="add">animo,</char> electus meus, <char style="add">in quo</char> beneplacitum habet anima mea:</para>
   <para style="q2" vid="ISA 42:1"><char style="add">nam</char> dedi Spiritum meum super illum; <char style="add">unde</char> iudicium gentibus proferet.<verse eid="ISA 42:1" /></para>
@@ -1019,7 +977,6 @@
   <para style="q1"><verse style="v" number="25" sid="ISA 42:25" />Ideo effudit super illum excandescentiam <char style="add">et</char> iram suam et violentiam belli; inflammavitque eum circumcirca, nec agnovit <char style="add">tamen;</char> et incendit eum, nec tamen posuit super cor.<verse eid="ISA 42:25" /></para>
   <chapter eid="ISA 42" />
   <chapter style="c" number="43" sid="ISA 43" />
-  <para style="cd">Partes huius capitis sunt quatuor. I. Promissionem habet divinam praestantissimam. a v. 1. II. Gloriae divinae assertionem. a v. 11. III. Promissionis iterationem, et ulteriorem explicationem. a v. 14. IV. Causae impulsivae omnium beneficiorum seriam inculcationem. a v. 22.</para>
   <para style="s1">Promissio divina praestantissima</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 43:1" />Iam vero sic dixit <char style="nd">Dominus</char>, Creator tuus, o Iacob, et formator tuus, o Israel: “Ne timeto,</para>
   <para style="q2" vid="ISA 43:1">nam redemi te, vocavi nomine tuo; mihi tu <char style="add">es.</char><verse eid="ISA 43:1" /></para>
@@ -1066,7 +1023,6 @@
   <para style="q1"><verse style="v" number="28" sid="ISA 43:28" />Ideo profanos reddam principes sanctitatis, et dabo in devotionem Iacob, et Israel in opprobria.”<verse eid="ISA 43:28" /></para>
   <chapter eid="ISA 43" />
   <chapter style="c" number="44" sid="ISA 44" />
-  <para style="cd">Partes huius capitis sunt tres. I. Habet israel per promissionem novi testamenti erectionem. a v. 1. II. israel per comparationem <char style="nd">Domini</char> cum sculptilibus confirmationem. a v. 6. III. Iteratam de liberatione e captivitate Babylonica prophetiam. a v. 24.</para>
   <para style="s1">Erectio Israel per promissionem novi testamenti</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 44:1" />Porro tamen audi, Iacob serve mi; et Israel, quem elegi.<verse eid="ISA 44:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 44:2" />Sic dixit <char style="nd">Dominus</char>, Factor tuus, et formator tuus ab utero, <char style="add">qui</char> adiuvat te:</para>
@@ -1117,7 +1073,6 @@
   <para style="q1"><verse style="v" number="28" sid="ISA 44:28" />dicens Cyro: ‘Pastor meus <char style="add">es;</char> et <char style="add">qui</char> omnem voluntatem meam perficiet’; et <char style="add">dicens</char> dicendo Ierusalem: ‘Aedificare’; et templo: ‘Fundare.’”<verse eid="ISA 44:28" /></para>
   <chapter eid="ISA 44" />
   <chapter style="c" number="45" sid="ISA 45" />
-  <para style="cd">Partes huius capitis sunt tres. I. Est prophetia de Cyro seu Cyro, et bonorum liberationem Iudaeorum consequentium ulterior explicatio. a v. 1. II. Est populi Iudaici ab impatientia dehortatio. a v. 9. III. Maiestatis Messiae, tum per prophetam, tum per ipsum Messiam, descriptio. a v. 15.</para>
   <para style="s1">Prophetia de Cyro et liberatione Iudaeorum</para>
   <para style="p"><verse style="v" number="1" sid="ISA 45:1" />Sic <char style="add">enim</char> dixit <char style="nd">Dominus</char> uncto suo, Cyro, cuius apprehendi dextram, ad subiciendum coram ipso gentes, ut lumbos regum solvam; ad aperiendum coram illo ianuas, ut portae non claudantur:<verse eid="ISA 45:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 45:2" />“Ego ante te ibo, et tortuosa rectificabo; ianuas aeris confringam, et vectes ferri concidam.<verse eid="ISA 45:2" /></para>
@@ -1165,7 +1120,6 @@
   <para style="q1"><verse style="v" number="25" sid="ISA 45:25" />In <char style="nd">Domino</char> <char style="add">autem</char> iustificabuntur, et gloriabuntur omne semen Israel.”<verse eid="ISA 45:25" /></para>
   <chapter eid="ISA 45" />
   <chapter style="c" number="46" sid="ISA 46" />
-  <para style="cd">Partes huius capitis sunt duae. I. Est comparatio Dei veri cum idolis Babyloniorum. a v. 1. II. Autem est severa admonitio ad reliquias israel in Babylon captivas. a v. 8.</para>
   <para style="s1">Comparatio Dei veri cum idolis Babyloniorum</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 46:1" />Incurvatus est Bel, inflexus est Nabo: <char style="add">tradita</char> sunt idola eorum ferae et bestiae;</para>
   <para style="q2" vid="ISA 46:1">portanda vestra imposita, <char style="add">sunt</char> onus defessae <char style="add">bestiae.</char><verse eid="ISA 46:1" /></para>
@@ -1196,7 +1150,6 @@
   <para style="q2" vid="ISA 46:13">dabo enim in Sion salutem, Israel decus meum.<verse eid="ISA 46:13" /></para>
   <chapter eid="ISA 46" />
   <chapter style="c" number="47" sid="ISA 47" />
-  <para style="cd">Partes hoc caput habet duas. Quarum I. est, Babylonis eversio. a v. 1. II. Autem habet eversionis babylonicae causas. a v. 6.</para>
   <para style="s1">Eversio Babylonis</para>
   <para style="p"><verse style="v" number="1" sid="ISA 47:1" />Descende et sede super pulvere, virgo, filia Babylonis; sede in terra, <char style="add">quia</char> non <char style="add">est</char> thronus, filia Chaldaeorum: non enim addes, <char style="add">ut</char> dicant tibi: “O mollis, o delicata!”<verse eid="ISA 47:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 47:2" />Sume molam, et mole farinam; revela crines tuos, denuda <char style="add">te ad</char> semitam, revela femur, transi flumina.<verse eid="ISA 47:2" /></para>
@@ -1228,7 +1181,6 @@
   <para style="q1"><verse style="v" number="15" sid="ISA 47:15" />Tales facti sunt tibi, pro quibus fatigata es; negotiatores tui a iuventute tua, vir e regione sui aberrarunt; non <char style="add">est</char> salvans te.<verse eid="ISA 47:15" /></para>
   <chapter eid="ISA 47" />
   <chapter style="c" number="48" sid="ISA 48" />
-  <para style="cd">Partes huius capitis duae sunt. I. Habet querelam Messiae de Iudaeis in liberatione e captivitate Babylonica. a v. 1. II. Habet querelam Messiae de Iudaeis in liberatione novi testamenti. a v. 16.</para>
   <para style="s1">Querela Messiae de Iudaeis in liberatione Babylonica</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 48:1" /><char style="add">Verum</char> audite hoc, o domus Iacob, <char style="add">qui sunt</char> vocati nomine Israel, et <char style="add">qui</char> ex aquis Iudae exiverunt;</para>
   <para style="q2" vid="ISA 48:1">qui iurant per nomen <char style="nd">Domini</char>, et Dei Israel <char style="add">iurantes</char> meminerunt, <char style="add">sed</char> non in veritate neque in iustitia.<verse eid="ISA 48:1" /></para>
@@ -1268,7 +1220,6 @@
   <para style="q1"><verse style="v" number="22" sid="ISA 48:22" /><char style="add">Sed</char> non <char style="add">erit</char> pax, inquit <char style="nd">Dominus</char>, impiis.<verse eid="ISA 48:22" /></para>
   <chapter eid="ISA 48" />
   <chapter style="c" number="49" sid="ISA 49" />
-  <para style="cd">Partes huius capitis duae sunt. I. Est missionis Messiae descriptio. a v. 1. II. Ecclesiae querulantis consolatio. a v. 14.</para>
   <para style="s1">Descriptio missionis Messiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 49:1" />Attendite insulae ad me, et auscultate populi, <char style="add">qui estis</char> e longinquo:</para>
   <para style="q2" vid="ISA 49:1"><char style="nd">Dominus</char> ab utero vocavit me, a visceribus matris meae meminit nominis mei;<verse eid="ISA 49:1" /></para>
@@ -1315,7 +1266,6 @@
   <para style="q2" vid="ISA 49:26">ut sciant omnis caro, quod ego <char style="nd">Dominus</char> <char style="add">sim</char> Salvator tuus, et Redemtor tuus <char style="add">sit</char> Fortis Iacob.”<verse eid="ISA 49:26" /></para>
   <chapter eid="ISA 49" />
   <chapter style="c" number="50" sid="ISA 50" />
-  <para style="cd">Partes capitis huius sunt tres. I. Habet Messia cum Iudaeis contentionem. a v. 1. II. Messia ad iudicium Dei Patris provocationem sive appellationem. a v. 8. III. Messia ad Iudaeos incredulos adhortationem. a v. 10.</para>
   <para style="s1">Contentio Messiae cum Iudaeis</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 50:1" />Sic dixit <char style="nd">Dominus</char>: “Ubi est libellus repudii matris vestrae, quam dimiserim? Aut quis <char style="add">est</char> de usurariis meis, cui vendiderim vos? Ecce, ob peccata vestra venditi estis, et ob praevaricationes vestras dimissa est mater vestra.<verse eid="ISA 50:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 50:2" />Quare <char style="add">namque</char> veni, et non <char style="add">adfuit</char> vir, clamavi, nec <char style="add">erat</char> respondens? Num abbreviando abbreviata est manus mea, ut non sit redemptio? Aut num non <char style="add">est</char> in me virtus ad eripiendum? En, per increpationem meam exicco mare, pono fluvios <char style="add">in</char> desertum; <char style="add">ut</char> putrescat piscis eorum, eo quod non sit <char style="add">illis</char> aqua, et moriatur siti.<verse eid="ISA 50:2" /></para>
@@ -1339,7 +1289,6 @@
   <para style="q2" vid="ISA 50:11">ite <char style="add">ergo</char> in focum ignis vestri, et in scintillas, <char style="add">quas</char> incendistis! A manu mea factum est hoc vobis; in dolore iacebitis.<verse eid="ISA 50:11" /></para>
   <chapter eid="ISA 50" />
   <chapter style="c" number="51" sid="ISA 51" />
-  <para style="cd">Partes huius capitis sunt tres. I. Continet piorum ad expectationem adhortationem a v. 1. II. Spiritualis Sion in expectatione ardens desiderium. a v. 9. III. Spirituali Sion in expectatione erectionem. a v. 17.</para>
   <para style="s1">Adhortatio piorum ad exspectationem</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 51:1" />Attendite <char style="add">tamen</char> ad me, sectantes iustitiam, quaerentes <char style="nd">Dominum</char>:</para>
   <para style="q2" vid="ISA 51:1">respicite ad petram, <char style="add">ex qua</char> excisi estis, et ad effossionem foveae, <char style="add">ex qua</char> effossi estis.<verse eid="ISA 51:1" /></para>
@@ -1381,7 +1330,6 @@
   <para style="q1"><verse style="v" number="23" sid="ISA 51:23" />Sed ponam eum in manum contristantium te, qui dixerunt animae tuae: ‘Deprime te, ut transeamus’; ac pone sicut terram tergum tuum, et sicut plateam transeuntibus.”<verse eid="ISA 51:23" /></para>
   <chapter eid="ISA 51" />
   <chapter style="c" number="52" sid="ISA 52" />
-  <para style="cd">Partes huius capitis sunt tres. I. Habet spiritualis Sion iteratam erectionem. a v. 1. II. Spiritualis Sion per speculatores compellationem. a v. 7. III. Sion ad iustum exeundi modum instructionem. a v. 11.</para>
   <para style="s1">Iterata erectio spiritualis Sion</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 52:1" />Excitare, excitare, indue robur tuum, o Sion;</para>
   <para style="q2" vid="ISA 52:1">indue vestes decoris tui, o Ierusalem, urbs sanctitatis; quia non addet, <char style="add">ut</char> veniat in te amplius praeputiatus et immundus.<verse eid="ISA 52:1" /></para>
@@ -1410,7 +1358,6 @@
   <para style="q2" vid="ISA 52:15">quia, quod non enarratum erat illis, viderunt, et quod non audiverunt, intellexerunt.<verse eid="ISA 52:15" /></para>
   <chapter eid="ISA 52" />
   <chapter style="c" number="53" sid="ISA 53" />
-  <para style="cd">Partes huius capitis duae sunt. Quarum I. habet scandali ab exinanitione Messiae sumti remotionem, a v. 1. II. Maiestatis per exaltationem Messiae datae celebrationem. a v. 8.</para>
   <para style="s1">Remotio scandali ab exinanitione Messiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 53:1" /><char style="add">At de populo tuo, o <char style="nd">Domine</char>!</char> “Quis credidit audito verbo nostro? Et brachium <char style="nd">Domini</char> super quo revelatum est?<verse eid="ISA 53:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 53:2" />Quia ascendit <char style="add">tantum</char> sicut surculus coram eo <char style="add">populo,</char> et sicut radix e terra siccitatis:</para>
@@ -1437,7 +1384,6 @@
   <para style="q2" vid="ISA 53:12">idemque peccatum multorum tulit, et pro praevaricatoribus intercessit.<verse eid="ISA 53:12" /></para>
   <chapter eid="ISA 53" />
   <chapter style="c" number="54" sid="ISA 54" />
-  <para style="cd">Habet hoc caput duplicem promissionem. I. Est ecclesiae multiplicatio. a v. 1. II. Est ecclesiae exornatio. a v. 11.</para>
   <para style="s1">Multiplicatio ecclesiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 54:1" /><char style="add">Quare</char> canta, o sterilis, <char style="add">quae</char> non pepererat; persona cantu, et iubila, <char style="add">quae</char> non parturivit:</para>
   <para style="q2" vid="ISA 54:1">quia multi <char style="add">sunt</char> filii desolatae, prae filiis maritatae, dixit <char style="nd">Dominus</char>.<verse eid="ISA 54:1" /></para>
@@ -1470,7 +1416,6 @@
   <para style="q1"><verse style="v" number="17" sid="ISA 54:17" />Omne <char style="add">etiam</char> vas, <char style="add">quod</char> formabitur contra te, non prosperabitur; et omnem linguam, <char style="add">quae</char> surget tecum in iudicium, condemnabis. Haec <char style="add">est</char> haereditas servorum <char style="nd">Domini</char>, et <char style="add">haec est</char> iustitia eorum a mecum, dictum <char style="nd">Domini</char>.<verse eid="ISA 54:17" /></para>
   <chapter eid="ISA 54" />
   <chapter style="c" number="55" sid="ISA 55" />
-  <para style="cd">Partes huius capitis duae sunt. I. Est Messia coram mundo praesentatio a v. 1. II. Vero est seria ad Messiam praesentatum acceptandum exhortatio. a v. 6.</para>
   <para style="s1">Praesentatio Messiae</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 55:1" />Heus, omnis sitiens, ite ad aquas; et cui non <char style="add">est</char> argentum, ite, emite, et comedite; ite, inquam, emite sine argento et sine pretio, vinum et lac.<verse eid="ISA 55:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 55:2" />Quare appenditis argentum pro eo, quod non <char style="add">est</char> panis, et laborem vestrum pro eo, quod non <char style="add">est</char> ad satietatem? Attendite <char style="add">itaque</char> attendendo ad me; et comedite bonum, ut delicietur in pinguedine anima vestra.<verse eid="ISA 55:2" /></para>
@@ -1495,7 +1440,6 @@
   <para style="q1"><verse style="v" number="13" sid="ISA 55:13" />Pro vepreto ascendet abies, et pro paliuro ascendet myrtus. Erit autem <char style="nd">Domino</char> in nomen, in signum aeternitatis, <char style="add">quod</char> non excindetur.”<verse eid="ISA 55:13" /></para>
   <chapter eid="ISA 55" />
   <chapter style="c" number="56" sid="ISA 56" />
-  <para style="cd">Partes huius capitis duae sunt. I. Habet seriam ad piam vitam exhortationem a v. 1. II. Vero severam doctorum reprehensionem a v. 10.</para>
   <para style="s1">Exhortatio ad piam vitam</para>
   <para style="p"><verse style="v" number="1" sid="ISA 56:1" />Sic <char style="add">ergo</char> dixit <char style="nd">Dominus</char>: “Custodite iudicium, et facite iustitiam; quia prope <char style="add">est</char> salus mea, ut veniat; et iustitia mea, ut reveletur.”<verse eid="ISA 56:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 56:2" />Beatus <char style="add">itaque</char> homo, <char style="add">qui</char> fecerit hoc, et filius hominis, <char style="add">qui</char> tenuerit illud;</para>
@@ -1524,7 +1468,6 @@
   <para style="q2" vid="ISA 56:12">fiatque sicut hoc, die crastini; <char style="add">est enim</char> magna abundantia valde.”<verse eid="ISA 56:12" /></para>
   <chapter eid="ISA 56" />
   <chapter style="c" number="57" sid="ISA 57" />
-  <para style="cd">Partes huius capitis sunt duae. Quarum I. continet impaenitentium hominum reprehensionem. a v. 1. II. Autem habet paenitentium consolationem. a v. 13.</para>
   <para style="s1">Reprehensio impaenitentium</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 57:1" />At <char style="add">vero</char> iustus periit, nec <char style="add">est</char> vir ponens super cor <char style="add">suum;</char> et viri sanctitatis colliguntur, ut non <char style="add">sit</char> intelligens:</para>
   <para style="q2" vid="ISA 57:1">nam propter malum <char style="add">venturum</char> colligitur iustus.<verse eid="ISA 57:1" /></para>
@@ -1561,7 +1504,6 @@
   <para style="q1"><verse style="v" number="21" sid="ISA 57:21" />“Non <char style="add">enim erit</char> pax,” inquit Deus meus, “impiis.”<verse eid="ISA 57:21" /></para>
   <chapter eid="ISA 57" />
   <chapter style="c" number="58" sid="ISA 58" />
-  <para style="cd">Capitis huius partes duae sunt. I. Agit de ieiunio Iudaeorum hypocritico. a v. 1. II. Vero, de ieiunio Iudaeis praescripto vero. a v. 6.</para>
   <para style="s1">Ieiunium hypocriticum</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 58:1" />Clama <char style="add">itaque</char> gutture <char style="add">tuo,</char> nec inhibe; sicut buccinam extolle vocem tuam, ut indices populo meo praevaricationem eorum, et domui Iacob peccata eorum.<verse eid="ISA 58:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 58:2" />Et me tamen singulis diebus quaerunt, et scientiam viarum mearum desiderant,</para>
@@ -1587,7 +1529,6 @@
   <para style="q1"><verse style="v" number="14" sid="ISA 58:14" />tunc deliciaberis super <char style="nd">Domino</char>; et <char style="add">ego <char style="nd">Dominus</char></char> eveham te in excelsa terrae, et cibabo te haereditate Iacob patris tui: quia os <char style="nd">Domini</char> locutum est.<verse eid="ISA 58:14" /></para>
   <chapter eid="ISA 58" />
   <chapter style="c" number="59" sid="ISA 59" />
-  <para style="cd">Habet caput hoc partes duas. Quarum I. est reprehensionis Iudaeorum conclusio. a v. 1. II. Autem est paenitentium ex reprehensione divina orta confessio. a v. 9.</para>
   <para style="s1">Reprehensio peccatorum Iudaeorum</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 59:1" />Ecce <char style="add">ergo</char> non abbreviata est manus <char style="nd">Domini</char>, ut non possit salvare,</para>
   <para style="q2" vid="ISA 59:1">nec gravis <char style="add">est</char> auris eius, ut non possit audire.<verse eid="ISA 59:1" /></para>
@@ -1630,7 +1571,6 @@
   <para style="p"><verse style="v" number="21" sid="ISA 59:21" />Me autem <char style="add">quod attinet:</char> “Hoc <char style="add">erit</char> foedus meum cum illis, inquit <char style="nd">Dominus</char>: Spiritus meus, qui super te, et verba mea, quae posui in os tuum, non recedent ex ore tuo, et ex ore seminis tui, et ex ore seminis seminis tui, inquit <char style="nd">Dominus</char>, ex nunc et usque in aeternum.”<verse eid="ISA 59:21" /></para>
   <chapter eid="ISA 59" />
   <chapter style="c" number="60" sid="ISA 60" />
-  <para style="cd">Partes huius capitis duae sunt. I. Est ecclesiae novi testamenti lux. a v. 1. II. Vero, eiusdem ecclesiae maiestas. a v. 17.</para>
   <para style="s1">Lux ecclesiae novi testamenti</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 60:1" />Surge <char style="add">ergo,</char> illuminare, quia venit lux tua, et gloria <char style="nd">Domini</char> super te exorta est.<verse eid="ISA 60:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 60:2" />Nam, ecce, tenebrae <char style="add">quidem</char> obtegunt terram, et caligo populos;</para>
@@ -1669,7 +1609,6 @@
   <para style="q1"><verse style="v" number="22" sid="ISA 60:22" />Minimus erit in mille, et paucissimus in gentem numerosam. Ego <char style="nd">Dominus</char> in tempore suo festinabo illud.<verse eid="ISA 60:22" /></para>
   <chapter eid="ISA 60" />
   <chapter style="c" number="61" sid="ISA 61" />
-  <para style="cd">Partes huius capitis sunt duae. Quarum I. est concio Messiae: partim de seipso. a v. 1. partim de fidelibus. a v. 4. II. Pars est fides ecclesiae, quae concioni Messiae respondet, eamque fiducialiter acceptat. v. 10. 11.</para>
   <para style="s1">Concio Messiae de seipso</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 61:1" />Spiritus Domini <char style="nd">Dei</char> <char style="add">est</char> super me, ideo unxit <char style="nd">Dominus</char> me ad evangelizandum pauperibus; misit me ad obligandum fractos corde, ad praedicandum captivis libertatem, et vinctis, <char style="add">et</char> oculis capto <char style="add">dimissionem et visus receptionem,</char><verse eid="ISA 61:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 61:2" />ad proclamandum annum beneplaciti <char style="nd">Domini</char> et diem vindictae Deo nostro, ad consolandum omnes lugentes;<verse eid="ISA 61:2" /></para>
@@ -1692,7 +1631,6 @@
   <para style="q2" vid="ISA 61:11">sic Dominus <char style="nd">Deus</char> progerminare faciet iustitiam et laudem coram omnibus gentibus.”<verse eid="ISA 61:11" /></para>
   <chapter eid="ISA 61" />
   <chapter style="c" number="62" sid="ISA 62" />
-  <para style="cd">Partes huius capitis duae sunt. I. Est promissio Dei Filii sive Messiae de propaganda ecclesiae gloria. a v. 1. II. Autem est promissio Dei Patris de adventu Filii in carne. a v. 8.</para>
   <para style="s1">Promissio Messiae de propaganda ecclesiae gloria</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 62:1" />Propter <char style="add">itaque</char> Sion non tacebo et propter Ierusalem non quiescam, usque dum exeat sicut splendor iustitia eius, et salus eius sicut lampas <char style="add">quae</char> ardet.<verse eid="ISA 62:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 62:2" />Tum videbunt gentes iustitiam tuam et omnes reges gloriam tuam;</para>
@@ -1716,7 +1654,6 @@
   <para style="q2" vid="ISA 62:12">tu autem vocaberis, Quaesita, urbs, <char style="add">quae</char> non deserta <char style="add">erit.”</char><verse eid="ISA 62:12" /></para>
   <chapter eid="ISA 62" />
   <chapter style="c" number="63" sid="ISA 63" />
-  <para style="cd">Arcte cohaeret hoc caput cum sequenti. Possumus tamen ita distinguere, ut huic demus duas partes. Quarum I. est ecclesiae sive piorum cum Messia colloquium, constans duabus quaestionibus, et responsionibus ad eas. a v. 1. II. Autem incipit ecclesiae sive piorum ad Deum orationem. a v. 7.</para>
   <para style="s1">Colloquium ecclesiae cum Messia</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 63:1" />“Sed quis hic <char style="add">est,</char> qui venit ex Edom, conspersus vestes, ex Bosra,</para>
   <para style="q2" vid="ISA 63:1">hic <char style="add">inquam</char> honorabilis in vestitu suo, incedens in multitudine roboris sui?” “Ego <char style="add">sum,</char> qui loquor in iustitia, <char style="add">et</char> magnus ad salvandum.”<verse eid="ISA 63:1" /></para>
@@ -1755,7 +1692,6 @@
   <para style="q1"><verse style="v" number="19" sid="ISA 63:19" />Facti sumus <char style="add">sicut ii, quibus</char> ab aeterno non dominatus es, nec vocatum est nomen tuum super eos.<verse eid="ISA 63:19" /></para>
   <chapter eid="ISA 63" />
   <chapter style="c" number="64" sid="ISA 64" />
-  <para style="cd">Continuat hoc caput ecclesiae sive piorum orationem ad Deum: ita ut duo prioribus addat membra. I. De adventu Messiae suo tempore ostendendo petitam in fide confirmationem. a v. 1. II. Liberationis a Babylon iteratam petitionem. a v. 7.</para>
   <para style="s1">Petitio confirmationis de adventu Messiae</para>
   <para style="p"><verse style="v" number="1" sid="ISA 64:1" />Utinam <char style="add">ergo</char> rumperes caelos, <char style="add">et</char> descenderes, <char style="add">ut</char> coram te montes diffluerent!<verse eid="ISA 64:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 64:2" />Sicut cum accendit ignis stipulas, aquas ebullire facit ignis, <char style="add">sic,</char> ut notum facias nomen tuum hostibus tuis, coram te gentes commovebuntur.<verse eid="ISA 64:2" /></para>
@@ -1777,7 +1713,6 @@
   <para style="q1"><verse style="v" number="12" sid="ISA 64:12" />Num super his continebis te, o <char style="nd">Domine</char>? Tacebis, et affliges nos usque adeo?<verse eid="ISA 64:12" /></para>
   <chapter eid="ISA 64" />
   <chapter style="c" number="65" sid="ISA 65" />
-  <para style="cd">Caput hoc agit de impiorum et impaenitentium infelicitate et poenis ita, ut I. proponantur varia eorum poena ipsae. a v. 1. II. Poenarum istarum causae multae: et quidem sparsim.</para>
   <para style="s1">Infelicitas et poenae impiorum</para>
   <para style="q1"><verse style="v" number="1" sid="ISA 65:1" />“Quaesitus sum iis, <char style="add">qui</char> non interrogarunt <char style="add">de me;</char> inventus sum iis, <char style="add">qui</char> non quaesiverunt me.</para>
   <para style="q2" vid="ISA 65:1">Dixi: “Ecce me, ecce me,” ad gentem, <char style="add">quae</char> non vocata est de nomine meo.<verse eid="ISA 65:1" /></para>
@@ -1822,7 +1757,6 @@
   <para style="q1"><verse style="v" number="25" sid="ISA 65:25" />Lupus <char style="add">autem</char> et agnus pascent simul, et leo sicut bos comedet paleam, serpentis vero pulvis panis <char style="add">erit;</char> non <char style="add">enim</char> malum facient, nec perdent in toto monte sanctitatis meae,” inquit <char style="nd">Dominus</char>.<verse eid="ISA 65:25" /></para>
   <chapter eid="ISA 65" />
   <chapter style="c" number="66" sid="ISA 66" />
-  <para style="cd">Caput hoc continuat descriptionem infelicitatis impiorum, ac felicitatis et gloriae piorum et paenitentium, superiori capite coeptam; tum ex Iudaeis, tum ex gentilibus.</para>
   <para style="s1">Infelicitas impiorum et gloria piorum</para>
   <para style="p"><verse style="v" number="1" sid="ISA 66:1" />Sic dixit <char style="nd">Dominus</char>: “Caeli <char style="add">sunt</char> thronus meus, et terra scabellum pedum meorum: quae <char style="add">ergo erit</char> domus, quam aedificabitis mihi? Et quis locus quietis meae?<verse eid="ISA 66:1" /></para>
   <para style="q1"><verse style="v" number="2" sid="ISA 66:2" />Atqui omnia ista <char style="add">quidem</char> manus mea fecit, ut facta sint omnia haec, inquit <char style="nd">Dominus</char>:</para>
